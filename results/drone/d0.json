@@ -1,0 +1,171 @@
+{
+ "choices": {
+  "T_react_s": {
+   "10": 0.17,
+   "33": 0.2
+  },
+  "t_switch_in_s": 0.06,
+  "t_switch_out_s": 0.2,
+  "a_plan_mps2": 30.0,
+  "corner_radius_m": 0.5,
+  "indoor_cap_mps": 12.0,
+  "path": "40 m dash from (2.5,-43) + A* on TRUE map (inflate 0.25 m), planned on true map, not the E6 map",
+  "path_length_m": 54.46
+ },
+ "vehicles": {
+  "baseline_8.6": {
+   "mass_kg": 0.85,
+   "payload_kg": 0.1,
+   "T_max_N": 38.0,
+   "TWR_loaded": 4.56,
+   "TWR_empty": 5.16,
+   "accel_g": {
+    "up": 3.56,
+    "up45": 3.79,
+    "sideways": 4.45,
+    "down45_plain": 1.41,
+    "down_plain": 1.0
+   },
+   "top_speed_mps": 55.6,
+   "at_33mps": {
+    "drag_N": 13.1,
+    "tilt_deg": 57.5,
+    "thrust_needed_N": 15.5,
+    "thrust_share": 0.41
+   },
+   "to_33mps": {
+    "time_s": 0.87,
+    "dist_m": 15.4
+   },
+   "to_100kmh_s": 0.7,
+   "stop_from_10": {
+    "model_m": 2.83,
+    "plan_3g_m": 1.67
+   },
+   "stop_from_33": {
+    "model_m": 17.3,
+    "plan_3g_m": 18.1
+   },
+   "worked_8_2": {
+    "plan_rule_s": 7.01,
+    "physics_s": 6.35,
+    "plan_text_s": 7.0
+   },
+   "building_mission": {
+    "doors_3mps_21.10": {
+     "plan_rule": {
+      "time_s": 5.71,
+      "time_no_switch_s": 5.21,
+      "switches": 6,
+      "switch_penalty_s": 0.5,
+      "peak_mps": 33.0,
+      "outside_s": 2.57
+     },
+     "physics": {
+      "time_s": 5.17,
+      "time_no_switch_s": 4.67,
+      "switches": 6,
+      "switch_penalty_s": 0.5,
+      "peak_mps": 33.0,
+      "outside_s": 2.23
+     }
+    },
+    "doors_8mps_21.7": {
+     "plan_rule": {
+      "time_s": 5.04,
+      "time_no_switch_s": 4.54,
+      "switches": 6,
+      "switch_penalty_s": 0.5,
+      "peak_mps": 33.0,
+      "outside_s": 2.52
+     },
+     "physics": {
+      "time_s": 4.5,
+      "time_no_switch_s": 4.0,
+      "switches": 6,
+      "switch_penalty_s": 0.5,
+      "peak_mps": 33.0,
+      "outside_s": 2.18
+     }
+    }
+   }
+  },
+  "recommended_21.00": {
+   "mass_kg": 0.75,
+   "payload_kg": 0.08,
+   "T_max_N": 35.3,
+   "TWR_loaded": 4.8,
+   "TWR_empty": 5.37,
+   "accel_g": {
+    "up": 3.8,
+    "up45": 4.04,
+    "sideways": 4.69,
+    "down45_plain": 1.41,
+    "down_plain": 1.0
+   },
+   "top_speed_mps": 62.0,
+   "at_33mps": {
+    "drag_N": 9.8,
+    "tilt_deg": 53.1,
+    "thrust_needed_N": 12.3,
+    "thrust_share": 0.35
+   },
+   "to_33mps": {
+    "time_s": 0.8,
+    "dist_m": 13.9
+   },
+   "to_100kmh_s": 0.65,
+   "stop_from_10": {
+    "model_m": 2.77,
+    "plan_3g_m": 1.67
+   },
+   "stop_from_33": {
+    "model_m": 17.0,
+    "plan_3g_m": 18.1
+   },
+   "worked_8_2": {
+    "plan_rule_s": 7.01,
+    "physics_s": 6.27,
+    "plan_text_s": 7.0
+   },
+   "building_mission": {
+    "doors_3mps_21.10": {
+     "plan_rule": {
+      "time_s": 5.71,
+      "time_no_switch_s": 5.21,
+      "switches": 6,
+      "switch_penalty_s": 0.5,
+      "peak_mps": 33.0,
+      "outside_s": 2.57
+     },
+     "physics": {
+      "time_s": 5.1,
+      "time_no_switch_s": 4.6,
+      "switches": 6,
+      "switch_penalty_s": 0.5,
+      "peak_mps": 33.0,
+      "outside_s": 2.18
+     }
+    },
+    "doors_8mps_21.7": {
+     "plan_rule": {
+      "time_s": 5.04,
+      "time_no_switch_s": 4.54,
+      "switches": 6,
+      "switch_penalty_s": 0.5,
+      "peak_mps": 33.0,
+      "outside_s": 2.52
+     },
+     "physics": {
+      "time_s": 4.44,
+      "time_no_switch_s": 3.94,
+      "switches": 6,
+      "switch_penalty_s": 0.5,
+      "peak_mps": 33.0,
+      "outside_s": 2.14
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "breathing_rate_true_hz": 0.25,
+ "breathing_rate_est_hz": 0.2502,
+ "by_noise": {
+  "noise_free": {
+   "rate_hz": 0.2502,
+   "bin_time_ns": 17.11
+  },
+  "snr_+0dB": {
+   "rate_hz": 0.249,
+   "bin_time_ns": 17.12
+  },
+  "snr_-10dB": {
+   "rate_hz": 0.2478,
+   "bin_time_ns": 17.11
+  }
+ },
+ "timing": {
+  "gpu_s": 66.0,
+  "cpu_s": 310.1,
+  "cells": 12000000,
+  "steps_approx": 11871
+ },
+ "phase_swing_rad_model": 0.419,
+ "resolution_notes": [
+  "Spatial-resolution analysis [main_grid]: minimum 7.49 cells per phase wavelength in 'body', at 5.65766e+09 Hz.",
+  "[main_grid] minimum 1/e amplitude attenuation length: 37.6 cells in 'body' at 5.65766e+09 Hz. Attenuation resolution is separate from phase-wavelength sampling."
+ ],
+ "note": "person under-resolved inside (er 50 needs 0.7 mm at 6 GHz); surface echo dominates"
+}

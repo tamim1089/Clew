@@ -1,0 +1,30 @@
+{
+ "z1.5": {
+  "found_xy": [
+   9.7,
+   8.5
+  ],
+  "true_xy": [
+   10.8,
+   6.825
+  ],
+  "error_m": 2.0,
+  "detected": false,
+  "links": 13583,
+  "peak_to_median": 8.1
+ },
+ "z4.5": {
+  "found_xy": [
+   -0.5,
+   8.5
+  ],
+  "true_xy": [
+   2.0,
+   2.025
+  ],
+  "error_m": 6.94,
+  "detected": false,
+  "links": 14429,
+  "peak_to_median": 6.7
+ }
+}

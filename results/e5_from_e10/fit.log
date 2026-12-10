@@ -1,0 +1,149 @@
+{
+ "e10_map": {
+  "floor": {
+   "wall_error_cm": 9.1,
+   "missed_frac": 0.43,
+   "ghost_frac": 0.089,
+   "iou_strict": 0.29,
+   "pred_cells": 236,
+   "true_cells": 521,
+   "meets_5_1": false
+  },
+  "interior": {
+   "wall_error_cm": 17.9,
+   "missed_frac": 0.516,
+   "ghost_frac": 0.174,
+   "iou_strict": 0.284,
+   "pred_cells": 121,
+   "true_cells": 128,
+   "meets_5_1": false
+  }
+ },
+ "start_layout": {
+  "floor": {
+   "wall_error_cm": 3.1,
+   "missed_frac": 0.131,
+   "ghost_frac": 0.02,
+   "iou_strict": 0.703,
+   "pred_cells": 455,
+   "true_cells": 521,
+   "meets_5_1": false
+  },
+  "interior": {
+   "wall_error_cm": 20.3,
+   "missed_frac": 0.531,
+   "ghost_frac": 0.132,
+   "iou_strict": 0.095,
+   "pred_cells": 68,
+   "true_cells": 128,
+   "meets_5_1": false
+  }
+ },
+ "true_layout_raster": {
+  "floor": {
+   "wall_error_cm": 0.0,
+   "missed_frac": 0.0,
+   "ghost_frac": 0.0,
+   "iou_strict": 1.0,
+   "pred_cells": 521,
+   "true_cells": 521,
+   "meets_5_1": true
+  },
+  "interior": {
+   "wall_error_cm": 0.0,
+   "missed_frac": 0.0,
+   "ghost_frac": 0.0,
+   "iou_strict": 1.0,
+   "pred_cells": 128,
+   "true_cells": 128,
+   "meets_5_1": true
+  }
+ },
+ "outer_only": {
+  "floor": {
+   "wall_error_cm": 0.0,
+   "missed_frac": 0.246,
+   "ghost_frac": 0.0,
+   "iou_strict": 0.741,
+   "pred_cells": 386,
+   "true_cells": 521,
+   "meets_5_1": false
+  },
+  "interior": {
+   "wall_error_cm": null,
+   "missed_frac": 1.0,
+   "ghost_frac": 0.0,
+   "iou_strict": 0.0,
+   "pred_cells": 0,
+   "true_cells": 128,
+   "meets_5_1": false
+  }
+ }
+}
+g_x0 x 4.985 (0.0, np.float64(11.0)) [(np.float64(1.6), np.float64(2.2)), (np.float64(5.2), np.float64(5.4)), (np.float64(6.4), np.float64(6.6)), (np.float64(9.0), np.float64(9.8))] 87 {'true_wall': 'g_y5.0', 'offset_cm': 1.5}
+g_x1 x 3.5 (np.float64(1.0), np.float64(3.6)) [] 17 {'true_wall': 'g_y3.5', 'offset_cm': 0.0}
+g_x2 x 3.5 (np.float64(9.2), np.float64(10.0)) [] 17 {'true_wall': 'g_y3.5', 'offset_cm': 0.0}
+g_x3 x 4.419 (np.float64(3.4), np.float64(4.8)) [] 10 {'true_wall': 'g_y5.0', 'offset_cm': 58.1}
+S+N subset: 10 transmitters, 362 receivers, 1810 pairs
+reference losses {'true_walls_true_slab': 0.20749039947986603, 'true_walls_full_slab': 0.20749039947986603, 'outer_only_full_slab': 0.24358175694942474, 'true_ground_walls_full_slab': 0.20749135315418243} 5 s
+start loss 0.24384021759033203 6 s
+0 g_x0 5.035 loss 0.24334 interior err/miss/ghost [8.5, 0.516, 0.132] 13 s
+0 g_x1 3.5 loss 0.24334 interior err/miss/ghost [8.5, 0.516, 0.132] 20 s
+0 g_x2 3.6 loss 0.24334 interior err/miss/ghost [9.7, 0.516, 0.132] 32 s
+0 g_x3 4.419 loss 0.24334 interior err/miss/ghost [9.7, 0.516, 0.132] 51 s
+1 g_x0 5.035 loss 0.24334 interior err/miss/ghost [9.7, 0.516, 0.132] 58 s
+1 g_x1 3.5 loss 0.24334 interior err/miss/ghost [9.7, 0.516, 0.132] 65 s
+1 g_x2 3.75 loss 0.24334 interior err/miss/ghost [9.7, 0.516, 0.132] 71 s
+1 g_x3 4.419 loss 0.24334 interior err/miss/ghost [9.7, 0.516, 0.132] 92 s
+{
+ "loss_before": 0.24384021759033203,
+ "loss_after": 0.24334104359149933,
+ "loss_reference": {
+  "true_walls_true_slab": 0.20749039947986603,
+  "true_walls_full_slab": 0.20749039947986603,
+  "outer_only_full_slab": 0.24358175694942474,
+  "true_ground_walls_full_slab": 0.20749135315418243
+ },
+ "geo_before": {
+  "floor": {
+   "wall_error_cm": 3.1,
+   "missed_frac": 0.131,
+   "ghost_frac": 0.02,
+   "iou_strict": 0.703,
+   "pred_cells": 455,
+   "true_cells": 521,
+   "meets_5_1": false
+  },
+  "interior": {
+   "wall_error_cm": 20.3,
+   "missed_frac": 0.531,
+   "ghost_frac": 0.132,
+   "iou_strict": 0.095,
+   "pred_cells": 68,
+   "true_cells": 128,
+   "meets_5_1": false
+  }
+ },
+ "geo_after": {
+  "floor": {
+   "wall_error_cm": 1.5,
+   "missed_frac": 0.127,
+   "ghost_frac": 0.02,
+   "iou_strict": 0.814,
+   "pred_cells": 455,
+   "true_cells": 521,
+   "meets_5_1": false
+  },
+  "interior": {
+   "wall_error_cm": 9.7,
+   "missed_frac": 0.516,
+   "ghost_frac": 0.132,
+   "iou_strict": 0.352,
+   "pred_cells": 68,
+   "true_cells": 128,
+   "meets_5_1": false
+  }
+ },
+ "moves_tested": 45,
+ "seconds": 92.4
+}

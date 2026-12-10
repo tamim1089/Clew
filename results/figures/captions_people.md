@@ -1,0 +1,1 @@
+- people_layer.png: Where the breathing difference image peaks, on the plan. Ground floor: 1.45 m from P1, just outside the east wall at [12.25, 6.85]; with noise 40 dB below the building echo 0.56 m. First floor: 1.35 m from P2 (also 1.35 m with noise). Neither counts as found (0.5 m rule). Peak-to-median 44.6 and 57.2 dB. Simulated.

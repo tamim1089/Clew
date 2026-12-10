@@ -1,0 +1,16 @@
+inflate 0.33 door 3.0 alat 30.0 look 0.08: gap -0.150 xtrack max 0.35 rms 0.064 arrive 6.34s
+inflate 0.33 door 3.0 alat 30.0 look 0.15: gap -0.006 xtrack max 0.35 rms 0.129 arrive 6.24s
+inflate 0.33 door 3.0 alat 15.0 look 0.08: gap +0.101 xtrack max 0.28 rms 0.080 arrive 8.21s
+inflate 0.33 door 3.0 alat 15.0 look 0.15: gap -0.150 xtrack max 1.37 rms 0.349 arrive 9.64s
+inflate 0.33 door 8.0 alat 30.0 look 0.08: gap -0.150 xtrack max 0.64 rms 0.154 arrive 5.67s
+inflate 0.33 door 8.0 alat 30.0 look 0.15: gap -0.150 xtrack max 1.35 rms 0.317 arrive 6.03s
+inflate 0.33 door 8.0 alat 15.0 look 0.08: gap -0.150 xtrack max 0.51 rms 0.124 arrive 7.38s
+inflate 0.33 door 8.0 alat 15.0 look 0.15: gap -0.150 xtrack max 0.82 rms 0.242 arrive 9.21s
+inflate 0.25 door 3.0 alat 30.0 look 0.08: gap -0.150 xtrack max 0.27 rms 0.102 arrive 6.09s
+inflate 0.25 door 3.0 alat 30.0 look 0.15: gap -0.150 xtrack max 0.46 rms 0.183 arrive 6.62s
+inflate 0.25 door 3.0 alat 15.0 look 0.08: gap +0.069 xtrack max 0.35 rms 0.084 arrive -1.00s
+inflate 0.25 door 3.0 alat 15.0 look 0.15: gap -0.150 xtrack max 0.30 rms 0.113 arrive -1.00s
+inflate 0.25 door 8.0 alat 30.0 look 0.08: gap -0.150 xtrack max 0.68 rms 0.188 arrive 5.82s
+inflate 0.25 door 8.0 alat 30.0 look 0.15: gap -0.150 xtrack max 1.03 rms 0.278 arrive 6.16s
+inflate 0.25 door 8.0 alat 15.0 look 0.08: gap -0.150 xtrack max 0.51 rms 0.140 arrive 6.48s
+inflate 0.25 door 8.0 alat 15.0 look 0.15: gap -0.150 xtrack max 2.62 rms 0.973 arrive 8.43s

@@ -1,0 +1,12 @@
+E6 alat 15.0 look 0.08 door 3.0: gap -0.150 xtrack max 0.28 end 6.44s
+E6 alat 15.0 look 0.08 door 8.0: gap -0.150 xtrack max 0.87 end 5.33s
+E6 alat 15.0 look 0.12 door 3.0: gap -0.150 xtrack max 0.37 end 6.32s
+E6 alat 15.0 look 0.12 door 8.0: gap -0.067 xtrack max 0.20 end 5.51s
+E6 alat 8.0 look 0.08 door 3.0: gap -0.112 xtrack max 0.27 end 6.45s
+E6 alat 8.0 look 0.08 door 8.0: gap -0.140 xtrack max 0.36 end 5.96s
+E6 alat 8.0 look 0.12 door 3.0: gap -0.150 xtrack max 0.67 end 6.40s
+E6 alat 8.0 look 0.12 door 8.0: gap -0.150 xtrack max 0.28 end 5.92s
+E6 alat 4.0 look 0.08 door 3.0: gap -0.150 xtrack max 0.27 end 6.46s
+E6 alat 4.0 look 0.08 door 8.0: gap -0.150 xtrack max 0.48 end 6.42s
+E6 alat 4.0 look 0.12 door 3.0: gap -0.150 xtrack max 0.52 end 6.44s
+E6 alat 4.0 look 0.12 door 8.0: gap -0.150 xtrack max 0.74 end 6.29s

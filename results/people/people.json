@@ -1,0 +1,80 @@
+{
+ "z1.5_snrNone": {
+  "found_xy": [
+   12.25,
+   6.85
+  ],
+  "true_xy": [
+   10.8,
+   6.825
+  ],
+  "error_m": 1.45,
+  "peak_to_median_dB": 44.6,
+  "detected": false
+ },
+ "z1.5_snr60.0": {
+  "found_xy": [
+   12.25,
+   6.85
+  ],
+  "true_xy": [
+   10.8,
+   6.825
+  ],
+  "error_m": 1.45,
+  "peak_to_median_dB": 30.8,
+  "detected": false
+ },
+ "z1.5_snr40.0": {
+  "found_xy": [
+   11.35,
+   6.95
+  ],
+  "true_xy": [
+   10.8,
+   6.825
+  ],
+  "error_m": 0.56,
+  "peak_to_median_dB": 13.7,
+  "detected": false
+ },
+ "z4.5_snrNone": {
+  "found_xy": [
+   1.25,
+   3.15
+  ],
+  "true_xy": [
+   2.0,
+   2.025
+  ],
+  "error_m": 1.35,
+  "peak_to_median_dB": 57.2,
+  "detected": false
+ },
+ "z4.5_snr60.0": {
+  "found_xy": [
+   1.25,
+   3.15
+  ],
+  "true_xy": [
+   2.0,
+   2.025
+  ],
+  "error_m": 1.35,
+  "peak_to_median_dB": 48.7,
+  "detected": false
+ },
+ "z4.5_snr40.0": {
+  "found_xy": [
+   1.25,
+   3.15
+  ],
+  "true_xy": [
+   2.0,
+   2.025
+  ],
+  "error_m": 1.35,
+  "peak_to_median_dB": 30.8,
+  "detected": false
+ }
+}

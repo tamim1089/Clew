@@ -1,0 +1,12 @@
+H (1204, 64, 401) complex64 freqs 1000000000.0 3000000000.0 401
+tx (64, 3) [19 13 19 13] rx [361 241 361 241]
+rms|H| 0.006886379 rms|D| 1.1846545e-06 max|D| 0.000115330164
+/home/adu/clew/sim/e10_specular.py:40: RuntimeWarning: invalid value encountered in multiply
+  bs = br + t * (bt - br)                                   # its position along the line
+/home/adu/clew/sim/e10_specular.py:52: RuntimeWarning: invalid value encountered in cast
+  ib = np.clip(((bs - along_e[0]) / E.PIX).astype(np.int64), 0, nb - 1)
+(0, 2) intra 13718 prof 0.8s bp 12.3s mirror 2.9s bp peak 12.249999999999996 6.849999999999999 mirror peak 10.899999999999997 6.899999999999999
+/home/adu/clew/sim/e10_specular.py:41: RuntimeWarning: invalid value encountered in multiply
+  sx, sy = (bs, o + 0 * bs) if fam == "h" else (o + 0 * bs, bs)
+(0, 1) multi 19264 prof 1.5s bp 23.4s mirror 11.4s bp peak 4.449999999999999 -0.35000000000000003 mirror peak 11.099999999999998 6.699999999999998
+(0, 1, 2, 3) multi 57072 prof 4.1s bp 64.9s mirror 27.0s bp peak 12.249999999999996 6.849999999999999 mirror peak 10.899999999999997 6.899999999999999

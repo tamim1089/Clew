@@ -1,0 +1,9 @@
+4.5 all4 bp plan_example_EIRP+10dBm rel12 extra/scan 1.0 rel12 hit 0.0 peak snr 73.4 {'detection_rate': 1.0, 'hit_rate_0p5m': 0.0, 'top_err_m_median': 1.352, 'top_err_m_p90': 1.352, 'top_conf_db_median': 62.97, 'extra_dets_per_scan_a': 1.05, 'false_alarms_per_scan_b': 0.1}
+4.5 all4 bp US_legal_EIRP-11dBm rel12 extra/scan 1.0 rel12 hit 0.0 peak snr 52.4 {'detection_rate': 1.0, 'hit_rate_0p5m': 0.0, 'top_err_m_median': 1.352, 'top_err_m_p90': 1.352, 'top_conf_db_median': 41.97, 'extra_dets_per_scan_a': 2.9, 'false_alarms_per_scan_b': 0.1}
+4.5 all4 bp stress_EIRP-31dBm rel12 extra/scan 1.0 rel12 hit 0.0 peak snr 32.4 {'detection_rate': 1.0, 'hit_rate_0p5m': 0.0, 'top_err_m_median': 1.352, 'top_err_m_p90': 1.352, 'top_conf_db_median': 21.96, 'extra_dets_per_scan_a': 2.95, 'false_alarms_per_scan_b': 0.1}
+4.5 all4 bp thr 3.33 noise-free peak [1.25, 3.15] err 1.352 121s
+4.5 all4 mirror plan_example_EIRP+10dBm rel12 extra/scan 2.95 rel12 hit 0.0 peak snr 74.4 {'detection_rate': 1.0, 'hit_rate_0p5m': 1.0, 'top_err_m_median': 3.455, 'top_err_m_p90': 3.455, 'top_conf_db_median': 68.82, 'extra_dets_per_scan_a': 5.9, 'false_alarms_per_scan_b': 0.1}
+4.5 all4 mirror US_legal_EIRP-11dBm rel12 extra/scan 3.0 rel12 hit 0.0 peak snr 53.4 {'detection_rate': 1.0, 'hit_rate_0p5m': 1.0, 'top_err_m_median': 3.455, 'top_err_m_p90': 3.455, 'top_conf_db_median': 47.82, 'extra_dets_per_scan_a': 5.2, 'false_alarms_per_scan_b': 0.1}
+4.5 all4 mirror stress_EIRP-31dBm rel12 extra/scan 3.0 rel12 hit 0.0 peak snr 33.4 {'detection_rate': 1.0, 'hit_rate_0p5m': 1.0, 'top_err_m_median': 3.455, 'top_err_m_p90': 3.455, 'top_conf_db_median': 27.84, 'extra_dets_per_scan_a': 4.1, 'false_alarms_per_scan_b': 0.1}
+4.5 all4 mirror thr 1.9 noise-free peak [0.9, 5.3] err 3.455 121s
+merged ['z1.5_S+N', 'z4.5_S+N', 'z1.5_S+E', 'z4.5_S+E', 'z1.5_all4', 'z4.5_all4']

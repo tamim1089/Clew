@@ -1,0 +1,1 @@
+- e7_sides.png: Which truck sides are used, drawn on the plan, and the share of wall missed. Ground floor: south only 78%; south + east 92%; south + north 55%; south, east, north 82%; all four 69%. First floor: south only 75%; south + east 92%; south + north 50%; south, east, north 82%; all four 70%. More sides did not mean fewer missed walls. Simulated.

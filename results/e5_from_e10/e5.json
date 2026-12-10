@@ -1,0 +1,1224 @@
+{
+ "e10_map": {
+  "floor": {
+   "wall_error_cm": 9.1,
+   "missed_frac": 0.43,
+   "ghost_frac": 0.089,
+   "iou_strict": 0.29,
+   "pred_cells": 236,
+   "true_cells": 521,
+   "meets_5_1": false
+  },
+  "interior": {
+   "wall_error_cm": 17.9,
+   "missed_frac": 0.516,
+   "ghost_frac": 0.174,
+   "iou_strict": 0.284,
+   "pred_cells": 121,
+   "true_cells": 128,
+   "meets_5_1": false
+  }
+ },
+ "start_layout": {
+  "floor": {
+   "wall_error_cm": 3.1,
+   "missed_frac": 0.131,
+   "ghost_frac": 0.02,
+   "iou_strict": 0.703,
+   "pred_cells": 455,
+   "true_cells": 521,
+   "meets_5_1": false
+  },
+  "interior": {
+   "wall_error_cm": 20.3,
+   "missed_frac": 0.531,
+   "ghost_frac": 0.132,
+   "iou_strict": 0.095,
+   "pred_cells": 68,
+   "true_cells": 128,
+   "meets_5_1": false
+  }
+ },
+ "true_layout_raster": {
+  "floor": {
+   "wall_error_cm": 0.0,
+   "missed_frac": 0.0,
+   "ghost_frac": 0.0,
+   "iou_strict": 1.0,
+   "pred_cells": 521,
+   "true_cells": 521,
+   "meets_5_1": true
+  },
+  "interior": {
+   "wall_error_cm": 0.0,
+   "missed_frac": 0.0,
+   "ghost_frac": 0.0,
+   "iou_strict": 1.0,
+   "pred_cells": 128,
+   "true_cells": 128,
+   "meets_5_1": true
+  }
+ },
+ "outer_only": {
+  "floor": {
+   "wall_error_cm": 0.0,
+   "missed_frac": 0.246,
+   "ghost_frac": 0.0,
+   "iou_strict": 0.741,
+   "pred_cells": 386,
+   "true_cells": 521,
+   "meets_5_1": false
+  },
+  "interior": {
+   "wall_error_cm": null,
+   "missed_frac": 1.0,
+   "ghost_frac": 0.0,
+   "iou_strict": 0.0,
+   "pred_cells": 0,
+   "true_cells": 128,
+   "meets_5_1": false
+  }
+ },
+ "ground_walls": [
+  {
+   "name": "g_x0",
+   "axis": "x",
+   "at": 4.985,
+   "a": 0.0,
+   "b": 11.0,
+   "z": [
+    0,
+    3
+   ],
+   "t": 0.12,
+   "mat": "brick",
+   "doors": [
+    [
+     1.6,
+     2.2
+    ],
+    [
+     5.2,
+     5.4
+    ],
+    [
+     6.4,
+     6.6
+    ],
+    [
+     9.0,
+     9.8
+    ]
+   ],
+   "cells": 87,
+   "nearest": {
+    "true_wall": "g_y5.0",
+    "offset_cm": 1.5
+   }
+  },
+  {
+   "name": "g_x1",
+   "axis": "x",
+   "at": 3.5,
+   "a": 1.0,
+   "b": 3.6,
+   "z": [
+    0,
+    3
+   ],
+   "t": 0.12,
+   "mat": "brick",
+   "doors": [],
+   "cells": 17,
+   "nearest": {
+    "true_wall": "g_y3.5",
+    "offset_cm": 0.0
+   }
+  },
+  {
+   "name": "g_x2",
+   "axis": "x",
+   "at": 3.5,
+   "a": 9.2,
+   "b": 10.0,
+   "z": [
+    0,
+    3
+   ],
+   "t": 0.12,
+   "mat": "brick",
+   "doors": [],
+   "cells": 17,
+   "nearest": {
+    "true_wall": "g_y3.5",
+    "offset_cm": 0.0
+   }
+  },
+  {
+   "name": "g_x3",
+   "axis": "x",
+   "at": 4.419,
+   "a": 3.4,
+   "b": 4.8,
+   "z": [
+    0,
+    3
+   ],
+   "t": 0.12,
+   "mat": "brick",
+   "doors": [],
+   "cells": 10,
+   "nearest": {
+    "true_wall": "g_y5.0",
+    "offset_cm": 58.1
+   }
+  }
+ ],
+ "first_floor_runs_not_used": [
+  {
+   "name": "f_x0",
+   "axis": "x",
+   "at": 6.0,
+   "a": 0.0,
+   "b": 12.0,
+   "z": [
+    3,
+    6
+   ],
+   "t": 0.12,
+   "mat": "brick",
+   "doors": [],
+   "cells": 112
+  },
+  {
+   "name": "f_x1",
+   "axis": "x",
+   "at": 1.977,
+   "a": 0.0,
+   "b": 12.0,
+   "z": [
+    3,
+    6
+   ],
+   "t": 0.12,
+   "mat": "brick",
+   "doors": [
+    [
+     2.2,
+     3.0
+    ]
+   ],
+   "cells": 123
+  },
+  {
+   "name": "f_x2",
+   "axis": "x",
+   "at": 0.989,
+   "a": 0.0,
+   "b": 3.4,
+   "z": [
+    3,
+    6
+   ],
+   "t": 0.12,
+   "mat": "brick",
+   "doors": [],
+   "cells": 62
+  },
+  {
+   "name": "f_x3",
+   "axis": "x",
+   "at": 0.989,
+   "a": 7.0,
+   "b": 9.8,
+   "z": [
+    3,
+    6
+   ],
+   "t": 0.12,
+   "mat": "brick",
+   "doors": [],
+   "cells": 62
+  },
+  {
+   "name": "f_x4",
+   "axis": "x",
+   "at": 7.043,
+   "a": 1.8,
+   "b": 7.6,
+   "z": [
+    3,
+    6
+   ],
+   "t": 0.12,
+   "mat": "brick",
+   "doors": [],
+   "cells": 51
+  },
+  {
+   "name": "f_x5",
+   "axis": "x",
+   "at": 6.3,
+   "a": 3.2,
+   "b": 6.4,
+   "z": [
+    3,
+    6
+   ],
+   "t": 0.12,
+   "mat": "brick",
+   "doors": [],
+   "cells": 16
+  }
+ ],
+ "data": {
+  "sides": "south+north",
+  "transmitters": 10,
+  "receivers": 362,
+  "pairs": 1810,
+  "mode": "intra",
+  "det": true,
+  "sim": {
+   "batch": 1,
+   "depth": 5,
+   "rays": 20000,
+   "deterministic": true
+  }
+ },
+ "fitted_walls": [
+  "g_x0",
+  "g_x1",
+  "g_x2",
+  "g_x3"
+ ],
+ "start_pos": {
+  "g_x0": 4.985,
+  "g_x1": 3.5,
+  "g_x2": 3.5,
+  "g_x3": 4.419
+ },
+ "end_pos": {
+  "g_x0": 5.035,
+  "g_x1": 3.5,
+  "g_x2": 3.75,
+  "g_x3": 4.419
+ },
+ "end_nearest": {
+  "g_x0": {
+   "true_wall": "g_y5.0",
+   "offset_cm": 3.5
+  },
+  "g_x1": {
+   "true_wall": "g_y3.5",
+   "offset_cm": 0.0
+  },
+  "g_x2": {
+   "true_wall": "g_y3.5",
+   "offset_cm": 25.0
+  },
+  "g_x3": {
+   "true_wall": "g_y5.0",
+   "offset_cm": 58.1
+  }
+ },
+ "loss_before": 0.24384021759033203,
+ "loss_after": 0.24334104359149933,
+ "loss_reference": {
+  "true_walls_true_slab": 0.20749039947986603,
+  "true_walls_full_slab": 0.20749039947986603,
+  "outer_only_full_slab": 0.24358175694942474,
+  "true_ground_walls_full_slab": 0.20749135315418243
+ },
+ "geo_before": {
+  "floor": {
+   "wall_error_cm": 3.1,
+   "missed_frac": 0.131,
+   "ghost_frac": 0.02,
+   "iou_strict": 0.703,
+   "pred_cells": 455,
+   "true_cells": 521,
+   "meets_5_1": false
+  },
+  "interior": {
+   "wall_error_cm": 20.3,
+   "missed_frac": 0.531,
+   "ghost_frac": 0.132,
+   "iou_strict": 0.095,
+   "pred_cells": 68,
+   "true_cells": 128,
+   "meets_5_1": false
+  }
+ },
+ "geo_after": {
+  "floor": {
+   "wall_error_cm": 1.5,
+   "missed_frac": 0.127,
+   "ghost_frac": 0.02,
+   "iou_strict": 0.814,
+   "pred_cells": 455,
+   "true_cells": 521,
+   "meets_5_1": false
+  },
+  "interior": {
+   "wall_error_cm": 9.7,
+   "missed_frac": 0.516,
+   "ghost_frac": 0.132,
+   "iou_strict": 0.352,
+   "pred_cells": 68,
+   "true_cells": 128,
+   "meets_5_1": false
+  }
+ },
+ "moves_tested": 45,
+ "seconds": 92.4,
+ "steps": [
+  -0.15,
+  -0.1,
+  -0.05,
+  0.0,
+  0.05,
+  0.1,
+  0.15
+ ],
+ "sweeps": 2,
+ "history": [
+  {
+   "pos": {
+    "g_x0": 4.985,
+    "g_x1": 3.5,
+    "g_x2": 3.5,
+    "g_x3": 4.419
+   },
+   "loss": 0.24384021759033203,
+   "geo": {
+    "floor": {
+     "wall_error_cm": 3.1,
+     "missed_frac": 0.131,
+     "ghost_frac": 0.02,
+     "iou_strict": 0.703,
+     "pred_cells": 455,
+     "true_cells": 521,
+     "meets_5_1": false
+    },
+    "interior": {
+     "wall_error_cm": 20.3,
+     "missed_frac": 0.531,
+     "ghost_frac": 0.132,
+     "iou_strict": 0.095,
+     "pred_cells": 68,
+     "true_cells": 128,
+     "meets_5_1": false
+    }
+   }
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.5,
+    "g_x3": 4.419
+   },
+   "loss": 0.24334150552749634,
+   "moved": "g_x0",
+   "geo": {
+    "floor": {
+     "wall_error_cm": 1.3,
+     "missed_frac": 0.127,
+     "ghost_frac": 0.02,
+     "iou_strict": 0.828,
+     "pred_cells": 455,
+     "true_cells": 521,
+     "meets_5_1": false
+    },
+    "interior": {
+     "wall_error_cm": 8.5,
+     "missed_frac": 0.516,
+     "ghost_frac": 0.132,
+     "iou_strict": 0.39,
+     "pred_cells": 68,
+     "true_cells": 128,
+     "meets_5_1": false
+    }
+   }
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.5,
+    "g_x3": 4.419
+   },
+   "loss": 0.24334150552749634,
+   "moved": "g_x1",
+   "geo": {
+    "floor": {
+     "wall_error_cm": 1.3,
+     "missed_frac": 0.127,
+     "ghost_frac": 0.02,
+     "iou_strict": 0.828,
+     "pred_cells": 455,
+     "true_cells": 521,
+     "meets_5_1": false
+    },
+    "interior": {
+     "wall_error_cm": 8.5,
+     "missed_frac": 0.516,
+     "ghost_frac": 0.132,
+     "iou_strict": 0.39,
+     "pred_cells": 68,
+     "true_cells": 128,
+     "meets_5_1": false
+    }
+   }
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.6,
+    "g_x3": 4.419
+   },
+   "loss": 0.2433413714170456,
+   "moved": "g_x2",
+   "geo": {
+    "floor": {
+     "wall_error_cm": 1.5,
+     "missed_frac": 0.127,
+     "ghost_frac": 0.02,
+     "iou_strict": 0.814,
+     "pred_cells": 455,
+     "true_cells": 521,
+     "meets_5_1": false
+    },
+    "interior": {
+     "wall_error_cm": 9.7,
+     "missed_frac": 0.516,
+     "ghost_frac": 0.132,
+     "iou_strict": 0.352,
+     "pred_cells": 68,
+     "true_cells": 128,
+     "meets_5_1": false
+    }
+   }
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.6,
+    "g_x3": 4.419
+   },
+   "loss": 0.2433413714170456,
+   "moved": "g_x3",
+   "geo": {
+    "floor": {
+     "wall_error_cm": 1.5,
+     "missed_frac": 0.127,
+     "ghost_frac": 0.02,
+     "iou_strict": 0.814,
+     "pred_cells": 455,
+     "true_cells": 521,
+     "meets_5_1": false
+    },
+    "interior": {
+     "wall_error_cm": 9.7,
+     "missed_frac": 0.516,
+     "ghost_frac": 0.132,
+     "iou_strict": 0.352,
+     "pred_cells": 68,
+     "true_cells": 128,
+     "meets_5_1": false
+    }
+   }
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.6,
+    "g_x3": 4.419
+   },
+   "loss": 0.2433413714170456,
+   "moved": "g_x0",
+   "geo": {
+    "floor": {
+     "wall_error_cm": 1.5,
+     "missed_frac": 0.127,
+     "ghost_frac": 0.02,
+     "iou_strict": 0.814,
+     "pred_cells": 455,
+     "true_cells": 521,
+     "meets_5_1": false
+    },
+    "interior": {
+     "wall_error_cm": 9.7,
+     "missed_frac": 0.516,
+     "ghost_frac": 0.132,
+     "iou_strict": 0.352,
+     "pred_cells": 68,
+     "true_cells": 128,
+     "meets_5_1": false
+    }
+   }
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.6,
+    "g_x3": 4.419
+   },
+   "loss": 0.2433413714170456,
+   "moved": "g_x1",
+   "geo": {
+    "floor": {
+     "wall_error_cm": 1.5,
+     "missed_frac": 0.127,
+     "ghost_frac": 0.02,
+     "iou_strict": 0.814,
+     "pred_cells": 455,
+     "true_cells": 521,
+     "meets_5_1": false
+    },
+    "interior": {
+     "wall_error_cm": 9.7,
+     "missed_frac": 0.516,
+     "ghost_frac": 0.132,
+     "iou_strict": 0.352,
+     "pred_cells": 68,
+     "true_cells": 128,
+     "meets_5_1": false
+    }
+   }
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.75,
+    "g_x3": 4.419
+   },
+   "loss": 0.24334104359149933,
+   "moved": "g_x2",
+   "geo": {
+    "floor": {
+     "wall_error_cm": 1.5,
+     "missed_frac": 0.127,
+     "ghost_frac": 0.02,
+     "iou_strict": 0.814,
+     "pred_cells": 455,
+     "true_cells": 521,
+     "meets_5_1": false
+    },
+    "interior": {
+     "wall_error_cm": 9.7,
+     "missed_frac": 0.516,
+     "ghost_frac": 0.132,
+     "iou_strict": 0.352,
+     "pred_cells": 68,
+     "true_cells": 128,
+     "meets_5_1": false
+    }
+   }
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.75,
+    "g_x3": 4.419
+   },
+   "loss": 0.24334104359149933,
+   "moved": "g_x3",
+   "geo": {
+    "floor": {
+     "wall_error_cm": 1.5,
+     "missed_frac": 0.127,
+     "ghost_frac": 0.02,
+     "iou_strict": 0.814,
+     "pred_cells": 455,
+     "true_cells": 521,
+     "meets_5_1": false
+    },
+    "interior": {
+     "wall_error_cm": 9.7,
+     "missed_frac": 0.516,
+     "ghost_frac": 0.132,
+     "iou_strict": 0.352,
+     "pred_cells": 68,
+     "true_cells": 128,
+     "meets_5_1": false
+    }
+   }
+  }
+ ],
+ "tested": [
+  {
+   "pos": {
+    "g_x0": 4.985,
+    "g_x1": 3.5,
+    "g_x2": 3.5,
+    "g_x3": 4.419
+   },
+   "loss": 0.24384021759033203
+  },
+  {
+   "pos": {
+    "g_x0": 4.835,
+    "g_x1": 3.5,
+    "g_x2": 3.5,
+    "g_x3": 4.419
+   },
+   "loss": 0.24344666302204132
+  },
+  {
+   "pos": {
+    "g_x0": 4.885,
+    "g_x1": 3.5,
+    "g_x2": 3.5,
+    "g_x3": 4.419
+   },
+   "loss": 0.24334396421909332
+  },
+  {
+   "pos": {
+    "g_x0": 4.935,
+    "g_x1": 3.5,
+    "g_x2": 3.5,
+    "g_x3": 4.419
+   },
+   "loss": 0.24334195256233215
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.5,
+    "g_x3": 4.419
+   },
+   "loss": 0.24334150552749634
+  },
+  {
+   "pos": {
+    "g_x0": 5.085,
+    "g_x1": 3.5,
+    "g_x2": 3.5,
+    "g_x3": 4.419
+   },
+   "loss": 0.24340622127056122
+  },
+  {
+   "pos": {
+    "g_x0": 5.135,
+    "g_x1": 3.5,
+    "g_x2": 3.5,
+    "g_x3": 4.419
+   },
+   "loss": 0.24335035681724548
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.35,
+    "g_x2": 3.5,
+    "g_x3": 4.419
+   },
+   "loss": 0.24338805675506592
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.4,
+    "g_x2": 3.5,
+    "g_x3": 4.419
+   },
+   "loss": 0.2433692365884781
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.45,
+    "g_x2": 3.5,
+    "g_x3": 4.419
+   },
+   "loss": 0.2640974223613739
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.55,
+    "g_x2": 3.5,
+    "g_x3": 4.419
+   },
+   "loss": 0.2433548867702484
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.6,
+    "g_x2": 3.5,
+    "g_x3": 4.419
+   },
+   "loss": 0.24337051808834076
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.65,
+    "g_x2": 3.5,
+    "g_x3": 4.419
+   },
+   "loss": 0.24338136613368988
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.35,
+    "g_x3": 4.419
+   },
+   "loss": 0.24334388971328735
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.4,
+    "g_x3": 4.419
+   },
+   "loss": 0.24334391951560974
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.45,
+    "g_x3": 4.419
+   },
+   "loss": 0.24334150552749634
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.55,
+    "g_x3": 4.419
+   },
+   "loss": 0.24334140121936798
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.6,
+    "g_x3": 4.419
+   },
+   "loss": 0.2433413714170456
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.65,
+    "g_x3": 4.419
+   },
+   "loss": 0.24334144592285156
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.6,
+    "g_x3": 4.269
+   },
+   "loss": 0.24334190785884857
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.6,
+    "g_x3": 4.319
+   },
+   "loss": 0.24334169924259186
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.6,
+    "g_x3": 4.369
+   },
+   "loss": 0.24802245199680328
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.6,
+    "g_x3": 4.469
+   },
+   "loss": 0.24334260821342468
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.6,
+    "g_x3": 4.519
+   },
+   "loss": 0.24334275722503662
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.6,
+    "g_x3": 4.569
+   },
+   "loss": 0.2433435618877411
+  },
+  {
+   "pos": {
+    "g_x0": 4.885,
+    "g_x1": 3.5,
+    "g_x2": 3.6,
+    "g_x3": 4.419
+   },
+   "loss": 0.2433439940214157
+  },
+  {
+   "pos": {
+    "g_x0": 4.935,
+    "g_x1": 3.5,
+    "g_x2": 3.6,
+    "g_x3": 4.419
+   },
+   "loss": 0.2433418482542038
+  },
+  {
+   "pos": {
+    "g_x0": 4.985,
+    "g_x1": 3.5,
+    "g_x2": 3.6,
+    "g_x3": 4.419
+   },
+   "loss": 0.2438400834798813
+  },
+  {
+   "pos": {
+    "g_x0": 5.085,
+    "g_x1": 3.5,
+    "g_x2": 3.6,
+    "g_x3": 4.419
+   },
+   "loss": 0.2434065043926239
+  },
+  {
+   "pos": {
+    "g_x0": 5.135,
+    "g_x1": 3.5,
+    "g_x2": 3.6,
+    "g_x3": 4.419
+   },
+   "loss": 0.24335071444511414
+  },
+  {
+   "pos": {
+    "g_x0": 5.185,
+    "g_x1": 3.5,
+    "g_x2": 3.6,
+    "g_x3": 4.419
+   },
+   "loss": 0.24335315823554993
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.35,
+    "g_x2": 3.6,
+    "g_x3": 4.419
+   },
+   "loss": 0.2433878779411316
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.4,
+    "g_x2": 3.6,
+    "g_x3": 4.419
+   },
+   "loss": 0.24336902797222137
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.45,
+    "g_x2": 3.6,
+    "g_x3": 4.419
+   },
+   "loss": 0.26409727334976196
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.55,
+    "g_x2": 3.6,
+    "g_x3": 4.419
+   },
+   "loss": 0.2433547079563141
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.6,
+    "g_x2": 3.6,
+    "g_x3": 4.419
+   },
+   "loss": 0.24337033927440643
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.65,
+    "g_x2": 3.6,
+    "g_x3": 4.419
+   },
+   "loss": 0.24338121712207794
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.7,
+    "g_x3": 4.419
+   },
+   "loss": 0.24334155023097992
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.75,
+    "g_x3": 4.419
+   },
+   "loss": 0.24334104359149933
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.75,
+    "g_x3": 4.269
+   },
+   "loss": 0.2433415800333023
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.75,
+    "g_x3": 4.319
+   },
+   "loss": 0.2433413714170456
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.75,
+    "g_x3": 4.369
+   },
+   "loss": 0.24802212417125702
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.75,
+    "g_x3": 4.469
+   },
+   "loss": 0.2433425635099411
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.75,
+    "g_x3": 4.519
+   },
+   "loss": 0.2433425635099411
+  },
+  {
+   "pos": {
+    "g_x0": 5.035,
+    "g_x1": 3.5,
+    "g_x2": 3.75,
+    "g_x3": 4.569
+   },
+   "loss": 0.2433433085680008
+  }
+ ],
+ "known": "four outer walls with their door; interior walls brick 12 cm (assumed); slab without stair hole",
+ "not_modelled": "people (in data, not in model)",
+ "diagnostics_true_layout": {
+  "ablations": {
+   "true_without_g_x5.0+g_x4.0+g_x6.5": 0.24322660267353058,
+   "true_without_g_y3.5": 0.26808497309684753,
+   "true_without_g_y5.0": 0.30803659558296204
+  },
+  "scan_true_layout_g_y5": [
+   {
+    "at": 4.85,
+    "loss": 0.24782733619213104
+   },
+   {
+    "at": 4.86,
+    "loss": 0.24782487750053406
+   },
+   {
+    "at": 4.87,
+    "loss": 0.2478470653295517
+   },
+   {
+    "at": 4.88,
+    "loss": 0.2478160709142685
+   },
+   {
+    "at": 4.89,
+    "loss": 0.2728094756603241
+   },
+   {
+    "at": 4.9,
+    "loss": 0.24780675768852234
+   },
+   {
+    "at": 4.91,
+    "loss": 0.24780569970607758
+   },
+   {
+    "at": 4.92,
+    "loss": 0.24778974056243896
+   },
+   {
+    "at": 4.93,
+    "loss": 0.24778883159160614
+   },
+   {
+    "at": 4.94,
+    "loss": 0.24778713285923004
+   },
+   {
+    "at": 4.95,
+    "loss": 0.24778632819652557
+   },
+   {
+    "at": 4.96,
+    "loss": 0.24778582155704498
+   },
+   {
+    "at": 4.97,
+    "loss": 0.24777761101722717
+   },
+   {
+    "at": 4.98,
+    "loss": 0.24777720868587494
+   },
+   {
+    "at": 4.99,
+    "loss": 0.24776196479797363
+   },
+   {
+    "at": 5.0,
+    "loss": 0.20749135315418243
+   },
+   {
+    "at": 5.01,
+    "loss": 0.247762069106102
+   },
+   {
+    "at": 5.02,
+    "loss": 0.2477634698152542
+   },
+   {
+    "at": 5.03,
+    "loss": 0.24776297807693481
+   },
+   {
+    "at": 5.04,
+    "loss": 0.2477637231349945
+   },
+   {
+    "at": 5.05,
+    "loss": 0.24776452779769897
+   },
+   {
+    "at": 5.06,
+    "loss": 0.24776548147201538
+   },
+   {
+    "at": 5.07,
+    "loss": 0.24776752293109894
+   },
+   {
+    "at": 5.08,
+    "loss": 0.24876315891742706
+   },
+   {
+    "at": 5.09,
+    "loss": 0.24779945611953735
+   },
+   {
+    "at": 5.1,
+    "loss": 0.2477705180644989
+   },
+   {
+    "at": 5.11,
+    "loss": 0.24778619408607483
+   },
+   {
+    "at": 5.12,
+    "loss": 0.24778728187084198
+   },
+   {
+    "at": 5.13,
+    "loss": 0.24778813123703003
+   },
+   {
+    "at": 5.14,
+    "loss": 0.24779221415519714
+   },
+   {
+    "at": 5.15,
+    "loss": 0.24779248237609863
+   }
+  ],
+  "seconds": 117.8,
+  "note": "true ground-floor walls, slab without stair hole, S+N same-truck pairs, people absent from model",
+  "source": "refs.json (CLEW_DET=1 python sim/e5_from_e10.py refs)"
+ },
+ "repeat_check": {
+  "note": "fit run twice; e5_run1.json is the first run (GPU shared, 188.5 s), this file the second (92.4 s)",
+  "all_45_fit_losses_identical": true,
+  "outer_only_reference_run1": 0.24358174204826355,
+  "outer_only_reference_run2": 0.24358175694942474
+ },
+ "per_wall_offset_cm": {
+  "before": {
+   "g_x0": 1.5,
+   "g_x1": 0.0,
+   "g_x2": 0.0,
+   "g_x3": 58.1
+  },
+  "after": {
+   "g_x0": 3.5,
+   "g_x1": 0.0,
+   "g_x2": 25.0,
+   "g_x3": 58.1
+  },
+  "mean_three_real_before": 0.5,
+  "mean_three_real_after": 9.5,
+  "note": "offset to the nearest true ground-floor wall of the same direction whose extent overlaps (scoring only); g_x3 is a ghost"
+ },
+ "labels": "all numbers simulated (Sionna RT, deterministic solver, noise-free); offsets and grid scores are scored against building.py"
+}

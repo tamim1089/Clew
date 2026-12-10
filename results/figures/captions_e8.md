@@ -1,0 +1,1 @@
+- e8_clock.png: Share of ground-floor wall missed when all four trucks are imaged together with random clock offsets between trucks (two draws each): 0 ps 69/69, 10 ps 70/72, 30 ps 75/72, 100 ps 73/69, 300 ps 60/80, 1000 ps 87/55 %. Imaging each truck alone and adding magnitudes, which no clock offset affects, misses 47%. Simulated.

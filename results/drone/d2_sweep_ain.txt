@@ -1,0 +1,8 @@
+E6  a_in 12.0 door 3.0: gap -0.011 xtrack max 0.09 end 7.45s ref 6.43s
+E6  a_in 12.0 door 8.0: gap +0.009 xtrack max 0.15 end 6.38s ref 5.43s
+E6  a_in 8.0 door 3.0: gap -0.015 xtrack max 0.11 end 8.09s ref 7.35s
+E6  a_in 8.0 door 8.0: gap -0.015 xtrack max 0.13 end 6.92s ref 6.19s
+own a_in 12.0 door 3.0: gap +0.147 xtrack max 0.08 end 7.38s ref 6.39s
+own a_in 12.0 door 8.0: gap +0.117 xtrack max 0.18 end 6.40s ref 5.59s
+own a_in 8.0 door 3.0: gap +0.160 xtrack max 0.08 end 7.98s ref 7.28s
+own a_in 8.0 door 8.0: gap +0.156 xtrack max 0.13 end 7.07s ref 6.40s

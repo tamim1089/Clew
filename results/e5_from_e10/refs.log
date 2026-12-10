@@ -1,0 +1,119 @@
+{
+ "e10_map": {
+  "floor": {
+   "wall_error_cm": 9.1,
+   "missed_frac": 0.43,
+   "ghost_frac": 0.089,
+   "iou_strict": 0.29,
+   "pred_cells": 236,
+   "true_cells": 521,
+   "meets_5_1": false
+  },
+  "interior": {
+   "wall_error_cm": 17.9,
+   "missed_frac": 0.516,
+   "ghost_frac": 0.174,
+   "iou_strict": 0.284,
+   "pred_cells": 121,
+   "true_cells": 128,
+   "meets_5_1": false
+  }
+ },
+ "start_layout": {
+  "floor": {
+   "wall_error_cm": 3.1,
+   "missed_frac": 0.131,
+   "ghost_frac": 0.02,
+   "iou_strict": 0.703,
+   "pred_cells": 455,
+   "true_cells": 521,
+   "meets_5_1": false
+  },
+  "interior": {
+   "wall_error_cm": 20.3,
+   "missed_frac": 0.531,
+   "ghost_frac": 0.132,
+   "iou_strict": 0.095,
+   "pred_cells": 68,
+   "true_cells": 128,
+   "meets_5_1": false
+  }
+ },
+ "true_layout_raster": {
+  "floor": {
+   "wall_error_cm": 0.0,
+   "missed_frac": 0.0,
+   "ghost_frac": 0.0,
+   "iou_strict": 1.0,
+   "pred_cells": 521,
+   "true_cells": 521,
+   "meets_5_1": true
+  },
+  "interior": {
+   "wall_error_cm": 0.0,
+   "missed_frac": 0.0,
+   "ghost_frac": 0.0,
+   "iou_strict": 1.0,
+   "pred_cells": 128,
+   "true_cells": 128,
+   "meets_5_1": true
+  }
+ },
+ "outer_only": {
+  "floor": {
+   "wall_error_cm": 0.0,
+   "missed_frac": 0.246,
+   "ghost_frac": 0.0,
+   "iou_strict": 0.741,
+   "pred_cells": 386,
+   "true_cells": 521,
+   "meets_5_1": false
+  },
+  "interior": {
+   "wall_error_cm": null,
+   "missed_frac": 1.0,
+   "ghost_frac": 0.0,
+   "iou_strict": 0.0,
+   "pred_cells": 0,
+   "true_cells": 128,
+   "meets_5_1": false
+  }
+ }
+}
+g_x0 x 4.985 (0.0, np.float64(11.0)) [(np.float64(1.6), np.float64(2.2)), (np.float64(5.2), np.float64(5.4)), (np.float64(6.4), np.float64(6.6)), (np.float64(9.0), np.float64(9.8))] 87 {'true_wall': 'g_y5.0', 'offset_cm': 1.5}
+g_x1 x 3.5 (np.float64(1.0), np.float64(3.6)) [] 17 {'true_wall': 'g_y3.5', 'offset_cm': 0.0}
+g_x2 x 3.5 (np.float64(9.2), np.float64(10.0)) [] 17 {'true_wall': 'g_y3.5', 'offset_cm': 0.0}
+g_x3 x 4.419 (np.float64(3.4), np.float64(4.8)) [] 10 {'true_wall': 'g_y5.0', 'offset_cm': 58.1}
+S+N subset: 10 transmitters, 362 receivers, 1810 pairs
+ablations {'true_without_g_x5.0+g_x4.0+g_x6.5': 0.24322660267353058, 'true_without_g_y3.5': 0.26808497309684753, 'true_without_g_y5.0': 0.30803659558296204}
+scan g_y5.0 4.85 0.2478273
+scan g_y5.0 4.86 0.2478249
+scan g_y5.0 4.87 0.2478471
+scan g_y5.0 4.88 0.2478161
+scan g_y5.0 4.89 0.2728095
+scan g_y5.0 4.9 0.2478068
+scan g_y5.0 4.91 0.2478057
+scan g_y5.0 4.92 0.2477897
+scan g_y5.0 4.93 0.2477888
+scan g_y5.0 4.94 0.2477871
+scan g_y5.0 4.95 0.2477863
+scan g_y5.0 4.96 0.2477858
+scan g_y5.0 4.97 0.2477776
+scan g_y5.0 4.98 0.2477772
+scan g_y5.0 4.99 0.2477620
+scan g_y5.0 5.0 0.2074914
+scan g_y5.0 5.01 0.2477621
+scan g_y5.0 5.02 0.2477635
+scan g_y5.0 5.03 0.2477630
+scan g_y5.0 5.04 0.2477637
+scan g_y5.0 5.05 0.2477645
+scan g_y5.0 5.06 0.2477655
+scan g_y5.0 5.07 0.2477675
+scan g_y5.0 5.08 0.2487632
+scan g_y5.0 5.09 0.2477995
+scan g_y5.0 5.1 0.2477705
+scan g_y5.0 5.11 0.2477862
+scan g_y5.0 5.12 0.2477873
+scan g_y5.0 5.13 0.2477881
+scan g_y5.0 5.14 0.2477922
+scan g_y5.0 5.15 0.2477925

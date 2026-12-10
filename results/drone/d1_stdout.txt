@@ -1,0 +1,54 @@
+{
+ "baseline_8.6": {
+  "dash_60m": {
+   "ref_time_s": 3.18,
+   "pointmass_full_limits_s": 2.58,
+   "settle_time_s": 3.76,
+   "peak_speed_mps": 33.5,
+   "overshoot_m": 0.0,
+   "max_track_err_m": 0.48,
+   "max_alt_dev_m": 0.1,
+   "max_tilt_deg": 90.4
+  },
+  "stops": {
+   "10": {
+    "v0": 10.0,
+    "stop_dist_m": 2.5,
+    "time_to_02mps_s": 0.38,
+    "d0_model_m": 2.83
+   },
+   "33": {
+    "v0": 33.0,
+    "stop_dist_m": 17.87,
+    "time_to_02mps_s": 1.12,
+    "d0_model_m": 17.3
+   }
+  }
+ },
+ "recommended_21.00": {
+  "dash_60m": {
+   "ref_time_s": 3.12,
+   "pointmass_full_limits_s": 2.54,
+   "settle_time_s": 3.69,
+   "peak_speed_mps": 33.6,
+   "overshoot_m": 0.01,
+   "max_track_err_m": 0.53,
+   "max_alt_dev_m": 0.11,
+   "max_tilt_deg": 92.2
+  },
+  "stops": {
+   "10": {
+    "v0": 10.0,
+    "stop_dist_m": 2.42,
+    "time_to_02mps_s": 0.37,
+    "d0_model_m": 2.77
+   },
+   "33": {
+    "v0": 33.0,
+    "stop_dist_m": 17.41,
+    "time_to_02mps_s": 1.07,
+    "d0_model_m": 17.0
+   }
+  }
+ }
+}

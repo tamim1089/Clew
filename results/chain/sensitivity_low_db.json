@@ -1,0 +1,112 @@
+{
+ "note": "TRUTH-INFORMED sensitivity, not a chain result: the free threshold LOW_DB was swept after the truth\n    diagnostic showed missed walls at -57 to -27 dB. Plan with unknown forbidden on the all-4-sides map and\n    fly the slow setting with the source drift. Writes results/chain/sensitivity_low_db.json.",
+ "map": "all 4 sides (2 trucks moved)",
+ "results": {
+  "-25 dB": {
+   "grid": {
+    "inside_cubes": 2204,
+    "inside_free": 2042,
+    "inside_occupied": 91,
+    "inside_unknown": 71,
+    "inside_seen_both": 2204,
+    "inside_seen_h": 2204,
+    "inside_seen_v": 2204
+   },
+   "status": "FOUND",
+   "reason": null,
+   "true_wall_cubes_labelled_free": 76,
+   "truly_free_cubes_labelled_free": 1966,
+   "length_m": 13.06,
+   "plan_min_gap_true_m": -0.15,
+   "slow_source_drift": {
+    "n": 50,
+    "success": 0,
+    "contact": 50,
+    "timeout": 0,
+    "stopped_far": 0,
+    "success_rate": 0.0,
+    "flight_time_s_median": null,
+    "flight_time_s_p90": null,
+    "min_gap_true_m_median": -0.0,
+    "min_gap_true_m_min": -0.001,
+    "final_dist_to_person_m_median": 6.79,
+    "est_err_max_m_median": 0.165,
+    "peak_speed_mps_median": 2.57,
+    "contact_places_m": [
+     {
+      "x": 4.75,
+      "y": 3.25,
+      "n": 50
+     }
+    ]
+   },
+   "slow_assumed_drift": {
+    "n": 50,
+    "success": 0,
+    "contact": 50,
+    "timeout": 0,
+    "stopped_far": 0,
+    "success_rate": 0.0,
+    "flight_time_s_median": null,
+    "flight_time_s_p90": null,
+    "min_gap_true_m_median": -0.0,
+    "min_gap_true_m_min": -0.001,
+    "final_dist_to_person_m_median": 6.8,
+    "est_err_max_m_median": 0.169,
+    "peak_speed_mps_median": 2.57,
+    "contact_places_m": [
+     {
+      "x": 4.75,
+      "y": 3.25,
+      "n": 50
+     }
+    ]
+   }
+  },
+  "-35 dB": {
+   "grid": {
+    "inside_cubes": 2204,
+    "inside_free": 1883,
+    "inside_occupied": 91,
+    "inside_unknown": 230,
+    "inside_seen_both": 2204,
+    "inside_seen_h": 2204,
+    "inside_seen_v": 2204
+   },
+   "status": "REFUSE",
+   "reason": "no route from the start to the goal region",
+   "true_wall_cubes_labelled_free": 46,
+   "truly_free_cubes_labelled_free": 1837
+  },
+  "-45 dB": {
+   "grid": {
+    "inside_cubes": 2204,
+    "inside_free": 1670,
+    "inside_occupied": 91,
+    "inside_unknown": 443,
+    "inside_seen_both": 2204,
+    "inside_seen_h": 2204,
+    "inside_seen_v": 2204
+   },
+   "status": "REFUSE",
+   "reason": "no route from the start to the goal region",
+   "true_wall_cubes_labelled_free": 19,
+   "truly_free_cubes_labelled_free": 1651
+  },
+  "-60 dB": {
+   "grid": {
+    "inside_cubes": 2204,
+    "inside_free": 929,
+    "inside_occupied": 91,
+    "inside_unknown": 1184,
+    "inside_seen_both": 2204,
+    "inside_seen_h": 2204,
+    "inside_seen_v": 2204
+   },
+   "status": "REFUSE",
+   "reason": "no node in the goal region passes the clearance check",
+   "true_wall_cubes_labelled_free": 3,
+   "truly_free_cubes_labelled_free": 926
+  }
+ }
+}

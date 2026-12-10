@@ -1,0 +1,290 @@
+{
+ "z1.5_S+N_phys_sum_global": {
+  "wall_error_cm": 0.0,
+  "missed_frac": 0.551,
+  "ghost_frac": 0.0,
+  "iou_strict": 0.219,
+  "pred_cells": 114,
+  "true_cells": 521,
+  "meets_5_1": false
+ },
+ "z1.5_S+N_phys_sum_runs": {
+  "wall_error_cm": 0.2,
+  "missed_frac": 0.537,
+  "ghost_frac": 0.0,
+  "iou_strict": 0.23,
+  "pred_cells": 121,
+  "true_cells": 521,
+  "meets_5_1": false
+ },
+ "z1.5_S+N_phys_two_layer": {
+  "wall_error_cm": 0.8,
+  "missed_frac": 0.522,
+  "ghost_frac": 0.0,
+  "iou_strict": 0.236,
+  "pred_cells": 129,
+  "true_cells": 521,
+  "meets_5_1": false
+ },
+ "z1.5_S+N_phys_two_layer_noruns": {
+  "wall_error_cm": 0.0,
+  "missed_frac": 0.551,
+  "ghost_frac": 0.0,
+  "iou_strict": 0.219,
+  "pred_cells": 114,
+  "true_cells": 521,
+  "meets_5_1": false
+ },
+ "z1.5_all4_phys_sum_global": {
+  "wall_error_cm": 0.0,
+  "missed_frac": 0.259,
+  "ghost_frac": 0.0,
+  "iou_strict": 0.369,
+  "pred_cells": 192,
+  "true_cells": 521,
+  "meets_5_1": false
+ },
+ "z1.5_all4_phys_sum_runs": {
+  "wall_error_cm": 0.2,
+  "missed_frac": 0.246,
+  "ghost_frac": 0.0,
+  "iou_strict": 0.382,
+  "pred_cells": 202,
+  "true_cells": 521,
+  "meets_5_1": false
+ },
+ "z1.5_all4_phys_two_layer": {
+  "wall_error_cm": 0.5,
+  "missed_frac": 0.23,
+  "ghost_frac": 0.0,
+  "iou_strict": 0.384,
+  "pred_cells": 207,
+  "true_cells": 521,
+  "meets_5_1": false
+ },
+ "z1.5_all4_phys_two_layer_noruns": {
+  "wall_error_cm": 0.0,
+  "missed_frac": 0.259,
+  "ghost_frac": 0.0,
+  "iou_strict": 0.369,
+  "pred_cells": 192,
+  "true_cells": 521,
+  "meets_5_1": false
+ },
+ "z1.5_S+N_amp_sum_global": {
+  "wall_error_cm": 0.0,
+  "missed_frac": 0.551,
+  "ghost_frac": 0.0,
+  "iou_strict": 0.205,
+  "pred_cells": 107,
+  "true_cells": 521,
+  "meets_5_1": false
+ },
+ "z1.5_S+N_amp_sum_runs": {
+  "wall_error_cm": 9.2,
+  "missed_frac": 0.43,
+  "ghost_frac": 0.089,
+  "iou_strict": 0.289,
+  "pred_cells": 237,
+  "true_cells": 521,
+  "meets_5_1": false
+ },
+ "z1.5_S+N_amp_two_layer": {
+  "wall_error_cm": 2.6,
+  "missed_frac": 0.507,
+  "ghost_frac": 0.037,
+  "iou_strict": 0.231,
+  "pred_cells": 134,
+  "true_cells": 521,
+  "meets_5_1": false
+ },
+ "z1.5_S+N_amp_two_layer_noruns": {
+  "wall_error_cm": 0.9,
+  "missed_frac": 0.511,
+  "ghost_frac": 0.0,
+  "iou_strict": 0.23,
+  "pred_cells": 127,
+  "true_cells": 521,
+  "meets_5_1": false
+ },
+ "z1.5_all4_amp_sum_global": {
+  "wall_error_cm": 0.0,
+  "missed_frac": 0.259,
+  "ghost_frac": 0.0,
+  "iou_strict": 0.347,
+  "pred_cells": 181,
+  "true_cells": 521,
+  "meets_5_1": false
+ },
+ "z1.5_all4_amp_sum_runs": {
+  "wall_error_cm": 7.3,
+  "missed_frac": 0.155,
+  "ghost_frac": 0.068,
+  "iou_strict": 0.416,
+  "pred_cells": 293,
+  "true_cells": 521,
+  "meets_5_1": false
+ },
+ "z1.5_all4_amp_two_layer": {
+  "wall_error_cm": 1.7,
+  "missed_frac": 0.215,
+  "ghost_frac": 0.024,
+  "iou_strict": 0.37,
+  "pred_cells": 208,
+  "true_cells": 521,
+  "meets_5_1": false
+ },
+ "z1.5_all4_amp_two_layer_noruns": {
+  "wall_error_cm": 0.6,
+  "missed_frac": 0.219,
+  "ghost_frac": 0.0,
+  "iou_strict": 0.37,
+  "pred_cells": 201,
+  "true_cells": 521,
+  "meets_5_1": false
+ },
+ "z4.5_S+N_phys_sum_global": {
+  "wall_error_cm": 0.0,
+  "missed_frac": 0.503,
+  "ghost_frac": 0.0,
+  "iou_strict": 0.242,
+  "pred_cells": 119,
+  "true_cells": 491,
+  "meets_5_1": false
+ },
+ "z4.5_S+N_phys_sum_runs": {
+  "wall_error_cm": 35.1,
+  "missed_frac": 0.491,
+  "ghost_frac": 0.45,
+  "iou_strict": 0.202,
+  "pred_cells": 240,
+  "true_cells": 491,
+  "meets_5_1": false
+ },
+ "z4.5_S+N_phys_two_layer": {
+  "wall_error_cm": 3.7,
+  "missed_frac": 0.409,
+  "ghost_frac": 0.034,
+  "iou_strict": 0.3,
+  "pred_cells": 203,
+  "true_cells": 491,
+  "meets_5_1": false
+ },
+ "z4.5_S+N_phys_two_layer_noruns": {
+  "wall_error_cm": 0.3,
+  "missed_frac": 0.432,
+  "ghost_frac": 0.0,
+  "iou_strict": 0.298,
+  "pred_cells": 149,
+  "true_cells": 491,
+  "meets_5_1": false
+ },
+ "z4.5_all4_phys_sum_global": {
+  "wall_error_cm": 0.0,
+  "missed_frac": 0.193,
+  "ghost_frac": 0.0,
+  "iou_strict": 0.401,
+  "pred_cells": 197,
+  "true_cells": 491,
+  "meets_5_1": false
+ },
+ "z4.5_all4_phys_sum_runs": {
+  "wall_error_cm": 33.1,
+  "missed_frac": 0.167,
+  "ghost_frac": 0.421,
+  "iou_strict": 0.307,
+  "pred_cells": 390,
+  "true_cells": 491,
+  "meets_5_1": false
+ },
+ "z4.5_all4_phys_two_layer": {
+  "wall_error_cm": 2.6,
+  "missed_frac": 0.079,
+  "ghost_frac": 0.024,
+  "iou_strict": 0.461,
+  "pred_cells": 289,
+  "true_cells": 491,
+  "meets_5_1": false
+ },
+ "z4.5_all4_phys_two_layer_noruns": {
+  "wall_error_cm": 0.2,
+  "missed_frac": 0.122,
+  "ghost_frac": 0.0,
+  "iou_strict": 0.456,
+  "pred_cells": 227,
+  "true_cells": 491,
+  "meets_5_1": false
+ },
+ "z4.5_S+N_amp_sum_global": {
+  "wall_error_cm": 68.7,
+  "missed_frac": 0.988,
+  "ghost_frac": 0.84,
+  "iou_strict": 0.005,
+  "pred_cells": 75,
+  "true_cells": 491,
+  "meets_5_1": false
+ },
+ "z4.5_S+N_amp_sum_runs": {
+  "wall_error_cm": 70.3,
+  "missed_frac": 0.988,
+  "ghost_frac": 0.9,
+  "iou_strict": 0.005,
+  "pred_cells": 120,
+  "true_cells": 491,
+  "meets_5_1": false
+ },
+ "z4.5_S+N_amp_two_layer": {
+  "wall_error_cm": 38.8,
+  "missed_frac": 0.894,
+  "ghost_frac": 0.443,
+  "iou_strict": 0.073,
+  "pred_cells": 158,
+  "true_cells": 491,
+  "meets_5_1": false
+ },
+ "z4.5_S+N_amp_two_layer_noruns": {
+  "wall_error_cm": 49.4,
+  "missed_frac": 0.916,
+  "ghost_frac": 0.6,
+  "iou_strict": 0.055,
+  "pred_cells": 105,
+  "true_cells": 491,
+  "meets_5_1": false
+ },
+ "z4.5_all4_amp_sum_global": {
+  "wall_error_cm": 67.6,
+  "missed_frac": 0.976,
+  "ghost_frac": 0.826,
+  "iou_strict": 0.01,
+  "pred_cells": 138,
+  "true_cells": 491,
+  "meets_5_1": false
+ },
+ "z4.5_all4_amp_sum_runs": {
+  "wall_error_cm": 68.3,
+  "missed_frac": 0.974,
+  "ghost_frac": 0.867,
+  "iou_strict": 0.01,
+  "pred_cells": 188,
+  "true_cells": 491,
+  "meets_5_1": false
+ },
+ "z4.5_all4_amp_two_layer": {
+  "wall_error_cm": 46.6,
+  "missed_frac": 0.882,
+  "ghost_frac": 0.548,
+  "iou_strict": 0.076,
+  "pred_cells": 221,
+  "true_cells": 491,
+  "meets_5_1": false
+ },
+ "z4.5_all4_amp_two_layer_noruns": {
+  "wall_error_cm": 57.0,
+  "missed_frac": 0.916,
+  "ghost_frac": 0.695,
+  "iou_strict": 0.05,
+  "pred_cells": 164,
+  "true_cells": 491,
+  "meets_5_1": false
+ }
+}

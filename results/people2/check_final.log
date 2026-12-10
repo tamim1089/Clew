@@ -1,0 +1,5 @@
+check 1: batched bp vs e4 rel diff 3.8e-07; batched mirror vs e10 rel diff 1.4e-07
+check 2: synthetic point at (5.45, 3.45) found at (5.45, 3.45)
+check 3: threshold 3.29 x noise rms; false alarms on 10 fresh noise scans [0, 0, 0, 0, 0, 1, 0, 0, 0, 0]; detections with the point [1, 1, 1, 1, 1, 2, 1, 1, 2, 1]
+check 3: rel12 detections with the point [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+check ok

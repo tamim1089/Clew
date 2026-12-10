@@ -1,0 +1,102 @@
+{
+ "z1.5_1:S": {
+  "wall_error_cm": 21.9,
+  "missed_frac": 0.785,
+  "ghost_frac": 0.328,
+  "iou_strict": 0.066,
+  "pred_cells": 122,
+  "true_cells": 521,
+  "meets_5_1": false,
+  "pairs": 6859
+ },
+ "z1.5_2:S+E": {
+  "wall_error_cm": 23.0,
+  "missed_frac": 0.925,
+  "ghost_frac": 0.356,
+  "iou_strict": 0.025,
+  "pred_cells": 45,
+  "true_cells": 521,
+  "meets_5_1": false,
+  "pairs": 19264
+ },
+ "z1.5_2:S+N": {
+  "wall_error_cm": 20.9,
+  "missed_frac": 0.551,
+  "ghost_frac": 0.309,
+  "iou_strict": 0.124,
+  "pred_cells": 256,
+  "true_cells": 521,
+  "meets_5_1": false,
+  "pairs": 13718
+ },
+ "z1.5_3:S+E+N": {
+  "wall_error_cm": 22.0,
+  "missed_frac": 0.82,
+  "ghost_frac": 0.351,
+  "iou_strict": 0.058,
+  "pred_cells": 97,
+  "true_cells": 521,
+  "meets_5_1": false,
+  "pairs": 35395
+ },
+ "z1.5_4:all": {
+  "wall_error_cm": 22.7,
+  "missed_frac": 0.693,
+  "ghost_frac": 0.356,
+  "iou_strict": 0.091,
+  "pred_cells": 177,
+  "true_cells": 521,
+  "meets_5_1": false,
+  "pairs": 57072
+ },
+ "z4.5_1:S": {
+  "wall_error_cm": 21.0,
+  "missed_frac": 0.752,
+  "ghost_frac": 0.321,
+  "iou_strict": 0.079,
+  "pred_cells": 137,
+  "true_cells": 491,
+  "meets_5_1": false,
+  "pairs": 6859
+ },
+ "z4.5_2:S+E": {
+  "wall_error_cm": 20.9,
+  "missed_frac": 0.921,
+  "ghost_frac": 0.293,
+  "iou_strict": 0.029,
+  "pred_cells": 41,
+  "true_cells": 491,
+  "meets_5_1": false,
+  "pairs": 19264
+ },
+ "z4.5_2:S+N": {
+  "wall_error_cm": 20.6,
+  "missed_frac": 0.503,
+  "ghost_frac": 0.311,
+  "iou_strict": 0.139,
+  "pred_cells": 264,
+  "true_cells": 491,
+  "meets_5_1": false,
+  "pairs": 13718
+ },
+ "z4.5_3:S+E+N": {
+  "wall_error_cm": 21.6,
+  "missed_frac": 0.815,
+  "ghost_frac": 0.333,
+  "iou_strict": 0.061,
+  "pred_cells": 96,
+  "true_cells": 491,
+  "meets_5_1": false,
+  "pairs": 35395
+ },
+ "z4.5_4:all": {
+  "wall_error_cm": 21.9,
+  "missed_frac": 0.695,
+  "ghost_frac": 0.329,
+  "iou_strict": 0.096,
+  "pred_cells": 161,
+  "true_cells": 491,
+  "meets_5_1": false,
+  "pairs": 57072
+ }
+}

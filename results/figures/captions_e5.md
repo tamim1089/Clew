@@ -1,0 +1,1 @@
+- e5_fit.png: Fitting the five ground-floor inner-wall positions to the echoes. The loss falls from 0.1142 to 0.0951 in the short fit (60 trials, 84 s) and to 0.0919 in the long fit (208 trials, 332 s), but the mean wall error goes from 25 cm to 21 cm and 31 cm; in the long fit the wall at x = 5.0 m ends 90 cm off. Each strip shows the wall at true thickness. Simulated.

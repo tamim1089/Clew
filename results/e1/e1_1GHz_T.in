@@ -1,0 +1,10 @@
+#title: E1 T fc=1 GHz
+#domain_mode: TM
+#domain: 2.0 3.3 inf
+#dx_dy_dz: 0.004365 0.004365 0.004365
+#time_window: 2.4e-08
+#material: 5.24 0.046200 1 0 concrete
+#waveform: ricker 1 1000000000.0 pulse
+#hertzian_dipole: z 0.975 0.3 inf pulse
+#rx: 1.025 0.3 inf
+#cylinder: 1.0 3.0 0 1.0 3.0 inf 0.05 pec

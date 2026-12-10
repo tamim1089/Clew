@@ -1,0 +1,107 @@
+{
+ "results": [
+  {
+   "fc_GHz": 1.0,
+   "cell_mm": 4.365,
+   "t_free_ns": 19.078,
+   "t_wall_ns": 20.828,
+   "shift_measured_m": 0.2624,
+   "loss_two_way_measured_dB": 15.86,
+   "target_below_wall_echo_dB": 31.18,
+   "loss_two_way_model_dB": 16.11,
+   "shift_predicted_m": 0.2578,
+   "margin_1_wall_dB_modelled": 66.7,
+   "walls_before_margin_gone_modelled": 5.2
+  },
+  {
+   "fc_GHz": 2.0,
+   "cell_mm": 2.183,
+   "t_free_ns": 18.397,
+   "t_wall_ns": 20.153,
+   "shift_measured_m": 0.2632,
+   "loss_two_way_measured_dB": 25.53,
+   "target_below_wall_echo_dB": 41.38,
+   "loss_two_way_model_dB": 25.61,
+   "shift_predicted_m": 0.2578,
+   "margin_1_wall_dB_modelled": 51.0,
+   "walls_before_margin_gone_modelled": 3.0
+  },
+  {
+   "fc_GHz": 3.0,
+   "cell_mm": 1.455,
+   "t_free_ns": 18.168,
+   "t_wall_ns": 19.908,
+   "shift_measured_m": 0.2608,
+   "loss_two_way_measured_dB": 33.96,
+   "target_below_wall_echo_dB": 49.91,
+   "loss_two_way_model_dB": 34.09,
+   "shift_predicted_m": 0.2578,
+   "margin_1_wall_dB_modelled": 39.0,
+   "walls_before_margin_gone_modelled": 2.1
+  },
+  {
+   "fc_GHz": 4.0,
+   "cell_mm": 1.091,
+   "t_free_ns": 18.049,
+   "t_wall_ns": 19.799,
+   "shift_measured_m": 0.2623,
+   "loss_two_way_measured_dB": 42.23,
+   "target_below_wall_echo_dB": 58.53,
+   "loss_two_way_model_dB": 41.96,
+   "shift_predicted_m": 0.2578,
+   "margin_1_wall_dB_modelled": 28.3,
+   "walls_before_margin_gone_modelled": 1.7
+  },
+  {
+   "fc_GHz": 5.0,
+   "cell_mm": 0.873,
+   "t_free_ns": 17.974,
+   "t_wall_ns": 19.716,
+   "shift_measured_m": 0.2611,
+   "loss_two_way_measured_dB": 49.71,
+   "target_below_wall_echo_dB": 65.89,
+   "loss_two_way_model_dB": 49.41,
+   "shift_predicted_m": 0.2578,
+   "margin_1_wall_dB_modelled": 18.9,
+   "walls_before_margin_gone_modelled": 1.4
+  }
+ ],
+ "runlog": {
+  "e1_1GHz_W.in": 2.33,
+  "e1_1GHz_WT.in": 2.44,
+  "e1_1GHz_T.in": 5.53,
+  "e1_2GHz_W.in": 6.77,
+  "e1_2GHz_WT.in": 3.95,
+  "e1_2GHz_T.in": 6.92,
+  "e1_3GHz_W.in": 11.47,
+  "e1_3GHz_WT.in": 8.56,
+  "e1_3GHz_T.in": 11.4,
+  "e1_4GHz_W.in": 20.15,
+  "e1_4GHz_WT.in": 17.22,
+  "e1_4GHz_T.in": 20.21,
+  "e1_5GHz_W.in": 34.44,
+  "e1_5GHz_WT.in": 41.24,
+  "e1_5GHz_T.in": 79.82
+ },
+ "geometry": {
+  "tx": [
+   0.975,
+   0.3
+  ],
+  "rx": [
+   1.025,
+   0.3
+  ],
+  "wall_y": [
+   0.8,
+   1.0
+  ],
+  "target": [
+   1.0,
+   3.0
+  ],
+  "target_r": 0.05,
+  "er": 5.24,
+  "note": "2D TM: target is an infinite PEC cylinder"
+ }
+}

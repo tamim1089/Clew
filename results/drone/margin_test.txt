@@ -1,0 +1,3 @@
+0.5 {'ref_time_s': 3.35, 'pointmass_full_limits_s': 2.54, 'settle_time_s': np.float64(3.96), 'peak_speed_mps': 33.5, 'overshoot_m': -0.0, 'max_track_err_m': 0.46, 'max_alt_dev_m': 0.11, 'max_tilt_deg': 82.2}
+0.6 {'ref_time_s': 3.12, 'pointmass_full_limits_s': 2.54, 'settle_time_s': np.float64(3.74), 'peak_speed_mps': 33.6, 'overshoot_m': 0.01, 'max_track_err_m': 0.72, 'max_alt_dev_m': 0.31, 'max_tilt_deg': 83.7}
+0.7 {'ref_time_s': 2.95, 'pointmass_full_limits_s': 2.54, 'settle_time_s': np.float64(3.63), 'peak_speed_mps': 33.7, 'overshoot_m': 0.19, 'max_track_err_m': 1.0, 'max_alt_dev_m': 0.37, 'max_tilt_deg': 84.1}

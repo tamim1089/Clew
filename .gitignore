@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# third-party papers: link to them instead of redistributing (see README, Sources)
+*.pdf
+# not reviewed before publishing
+*.mp4

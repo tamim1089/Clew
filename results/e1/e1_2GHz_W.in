@@ -1,0 +1,10 @@
+#title: E1 W fc=2 GHz
+#domain_mode: TM
+#domain: 2.0 3.3 inf
+#dx_dy_dz: 0.002183 0.002183 0.002183
+#time_window: 2.4e-08
+#material: 5.24 0.079453 1 0 concrete
+#waveform: ricker 1 2000000000.0 pulse
+#hertzian_dipole: z 0.975 0.3 inf pulse
+#rx: 1.025 0.3 inf
+#box: 0 0.8 0 2.0 1.0 inf concrete

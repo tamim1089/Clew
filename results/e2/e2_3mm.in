@@ -1,0 +1,16 @@
+#title: E2 room, breathing person
+#domain_mode: TM
+#domain: 3.0 4.0 inf
+#dx_dy_dz: 0.001 0.001 0.001
+#time_window: 2.8e-08
+#material: 5.24 0.07945 1 0 concrete
+#material: 3.91 0.02659 1 0 brick
+#material: 50 1.0 1 0 body
+#waveform: ricker 1 2000000000.0 pulse
+#hertzian_dipole: z 1.475 0.3 inf pulse
+#rx: 1.525 0.3 inf
+#box: 0 0.80 0 3.0 1.00 inf concrete
+#box: 0.40 1.00 0 0.52 3.72 inf brick
+#box: 2.48 1.00 0 2.60 3.72 inf brick
+#box: 0.40 3.60 0 2.60 3.72 inf brick
+#box: 1.32 2.4970 0 1.68 2.7170 inf body

@@ -1,0 +1,16 @@
+door 3.0 r 0.5 alat 30.0 look 0.08: gap -0.150 (ref 0.161) xtrack max 1.69 time 7.22s
+door 3.0 r 0.5 alat 30.0 look 0.16: gap -0.150 (ref 0.161) xtrack max 2.42 time 7.86s
+door 3.0 r 0.5 alat 15.0 look 0.08: gap -0.150 (ref 0.161) xtrack max 2.01 time 6.34s
+door 3.0 r 0.5 alat 15.0 look 0.16: gap -0.150 (ref 0.161) xtrack max 1.99 time 6.67s
+door 3.0 r 1.0 alat 30.0 look 0.08: gap -0.150 (ref 0.160) xtrack max 1.69 time 6.14s
+door 3.0 r 1.0 alat 30.0 look 0.16: gap -0.150 (ref 0.160) xtrack max 2.31 time 7.47s
+door 3.0 r 1.0 alat 15.0 look 0.08: gap -0.150 (ref 0.160) xtrack max 1.35 time 6.19s
+door 3.0 r 1.0 alat 15.0 look 0.16: gap -0.150 (ref 0.160) xtrack max 2.09 time 7.05s
+door 8.0 r 0.5 alat 30.0 look 0.08: gap -0.150 (ref 0.161) xtrack max 3.62 time 7.30s
+door 8.0 r 0.5 alat 30.0 look 0.16: gap -0.150 (ref 0.161) xtrack max 3.26 time 11.41s
+door 8.0 r 0.5 alat 15.0 look 0.08: gap -0.150 (ref 0.161) xtrack max 3.25 time 8.56s
+door 8.0 r 0.5 alat 15.0 look 0.16: gap -0.150 (ref 0.161) xtrack max 3.43 time 6.50s
+door 8.0 r 1.0 alat 30.0 look 0.08: gap -0.150 (ref 0.160) xtrack max 2.59 time 6.96s
+door 8.0 r 1.0 alat 30.0 look 0.16: gap -0.150 (ref 0.160) xtrack max 2.97 time 6.09s
+door 8.0 r 1.0 alat 15.0 look 0.08: gap -0.150 (ref 0.160) xtrack max 2.80 time 9.00s
+door 8.0 r 1.0 alat 15.0 look 0.16: gap -0.150 (ref 0.160) xtrack max 3.48 time 7.30s

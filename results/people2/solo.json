@@ -1,0 +1,90 @@
+{
+ "z4.5_S+N_bp_only_P1_ground_roomD": {
+  "threshold_z": 3.507,
+  "detections": [
+   {
+    "x": 9.85,
+    "y": 5.05,
+    "confidence_db": 13.3
+   },
+   {
+    "x": 7.25,
+    "y": 5.95,
+    "confidence_db": 0.23
+   }
+  ]
+ },
+ "z4.5_S+N_mirror_only_P1_ground_roomD": {
+  "threshold_z": 2.18,
+  "detections": [
+   {
+    "x": 10.7,
+    "y": 4.9,
+    "confidence_db": 23.44
+   }
+  ]
+ },
+ "z4.5_S+N_bp_only_P2_first_roomSW": {
+  "threshold_z": 3.507,
+  "detections": [
+   {
+    "x": 0.05,
+    "y": 1.55,
+    "confidence_db": 21.27
+   },
+   {
+    "x": 7.05,
+    "y": 3.55,
+    "confidence_db": 1.34
+   },
+   {
+    "x": 9.85,
+    "y": 6.25,
+    "confidence_db": 0.96
+   }
+  ]
+ },
+ "z4.5_S+N_mirror_only_P2_first_roomSW": {
+  "threshold_z": 2.18,
+  "detections": [
+   {
+    "x": 1.9,
+    "y": 1.9,
+    "confidence_db": 30.32
+   }
+  ]
+ },
+ "z1.5_S+N_bp_only_P1_ground_roomD": {
+  "threshold_z": 3.54,
+  "detections": [
+   {
+    "x": 10.45,
+    "y": 6.95,
+    "confidence_db": 25.96
+   }
+  ]
+ },
+ "z1.5_S+N_mirror_only_P1_ground_roomD": {
+  "threshold_z": 2.284,
+  "detections": [
+   {
+    "x": 10.9,
+    "y": 6.9,
+    "confidence_db": 46.36
+   },
+   {
+    "x": 9.9,
+    "y": 5.1,
+    "confidence_db": 12.64
+   }
+  ]
+ },
+ "z1.5_S+N_bp_only_P2_first_roomSW": {
+  "threshold_z": 3.54,
+  "detections": []
+ },
+ "z1.5_S+N_mirror_only_P2_first_roomSW": {
+  "threshold_z": 2.284,
+  "detections": []
+ }
+}

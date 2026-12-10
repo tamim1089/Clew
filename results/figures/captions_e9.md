@@ -1,0 +1,1 @@
+- e9_shadow.png: The shadow map painted on the plan is speckle with no wall lines; its clearest feature is a ring of loss around person P1. Ground floor: echo only misses 69% of wall (ghosts 36%), shadow only 48% (69%), echo + shadow 92% (71%). First floor echo + shadow misses 85%. Simulated.

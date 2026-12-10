@@ -1,0 +1,8 @@
+preview 0.00 s, wp 5.0: min gap -0.150 m, err rms 0.824 max 1.710
+preview 0.00 s, wp 8.0: min gap -0.150 m, err rms 3.192 max 5.707
+preview 0.05 s, wp 5.0: min gap -0.150 m, err rms 0.961 max 2.164
+preview 0.05 s, wp 8.0: min gap -0.150 m, err rms 2.908 max 5.706
+preview 0.08 s, wp 5.0: min gap -0.150 m, err rms 0.893 max 2.109
+preview 0.08 s, wp 8.0: min gap -0.150 m, err rms 2.318 max 5.046
+preview 0.12 s, wp 5.0: min gap -0.019 m, err rms 0.950 max 1.854
+preview 0.12 s, wp 8.0: min gap -0.150 m, err rms 2.374 max 4.801

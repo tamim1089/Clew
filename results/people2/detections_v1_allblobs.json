@@ -1,0 +1,50 @@
+[
+ {
+  "floor_z": 1.5,
+  "x": 10.9,
+  "y": 6.9,
+  "confidence_db": 46.36,
+  "radius_m": 0.125,
+  "layout": "S+N",
+  "method": "mirror_model_change",
+  "noise": "US_legal_EIRP-11dBm",
+  "status": "simulated",
+  "seed": 0
+ },
+ {
+  "floor_z": 1.5,
+  "x": 9.9,
+  "y": 5.1,
+  "confidence_db": 12.64,
+  "radius_m": 0.125,
+  "layout": "S+N",
+  "method": "mirror_model_change",
+  "noise": "US_legal_EIRP-11dBm",
+  "status": "simulated",
+  "seed": 0
+ },
+ {
+  "floor_z": 4.5,
+  "x": 1.9,
+  "y": 1.9,
+  "confidence_db": 30.32,
+  "radius_m": 0.16,
+  "layout": "S+N",
+  "method": "mirror_model_change",
+  "noise": "US_legal_EIRP-11dBm",
+  "status": "simulated",
+  "seed": 0
+ },
+ {
+  "floor_z": 4.5,
+  "x": 10.7,
+  "y": 4.9,
+  "confidence_db": 23.44,
+  "radius_m": 0.16,
+  "layout": "S+N",
+  "method": "mirror_model_change",
+  "noise": "US_legal_EIRP-11dBm",
+  "status": "simulated",
+  "seed": 0
+ }
+]

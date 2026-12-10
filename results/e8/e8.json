@@ -1,0 +1,119 @@
+{
+ "incoherent_per_truck": {
+  "wall_error_cm": 20.5,
+  "missed_frac": 0.466,
+  "ghost_frac": 0.329,
+  "iou_strict": 0.147,
+  "pred_cells": 258,
+  "true_cells": 521,
+  "meets_5_1": false
+ },
+ "coherent_0ps": {
+  "wall_error_cm": [
+   22.7,
+   22.7
+  ],
+  "missed_frac": [
+   0.693,
+   0.693
+  ],
+  "ghost_frac": [
+   0.356,
+   0.356
+  ],
+  "meets_5_1": [
+   false,
+   false
+  ]
+ },
+ "coherent_10ps": {
+  "wall_error_cm": [
+   22.9,
+   22.9
+  ],
+  "missed_frac": [
+   0.704,
+   0.716
+  ],
+  "ghost_frac": [
+   0.359,
+   0.356
+  ],
+  "meets_5_1": [
+   false,
+   false
+  ]
+ },
+ "coherent_30ps": {
+  "wall_error_cm": [
+   23.7,
+   22.2
+  ],
+  "missed_frac": [
+   0.749,
+   0.72
+  ],
+  "ghost_frac": [
+   0.359,
+   0.331
+  ],
+  "meets_5_1": [
+   false,
+   false
+  ]
+ },
+ "coherent_100ps": {
+  "wall_error_cm": [
+   22.9,
+   24.2
+  ],
+  "missed_frac": [
+   0.727,
+   0.693
+  ],
+  "ghost_frac": [
+   0.362,
+   0.375
+  ],
+  "meets_5_1": [
+   false,
+   false
+  ]
+ },
+ "coherent_300ps": {
+  "wall_error_cm": [
+   21.0,
+   24.6
+  ],
+  "missed_frac": [
+   0.605,
+   0.804
+  ],
+  "ghost_frac": [
+   0.337,
+   0.401
+  ],
+  "meets_5_1": [
+   false,
+   false
+  ]
+ },
+ "coherent_1000ps": {
+  "wall_error_cm": [
+   25.8,
+   21.9
+  ],
+  "missed_frac": [
+   0.873,
+   0.553
+  ],
+  "ghost_frac": [
+   0.421,
+   0.357
+  ],
+  "meets_5_1": [
+   false,
+   false
+  ]
+ }
+}

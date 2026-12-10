@@ -1,0 +1,2 @@
+- e1_scene.png: Radar, 20 cm concrete wall and metal target drawn to scale with the real 2 GHz gprMax echoes on the same distance axis: the wall makes the target look 26.3 cm farther (formula 25.8 cm); 26.1 to 26.3 cm at 1 to 5 GHz. Simulated.
+- e1_wall_loss.png: Two-way loss of the target echo in 20 cm concrete, as a red bar per pulse frequency starting at the wall: 15.9, 25.5, 34.0, 42.2, 49.7 dB at 1 to 5 GHz, within 0.3 dB of the plan 5.2 formula (dashed ticks). 2 GHz recomputed from its traces, the rest from summary.json. Simulated (gprMax 2D).

@@ -1,0 +1,1 @@
+- e2_breathing.png: The gprMax room to scale (radar, 20 cm concrete, brick room, 36 x 22 cm person), the chest echo at 17.1 ns over 32 s, and its spectrum. The breathing peak sits at 0.2502 Hz (true 0.25 Hz); with noise 10 dB above the echo change it is 0.2478 Hz. Simulated (gprMax 2D, 2 GHz).

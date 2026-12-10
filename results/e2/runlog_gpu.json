@@ -1,0 +1,50 @@
+{
+ "0mm": {
+  "ok": true,
+  "seconds": 66.0,
+  "notes": [
+   "Spatial-resolution analysis [main_grid]: minimum 7.49 cells per phase wavelength in 'body', at 5.65766e+09 Hz.",
+   "[main_grid] minimum 1/e amplitude attenuation length: 37.6 cells in 'body' at 5.65766e+09 Hz. Attenuation resolution is separate from phase-wavelength sampling."
+  ]
+ },
+ "1mm": {
+  "ok": true,
+  "seconds": 54.3,
+  "notes": [
+   "Spatial-resolution analysis [main_grid]: minimum 7.49 cells per phase wavelength in 'body', at 5.65766e+09 Hz.",
+   "[main_grid] minimum 1/e amplitude attenuation length: 37.6 cells in 'body' at 5.65766e+09 Hz. Attenuation resolution is separate from phase-wavelength sampling."
+  ]
+ },
+ "2mm": {
+  "ok": true,
+  "seconds": 52.5,
+  "notes": [
+   "Spatial-resolution analysis [main_grid]: minimum 7.49 cells per phase wavelength in 'body', at 5.65766e+09 Hz.",
+   "[main_grid] minimum 1/e amplitude attenuation length: 37.6 cells in 'body' at 5.65766e+09 Hz. Attenuation resolution is separate from phase-wavelength sampling."
+  ]
+ },
+ "3mm": {
+  "ok": true,
+  "seconds": 51.6,
+  "notes": [
+   "Spatial-resolution analysis [main_grid]: minimum 7.49 cells per phase wavelength in 'body', at 5.65766e+09 Hz.",
+   "[main_grid] minimum 1/e amplitude attenuation length: 37.6 cells in 'body' at 5.65766e+09 Hz. Attenuation resolution is separate from phase-wavelength sampling."
+  ]
+ },
+ "4mm": {
+  "ok": true,
+  "seconds": 43.9,
+  "notes": [
+   "Spatial-resolution analysis [main_grid]: minimum 7.49 cells per phase wavelength in 'body', at 5.65766e+09 Hz.",
+   "[main_grid] minimum 1/e amplitude attenuation length: 37.6 cells in 'body' at 5.65766e+09 Hz. Attenuation resolution is separate from phase-wavelength sampling."
+  ]
+ },
+ "5mm": {
+  "ok": true,
+  "seconds": 44.0,
+  "notes": [
+   "Spatial-resolution analysis [main_grid]: minimum 7.49 cells per phase wavelength in 'body', at 5.65766e+09 Hz.",
+   "[main_grid] minimum 1/e amplitude attenuation length: 37.6 cells in 'body' at 5.65766e+09 Hz. Attenuation resolution is separate from phase-wavelength sampling."
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+- e3_building.png: The test building used in E3 to E9, to scale: 12 m by 8 m, two 3 m floors, 25 cm concrete outer walls, 12 cm brick inner walls with door gaps, a stair hole, person P1 on the ground floor and P2 on the first. Truck antenna rows run 3 m outside every side. Model scene.

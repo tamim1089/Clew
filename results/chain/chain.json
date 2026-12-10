@@ -1,0 +1,2879 @@
+{
+ "created": "2026-12-10 21:46",
+ "N_draws": 50,
+ "est_models": {
+  "assumed: 3 cm noise, 1 % drift, 30 ms delay": {
+   "sigma_p": 0.03,
+   "sigma_v": 0.05,
+   "drift": 0.01,
+   "delay": 0.03,
+   "rate_hz": 200.0,
+   "status": "assumed (no VIO or radar-inertial source checked in this run)"
+  },
+  "source drift: 3 cm noise, 0.4 % drift, 30 ms delay": {
+   "sigma_p": 0.03,
+   "sigma_v": 0.05,
+   "drift": 0.004,
+   "delay": 0.03,
+   "rate_hz": 200.0,
+   "status": "drift from source: Nissov, Singh, Alexis, 'Tightly-Coupled Radar-Visual-Inertial Odometry', arXiv 2603.23052 (2026), Table II, indoor final-position drift 0.21-0.39 cm/m (worst RadVIO 0.394 cm/m); noise and delay still assumed"
+  }
+ },
+ "speeds": {
+  "D2 speeds (cap 12 m/s, 3 m/s near walls)": [
+   12.0,
+   3.0
+  ],
+  "slow (cap 2 m/s, 1 m/s near walls)": [
+   2.0,
+   1.0
+  ]
+ },
+ "r_clear_m": 0.25,
+ "drone_radius_m": 0.15,
+ "margin_m": 0.1,
+ "low_db": -25.0,
+ "blob_frac": 0.3,
+ "unknown_cost_per_m": 4.0,
+ "start": [
+  2.5,
+  -1.5
+ ],
+ "goal_radius_m": 0.5,
+ "success_rule": "true centre within 0.5 m of true person box, speed < 2 m/s, no contact",
+ "variants": {
+  "S+N (2 trucks)": {
+   "map_file": "spec2_z1.5_S+N_intra.npy",
+   "sides": [
+    0,
+    2
+   ],
+   "pair_mode": "intra",
+   "grid": {
+    "inside_cubes": 2204,
+    "inside_free": 0,
+    "inside_occupied": 122,
+    "inside_unknown": 2082,
+    "inside_seen_both": 0,
+    "inside_seen_h": 2204,
+    "inside_seen_v": 0
+   },
+   "diag_free_wall_echo": {
+    "note": "truth-derived diagnostic: echo (dB re map maximum) at true wall cubes the map labels free",
+    "n_true_wall_cubes_labelled_free": 0,
+    "db_at_those_p10_p50_p90": null,
+    "db_at_all_free_inside_p10_p50_p90": [
+     -102.8,
+     -100.8,
+     -50.7
+    ]
+   },
+   "map_score_vs_truth": {
+    "wall_error_cm": 9.1,
+    "missed_frac": 0.43,
+    "ghost_frac": 0.089,
+    "iou_strict": 0.29,
+    "pred_cells": 236,
+    "true_cells": 521,
+    "meets_5_1": false
+   },
+   "goal": {
+    "x": 10.9,
+    "y": 6.9,
+    "radius_m": 0.125,
+    "confidence": 46.36,
+    "layout": "S+N",
+    "method": "mirror_model_change",
+    "source": "results/people/detections.json (people agent)",
+    "n_candidates": 2,
+    "others": [
+     {
+      "x": 9.9,
+      "y": 5.1,
+      "confidence": 12.64
+     }
+    ],
+    "dist_to_true_person_box_m": 0.0
+   },
+   "diag_true_route_flight": {
+    "note": "truth-derived route on exact true walls (evaluation only)",
+    "length_m": 14.26,
+    "end": [
+     10.875000000000002,
+     7.225000000000001
+    ],
+    "D2 speeds (cap 12 m/s, 3 m/s near walls)": {
+     "perfect_state": {
+      "n": 1,
+      "success": 0,
+      "contact": 1,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 0.0,
+      "flight_time_s_median": null,
+      "flight_time_s_p90": null,
+      "min_gap_true_m_median": -0.001,
+      "min_gap_true_m_min": -0.001,
+      "final_dist_to_person_m_median": 1.83,
+      "est_err_max_m_median": 0.0,
+      "peak_speed_mps_median": 6.27,
+      "contact_places_m": [
+       {
+        "x": 9.75,
+        "y": 5.0,
+        "n": 1
+       }
+      ]
+     },
+     "assumed: 3 cm noise, 1 % drift, 30 ms delay": {
+      "n": 50,
+      "success": 0,
+      "contact": 50,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 0.0,
+      "flight_time_s_median": null,
+      "flight_time_s_p90": null,
+      "min_gap_true_m_median": -0.001,
+      "min_gap_true_m_min": -0.002,
+      "final_dist_to_person_m_median": 2.44,
+      "est_err_max_m_median": 0.299,
+      "peak_speed_mps_median": 7.3,
+      "contact_places_m": [
+       {
+        "x": 9.0,
+        "y": 4.75,
+        "n": 11
+       },
+       {
+        "x": 6.75,
+        "y": 4.75,
+        "n": 6
+       },
+       {
+        "x": 9.75,
+        "y": 5.0,
+        "n": 6
+       },
+       {
+        "x": 2.75,
+        "y": 0.25,
+        "n": 5
+       },
+       {
+        "x": 10.5,
+        "y": 6.5,
+        "n": 5
+       },
+       {
+        "x": 9.25,
+        "y": 4.75,
+        "n": 3
+       },
+       {
+        "x": 9.75,
+        "y": 4.75,
+        "n": 3
+       },
+       {
+        "x": 10.5,
+        "y": 6.75,
+        "n": 3
+       },
+       {
+        "x": 10.5,
+        "y": 7.0,
+        "n": 3
+       },
+       {
+        "x": 2.75,
+        "y": 0.0,
+        "n": 2
+       },
+       {
+        "x": 7.0,
+        "y": 4.75,
+        "n": 2
+       },
+       {
+        "x": 7.25,
+        "y": 4.75,
+        "n": 1
+       }
+      ],
+      "seed": 2000
+     },
+     "source drift: 3 cm noise, 0.4 % drift, 30 ms delay": {
+      "n": 50,
+      "success": 11,
+      "contact": 39,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 0.22,
+      "flight_time_s_median": 4.75,
+      "flight_time_s_p90": 4.79,
+      "min_gap_true_m_median": -0.0,
+      "min_gap_true_m_min": -0.002,
+      "final_dist_to_person_m_median": 1.89,
+      "est_err_max_m_median": 0.304,
+      "peak_speed_mps_median": 7.33,
+      "contact_places_m": [
+       {
+        "x": 9.0,
+        "y": 4.75,
+        "n": 12
+       },
+       {
+        "x": 9.75,
+        "y": 5.0,
+        "n": 8
+       },
+       {
+        "x": 2.75,
+        "y": 0.25,
+        "n": 5
+       },
+       {
+        "x": 10.5,
+        "y": 7.0,
+        "n": 5
+       },
+       {
+        "x": 10.5,
+        "y": 6.75,
+        "n": 3
+       },
+       {
+        "x": 2.75,
+        "y": 0.0,
+        "n": 2
+       },
+       {
+        "x": 9.75,
+        "y": 4.75,
+        "n": 2
+       },
+       {
+        "x": 9.75,
+        "y": 5.25,
+        "n": 1
+       },
+       {
+        "x": 10.5,
+        "y": 6.5,
+        "n": 1
+       }
+      ],
+      "seed": 2001
+     }
+    },
+    "slow (cap 2 m/s, 1 m/s near walls)": {
+     "perfect_state": {
+      "n": 1,
+      "success": 1,
+      "contact": 0,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 1.0,
+      "flight_time_s_median": 10.74,
+      "flight_time_s_p90": 10.74,
+      "min_gap_true_m_median": 0.113,
+      "min_gap_true_m_min": 0.113,
+      "final_dist_to_person_m_median": 0.27,
+      "est_err_max_m_median": 0.0,
+      "peak_speed_mps_median": 2.28,
+      "contact_places_m": []
+     },
+     "assumed: 3 cm noise, 1 % drift, 30 ms delay": {
+      "n": 50,
+      "success": 25,
+      "contact": 25,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 0.5,
+      "flight_time_s_median": 10.75,
+      "flight_time_s_p90": 10.93,
+      "min_gap_true_m_median": 0.0,
+      "min_gap_true_m_min": -0.001,
+      "final_dist_to_person_m_median": 0.16,
+      "est_err_max_m_median": 0.246,
+      "peak_speed_mps_median": 2.58,
+      "contact_places_m": [
+       {
+        "x": 10.75,
+        "y": 7.0,
+        "n": 8
+       },
+       {
+        "x": 10.5,
+        "y": 6.75,
+        "n": 5
+       },
+       {
+        "x": 11.0,
+        "y": 7.0,
+        "n": 5
+       },
+       {
+        "x": 10.5,
+        "y": 6.5,
+        "n": 3
+       },
+       {
+        "x": 10.5,
+        "y": 7.0,
+        "n": 3
+       },
+       {
+        "x": 8.75,
+        "y": 4.75,
+        "n": 1
+       }
+      ],
+      "seed": 2010
+     },
+     "source drift: 3 cm noise, 0.4 % drift, 30 ms delay": {
+      "n": 50,
+      "success": 50,
+      "contact": 0,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 1.0,
+      "flight_time_s_median": 10.79,
+      "flight_time_s_p90": 10.85,
+      "min_gap_true_m_median": 0.054,
+      "min_gap_true_m_min": 0.013,
+      "final_dist_to_person_m_median": 0.24,
+      "est_err_max_m_median": 0.176,
+      "peak_speed_mps_median": 2.57,
+      "contact_places_m": [],
+      "seed": 2011
+     }
+    }
+   },
+   "unknown_forbidden": {
+    "mode": "forbid",
+    "status": "REFUSE",
+    "reason": "no node in the goal region passes the clearance check",
+    "true_map_route_to_this_goal_region": true,
+    "true_map_route_to_true_person": true,
+    "refusal_correct": false,
+    "goal_region_radius_m": 0.625
+   },
+   "unknown_costed": {
+    "mode": "cost",
+    "status": "FOUND",
+    "astar_s": 0.5,
+    "waypoints": [
+     [
+      2.5,
+      -1.5
+     ],
+     [
+      2.675,
+      0.075
+     ],
+     [
+      2.725,
+      0.125
+     ],
+     [
+      2.725,
+      0.175
+     ],
+     [
+      2.725,
+      0.225
+     ],
+     [
+      2.725,
+      0.275
+     ],
+     [
+      2.725,
+      0.325
+     ],
+     [
+      2.725,
+      0.375
+     ],
+     [
+      7.425,
+      4.425
+     ],
+     [
+      9.125,
+      4.475
+     ],
+     [
+      9.225,
+      4.575
+     ],
+     [
+      9.225,
+      4.625
+     ],
+     [
+      9.275,
+      4.675
+     ],
+     [
+      9.275,
+      4.725
+     ],
+     [
+      9.275,
+      4.775
+     ],
+     [
+      9.275,
+      4.825
+     ],
+     [
+      9.275,
+      4.875
+     ],
+     [
+      9.275,
+      4.925
+     ],
+     [
+      9.275,
+      4.975
+     ],
+     [
+      9.275,
+      5.025
+     ],
+     [
+      9.275,
+      5.075
+     ],
+     [
+      9.275,
+      5.125
+     ],
+     [
+      9.325,
+      5.175
+     ],
+     [
+      9.575,
+      5.425
+     ],
+     [
+      10.825,
+      6.475
+     ],
+     [
+      10.875,
+      6.525
+     ]
+    ],
+    "corner_r_max": 0.5,
+    "length_m": 12.61,
+    "min_clear_map_m": 0.266,
+    "unknown_length_m": 10.91,
+    "end": [
+     10.875000000000002,
+     6.525000000000002
+    ],
+    "true_map_route_to_this_goal_region": true,
+    "true_map_route_to_true_person": true,
+    "refusal_correct": false,
+    "goal_region_radius_m": 0.625,
+    "plan_min_gap_true_m": -0.15,
+    "plan_clear_on_true_building": false,
+    "plan_end_dist_to_true_person_m": 0.17,
+    "true_wall_cubes_near_route": 26,
+    "of_those_map_says": {
+     "occupied": 4,
+     "free": 0,
+     "unknown": 22
+    },
+    "flights": {
+     "D2 speeds (cap 12 m/s, 3 m/s near walls)": {
+      "planned_time_s": 4.98,
+      "perfect_state": {
+       "n": 1,
+       "success": 0,
+       "contact": 1,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.0,
+       "min_gap_true_m_min": -0.0,
+       "final_dist_to_person_m_median": 7.37,
+       "est_err_max_m_median": 0.0,
+       "peak_speed_mps_median": 4.01,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 2.25,
+         "n": 1
+        }
+       ]
+      },
+      "assumed: 3 cm noise, 1 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.002,
+       "final_dist_to_person_m_median": 7.37,
+       "est_err_max_m_median": 0.212,
+       "peak_speed_mps_median": 4.59,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 2.25,
+         "n": 33
+        },
+        {
+         "x": 4.75,
+         "y": 2.0,
+         "n": 8
+        },
+        {
+         "x": 2.75,
+         "y": -0.0,
+         "n": 7
+        },
+        {
+         "x": 2.75,
+         "y": 0.25,
+         "n": 2
+        }
+       ],
+       "seed": 1001
+      },
+      "source drift: 3 cm noise, 0.4 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.002,
+       "final_dist_to_person_m_median": 7.37,
+       "est_err_max_m_median": 0.213,
+       "peak_speed_mps_median": 4.59,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 2.25,
+         "n": 36
+        },
+        {
+         "x": 2.75,
+         "y": -0.0,
+         "n": 9
+        },
+        {
+         "x": 4.75,
+         "y": 2.0,
+         "n": 3
+        },
+        {
+         "x": 2.75,
+         "y": 0.25,
+         "n": 1
+        },
+        {
+         "x": 3.0,
+         "y": 0.25,
+         "n": 1
+        }
+       ],
+       "seed": 1003
+      },
+      "wall_s": 6.2
+     },
+     "slow (cap 2 m/s, 1 m/s near walls)": {
+      "planned_time_s": 12.21,
+      "perfect_state": {
+       "n": 1,
+       "success": 0,
+       "contact": 1,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.0,
+       "min_gap_true_m_min": -0.0,
+       "final_dist_to_person_m_median": 7.38,
+       "est_err_max_m_median": 0.0,
+       "peak_speed_mps_median": 2.2,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 2.25,
+         "n": 1
+        }
+       ]
+      },
+      "assumed: 3 cm noise, 1 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.0,
+       "min_gap_true_m_min": -0.001,
+       "final_dist_to_person_m_median": 7.38,
+       "est_err_max_m_median": 0.158,
+       "peak_speed_mps_median": 2.57,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 2.25,
+         "n": 32
+        },
+        {
+         "x": 4.75,
+         "y": 2.0,
+         "n": 18
+        }
+       ],
+       "seed": 1011
+      },
+      "source drift: 3 cm noise, 0.4 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.0,
+       "min_gap_true_m_min": -0.001,
+       "final_dist_to_person_m_median": 7.37,
+       "est_err_max_m_median": 0.155,
+       "peak_speed_mps_median": 2.57,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 2.25,
+         "n": 49
+        },
+        {
+         "x": 4.75,
+         "y": 2.0,
+         "n": 1
+        }
+       ],
+       "seed": 1013
+      },
+      "wall_s": 12.1
+     }
+    }
+   }
+  },
+  "all 4 sides (2 trucks moved)": {
+   "map_file": "spec2_z1.5_all4_intra.npy",
+   "sides": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pair_mode": "intra",
+   "grid": {
+    "inside_cubes": 2204,
+    "inside_free": 2042,
+    "inside_occupied": 91,
+    "inside_unknown": 71,
+    "inside_seen_both": 2204,
+    "inside_seen_h": 2204,
+    "inside_seen_v": 2204
+   },
+   "diag_free_wall_echo": {
+    "note": "truth-derived diagnostic: echo (dB re map maximum) at true wall cubes the map labels free",
+    "n_true_wall_cubes_labelled_free": 76,
+    "db_at_those_p10_p50_p90": [
+     -57.2,
+     -37.6,
+     -26.9
+    ],
+    "db_at_all_free_inside_p10_p50_p90": [
+     -75.4,
+     -58.7,
+     -37.3
+    ]
+   },
+   "map_score_vs_truth": {
+    "wall_error_cm": 7.3,
+    "missed_frac": 0.167,
+    "ghost_frac": 0.07,
+    "iou_strict": 0.41,
+    "pred_cells": 287,
+    "true_cells": 521,
+    "meets_5_1": false
+   },
+   "goal": {
+    "x": 10.9,
+    "y": 6.9,
+    "radius_m": 0.125,
+    "confidence": 46.36,
+    "layout": "S+N",
+    "method": "mirror_model_change",
+    "source": "results/people/detections.json (people agent)",
+    "n_candidates": 2,
+    "others": [
+     {
+      "x": 9.9,
+      "y": 5.1,
+      "confidence": 12.64
+     }
+    ],
+    "dist_to_true_person_box_m": 0.0
+   },
+   "diag_true_route_flight": {
+    "note": "truth-derived route on exact true walls (evaluation only)",
+    "length_m": 14.26,
+    "end": [
+     10.875000000000002,
+     7.225000000000001
+    ],
+    "D2 speeds (cap 12 m/s, 3 m/s near walls)": {
+     "perfect_state": {
+      "n": 1,
+      "success": 0,
+      "contact": 1,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 0.0,
+      "flight_time_s_median": null,
+      "flight_time_s_p90": null,
+      "min_gap_true_m_median": -0.001,
+      "min_gap_true_m_min": -0.001,
+      "final_dist_to_person_m_median": 1.83,
+      "est_err_max_m_median": 0.0,
+      "peak_speed_mps_median": 6.27,
+      "contact_places_m": [
+       {
+        "x": 9.75,
+        "y": 5.0,
+        "n": 1
+       }
+      ]
+     },
+     "assumed: 3 cm noise, 1 % drift, 30 ms delay": {
+      "n": 50,
+      "success": 2,
+      "contact": 48,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 0.04,
+      "flight_time_s_median": 4.74,
+      "flight_time_s_p90": 4.77,
+      "min_gap_true_m_median": -0.001,
+      "min_gap_true_m_min": -0.003,
+      "final_dist_to_person_m_median": 2.04,
+      "est_err_max_m_median": 0.301,
+      "peak_speed_mps_median": 7.33,
+      "contact_places_m": [
+       {
+        "x": 9.0,
+        "y": 4.75,
+        "n": 11
+       },
+       {
+        "x": 10.5,
+        "y": 6.5,
+        "n": 8
+       },
+       {
+        "x": 9.75,
+        "y": 4.75,
+        "n": 5
+       },
+       {
+        "x": 9.75,
+        "y": 5.0,
+        "n": 5
+       },
+       {
+        "x": 7.0,
+        "y": 4.75,
+        "n": 4
+       },
+       {
+        "x": 2.75,
+        "y": 0.0,
+        "n": 3
+       },
+       {
+        "x": 6.75,
+        "y": 4.75,
+        "n": 3
+       },
+       {
+        "x": 10.5,
+        "y": 7.0,
+        "n": 3
+       },
+       {
+        "x": 10.5,
+        "y": 6.75,
+        "n": 2
+       },
+       {
+        "x": 2.75,
+        "y": 0.25,
+        "n": 1
+       },
+       {
+        "x": 6.5,
+        "y": 4.75,
+        "n": 1
+       },
+       {
+        "x": 8.75,
+        "y": 4.75,
+        "n": 1
+       },
+       {
+        "x": 10.75,
+        "y": 7.0,
+        "n": 1
+       }
+      ],
+      "seed": 2100
+     },
+     "source drift: 3 cm noise, 0.4 % drift, 30 ms delay": {
+      "n": 50,
+      "success": 7,
+      "contact": 43,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 0.14,
+      "flight_time_s_median": 4.65,
+      "flight_time_s_p90": 4.76,
+      "min_gap_true_m_median": -0.001,
+      "min_gap_true_m_min": -0.002,
+      "final_dist_to_person_m_median": 2.2,
+      "est_err_max_m_median": 0.298,
+      "peak_speed_mps_median": 7.34,
+      "contact_places_m": [
+       {
+        "x": 9.0,
+        "y": 4.75,
+        "n": 19
+       },
+       {
+        "x": 9.75,
+        "y": 5.0,
+        "n": 8
+       },
+       {
+        "x": 2.75,
+        "y": 0.25,
+        "n": 4
+       },
+       {
+        "x": 10.5,
+        "y": 7.0,
+        "n": 4
+       },
+       {
+        "x": 2.75,
+        "y": 0.0,
+        "n": 2
+       },
+       {
+        "x": 10.5,
+        "y": 6.5,
+        "n": 2
+       },
+       {
+        "x": 9.75,
+        "y": 4.75,
+        "n": 1
+       },
+       {
+        "x": 9.75,
+        "y": 5.25,
+        "n": 1
+       },
+       {
+        "x": 10.5,
+        "y": 6.75,
+        "n": 1
+       },
+       {
+        "x": 10.75,
+        "y": 7.0,
+        "n": 1
+       }
+      ],
+      "seed": 2101
+     }
+    },
+    "slow (cap 2 m/s, 1 m/s near walls)": {
+     "perfect_state": {
+      "n": 1,
+      "success": 1,
+      "contact": 0,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 1.0,
+      "flight_time_s_median": 10.74,
+      "flight_time_s_p90": 10.74,
+      "min_gap_true_m_median": 0.113,
+      "min_gap_true_m_min": 0.113,
+      "final_dist_to_person_m_median": 0.27,
+      "est_err_max_m_median": 0.0,
+      "peak_speed_mps_median": 2.28,
+      "contact_places_m": []
+     },
+     "assumed: 3 cm noise, 1 % drift, 30 ms delay": {
+      "n": 50,
+      "success": 21,
+      "contact": 29,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 0.42,
+      "flight_time_s_median": 10.88,
+      "flight_time_s_p90": 10.95,
+      "min_gap_true_m_median": -0.0,
+      "min_gap_true_m_min": -0.001,
+      "final_dist_to_person_m_median": 0.15,
+      "est_err_max_m_median": 0.232,
+      "peak_speed_mps_median": 2.57,
+      "contact_places_m": [
+       {
+        "x": 10.5,
+        "y": 6.5,
+        "n": 8
+       },
+       {
+        "x": 10.75,
+        "y": 7.0,
+        "n": 7
+       },
+       {
+        "x": 11.0,
+        "y": 7.0,
+        "n": 5
+       },
+       {
+        "x": 10.5,
+        "y": 6.75,
+        "n": 4
+       },
+       {
+        "x": 10.5,
+        "y": 7.0,
+        "n": 3
+       },
+       {
+        "x": 8.75,
+        "y": 4.75,
+        "n": 1
+       },
+       {
+        "x": 9.0,
+        "y": 4.75,
+        "n": 1
+       }
+      ],
+      "seed": 2110
+     },
+     "source drift: 3 cm noise, 0.4 % drift, 30 ms delay": {
+      "n": 50,
+      "success": 50,
+      "contact": 0,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 1.0,
+      "flight_time_s_median": 10.73,
+      "flight_time_s_p90": 10.86,
+      "min_gap_true_m_median": 0.059,
+      "min_gap_true_m_min": 0.016,
+      "final_dist_to_person_m_median": 0.28,
+      "est_err_max_m_median": 0.18,
+      "peak_speed_mps_median": 2.58,
+      "contact_places_m": [],
+      "seed": 2111
+     }
+    }
+   },
+   "unknown_forbidden": {
+    "mode": "forbid",
+    "status": "FOUND",
+    "astar_s": 0.06,
+    "waypoints": [
+     [
+      2.5,
+      -1.5
+     ],
+     [
+      2.675,
+      0.275
+     ],
+     [
+      2.775,
+      0.425
+     ],
+     [
+      4.725,
+      3.225
+     ],
+     [
+      4.725,
+      3.275
+     ],
+     [
+      4.725,
+      3.325
+     ],
+     [
+      4.725,
+      3.375
+     ],
+     [
+      4.725,
+      3.425
+     ],
+     [
+      4.725,
+      3.475
+     ],
+     [
+      4.725,
+      3.525
+     ],
+     [
+      4.725,
+      3.575
+     ],
+     [
+      4.725,
+      3.625
+     ],
+     [
+      4.725,
+      3.675
+     ],
+     [
+      4.725,
+      3.725
+     ],
+     [
+      4.775,
+      3.775
+     ],
+     [
+      4.775,
+      3.825
+     ],
+     [
+      5.125,
+      4.075
+     ],
+     [
+      6.075,
+      4.475
+     ],
+     [
+      6.125,
+      4.525
+     ],
+     [
+      6.175,
+      4.525
+     ],
+     [
+      6.225,
+      4.525
+     ],
+     [
+      6.275,
+      4.525
+     ],
+     [
+      6.325,
+      4.525
+     ],
+     [
+      6.375,
+      4.525
+     ],
+     [
+      6.425,
+      4.525
+     ],
+     [
+      6.475,
+      4.525
+     ],
+     [
+      6.525,
+      4.525
+     ],
+     [
+      6.575,
+      4.525
+     ],
+     [
+      6.625,
+      4.525
+     ],
+     [
+      6.675,
+      4.525
+     ],
+     [
+      6.725,
+      4.525
+     ],
+     [
+      6.775,
+      4.525
+     ],
+     [
+      6.825,
+      4.525
+     ],
+     [
+      6.875,
+      4.525
+     ],
+     [
+      6.925,
+      4.525
+     ],
+     [
+      6.975,
+      4.525
+     ],
+     [
+      7.025,
+      4.525
+     ],
+     [
+      7.075,
+      4.525
+     ],
+     [
+      7.125,
+      4.525
+     ],
+     [
+      7.175,
+      4.525
+     ],
+     [
+      7.225,
+      4.525
+     ],
+     [
+      7.275,
+      4.525
+     ],
+     [
+      7.325,
+      4.525
+     ],
+     [
+      7.375,
+      4.525
+     ],
+     [
+      7.425,
+      4.525
+     ],
+     [
+      7.475,
+      4.525
+     ],
+     [
+      7.525,
+      4.525
+     ],
+     [
+      7.575,
+      4.525
+     ],
+     [
+      7.625,
+      4.525
+     ],
+     [
+      7.675,
+      4.525
+     ],
+     [
+      7.725,
+      4.525
+     ],
+     [
+      7.775,
+      4.525
+     ],
+     [
+      7.825,
+      4.525
+     ],
+     [
+      7.875,
+      4.525
+     ],
+     [
+      7.925,
+      4.525
+     ],
+     [
+      7.975,
+      4.525
+     ],
+     [
+      8.025,
+      4.525
+     ],
+     [
+      8.075,
+      4.525
+     ],
+     [
+      8.125,
+      4.525
+     ],
+     [
+      8.175,
+      4.525
+     ],
+     [
+      8.225,
+      4.525
+     ],
+     [
+      8.275,
+      4.525
+     ],
+     [
+      8.325,
+      4.525
+     ],
+     [
+      8.375,
+      4.525
+     ],
+     [
+      8.425,
+      4.525
+     ],
+     [
+      8.475,
+      4.525
+     ],
+     [
+      8.525,
+      4.525
+     ],
+     [
+      8.575,
+      4.525
+     ],
+     [
+      8.625,
+      4.525
+     ],
+     [
+      8.675,
+      4.525
+     ],
+     [
+      8.725,
+      4.525
+     ],
+     [
+      8.775,
+      4.525
+     ],
+     [
+      8.825,
+      4.525
+     ],
+     [
+      8.875,
+      4.525
+     ],
+     [
+      8.925,
+      4.525
+     ],
+     [
+      8.975,
+      4.525
+     ],
+     [
+      9.025,
+      4.525
+     ],
+     [
+      9.075,
+      4.525
+     ],
+     [
+      9.125,
+      4.525
+     ],
+     [
+      9.175,
+      4.575
+     ],
+     [
+      9.225,
+      4.575
+     ],
+     [
+      9.475,
+      4.825
+     ],
+     [
+      9.525,
+      4.875
+     ],
+     [
+      9.525,
+      4.925
+     ],
+     [
+      9.525,
+      4.975
+     ],
+     [
+      9.525,
+      5.025
+     ],
+     [
+      9.525,
+      5.075
+     ],
+     [
+      9.525,
+      5.125
+     ],
+     [
+      9.525,
+      5.175
+     ],
+     [
+      9.525,
+      5.225
+     ],
+     [
+      9.525,
+      5.275
+     ],
+     [
+      9.525,
+      5.325
+     ],
+     [
+      9.575,
+      5.375
+     ],
+     [
+      9.575,
+      5.425
+     ],
+     [
+      10.475,
+      6.475
+     ],
+     [
+      10.525,
+      6.525
+     ]
+    ],
+    "corner_r_max": 0.5,
+    "length_m": 13.06,
+    "min_clear_map_m": 0.266,
+    "unknown_length_m": 0.0,
+    "end": [
+     10.525,
+     6.525
+    ],
+    "true_map_route_to_this_goal_region": true,
+    "true_map_route_to_true_person": true,
+    "refusal_correct": false,
+    "goal_region_radius_m": 0.625,
+    "plan_min_gap_true_m": -0.15,
+    "plan_clear_on_true_building": false,
+    "plan_end_dist_to_true_person_m": 0.19,
+    "true_wall_cubes_near_route": 15,
+    "of_those_map_says": {
+     "occupied": 5,
+     "free": 8,
+     "unknown": 2
+    },
+    "flights": {
+     "D2 speeds (cap 12 m/s, 3 m/s near walls)": {
+      "planned_time_s": 5.12,
+      "perfect_state": {
+       "n": 1,
+       "success": 0,
+       "contact": 1,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.001,
+       "final_dist_to_person_m_median": 6.82,
+       "est_err_max_m_median": 0.0,
+       "peak_speed_mps_median": 6.41,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 3.25,
+         "n": 1
+        }
+       ]
+      },
+      "assumed: 3 cm noise, 1 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.002,
+       "final_dist_to_person_m_median": 6.78,
+       "est_err_max_m_median": 0.29,
+       "peak_speed_mps_median": 7.34,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 3.25,
+         "n": 42
+        },
+        {
+         "x": 4.75,
+         "y": 3.0,
+         "n": 8
+        }
+       ],
+       "seed": 1100
+      },
+      "source drift: 3 cm noise, 0.4 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.002,
+       "final_dist_to_person_m_median": 6.77,
+       "est_err_max_m_median": 0.301,
+       "peak_speed_mps_median": 7.33,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 3.25,
+         "n": 50
+        }
+       ],
+       "seed": 1102
+      },
+      "wall_s": 5.5
+     },
+     "slow (cap 2 m/s, 1 m/s near walls)": {
+      "planned_time_s": 10.71,
+      "perfect_state": {
+       "n": 1,
+       "success": 0,
+       "contact": 1,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.001,
+       "final_dist_to_person_m_median": 6.79,
+       "est_err_max_m_median": 0.0,
+       "peak_speed_mps_median": 2.3,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 3.25,
+         "n": 1
+        }
+       ]
+      },
+      "assumed: 3 cm noise, 1 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.0,
+       "min_gap_true_m_min": -0.001,
+       "final_dist_to_person_m_median": 6.79,
+       "est_err_max_m_median": 0.18,
+       "peak_speed_mps_median": 2.58,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 3.25,
+         "n": 50
+        }
+       ],
+       "seed": 1110
+      },
+      "source drift: 3 cm noise, 0.4 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.001,
+       "final_dist_to_person_m_median": 6.78,
+       "est_err_max_m_median": 0.163,
+       "peak_speed_mps_median": 2.57,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 3.25,
+         "n": 50
+        }
+       ],
+       "seed": 1112
+      },
+      "wall_s": 10.8
+     }
+    }
+   },
+   "unknown_costed": {
+    "mode": "cost",
+    "status": "FOUND",
+    "astar_s": 0.06,
+    "waypoints": [
+     [
+      2.5,
+      -1.5
+     ],
+     [
+      2.675,
+      0.275
+     ],
+     [
+      2.775,
+      0.425
+     ],
+     [
+      9.725,
+      5.525
+     ],
+     [
+      10.475,
+      6.475
+     ],
+     [
+      10.525,
+      6.525
+     ]
+    ],
+    "corner_r_max": 0.5,
+    "length_m": 11.85,
+    "min_clear_map_m": 0.266,
+    "unknown_length_m": 0.36,
+    "end": [
+     10.525,
+     6.525000000000001
+    ],
+    "true_map_route_to_this_goal_region": true,
+    "true_map_route_to_true_person": true,
+    "refusal_correct": false,
+    "goal_region_radius_m": 0.625,
+    "plan_min_gap_true_m": -0.15,
+    "plan_clear_on_true_building": false,
+    "plan_end_dist_to_true_person_m": 0.19,
+    "true_wall_cubes_near_route": 29,
+    "of_those_map_says": {
+     "occupied": 6,
+     "free": 20,
+     "unknown": 3
+    },
+    "flights": {
+     "D2 speeds (cap 12 m/s, 3 m/s near walls)": {
+      "planned_time_s": 3.53,
+      "perfect_state": {
+       "n": 1,
+       "success": 0,
+       "contact": 1,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.001,
+       "final_dist_to_person_m_median": 7.53,
+       "est_err_max_m_median": 0.0,
+       "peak_speed_mps_median": 7.62,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 2.0,
+         "n": 1
+        }
+       ]
+      },
+      "assumed: 3 cm noise, 1 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.003,
+       "min_gap_true_m_min": -0.007,
+       "final_dist_to_person_m_median": 7.51,
+       "est_err_max_m_median": 0.339,
+       "peak_speed_mps_median": 8.57,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 2.0,
+         "n": 48
+        },
+        {
+         "x": 4.75,
+         "y": 1.75,
+         "n": 2
+        }
+       ],
+       "seed": 1101
+      },
+      "source drift: 3 cm noise, 0.4 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.003,
+       "min_gap_true_m_min": -0.007,
+       "final_dist_to_person_m_median": 7.52,
+       "est_err_max_m_median": 0.327,
+       "peak_speed_mps_median": 8.57,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 2.0,
+         "n": 50
+        }
+       ],
+       "seed": 1103
+      },
+      "wall_s": 3.9
+     },
+     "slow (cap 2 m/s, 1 m/s near walls)": {
+      "planned_time_s": 9.17,
+      "perfect_state": {
+       "n": 1,
+       "success": 0,
+       "contact": 1,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.0,
+       "min_gap_true_m_min": -0.0,
+       "final_dist_to_person_m_median": 7.53,
+       "est_err_max_m_median": 0.0,
+       "peak_speed_mps_median": 2.27,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 2.0,
+         "n": 1
+        }
+       ]
+      },
+      "assumed: 3 cm noise, 1 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.002,
+       "final_dist_to_person_m_median": 7.53,
+       "est_err_max_m_median": 0.178,
+       "peak_speed_mps_median": 2.57,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 2.0,
+         "n": 34
+        },
+        {
+         "x": 4.75,
+         "y": 1.75,
+         "n": 16
+        }
+       ],
+       "seed": 1111
+      },
+      "source drift: 3 cm noise, 0.4 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.002,
+       "final_dist_to_person_m_median": 7.53,
+       "est_err_max_m_median": 0.163,
+       "peak_speed_mps_median": 2.57,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 2.0,
+         "n": 50
+        }
+       ],
+       "seed": 1113
+      },
+      "wall_s": 8.8
+     }
+    }
+   }
+  },
+  "all 4 sides + cross-truck pairs": {
+   "map_file": "spec_z1.5_multi_amp_coh.npy",
+   "sides": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pair_mode": "multi",
+   "grid": {
+    "inside_cubes": 2204,
+    "inside_free": 2039,
+    "inside_occupied": 112,
+    "inside_unknown": 53,
+    "inside_seen_both": 2204,
+    "inside_seen_h": 2204,
+    "inside_seen_v": 2204
+   },
+   "diag_free_wall_echo": {
+    "note": "truth-derived diagnostic: echo (dB re map maximum) at true wall cubes the map labels free",
+    "n_true_wall_cubes_labelled_free": 78,
+    "db_at_those_p10_p50_p90": [
+     -48.0,
+     -35.2,
+     -27.0
+    ],
+    "db_at_all_free_inside_p10_p50_p90": [
+     -68.8,
+     -54.8,
+     -35.8
+    ]
+   },
+   "map_score_vs_truth": {
+    "wall_error_cm": 8.0,
+    "missed_frac": 0.14,
+    "ghost_frac": 0.08,
+    "iou_strict": 0.415,
+    "pred_cells": 311,
+    "true_cells": 521,
+    "meets_5_1": false
+   },
+   "goal": {
+    "x": 10.9,
+    "y": 6.9,
+    "radius_m": 0.125,
+    "confidence": 46.36,
+    "layout": "S+N",
+    "method": "mirror_model_change",
+    "source": "results/people/detections.json (people agent)",
+    "n_candidates": 2,
+    "others": [
+     {
+      "x": 9.9,
+      "y": 5.1,
+      "confidence": 12.64
+     }
+    ],
+    "dist_to_true_person_box_m": 0.0
+   },
+   "diag_true_route_flight": {
+    "note": "truth-derived route on exact true walls (evaluation only)",
+    "length_m": 14.26,
+    "end": [
+     10.875000000000002,
+     7.225000000000001
+    ],
+    "D2 speeds (cap 12 m/s, 3 m/s near walls)": {
+     "perfect_state": {
+      "n": 1,
+      "success": 0,
+      "contact": 1,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 0.0,
+      "flight_time_s_median": null,
+      "flight_time_s_p90": null,
+      "min_gap_true_m_median": -0.001,
+      "min_gap_true_m_min": -0.001,
+      "final_dist_to_person_m_median": 1.83,
+      "est_err_max_m_median": 0.0,
+      "peak_speed_mps_median": 6.27,
+      "contact_places_m": [
+       {
+        "x": 9.75,
+        "y": 5.0,
+        "n": 1
+       }
+      ]
+     },
+     "assumed: 3 cm noise, 1 % drift, 30 ms delay": {
+      "n": 50,
+      "success": 1,
+      "contact": 49,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 0.02,
+      "flight_time_s_median": 4.57,
+      "flight_time_s_p90": 4.57,
+      "min_gap_true_m_median": -0.0,
+      "min_gap_true_m_min": -0.002,
+      "final_dist_to_person_m_median": 2.43,
+      "est_err_max_m_median": 0.295,
+      "peak_speed_mps_median": 7.31,
+      "contact_places_m": [
+       {
+        "x": 9.0,
+        "y": 4.75,
+        "n": 12
+       },
+       {
+        "x": 2.75,
+        "y": 0.25,
+        "n": 8
+       },
+       {
+        "x": 9.75,
+        "y": 5.0,
+        "n": 8
+       },
+       {
+        "x": 7.0,
+        "y": 4.75,
+        "n": 7
+       },
+       {
+        "x": 10.5,
+        "y": 6.5,
+        "n": 5
+       },
+       {
+        "x": 9.75,
+        "y": 4.75,
+        "n": 3
+       },
+       {
+        "x": 10.5,
+        "y": 7.0,
+        "n": 3
+       },
+       {
+        "x": 6.75,
+        "y": 4.75,
+        "n": 1
+       },
+       {
+        "x": 9.75,
+        "y": 5.25,
+        "n": 1
+       },
+       {
+        "x": 10.5,
+        "y": 6.75,
+        "n": 1
+       }
+      ],
+      "seed": 2200
+     },
+     "source drift: 3 cm noise, 0.4 % drift, 30 ms delay": {
+      "n": 50,
+      "success": 5,
+      "contact": 45,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 0.1,
+      "flight_time_s_median": 4.7,
+      "flight_time_s_p90": 4.84,
+      "min_gap_true_m_median": -0.001,
+      "min_gap_true_m_min": -0.002,
+      "final_dist_to_person_m_median": 2.17,
+      "est_err_max_m_median": 0.3,
+      "peak_speed_mps_median": 7.35,
+      "contact_places_m": [
+       {
+        "x": 9.0,
+        "y": 4.75,
+        "n": 18
+       },
+       {
+        "x": 9.75,
+        "y": 5.0,
+        "n": 13
+       },
+       {
+        "x": 2.75,
+        "y": 0.25,
+        "n": 4
+       },
+       {
+        "x": 10.5,
+        "y": 7.0,
+        "n": 4
+       },
+       {
+        "x": 2.75,
+        "y": 0.0,
+        "n": 3
+       },
+       {
+        "x": 9.75,
+        "y": 5.25,
+        "n": 1
+       },
+       {
+        "x": 10.5,
+        "y": 6.5,
+        "n": 1
+       },
+       {
+        "x": 10.5,
+        "y": 6.75,
+        "n": 1
+       }
+      ],
+      "seed": 2201
+     }
+    },
+    "slow (cap 2 m/s, 1 m/s near walls)": {
+     "perfect_state": {
+      "n": 1,
+      "success": 1,
+      "contact": 0,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 1.0,
+      "flight_time_s_median": 10.74,
+      "flight_time_s_p90": 10.74,
+      "min_gap_true_m_median": 0.113,
+      "min_gap_true_m_min": 0.113,
+      "final_dist_to_person_m_median": 0.27,
+      "est_err_max_m_median": 0.0,
+      "peak_speed_mps_median": 2.28,
+      "contact_places_m": []
+     },
+     "assumed: 3 cm noise, 1 % drift, 30 ms delay": {
+      "n": 50,
+      "success": 25,
+      "contact": 25,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 0.5,
+      "flight_time_s_median": 10.86,
+      "flight_time_s_p90": 10.94,
+      "min_gap_true_m_median": 0.002,
+      "min_gap_true_m_min": -0.001,
+      "final_dist_to_person_m_median": 0.16,
+      "est_err_max_m_median": 0.239,
+      "peak_speed_mps_median": 2.57,
+      "contact_places_m": [
+       {
+        "x": 10.5,
+        "y": 6.75,
+        "n": 7
+       },
+       {
+        "x": 10.75,
+        "y": 7.0,
+        "n": 6
+       },
+       {
+        "x": 10.5,
+        "y": 6.5,
+        "n": 5
+       },
+       {
+        "x": 10.5,
+        "y": 7.0,
+        "n": 3
+       },
+       {
+        "x": 11.0,
+        "y": 7.0,
+        "n": 3
+       },
+       {
+        "x": 8.75,
+        "y": 4.75,
+        "n": 1
+       }
+      ],
+      "seed": 2210
+     },
+     "source drift: 3 cm noise, 0.4 % drift, 30 ms delay": {
+      "n": 50,
+      "success": 49,
+      "contact": 1,
+      "timeout": 0,
+      "stopped_far": 0,
+      "success_rate": 0.98,
+      "flight_time_s_median": 10.76,
+      "flight_time_s_p90": 10.84,
+      "min_gap_true_m_median": 0.063,
+      "min_gap_true_m_min": -0.0,
+      "final_dist_to_person_m_median": 0.25,
+      "est_err_max_m_median": 0.18,
+      "peak_speed_mps_median": 2.57,
+      "contact_places_m": [
+       {
+        "x": 10.5,
+        "y": 7.0,
+        "n": 1
+       }
+      ],
+      "seed": 2211
+     }
+    }
+   },
+   "unknown_forbidden": {
+    "mode": "forbid",
+    "status": "FOUND",
+    "astar_s": 0.06,
+    "waypoints": [
+     [
+      2.5,
+      -1.5
+     ],
+     [
+      2.675,
+      0.275
+     ],
+     [
+      2.775,
+      0.425
+     ],
+     [
+      4.725,
+      3.225
+     ],
+     [
+      4.725,
+      3.275
+     ],
+     [
+      4.725,
+      3.325
+     ],
+     [
+      4.725,
+      3.375
+     ],
+     [
+      4.725,
+      3.425
+     ],
+     [
+      4.725,
+      3.475
+     ],
+     [
+      4.725,
+      3.525
+     ],
+     [
+      4.725,
+      3.575
+     ],
+     [
+      4.725,
+      3.625
+     ],
+     [
+      4.725,
+      3.675
+     ],
+     [
+      4.725,
+      3.725
+     ],
+     [
+      4.775,
+      3.775
+     ],
+     [
+      4.775,
+      3.825
+     ],
+     [
+      5.125,
+      4.075
+     ],
+     [
+      6.075,
+      4.475
+     ],
+     [
+      6.125,
+      4.525
+     ],
+     [
+      6.175,
+      4.525
+     ],
+     [
+      6.225,
+      4.525
+     ],
+     [
+      6.275,
+      4.525
+     ],
+     [
+      6.325,
+      4.525
+     ],
+     [
+      6.375,
+      4.525
+     ],
+     [
+      6.425,
+      4.525
+     ],
+     [
+      6.475,
+      4.525
+     ],
+     [
+      6.525,
+      4.525
+     ],
+     [
+      6.575,
+      4.525
+     ],
+     [
+      6.625,
+      4.525
+     ],
+     [
+      6.675,
+      4.525
+     ],
+     [
+      6.725,
+      4.525
+     ],
+     [
+      6.775,
+      4.525
+     ],
+     [
+      6.825,
+      4.525
+     ],
+     [
+      6.875,
+      4.525
+     ],
+     [
+      6.925,
+      4.525
+     ],
+     [
+      6.975,
+      4.525
+     ],
+     [
+      7.025,
+      4.525
+     ],
+     [
+      7.075,
+      4.525
+     ],
+     [
+      7.125,
+      4.525
+     ],
+     [
+      7.175,
+      4.525
+     ],
+     [
+      7.225,
+      4.525
+     ],
+     [
+      7.275,
+      4.525
+     ],
+     [
+      7.325,
+      4.525
+     ],
+     [
+      7.375,
+      4.525
+     ],
+     [
+      7.425,
+      4.525
+     ],
+     [
+      7.475,
+      4.525
+     ],
+     [
+      7.525,
+      4.525
+     ],
+     [
+      7.575,
+      4.525
+     ],
+     [
+      7.625,
+      4.525
+     ],
+     [
+      7.675,
+      4.525
+     ],
+     [
+      7.725,
+      4.525
+     ],
+     [
+      7.775,
+      4.525
+     ],
+     [
+      7.825,
+      4.525
+     ],
+     [
+      7.875,
+      4.525
+     ],
+     [
+      7.925,
+      4.525
+     ],
+     [
+      7.975,
+      4.525
+     ],
+     [
+      8.025,
+      4.525
+     ],
+     [
+      8.075,
+      4.525
+     ],
+     [
+      8.125,
+      4.525
+     ],
+     [
+      8.175,
+      4.525
+     ],
+     [
+      8.225,
+      4.525
+     ],
+     [
+      8.275,
+      4.525
+     ],
+     [
+      8.325,
+      4.525
+     ],
+     [
+      8.375,
+      4.525
+     ],
+     [
+      8.425,
+      4.525
+     ],
+     [
+      8.475,
+      4.525
+     ],
+     [
+      8.525,
+      4.525
+     ],
+     [
+      8.575,
+      4.525
+     ],
+     [
+      8.625,
+      4.525
+     ],
+     [
+      8.675,
+      4.525
+     ],
+     [
+      8.725,
+      4.525
+     ],
+     [
+      8.775,
+      4.525
+     ],
+     [
+      8.825,
+      4.525
+     ],
+     [
+      8.875,
+      4.525
+     ],
+     [
+      8.925,
+      4.525
+     ],
+     [
+      8.975,
+      4.525
+     ],
+     [
+      9.025,
+      4.525
+     ],
+     [
+      9.075,
+      4.525
+     ],
+     [
+      9.125,
+      4.525
+     ],
+     [
+      9.175,
+      4.575
+     ],
+     [
+      9.225,
+      4.575
+     ],
+     [
+      9.475,
+      4.825
+     ],
+     [
+      9.525,
+      4.875
+     ],
+     [
+      9.525,
+      4.925
+     ],
+     [
+      9.525,
+      4.975
+     ],
+     [
+      9.525,
+      5.025
+     ],
+     [
+      9.525,
+      5.075
+     ],
+     [
+      9.525,
+      5.125
+     ],
+     [
+      9.525,
+      5.175
+     ],
+     [
+      9.525,
+      5.225
+     ],
+     [
+      9.525,
+      5.275
+     ],
+     [
+      9.525,
+      5.325
+     ],
+     [
+      9.575,
+      5.375
+     ],
+     [
+      9.575,
+      5.425
+     ],
+     [
+      10.475,
+      6.475
+     ],
+     [
+      10.525,
+      6.525
+     ]
+    ],
+    "corner_r_max": 0.5,
+    "length_m": 13.06,
+    "min_clear_map_m": 0.266,
+    "unknown_length_m": 0.0,
+    "end": [
+     10.525,
+     6.525
+    ],
+    "true_map_route_to_this_goal_region": true,
+    "true_map_route_to_true_person": true,
+    "refusal_correct": false,
+    "goal_region_radius_m": 0.625,
+    "plan_min_gap_true_m": -0.15,
+    "plan_clear_on_true_building": false,
+    "plan_end_dist_to_true_person_m": 0.19,
+    "true_wall_cubes_near_route": 15,
+    "of_those_map_says": {
+     "occupied": 5,
+     "free": 8,
+     "unknown": 2
+    },
+    "flights": {
+     "D2 speeds (cap 12 m/s, 3 m/s near walls)": {
+      "planned_time_s": 5.12,
+      "perfect_state": {
+       "n": 1,
+       "success": 0,
+       "contact": 1,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.001,
+       "final_dist_to_person_m_median": 6.82,
+       "est_err_max_m_median": 0.0,
+       "peak_speed_mps_median": 6.41,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 3.25,
+         "n": 1
+        }
+       ]
+      },
+      "assumed: 3 cm noise, 1 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.002,
+       "final_dist_to_person_m_median": 6.77,
+       "est_err_max_m_median": 0.313,
+       "peak_speed_mps_median": 7.36,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 3.25,
+         "n": 45
+        },
+        {
+         "x": 4.75,
+         "y": 3.0,
+         "n": 5
+        }
+       ],
+       "seed": 1200
+      },
+      "source drift: 3 cm noise, 0.4 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.002,
+       "final_dist_to_person_m_median": 6.76,
+       "est_err_max_m_median": 0.304,
+       "peak_speed_mps_median": 7.34,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 3.25,
+         "n": 50
+        }
+       ],
+       "seed": 1202
+      },
+      "wall_s": 5.3
+     },
+     "slow (cap 2 m/s, 1 m/s near walls)": {
+      "planned_time_s": 10.71,
+      "perfect_state": {
+       "n": 1,
+       "success": 0,
+       "contact": 1,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.001,
+       "final_dist_to_person_m_median": 6.79,
+       "est_err_max_m_median": 0.0,
+       "peak_speed_mps_median": 2.3,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 3.25,
+         "n": 1
+        }
+       ]
+      },
+      "assumed: 3 cm noise, 1 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.001,
+       "final_dist_to_person_m_median": 6.79,
+       "est_err_max_m_median": 0.162,
+       "peak_speed_mps_median": 2.57,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 3.25,
+         "n": 50
+        }
+       ],
+       "seed": 1210
+      },
+      "source drift: 3 cm noise, 0.4 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.0,
+       "min_gap_true_m_min": -0.001,
+       "final_dist_to_person_m_median": 6.78,
+       "est_err_max_m_median": 0.165,
+       "peak_speed_mps_median": 2.57,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 3.25,
+         "n": 50
+        }
+       ],
+       "seed": 1212
+      },
+      "wall_s": 10.4
+     }
+    }
+   },
+   "unknown_costed": {
+    "mode": "cost",
+    "status": "FOUND",
+    "astar_s": 0.06,
+    "waypoints": [
+     [
+      2.5,
+      -1.5
+     ],
+     [
+      2.675,
+      0.275
+     ],
+     [
+      2.775,
+      0.425
+     ],
+     [
+      9.725,
+      5.525
+     ],
+     [
+      10.475,
+      6.475
+     ],
+     [
+      10.525,
+      6.525
+     ]
+    ],
+    "corner_r_max": 0.5,
+    "length_m": 11.85,
+    "min_clear_map_m": 0.266,
+    "unknown_length_m": 0.36,
+    "end": [
+     10.525,
+     6.525000000000001
+    ],
+    "true_map_route_to_this_goal_region": true,
+    "true_map_route_to_true_person": true,
+    "refusal_correct": false,
+    "goal_region_radius_m": 0.625,
+    "plan_min_gap_true_m": -0.15,
+    "plan_clear_on_true_building": false,
+    "plan_end_dist_to_true_person_m": 0.19,
+    "true_wall_cubes_near_route": 29,
+    "of_those_map_says": {
+     "occupied": 6,
+     "free": 20,
+     "unknown": 3
+    },
+    "flights": {
+     "D2 speeds (cap 12 m/s, 3 m/s near walls)": {
+      "planned_time_s": 3.85,
+      "perfect_state": {
+       "n": 1,
+       "success": 0,
+       "contact": 1,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.001,
+       "final_dist_to_person_m_median": 7.55,
+       "est_err_max_m_median": 0.0,
+       "peak_speed_mps_median": 5.37,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 2.0,
+         "n": 1
+        }
+       ]
+      },
+      "assumed: 3 cm noise, 1 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.002,
+       "final_dist_to_person_m_median": 7.56,
+       "est_err_max_m_median": 0.244,
+       "peak_speed_mps_median": 5.51,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 1.75,
+         "n": 30
+        },
+        {
+         "x": 4.75,
+         "y": 2.0,
+         "n": 20
+        }
+       ],
+       "seed": 1201
+      },
+      "source drift: 3 cm noise, 0.4 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.002,
+       "final_dist_to_person_m_median": 7.55,
+       "est_err_max_m_median": 0.25,
+       "peak_speed_mps_median": 5.55,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 1.75,
+         "n": 26
+        },
+        {
+         "x": 4.75,
+         "y": 2.0,
+         "n": 24
+        }
+       ],
+       "seed": 1203
+      },
+      "wall_s": 4.5
+     },
+     "slow (cap 2 m/s, 1 m/s near walls)": {
+      "planned_time_s": 9.79,
+      "perfect_state": {
+       "n": 1,
+       "success": 0,
+       "contact": 1,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.001,
+       "min_gap_true_m_min": -0.001,
+       "final_dist_to_person_m_median": 7.53,
+       "est_err_max_m_median": 0.0,
+       "peak_speed_mps_median": 2.27,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 2.0,
+         "n": 1
+        }
+       ]
+      },
+      "assumed: 3 cm noise, 1 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.0,
+       "min_gap_true_m_min": -0.001,
+       "final_dist_to_person_m_median": 7.52,
+       "est_err_max_m_median": 0.169,
+       "peak_speed_mps_median": 2.58,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 2.0,
+         "n": 39
+        },
+        {
+         "x": 4.75,
+         "y": 1.75,
+         "n": 11
+        }
+       ],
+       "seed": 1211
+      },
+      "source drift: 3 cm noise, 0.4 % drift, 30 ms delay": {
+       "n": 50,
+       "success": 0,
+       "contact": 50,
+       "timeout": 0,
+       "stopped_far": 0,
+       "success_rate": 0.0,
+       "flight_time_s_median": null,
+       "flight_time_s_p90": null,
+       "min_gap_true_m_median": -0.0,
+       "min_gap_true_m_min": -0.001,
+       "final_dist_to_person_m_median": 7.53,
+       "est_err_max_m_median": 0.16,
+       "peak_speed_mps_median": 2.57,
+       "contact_places_m": [
+        {
+         "x": 4.75,
+         "y": 2.0,
+         "n": 48
+        },
+        {
+         "x": 4.75,
+         "y": 1.75,
+         "n": 2
+        }
+       ],
+       "seed": 1213
+      },
+      "wall_s": 10.2
+     }
+    }
+   }
+  }
+ },
+ "run_s": 235.5
+}

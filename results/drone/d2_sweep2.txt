@@ -1,0 +1,8 @@
+door 3.0 alat 30.0 look_v 0.15: gap -0.146 xtrack max 1.08 time 12.00s
+door 3.0 alat 30.0 look_v 0.25: gap -0.150 xtrack max 0.80 time 10.86s
+door 3.0 alat 15.0 look_v 0.15: gap -0.150 xtrack max 1.35 time 6.64s
+door 3.0 alat 15.0 look_v 0.25: gap -0.150 xtrack max 0.86 time 7.27s
+door 8.0 alat 30.0 look_v 0.15: gap -0.150 xtrack max 1.97 time 12.00s
+door 8.0 alat 30.0 look_v 0.25: gap -0.150 xtrack max 1.13 time 5.77s
+door 8.0 alat 15.0 look_v 0.15: gap -0.150 xtrack max 1.43 time 6.86s
+door 8.0 alat 15.0 look_v 0.25: gap -0.150 xtrack max 1.29 time 12.00s
