@@ -130,3 +130,6 @@ Bee: true plan ranks 1st of 201 on G502 west from 20 m (made-up rivals, practice
   - Badger: with inner walls cut, 6.6 of the 7.1 m still drawn lie within 0.6 m of a cut wall.
   - README is Gecko's version, checked by Ibis; the table of new 20 m scans goes at the NEW SCANS comment.
   - Unfinished: Hawk sim/small_faces.py (furniture too loud until then), Heron scan_vs_truth_20m picture, Seal wall test wording and tools/radio/sweep.py, Lynx band row (2.0 to 4.4 GHz scores the same as 1.6 to 4.4 on G502), Bat ruler, Owl, Ant journey, Beaver furniture script.
+- 00:40 G502 FRONT (street side, practice house, simulated, gate fix in, 1,078 s), Crane v3 and v4 alike: SHOWN 0.30 of 23.7 m, wrong 0.23 of 9.1 m, walls moved 1 m and 2.5 m 0.00, walls cut 0.0 m drawn (pass). Ground floor 0.48 of its wall places, upstairs 0.00. Raven rank3 at -40 dB: true 13.6 of 23.7 m (0.57), false 4.6 of 18.7 m (0.25), before removal false 13.7. G502 is the tuning house: G501, G504, G505 decide.
+- 00:40 West repeat with the gate fix started 00:38:31, about 21 minutes. Helpers stay stopped (usage limit).
+- 00:40 Scoring now runs from tools/autoscore_20m.sh without an expiry and scores a file again when it is newer than its score.

@@ -169,3 +169,5 @@
 00:18:39 B start ray_check
 00:20:32 B end ray_check rc=1 113s
 00:20:32 B start one_502_f_pole
+00:38:31 B end one_502_f_pole rc=0 1078s
+00:38:31 B start one_502_w_pole
