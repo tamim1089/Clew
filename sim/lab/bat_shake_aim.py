@@ -1,7 +1,9 @@
 """Bat: sway and phase faults (bat_shake_far.fault, unchanged) on one aimed far scan, rule C at all depths. Simulated. Usage: python bat_shake_aim.py <far20 npz> <kind> <level> [<level> ...]"""
-import os, sys, io, contextlib, numpy as np; sys.path[:0] = ["sim", "sim/lab"]
+import os, sys, io, contextlib, inspect, numpy as np; sys.path[:0] = ["sim", "sim/lab"]
 import bat_shake_far as B
-R, SP = B.R, B.SP
+R, SP = B.R, "/dev/shm/bat_shake"                    # in memory: the disk is at its limit
+os.makedirs(SP, exist_ok=True); S = R.S; src = inspect.getsource(S.one); assert src.count("/tmp/claude-1000/s/314614984985/scratchpad/late_") == 1
+exec(src.replace("/tmp/claude-1000/s/314614984985/scratchpad/late_", SP + "/late_"), S.__dict__)          # only where the temp file goes changes
 def one(f, kind, a, seed):
     p = f"{SP}/shake_aim/bat{os.getpid()}_{os.path.basename(f)}"; os.makedirs(os.path.dirname(p), exist_ok=True); d = dict(np.load(f))
     np.savez(p, **(B.fault(d, kind, a, np.random.default_rng([seed, 0])) if a else d)); del d

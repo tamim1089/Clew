@@ -32,3 +32,5 @@ Kill line: adult under 0.5 at 6 m, or any thing that is not walking over 0.10. T
 
 ## Prior work used
 Wi-Vi (Adib and Katabi, SIGCOMM 2013, https://www.mit.edu/~fadel/papers/wivi-paper.pdf): cancel what stays still, then read the walker's motion from how the echo changes over time; it assumes walking near 1 m/s. Doppler speed is the standard radar quantity.
+
+Cat added at 2026-12-23 03:42:42, before any cat run (coordinator asked): -19 dB m2, 0.8 m/s, at 0.2 m, 3 m. Predicted pass: 0.00 at 2.8 m, 0.15 at 6 m.

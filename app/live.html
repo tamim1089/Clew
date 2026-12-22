@@ -320,7 +320,7 @@ const man = document.getElementById("man"), manText = () => man.textContent = si
 if (!second) man.hidden = true;
 man.onclick = () => { sideOn = !sideOn; see(); manText(); refresh(); };
 manText();
-document.getElementById("source").textContent = "Practice house " + D.name + ", simulated, radar " + D.dist + " m outside the garden wall. Some lines may be false or be walls upstairs. Doors and furniture: not found from this far." + (D.redo ? " Back half of the house: being recalculated." : "") + " No person mark means not heard. Someone may be there.";
+document.getElementById("source").textContent = "Practice house " + D.name + ", simulated, radar " + D.dist + " m outside the garden wall. Some lines are wrong. People, doors and furniture can't be shown from here." + (D.redo ? " Back half of the house: being recalculated." : "") + " Someone may be anywhere.";
 document.getElementById("note").textContent = D.note || "";
 const inside = (p, pts) => pts.reduce((odd, a, i) => { const b = pts[(i + 1) % pts.length]; return (a[1] > p[1]) !== (b[1] > p[1]) && p[0] < a[0] + (p[1] - a[1]) / (b[1] - a[1]) * (b[0] - a[0]) ? !odd : odd; }, false);
 let down = null;

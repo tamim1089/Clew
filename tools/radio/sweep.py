@@ -167,7 +167,7 @@ class FakeRadio:
             leak = 0.5 * self.leak * np.exp(-2j * np.pi * f * 1e-9) * self.lo
             h = leak if self.unplugged == port else h + leak
             x = np.roll(np.tile(np.fft.ifft(spec * h), CAPTURE // N), start)
-            if self.lose is not None and (self.hop // self.pieces - 2, self.hop % self.pieces) == self.lose:
+            if self.lose is not None and (self.hop // self.pieces - 3, self.hop % self.pieces) == self.lose:
                 x = x * np.exp(2j * np.pi * 1.234e6 * np.arange(CAPTURE) / self.rate)
             noise = self.rng.standard_normal(CAPTURE) + 1j * self.rng.standard_normal(CAPTURE)
             x = x + 3 * noise
@@ -244,7 +244,7 @@ def judge(args, falls, freqs, ratio, snr, stamp, seconds, clipped):
     dev = np.angle(unit * np.conj(mean))
     spread = np.degrees(np.sqrt((dev ** 2).mean(axis=0)))
     lost = np.argwhere(snr < MIN_SNR_DB)
-    limit = 3.0 if args.test0 else 20.0
+    limit = 3.0 if args.test0 else 10.0
     t = float(np.median(seconds))
 
     with open(args.out, "w") as f:
@@ -284,8 +284,7 @@ def judge(args, falls, freqs, ratio, snr, stamp, seconds, clipped):
     if why:
         print("FAIL: " + "; ".join(why))
     else:
-        note = "" if args.test0 else (", with margin (15 deg)" if spread[worst] <= 15 else ", without margin")
-        print("PASS" + note)
+        print("PASS")
     return 1 if why else 0
 
 

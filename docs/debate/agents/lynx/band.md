@@ -6,7 +6,7 @@ Crane's rule C as frozen, G502 west and front pole and G503 front, walls of both
 My guess for the narrowest useful radio: 800 MHz.
 
 ## Result (00:07, simulated scans, rule C frozen, nothing retuned)
-**The one number: 2.8 GHz of band, 1.6 to 4.4 GHz.** With half the band (1.6 GHz) the walls are gone.
+**1.6 to 4.4 GHz is enough; 2.0 to 4.4 GHz scores the same on G502** (corrected 03:45 after Ibis's check: 2.0 to 4.4 gives 0.38/0.12 west, 0.39/0.18 front; on the unseen house G503 it falls from 0.18 to 0.09 shown). With half the band (1.6 GHz) the walls are gone.
 
 shown / wrong, all depths, G502 pole scans (west ; front):
 | band, GHz | width | shown / wrong |
@@ -26,18 +26,18 @@ shown / wrong, all depths, G502 pole scans (west ; front):
 - Is it the rule's fixed limit? No: picking the best limit WITH the answer (lynx_band_ceiling.py, a ceiling, not a result), 1.6 GHz halves and everything narrower show at most 0.02 with wrong under 0.3.
 - Is it the face's zero? No: same within 0.02 m on every band.
 - Depth cell (c/2B) is 9 cm at 1.6 GHz of band, under the 20 cm scoring distance, so it is not the cell either. No second cell number is kept.
-- Taper along the 0.9 m listening row (cos squared): 0.37/0.12, 0.36/0.21, G503 0.18/0.72. Changes nothing.
+- Taper along the 0.9 m listening row (cos squared): front 0.36/0.21, G503 0.18/0.72. On west my first run tapered along the depth axis and so did nothing; Ibis's corrected run gives 0.34/0.12. Changes nothing much.
 - Other antenna patterns cannot be applied to stored sums; they need a new trace.
 
 Limits: two houses, one rule, rule C's limit was chosen on the G502 full band (so the full band is favoured there; the ceiling check covers this), rays not converged behind 6 m, block is drawn, not measured.
 Prediction: wrong. I said 800 MHz would do and 1.6 GHz would equal the full band.
 
-**For Seal:** the wall sweep in hardware.md, 1.6 to 3.2 GHz, draws no walls in these scans. It needs 1.6 to 4.4 GHz (757 tones at 3.7 MHz). 2.4 GHz wide is no wall radio.
+**For Seal:** the wall sweep in hardware.md, 1.6 to 3.2 GHz, draws no walls in these scans. 2.0 to 4.4 GHz was enough on G502; 1.6 to 4.4 (757 tones at 3.7 MHz) too.
 
 Scripts: sim/lab/lynx_band.py, lynx_band_ceiling.py. Runs: band_runs.txt, band_ceiling.txt.
 
 ## Rows
-P10.5.5 | solved | 20 m: walls need 1.6 to 4.4 GHz; 1.6 to 4.0 keeps about three quarters of them, any 1.6 GHz half none (simulated, G502) | lynx/band.md
+P10.5.5 | solved | 20 m: 1.6 to 4.4 GHz is enough and 2.0 to 4.4 scores the same on G502 (G503 falls 0.18 to 0.09); any 1.6 GHz half draws none (simulated) | lynx/band.md
 P3.5.16 | test | 20 m: picking a half after measuring the wall cannot work on G502 (both halves empty); on G503 the top half is better than the full band (0.26/0.41 against 0.18/0.73) but still fails | lynx/band.md
 P3.5.1 | test | 20 m: under 1.6 GHz is not in the stored tones; 1.6 to 2.4 alone draws 0.00 to 0.17 with 0.68 to 0.81 wrong. Needs a trace below 1.6 | lynx/band.md
 P3.5.2 | test | 20 m: 1 to 2 GHz is not in the stored tones; from 1.6 a 0.8 GHz piece shows no usable wall, so a 1 GHz piece is unlikely to (not run) | lynx/band.md

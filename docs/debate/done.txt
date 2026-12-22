@@ -1,5 +1,6 @@
 # Solved items. One line each: number | what settled it. Only items with a result behind them. Simulated unless the line says otherwise. Written by tick.py.
 P1.1.1 | They answer: -34 to -52 dB against the outer wall (G502, ground floor)
+P1.1.2 | solved by Fox, confirmed at 20 m by a second helper: 20 m: the back face still sits 20 to 46 cm later in path (calculated). A 20 degree look shortens that by 1 to 2 percent (optical depth t x sqrt(eps - sin^2)); it does not stretch it.
 P1.1.3 | Wall meeting floor sends the wave straight back like a flat face at the corner distance, weakened by both reflections, about 8 to 10 dB under one face (image method, calculated). The tracer's corner paths can be 6 to 9 dB too strong (measured by others).
 P1.1.4 | Wall meeting ceiling works like the floor corner. A 12.5 mm gypsum ceiling reflects -7.6 dB and a 15 mm tile -15 dB (calculated), so under tile this corner is about 7 dB weaker than under gypsum.
 P1.1.5 | Two walls at right angles return the wave from their junction, about 8 to 10 dB under a flat face (calculated, large faces). From the facade side it is the only straight-back echo a side wall gives.
@@ -9,15 +10,20 @@ P1.1.8 | A 2 cm pipe is -23 to -28 dB against a flat wall at 2 to 6 m before any
 P1.1.9 | One 16 mm bar is -24 to -29 dB against a flat face (calculated). Inside 20 cm concrete, 1 and 2 percent steel changed the passage by about 2 dB at 3.2 GHz (measured by others).
 P1.1.11 | Roughness of 1 to 2 mm scatters 0.4 to 15 percent of the power into all directions (calculated), so straight back it is far under the mirror echo. The tracer has scattering off and loses little by it.
 P1.1.12 | An 8 mm tile on mortar makes the wall echo about 3 dB stronger (-6.3 against -9.2 dB) and adds 0.7 dB of loss (calculated, dry, no mesh).
+P1.1.15 | solved by Fox, confirmed at 20 m by a second helper: 20 m: The far outer wall stands 35 dB over noise behind 1 inner wall, 15 behind 2, -5 behind 3 at 1 microwatt; 25 milliwatts adds 44 dB (calculated, clutter not counted).
 P1.1.16 | Repeat echoes between two parallel walls cost two more reflections, about 20 dB, and sit one room width deeper. In G502 copies explain at most 3.6 of 57 m of false marks (simulated).
 P1.1.17 | Ruled out: A flat wall gives no usable change of polarisation: the crossed channel lives 84 dB under the normal one and a -45 dB leak takes it to 0 (simulated).
 P1.1.18 | A wall of 10 to 20 cm ripples the echo every 330 to 760 MHz (calculated), 4 to 10 ripples across our 3.2 GHz. Our 4.7 cm cells already show the two faces, so the ripple adds no new fact.
+P1.1.19 | solved by Fox, confirmed at 20 m by a second helper: 20 m: A side wall's mirror point stays outside the house for any two antennas on one street line, at any distance: only units on two neighbouring sides see it.
 P1.1.20 | A wall that runs along our line of sight returns nothing to that side (geometry). The next side sees it face on: the cross walls stand 18 to 24 dB above the yard echo from the front (simulated).
 P1.2.1 | Side walls are invisible by mirror echo from the nearest face and visible from the neighbouring face; two G502 cross walls are 18 to 24 dB over the yard from the front, the third 11 dB under. So the walk must go round at least two sides (simulated).
+P1.2.2 | solved by Fox, confirmed at 20 m by a second helper: 20 m: A breathing person after 120 s: 15 dB over noise behind the outer wall, -5 behind one inner wall more, -25 behind two, at 1 microwatt. At 25 mW: 59, 39, 19 (calculated, shake and clutter not cou
 P1.2.3 | Tiles add 0.7 dB of loss (calculated), so a dry tiled bathroom hides little. Damp and metal mesh are separate rows, P1.3.2 and P1.3.7.
 P1.2.4 | Metal stops the wave (calculated, over 95 dB for a sheet). A 0.7 m fridge covers about 0.8 m of wall from one side; other places and the opposite side see round it (geometry). A person against its back is hidden from that side.
+P1.2.6 | solved by Fox, confirmed at 20 m by a second helper: 20 m: from 10 m, V, 1 microwatt, tile floor: an inner floor corner is 29 dB over noise behind the outer wall and 12 behind one more (calculated); carpet 40 and 20. H minus V for an inner wall on carpe
 P1.2.7 | A short wall still echoes: 0.8 m wide is within 2 dB of a long one at 4 m (calculated). Our scorer drops runs under 0.8 m: in G502 that is pieces of 0.13, 0.35 and 0.49 m, about 1 m of 27.8.
 P1.2.8 | G502 ground floor has 4 inner doorways and solid pieces of 0.13 to 8.75 m (counted). Only the pieces under 0.8 m are lost to the run rule.
+P1.2.9 | solved by Fox, confirmed at 20 m by a second helper: 20 m: At 27 m a 20 m walk catches the mirror echo of walls tilted up to 20 degrees, a 40 m walk up to 36 degrees.
 P1.2.10 | A 10 mm glass partition reflects -3.5 dB, more than a block wall, and passes with 2.8 dB loss (calculated). It shows and does not hide people, unless coated.
 P1.2.11 | Two gypsum boards with a gap reflect -6 dB and pass with 2 dB (calculated). Metal studs every 40 to 60 cm add bright points and leave the wall mostly open, so people behind are far easier than behind block.
 P1.2.12 | A 0.9 m counter echoes like a full wall when the antenna height falls within it (calculated). The 2.0 and 2.3 m rows look over it; the 0.5 to 0.8 m rows see it.
@@ -33,18 +39,21 @@ P1.3.7 | Full mesh with 12 mm holes costs 9 dB one way, 25 mm 3 dB, 50 mm under 
 P1.3.10 | A steel leaf is opaque (calculated, over 100 dB) and echoes about 8 dB louder than the wall beside it (Mole, calculated). Only gaps round it leak. Easy to find as a door; it hides whoever stands behind it.
 P1.3.11 | G502 inner walls are block: each 20 cm one costs about 26 dB there and back (measured loss by others), a 10 cm one 7 to 18 dB (calculated). One wall is costly, two end the search for still people.
 P1.3.13 | A 12.5 mm gypsum ceiling costs 1.2 dB and a 15 mm tile 0.2 dB (calculated). Metal ducts are opaque where they run (G502 has 4), which matters only looking up or down.
+P1.3.16 | solved by Fox, confirmed at 20 m by a second helper: 20 m: the block solver gives 15.3 dB one way at 20 degrees against 12.2 straight on (calculated, Gecko's run). That angle is sideways and for upright waves; a drone's downward angle is not solved.
 P1.3.17 | Loss climbs with tone: 20 cm concrete 12.6 dB at 1.6 to 2.4 GHz and 22.4 at 4.0 to 4.8 (model, calculated); hollow block 10.9 to 14.8 (measured by others). The low half of the band reaches further for people.
 P1.3.18 | 24 drawn hollow blocks give 10.8 dB on average, 7.8 to 13.8 (calculated); at the higher concrete share 10.0 to 17.1. So the same person behind two walls of the same kind can differ by more than 10 dB.
 P1.3.19 | Delay makes things behind a 20 cm wall look 12 to 25 cm deeper. Sideways shift at 45 degrees is 7 to 9 cm for er 2.5 to 5 (calculated). Both are under a person's width and can be corrected.
 P1.4.1 | The leak arrives at zero distance, 21 cells before a wall 1 m away, so it lands on no room. With 20 to 40 dB patch isolation it is 9 to 29 dB louder than the wall echo (calculated, isolation assumed), which the receiver must survive.
 P1.4.2 | The front face at 1 m returns about -49 dB of what we send with 5 dBi patches and reflection 0.3 (calculated). It is the 0 dB mark for the other strengths here.
 P1.4.3 | The back face is 25 to 45 cm later and -10 to -33 dB under the front for smooth slabs (calculated). It sets the floor for anything just inside the facade.
+P1.4.4 | solved by Fox, confirmed at 20 m by a second helper: 20 m: Hollow block rings at -12, -30, -34 and -47 dB at 0.25, 0.5, 0.75 and 1 m behind its own echo (calculated); this ratio is the same from 20 m.
 P1.4.6 | Named and measured in the scan: -25 dB
 P1.4.7 | Named and measured in the scan: -17 dB, the loudest false wall
 P1.4.8 | A wall 20 m off would appear at 1.3 m, on top of the front rooms, about 26 dB under our wall before antenna pattern (calculated). Our periodic simulation cannot show its true range. Answer: 4 MHz tone step, range 37 m.
 P1.4.10 | Window frames sit at the facade's own depth, so they stripe the outer wall line and not the rooms; a 5 cm metal bar is 16 to 20 dB under a flat wall (calculated).
 P1.4.12 | -34 to -52 dB, above the noise at 99 % of 255 places
 P1.4.14 | Floor and ceiling are level: an antenna beside the house gets no mirror echo from them (geometry). They reach us only through corners with walls, about 8 to 10 dB under a face.
+P1.4.15 | solved by Fox, confirmed at 20 m by a second helper: 20 m: A person behind the outer wall returns about -56, -62 and -66 dB against the outer wall's level echo for 1, 0.3 and 0.1 square metre (calculated).
 P1.4.16 | Not the limit for ground floor walls: 99 % of 255 places are 10 dB above it
 P1.4.20 | Crossing G502 and back through two or three inner walls costs 52 to 78 dB in walls alone plus spreading (calculated), near or under the noise. Not a source of trouble, and not a way to see the far side.
 P1.6.1 | 3.2 GHz gives a 4.7 cm cell, so 401 cells over the 18.74 m repeat and about 320 across 15 m (calculated). One sweep holds at most 401 numbers.
@@ -84,6 +93,7 @@ P1.8.12 | No path lines up: the east steel door spans 6.3 to 7.3 m along the wal
 P1.8.13 | Ruled out: No fault seen: rerun today, both sides go through the same code, and the 1 m scans put the outer wall at 1.02 m on east and west.
 P1.8.14 | Ruled out: No flip: east walls show at their mirrored depths with -37 and -38 dB of their own, which a flipped coordinate would not give (simulated).
 P1.8.15 | Ruled out: East and west have the same 2232 sender rows, the same walk from -0.5 to 11.9 m and 330 pairs per metre.
+P1.8.16 | ruled out by Fox, confirmed at 20 m by a second helper: 20 m: moot at 20 m: the riddle was the near scan's; ringing is -30 dB at 0.5 m and -47 at 1 m in hollow block (calculated).
 P1.8.17 | Ruled out: Noise is 72 dB under the wall echo on the east and 70 on the west (calculated, rerun). Same within 2 dB.
 P1.8.18 | The wall that matters is g_y_street0, 4.6 of the 8.1 m of scored east wall: margin +6 to -3 dB over the yard from east, +28 to +35 dB from west (simulated).
 P1.9.1 | Calculated: 4.7 cm with 3.2 GHz of bandwidth
@@ -109,16 +119,21 @@ P2.1.9 | Neighbour coated windows are in the G502 scene: east neighbour copy is 
 P2.1.10 | A house 15 m behind us copies at about -45 dB and 16 m deep (calculated), deeper than the 11.4 m house, so the outline alone throws it out.
 P2.2.2 | Joints under 1 cm are far below the 8 to 23 mm that counts as rough at our waves, so jointed paving acts like flat ground (calculated).
 P2.2.5 | A 3 cm pipe along the wall foot reads about -30 dB at 1.24 m inside, as loud as an inner wall (calculated). It moves to 1.51 m on the 2.3 m row and a wall does not, so compare rows.
+P2.2.6 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: a cover under the radar echoes from about 2.5 m, which with 4 MHz tones is far in front of the house and cannot fold into it (calculated).
 P2.2.12 | A wet 2 cm hose at the wall foot reads about -35 to -38 dB at 1.24 to 1.51 m inside (calculated), near inner wall levels. Same cure: its depth changes with row height.
+P2.2.13 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a dish cable at face depth echoes under a wet hose (-28 dB) and reads 0.14 m behind the face; the map is drawn only from 0.6 m, so it cannot be an inside wall (calculated).
 P2.2.20 | Dust costs under 0.7 dB there and back over 30 m: a Khartoum link measured up to 11.5 dB per km at 21 GHz in 83 m visibility, and our frequencies are lower (measured by others).
 P2.3.2 | A fixed peak at 0.42 m and -26 dB, present with and without the yard on both rows, fits the back face (20 cm block reads about 0.35 m). Treat the first 0.7 m as wall.
 P2.3.4 | Coated panes do not make the yard copy 20 dB louder: in front of G502 front windows it is 1 to 15 dB weaker than blank wall up to the 2.9 m row (simulated).
+P2.3.6 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a reveal corner answers within 0.3 m of the face, and lines are drawn only from 0.6 m in, so it cannot be taken for an inside wall (geometry).
 P2.3.14 | Physics, not measured by us: a steel garage door passes nothing, so everything behind it is drawn as not seen.
+P2.3.16 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a dish at 4 m reads 0.25 m in front of the face from 2.5 m, so its flash cannot be an inside mark (geometry).
 P2.3.20 | Cladding grooves under 8 mm are smooth for waves of 62 mm and longer, so they change nothing (calculated).
 P2.4.1 | Solved by an antenna with 40 dB of shielding
 P2.4.3 | Found: this is the main false wall of the garden. Its cure is still in test
 P2.4.8 | Found: this is the loudest false wall. Its cure is still in test
 P2.4.9 | Our 8 MHz step folds beyond 18.74 m; the farthest G502 object is about 17 m. A 4 MHz step moves the fold to 37.5 m at twice the sweep time (calculated).
+P2.4.15 | solved by Otter, confirmed at 20 m by a second helper: 20 m: ground copies of inner walls are lit through the garden wall, 21.8 dB two ways, on top of the straight path's own crossing (calculated).
 P2.4.18 | Solved by using the full band in one piece
 P2.4.20 | Calculated: four elements 8.75 cm apart give a second beam at 46 degrees at 4.8 GHz, none at 3.2 GHz. A clean beam straight ahead needs under 6.2 cm spacing.
 P2.5.1 | Ruled out for the yard: it stays at the same depth from any distance
@@ -127,21 +142,29 @@ P2.5.3 | Ruled out: Rows at 2.0 and 2.3 m put the yard copies at the same 2.09 a
 P2.5.4 | Ruled out: A flat wall mirrored by a flat wall is again flat, so it curves along the row exactly like a real wall (geometry).
 P2.5.6 | Ruled out for flat walls: 84 dB too weak
 P2.5.7 | Ruled out: The mirrored yard comes off the house and arrives from the front like a real wall; direction separates only what hits us from behind (simulated).
+P2.5.8 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: the ground paths now cross the garden wall and sit 21.8 dB down, and they were not the yard mirrors anyway (geometry).
 P2.5.12 | A copy does not show itself at coated windows: front windows -15 to -1 dB against blank wall below 3 m, back windows +2 dB, where I had predicted +20 (simulated).
+P2.5.13 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: police cannot move doors inside a house from 20 m, so the idea has no use for us (the row's own reason).
+P2.5.14 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: no screen is used at 20 m (geometry).
+P2.5.15 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: wet ground raises a ground path about 9 dB, but the path crosses the garden wall (21.8 dB), so it stays weaker and is no usable flag (calculated).
 P2.5.18 | Works only for echoes that hit the antenna from behind
 P2.6.1 | Settled: needed, but does nothing against the main false walls
 P2.6.2 | Settled, same as above
 P2.6.6 | Ruled out: we may not touch the house
 P2.6.7 | Ruled out: we may not touch the house
 P2.6.8 | Ruled out: we may not touch the house
+P2.6.10 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a ground floor wall up to 3 m gives no single mirror echo to an antenna above 3 m, so drone rows see it only by edges and corners (geometry).
 P2.6.11 | Tilting 20 degrees up cuts the ground corner path 17 dB more and a wall ahead 2.3 dB (calculated with the 65 degree beam). It does nothing to the mirrored yard.
 P2.6.13 | Ruled out: Inner wall (1 reflection) and yard copy (3 reflections) both flip circular polarisation the same way, and the simulated scan showed no gain.
+P2.6.14 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: a copy and a wall that arrive from the same direction look the same to any array, and the curtain it might help is gone at 20 m (geometry).
 P2.6.15 | Four elements 8.75 cm apart can hold a null 63 degrees down: median 20 dB, 15 dB in 9 of 10 draws with 1 dB and 10 degree errors (calculated pattern; gain in the picture untested).
 P2.6.16 | Ruled out: The mirrored garden wall arrives from straight ahead like the walls we want, so a null there removes those walls too (geometry).
 P2.6.17 | Ruled out: A receive time gate cannot help: the yard copy has the same delay as a wall 2.08 m inside (simulated).
 P2.6.18 | Ruled out: A coded pulse can be quiet at a chosen delay only for everything at that delay, the real wall included (same delay, geometry).
 P2.6.19 | Tone step 4 MHz in place of 8 MHz moves the fold from 18.74 to 37.47 m and doubles the sweep time (arithmetic).
+P2.6.20 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: the ground path is 23 cm longer from 2.5 m and 54 cm from 6 m, so no height cancels it across the band; it is also 21.8 dB down behind the garden wall (calculated).
 P2.7.3 | Ruled out for the yard, same reason as P2.5.1
+P2.7.5 | ruled out by Raven, confirmed at 20 m by a second helper: 20 m: a screen is not needed with nobody in the garden; subtracting two passes would still need positions repeated to about 1.3 mm, which a man walking 20 m away will not do (calculated).
 P2.7.6 | Simulated: even a perfect model of the outside showed only 18 % of walls at 20 % wrong from the old distance. Limit picked with the true plan, so best case.
 P2.7.18 | Ruled out: Cancelling the wall echo in hardware does not touch the false walls, because they arrive 2 m and more later than the wall itself and are not the wall echo (geometry); it can only help receiver range.
 P2.7.19 | Ruled out: Moving the radar does not move the false mark: the mirrored yard stays at one depth from any distance or height, unlike a telescope speckle (which fell 20 to 50 times with field rotation, measured by others).
@@ -160,16 +183,26 @@ P2.8.17 | Rules were tuned on the scans they were scored on, and about 12 garden
 P2.8.18 | Fixed: opposite sides are joined now
 P2.8.19 | Folding was found late: with a tone every 8 MHz everything repeats at 18.74 m, and a wall 25.21 m away came back inside the house (calculated and simulated).
 P2.9.6 | Settled: 0 dB against the main false walls
+P2.9.7 | ruled out by Raven, confirmed at 20 m by a second helper: 20 m: a curtain behind the antennas cannot remove the garden copy, which arrives from the front: from a 2.3 and 2.8 m pole the garden-wall copy is still there: at the garden depth 2.49 m, lanes with n
+P2.9.12 | solved by Raven, confirmed at 20 m by a second helper: 20 m: two men at two distances cost no extra walking; one man walking the loop twice costs about 8 minutes at 1 m/s for a 15 by 11.4 m house (calculated).
 P2.9.13 | From the maker's sheet: 5.8 kg for 1.2 by 1.2 m of foam
+P2.9.19 | ruled out by Raven, confirmed at 20 m by a second helper: 20 m: there is no screen at 20 m; the garden copy it was meant for comes from the front at -39 dB (west, simulated).
 P2.10.14 | Simulated, limit picked with the true plan: a 1 cm wrong outside model gains nothing without a refit. Refitting shift and strength per standing place recovers a pure 1 to 3 cm shift (76 %).
 P2.10.17 | Done on every score: 0 % shown, as it should be
 P3.1.4 | Ruled out: we may not touch the house
+P3.1.10 | ruled out by Raven, confirmed at 20 m by a second helper: 20 m: standing inside the garden wall is not the setup; the order is 20 m outside it.
+P3.2.1 | ruled out by Raven, confirmed at 20 m by a second helper: 20 m: a 0.2 m row from 20 m is behind the garden wall: the line to anything low must go through it (two way loss over the wall 47 dB, through about 25 dB assumed) (calculated).
 P3.2.2 | Chest height 1.2 m sees doorways only weakly, 3 to 5 dB below the wall, while rows at 0.5 and 0.8 m see them 9 to 18 dB below (simulated, two doorways on G502 west, 1 m out).
 P3.2.3 | A 2 m row is bad for doorways: at 2.0 m the doorway is 5 to 6 dB quieter than its wall, at 2.3 m not at all, because we hear the wall above the 2.1 m door (Crane, simulated).
 P3.2.6 | To hear an upper floor wall's mirror echo the antenna must be at that height, 3.5 to 7 m: a vertical mirror sends a rising ray further up, so none returns from below 3.2 m (geometry, signed).
+P3.2.8 | ruled out by Raven, confirmed at 20 m by a second helper: 20 m: a unit set on the roof touches the house and is not the 20 m setup.
 P3.2.10 | Ruled out: No single height cancels the ground over 1.6 to 4.8 GHz: the extra ground path is about 2 h1 h2 / R, 0.3 m for a 1.2 m antenna and 1 m for a 4 m one (target 0.5 m high, 4 m away), far more than the 4.7 cm cell, so it is a separate echo and no null (calculated).
 P3.2.11 | Not every height below the door head keeps doorways as holes: at 1.5 m the doorway is only 2 dB below the wall or even 1 dB above it (simulated, two doorways on G502 west), so doorway rows belong at 0.5 to 0.8 m.
+P3.2.12 | ruled out by Raven, confirmed at 20 m by a second helper: 20 m: a tilt from the ground does not help at 20 m: the upper floor at 5 m height is only 8 degrees above a 2 m antenna (calculated).
 P3.3.3 | Stop and go is what people need: walls come from the walk, still people need the radar at rest for seconds to minutes because breathing is one cycle in 3 to 6 s (source read by the team).
+P3.3.6 | ruled out by Raven, confirmed at 20 m by a second helper: 20 m: a drone bumper on the wall touches the house and is far from the 20 m setup.
+P3.3.7 | ruled out by Raven, confirmed at 20 m by a second helper: 20 m: a rail along the facade is not possible from outside the garden wall in an arrest setup: the walk is 15 m or more at 22 m from the house.
+P3.3.11 | ruled out by Raven, confirmed at 20 m by a second helper: 20 m: a 0.5 m arm gives 2.1 degrees at 27 m and a sharpness of 1.3 m, against 0.63 m for a 2 m row and 6 cm for a 20 m walk (calculated).
 P3.3.14 | Ruled out: A second pass at another distance does not remove the mirrored yard, which keeps its depth inside (simulated); it can only expose the screen's own echo.
 P3.3.17 | Echo-only correction keeps people up to about 1 mm of sway at a cost of a third of their power and degrades from 2 mm (simulated, older edges), so a parked unit needs a solid base.
 P3.4.5 | Ruled out: UWB ranging on phones and a DW3000 kit had mean absolute errors under 20 cm with spread up to 25 cm (measured by others), over thirty times the 3.6 mm needed.
@@ -269,9 +302,11 @@ P4.10.16 | Simulated, limit picked with the true plan: a second program gives 0.
 P4.11.1 | Very few: 99 % of 255 ground floor wall places on G502 stand over 10 dB above receiver noise from their better side, and all six inner walls have an echo (simulated, noise calculated).
 P4.11.4 | Guessing walls from house habits alone showed 0.0003 of wall metres at both 5 % and 1 % wrong (made-up villas); 0.03 and 0.01 were only predictions. A guess cannot fill the gap.
 P4.11.8 | Ruled out: Counting walls by sending through the house failed: 1, 2 and 3 walls give -9, -19 and -24 dB with spreads of 4 to 6 dB, not the 2 spreads needed (full field from above, simulated).
+P5.1.8 | solved by Mole, confirmed at 20 m by a second helper: 20 m: a round arched opening 2.1 m at the crown dips like a square one: 15 and 11 dB at rows 1.2 and 1.5 m in the middle, within 1 dB with the mean head height (calculated, flat model, no noise).
 P5.1.9 | Telling a shut glass door from a shut steel door by its echo fails: after a free depth shift they differ only 24 dB under the wall echo, at the clutter level, and by 3 dB in strength (calculated).
 P5.1.15 | A 0.9 by 0.6 m hatch at 1.0 to 1.6 m dims rows 1.2 and 1.5 by 5 dB and rows 0.5 and 0.8 by under 0.5 dB (calculated), so the rows tell a hatch from a door.
 P5.1.16 | A thin cloth curtain echoes about 17 dB under block wall and lets nearly all through (calculated), so it reads as an open doorway. We therefore write 'opening', never 'door open', when nothing else shows.
+P5.2.1 | solved by Mole, confirmed at 20 m by a second helper: 20 m: a leaf at 90 degrees shows the front only its edge, about 22 dB under block wall and at the hinge side, so the flat model still dips 15 and 11 dB at rows 1.2 and 1.5 m in the middle of the gap (
 P5.2.6 | Ruled out: A lock bolt is smaller than the handle, whose echo is already 17 to 23 dB under block wall (calculated). Radar sees shut, never locked; the picture must not say locked.
 P5.2.11 | A 1.4 m double door with one leaf shut dips 12 to 13 dB at rows 0.8 to 1.5, against 16 dB both open and 7 to 8 dB both shut (calculated). It reads as open; which leaf is unknown.
 P5.2.12 | A glass slider half open, 0.45 m of air beside 0.45 m of glass, dips 0.1 to 0.9 dB on all four rows (calculated): the glass fills it. Not findable by the dip.
@@ -279,24 +314,31 @@ P5.2.15 | A metal chair or washer 0.5 m behind an open doorway fills the gap at 
 P5.2.19 | A metal shutter passes nothing (calculated), so nobody and nothing behind that window can be seen through it. We mark the window as blocked and scan from another side.
 P5.3.4 | A 5 cm wood frame echoes 29 dB under block wall, under the clutter, and 23 dB under the wood leaf beside it (calculated). Not a mark.
 P5.3.5 | Ruled out: Aluminium and steel both reflect almost everything at these frequencies, so the echo cannot say which metal a frame is. The frame's own strength is a separate test.
+P5.3.6 | solved by Mole, confirmed at 20 m by a second helper: 20 m: a lintel echoes like wall. Row 2.3 m loses 3.7 dB over an open door and row 2.8 none (calculated, two scripts). So rows over the garden wall read the lintel and cannot say whether the door under
 P5.3.7 | A row near 3 m passes above the door and shows 0 dB dip (modelled), so it is a clean reference for the low rows; this needs a taller pole.
 P5.3.8 | A shut 40 mm wood leaf reflects -13.7 dB against -6.9 dB for block wall, averaged 1.6 to 4.8 GHz (calculated): weaker but not absent.
+P5.3.9 | solved by Mole, confirmed at 20 m by a second helper: 20 m: a flat 4 cm table edge is 37 to 38 dB under block wall and a standing wood door edge 5 cm wide 22 dB under (calculated, focused, no noise). Neither looks like the edge of a doorway.
 P5.3.10 | Ruled out: Handle -22, hinge -27, lock box -17 dB against block wall, all 10 to 20 dB under the wood leaf around them at the same depth (calculated). Not usable marks.
 P5.3.12 | The two faces of a 4 cm leaf are 6 cm apart in path, 1.2 depth cells, so they do not separate as two echoes; they only shape the echo over frequency (calculated).
 P5.3.15 | A louder thing 0.5 m behind turns the low-row dip into a bright spot and can hide the door; at 1 m or more depth separates it and the dip stays 12 to 13 dB (calculated).
+P5.3.16 | solved by Mole, confirmed at 20 m by a second helper: 20 m: a wood leaf takes 2 to 7 dB from a signal going through and back, depending on the wood assumed (ITU 1.9 dB, villa door 6 to 7, Finch), and a steel leaf takes all of it (calculated).
 P5.3.17 | Ruled out: A floor threshold is at most 13 mm high by code and a 1 cm metal strip echoes 18 to 37 dB under wall (calculated). Not a usable mark.
 P5.4.2 | Furniture within 0.6 m of a wall raises false door marks from 10.4 to 14.6 % of solid places (4166 places, four simulated villas). Real but small.
 P5.4.3 | A 1.2 m wall mirror echoes 8 to 12 dB over block wall; a 0.6 m mirror ranges from 4 dB under to 11 dB over by antenna row (calculated), so a small one can read slightly weak. Behind it is unseen.
+P5.4.5 | solved by Mole, confirmed at 20 m by a second helper: 20 m: a 10 cm niche 0.9 by 2.1 m makes no dip at rows 1.2 and 1.5 m because it stays inside the depth gate, but row 2.3 m drops 3.6 dB (calculated). So the low-row rule calls no door there; a pole-onl
 P5.4.8 | A fridge echoes about 10 dB over block wall and passes nothing (calculated). It never looks like a gap but it can hide one completely; that stretch is marked unseen.
 P5.4.10 | Where a crossing wall meets the line, 14.6 % of solid places are marked as doors against 12.3 % elsewhere (652 and 3514 places, simulated). A small effect.
 P5.4.11 | Yes: steel and glass doors echo louder than block wall, and a shut wood door ranges from about the same to 9 dB weaker (calculated), so a shut door can pass a weak-stretch rule.
 P5.4.12 | Yes: a mirrored garden wall foot and a neighbour path fall on wall depths and are counted as walls (simulated, proven by range). Marks at those depths are flagged.
+P5.4.18 | solved by Mole, confirmed at 20 m by a second helper: 20 m: none are missed for doors in walls facing a side: the far walk runs from 0.5 m before one corner to past the other, so every such door has an antenna position level with it (geometry). Doors in
 P5.5.6 | A thermal camera shows surface temperature only, so it cannot show an inner door (FLIR). Seal calculated that outer walls may still show which rooms are cooled.
 P5.5.8 | Ruled out: Knowing every room has a door gives no place: guessing with no radar finds 0.113 of doors with as many marks as real doors (made-up villas).
 P5.5.9 | The UAE fire code of 2011 sets exit door openings at 915 mm clear or more. Our villa doors run 0.65 to 2.0 m. A width helps check a mark, not place it.
 P5.5.14 | The code gives exit widths (915 mm) and stair limits (rise 100 to 180 mm, tread at least 280 mm), not where inside a villa a door goes. So it cannot locate doors.
 P5.6.4 | Steel step corners echo about 16 dB louder than bare concrete ones (calculated): the first step is about 5 dB over block wall at rows 1.2 and 1.5 m but about 5 dB under it at 0.5 m. Open risers are not covered.
+P5.6.5 | solved by Mole, confirmed at 20 m by a second helper: 20 m: a 1 or 2 cm marble tile on concrete echoes 2.0 and 0.8 dB over bare concrete, thick marble 1.2 dB (calculated, two layers, flat face). A tile does not change what a step or floor corner gives by
 P5.6.7 | Ruled out: The slab under the steps tilts 32 to 42 degrees; a mirror echo needs the antenna along its tilted-down face, far below any ground antenna outside (geometry). Only its edges could echo.
+P5.6.13 | ruled out by Mole, confirmed at 20 m by a second helper: 20 m: the height cell at 27 m is 0.79 m with rows 1.2 to 2.8 m and 0.26 m with a drone up to 6 m (calculated). One stair step is about 0.17 m, so a climber cannot be followed step by step.
 P5.7.4 | A coffee table board alone echoes 22 to 30 dB under block wall, while the surroundings are only 10 to 24 dB under (calculated). We will not report it from its echo.
 P5.7.28 | Ruled out: A carpet lies flat, so its mirror echo goes away from antennas at the side (geometry: horizontal surface, seen at a shallow angle). It is not reported.
 P5.8.7 | Ruled out: Material cannot be read from echo strength: chipboard -9.3 dB, shut wood door -9.6 dB, mattress -9.9 dB are the same number (calculated). Marble (-5 dB) and metal (0 dB) sit higher, but a smaller or turned face overlaps them.
@@ -309,10 +351,12 @@ P5.9.7 | 20 cm of foam returns -35 dB and costs 0.1 dB to pass (calculated, eps 
 P5.9.8 | 25 cm of packed books returns about -12 dB and costs about 12 dB two ways (calculated, assumed eps 2.6 and loss 0.05): a full bookcase weakens what stands behind it.
 P5.9.9 | 10 cm of water costs 57 dB two ways and returns -2 dB (calculated): a tank or aquarium is a bright face and nothing behind it can be seen through it.
 P5.9.10 | A flat face mirrors: seen straight on it is strong, turned away it sends the echo elsewhere, so it is only found from places facing it (calculated model; our simulator overstates faces under 0.3 to 0.7 m).
+P5.9.11 | solved by Bat, confirmed at 20 m by a second helper: 20 m: a round side (radius 15 cm, 1 m high) stays 11 dB under a flat 30 cm face aimed at us (10 against 21 dBsm, calculated, metal); both are far field at 22 m, so the gap holds, and both fall by the
 P5.9.15 | The floor corner matters only for pieces below the antenna: it adds 11 to 16 dB for a 0.85 m washer at the 1.2 and 1.5 m rows, and under 1 dB for tall pieces or low rows (calculated, 2 m).
 P5.9.18 | The wall behind a sofa looks 5 cm deeper and behind a mattress 23 cm deeper (calculated from eps 1.6 and 2.5). A sofa shift is at our 4.7 cm cell, so it is a weak cue.
 P5.9.19 | A wet towel (2 mm of water) returns almost like metal (-0.6 dB) and costs 23 dB two ways (calculated): it can pose as a metal object and hide what is behind.
 P5.9.20 | A 40 cm box of clothes returns -22 dB of a mirror and costs 2.7 dB there and back (calculated, eps 1.3 assumed): faint, and it hides little.
+P5.10.4 | ruled out by Bat, confirmed at 20 m by a second helper: 20 m: shadows from sending through the house need a unit on the far side, and neighbours stand there (mission fact); with both units on the front there is no through line (geometry).
 P5.11.3 | Unknown is counted apart in the frozen door solver (a wall its rows cannot show is 'cannot tell'); the run of 2026-12-22 had zero such doorways out of 32 (simulated).
 P5.11.12 | About 11 pieces per villa in the old 27 villas (293 in all) and 18 on the G502 ground floor (simulated houses, not real counts).
 P5.11.13 | The frozen door test used G502 to G505: open doorways exist only in G503 (4) and G504 (5) (simulated, scored once).
@@ -321,17 +365,23 @@ P5.11.16 | Chance is written for the door test: 0.5 means no better than a solid
 P6.1.1 | Breathing moves an adult chest about 1 to 12 mm (a figure this paper quotes from earlier work, not its own measurement), against our 6 to 19 cm waves. It is our main sign for a still person.
 P6.1.2 | Ruled out: Heartbeat moves 0.01 to 0.5 mm against 1 to 12 mm for breathing (quoted by the paper), typically about 20 dB weaker. At 1 microwatt most sitting people's breathing is already missed, so the heart is out at this power.
 P6.1.7 | Walking is the easiest sign: through 10 and 20 cm solid concrete a walking person was still detected (measured by others, 1 W radar, far above our power).
+P6.1.11 | ruled out by Bat, confirmed at 20 m by a second helper: 20 m: a body shadow needs a link through the house to a unit on the far side; neighbours stand there and both units are on the street front (mission fact, geometry).
 P6.1.12 | Ruled out: Body heat: thermal cameras cannot see through walls (maker's own statement). It can't help from outside a shut house.
 P6.1.18 | Metal on clothes adds little: even a 5 cm square plate face on is -20 dBsm, 16 dB under an adult body at about -4 dBsm (calculated), and it says nothing about who wears it.
+P6.1.19 | ruled out by Bat, confirmed at 20 m by a second helper: 20 m: we cannot say armed or not. A rifle sits on a body that echoes more; the sideways cell at 27 m is 6 cm with a 20 m walk but 1.5 m for a standing unit with antennas 0.85 m apart, which is how peo
 P6.2.4 | A walker is found more easily than a still person: through concrete walls walking is seen where standing with held breath is not (measured by others).
 P6.2.20 | Two close people: the cleanup that drops a mark beside one 20 times stronger would delete a sitter beside a stander in 64 % of pairs and a lying one in 79 % (simulated, Wolf), so we do not use it.
 P6.3.1 | Adult baseline: body echo -8.5 to +0.2 dBsm at 2.9 GHz (measured by others, one 91 kg man, 1958).
 P6.3.10 | Breath held: a standing person was still seen through 10 cm concrete and cinder block, a sitting one was not, and through 20 cm concrete neither (measured by others, 1 W). We have far less power.
+P6.3.11 | solved by Bat, confirmed at 20 m by a second helper: 20 m: panting at 0.42 Hz still reads 25 dB under 0.25 Hz in our 0.20 to 0.33 Hz search, whatever the distance; we search 0.12 to 0.90 Hz (0.3 dB more noise alarm level). Calculated; not yet changed in
+P6.3.12 | solved by Bat, confirmed at 20 m by a second helper: 20 m: a sleeper at 0.15 to 0.18 Hz reads 8 to 11 dB weak in our search band at any distance; a 0.12 to 0.90 Hz search gets it back. Calculated; not yet changed in the frozen rule.
 P6.3.14 | Thick clothes cost about 0.7 dB two ways (calculated, 2 cm dry cloth), and a sweatshirt did not spoil breathing readings in a test at 26.5 GHz (measured by others). Not a problem.
 P6.3.15 | Calculated: a dry 4 cm blanket costs 0.6 dB two ways, a sweat-soaked one about 12 dB. Measured by others at 26.5 GHz: breathing read well from a lying person under a blanket.
 P6.3.16 | Under water the body is gone: 10 cm of water costs 57 dB two ways (calculated). Only a head and shoulders above the water could echo, and a ripple on the surface.
+P6.3.18 | ruled out by Bat, confirmed at 20 m by a second helper: 20 m: two people side by side fall in one mark (cell 1.5 m sideways for a standing unit, 1.9 m in depth at 80 MHz, calculated), and no radio sign says who is who. We report neither role nor count.
 P6.4.1 | Near the outer wall is the best case: echo is from one block wall only and 1 m standoff adds about 2 to 5 dB over the old distances (calculated from saved runs).
 P6.4.11 | A closed steel lift car passes nothing: 1 mm of steel would absorb over 1000 dB (calculated, skin depth 7 um). Only door gaps could leak. Draw a lift as unknown.
+P6.4.18 | solved by Bat, confirmed at 20 m by a second helper: 20 m: at 8 MHz steps a walker 8 m in front of the antennas is drawn 5 m inside, about 45 dB over our person. At 4 MHz nothing in front folds in, but walkers 0.4 to 15 m behind still do, up to 20 dB ov
 P6.5.8 | Calculated: 1 m from the wall gives 5 dB more, 0.5 m gives 8 dB. Not enough alone
 P6.5.10 | For standing people the best 4 of 32 places hold 99 % of the summed echo (middle value, G501, simulated). More places matter for finding those 4, not for adding the rest.
 P6.5.11 | The best place is 12.5 dB over the average place (middle value, standing, G501, simulated), so one lucky side carries a person.
@@ -359,6 +409,8 @@ P7.1.10 | General rule, not this house: a Dubai villa stair needs riser 100 to 1
 P7.1.11 | General rule, not this house: Dubai villa stairs need at least 2.3 m head room over the stair line (secondary summary of Part K, clause K.5.5); Abu Dhabi dwellings 2.03 m. It limits where a stair can sit under a slab.
 P7.2.2 | General rule, not this house: a separate guest entrance into the majlis is shown in government plans from 1974 and 2000 and in folk houses with two entrances (two papers). So a second front door is expected, not a mistake.
 P7.2.12 | General rule, not this house: an outside dirty kitchen is shown in a 1974 government plan and described by an interviewee for present homes (paper read in part). So a person cooking may be in an annex, not in the house.
+P7.3.18 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: sound from rooms arrives 27 dB weaker than at 1 m from spreading alone, with a garden wall and street noise between, and two phones against the wall are not possible from outside the garden (cal
+P7.3.19 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: cars and shoes at the door are behind the garden wall from across the street: sight reaches the house only above about 2.6 m (calculated).
 P7.5.1 | Exact-plan track, not allowed yet: today's echo fit cannot see an added wall: one made-up wall beat the true plan in 12 to 76 % of 200 tries per villa (simulated, raw scans).
 P7.5.2 | Ruled out: Exact-plan track, not allowed yet: with today's fit a removed wall cannot be seen: the plan with one inner wall taken out beat the true plan in 33 to 62 % of cases in G501 to G505 (simulated, stored scans). This score only; a new score needs a new test.
 P7.5.3 | Exact-plan track, not allowed yet: today's echo fit cannot see a moved wall: 0.7 m moves beat the truth in 8 to 50 %, 1.5 m in 8 to 62 % (simulated, five villas, raw scans).
@@ -406,6 +458,8 @@ P7.10.8 | Against 200 plans from the second generator the true plan ranks 10, 1,
 P7.10.9 | Two plans copied from real Abu Dhabi drawings, stretched to the outline, fit 2.6 to 5.3 dB. One of them beats the true plan in G503; the true plan beats both in the other four (simulated).
 P7.10.10 | Another house's radar data does not point to that house: in the 5 by 5 table the plans rank 6 to 198 on other houses' data, and in 3 of 5 houses some other house's plan ranks better than the own one (simulated).
 P7.10.11 | On noise only the G502 true plan came first in 1 of 40 draws, median rank 118, winners fit 2.3 dB against 6.6 to 8.9 dB on the simulated scans. The match does not invent a fit from noise.
+P7.10.12 | ruled out by Ant, confirmed at 20 m by a second helper: 20 m: moot, the order is live measurement only, no house plans. Earlier, from 1 m or as noted: G501 to G505 as they are: first place once. These five are practice villas and nothing was tuned on them.
+P7.10.13 | ruled out by Ant, confirmed at 20 m by a second helper: 20 m: moot, the order is live measurement only, no house plans. Earlier, from 1 m or as noted: G506 to G540 have no traced scans for this match. Trace them and rerun; expect first place in about 1 of
 P7.10.14 | G401 to G440 stay closed until the rule is frozen and practice villas pass; none of my runs opened them.
 P7.10.16 | Ruled out: The lead in dB can't serve as trust: wrong winners lead by 2.0 to 3.7 dB over the true plan, the right winner led by 0.16 dB (simulated).
 P7.10.17 | Metres right after the match: 3.4, 28.1, 0.0, 6.9 and 7.8 m for G501 to G505, out of 46.8, 28.1, 49.9, 51.0 and 47.0 m (simulated).
@@ -461,17 +515,29 @@ P8.9.2 | Simulated: 8 million rays per sender are needed; behind two inner walls
 P8.9.4 | The paths are traced at one tone, 3.2 GHz, and all 401 tones are summed from the delays, so tracing fewer tones saves no ray work
 P8.9.14 | Computed on a stored G502 west scan after focusing: 6 or 7 of 117 patterns hold 99.99 % of the energy and 1 holds 99 %, all of it the outer wall. Low rank says nothing about saving rays for weak echoes
 P8.9.17 | Measured: front scan 12.5 GB, side scan 5.2 GB, people test 2.6 GB on a 22.5 GB card; OPTIX and CUDA launch errors mean the card is full
+P9.1.20 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: supply noise marks where wiring is live, not where a person is, and is 16 dB weaker from 22 m than from 1 m (calculated): not part of the mission.
+P9.2.1 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: a phone mast still has 7 m distance cells wherever we stand, and the echo stays far under the direct signal (calculated, mast level assumed)
+P9.2.2 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: an 8 MHz TV channel gives 19 m cells at any standoff: it could not even split the yard from the house (calculated)
+P9.2.3 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: a 1.5 MHz digital radio block gives 98 m cells at any standoff (calculated)
+P9.2.6 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: a radar passing every 4 to 12 s (assumed) is too slow for breathing from any standoff (calculated)
+P9.2.7 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: a 25 kHz police radio channel gives 6 km cells at any standoff (calculated)
 P9.2.12 | Ruled out: Sun heat moves through 20 cm block with a time constant of about 2.3 hours (calculated) and drowns any trace of a person; it gives no live picture
 P9.3.1 | Ruled out: A microphone on the wall touches the house, which hex ruled out; also a voice of 60 dB inside is about 15 dB outside, under night noise (calculated)
 P9.3.2 | Ruled out: Many wall microphones are still contact with the house, ruled out by hex, whatever the array gain
 P9.3.3 | Measured by others, 28,000 to 47,000 USD vibrometers at 3 m: speech on a double-pane window gave 0.08 % of words (3.7 % best); through the glass onto an inside object, 15 % average.
+P9.3.7 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: speech through block is about 17 dB at 125 Hz just outside (calculated, mass law) and about 21 dB weaker again at 22 m (calculated), so nothing is heard
 P9.3.8 | Ruled out: Knocking touches the house and warns those inside; hex ruled touching out
 P9.3.9 | Ruled out: Knocking a pipe is contact with the house and alerts the people in it, both unacceptable for a raid
 P9.3.10 | Ruled out: A loud sweep tells the people inside that somebody is outside, and the echo of a room must cross the block twice, about 90 dB down (assumed 45 each way)
 P9.3.14 | Ruled out: Measured by others through a 4.3 cm wooden door with transducers on it: still persons at 2 m with marginal signal. Contact is ruled out and block is far heavier
 P9.3.16 | Ruled out: Impact echo measures thickness by striking and touching the wall; hex ruled that out, and thickness can be read at a window reveal
+P9.3.19 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: a compressor echo from inside is 86 dB or more under its direct sound through block (calculated by mass law); 22 m of distance does not help
+P9.3.20 | solved by Seal, confirmed at 20 m by a second helper: 20 m: silence is never empty: with assumed levels breathing is about -30 dB just outside the wall and about 21 dB lower again at 22 m (calculated)
 P9.4.6 | Glass stops the body's long-wave heat, so a camera sees the pane and its reflection, not the person behind a shut window; an open window or gap is different
 P9.4.9 | Yes, ordinary window glass is opaque to the 8 to 14 micrometre band of thermal cameras, so nothing behind a shut window is seen directly
+P9.4.16 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: round-the-corner imaging needs a lit surface inside that the camera sees; from 20 m a shut house shows none
+P9.4.18 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: two 3.4 cm block shells cost 82 dB one way at 100 GHz and 356 dB at 300 GHz (calculated); 20 m only adds to it
+P9.5.4 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: with detector and person 22 m apart instead of 3 m the muon rate through both falls about 54 times before counting the flatter angle: 3.2 hours becomes 172 hours or more (calculated)
 P9.5.5 | Ruled out: A 70 kg person at 3 m pulls with 5e-10 m/s2 (calculated), half a reading step of a CG-6 field gravimeter and 100 times under its 5 microGal repeatability (maker's figures)
 P9.5.7 | Ruled out: Rebar detectors work only within a few centimetres of the surface, which is touching the house
 P9.5.15 | Ruled out: A blower-door pressure test seals a fan in the door and touches and alerts the house; not possible before a raid
@@ -489,10 +555,12 @@ P9.9.6 | Time cost for our own radar is known: 32 places at 120 s is 64 minutes 
 P9.10.5 | Ruled out: A spider feels vibration through a web it touches; ours would need pickups on the house, which hex excluded.
 P9.10.6 | Ruled out: Ant and slime mould methods are search recipes over data we already have; 0 of 199 people with summed echo under 20 were found, so better search cannot create missing signal (simulated).
 P9.10.12 | Ruled out: Elastography needs a push inside the object and a fast view of the wave; pushing a house is contact and its furniture carries no shear wave to read.
+P9.10.16 | ruled out by Crow, confirmed at 20 m by a second helper: 20 m: signals the house sends give distance cells of 7.5 m at 20 MHz and 0.94 m at 160 MHz (calculated), our radar 4.7 cm; they cannot draw walls. Movement listening is the router row, not this one.
 P9.10.18 | Radio telescopes combine many spacings and clean sidelobes; our image already sums all antenna pairs, and cleaning cannot remove the yard echo because it is a real path, not a sidelobe (simulated, signed decision).
 P9.10.19 | Ruled out: Room acoustics shape estimation puts source and microphones inside the room; we are outside and may not enter, so its condition fails.
 P9.10.23 | Ruled out: Archaeology radar drags an antenna over the ground it images, close and in contact; the matching setup for us is 5 cm from the wall, which hex ruled out.
 P9.10.25 | Weld testing fires every element and focuses on every point from the full record; our imager already does this delay-and-sum over antenna pairs, so there is no new gain to take from it.
+P9.10.26 | ruled out by Crow, confirmed at 20 m by a second helper: 20 m: mine clearing confirms a hit with a second physics; from 22 m none reaches a still person or a shoe (thermal stops at glass and block, lasers see outside or sound only, geophone needs footsteps)
 P9.10.28 | Ruled out: Safe cracking listens with a contact pickup on the door, which is touching the house, excluded by hex.
 P9.10.29 | Calculated, best case (breathing in step, 8 receive chains, 32 places): a second round lifts lying from 0.25 to 0.46; six false hints leave 0.29. Weaker detector: 0.34 and 0.28.
 P10.1.11 | Tolerances in use: walls 0.25 m, people 1 m; a change of either after a result would change the score, so both belong in the frozen file.
@@ -527,6 +595,7 @@ P10.4.15 | Spread between seeds is large: five refits of the wall rule gave wron
 P10.4.16 | Spread between houses is large: standing people found 22 of 44 in G501 and 51 of 65 in G502 (simulated).
 P10.4.19 | Failures are recorded: the handover lists closed methods with their numbers, including ten filters on the same echoes.
 P10.5.3 | MIT Lincoln Lab imaged a moving person behind 10 cm solid concrete at video rate (their paper, abstract and results opened), and NIJ lists hand units on sale. Xaver 1000 and DARPA VisiBuilding are known here only from summaries.
+P10.5.7 | solved by Gecko, confirmed at 20 m by a second helper: 20 m: noise alone still doesn't cap walls: an inner wall 5 m inside stands about 44 dB over noise at 1 microwatt, 19 dB through the garden wall (calculated). Clutter is untested.
 P10.5.10 | Wall work used G501 to G505 only (five practice villas of one generator). The final test needs 40 unseen villas, and 300 to bound false people near 1 % (0 in 40 still allows 7.2 %).
 P10.5.11 | hex set the 99 % pass mark. The 0.25 m wall tolerance is ours. Rules and limits are to be frozen and hashed before the 40 test villas are scanned, and that freeze has not happened yet.
 P10.5.12 | Simulated: in 2 of 4 test villas the frozen wall rule drew nothing. Lying people were found 3 of 108 times at best (32 places, simulator people too loud).
@@ -594,6 +663,7 @@ P11.1.11 | NIJ says every operator needs instruction from vendor or experienced 
 P11.2.6 | Ruled out: Not our product: rubble search has dedicated breathing radar (FINDER, a heartbeat under 9 m of debris, tested by NASA and DHS), and our villa mapping assumes standing walls.
 P11.2.15 | For area searches such as a warrant NIJ rates speed Low to High, false marks Medium and misses Medium to High (section 5.4), so a slower multi-place scan may be acceptable here first.
 P11.2.20 | Ruled out: It cannot prove a house empty: most still people are missed (simulated) and hidden places exist, so the screen may only say nobody detected, with the unchecked areas.
+P11.3.5 | solved by Gecko, confirmed at 20 m by a second helper: 20 m: with 25 mW, at 15 and 120 s a place: seen over the garden wall, sitting 0.46 and 0.86; through it, 0.01 and 0.04; standing through it 0.19 and 0.53. Calculated, noise only, simulated bodies.
 P11.3.12 | A scan is a past moment, and a 64 minute scan can be an hour old; every mark needs seconds since last heard, and old marks fade.
 P11.3.15 | Losing places lowers standing found from 0.70 to 0.57 to 0.65 for one side and 0.38 to 0.55 for two sides (120 s, simulated, calculated); sitting falls to 0 to 0.08. A dead unit's sides must show as unknown.
 P11.4.3 | No switch is needed: both floors fit one screen, and Few lists 'exceeding the boundaries of a single screen' as his first dashboard fault.

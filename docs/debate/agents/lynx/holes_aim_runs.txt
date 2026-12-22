@@ -1,0 +1,5 @@
+west  | full 1.6-4.8 | tones 401 | shown 0.35 wrong 0.21 of 18.4 m drawn | walls moved 1 m 0.00 | walls cut 7.1 m
+west  | 1.6-4.4 | tones 351 | shown 0.35 wrong 0.21 of 18.4 m drawn | walls moved 1 m 0.00 | walls cut 7.1 m
+west  | 2.0-4.4 | tones 301 | shown 0.36 wrong 0.21 of 18.4 m drawn | walls moved 1 m 0.00 | walls cut 7.1 m
+west  | mobile out, zeros | tones 194 | shown 0.62 wrong 0.73 of 86.0 m drawn | walls moved 1 m 0.24 | walls cut 75.6 m
+west  | mobile out, filled .02 | tones 194 | shown 0.31 wrong 0.20 of 15.0 m drawn | walls moved 1 m 0.00 | walls cut 5.2 m

@@ -41,3 +41,25 @@ Scan of 00:19; garden gate end at 6.8 m still too strong, a repeat is due. Same 
 Guess: sway 16 mm adds 1 to 4 m of false line and lowers the share shown by less than 0.05. Phase 20 deg adds more than 5 m of false line. Sway 10 mm and phase 10 deg add under 0.5 m.
 "False lines start" = false metres at least 0.5 m over the untouched scan in 2 of 3 seeds.
 Ruler on the same scan (sim/lab/bat_ruler_aim.py, frozen bat_ruler.py with file and gates moved to the west distance): full band, 5 mm sway, middle place error under 0.2 mm.
+Resumed 03:42 after a usage-limit stop, no aimed result seen yet. Same guesses for the front aimed scan (00:39, gate fix). Temp copies now go to /dev/shm (memory), disk is at its limit.
+
+## Result on the aimed scans, 03:44 (simulated; numbers in shake_aim.out)
+Mean of 3 seeds. Added false = metres of false line above the untouched scan. Untouched: west 3.8 m false of 18.4 m drawn, share shown 0.350; front 2.1 of 9.1 m, share 0.295. Levels 2 and 4 mm and 3 and 5 deg were added after the first four runs, to find where it stays clean.
+
+| fault | west: added false m, share | front: added false m, share |
+|---|---|---|
+| sway 2 mm rms | +0.5, 0.340 | +0.0, 0.306 |
+| sway 4 mm rms | +0.5, 0.325 | +0.0, 0.342 |
+| sway 6 mm rms | +1.3, 0.313 | +0.2, 0.336 |
+| sway 10 mm rms | +2.3, 0.311 | +0.9, 0.349 |
+| sway 16 mm rms | +2.3, 0.311 | +0.8, 0.342 |
+| phase 3 deg rms | +0.7, 0.332 | +0.0, 0.309 |
+| phase 5 deg rms | +0.8, 0.333 | +0.0, 0.322 |
+| phase 10 deg rms | +1.1, 0.321 | +0.3, 0.352 |
+| phase 15 deg rms | +4.9, 0.358 | +0.6, 0.370 |
+| phase 20 deg rms | +41.7, 0.457 | +6.3, 0.400 |
+
+My 0.5 m line for "false lines start" was below the scatter of the west picture: 2 mm and 3 deg already cross it in 2 of 3 seeds, by 0.4 to 0.9 m. So read the table by size of the damage.
+Phase noise: 15 deg adds 4.9 m of false line on the west side, 20 deg adds 42 m. Guess was more than 5 m at 20 deg: right. 10 deg under 0.5 m: wrong on the west (1.1 m).
+Sway: 10 mm adds 2.3 m on the west, 0.9 m on the front. Guess was under 0.5 m at 10 mm: wrong. 16 mm adds 1 to 4 m: right.
+New pass lines: phase noise 10 deg rms or less per tone and reading (20 was too loose). Mast sway under 5 mm rms (10 was too loose). Tilt and drift were not rerun on the aimed scans; by the same motion of the antennas 0.2 deg is about 9 mm, so ask for 0.1 deg (calculated, not run).

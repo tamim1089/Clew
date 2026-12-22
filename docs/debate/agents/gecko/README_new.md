@@ -22,12 +22,24 @@ Made-up practice houses, ground floor. Figures marked "old scan" come from scans
 | Doors | It can say "there is a wall here". An open and a shut door differ by 1 dB or less from a pole, so it cannot say which | calculated, [doors](docs/debate/agents/mole/far_doors.md) |
 | Furniture | Not found. 184 things were marked and 11 sat on a piece; chance gives 6.5 | simulated, old scan, [furniture](docs/debate/agents/fox/furniture.md) |
 | People | At best "something moves". The movement detector marks a sitting person in 0.62 of placements from 6 m height (0.12 from 2.8 m) and a curtain in 0.94 from 6 m. A newer rule that looks for a change of place failed, and it passes a still sitter in only 0.06 of runs. A quiet picture does not mean the house is empty | calculated, old scan, two units on opposite sides, 8 minutes each in the first test, [movers](docs/debate/agents/ant/movers.md), [change of place](docs/debate/agents/ant/track.md) |
-| Upstairs | The picture cannot say which floor a wall line is on | simulated, [rule](docs/debate/agents/crane/far_rules.md) |
+| Upstairs | Weak. Two antenna heights let it name the floor of a line. From the west side, 82 % of the line metres called upstairs were on an upstairs wall, but it drew only 17 % of the upstairs wall places. From the street side it drew none | simulated, practice house, [scores](docs/debate/agents/crane/auto) |
 | Materials | One house traced with two computer models of its block walls: the rule as set draws 16.5 m of wall with one and 0 m with the other. A lower limit brings walls back, not yet tested blind | simulated, old scan, [block walls](docs/debate/agents/crane/solid.md) |
 
 Whether a still person could be heard at all depends on what two real walls cost, and we have not measured that ([sums](docs/debate/agents/finch/people_gap.md)). Distance alone costs a lot: a person 5 m inside gives an echo 26 dB weaker from 20 m than from 1 m (calculated, [sums](docs/debate/claude_far_sums.txt)).
 
-<!-- NEW SCANS: heading "### Wall scores from 20 m" and the table go here -->
+### Wall scores from 20 m
+
+Newest scans, 2026-12-23: antennas about 20 m outside the garden wall, at 2.3 and 2.8 m height, 1.6 to 4.8 GHz. Practice house G502, the house the rule was tuned on. Simulated. "Right floor" is the share of that floor's wall places that got a line with the right floor on it.
+
+| Where the unit stood | Inner walls shown | Drawn lines that are wrong | With inner walls removed, still drawn | Right floor: ground, upstairs |
+|---|---|---|---|---|
+| Street side | 30 % of 23.7 m | 23 % of 9.1 m | 0.0 m | 48 %, 0 % |
+| West side | 35 % of 36.9 m | 21 % of 18.4 m | 7.1 m (**fails**, limit 5 m) | 57 %, 17 % |
+| Both sides in one plan | 33 % of 60.6 m | 21 % of 27.5 m | 7.1 m | |
+
+When the true walls are moved by 1 m, none of the lines match them, so the lines sit on real walls. The west scan still has a fault: the simulator made the end of the garden gate too loud. The repeat with the repair was lost when the rented computer shut down. **Three houses the rule has never seen were next in line and have not been scanned**, so these numbers do not say how it does on a new house.
+
+Source: [scores](docs/debate/agents/crane/auto), [rule](docs/debate/agents/crane/far_rules.md), run `python sim/lab/crane_far_two.py <west file> <front file>`.
 
 The results further down come from 1 metre and tell us about the method only.
 

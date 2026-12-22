@@ -1,7 +1,7 @@
 """What the radar shows from 20 m beside the real house, ground floor and upstairs, same scale, same view. Simulated.
     python3 sim/lab/heron_scan_vs_truth.py results/neon/raw_hollow_G50*_far20_pole_aim.npz
-Any list of scans; one section per house. Lines, floor tags and the all-depth score come from Crane's crane_far_v3.py
-(run here through slot.sh, again only when a scan is newer than the last run). Nothing is filtered by a rule of mine.
+Any list of scans; one section per house. Lines, floor tags and the all-depth score come from Crane's crane_far_v4.py
+(run here through slot.sh, again only when a scan is newer than the last run). A line in a grey strip is not drawn and not counted.
 Writes docs/pictures/scan_vs_truth_20m.html and .png. The true plan is read here for judging and for the right-hand plans only."""
 import os, re, sys, json, subprocess, shutil
 
@@ -21,10 +21,10 @@ def crane(f):
     """Crane's scorer on one scan: its lines and its printed score."""
     h, side, kind = NAME.search(f).groups()
     lines, said = f"docs/debate/agents/crane/far_lines_{h}_{side}_{kind}.json", f"{CACHE}/{os.path.basename(f)}.txt"
-    newest = max(os.path.getmtime(f), os.path.getmtime("sim/lab/crane_far_v3.py"))
+    newest = max(os.path.getmtime(f), os.path.getmtime("sim/lab/crane_far_v4.py"))
     if not (os.path.exists(said) and os.path.exists(lines) and os.path.getmtime(said) > newest):
-        r = subprocess.run(["/home/hex/ai-bridge/slot.sh", sys.executable, "sim/lab/crane_far_v3.py", f], capture_output=True, text=True)
-        assert r.returncode == 0, f"crane_far_v3.py failed on {f} (code {r.returncode}):\n{r.stderr[-1500:]}"
+        r = subprocess.run(["/home/hex/ai-bridge/slot.sh", sys.executable, "sim/lab/crane_far_v4.py", f], capture_output=True, text=True)
+        assert r.returncode == 0, f"crane_far_v4.py failed on {f} (code {r.returncode}):\n{r.stderr[-1500:]}"
         open(said, "w").write(r.stdout)
     text = open(said).read()
     m = re.search(r"both floors: SHOWN ([\d.]+) of all ([\d.]+) m .*?wrong ([\d.]+) of ([\d.]+) m", text)
@@ -70,9 +70,13 @@ def judge(scans, walls, floor, W, D):
             if key in seen:
                 continue
             seen.add(key)
-            hit = lambda group: any((w["axis"] == "x") == x and abs(w["at"] - at) <= .3 and w["a"] < m["u"] < w["b"]
-                                    and not any(p <= m["u"] <= q for p, q in w.get("doors", [])) for w in walls[group])
-            drawn.append((x, at, m["u"], "right" if hit(floor) else "floor" if hit("up" if floor == "ground" else "ground") else "wrong", m["floor"]))
+            hit = lambda group: [w for w in walls[group] if (w["axis"] == "x") == x and abs(w["at"] - at) <= .3 and w["a"] < m["u"] < w["b"]
+                                 and not any(p <= m["u"] <= q for p, q in w.get("doors", []))]
+            unseen = lambda w: any(a <= w["at"] <= b for a, b in strips(s, W, D)[0])
+            own, other = hit(floor), hit("up" if floor == "ground" else "ground")
+            if (own or other) and all(unseen(w) for w in own + other):
+                continue                                  # its only wall lies in a strip declared unseen: not judged
+            drawn.append((x, at, m["u"], "right" if any(not unseen(w) for w in own) else "floor" if any(not unseen(w) for w in other) else "wrong", m["floor"]))
     real = []
     for w in walls[floor]:
         x = w["axis"] == "x"
@@ -103,20 +107,32 @@ S = 40.0                                                   # drawing units per m
 
 
 def plan(scans, bits, walls, floor, W, D, radar):
-    pad, foot = 1.7, 2.0
-    vw, vh = (W + 2 * pad) * S, (D + pad + foot) * S
+    pad, foot = 2.1, 2.0
+    top = pad if any(s["side"] == "back" for s in scans) else .2
+    vw, vh = (W + 2 * pad) * S, (D + top + foot) * S
     X = lambda x: round((x + pad) * S, 1)
-    Y = lambda y: round((D + pad - y) * S, 1)
+    Y = lambda y: round((D + top - y) * S, 1)
     rect = lambda x0, x1, y0, y1, extra: f'<rect x="{X(x0)}" y="{Y(y1)}" width="{(x1 - x0) * S:.1f}" height="{(y1 - y0) * S:.1f}" {extra}/>'
     def seg(x, at, a, b, extra):
         p, q = ((X(a), Y(at)), (X(b), Y(at))) if x else ((X(at), Y(a)), (X(at), Y(b)))
         return f'<line x1="{p[0]}" y1="{p[1]}" x2="{q[0]}" y2="{q[1]}" {extra}/>'
     o = []
-    for s in scans:                                        # marginal depths, then what cannot be told
-        grey, marg = strips(s, W, D)
-        for cls, L in (('fill="url(#marg)"', marg), ('fill="#cfcfcf"', grey)):
-            for a, b in L:
-                o.append(rect(0, W, a, b, cls) if across(s["side"]) else rect(a, b, 0, D, cls))
+    if radar:                                              # grey by how many wall directions cannot be told there
+        def blind(o_x, depth_axis_value):
+            mine = [s for s in scans if across(s["side"]) == o_x]
+            return not mine or all(any(a <= depth_axis_value <= b for a, b in strips(s, W, D)[0]) for s in mine)
+        def cuts(o_x, end):
+            return sorted({0, end} | {v for s in scans if across(s["side"]) == o_x for ab in strips(s, W, D)[0] for v in ab if 0 < v < end})
+        xs, ys = cuts(False, W), cuts(True, D)
+        for x0, x1 in zip(xs, xs[1:]):
+            for y0, y1 in zip(ys, ys[1:]):
+                n = blind(False, (x0 + x1) / 2) + blind(True, (y0 + y1) / 2)
+                if n:
+                    o.append(rect(x0, x1, y0, y1, f'fill="{"#bdbdbd" if n == 2 else "#e8e8e8"}" shape-rendering="crispEdges"'))
+        for s in scans:                                    # beyond this dashed line a line is marginal
+            end = D if across(s["side"]) else W
+            at = end - SURE if s["side"] in ("east", "back") else SURE
+            o.append(seg(across(s["side"]), at, 0, W if across(s["side"]) else D, 'stroke="#111" stroke-width="2" stroke-dasharray="3 9"'))
     o.append(rect(0, W, 0, D, 'fill="none" stroke="#111" stroke-width="3"'))
     drawn, real = bits
     if radar:
@@ -127,7 +143,7 @@ def plan(scans, bits, walls, floor, W, D, radar):
                 o.append(seg(x, at, a, b, 'stroke="#111" stroke-width="11" stroke-dasharray="7 6"'))
             else:
                 o.append(seg(x, at, a, b, f'stroke="{RED}" stroke-width="3"'))
-                u = a + .12
+                u = a + min(.12, (b - a) / 2)
                 while u < b + .001:
                     cx, cy = (X(u), Y(at)) if x else (X(at), Y(u))
                     o.append(f'<path d="M{cx - 8} {cy - 8}l16 16M{cx - 8} {cy + 8}l16 -16" stroke="{RED}" stroke-width="4" fill="none"/>')
@@ -151,6 +167,9 @@ def plan(scans, bits, walls, floor, W, D, radar):
             x0, y0, x1, y1 = {"west": (-pad, D / 2, -.15, D / 2), "east": (W + pad, D / 2, W + .15, D / 2),
                               "front": (W / 2, -foot, W / 2, -.15), "back": (W / 2, D + pad, W / 2, D + .15)}[side]
             o.append(f'<line x1="{X(x0)}" y1="{Y(y0)}" x2="{X(x1)}" y2="{Y(y1)}" stroke="#111" stroke-width="6" marker-end="url(#head)"/>')
+            tx, ty, an = {"west": (-pad + .05, D / 2 + .55, "start"), "east": (W + pad - .05, D / 2 + .55, "end"),
+                          "front": (W / 2 - .3, -1.3, "end"), "back": (W / 2 - .3, D + 1.0, "end")}[side]
+            o.append(f'<text x="{X(tx)}" y="{Y(ty)}" text-anchor="{an}">man {i + 1}</text>')
     o.append(f'<text x="{X(W / 2 + (2.2 if any(s["side"] == "front" for s in scans) else 0))}" y="{Y(-1.3)}" text-anchor="middle">street</text>')
     return f'<svg viewBox="0 0 {vw:.0f} {vh:.0f}" role="img" aria-label="{"radar" if radar else "real plan"}, {floor}">{"".join(o)}</svg>'
 
@@ -163,7 +182,7 @@ def site(scans, W, D, gaps):
         pts.append({"west": (-d, D / 2), "east": (W + d, D / 2), "front": (W / 2, -d), "back": (W / 2, D + d)}[s["side"]])
     xs = [-gaps["west"], W + gaps["east"]] + [p[0] for p in pts]
     ys = [-gaps["front"], D + gaps["back"]] + [p[1] for p in pts]
-    L, R, F, B = min(xs) - 2.5, max(xs) + 2.5, min(ys) - 3.5, max(ys) + 1.5
+    L, R, F, B = min(xs) - 3, max(xs) + 6, min(ys) - 4.5, max(ys) + 1.5
     k = 12.0
     X = lambda x: round((x - L) * k, 1)
     Y = lambda y: round((B - y) * k, 1)
@@ -176,8 +195,8 @@ def site(scans, W, D, gaps):
         o.append(f'<line x1="{X(px)}" y1="{Y(py)}" x2="{X(tx)}" y2="{Y(ty)}" stroke="#111" stroke-width="2.5" marker-end="url(#head2)"/>')
         o.append(f'<circle cx="{X(px)}" cy="{Y(py)}" r="9" fill="#111"/>')
         anchor = "start" if s["side"] == "west" else "end" if s["side"] == "east" else "middle"
-        o.append(f'<text x="{X(px) + (-9 if anchor == "start" else 9 if anchor == "end" else 0)}" y="{Y(py) + 30}" text-anchor="{anchor}">man {i + 1}, {s["side"]}, {s["dist"]:.0f} m from the house</text>')
-    return f'<svg class="site" viewBox="0 0 {(R - L) * k:.0f} {(B - F) * k:.0f}" style="max-width:{(R - L) * k * .8:.0f}px" role="img" aria-label="to scale: where the men stand">{"".join(o)}</svg>'
+        o.append(f'<text x="{X(px) + (-9 if anchor == "start" else 9 if anchor == "end" else 0)}" y="{Y(py) + 46}" text-anchor="{anchor}">man {i + 1}, {s["dist"]:.0f} m out</text>')
+    return f'<svg class="site" viewBox="0 0 {(R - L) * k:.0f} {(B - F) * k:.0f}" role="img" aria-label="to scale: where the men stand">{"".join(o)}</svg>'
 
 
 def key(kind, label):
@@ -185,8 +204,9 @@ def key(kind, label):
           "floor": '<line x1="2" y1="10" x2="42" y2="10" stroke="#111" stroke-width="7" stroke-dasharray="6 5"/>',
           "wrong": f'<path d="M2 10H42M8 4l12 12M8 16l12 -12M26 4l12 12M26 16l12 -12" stroke="{RED}" stroke-width="3" fill="none"/>',
           "missed": '<line x1="2" y1="10" x2="42" y2="10" stroke="#111" stroke-width="10"/><line x1="4" y1="10" x2="40" y2="10" stroke="#fff" stroke-width="5"/>',
-          "grey": '<rect x="2" y="2" width="40" height="16" fill="#cfcfcf"/>',
-          "marg": '<rect x="2" y="2" width="40" height="16" fill="url(#marg)" stroke="#999"/>',
+          "grey": '<rect x="2" y="2" width="40" height="16" fill="#bdbdbd"/>',
+          "half": '<rect x="2" y="2" width="40" height="16" fill="#e8e8e8" stroke="#999"/>',
+          "marg": '<line x1="2" y1="10" x2="42" y2="10" stroke="#111" stroke-width="2" stroke-dasharray="2 6"/>',
           "off": '<line x1="2" y1="10" x2="42" y2="10" stroke="#8c8c8c" stroke-width="4"/>'}[kind]
     return f'<span><svg class="sw" viewBox="0 0 44 20">{sw}</svg>{label}</span>'
 
@@ -206,7 +226,7 @@ for h, scans in houses.items():
     wrong = sum(b[3] != "right" for d, real in B.values() for b in d)
     one = len(scans) == 1
     practice = "practice house" if h in PRACTICE else "house no rule was tuned on"
-    stamp = f"Simulated, {'one side' if one else str(len(scans)) + ' sides'}, {practice}"
+    stamp = f"Simulated, {practice}, {('one', 'two', 'three', 'four')[len(scans) - 1]} side{'' if one else 's'}"
     unknown = sum(1 for s in scans for l in s["lines"] if l["floor"] == "not known")
     title = (f"House {h}: {m(found):.1f} of {m(told):.1f} m of readable wall found, {m(wrong):.1f} of {m(drawn):.1f} m drawn is wrong"
              if all(s["heard"] for s in scans) else f"House {h}: a house face was not heard, so that side draws nothing")
@@ -216,15 +236,14 @@ for h, scans in houses.items():
     pair = lambda fl, name: (f'<h3>{name}</h3><div class="pair"><figure><figcaption>What the radar shows</figcaption>{plan(scans, B[fl], walls, fl, W, D, True)}</figure>'
                              f'<figure><figcaption>The real house</figcaption>{plan(scans, B[fl], walls, fl, W, D, False)}</figure></div>')
     sections.append(
-        f'<section><h1>{title}</h1><p><b>{stamp}.</b> People, doors and furniture: not shown from here.'
-        + (f" {missing[0]} are not looked for from this side; they are thin grey in the real house." if missing else "") + "</p>"
-        + site(scans, W, D, V.GAPS)
-        + '<div class="key">' + key("right", "right: a wall is there") + key("floor", "wall is on the other floor") + key("wrong", "wrong: no wall there")
-        + key("missed", "real wall, missed") + key("grey", "cannot tell") + key("marg", "8 to 10 m deep: marginal") + key("off", "real wall, not judged") + "</div>"
-        + pair("up", "Upstairs") + pair("ground", "Ground floor")
-        + f'<p>Depth is counted from the side that was scanned. Grey: nearer than 1.2 m, the two garden-wall echo strips, and deeper than 10 m. A line across a doorway counts as wrong. '
-          f'Lines and floor tags: crane_far_v3.py, unchanged; {unknown} line bits with floor not known are drawn on the ground floor. '
-          f'Crane\'s own score, all depths and both floors together ({crane_said}).</p></section>')
+        f'<section><div class="head"><div><h1>{title}</h1><p><b>{stamp}.</b> The men stand 20 m outside the garden wall. People, doors, furniture: can\'t be shown from here.</p>'
+        + f'<p><b>Blank is not clear:</b> {"most" if found * 2 < told else "some"} walls are missed.'
+        + (f" {missing[0]} are not looked for from this side." if missing else "") + "</p>"
+        + '<div class="key">' + key("right", "right: a wall is there") + (key("floor", "there is a wall, on the other floor") if any(b[3] == "floor" for d, real in B.values() for b in d) else "") + key("wrong", "wrong: no wall there")
+        + key("missed", "real wall, missed") + key("grey", "cannot tell") + key("half", "can tell walls one way only") + key("marg", "8 m deep: unsure beyond")
+        + key("off", "real wall, not judged") + "</div></div>"
+        + site(scans, W, D, V.GAPS) + "</div>"
+        + pair("ground", "Ground floor") + pair("up", "Upstairs") + "</section>")
 
 html = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -243,11 +262,13 @@ html = """<!doctype html>
   figcaption { font-weight: 600; }
   svg { display: block; width: 100%; height: auto; }
   svg text { font: 28px "Times New Roman", serif; fill: #111; }
-  svg.site text { font-size: 22px; }
+  svg.site { width: 260px; flex: none; }
+  svg.site text { font-size: 34px; }
+  .head { display: flex; gap: 24px; align-items: flex-start; justify-content: space-between; }
+  @media (max-width: 700px) { .head { display: block; } svg.site { width: 210px; margin: 8px auto 0; } .pair { grid-template-columns: 1fr; } }
   @media (min-width: 900px) { body { padding: 20px 28px; } h1 { font-size: 24px; } }
 </style></head><body>
 <svg width="0" height="0" style="position:absolute"><defs>
-  <pattern id="marg" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#fff"/><line x1="0" y1="0" x2="0" y2="14" stroke="#bbb" stroke-width="5"/></pattern>
   <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker>
   <marker id="head2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker>
 </defs></svg>

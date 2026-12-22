@@ -69,3 +69,5 @@ P6.2.14 | ok | recheck: 20 m, second look after Bat's fix: wording matches what 
 P6.6.1 | ok | recheck: 20 m, second look after Ant's fix; wording matches what was asked (fan: 8 marks, 0 pass rhythm, reread from movers.jsonl).
 P6.8.8 | ok | recheck: 20 m, second look after Ant's fix; wording matches what was asked (fan: 8 marks, 0 pass rhythm, reread from movers.jsonl).
 P6.9.4 | ok | recheck: 20 m, second look after Ant's fix; wording matches what was asked (fan: 8 marks, 0 pass rhythm, reread from movers.jsonl).
+P10.5.5 (lynx/band.md) | ok | recheck: 20 m, second look after Lynx's fix; 2.0 to 4.4 figures match my reruns.
+P2.4.19 | ok | recheck: 20 m, second look after Lynx's fix; 0.03 at most holds with the corrected west 0.34/0.12.

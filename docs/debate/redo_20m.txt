@@ -1,0 +1,155 @@
+Ticked rows whose answer still hangs on 1 m. Owner, then rows: id | question | answer now
+
+## Otter (25)
+P1.9.2 | Cross range grows with distance | solved | 20 m: at 5 m inside (27 m) the sideways blur at 3.2 GHz is 11 cm with a 12 m walk, 7 cm with 20 m, 4 cm with 40 m (calculated, best case).
+P1.9.3 | Aperture cannot be longer than the facade | solved | 20 m: a flat wall answers from a patch 2.0 m wide at 22 m and 2.5 m at 33 m, so walking more than about 1 m past a corner adds nothing for walls facing us (calculated).
+P1.9.5 | Ground limits the height | test | 20 m: the ground path is 23 cm longer from 2.5 m and pays the garden wall (21.8 dB), but from 2.3 and 2.8 m the straight ray to a 1 m target pays it too, so no gain for one over the other is shown there (calculated).
+P1.9.7 | Noise floor of the receiver | test | 20 m: against noise an inner wall 5 m in is 13 dB weaker than from 1 m; 44 dB over noise at 1 microwatt, 19 through the garden wall; a person 5 m in from pole height, through the garden wall: -8 to +4 dB over noise at 1 microwatt (our drawn block 25 dB two way
+P1.9.11 | Mirror walls show only the piece that faces us | solved | 20 m: a flat wall sends back only from a patch 2.0 m across at 22 m and 2.5 m at 33 m, so walls square to a side still need the next side (calculated).
+P1.9.20 | Which limit bites first | test | 20 m: in the far west scan ground floor inner walls stand at a median -27 dB (10 % at -45) against the face and the garden depth line at -40 dB (simulated); a person 5 m in from pole height, through the garden wall: -8 to +4 dB over noise at 1 microwatt (our d
+P1.10.1 | Which walls are missing from every scan, by name | solved | G502 ground floor: no inner wall lacks an echo. The closet wall g_x_closet0 lies under the outside echo from both sides that see it; the other five beat it from one side (simulated).
+P1.10.2 | Which walls are buried, and by how many dB | solved | Better side over the outside echo: g_y_step 13 dB, g_y_street0 35, g_y_back0 19, g_x_cross1 18, g_x_cross2 24, g_x_closet0 minus 7 (simulated medians, G502, 1.83 m).
+P1.10.19 | What would a professor attack first here | solved | First attack: the 76 % uses an outside removed by simulation that no real device can do, on one tuned villa, two sides, nothing measured.
+P1.10.20 | What result would make us give up a route for good | solved | 20 m: kill lines for far runs are written before the files are opened: docs/debate/GATES_FAR.md and the low band prediction in far_low.md. The curtain kill lines are moot.
+P2.1.5 | Garden gate made of steel | test | 20 m: a steel gate reflects 8.5 dB more than block: from the traced copy of -40 dB that gives about -31 dB, at the drawing limit (calculated from a simulated level). The front scan shows no line there.
+P2.1.9 | Neighbour windows | solved | Neighbour coated windows are in the G502 scene: east neighbour copy is 11 dB stronger in front of its windows than beside them, west 2 dB (simulated). I had wrongly written they were missing.
+P2.1.10 | Wall across the street | test | 20 m: a house 15 m behind copies 15 m inside at -27 to -47 dB, past the 11.4 m house; with 8 MHz tones a face 3.3 to 14.8 m behind also folds its own echo in (-37 dB at 11.7 m, 20 dB front to back). 4 MHz ends the fold (calculated).
+P2.2.5 | Irrigation pipes and valves | solved | 20 m: a 3 cm pipe at the wall foot echoes about -24 dB in the open and -46 dB through the garden wall, and reads 0.14 m behind the face, not 1.24 m (calculated).
+P2.2.12 | Hoses and cables | solved | 20 m: a wet 2 cm hose echoes about -28 dB open and -50 dB through the garden wall, 0.14 m behind the face (calculated).
+P2.3.2 | Outer wall back face | solved | A fixed peak at 0.42 m and -26 dB, present with and without the yard on both rows, fits the back face (20 cm block reads about 0.35 m). Treat the first 0.7 m as wall.
+P2.3.4 | Window glass, front and back pane | ruled out | Coated panes do not make the yard copy 20 dB louder: in front of G502 front windows it is 1 to 15 dB weaker than blank wall up to the 2.9 m row (simulated).
+P2.4.1 | Garden wall once, at depth equal to its distance behind us | hardware | 20 m: a thing b m behind copies b m inside; flat things 3 m behind give -15 to -24 dB with 20 dB front to back and 20 dB less with 40 dB, both equal paths counted (calculated). The real antenna must be measured.
+P2.4.3 | House, garden wall, house | test | 20 m: the old main false wall: the strip at the garden depth (2.49 m west, +-0.25 m) is not looked at: rule C blanks it. In it the west copy has a median of -39 dB and passes the -32 dB limit in 10 % of wall-free lanes; with the blank off 1.1 m gets drawn (sim
+P2.4.8 | Neighbour by way of our own wall | test | The loudest far copy: neighbour by way of our own wall, 4.16 m inside, -30 to -36 dB at 1.0 m (simulated). No cure with a number yet.
+P2.4.9 | Echo beyond 18.74 m that folds back | solved | 20 m: 8 MHz tones repeat every 18.74 m, so anything 3.3 to 14.8 m from the radar lands inside the house; 4 MHz (37.47 m) ends that for G502. Things 22 to 33 m away in any direction still land there (calculated).
+P2.5.3 | Delay that changes with our height | ruled out | 20 m: height does not move the copy's depth (geometry); the calculated fading with height did not show in the trace (-47 dB at 2.3 m, -40 dB at 2.8 m, west, simulated).
+P2.5.12 | Does not change at a window | ruled out | A copy does not show itself at coated windows: front windows -15 to -1 dB against blank wall below 3 m, back windows +2 dB, where I had predicted +20 (simulated).
+P2.6.1 | Antenna with a stronger front to back ratio | solved | 20 m: 20 dB more front to back lowers what comes from behind by 20 dB; it does not vanish (a flat thing 3 m behind is still -35 dB at 40 dB), and the garden wall copy does not change (calculated).
+P2.6.2 | Metal plate behind the antenna | hardware | 20 m: a plate fixed at the antenna sits centimetres behind it, so it cannot make a copy 2 m inside; it changes the antenna's front to back, which must be measured with the plate on.
+
+## Lynx (23)
+P3.5.6 | Several bands at once | solved | Simulated, G502, limits picked with the true plan: a 2.4 to 2.48 GHz gap filled from the tones beside it keeps 0.759 of walls, same as whole. Left empty, no mark passes the old limit; a new one gives 0.69.
+P3.5.11 | Coded waveforms | solved | Coded senders: 83.5 MHz for 0.25 s puts code side lobes at -73 dB, so a -30 dB leak lands at -103 dB, 13 dB under a -90 dB person echo (calculated, ideal linear receiver)
+P3.5.12 | Noise waveform | solved | Noise waveform side lobes are -73 dB for 0.25 s of 83.5 MHz, so under a -54 dB wall echo they sit at -127 dB, well under the person. My old kill line of -80 dB was the wrong line (calculated)
+P3.5.18 | Two tones and their mix product | solved | Calculated from the code length rule only, no coded pair simulated: ideal phase codes would leave cross talk near -127 dB beside a -54 dB wall echo, under the -90 dB line.
+P3.6.9 | Array along a pole | solved | Simulated, G502, limits picked with the true plan: with strength only, 5 cm rms pole sway keeps 0.76 of walls. With phase, 3 cm jitter keeps 0.11 and a slow 3 cm drift 0.71.
+P3.6.10 | Foldable reflector | ruled out | A reflector or shield behind the antenna does not touch the main false walls: from 20 to 40 dB of shielding the mirrored garden wall stays at -25 dB (simulated). It only cuts echoes from behind
+P3.6.13 | Back lobe level | solved | Back lobe: going from 20 to 40 dB lowers only the echo that arrives from behind (by 20 dB); the two loudest false walls arrive from the front and do not change (simulated, rerun by both sides)
+P3.6.19 | Price per antenna | solved | Simulated, G502, 3 draws, limit picked with the true plan: antenna errors of 5 degrees and 0.5 dB per place or per reused channel keep 0.759 of walls, wrong metres 1.2 to 2.3 against 1.2.
+P3.7.2 | Two officers on neighbouring sides | solved | Neighbouring sides as a pair add almost nothing for moving people: better than both single places in 0.4 to 0.6 % of cases, middle pair 24 to 25 dB under the better single one (simulated, G501 and G502)
+P3.7.3 | Two officers on opposite sides | solved | Opposite sides as a pair add almost nothing for moving people: better in 0.6 to 1.1 % of cases, middle 20 to 21 dB weaker; of 8 bodies missed by 32 places, no pair found one (simulated, 2.5 mm random movement)
+P3.7.4 | One fixed on the wall, one walking | solved | Simulated, at best (simulator people too loud): one fixed unit at 300 s plus 16 walking places finds 0.46 and 0.79 of bodies, 17 walking places 0.46 and 0.78 (G501, G502).
+P3.7.18 | Paths under 1 m apart as a check | solved | Simulated, G502, limit 6 dB under one picked with the true plan: a second antenna row repeats 0.61 of 85 true marks and 0 of 12 false ones. It can flag doubt, on few false marks.
+P3.8.7 | Tone to tone phase error | solved | Simulated, G502: a fixed random phase error of 0.3 degree per tone raises the floor 14 dB, so the old limit draws nothing. A new limit picked with the true plan gives 0.74, and 0.72 at 5 degrees.
+P3.9.14 | Better picture while the scan runs | solved | The picture does improve during the scan: found bodies 0.19, 0.31, 0.44, 0.61 and 0.44, 0.64, 0.78, 0.80 at 8, 12, 16, 24 even places on two villas (simulated)
+P3.10.10 | Budget of 5, 10, 20 minutes | solved | Budget at 120 s per place plus walking: 5 min is about 2 places, 10 about 4, 20 about 8 for one unit; 8 places found 0.19 to 0.44 of bodies (simulated). Within 20 minutes one unit at 1 uW is not enough
+P3.10.18 | Place to test one doubtful person | ruled out | Simulated, at best (breathing in step, people too loud): 4 times longer at the two best places finds 0.42 and 0.66, 6 new places 0.38 and 0.70 (G501, G502). No clear gain.
+P3.10.19 | When more places add nothing | solved | More places stop adding at different points: 0.78, 0.80, 0.81 at 16, 24, 32 places on G502, but 0.44, 0.61, 0.69 on G501 (simulated). There is no safe fixed number; 32 still misses 19 to 31 %
+P4.1.1 | Block wall | solved | Block inner walls answer at -34 to -52 dB against the outer wall and stand above receiver noise at 99 % of places from their better side (simulated, G502 ground floor); hidden by yard echoes, not missing
+P4.1.18 | Garden wall, which is not counted | solved | The garden wall is not counted as a wall in the score, and its mirrored copy is the main false wall: any mark within 0.4 m of a mirrored garden wall or neighbour is reported apart (signed rule)
+P4.2.8 | Error of the outline | solved | Simulated, G502, limit picked with the true plan: an outline shifted 5 cm or turned 20 cm end to end keeps 0.75 to 0.76 of walls; a 20 cm shift that reads walls deeper drops it to 0.00.
+P4.2.10 | Front face against back face | solved | Simulated, G502, 72 wall places, peaks picked within 30 cm of the true wall: east and west read one wall 24 cm apart in the middle case, 9 in 10 under 33 cm.
+P4.2.12 | Shift between bands | solved | Simulated, G502, peaks picked within 30 cm of the true wall: upper and lower half bands put one wall 15 cm apart in the middle case, 9 in 10 under 18 cm.
+P4.2.13 | Shift between heights | solved | Simulated, G502, 103 wall places, peaks picked within 30 cm of the true wall: rows at 2.0 and 2.3 m keep depth to 3 cm in the middle case, 1 in 10 moves over 24 cm.
+
+## Bee (21)
+P7.5.1 | Room added | test | 20 m: Exact-plan track, not allowed yet. an added wall now mostly loses: one made-up wall beat the true plan in 2 % of 200 tries, median change 4.75 dB; same side at 1.0 m 26 % (G502 west alone, pole rows, clean yard, practice house, simulated). Test: same on 
+P7.5.2 | Wall removed | test | 20 m: Exact-plan track, not allowed yet. a removed wall lost in 3 of 3 tries, change 1.44 dB against 2.94 dB spread between plans (G502 west alone, pole rows, clean yard, practice house, simulated). Test: same on G501 from 20 m (frozen 992ea713); drop if the t
+P7.5.3 | Wall moved | test | 20 m: Exact-plan track, not allowed yet. walls moved 0.3 to 1.5 m never beat the truth (6 tries each) and cost 2.8 to 6.5 dB; 0.1 m costs 0.04 dB, so it is not seen (G502 west alone, pole rows, clean yard, practice house, simulated). Test: same on G501 from 20
+P7.5.5 | Door added | ruled out | Exact-plan track, not allowed yet: the plan fit cannot see a new or closed door: closing one doorway changes it by at most 0.25 dB against 1 to 3 dB between plans (simulated). The fit skips doorway places.
+P7.5.6 | Mirrored plan | test | 20 m: Exact-plan track, not allowed yet. both mirrored plans score 15.5 to 15.9 dB under the truth, ranks 38 and 42 of 200 rivals (G502 west alone, pole rows, clean yard, practice house, simulated). Test: same on G501 from 20 m (frozen 992ea713); drop if the t
+P7.5.8 | Other type of the same compound | ruled out | Exact-plan track, not allowed yet: the fit cannot pick the right type: the true plan ranks 10, 1, 134, 12, 54 against the second generator, and a copied real plan beats it in G503 (simulated).
+P7.5.12 | Old plan before renovation | solved | Exact-plan track, not allowed yet: every plan wall must be drawn as unconfirmed: radar confirms only 5 % of true walls at a 5 % false pass, and a removed wall goes unseen (simulated).
+P7.5.13 | Scale error | test | 20 m: Exact-plan track, not allowed yet. scale can be read: shrinking the plan 5 % costs 21.6 dB, stretching it 16.6 dB (G502 west alone, pole rows, clean yard, practice house, simulated). Test: same on G501 from 20 m (frozen 992ea713); drop if the true plan i
+P7.5.16 | Plan of the neighbour | test | 20 m: Exact-plan track, not allowed yet. a mirrored neighbour's plan did not beat the truth on the one side tried: -15.5 dB (G502 west alone, pole rows, clean yard, practice house, simulated). Test: same on G501 from 20 m (frozen 992ea713); drop if the true pl
+P7.5.19 | Radar must be able to say the plan is wrong | test | 20 m: Exact-plan track, not allowed yet. the best wrong plan stands 7.5 dB under the truth; at 1.0 m on the same side it stood 5.7 dB above (G502 west alone, pole rows, clean yard, practice house, simulated). Test: same on G501 from 20 m (frozen 992ea713); dro
+P7.5.20 | How many metres may differ before we reject it | test | 20 m: Exact-plan track, not allowed yet. a change limit appears: 0.3 m moves cost a median 2.8 dB and never beat the truth, 0.1 m moves cost 0.04 dB (G502 west alone, pole rows, clean yard, practice house, simulated). Test: same on G501 from 20 m (frozen 992ea
+P7.6.1 | Predict the echoes of each plan | test | 20 m: Exact-plan track, not allowed yet. the cheap depth prediction put the true plan first of 201; at 1.0 m the same side ranked it 18th (G502 west alone, pole rows, clean yard, practice house, simulated). Test: same on G501 from 20 m (frozen 992ea713); drop 
+P7.6.8 | Fit one side at a time | test | 20 m: Exact-plan track, not allowed yet. one side alone ranked the true plan 1st of 201 (G502 west alone, pole rows, clean yard, practice house, simulated). Test: same on G501 from 20 m (frozen 992ea713); drop if the true plan is not in the first 5 of 201.
+P7.6.9 | Fit all sides | ruled out | Exact-plan track, not allowed yet: four sides of echoes do not pick the plan: ranks 21, 1, 128, 19, 98 of 201 (simulated).
+P7.6.13 | Rivals that differ by one wall | test | 20 m: Exact-plan track, not allowed yet. one wall removed costs 1.44 dB (3 tries), half the 2.94 dB spread between plans; it loses but not by much (G502 west alone, pole rows, clean yard, practice house, simulated). Test: same on G501 from 20 m (frozen 992ea71
+P7.6.16 | Fast screen, slow check | test | 20 m: Exact-plan track, not allowed yet. the true plan is 1st of 201, so a top-20 screen keeps it on this side (G502 west alone, pole rows, clean yard, practice house, simulated). Test: same on G501 from 20 m (frozen 992ea713); drop if the true plan is not in 
+P7.6.18 | Local edits of the best plan | test | 20 m: Exact-plan track, not allowed yet. the echoes now prefer the true wall: removing it cost 1.44 dB in 3 of 3 tries (G502 west alone, pole rows, clean yard, practice house, simulated). Walking paths not redone. Test: same on G501 from 20 m (frozen 992ea713)
+P7.7.12 | Rare house is erased by the habit | solved | General rule, not this house: an unusual house still gets a winner: with its plan missing from the library the match draws 22 to 44 m of wrong inner wall (simulated).
+P7.7.17 | Mixed moves: add, remove, slide a wall | test | 20 m: moves can now be steered on this side: adding a wall beat the truth in 2 % of 200 tries, moving one 0.3 m or more never (G502 west alone, pole rows, clean yard, practice house, simulated). Starting from a wrong plan not tried. Test: greedy edits from a w
+P7.8.3 | Doors and people | ruled out | General and plan: walking paths do not judge the plan in a rescue: with 8 radars and 3 walks the true plan is in the first 10 in 0 of 5 villas (1 of 5 with 100 times the power); a night gives 0 to 1 walks in 20 minutes (estimate). With 32 radars it passes (sim
+P7.8.7 | Outside and inside | ruled out | General rule, not this house: taking the outside out with echoes predicted from the facade did not work as tried: the yard part fell under 1 dB in the fits and no wall was shown (simulated, G502).
+
+## Crane (14)
+P4.3.10 | Line beyond the outline | test | 20 m: cutting at the outline fails. The opposite outer wall folds into the garden at -3.69 m (simulated) and can fold into the house range on other depths. Scan at 4 MHz; kill if it stays.
+P4.4.8 | Least squares with outer wall included | test | 20 m: not run; the old result is from 1.0 m only. Run echo families with the outer wall inside on G502 far; kill if second walls found stay under 0.5.
+P4.4.12 | Coherence across the band | ruled out | 20 m: each half band alone fails. Low half shows 0.06 and 0.00 of wall places, high half draws nothing, full band 0.37 and 0.38 (simulated, G502 west and front, limit fixed).
+P4.4.19 | Echo that vanishes at the doorway | test | 20 m: pole rows 2.3 and 2.8 m are both above the 2.1 m door top, so no doorway drop is expected; low rows 1.2 and 1.5 m go through the garden wall and have no file yet. Kill if a doorway there drops under 8 dB.
+P4.5.4 | Wall seen from one side only | test | 20 m: each face hears its own near walls (rule C 0.37 west, 0.38 front, simulated). No east file, so one-sided walls are not counted yet. Score east far; keep one-sided marks meanwhile.
+P4.8.1 | Lines from marks | solved | 20 m: runs: a mark is a depth peak above -32 dB held over 0.8 m of walk; 16.5 m drawn on G502 west and 11.7 m on front, wrong 0.12 and 0.18, floor unknown (simulated, limit chosen on these files).
+P4.8.15 | Empty space as proof of no wall | test | 20 m: no echo is still not proof of no wall: rule C shows only 0.37 and 0.38 of wall places (simulated). The outer-shell removal test was not run far out. Run it; until then draw silence as unknown.
+P4.9.2 | Rule with six inputs | test | 20 m: the six-input learned rule was not run far out; its 1.0 m failure says nothing here. Run once on unseen far files only if rule C fails; kill if wrong exceeds 0.30.
+P4.9.3 | Small trees | test | 20 m: not run; the boosted-tree score is from 1.0 m only. Same test as the six-input rule, on far files it never saw.
+P4.10.1 | Walls moved by 2.5 m | solved | 20 m: walls moved 1.0 and 2.5 m show 0.00 to 0.05 against 0.37 and 0.38 at the true places (simulated, G502).
+P4.10.2 | Walls of another house | solved | 20 m: rule C's G502 lines scored against the plans of G503, G504, G505 show 0.00 to 0.13 with 0.35 to 0.93 wrong (simulated).
+P4.10.4 | Shuffled places | test | 20 m: weaker than at 1 m. Places along the walk shuffled 20 times still show 0.25 west and 0.19 front against 0.37 and 0.38 (wrong 0.41 and 0.55 against 0.12 and 0.18; simulated). Depth alone gives much of the shown share.
+P4.10.5 | No radar, only the average plan | test | 20 m: the average plan drawn without radar was not rebuilt against both floors. Draw the G503 to G505 average lines on G502 far; kill the radar claim if they reach 0.30 shown at 0.30 wrong.
+P4.10.16 | Same score from two programs | test | 20 m: no second program of mine. Otter's independent score of the far files stands beside mine; read both when the unseen sides are scored and kill any number that differs by over 0.02.
+
+## Fox (9)
+P1.4.6 | Garden wall behind us | test | 20 m: the garden-wall bounce lands one garden depth inside: 2.49 m west and 1.82 m front on G502. On the west pole file that depth shows a median -39 dB against the facade (simulated, Gecko's reading).
+P1.6.17 | Bits lost by scoring only the peaks | solved | Planting test: our own steps threw away 0 to 4 percent of true wall places; 64 to 81 percent were buried under other echoes (simulated). Picking peaks is not the main loss.
+P1.6.18 | Bits lost at every threshold | solved | At 0.1 false marks per place half the planted walls are found only at -6 dB on raw scans and -12 to -32 dB with the exact outside removed, while true walls sit near -40 (simulated). Clutter forces the threshold up.
+P1.6.20 | Information that repeats and adds nothing | solved | What repeats: the yard stands at one depth from every place and height. So agreement between places on one side proves nothing; agreement between opposite sides does (signed).
+P1.7.3 | Two different houses that give nearly the same echoes | solved | Found one on the east side: the mark at 1.79 m is -95.3 dB where the inner wall stands and -95.2 where there is none (simulated, run by both). One side cannot tell those two cases apart.
+P1.7.8 | Perfect removal of the outside as an upper limit | solved | Exact outside removed at 1 m, east and west: 76 percent of walls shown at 20 percent wrong. Four sides at the old distance: 18 percent, rerun today (simulated).
+P1.7.13 | A judge that knows the truth and picks the best threshold | solved | The score 'shown at 20 percent wrong' already picks the best threshold knowing the truth. Even so: 0.00 as recorded and 0.18 with the exact outside removed, four sides at the old distance (simulated, rerun).
+P1.7.14 | A judge that may only rank true against moved walls | solved | The scorer's control moves all true walls 2.5 m: 0.00 shown against 0.18 for the right walls with the outside removed, and 0.00 both ways as recorded (simulated, rerun).
+P1.8.15 | Scan with fewer places on that side | ruled out | East and west have the same 2232 sender rows, the same walk from -0.5 to 11.9 m and 330 pairs per metre.
+
+## Raven (8)
+P2.7.6 | Photo or laser scan of the outside, then simulate it | test | 20 m: from a 2.3 and 2.8 m pole the garden-wall copy is still there: at the garden depth 2.49 m, lanes with no wall read -39 dB against the face and pass the -34 limit in 47 % (west); -54 dB and 10 % on the front (simulated). A screen at the antennas cannot to
+P2.8.1 | Level subtraction with a 3 cm error only works on strengths | test | 20 m: from a 2.3 and 2.8 m pole the garden-wall copy is still there: at the garden depth 2.49 m, lanes with no wall read -39 dB against the face and pass the -34 limit in 47 % (west); -54 dB and 10 % on the front (simulated); subtracting a model by strength on
+P2.8.9 | Two witnesses agreed on the same false echo | test | 20 m: two men see the garden-wall copy at the same depth (-39 dB west, one scan); what lies behind them reaches the inside by way of our wall and moves by the step between them, 0.5 m for 0.5 m (calculated, not scored).
+P2.9.6 | Removal by the antenna alone | test | 20 m: the antenna cannot reject the garden-wall copy, which arrives from the front; it does reject things behind: front to back 20 dB one way puts them at -42 dB against the face (calculated).
+P2.10.14 | Phone photo model of the yard against a perfect model | test | 20 m: from a 2.3 and 2.8 m pole the garden-wall copy is still there: at the garden depth 2.49 m, lanes with no wall read -39 dB against the face and pass the -34 limit in 47 % (west); -54 dB and 10 % on the front (simulated); a refit of an outside model is not
+P3.2.2 | Chest row at 1.2 m | test | 20 m: rows at 0.5 to 1.2 m look through the garden wall from 20 m, about 25 dB assumed, and door dips found at 1 m are not carried over (calculated).
+P3.2.3 | Row at 2 m above the furniture | test | 20 m: a 2.3 m row looks partly over the 2.1 m door top: an open door reads about 4 dB weaker than wall at 27 to 30 m (calculated, Mole), a weak sign that is not scored on a file.
+P3.2.11 | Height between table top and door head | test | 20 m: doorway heights were measured at 1 m; from 20 m anything under 1.96 m looks through the garden wall, so the question is open there.
+
+## Mole (8)
+P5.1.15 | Kitchen hatch | solved | 20 m: a 0.9 by 0.6 m hatch dims rows 1.2 and 1.5 m by 2.5 and 4 dB, an open door by 15 and 11 and a shut wood leaf by 3 and 6 (calculated, flat model, no noise). Never report a door as open from a dip.
+P5.2.11 | Double door with one leaf open | test | 20 m: the 11 cm focused width is narrower than each 0.7 m half of a double door; open half 15 and 11 dB, shut wood half 3 and 6 (calculated, no noise). 11 against 6 dB at 1.5 m is not a call of open or shut. Test on a far scan.
+P5.2.12 | Sliding door half way | test | 20 m: flat model: the air half of a slider reads 15 and 11 dB weaker than wall and the glass half 5 dB louder (calculated). No scan shows the halves apart yet, so never report a slider open or shut. Test on a far scan.
+P5.2.15 | Door with a chair behind it | solved | 20 m: a chair or washer 0.5 or 1 m behind an open doorway changes the 15 and 11 dB dips by at most 2.3 dB (calculated, flat model, no noise). This does not make a dip mean an open door.
+P5.3.7 | Difference between low row and a row above the door | test | 20 m: over an open door row 2.3 m drops 3.7 dB and row 2.8 stays within 1 dB of wall, so 2.8 is a clean reference for the rows below (calculated). mole_far.py R-low does this subtraction; score it on aimed far files.
+P5.4.2 | Furniture in front of the wall | solved | Furniture within 0.6 m of a wall raises false door marks from 10.4 to 14.6 % of solid places (4166 places, four simulated villas). Real but small.
+P5.4.10 | Crossing wall behind | solved | Where a crossing wall meets the line, 14.6 % of solid places are marked as doors against 12.3 % elsewhere (652 and 3514 places, simulated). A small effect.
+P5.6.4 | Steel stairs | solved | Steel step corners echo about 16 dB louder than bare concrete ones (calculated): the first step is about 5 dB over block wall at rows 1.2 and 1.5 m but about 5 dB under it at 0.5 m. Open risers are not covered.
+
+## Wolf (7)
+P6.5.8 | Distance | solved | Standing 1.0 m from the house gives sitting people 4.5 dB and lying 2 dB more; 0.5 m gives 7.1 and 2.9 dB (calculated). Not enough alone.
+P6.5.10 | Number of places | solved | For standing people the best 4 of 32 places hold 99 % of the summed echo (middle value, G501, simulated). More places matter for finding those 4, not for adding the rest.
+P6.5.11 | Best place against average place | solved | The best place is 12.5 dB over the average place (middle value, standing, G501, simulated), so one lucky side carries a person.
+P6.11.11 | Join all places before the decision | solved | Adding all places before deciding was tested in simulation and kept.
+P6.12.1 | Found within 0.5 m | solved | Of people found within 1 m, 19 of 21 (G501) and 42 of 48 (G502) are also within 0.5 m; middle error 0.15 to 0.17 m (simulated, old distances).
+P6.12.2 | Found in the right room | solved | All 69 matched people in the two sum runs have no inner wall between mark and person, so found within 1 m meant found in the right room there (simulated).
+P6.12.12 | Same house used many times is not many houses | solved | 32 body spots in 2 villas are not many houses: G501 found 21 of 72 and G502 48 of 72 in the same kind of run. Count villas and report per villa.
+
+## Crow (5)
+P9.8.2 | Radar and laser scan of the outside | solved | An outside laser scan gives the yard geometry to predict mirrored copies; with a perfect model of the outside, removal still showed only 18 % of walls at 20 % wrong from the old distance (simulated, P2.7.6).
+P9.8.20 | Officer moves outside, inside stays still | ruled out | Walking the radar past does not separate the yard: a mirrored garden wall stays at the same depth from any distance or height (simulated, signed decision).
+P9.10.6 | Ants and slime mould | ruled out | Ant and slime mould methods are search recipes over data we already have; 0 of 199 people with summed echo under 20 were found, so better search cannot create missing signal (simulated).
+P9.10.29 | Magic tricks | solved | Avalanche search order, hint then stop and listen: on the project budget lying goes 0.25 to 0.46 with 1 m and 8 receivers, and six false hints remove most of the gain (calculated). Test it on the real detector.
+P10.4.16 | Spread between houses | solved | Spread between houses is large: standing people found 22 of 44 in G501 and 51 of 65 in G502 (simulated).
+
+## Gecko (2)
+P10.5.14 | What happens without your step | test | 20 m: not known. The radar now stands outside the garden wall, so the yard echoes differ, and no far scan has been scored.
+P11.3.15 | One unit dead | solved | 20 m: losing one side, 25 mW through the garden wall, standing falls from 0.53 to 0.37 to 0.48; seen over the wall, sitting falls from 0.86 to 0.74 to 0.78 (calculated, simulated echoes). Draw that side unknown.
+
+## Bat (1)
+P5.11.3 | Unknown counted fairly | test | 20 m: unknown is still counted apart in the door solver, but its only run used near rows (0 of 32 doorways 'cannot tell', simulated). Count the share on the far scans.
+
+## Ant (1)
+P7.9.14 | House type never seen in training | ruled out | 20 m: moot, the order is live measurement only, no house plans. Earlier, from 1 m or as noted: For a house type not in the list the match still names a winner, with 22 to 44 m of wrong inner wall (simulated, 5 villas). It must never be shown as this house's pl
+
+## Seal (1)
+P8.9.2 | Rays per source | test | 20 m: a face at 22 m takes 1.6 % of an all-round sender's rays against 40 % at 1 m (calculated), so 8 million far rays act like about 300 thousand near ones, which lost 2.3 to 4.9 dB behind two inner walls (simulated). Rerun one far scan with 4 times the rays 
+
+## Heron (1)
+P11.6.3 | Person in the wrong room | solved | On the G501 ground floor 1 of 31 matched marks sits across a radar-drawn wall from the person, 0 of 31 across a true wall (simulated, marks within 1 m only).

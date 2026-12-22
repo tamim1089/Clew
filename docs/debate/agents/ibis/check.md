@@ -267,3 +267,5 @@ P5.2.1 | ok | recheck: 20 m, mole_far_rows.py rerun earlier: 15.0 and 10.6 dB, w
 Bat fixed all nine (00:2x); rechecked, ok, in items.md.
 
 Ant fixed P6.6.1, 6.8.8, 6.9.4; rechecked, ok, in items.md.
+
+Lynx fixed P10.5.5 and P2.4.19; ok. Left: band.md line 35 (For Seal) still says "needs about 2.0 to 4.4 at least".

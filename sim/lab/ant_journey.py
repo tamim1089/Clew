@@ -8,7 +8,7 @@ NT = 21; SIG1 = W.SIG1 * np.sqrt(NT / 13); W.F = M.F = F = np.linspace(2.400e9, 
 SIGMA = np.float32(SIG1 * np.sqrt(2) * np.sqrt(1e-6 / .025) * np.sqrt(2400))     # noise per look of 1/80 s, same energy bookkeeping as ant_track.py
 UNITS = (1, 7); WIN, HOP, NF = 40, 20, 64; hann = np.hanning(WIN).astype(np.float32); taper = np.hanning(NT + 2)[1:-1].astype(np.float32)
 fr = np.fft.fftfreq(NF, 1 / RATE); USE = np.flatnonzero(np.abs(fr) * LAM / 2 >= .15); NEG = np.array([int(np.argmin(np.abs(fr + fr[i]))) for i in range(NF)])
-CASES = ("adult", "child", "dog", "curtain then chair", "curtain and chair alternating", "ceiling fan", "swinging door", "robot vacuum", "passer-by", "noise only")
+CASES = ("adult", "child", "dog", "curtain then chair", "curtain and chair alternating", "ceiling fan", "swinging door", "robot vacuum", "passer-by", "noise only", "cat")
 ASIZE = lambda db: 10 ** (-14 / 20) * np.sqrt(4 * np.pi) * F / C0 * 10 ** (db / 20)          # as am in wolf_people_far, without its pattern factor
 def loss(S, st, spot, low):
     """one-way wall-and-ground factor at a spot: traced path strength over free space, per antenna of both rows"""
@@ -26,7 +26,7 @@ def free_echo(S, st, X, kappa, db):
     return y
 def journey_of(S, st, spot, case, r):
     P = S["P"]; d = np.linalg.norm(P - P[spot], axis=1); d[spot] = 1e9; q = int(d.argmin()); e = (P[q] - P[spot]) / d[q]
-    db, v, z, low = dict(adult=(-11, 1.0, 1.0, False), child=(-14, .9, .7, False), dog=(-14, 1.2, .3, True))[case]
+    db, v, z, low = dict(adult=(-11, 1.0, 1.0, False), child=(-14, .9, .7, False), dog=(-14, 1.2, .3, True), cat=(-19, .8, .2, True))[case]
     s = np.clip((t - 8.0) * v, 0, 3.0); here = (t >= 8.0) & (t <= 8.0 + 3.0 / v)          # stands still before and after
     X = np.c_[P[spot] + s[:, None] * e, np.full(n, z)]; w = np.clip(s / d[q], 0, 1)[:, None]
     k = (1 - w) * loss(S, st, spot, low)[None] + w * loss(S, st, q, low)[None]
@@ -38,7 +38,7 @@ def traced(S, st, spot, parts, low=False):
     return M.looks_in(S, st, spot, low, parts) * np.float32(np.sqrt(n) / 2)
 def scene(S, st, spot, case, seed):
     r = np.random.default_rng(seed); other = (spot + 3) % len(S["P"])
-    if case in ("adult", "child", "dog"): return journey_of(S, st, spot, case, r)
+    if case in ("adult", "child", "dog", "cat"): return journey_of(S, st, spot, case, r)
     if case.startswith("curtain"):
         a = traced(S, st, spot, M.mover("curtain", r, None)[1]); b = traced(S, st, other, M.mover("chair", r, None)[1])
         first = (t < 10) if case == "curtain then chair" else ((t // 5) % 2 == 0); return np.where(first[:, None, None, None], a, b)

@@ -6,7 +6,7 @@ Nobody on this project has run any radio command below. We own no radio yet. Eac
 
 ## 1. Walls: nothing to do today
 
-People need house wall plus garden wall, one way, at 20 dB or less sitting, 22 walking (calculated). A phone test only says go at 14 or under and no at 26 or over, so it is optional ([hardware.md](hardware.md)). The radio wall test transmits from antennas and needs a permit first.
+People need house wall plus garden wall, one way, at 20 dB or less sitting, 22 walking (calculated). Skip the phone test: it is good to about 6 dB, says go at 14 or under and no at 26 or over, and most block walls (13 to 26) fall between. The test that decides uses one radio and two antennas ([hardware.md](hardware.md)) and needs a TDRA temporary permit first.
 
 ## 2. Wake each radio (Ubuntu, one radio at a time)
 
