@@ -1,0 +1,222 @@
+{
+ "edge_beam_depth_m": {
+  "low": 0.3,
+  "likely": 0.5,
+  "high": 0.7,
+  "unit": "m",
+  "status": "estimate",
+  "read": "part",
+  "source": "https://www.slideshare.net/AbaCerCaca/robotvilladesignpptx",
+  "note": "Total depth from slab top to beam soffit; no UAE drawing found; anchors are a UAE 4-storey villa course example (beam 3 x slab = 0.66 m, read in part), Indian 200x500 default (summary) and Dubai Municipality 200 mm minimum width (summary)."
+ },
+ "edge_beam_underside_above_floor_m": {
+  "low": 2.5,
+  "likely": 2.9,
+  "high": 3.5,
+  "unit": "m",
+  "status": "estimate",
+  "read": "none",
+  "source": "https://www.slideshare.net/AbaCerCaca/robotvilladesignpptx",
+  "note": "Computed as floor-to-floor minus 0.10 m finish minus beam depth: 3.5-0.1-0.5=2.9 m; with 3.2/0.7 it is 2.4 m, with 4.0/0.3 it is 3.6 m; antennas at 3.0 and 3.4 m sit inside the beam band in the likely case."
+ },
+ "edge_beam_full_length_share": {
+  "low": 0.7,
+  "likely": 1.0,
+  "high": 1.0,
+  "unit": "share",
+  "status": "estimate",
+  "read": "none",
+  "source": "https://www.slideshare.net/AbaCerCaca/robotvilladesignpptx",
+  "note": "Frame practice puts a beam under every slab edge, so it runs the whole facade; share drops only where a cantilever slab has no edge beam; no UAE source found."
+ },
+ "concrete_200mm_loss_db_3p2ghz": {
+  "low": 18.0,
+  "likely": 30.0,
+  "high": 52.8,
+  "unit": "dB",
+  "status": "estimate",
+  "read": "full",
+  "source": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6055.pdf",
+  "note": "One way, 203 mm: NIST 8 batches 40.4 to 52.8 dB (C88H 50.8, re-derived), sionna itu.py model 18.0 dB; likely 30 is my judgement for old dry concrete, carry 18, 30 and 51 as three cases."
+ },
+ "block_200mm_loss_db_2ghz": {
+  "low": 8.3,
+  "likely": 11.3,
+  "high": 15.0,
+  "unit": "dB",
+  "status": "source",
+  "read": "full",
+  "source": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6055.pdf",
+  "note": "NIST CB1L 203 mm US block 11.3 dB; Stone cavity block 8.3 to 11.5 dB at 0.5 to 2 GHz as quoted in Zhekov 2018; UAE thermal block not measured."
+ },
+ "block_200mm_loss_db_3p2ghz": {
+  "low": 10.7,
+  "likely": 14.9,
+  "high": 19.0,
+  "unit": "dB",
+  "status": "source",
+  "read": "full",
+  "source": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6055.pdf",
+  "note": "NIST CB1H 14.9 dB (re-derived); NYU 22 cm cinderblock 13.4 dB co-pol and 10.7 dB cross-pol at 6.75 GHz; high 19 is an oblique TE estimate."
+ },
+ "block_200mm_loss_db_4p8ghz": {
+  "low": 11.0,
+  "likely": 14.8,
+  "high": 19.0,
+  "unit": "dB",
+  "status": "source",
+  "read": "full",
+  "source": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6055.pdf",
+  "note": "NIST CB1H 14.8 dB (re-derived); NYU 22 cm cinderblock 13.4 dB at 6.75 GHz; high 19 is an estimate."
+ },
+ "block_damp_extra_loss_db": {
+  "low": 1.0,
+  "likely": 3.0,
+  "high": 8.0,
+  "unit": "dB",
+  "status": "estimate",
+  "read": "none",
+  "source": "https://summa.unm.edu/notes/In/IN624.pdf",
+  "note": "No source found for block at 2 to 5 GHz; Giri note shows concrete conductivity rises with water content but gives no dB for block; one way, estimate."
+ },
+ "wall_scattering_coefficient_S": {
+  "low": 0.0,
+  "likely": 0.05,
+  "high": 0.2,
+  "unit": "share",
+  "status": "estimate",
+  "read": "none",
+  "source": "https://nvlabs.github.io/sionna/",
+  "note": "Measured S values (Degli-Esposti, Vitucci) not opened; Rayleigh limit is 0.78 to 2.3 cm at 4.8 to 1.6 GHz, plaster roughness is a few mm, so power scattered from plain wall is small."
+ },
+ "wood_door_loss_db_3ghz": {
+  "low": 1.0,
+  "likely": 4.0,
+  "high": 7.0,
+  "unit": "dB",
+  "status": "estimate",
+  "read": "part",
+  "source": "https://arxiv.org/pdf/2405.01362",
+  "note": "One way; NYU measured 4.5 cm solid-core wood door 5.8 dB co-pol and 7.1 dB cross-pol at 6.75 GHz, sionna itu.py wood 40 mm gives 1.0 dB at 3.2 GHz, 3 GHz not measured."
+ },
+ "front_door_metal_share": {
+  "low": 0.1,
+  "likely": 0.3,
+  "high": 0.6,
+  "unit": "share",
+  "status": "estimate",
+  "read": "none",
+  "source": "https://arxiv.org/pdf/2405.01362",
+  "note": "No source found for the share; NYU measured a 4.7 cm steel door at 43.2 dB at 6.75 GHz, so a metal front door blocks the beam almost like a wall."
+ },
+ "false_ceiling_height_m": {
+  "low": 2.6,
+  "likely": 2.8,
+  "high": 3.1,
+  "unit": "m",
+  "status": "estimate",
+  "read": "summary",
+  "source": "https://dubaiclean.com/blog/?p=49649",
+  "note": "Underside above floor; Dubai ceilings 2.7 to 3.0 m and false ceiling drop 10 to 30 cm per contractor blogs (summary only), code clear height at least 2.7 m (audit, summary)."
+ },
+ "false_ceiling_share": {
+  "low": 0.5,
+  "likely": 0.8,
+  "high": 1.0,
+  "unit": "share",
+  "status": "estimate",
+  "read": "none",
+  "source": "https://dubaiclean.com/blog/?p=49649",
+  "note": "Al Raha design rules list gypsum false ceiling as a standard interior finish (audit, read in full); share of rooms is a judgement."
+ },
+ "duct_width_m": {
+  "low": 0.2,
+  "likely": 0.4,
+  "high": 0.7,
+  "unit": "m",
+  "status": "estimate",
+  "read": "summary",
+  "source": "https://www.lg.com/ae/business/hvac/commercial-solutions/ceiling-concealed-ducted-unit",
+  "note": "Ducted indoor units sit above the false ceiling in Dubai villas (design brief, summary); LG unit is 692 mm deep and 245 mm high (summary); branch duct width is an estimate."
+ },
+ "duct_height_m": {
+  "low": 0.15,
+  "likely": 0.25,
+  "high": 0.35,
+  "unit": "m",
+  "status": "estimate",
+  "read": "summary",
+  "source": "https://www.lg.com/ae/business/hvac/commercial-solutions/ceiling-concealed-ducted-unit",
+  "note": "LG concealed ducted unit 245 mm high, slim model 190 mm (summary); void above false ceiling needs about 0.3 to 0.5 m (estimate)."
+ },
+ "boundary_wall_height_m": {
+  "low": 1.8,
+  "likely": 2.4,
+  "high": 3.0,
+  "unit": "m",
+  "status": "estimate",
+  "read": "none",
+  "source": "https://gulfnews.com/uae/dubai-eases-villa-construction-rules-for-emiratis-allows-second-family-homes-1.500713942",
+  "note": "No source found for the height; code text read gives no number; likely 2.4 m is a consultant-guide figure recalled in the audit."
+ },
+ "vehicle_gate_width_m": {
+  "low": 3.0,
+  "likely": 4.5,
+  "high": 6.0,
+  "unit": "m",
+  "status": "estimate",
+  "read": "none",
+  "source": "https://www.dm.gov.ae/",
+  "note": "No source found; sliding or swing gate for one to two cars, estimate."
+ },
+ "boundary_to_facade_gap_m": {
+  "low": 1.5,
+  "likely": 2.5,
+  "high": 4.0,
+  "unit": "m",
+  "status": "estimate",
+  "read": "summary",
+  "source": "https://gulfnews.com/uae/dubai-eases-villa-construction-rules-for-emiratis-allows-second-family-homes-1.500713942",
+  "note": "Dubai and Abu Dhabi cut front and side setbacks to 1.5 m for Emiratis, code side setback 3 m (audit, summaries); typical value is an estimate."
+ },
+ "coated_glass_loss_db_3ghz": {
+  "low": 15.0,
+  "likely": 25.0,
+  "high": 50.0,
+  "unit": "dB",
+  "status": "source",
+  "read": "full",
+  "source": "https://vbn.aau.dk/ws/files/287592036/mat_attenuation_VBN.pdf",
+  "note": "One way; Zhekov 2018 mean 23.6 dB (V) and 26.3 dB (H) over 0.4 to 2.7 GHz for 10 low-E windows, worst about 50 dB; NYU low-E window 29.7 dB co-pol and 15.4 dB cross-pol at 6.75 GHz; 3 GHz itself not measured."
+ },
+ "rebar_pitch_m": {
+  "low": 0.1,
+  "likely": 0.15,
+  "high": 0.2,
+  "unit": "m",
+  "status": "estimate",
+  "read": "none",
+  "source": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6055.pdf",
+  "note": "No UAE source found; NIST tested 19 mm bars at 140 and 70 mm pitch (grid alone 2.8 dB at 3.2 GHz for 140 mm); villa pitch is an estimate."
+ },
+ "steel_door_loss_db_6p75ghz": {
+  "low": 41.8,
+  "likely": 43.2,
+  "high": 58.5,
+  "unit": "dB",
+  "status": "source",
+  "read": "part",
+  "source": "https://arxiv.org/pdf/2405.01362",
+  "note": "NYU 4.7 cm steel-skin door one way 43.2 dB co-pol at 6.75 GHz, 58.5 dB at 16.95 GHz; 3 GHz not measured."
+ },
+ "concrete_100mm_loss_db_3p2ghz": {
+  "low": 16.6,
+  "likely": 24.4,
+  "high": 25.0,
+  "unit": "dB",
+  "status": "source",
+  "read": "full",
+  "source": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6055.pdf",
+  "note": "NIST 102 mm plain concrete, 8 batches 16.6 to 25.0 dB at 3.2 GHz (re-derived), about 2.3 dB per cm."
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "ground from chest": {
+  "rank": 2,
+  "best_other_minus_true": 23.8,
+  "best_other": "{'depth': 12.0, 'mids': [(5.0, 0.0, 15.0, [(12.75, np.float64(13.75)), (13.25, np.float64(14.45)), (11.75, np.float64(13.35))])]}"
+ },
+ "ground from mast3": {
+  "rank": 14,
+  "best_other_minus_true": 168.9,
+  "best_other": "{'depth': 12.0, 'mids': [(5.0, 0.0, 15.0, [(2.75, np.float64(3.95))]), (10.0, 0.0, 15.0, [(4.0, np.float64(5.2))])]}"
+ },
+ "ground from chest+mast3": {
+  "rank": 4,
+  "best_other_minus_true": 48.2,
+  "best_other": "{'depth': 12.0, 'mids': [(5.0, 0.0, 15.0, [(9.25, np.float64(10.45)), (1.75, np.float64(2.65)), (11.0, np.float64(12.2))])]}"
+ },
+ "first from mast46": {
+  "rank": 1,
+  "best_other_minus_true": -6.3,
+  "best_other": "{'depth': 12.0, 'mids': [(6.0, 0.0, 15.0, [(5.75, np.float64(6.65))])]}"
+ }
+}

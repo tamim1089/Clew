@@ -1,0 +1,4 @@
+on a piece (within 0.1 m)                        cells  5910: difference  -68.6, one scan  -62.9, noise  -78.5 dB against outer wall; difference minus scan -5.7
+0.5 to 1 m from any piece                        cells  5705: difference  -74.8, one scan  -74.0, noise  -78.9 dB against outer wall; difference minus scan -0.8
+more than 1 m from any piece                     cells 12336: difference  -76.2, one scan  -78.2, noise  -79.5 dB against outer wall; difference minus scan +2.1
+in front of every piece (nothing should change)  cells  4678: difference  -74.9, one scan  -70.7, noise  -78.3 dB against outer wall; difference minus scan -4.2

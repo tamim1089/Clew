@@ -1,0 +1,21 @@
+west shown 0.76 {'g_y_step': '2.2 of 2.5 m', 'g_y_street0': '3.9 of 6.2 m', 'g_y_back0': '2.4 of 2.5 m'}
+east shown 0.56 {'g_y_step': '0.0 of 2.5 m', 'g_y_street0': '3.9 of 6.2 m', 'g_y_back0': '2.4 of 2.5 m'}
+both sides must agree (weaker of the two): 0.20/0.01 0.56/0.23
+yard copy depths in west coordinates: from west [2.49 5.65 8.14] from east [ 8.77 10.85 12.92] closest pair 0.63 m
+upper walls 9, standing over a lower wall within 0.15 m: 2 [('f_y_back1', 'g_y_step'), ('f_y_back2', 'g_y_back0')]
+radar 4.0 m, 1.0 m out: slab edge at 3.5 m shows as a false depth of 0.12 m
+radar 4.0 m, 1.0 m out: slab edge at 7.0 m shows as a false depth of 2.16 m
+radar 4.0 m, 1.57 m out: slab edge at 3.5 m shows as a false depth of 0.08 m
+radar 4.0 m, 1.57 m out: slab edge at 7.0 m shows as a false depth of 1.82 m
+radar 5.9 m, 1.0 m out: slab edge at 3.5 m shows as a false depth of 1.60 m
+radar 5.9 m, 1.0 m out: slab edge at 7.0 m shows as a false depth of 0.49 m
+radar 5.9 m, 1.57 m out: slab edge at 3.5 m shows as a false depth of 1.30 m
+radar 5.9 m, 1.57 m out: slab edge at 7.0 m shows as a false depth of 0.35 m
+radar 6.3 m, 1.0 m out: slab edge at 3.5 m shows as a false depth of 1.97 m
+radar 6.3 m, 1.0 m out: slab edge at 7.0 m shows as a false depth of 0.22 m
+radar 6.3 m, 1.57 m out: slab edge at 3.5 m shows as a false depth of 1.64 m
+radar 6.3 m, 1.57 m out: slab edge at 7.0 m shows as a false depth of 0.15 m
+row 0.5 m, 1.0 m out: ground straight below lands at depth -0.50 m
+row 1.5 m, 1.0 m out: ground straight below lands at depth 0.50 m
+row 2.0 m, 1.0 m out: ground straight below lands at depth 1.00 m
+row 2.3 m, 1.0 m out: ground straight below lands at depth 1.30 m

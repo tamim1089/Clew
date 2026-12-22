@@ -1,0 +1,160 @@
+{
+"status": "simulated",
+"rule": "see docs/agents/2026-12-22/upper.md",
+"info": {
+"west": {
+"outer_wall_db": -64.48482266217722,
+"dist": 2.24,
+"garden": 2.49,
+"neighbour": 5.65,
+"plain_m": 5.3
+},
+"east": {
+"outer_wall_db": -62.77450902188488,
+"dist": 1.83,
+"garden": 2.08,
+"neighbour": 4.15,
+"plain_m": 4.7
+},
+"back": {
+"outer_wall_db": -67.82536457779308,
+"dist": 3.29,
+"garden": 3.54,
+"neighbour": 5.85,
+"plain_m": 7.3
+}
+},
+"candidates": 285,
+"spots": [
+{
+"louder": 20.09,
+"shell_db": -70.0,
+"villa": "G502",
+"side": "west",
+"x": 10.9,
+"d": 6.35,
+"db": -49.91,
+"expected": -49.16,
+"over": -0.75,
+"walls_in_front": 0,
+"behind": "plain"
+},
+{
+"louder": 16.95,
+"shell_db": -66.79,
+"villa": "G502",
+"side": "west",
+"x": 3.8,
+"d": 7.16,
+"db": -49.83,
+"expected": -49.95,
+"over": 0.11,
+"walls_in_front": 0,
+"behind": "plain"
+},
+{
+"louder": 16.72,
+"shell_db": -66.96,
+"villa": "G502",
+"side": "west",
+"x": 3.2,
+"d": 7.14,
+"db": -50.24,
+"expected": -49.93,
+"over": -0.31,
+"walls_in_front": 0,
+"behind": "plain"
+},
+{
+"louder": 15.89,
+"shell_db": -70.0,
+"villa": "G502",
+"side": "west",
+"x": 1.2,
+"d": 5.01,
+"db": -54.11,
+"expected": -47.69,
+"over": -6.42,
+"walls_in_front": 0,
+"behind": "plain"
+},
+{
+"louder": 14.78,
+"shell_db": -66.81,
+"villa": "G502",
+"side": "west",
+"x": 2.6,
+"d": 7.14,
+"db": -52.04,
+"expected": -49.93,
+"over": -2.11,
+"walls_in_front": 0,
+"behind": "plain"
+},
+{
+"louder": 14.52,
+"shell_db": -70.0,
+"villa": "G502",
+"side": "west",
+"x": 10.4,
+"d": 6.41,
+"db": -55.48,
+"expected": -49.22,
+"over": -6.25,
+"walls_in_front": 0,
+"behind": "plain"
+},
+{
+"louder": 14.33,
+"shell_db": -66.66,
+"villa": "G502",
+"side": "west",
+"x": 5.2,
+"d": 1.43,
+"db": -52.33,
+"expected": -41.78,
+"over": -10.55,
+"walls_in_front": 0,
+"behind": "plain"
+},
+{
+"louder": 13.68,
+"shell_db": -70.0,
+"villa": "G502",
+"side": "back",
+"x": 4.5,
+"d": 5.07,
+"db": -56.32,
+"expected": -45.59,
+"over": -10.73,
+"walls_in_front": 0,
+"behind": "plain"
+},
+{
+"louder": 13.6,
+"shell_db": -70.0,
+"villa": "G502",
+"side": "back",
+"x": 6.8,
+"d": 5.07,
+"db": -56.4,
+"expected": -45.59,
+"over": -10.81,
+"walls_in_front": 0,
+"behind": "plain"
+},
+{
+"louder": 13.57,
+"shell_db": -70.0,
+"villa": "G502",
+"side": "back",
+"x": 6.2,
+"d": 5.07,
+"db": -56.43,
+"expected": -45.59,
+"over": -10.84,
+"walls_in_front": 0,
+"behind": "plain"
+}
+]
+}

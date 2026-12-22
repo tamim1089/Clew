@@ -1,0 +1,119 @@
+P8.1.3 | Nothing touches the house (hex's rule), so no antenna sits in a wall's near field.
+P8.1.7 | Roughness takes 0.2 dB (1 mm), 1.6 dB (3 mm) and 4.4 dB (5 mm) off a wall's mirror echo straight on at 4.8 GHz, 0.4 dB at a slant of cos 0.3 (calculated).
+P8.1.12 | Going from 8 to 12 touches changes only parts 22 dB or more under the echo, at every depth (simulated, G501 back, 2 places, team table, not rerun).
+P8.1.17 | The analyser listens only at the tone it is sending, so harmonics from a rusty joint fall outside its filter (by design, not tested).
+P8.1.18 | Walls stand movement during a sweep: 5 cm of sway at 1.5 Hz with sweeps of 4, 40 or 400 ms still shows 0.76, 0.78, 0.74 of walls at 20 % wrong (simulated, G502). Breathing needs millimetres.
+P8.1.20 | Hot or humid air does not matter: 30 to 45 C changes a 20 m path by 1.6 mm, 20 to 80 % humidity by 2.6 mm, at most 10 degrees of phase at 3.2 GHz (calculated).
+P8.2.2 | Exact half plane: mean field error 0.110 and 0.126 with the library edges, 0.039 and 0.004 after the repair (simulated, team run of edge_exact.py, not rerun).
+P8.2.5 | With 134 million table slots or more two seeds differ by -67 dB at a -39 dB echo; about 1 % of paths are still dropped at random (simulated).
+P8.2.6 | The repaired edge distance gives 2.77 and 4.21 dB against 2.78 and 4.22 by hand (simulated and calculated, team).
+P8.2.8 | Short corner bounces come back with the 0.1 mm limit: G503 west reads -25 dB where equal heights had lost them (simulated, team).
+P8.2.9 | Equal antenna heights: -62 dB before, -25 dB after moving senders 2 mm down and receivers 2 mm up (simulated, team). Same fault as P8.2.8.
+P8.2.12 | Hollow block edges had been treated as reflections, 4 to 16 dB under the echo at 0.5 to 2 m; repaired and marked hollow_rims (simulated, team).
+P8.2.14 | Block edges had kept the 3.2 GHz value at every tone; the field jump went from 0.96 to 0.013 of the free field (simulated, team).
+P8.2.18 | Known answer checks exist in sim/lab. I reran joint_check.py only (a moment method); the edge checks call the tracer, which is ruled out on this laptop.
+P8.2.19 | A mark check now lists every missing mark per file. Its first version skipped 13 of 247 scan files without a word; fixed tonight.
+P8.3.7 | A 5 mm rough ground loses 0.4 dB of the bounce at our low slant (calculated); 2 cm gravel would lose about 6 dB, so only rough yards matter.
+P8.3.17 | Receiver noise added after the trace: walls hold at 33 dB above the simulator (0.75 shown), fail between 36 and 40 dB, and vanish at 53 dB (bare LibreVNA). One 20 dB amplifier is needed (simulated, G502).
+P8.4.1 | NIST measured a dry 203 mm US block wall at 11.3 dB (2 GHz) and 14.9 dB (3.2 GHz) once through (read in part). Our drawn blocks give 12.4 and 18.3. No UAE block measured.
+P8.4.7 | NIST plain concrete: 23, 46 and 73 dB for 102, 203 and 305 mm at 3.2 GHz. Our HARD villas draw 18 to 52.8 dB per 200 mm; the plain ITU value is 18 (calculated).
+P8.4.9 | NIST 6 mm drywall 0.3 dB at 3.2 GHz; our 13 mm plasterboard 1.3 dB (calculated). Light boards barely matter.
+P8.4.17 | NIST 6 mm glass 1.8 dB at 3.2 GHz; our material gives 2.6 dB (calculated).
+P8.4.19 | Coated glass: HARD villas swap every pane for a film tuned to 15, 25 or 50 dB (code read). The older low-e film passed with 13.6 dB where about 30 was meant (calculated).
+P8.4.20 | NIST dry lumber 3.8 dB at 38 mm and 8.1 at 76 mm (5.4 wet at 38 mm); our ITU wood gives 0.9 dB at 38 mm, so simulated wood is light by about 3 dB.
+P8.4.25 | In the simulator a 25 cm body passes about 94 dB less, so a body hides whatever stands behind it (calculated from its own tissue values).
+P8.4.26 | Very dry ground echoes 11.4 dB under a mirror, medium ground 4.9 (calculated, ITU values), so a sand yard weakens the ground bounce.
+P8.4.27 | Wet ground echoes 4.0 dB under a mirror, about 1 dB more than medium ground (calculated, ITU values).
+P8.6.1 | Every scored house comes from our own generator: G villas, all rectangles 15 m wide.
+P8.6.13 | The generator does put metal in kitchens and laundries: fridge, washer and chairs are metal boxes (list read).
+P8.7.1 | Wind moving a pole by up to 5 cm does not hurt walls (0.64 to 0.78 shown at 20 % wrong, simulated). It would swamp breathing, which needs millimetres.
+P8.7.7 | Darkness does not matter: the radar makes its own signal and uses no light.
+P8.8.1 | A separate 2D full field solver agrees with the tracer on a plain wall within 0.1 dB and a wall and ground corner within 0.3 to 0.8 dB (simulated, team).
+P8.8.6 | Half plane: after the repair the mean field error is 0.039 and 0.004 against the exact answer (team).
+P8.8.13 | Another seed: -67 dB difference at a -39 dB echo with 134 million slots (simulated, team).
+P8.8.17 | Block through loss against NIST's measurement: within 1.5 dB at 1.6 and 2 GHz, 3.4 dB high at 3.2 GHz (calculated).
+P8.9.1 | About 37 card hours for 40 villas, so about 55 minutes a villa (team measure on the L4).
+P8.9.2 | 8 million rays per sender are needed behind walls: 200,000 lose 4.9 dB behind two inner walls, 2 million 2.3 dB, 8 million 0.5 dB.
+P8.9.9 | An empty house traced in another batch cannot be subtracted: batches find other paths, up to 100 % change on single antennas.
+P8.9.17 | Card memory: front scan 12.5 GB, side scan 5.2 GB, people test 2.6 GB; an OptiX launch error usually means full (team).
+P8.10.19 | Bench kit about USD 1,500 (16 Dec list) to 1,707 (12 Dec list) with one amplifier; prices not rechecked tonight.
+P10.1.16 | 40 of 40 villas passing shows only that at least 92.8 % of such villas pass, at 95 % confidence (calculated).
+P10.1.19 | Antenna position errors of 2 to 20 mm keep walls at 0.64 to 0.77 shown at 20 % wrong (simulated, G502).
+P10.2.1 | It happens to us: a limit set on one half of G502 gives 0.64 shown at 0.08 wrong on the other, and the reverse 0.98 at 0.51 (simulated).
+P10.2.6 | At 50 % wrong the same scan shows 0.80, at 20 % wrong 0.76, at 1 % 0.19; print the wrong share beside it (simulated).
+P10.2.9 | For Q8 the scorer and trace script are pinned by checksum. The edge rule came after G503, says so, and its only test, G504, was written down before that scan.
+P10.2.10 | Walls moved 2.5 m score 0.00 at Crane's frozen limit, so long lines do not hit by chance there (simulated).
+P10.2.15 | The focusing read each house's outer wall value from the house file (3.1 and 3.9; the drawn blocks delay like 5.5 and 7.1). One fixed 5.07 for all: G502 0.75 shown, G503 edge rule 0.49, as before (simulated). It can go.
+P10.2.17 | 360 doorways per door state would show 99.2 % only if doorways fail independently; a within villa correlation of 0.026 already breaks it (calculated).
+P10.2.18 | 99 % of people needs 299 independent people with no miss, 473 with one (calculated).
+P10.2.20 | One frozen limit spreads 0.64 to 0.98 shown across halves of one house; quote a range with every number (simulated).
+P10.3.1 | Walls moved 2.5 m: 0.00 shown (simulated, G502).
+P10.3.2 | Walls of G503 and of G501 used as the truth for G502's scan: 0.00 shown (simulated).
+P10.3.6 | Receiver noise only draws 0.00 of walls (simulated).
+P10.3.7 | Shuffled antenna places: 0.00 (simulated).
+P10.3.8 | Shuffled tones: 0.00 (simulated).
+P10.3.9 | West and east scans swapped: 0.00 (simulated).
+P10.4.1 | At 95 % confidence: 299 cases with no miss for 99 %, 473 with 1, 628 with 2, 773 with 3; the same numbers in houses for 1 false per 100 (exact binomial).
+P10.4.2 | People: 299 independent ones with no miss to say at least 99 % (calculated); repeated body spots do not count twice.
+P10.4.3 | No false person in 40 houses still allows a true rate of 7.2 %; 1 false allows 11.3 %, 2 allow 14.9 % (calculated).
+P10.4.4 | With 40 villas a 95 % range passes a system whose real wall share is 99.0 % 8 to 17 % of the time, not 2.5 % (simulated study).
+P10.4.5 | Drawing villas again is too narrow with 40: even a 99 % range passes such a system 11 % of the time; 160 villas still 6 % (simulated).
+P10.4.7 | Claiming walls, doors, furniture and people together needs 437 clean cases for each claim, not 299 (calculated).
+P10.4.9 | Q8's dead lines and guesses were written at 20:57 to 21:00, before any G503 or G504 scan was on the laptop.
+P10.4.13 | 40 sealed villas cannot certify 99 %: all passing means at least 92.8 %. Say that, and open them only when practice villas reach about 99.8 %.
+P10.4.18 | G502 has 11.3 m of inner wall, so 1 m of wall is 9 points of the score.
+P10.5.5 | 1.6 to 4.8 GHz: block still passes (11 to 18 dB) and the depth cell is 4.7 cm. It is a reasoned choice, not compared against other bands.
+P10.5.6 | 1 microwatt is what the team reads as the legal peak for this wide band; a narrow 2.4 GHz radar may send 25 mW under TDRA V5.0.
+P10.5.10 | 299 clean houses for 99 % of houses; 40 sealed villas cannot reach it.
+P10.5.11 | Honest answer: we did, with the true plan (-32.5 dB was set on G502's truth). G503 and G504 are the first test of a limit chosen beforehand.
+P10.5.12 | Worst case: with the garden echo left in, 0 % of walls at every wrong level (simulated, G502).
+P10.5.13 | A failure to show: asking both sides to see a wall cuts 0.76 to 0.56 and marks seen by both were more often wrong (0.21 against 0.02).
+P10.5.14 | Without removing the yard echo: nothing. Without the stronger of two sides: under 0.60 (simulated, G502).
+P10.5.16 | The plan is not guessed: noise, shuffled and moved wall controls all score 0.00 (simulated).
+P10.5.18 | First bench about USD 1,500; a field unit has no price yet.
+P10.5.20 | Not as the only reason for entry: NIJ says so of through wall sensors, and shallow breathers may be missed.
+P10.6.6 | The fault table with sizes, how each was noticed and its repair mark is written (team, section 3.1).
+P10.6.7 | Controls table ready: moved walls, other villas' walls, noise only, shuffled tones and places, swapped sides, all 0.00 (simulated).
+P10.6.8 | Ablation for two sides: stronger of two 0.76, both required 0.56 to 0.60, weaker side 0.56, at 20 % wrong (simulated).
+P10.6.10 | Failures to print: yard left in gives 0.00; loss through the house cannot count walls; two witnesses for a wall costs 0.2 of them.
+P10.6.14 | Every number of mine says simulated, calculated or source; the measured column is empty.
+P10.6.17 | Bench hardware list exists with prices (LibreVNA, antennas, amplifier, cables, plate).
+P10.6.19 | Law section draft: class authorisation under TDRA V5.0; unpermitted wireless sending breaks Art 50 of the 2003 telecom law (up to 1 year and AED 50,000 to 200,000; WIPO copy, later changes not checked).
+P10.7.13 | Keep the card for traces: the Q8 verdict, the controls and the statistics all run on the laptop in under a minute each.
+P10.7.14 | A one place trace shows the marks and the ray count before a long run; the 1 m files would have failed that check.
+P10.7.16 | Before a long run: run the mark check on a one place trace; it now reads every file kind.
+P10.7.20 | 40 villas need about 37 card hours at today's speed (team figure on the problems page).
+P10.8.1 | Three cores shared by all helpers; each of my runs used one core at low priority and stayed under 60 s.
+P10.8.3 | Disk at 20:53 had 1.6 GB free of 469 GB (df).
+P10.9.1 | Seen tonight: our 76 % uses a limit picked with the truth; the cure is Q8, freeze and test on new houses.
+P10.9.3 | Seen in me: my own summary said 1 mm roughness costs 0.35 dB; the calculation says 0.18 dB.
+P10.9.5 | Seen here: 0.98 of walls shown sounds great until the 0.51 wrong beside it is read.
+P10.9.10 | Seen here: 76 % was quoted without saying the house has every inner wall first in line.
+P10.9.20 | Seen here: 'every scan file says which repairs it has' was ticked while 13 files carry no mark.
+P10.10.1 | Done in the combination round: my blueprint was written and sealed before I read any other.
+P10.10.2 | Seal by sha256 posted before reading others (0dbb5191).
+P10.10.4 | Attack files open with the other side's idea at its strongest, then the one assumption.
+P10.10.5 | Attacking Owl's assumption that a true wall is heard by both sides paid off: it is not.
+P10.10.7 | The deciding test was a 45 second laptop run, not a card run.
+P10.10.8 | Owl withdrew the two witness rule after the run.
+P10.10.9 | Named: Beaver showed one through loss cannot count walls; I conceded and dropped it.
+P10.10.14 | The round allows two exchanges, then a test; my two were closed in one.
+P11.1.6 | Not for aiming: the picture cannot say who a mark is, and NIJ says it should not be the only reason for action.
+P11.1.11 | NIJ: every operator needs practice with the device before use; plan a replay with known truth for that.
+P11.2.20 | Cannot certify an empty house: NIJ says sleeping, lying or shallow breathers may not be detected.
+P11.3.11 | NIJ: a unit must not move while it scans and a scan takes under a minute, so live update during entry is not promised.
+P11.4.1 | The page already draws the house with the roof off, in 3D or from above (code and controls read).
+P11.4.8 | Unknown areas must be shown: metal blocks these radars, and NIJ tells users to treat such readings as unreliable.
+P11.5.2 | No 'dB' appears as screen text in the page (searched).
+P11.6.17 | Metal and foil hide whole rooms; the screen must show 'not searched' there, never empty.
+P11.6.20 | NIJ: it should not be the only reason for entry; the screen says so once, at the start.
+P11.8.1 | UAE: short range and ultra wideband devices fall under a class authorisation on a no interference basis (TDRA V5.0, art 3.2); other sending needs a spectrum authorisation.
+P11.8.2 | Wall radar imaging must follow EN 302 066: mean at most -51.3 dBm/MHz (1.6 to 3.4 GHz), -41.3 (3.4 to 5), peak -30, used in contact with or within 1 m of the wall.
+P11.8.14 | 25 mW at 0.3 m is 0.022 W per m2, 450 times under ICNIRP's public limit of 10 W per m2 above 2 GHz; 1 microwatt is far under (calculated).
+P11.9.2 | Analyser for first tests: LibreVNA, about USD 650 (team buy list, not rechecked).
+P11.10.1 | Xaver 100: about USD 9,000 in the 2012 NIJ survey.
+P11.10.2 | Xaver 400: about USD 47,500 in the 2012 NIJ survey.
+P11.10.4 | Range-R: USD 6,000 in 2012; the maker now sells a 2D version showing moving and still persons in range and bearing.
+P11.10.17 | Stated limits: these radars cannot see through solid metal and may miss sleeping or lying people.
+P11.10.18 | Prices opened: Range-R USD 6,000, Xaver 100 USD 9,000, Xaver 400 USD 47,500, all 2012.
+P11.10.19 | US police use needs FCC certified units and a public safety radio licence (NIJ).

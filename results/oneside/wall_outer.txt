@@ -1,0 +1,22 @@
+CALCULATED, straight on, dry. Middle (5 to 95 % of 24 draws). Total thickness check mm: {'hollow 200': 235, 'thermal 250': 285, 'thermal 250, slits': 285, 'thermal 250, 110 foam': 285, 'hollow 200, 50 outside': 270}
+hollow 200               own echo   -8.6 (-9.2 to -7.9) | in and out, as read  -26.1 (-29.9 to -22.9), once = half -13.1 | by power  -22.9 (-26.8 to -19.7) | what is behind appears deeper by   24.7 (18.1 to 29.7) cm | in and out by band part [-17.  -23.5 -27.8 -34.3]
+thermal 250              own echo   -8.9 (-9.9 to -8.4) | in and out, as read  -28.4 (-31.8 to -24.7), once = half -14.2 | by power  -25.2 (-28.1 to -22.0) | what is behind appears deeper by   33.5 (30.6 to 35.0) cm | in and out by band part [-19.4 -27.5 -30.8 -35.2]
+thermal 250, slits       own echo   -7.4 (-7.6 to -7.0) | in and out, as read  -32.3 (-36.4 to -28.6), once = half -16.2 | by power  -27.1 (-30.0 to -23.8) | what is behind appears deeper by   28.3 (16.3 to 32.2) cm | in and out by band part [-22.5 -30.8 -35.3 -42.2]
+thermal 250, 110 foam    own echo   -8.2 (-9.0 to -7.7) | in and out, as read  -25.8 (-28.3 to -22.2), once = half -12.9 | by power  -22.5 (-25.0 to -19.5) | what is behind appears deeper by   22.4 (21.8 to 23.5) cm | in and out by band part [-18.7 -27.  -27.1 -30.2]
+hollow 200, 50 outside   own echo   -5.7 (-6.9 to -4.9) | in and out, as read  -28.5 (-32.1 to -24.2), once = half -14.3 | by power  -24.4 (-28.9 to -20.4) | what is behind appears deeper by   23.8 (19.1 to 30.4) cm | in and out by band part [-20.5 -22.8 -27.1 -39.3]
+
+CHANGE of every wall behind, against hollow 200
+hollow 200               as read    0.0 (0.0 to 0.0) | by power    0.0 (0.0 to 0.0) | deeper by    0.0 (0.0 to 0.0) cm
+thermal 250              as read   -2.0 (-5.7 to 1.3) | by power   -3.1 (-4.5 to 1.3) | deeper by    8.6 (2.9 to 13.5) cm
+thermal 250, slits       as read   -6.5 (-10.0 to -2.1) | by power   -5.1 (-6.3 to -1.0) | deeper by    3.4 (-10.5 to 9.6) cm
+thermal 250, 110 foam    as read    1.0 (-2.5 to 4.3) | by power   -0.3 (-1.7 to 3.6) | deeper by   -2.0 (-7.6 to 4.0) cm
+hollow 200, 50 outside   as read   -2.2 (-2.9 to -0.7) | by power   -1.8 (-2.9 to -0.1) | deeper by   -1.3 (-4.3 to 5.9) cm
+
+The even 20 cm slab of the ordinary scans, villas G501 to G540, damp as drawn
+40 villas, extra damp loss    3.2 (0.5 to 5.1) dB a wall: own echo  -10.2 (-11.1 to -9.5) | in and out  -35.9 (-48.5 to -28.8) | deeper by   17.0 (14.6 to 19.5) cm
+
+INNER WALLS, plaster 15 mm both faces: how much deeper what stands behind appears
+hollow 100         19.4 (11.3 to 30.1) cm | in and out  -19.5 (-23.7 to -17.8)
+hollow 200         24.4 (19.9 to 32.0) cm | in and out  -26.1 (-29.3 to -22.8)
+even slab 100       8.4 (8.4 to 8.4) cm | in and out  -14.7 (-14.7 to -14.7)
+even slab 200      17.5 (17.5 to 17.5) cm | in and out  -27.4 (-27.4 to -27.4)

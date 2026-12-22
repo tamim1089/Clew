@@ -1,0 +1,36 @@
+G502 west,east,back,front | shell: none | shown at a wrong share of at most 0.50 / 0.20 / 0.10 / 0.05, best limit
+  mean    0.00  0.00  0.00  0.00   | least wrong share with 2 m drawn 0.90 | walls moved, 0.50 / 0.20: 0.00 0.00
+     curve, excess over dB: -10: 0.66 shown 0.93 wrong (630 m)  -7: 0.66 shown 0.93 wrong (628 m)  -4: 0.66 shown 0.93 wrong (625 m)  -1: 0.66 shown 0.93 wrong (623 m)  2: 0.66 shown 0.93 wrong (611 m)  5: 0.66 shown 0.93 wrong (595 m)  8: 0.66 shown 0.92 wrong (581 m)  11: 0.66 shown 0.92 wrong (560 m)  14: 0.64 shown 0.92 wrong (527 m)  17: 0.63 shown 0.91 wrong (485 m)  20: 0.57 shown 0.91 wrong (450 m)  23: 0.57 shown 0.91 wrong (409 m)  26: 0.52 shown 0.91 wrong (374 m)  29: 0.45 shown 0.90 wrong (316 m)  32: 0.36 shown 0.90 wrong (241 m)  35: 0.23 shown 0.92 wrong (169 m)  38: 0.12 shown 0.95 wrong (133 m)  41: 0.09 shown 0.96 wrong (115 m)  44: 0.09 shown 0.94 wrong (86 m)
+     at 30.5 dB west : 7.0 of 11.8 m shown, 78.2 m drawn, 68.8 m wrong before doorways
+     at 30.5 dB east : 6.7 of 11.8 m shown, 59.7 m drawn, 53.0 m wrong before doorways
+     at 30.5 dB back : 8.6 of 15.8 m shown, 92.9 m drawn, 83.9 m wrong before doorways
+     at 30.5 dB front: 1.7 of 15.8 m shown, 52.3 m drawn, 48.6 m wrong before doorways
+     wrong metres by what stands there: {'other': 105.3, 'furniture': 84.9, 'copy of the outer wall': 40.5, 'copy of an inner wall': 23.6}
+  main    0.00  0.00  0.00  0.00   | least wrong share with 2 m drawn 0.87 | walls moved, 0.50 / 0.20: 0.00 0.00
+  high    0.00  0.00  0.00  0.00   | least wrong share with 2 m drawn 0.92 | walls moved, 0.50 / 0.20: 0.00 0.00
+  weaker  0.00  0.00  0.00  0.00   | least wrong share with 2 m drawn 0.91 | walls moved, 0.50 / 0.20: 0.00 0.00
+  (55.2 m of wall, each side counted)
+G502 west,east,back,front | shell: fair_slab | shown at a wrong share of at most 0.50 / 0.20 / 0.10 / 0.05, best limit
+  mean    0.16  0.13  0.13  0.13   | least wrong share with 2 m drawn 0.00 | walls moved, 0.50 / 0.20: 0.00 0.00
+     curve, excess over dB: -10: 0.66 shown 0.93 wrong (629 m)  -7: 0.66 shown 0.93 wrong (625 m)  -4: 0.66 shown 0.93 wrong (614 m)  -1: 0.58 shown 0.93 wrong (548 m)  2: 0.51 shown 0.92 wrong (415 m)  5: 0.39 shown 0.91 wrong (285 m)  8: 0.34 shown 0.90 wrong (220 m)  11: 0.33 shown 0.86 wrong (147 m)  14: 0.30 shown 0.83 wrong (101 m)  17: 0.24 shown 0.79 wrong (64 m)  20: 0.21 shown 0.62 wrong (31 m)  23: 0.18 shown 0.54 wrong (22 m)  26: 0.15 shown 0.44 wrong (14 m)  29: 0.13 shown 0.28 wrong (10 m)  32: 0.07 shown 0.00 wrong (4 m)
+     at 24.5 dB west : 5.0 of 11.8 m shown, 11.2 m drawn, 6.2 m wrong before doorways
+     at 24.5 dB east : 0.0 of 11.8 m shown, 0.2 m drawn, 0.2 m wrong before doorways
+     at 24.5 dB back : 1.1 of 15.8 m shown, 1.3 m drawn, 0.2 m wrong before doorways
+     at 24.5 dB front: 2.7 of 15.8 m shown, 6.8 m drawn, 4.1 m wrong before doorways
+     wrong metres by what stands there: {'other': 10.0, 'furniture': 0.7}
+  main    0.22  0.16  0.09  0.07   | least wrong share with 2 m drawn 0.00 | walls moved, 0.50 / 0.20: 0.00 0.00
+  high    0.18  0.11  0.11  0.09   | least wrong share with 2 m drawn 0.00 | walls moved, 0.50 / 0.20: 0.00 0.00
+  weaker  0.15  0.11  0.11  0.09   | least wrong share with 2 m drawn 0.00 | walls moved, 0.50 / 0.20: 0.00 0.00
+  (55.2 m of wall, each side counted)
+G502 west,east,back,front | shell: fair_hollow | shown at a wrong share of at most 0.50 / 0.20 / 0.10 / 0.05, best limit
+  mean    0.25  0.12  0.12  0.12   | least wrong share with 2 m drawn 0.00 | walls moved, 0.50 / 0.20: 0.00 0.00
+     curve, excess over dB: -10: 0.66 shown 0.93 wrong (616 m)  -7: 0.66 shown 0.93 wrong (612 m)  -4: 0.66 shown 0.93 wrong (598 m)  -1: 0.60 shown 0.92 wrong (484 m)  2: 0.31 shown 0.79 wrong (97 m)  5: 0.30 shown 0.70 wrong (57 m)  8: 0.29 shown 0.63 wrong (46 m)  11: 0.28 shown 0.57 wrong (38 m)  14: 0.22 shown 0.48 wrong (24 m)  17: 0.15 shown 0.44 wrong (14 m)  20: 0.12 shown 0.32 wrong (10 m)  23: 0.12 shown 0.00 wrong (6 m)  26: 0.08 shown 0.00 wrong (4 m)  29: 0.07 shown 0.00 wrong (4 m)  32: 0.01 shown 0.00 wrong (1 m)
+     at 13.5 dB west : 5.7 of 11.8 m shown, 13.6 m drawn, 7.3 m wrong before doorways
+     at 13.5 dB east : 0.0 of 11.8 m shown, 0.6 m drawn, 0.6 m wrong before doorways
+     at 13.5 dB back : 2.4 of 15.8 m shown, 5.0 m drawn, 2.6 m wrong before doorways
+     at 13.5 dB front: 5.9 of 15.8 m shown, 12.6 m drawn, 6.7 m wrong before doorways
+     wrong metres by what stands there: {'other': 11.2, 'furniture': 6.0}
+  main    0.29  0.17  0.16  0.14   | least wrong share with 2 m drawn 0.00 | walls moved, 0.50 / 0.20: 0.00 0.00
+  high    0.17  0.08  0.07  0.07   | least wrong share with 2 m drawn 0.00 | walls moved, 0.50 / 0.20: 0.00 0.00
+  weaker  0.13  0.12  0.12  0.11   | least wrong share with 2 m drawn 0.00 | walls moved, 0.50 / 0.20: 0.00 0.00
+  (55.2 m of wall, each side counted)

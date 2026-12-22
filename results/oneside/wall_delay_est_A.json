@@ -1,0 +1,102 @@
+{
+ "status": "simulated",
+ "ripple_check": {
+  "data_ripple_rms_pct": 0.2399911908514324,
+  "lossy_slab_model_ripple_rms_pct": 3.409660354763919
+ },
+ "facade_echo_path_median_m": {
+  "1.1": 6.34881761707452,
+  "1.5": 6.3498666422468695,
+  "4.6": 6.001400184341028
+ },
+ "d_est_m": 0.1739709726598333,
+ "d_truth_m": 0.17416573867739416,
+ "d_error_mm": -0.19476601756085454,
+ "note": "t and eps are not separable from d; facade assumed the same material as the boundary wall",
+ "m1": {
+  "t=0.14 eps=5.029": {
+   "found_facing": 0.516,
+   "found": 0.283,
+   "ghost": 0.061,
+   "wall_err_m": 0.0,
+   "n_detections": 656,
+   "facing_len_m": 35.3,
+   "perp_len_m": 38.1,
+   "per_wall_found": {
+    "0.0": 1.0,
+    "5.0": 0.399,
+    "12.0": 0.157
+   },
+   "boundary_to_facade_m": 2.0000000000000018,
+   "n_walls_segments": 11,
+   "rel_change_vs_baseline": {
+    "found_facing": 0.0,
+    "found": 0.0,
+    "ghost": 0.0
+   }
+  },
+  "t=0.2 eps=3.496": {
+   "found_facing": 0.516,
+   "found": 0.283,
+   "ghost": 0.061,
+   "wall_err_m": 0.0,
+   "n_detections": 656,
+   "facing_len_m": 35.3,
+   "perp_len_m": 38.1,
+   "per_wall_found": {
+    "0.0": 1.0,
+    "5.0": 0.399,
+    "12.0": 0.157
+   },
+   "boundary_to_facade_m": 2.0000000000000018,
+   "n_walls_segments": 11,
+   "rel_change_vs_baseline": {
+    "found_facing": 0.0,
+    "found": 0.0,
+    "ghost": 0.0
+   }
+  },
+  "t=0.26 eps=2.786": {
+   "found_facing": 0.516,
+   "found": 0.283,
+   "ghost": 0.061,
+   "wall_err_m": 0.0,
+   "n_detections": 656,
+   "facing_len_m": 35.3,
+   "perp_len_m": 38.1,
+   "per_wall_found": {
+    "0.0": 1.0,
+    "5.0": 0.399,
+    "12.0": 0.157
+   },
+   "boundary_to_facade_m": 2.0000000000000018,
+   "n_walls_segments": 11,
+   "rel_change_vs_baseline": {
+    "found_facing": 0.0,
+    "found": 0.0,
+    "ghost": 0.0
+   }
+  },
+  "baseline": {
+   "found_facing": 0.516,
+   "found": 0.283,
+   "ghost": 0.061,
+   "wall_err_m": 0.0,
+   "n_detections": 656,
+   "facing_len_m": 35.3,
+   "perp_len_m": 38.1,
+   "per_wall_found": {
+    "0.0": 1.0,
+    "5.0": 0.399,
+    "12.0": 0.157
+   },
+   "boundary_to_facade_m": 2.0000000000000018,
+   "n_walls_segments": 11,
+   "rel_change_vs_baseline": {
+    "found_facing": 0.0,
+    "found": 0.0,
+    "ghost": 0.0
+   }
+  }
+ }
+}

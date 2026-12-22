@@ -1,0 +1,48 @@
+{
+ "status": "simulated",
+ "villa": "G12",
+ "pixels": [
+  256,
+  144
+ ],
+ "rooms": 3,
+ "views": 12,
+ "right_pixels": {
+  "radar model, gaps joined": 0.811,
+  "no radar, walls every 5 m": 0.235
+ },
+ "right_where_model_says": {
+  "radar model, gaps joined": {
+   "measured wall": 0.837,
+   "inferred wall": 0.827,
+   "assumed end wall": 0.848
+  },
+  "no radar, walls every 5 m": {
+   "measured wall": 0.112,
+   "inferred wall": null,
+   "assumed end wall": 0.921
+  }
+ },
+ "invented_wall_share": {
+  "radar model, gaps joined": 0.062,
+  "no radar, walls every 5 m": 0.532
+ },
+ "right_by_kind": {
+  "radar model, gaps joined": {
+   "nothing": 0.0,
+   "wall": 0.919,
+   "floor": 0.858,
+   "ceiling": 1.0,
+   "furniture": 0.0,
+   "person": 0.0
+  },
+  "no radar, walls every 5 m": {
+   "nothing": 0.0,
+   "wall": 0.236,
+   "floor": 0.427,
+   "ceiling": 0.457,
+   "furniture": 0.0,
+   "person": 0.0
+  }
+ }
+}

@@ -1,0 +1,9 @@
+pairs 1368 tone step 8.0 MHz, fold 18.737028625 m
+row 2.0: all      0.42m:-26 0.65m:-35 1.93m:-39 2.09m:-35 2.23m:-35 2.51m:-40 4.16m:-37 4.30m:-39
+row 2.0: no yard  0.42m:-26 0.65m:-35 0.82m:-49 0.95m:-48 1.23m:-50 1.89m:-41 2.03m:-47 2.21m:-51
+row 2.0: yard     2.09m:-34 2.24m:-35 2.51m:-40 2.69m:-55 2.81m:-50 4.16m:-36 4.30m:-39 4.56m:-46
+row 2.0: predicted own wall by way of ground (corner) 1.24 m, ground straight below 1.00 m
+row 2.3: all      0.42m:-26 0.64m:-35 1.90m:-38 2.11m:-44 2.25m:-45 4.16m:-30 4.30m:-31 4.55m:-39
+row 2.3: no yard  0.42m:-26 0.64m:-35 0.80m:-48 0.95m:-49 1.90m:-38 2.18m:-47 2.31m:-53 3.54m:-50
+row 2.3: yard     2.11m:-46 2.25m:-45 2.52m:-51 2.84m:-53 4.16m:-30 4.30m:-30 4.55m:-40 4.71m:-47
+row 2.3: predicted own wall by way of ground (corner) 1.51 m, ground straight below 1.30 m

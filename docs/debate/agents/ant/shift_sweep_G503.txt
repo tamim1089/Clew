@@ -1,0 +1,9 @@
+G503 shift  -9.4 cm: shown 0.00 wrong 1.00, 17.7 m | walls moved 0.14/0.76, mirror 0.00/0.77, swapped 0.11/0.81
+G503 shift  +0.0 cm: shown 0.00 wrong 0.11, 16.6 m | walls moved 0.00/0.74, mirror 0.07/0.80, swapped 0.11/0.80
+G503 shift  +5.0 cm: shown 0.13 wrong 0.11, 16.6 m | walls moved 0.00/0.77, mirror 0.11/0.80, swapped 0.00/0.80
+G503 shift  +9.4 cm: shown 0.49 wrong 0.11, 16.6 m | walls moved 0.00/1.00, mirror 0.11/0.80, swapped 0.00/0.80
+G503 shift +15.0 cm: shown 0.49 wrong 0.11, 16.6 m | walls moved 0.00/1.00, mirror 0.11/0.80, swapped 0.00/0.89
+G503 shift +20.0 cm: shown 0.49 wrong 0.11, 16.6 m | walls moved 0.00/1.00, mirror 0.11/0.80, swapped 0.00/1.00
+G503 shift +25.0 cm: shown 0.49 wrong 0.11, 16.6 m | walls moved 0.00/1.00, mirror 0.11/0.80, swapped 0.00/1.00
+G503 shift +30.0 cm: shown 0.49 wrong 0.11, 16.6 m | walls moved 0.00/1.00, mirror 0.11/0.80, swapped 0.00/1.00
+G503 shift +40.0 cm: shown 0.49 wrong 0.11, 16.6 m | walls moved 0.00/0.78, mirror 0.00/0.80, swapped 0.00/0.83

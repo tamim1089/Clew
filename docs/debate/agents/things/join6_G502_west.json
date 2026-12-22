@@ -1,0 +1,39 @@
+{
+ "villa": "G502",
+ "side": "west",
+ "gate_m": 0.06,
+ "doors": [
+  {
+   "wall": "g_y_street0",
+   "depth": 13.37,
+   "width": 1.41,
+   "state": "shut",
+   "low": {
+    "contrast": 1.0,
+    "share": 0.56,
+    "solid": 27
+   },
+   "join": {
+    "contrast": 2.2,
+    "share": 0.78,
+    "solid": 27
+   }
+  },
+  {
+   "wall": "g_y_back0",
+   "depth": 11.34,
+   "width": 0.7,
+   "state": "shut",
+   "low": {
+    "contrast": 10.9,
+    "share": 1.0,
+    "solid": 7
+   },
+   "join": {
+    "contrast": 11.4,
+    "share": 1.0,
+    "solid": 7
+   }
+  }
+ ]
+}

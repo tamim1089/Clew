@@ -1,0 +1,30 @@
+G501: 2610 pieces, on a true wall 0.086 of them
+  radar alone                  right of 10 m drawn:  0.0 m   of 20 m drawn:  1.0 m
+  vote, no radar               right of 10 m drawn:  0.0 m   of 20 m drawn:  0.5 m
+  vote weighted by radar       right of 10 m drawn:  3.0 m   of 20 m drawn:  5.0 m
+  weighted vote x own echo     right of 10 m drawn:  3.0 m   of 20 m drawn:  7.5 m
+G502: 2410 pieces, on a true wall 0.058 of them
+  radar alone                  right of 10 m drawn:  0.0 m   of 20 m drawn:  0.0 m
+  vote, no radar               right of 10 m drawn:  0.0 m   of 20 m drawn:  1.0 m
+  vote weighted by radar       right of 10 m drawn:  6.0 m   of 20 m drawn:  7.0 m
+  weighted vote x own echo     right of 10 m drawn:  5.5 m   of 20 m drawn:  7.5 m
+G503: 2295 pieces, on a true wall 0.106 of them
+  radar alone                  right of 10 m drawn:  0.0 m   of 20 m drawn:  0.0 m
+  vote, no radar               right of 10 m drawn:  2.5 m   of 20 m drawn:  5.0 m
+  vote weighted by radar       right of 10 m drawn:  3.0 m   of 20 m drawn:  5.0 m
+  weighted vote x own echo     right of 10 m drawn:  6.0 m   of 20 m drawn:  9.0 m
+G504: 2610 pieces, on a true wall 0.095 of them
+  radar alone                  right of 10 m drawn:  0.0 m   of 20 m drawn:  0.0 m
+  vote, no radar               right of 10 m drawn:  1.5 m   of 20 m drawn:  6.0 m
+  vote weighted by radar       right of 10 m drawn:  2.0 m   of 20 m drawn:  2.5 m
+  weighted vote x own echo     right of 10 m drawn:  2.0 m   of 20 m drawn:  5.5 m
+G505: 2380 pieces, on a true wall 0.107 of them
+  radar alone                  right of 10 m drawn:  0.0 m   of 20 m drawn:  0.0 m
+  vote, no radar               right of 10 m drawn:  6.0 m   of 20 m drawn:  7.5 m
+  vote weighted by radar       right of 10 m drawn:  5.5 m   of 20 m drawn:  7.0 m
+  weighted vote x own echo     right of 10 m drawn:  0.5 m   of 20 m drawn:  3.0 m
+sum over 5 villas, m right of 50 m and 100 m drawn
+  radar alone                    0.0     1.0
+  vote, no radar                10.0    20.0
+  vote weighted by radar        19.5    26.5
+  weighted vote x own echo      17.0    32.5

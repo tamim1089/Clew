@@ -1,0 +1,8 @@
+# upper agent: paths behind the false echoes, first ten places of the second list in G502 and G504 (lead 15:1x: shortened). Settings as tools/colab/jobs.py. Takes the card lock for one sender position at a time (about 20 s) and gives it back.
+set -e; D=/content/upper_fake; mkdir -p $D/sim $D/data/oneside $D/results
+for q in sim data/oneside; do [ "$(readlink -f $D/$q)" = "$D/$q" ] || { echo "$q leads elsewhere, stopped"; exit 1; }; done
+cp -r /content/clew/sim/. $D/sim/; cd $D; sha256sum sim/walk_hollow.py sim/villa_real.py sim/lab/around_hollow.py sim/lab/fake_paths.py sim/lab/fake_spots.py | cut -c1-16,65-; sha256sum /content/out/results/oneside/around/fake/spots_*.json; date
+export LOCK=/content/gpu_test.lock S_FIX=1 EDGE_MIX=2 TX_PER_TRACE=1 SPEC_TABLE=268435456 MAX_PATHS=8388608 PYTHONPATH=$D/sim:$D/sim/lab HARD=1 FB_DB=20 ELEMENT=tr38901 DIFFRACTION=1 RAY_PASS=0.8 RAYS=8000000 DEPTH=8 OMP_NUM_THREADS=2
+# end my own longer job (own script and its own child, checked by name and parent)
+for p in $(pgrep -f "^bash /content/cpu_jobs/.*upper_fake_trace2.sh$"); do c=$(pgrep -P $p || true); echo "ending my own job $p, child $c"; kill $p; for k in $c; do g=$(pgrep -P $k || true); kill $k $g 2>/dev/null || true; done; done; sleep 3; pgrep -af "fake_paths.py" || echo "no tracer of mine left"; ls $D/../out/results/oneside/around/fake/paths | wc -l
+O=/content/out/results/oneside/around/fake; for v in G502 G504; do for s in west east back; do VILLA=$v SIDE=$s timeout 5400 python3 -W ignore sim/lab/fake_paths.py /content/clew/data/oneside $O/spots2_$v.json $O/paths2_ 0 10; done; done; date; echo END

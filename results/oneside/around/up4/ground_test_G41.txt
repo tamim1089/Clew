@@ -1,0 +1,89 @@
+jit_flush_malloc_cache(): Dr.Jit exhausted the available memory and had to flush its allocation cache to free up additional memory. This is an expensive operation and will have a negative effect on performance. You may want to change your computation so that it uses less memory. This warning will only be displayed once.
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/sionna/rt/path_solvers/sb_candidate_generator.py", line 529, in _loop_body
+    samples_counter = dr.scatter_inc(specular_chain_counters[i],
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                     counter_ind, new_specular)
+                                     ^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jit_malloc(): out of memory! Could not allocate 1073741824 bytes (backend=CUDA, shared=0).
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/sionna/rt/path_solvers/sb_candidate_generator.py", line 476, in _loop_body
+    while dr.hint(t < num_targets, label="shoot_and_bounce_inner",
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<75 lines>...
+        t += 1
+        ^^
+RuntimeError: dr.while_loop(): encountered an exception (see above).
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/content/clew/sim/lab/up4_ground.py", line 13, in <module>
+    H, _ = K.run_window(xml, objs, [(*p, "p") for p in A.to_house(side, t)], [(*p, "p") for p in A.to_house(side, r)], 8, 200000)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/clew/sim/walk.py", line 321, in run_window
+    paths = PathSolver()(sc, max_depth=depth, samples_per_src=rays, los=False, specular_reflection=True,
+                         refraction=True, diffuse_reflection=False, diffraction=DIFFRACTION, edge_diffraction=edge_diffraction and DIFFRACTION,
+                         synthetic_array=True, seed=SEED)
+  File "/usr/local/lib/python3.13/dist-packages/sionna/rt/path_solvers/path_solver.py", line 260, in __call__
+    paths_buffer = self._candidate_generator(
+        mi_scene=scene.mi_scene,
+    ...<11 lines>...
+        seed=seed,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/sionna/rt/path_solvers/sb_candidate_generator.py", line 137, in __call__
+    self._shoot_and_bounce(mi_scene, src_positions, tgt_positions,
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            paths, samples_per_src, max_num_paths_per_src, max_depth,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            paths_counter_per_source, specular_reflection,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            diffuse_reflection, refraction, diffraction,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            edge_diffraction, seed, src_boxes)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/sionna/rt/path_solvers/sb_candidate_generator.py", line 255, in _shoot_and_bounce
+    self._shoot_and_bounce_loop(mi_scene, src_positions, tgt_positions,
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        samples_per_src, max_num_paths_per_src, max_depth, paths,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        paths_counter_per_source, specular_reflection, diffuse_reflection,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        refraction, diffraction, edge_diffraction, self._sampler,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        src_boxes=src_boxes)
+        ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/sionna/rt/path_solvers/sb_candidate_generator.py", line 377, in _shoot_and_bounce_loop
+    while dr.hint(active, label="shoot_and_bounce", exclude=[
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<189 lines>...
+        specular_chain |= diffuse
+        ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: dr.while_loop(): encountered an exception (see above).
+simulated G41 front ground no  rows 5.50 5.50 3.32:-68 4.56:-70 5.10:-47 5.16:-48 5.38:-58 5.52:-68 5.70:-60
+simulated G41 front ground no  rows 5.50 5.80 3.42:-73 4.66:-69 4.98:-75 5.10:-44 5.50:-62 5.70:-70 6.00:-68
+simulated G41 front ground no  rows 5.80 5.50 3.40:-70 4.64:-65 5.12:-47 5.24:-52 5.40:-61 5.68:-69 6.00:-69
+simulated G41 front ground no  rows 5.80 5.80 3.52:-66 4.76:-56 5.08:-37 5.18:-40 5.38:-53 5.46:-53 6.08:-53
+simulated G41 front ground no  rows 6.05 6.05 3.16:-55 4.46:-66 4.94:-57 5.14:-40 5.40:-52 5.56:-61 6.22:-54
+simulated G41 front ground no  rows 6.05 6.30 3.04:-67 3.24:-55 4.56:-62 5.10:-38 5.38:-52 5.56:-59 6.28:-53
+simulated G41 front ground no  rows 6.30 6.05 3.24:-55 3.76:-65 4.56:-64 5.12:-39 5.44:-54 5.68:-69 6.28:-53
+simulated G41 front ground no  rows 6.30 6.30 3.14:-68 3.34:-58 3.88:-70 5.10:-40 5.42:-57 5.54:-60 6.36:-56
+simulated G41 back ground yes rows 5.50 5.50 3.70:-43 4.00:-63 4.12:-50 4.60:-52 4.84:-69 5.34:-60 6.10:-43
+simulated G41 back ground yes rows 5.50 5.80 3.86:-40 4.14:-49 4.54:-47 5.26:-63 5.48:-66 6.18:-40 6.46:-58
+simulated G41 back ground yes rows 5.80 5.50 3.86:-40 4.14:-49 4.26:-56 4.58:-52 4.98:-60 6.22:-44 6.40:-55
+simulated G41 back ground yes rows 5.80 5.80 4.00:-43 4.38:-52 4.52:-47 4.66:-58 5.04:-46 6.16:-42 6.38:-56
+simulated G41 back ground yes rows 6.05 6.05 3.16:-74 4.26:-44 4.60:-54 5.50:-57 5.80:-68 6.10:-43 6.18:-43
+simulated G41 back ground yes rows 6.05 6.30 4.38:-40 4.62:-50 4.72:-53 5.48:-58 6.10:-42 6.18:-44 6.32:-54
+simulated G41 back ground yes rows 6.30 6.05 4.38:-40 4.54:-49 4.64:-49 5.62:-60 6.10:-43 6.20:-46 6.36:-58
+simulated G41 back ground yes rows 6.30 6.30 4.50:-46 4.82:-57 5.60:-56 5.88:-68 6.10:-43 6.18:-46 6.32:-56
+simulated G41 back ground no  rows 5.50 5.50 3.30:-84 3.98:-82 4.60:-52 4.84:-69 5.98:-75 6.10:-43 6.34:-61
+simulated G41 back ground no  rows 5.50 5.80 4.14:-82 4.54:-47 4.92:-79 5.26:-82 5.98:-70 6.18:-40 6.46:-58
+simulated G41 back ground no  rows 5.80 5.50 3.18:-83 4.14:-82 4.58:-52 4.74:-62 4.98:-60 6.22:-44 6.40:-55
+simulated G41 back ground no  rows 5.80 5.80 4.52:-48 4.66:-58 5.04:-46 5.16:-76 5.84:-60 6.16:-42 6.38:-56
+simulated G41 back ground no  rows 6.05 6.05 3.16:-74 3.30:-83 3.54:-86 4.58:-64 5.98:-75 6.10:-43 6.18:-43
+simulated G41 back ground no  rows 6.05 6.30 3.24:-73 3.54:-85 4.54:-61 5.98:-74 6.10:-42 6.18:-44 6.32:-54
+simulated G41 back ground no  rows 6.30 6.05 3.24:-74 3.52:-84 4.54:-49 5.24:-85 6.10:-43 6.20:-46 6.36:-58
+simulated G41 back ground no  rows 6.30 6.30 3.32:-77 4.46:-52 4.58:-84 5.98:-74 6.10:-43 6.18:-46 6.32:-56

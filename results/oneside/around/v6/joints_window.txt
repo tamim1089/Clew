@@ -1,0 +1,12 @@
+marks {'s_fix': '1', 'edge_mix': '2', 'joints': '1', 'rim_pairs': '1', 'spec_table': '134217728'} (288, 401) finite True
+H outer wall at 2.8 m; dB under it
+  0.5-2 m deep: echo  -41.3 | joints  -45.2 | corners  -69.6 | both  -45.2 | second seed  -69.6
+  2-4 m deep: echo  -33.3 | joints  -53.6 | corners  -64.7 | both  -53.1 | second seed  -42.2
+  4-7 m deep: echo  -52.4 | joints  -60.8 | corners -101.3 | both  -60.8 | second seed  -50.1
+  7-10 m deep: echo  -69.3 | joints  -78.3 | corners -125.7 | both  -78.3 | second seed  -71.6
+H_hollow outer wall at 2.8 m; dB under it
+  0.5-2 m deep: echo  -39.7 | joints  -42.4 | corners  -64.1 | both  -42.4 | second seed  -64.0
+  2-4 m deep: echo  -29.9 | joints  -47.4 | corners  -61.8 | both  -47.1 | second seed  -37.4
+  4-7 m deep: echo  -50.6 | joints  -50.9 | corners  -83.9 | both  -50.9 | second seed  -44.1
+  7-10 m deep: echo  -61.8 | joints  -71.0 | corners -118.3 | both  -71.0 | second seed  -64.2
+ENDS

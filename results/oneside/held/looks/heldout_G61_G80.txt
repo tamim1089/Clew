@@ -1,0 +1,132 @@
+=== rule D
+pole:2.6,boom:2.0,boom:2.55 villas 20
+  K,LEN 1,0    shown 0.315 luck 0.021 false 0.702  F 0.306  reach 50/30: 0  empty 0
+  K,LEN 1,0.5  shown 0.306 luck 0.019 false 0.698  F 0.304  reach 50/30: 0  empty 0
+  K,LEN 1,1.0  shown 0.289 luck 0.016 false 0.682  F 0.303  reach 50/30: 0  empty 0
+  K,LEN 1,1.5  shown 0.266 luck 0.012 false 0.635  F 0.308  reach 50/30: 0  empty 0
+  K,LEN 1,2.0  shown 0.242 luck 0.011 false 0.624  F 0.295  reach 50/30: 1  empty 0
+  K,LEN 2,0    shown 0.172 luck 0.000 false 0.315  F 0.276  reach 50/30: 0  empty 1
+  K,LEN 2,0.5  shown 0.160 luck 0.000 false 0.295  F 0.261  reach 50/30: 0  empty 1
+  K,LEN 2,1.0  shown 0.126 luck 0.000 false 0.132  F 0.219  reach 50/30: 0  empty 5
+  K,LEN 2,1.5  shown 0.109 luck 0.000 false 0.059  F 0.195  reach 50/30: 0  empty 9
+  K,LEN 2,2.0  shown 0.087 luck 0.000 false 0.062  F 0.160  reach 50/30: 0  empty 9
+  K,LEN 3,0    shown 0.036 luck 0.000 false 0.048  F 0.069  reach 50/30: 0  empty 11
+  K,LEN 3,0.5  shown 0.029 luck 0.000 false 0.010  F 0.057  reach 50/30: 0  empty 13
+  K,LEN 3,1.0  shown 0.024 luck 0.000 false 0.000  F 0.046  reach 50/30: 0  empty 13
+  K,LEN 3,1.5  shown 0.018 luck 0.000 false 0.000  F 0.035  reach 50/30: 0  empty 16
+  K,LEN 3,2.0  shown 0.011 luck 0.000 false 0.000  F 0.022  reach 50/30: 0  empty 17
+  K,LEN 0.5,s0.1 shown 0.247 luck 0.001 false 0.283  F 0.368  reach 50/30: 2  empty 1  | misplaced under 35 cm 0.047 invented 0.235
+  K,LEN 0.5,s0.2 shown 0.238 luck 0.001 false 0.218  F 0.365  reach 50/30: 2  empty 2
+  K,LEN 0.5,s0.3 shown 0.223 luck 0.001 false 0.218  F 0.347  reach 50/30: 2  empty 2
+  K,LEN 0.5,s0.5 shown 0.174 luck 0.001 false 0.141  F 0.290  reach 50/30: 0  empty 3
+  K,LEN 1.0,s0.1 shown 0.236 luck 0.000 false 0.285  F 0.355  reach 50/30: 2  empty 1  | misplaced under 35 cm 0.048 invented 0.236
+  K,LEN 1.0,s0.2 shown 0.227 luck 0.000 false 0.206  F 0.352  reach 50/30: 2  empty 2
+  K,LEN 1.0,s0.3 shown 0.208 luck 0.000 false 0.200  F 0.330  reach 50/30: 2  empty 2
+  K,LEN 1.0,s0.5 shown 0.155 luck 0.000 false 0.130  F 0.263  reach 50/30: 0  empty 4
+  K,LEN 1.5,s0.1 shown 0.220 luck 0.000 false 0.196  F 0.346  reach 50/30: 2  empty 4
+  K,LEN 1.5,s0.2 shown 0.212 luck 0.000 false 0.178  F 0.337  reach 50/30: 2  empty 4  | misplaced under 35 cm 0.029 invented 0.150
+  K,LEN 1.5,s0.3 shown 0.194 luck 0.000 false 0.180  F 0.314  reach 50/30: 2  empty 4
+  K,LEN 1.5,s0.5 shown 0.144 luck 0.000 false 0.089  F 0.248  reach 50/30: 1  empty 6
+  K,LEN 2.0,s0.1 shown 0.202 luck 0.000 false 0.153  F 0.327  reach 50/30: 1  empty 5  | misplaced under 35 cm 0.036 invented 0.117
+  K,LEN 2.0,s0.2 shown 0.195 luck 0.000 false 0.139  F 0.319  reach 50/30: 1  empty 5
+  K,LEN 2.0,s0.3 shown 0.182 luck 0.000 false 0.138  F 0.300  reach 50/30: 1  empty 6
+  K,LEN 2.0,s0.5 shown 0.134 luck 0.000 false 0.058  F 0.234  reach 50/30: 1  empty 9
+=== rule C
+pole:2.6,boom:2.0,boom:2.55 villas 20
+  K,LEN 1,0    shown 0.342 luck 0.050 false 0.733  F 0.300  reach 50/30: 0  empty 0
+  K,LEN 1,0.5  shown 0.332 luck 0.048 false 0.732  F 0.297  reach 50/30: 0  empty 0
+  K,LEN 1,1.0  shown 0.315 luck 0.044 false 0.722  F 0.295  reach 50/30: 0  empty 0
+  K,LEN 1,1.5  shown 0.285 luck 0.039 false 0.697  F 0.294  reach 50/30: 0  empty 0
+  K,LEN 1,2.0  shown 0.254 luck 0.037 false 0.700  F 0.275  reach 50/30: 0  empty 0
+  K,LEN 2,0    shown 0.193 luck 0.003 false 0.354  F 0.297  reach 50/30: 2  empty 1
+  K,LEN 2,0.5  shown 0.182 luck 0.002 false 0.325  F 0.287  reach 50/30: 2  empty 1
+  K,LEN 2,1.0  shown 0.148 luck 0.002 false 0.219  F 0.249  reach 50/30: 0  empty 4
+  K,LEN 2,1.5  shown 0.127 luck 0.001 false 0.184  F 0.220  reach 50/30: 0  empty 7
+  K,LEN 2,2.0  shown 0.109 luck 0.001 false 0.118  F 0.194  reach 50/30: 0  empty 8
+  K,LEN 3,0    shown 0.049 luck 0.000 false 0.045  F 0.093  reach 50/30: 0  empty 10
+  K,LEN 3,0.5  shown 0.042 luck 0.000 false 0.010  F 0.080  reach 50/30: 0  empty 13
+  K,LEN 3,1.0  shown 0.032 luck 0.000 false 0.003  F 0.062  reach 50/30: 0  empty 13
+  K,LEN 3,1.5  shown 0.023 luck 0.000 false 0.003  F 0.044  reach 50/30: 0  empty 15
+  K,LEN 3,2.0  shown 0.016 luck 0.000 false 0.003  F 0.031  reach 50/30: 0  empty 16
+  K,LEN 0.5,s0.1 shown 0.264 luck 0.002 false 0.362  F 0.374  reach 50/30: 3  empty 1  | misplaced under 35 cm 0.137 invented 0.225
+  K,LEN 0.5,s0.2 shown 0.254 luck 0.001 false 0.281  F 0.375  reach 50/30: 2  empty 2
+  K,LEN 0.5,s0.3 shown 0.235 luck 0.001 false 0.281  F 0.355  reach 50/30: 2  empty 2
+  K,LEN 0.5,s0.5 shown 0.188 luck 0.001 false 0.206  F 0.303  reach 50/30: 0  empty 3
+  K,LEN 1.0,s0.1 shown 0.256 luck 0.002 false 0.354  F 0.366  reach 50/30: 3  empty 1  | misplaced under 35 cm 0.137 invented 0.217
+  K,LEN 1.0,s0.2 shown 0.245 luck 0.001 false 0.265  F 0.367  reach 50/30: 2  empty 2
+  K,LEN 1.0,s0.3 shown 0.224 luck 0.001 false 0.265  F 0.343  reach 50/30: 2  empty 2
+  K,LEN 1.0,s0.5 shown 0.170 luck 0.000 false 0.177  F 0.282  reach 50/30: 0  empty 4
+  K,LEN 1.5,s0.1 shown 0.235 luck 0.002 false 0.274  F 0.355  reach 50/30: 2  empty 4
+  K,LEN 1.5,s0.2 shown 0.222 luck 0.001 false 0.245  F 0.343  reach 50/30: 2  empty 4  | misplaced under 35 cm 0.107 invented 0.138
+  K,LEN 1.5,s0.3 shown 0.203 luck 0.000 false 0.250  F 0.319  reach 50/30: 2  empty 4
+  K,LEN 1.5,s0.5 shown 0.154 luck 0.000 false 0.154  F 0.261  reach 50/30: 0  empty 6
+  K,LEN 2.0,s0.1 shown 0.214 luck 0.002 false 0.230  F 0.334  reach 50/30: 0  empty 5  | misplaced under 35 cm 0.118 invented 0.112
+  K,LEN 2.0,s0.2 shown 0.205 luck 0.001 false 0.208  F 0.326  reach 50/30: 1  empty 5
+  K,LEN 2.0,s0.3 shown 0.188 luck 0.000 false 0.203  F 0.305  reach 50/30: 1  empty 6
+  K,LEN 2.0,s0.5 shown 0.142 luck 0.000 false 0.115  F 0.245  reach 50/30: 1  empty 9
+=== rule D, bands at random depths
+pole:2.6,boom:2.0,boom:2.55 villas 20
+  K,LEN 1,0    shown 0.285 luck 0.037 false 0.776  F 0.251  reach 50/30: 0  empty 0
+  K,LEN 1,0.5  shown 0.276 luck 0.036 false 0.777  F 0.247  reach 50/30: 0  empty 0
+  K,LEN 1,1.0  shown 0.264 luck 0.032 false 0.768  F 0.247  reach 50/30: 0  empty 0
+  K,LEN 1,1.5  shown 0.238 luck 0.029 false 0.766  F 0.236  reach 50/30: 0  empty 0
+  K,LEN 1,2.0  shown 0.216 luck 0.027 false 0.762  F 0.227  reach 50/30: 0  empty 0
+  K,LEN 2,0    shown 0.187 luck 0.003 false 0.439  F 0.281  reach 50/30: 0  empty 1
+  K,LEN 2,0.5  shown 0.177 luck 0.003 false 0.406  F 0.273  reach 50/30: 0  empty 1
+  K,LEN 2,1.0  shown 0.151 luck 0.002 false 0.366  F 0.243  reach 50/30: 1  empty 2
+  K,LEN 2,1.5  shown 0.134 luck 0.002 false 0.290  F 0.226  reach 50/30: 1  empty 5
+  K,LEN 2,2.0  shown 0.118 luck 0.002 false 0.218  F 0.204  reach 50/30: 1  empty 6
+  K,LEN 3,0    shown 0.046 luck 0.000 false 0.221  F 0.087  reach 50/30: 0  empty 7
+  K,LEN 3,0.5  shown 0.040 luck 0.000 false 0.010  F 0.076  reach 50/30: 0  empty 13
+  K,LEN 3,1.0  shown 0.030 luck 0.000 false 0.000  F 0.058  reach 50/30: 0  empty 14
+  K,LEN 3,1.5  shown 0.022 luck 0.000 false 0.000  F 0.044  reach 50/30: 0  empty 15
+  K,LEN 3,2.0  shown 0.015 luck 0.000 false 0.000  F 0.030  reach 50/30: 0  empty 16
+  K,LEN 0.5,s0.1 shown 0.225 luck 0.002 false 0.486  F 0.313  reach 50/30: 1  empty 1  | misplaced under 35 cm 0.075 invented 0.410
+  K,LEN 0.5,s0.2 shown 0.219 luck 0.001 false 0.426  F 0.317  reach 50/30: 2  empty 1
+  K,LEN 0.5,s0.3 shown 0.207 luck 0.001 false 0.389  F 0.310  reach 50/30: 2  empty 1
+  K,LEN 0.5,s0.5 shown 0.161 luck 0.001 false 0.233  F 0.266  reach 50/30: 0  empty 3
+  K,LEN 1.0,s0.1 shown 0.218 luck 0.001 false 0.488  F 0.305  reach 50/30: 1  empty 1  | misplaced under 35 cm 0.076 invented 0.412
+  K,LEN 1.0,s0.2 shown 0.211 luck 0.001 false 0.415  F 0.310  reach 50/30: 2  empty 1
+  K,LEN 1.0,s0.3 shown 0.197 luck 0.000 false 0.372  F 0.300  reach 50/30: 2  empty 1
+  K,LEN 1.0,s0.5 shown 0.145 luck 0.000 false 0.219  F 0.245  reach 50/30: 0  empty 4
+  K,LEN 1.5,s0.1 shown 0.201 luck 0.001 false 0.498  F 0.287  reach 50/30: 1  empty 1
+  K,LEN 1.5,s0.2 shown 0.193 luck 0.001 false 0.430  F 0.289  reach 50/30: 1  empty 1  | misplaced under 35 cm 0.056 invented 0.374
+  K,LEN 1.5,s0.3 shown 0.179 luck 0.000 false 0.396  F 0.276  reach 50/30: 1  empty 1
+  K,LEN 1.5,s0.5 shown 0.130 luck 0.000 false 0.210  F 0.223  reach 50/30: 0  empty 5
+  K,LEN 2.0,s0.1 shown 0.186 luck 0.001 false 0.420  F 0.281  reach 50/30: 0  empty 2  | misplaced under 35 cm 0.073 invented 0.347
+  K,LEN 2.0,s0.2 shown 0.180 luck 0.000 false 0.344  F 0.282  reach 50/30: 0  empty 3
+  K,LEN 2.0,s0.3 shown 0.167 luck 0.000 false 0.305  F 0.269  reach 50/30: 0  empty 4
+  K,LEN 2.0,s0.5 shown 0.120 luck 0.000 false 0.200  F 0.209  reach 50/30: 0  empty 7
+=== all dots
+pole:2.6,boom:2.0,boom:2.55 villas 20
+  K,LEN 1,0    shown 0.345 luck 0.053 false 0.761  F 0.283  reach 50/30: 0  empty 0
+  K,LEN 1,0.5  shown 0.335 luck 0.050 false 0.761  F 0.279  reach 50/30: 0  empty 0
+  K,LEN 1,1.0  shown 0.320 luck 0.046 false 0.753  F 0.279  reach 50/30: 0  empty 0
+  K,LEN 1,1.5  shown 0.289 luck 0.042 false 0.751  F 0.268  reach 50/30: 0  empty 0
+  K,LEN 1,2.0  shown 0.258 luck 0.040 false 0.750  F 0.254  reach 50/30: 0  empty 0
+  K,LEN 2,0    shown 0.205 luck 0.004 false 0.431  F 0.301  reach 50/30: 1  empty 1
+  K,LEN 2,0.5  shown 0.194 luck 0.004 false 0.402  F 0.293  reach 50/30: 2  empty 1
+  K,LEN 2,1.0  shown 0.161 luck 0.003 false 0.368  F 0.257  reach 50/30: 1  empty 2
+  K,LEN 2,1.5  shown 0.142 luck 0.003 false 0.289  F 0.236  reach 50/30: 1  empty 5
+  K,LEN 2,2.0  shown 0.123 luck 0.003 false 0.222  F 0.213  reach 50/30: 1  empty 6
+  K,LEN 3,0    shown 0.049 luck 0.000 false 0.213  F 0.092  reach 50/30: 0  empty 7
+  K,LEN 3,0.5  shown 0.042 luck 0.000 false 0.010  F 0.080  reach 50/30: 0  empty 13
+  K,LEN 3,1.0  shown 0.032 luck 0.000 false 0.003  F 0.062  reach 50/30: 0  empty 13
+  K,LEN 3,1.5  shown 0.023 luck 0.000 false 0.003  F 0.044  reach 50/30: 0  empty 15
+  K,LEN 3,2.0  shown 0.016 luck 0.000 false 0.003  F 0.031  reach 50/30: 0  empty 16
+  K,LEN 0.5,s0.1 shown 0.297 luck 0.014 false 0.539  F 0.361  reach 50/30: 2  empty 1  | misplaced under 35 cm 0.095 invented 0.444
+  K,LEN 0.5,s0.2 shown 0.292 luck 0.012 false 0.490  F 0.371  reach 50/30: 3  empty 1
+  K,LEN 0.5,s0.3 shown 0.277 luck 0.009 false 0.467  F 0.365  reach 50/30: 3  empty 1
+  K,LEN 0.5,s0.5 shown 0.243 luck 0.006 false 0.395  F 0.347  reach 50/30: 3  empty 1
+  K,LEN 1.0,s0.1 shown 0.288 luck 0.014 false 0.540  F 0.354  reach 50/30: 2  empty 1  | misplaced under 35 cm 0.093 invented 0.447
+  K,LEN 1.0,s0.2 shown 0.283 luck 0.012 false 0.482  F 0.366  reach 50/30: 3  empty 1
+  K,LEN 1.0,s0.3 shown 0.268 luck 0.009 false 0.457  F 0.359  reach 50/30: 3  empty 1
+  K,LEN 1.0,s0.5 shown 0.227 luck 0.006 false 0.375  F 0.333  reach 50/30: 2  empty 2
+  K,LEN 1.5,s0.1 shown 0.268 luck 0.014 false 0.547  F 0.337  reach 50/30: 2  empty 1
+  K,LEN 1.5,s0.2 shown 0.262 luck 0.011 false 0.494  F 0.346  reach 50/30: 2  empty 1  | misplaced under 35 cm 0.085 invented 0.408
+  K,LEN 1.5,s0.3 shown 0.250 luck 0.009 false 0.474  F 0.339  reach 50/30: 2  empty 1
+  K,LEN 1.5,s0.5 shown 0.209 luck 0.005 false 0.334  F 0.318  reach 50/30: 1  empty 3
+  K,LEN 2.0,s0.1 shown 0.244 luck 0.013 false 0.541  F 0.319  reach 50/30: 0  empty 1  | misplaced under 35 cm 0.087 invented 0.454
+  K,LEN 2.0,s0.2 shown 0.241 luck 0.011 false 0.515  F 0.322  reach 50/30: 0  empty 1
+  K,LEN 2.0,s0.3 shown 0.229 luck 0.008 false 0.480  F 0.318  reach 50/30: 0  empty 2
+  K,LEN 2.0,s0.5 shown 0.193 luck 0.005 false 0.346  F 0.299  reach 50/30: 1  empty 4

@@ -1,0 +1,32 @@
+{
+ "status": "simulated",
+ "villa": "A",
+ "pixels": [
+  256,
+  144
+ ],
+ "rooms": 5,
+ "views": 20,
+ "right_pixels": {
+  "radar model": 0.614,
+  "no radar, walls every 5 m": 0.467
+ },
+ "right_by_kind": {
+  "radar model": {
+   "nothing": 0.0,
+   "wall": 0.75,
+   "floor": 0.759,
+   "ceiling": 0.986,
+   "furniture": 0.0,
+   "person": 0.0
+  },
+  "no radar, walls every 5 m": {
+   "nothing": 0.0,
+   "wall": 0.592,
+   "floor": 0.282,
+   "ceiling": 0.489,
+   "furniture": 0.0,
+   "person": 0.0
+  }
+ }
+}

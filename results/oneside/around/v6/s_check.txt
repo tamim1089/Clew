@@ -1,0 +1,33 @@
+# Edge distance repair (sim/s_fix.py), G501 back, 300,000 rays, 1 sender, 3 receivers, laptop, simulated. 2026-12-22 10:12, sim/lab/s_check.py. 0 dB = outer wall echo
+x 6.1 repaired 1: 1 s
+x 6.1 repaired 0: 1 s
+  31366 paths, 19481 with an edge, largest number of touches 8
+  1 touches:     69 edge paths, distance right 5.07 m, library 5.07 m, equal in 1.00; spreading alone changes the echo by 0.0 dB (middle), 0.0 to 0.0
+  2 touches:    902 edge paths, distance right 4.00 m, library 4.01 m, equal in 0.89; spreading alone changes the echo by 0.0 dB (middle), -6.3 to 0.0
+  3 touches:   1654 edge paths, distance right 7.10 m, library 7.10 m, equal in 0.78; spreading alone changes the echo by 0.0 dB (middle), -7.4 to 0.0
+  4 touches:   2313 edge paths, distance right 9.28 m, library 12.15 m, equal in 0.68; spreading alone changes the echo by 0.0 dB (middle), -7.4 to 0.0
+  5 touches:   2723 edge paths, distance right 10.16 m, library 13.30 m, equal in 0.66; spreading alone changes the echo by 0.0 dB (middle), -7.4 to 0.0
+  6 touches:   2806 edge paths, distance right 12.45 m, library 15.52 m, equal in 0.69; spreading alone changes the echo by 0.0 dB (middle), -6.2 to 0.0
+  7 touches:   2489 edge paths, distance right 16.28 m, library 20.02 m, equal in 0.70; spreading alone changes the echo by 0.0 dB (middle), -6.0 to 0.0
+  8 touches:   2162 edge paths, distance right 20.78 m, library 20.78 m, equal in 1.00; spreading alone changes the echo by 0.0 dB (middle), 0.0 to 0.0
+  -0.3 to  0.3 m deep: echo library   -9.1 dB, repaired   -9.1 dB, difference of the two  -51.4 dB (0 = outer wall)
+   0.5 to  2.0 m deep: echo library  -46.1 dB, repaired  -45.9 dB, difference of the two  -69.8 dB (0 = outer wall)
+   2.0 to  4.0 m deep: echo library  -41.3 dB, repaired  -41.0 dB, difference of the two  -63.8 dB (0 = outer wall)
+   4.0 to  7.0 m deep: echo library  -63.6 dB, repaired  -60.5 dB, difference of the two  -69.5 dB (0 = outer wall)
+   7.0 to 10.0 m deep: echo library  -60.0 dB, repaired  -60.0 dB, difference of the two  -79.6 dB (0 = outer wall)
+x 9.1 repaired 1: 6 s
+x 9.1 repaired 0: 6 s
+  30351 paths, 19757 with an edge, largest number of touches 8
+  1 touches:     72 edge paths, distance right 3.21 m, library 3.21 m, equal in 1.00; spreading alone changes the echo by 0.0 dB (middle), 0.0 to 0.0
+  2 touches:    946 edge paths, distance right 4.00 m, library 4.00 m, equal in 0.89; spreading alone changes the echo by 0.0 dB (middle), -7.3 to 0.0
+  3 touches:   1731 edge paths, distance right 6.67 m, library 7.10 m, equal in 0.76; spreading alone changes the echo by 0.0 dB (middle), -7.4 to 0.0
+  4 touches:   2261 edge paths, distance right 8.23 m, library 11.28 m, equal in 0.63; spreading alone changes the echo by 0.0 dB (middle), -7.5 to 0.0
+  5 touches:   2863 edge paths, distance right 10.34 m, library 13.90 m, equal in 0.58; spreading alone changes the echo by 0.0 dB (middle), -7.4 to 0.0
+  6 touches:   2806 edge paths, distance right 11.84 m, library 16.68 m, equal in 0.61; spreading alone changes the echo by 0.0 dB (middle), -6.5 to 0.0
+  7 touches:   2644 edge paths, distance right 15.19 m, library 20.36 m, equal in 0.63; spreading alone changes the echo by 0.0 dB (middle), -6.5 to 0.0
+  8 touches:   2355 edge paths, distance right 18.95 m, library 18.95 m, equal in 1.00; spreading alone changes the echo by 0.0 dB (middle), 0.0 to 0.0
+  -0.3 to  0.3 m deep: echo library   -9.5 dB, repaired   -9.5 dB, difference of the two  -58.4 dB (0 = outer wall)
+   0.5 to  2.0 m deep: echo library  -45.2 dB, repaired  -44.8 dB, difference of the two  -65.4 dB (0 = outer wall)
+   2.0 to  4.0 m deep: echo library  -31.9 dB, repaired  -31.9 dB, difference of the two  -55.2 dB (0 = outer wall)
+   4.0 to  7.0 m deep: echo library  -59.5 dB, repaired  -58.3 dB, difference of the two  -67.6 dB (0 = outer wall)
+   7.0 to 10.0 m deep: echo library  -69.8 dB, repaired  -69.5 dB, difference of the two  -88.6 dB (0 = outer wall)

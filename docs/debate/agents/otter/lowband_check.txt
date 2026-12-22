@@ -1,0 +1,3 @@
+default | F0 F1 FC unpatched 1.6 4.8 3.2 patched 1.6 4.8 3.2 | tones equal True | block slope 6.634393507250736e-10 6.634393507250736e-10
+  existing G503 table file: True | patched key equals stored key: True
+{'F0': '1.0e9', 'F1': '2.0e9'} | F0 F1 FC unpatched 1.6 4.8 3.2 patched 1.0 2.0 1.5 | tones equal False | block slope 6.634393507250736e-10 1.1160626041126344e-09

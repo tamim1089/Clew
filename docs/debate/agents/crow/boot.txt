@@ -1,0 +1,11 @@
+share of 1000 made-up runs whose 95 % range holds the true share 0.50 (should be 0.95); mean width
+  house spread sd 0.05,  2 houses: holds 0.76, width 0.24
+  house spread sd 0.05,  5 houses: holds 0.87, width 0.30
+  house spread sd 0.05, 12 houses: holds 0.92, width 0.22
+  house spread sd 0.05, 20 houses: holds 0.93, width 0.18
+  house spread sd 0.05, 50 houses: holds 0.95, width 0.11
+  house spread sd 0.15,  2 houses: holds 0.72, width 0.27
+  house spread sd 0.15,  5 houses: holds 0.86, width 0.36
+  house spread sd 0.15, 12 houses: holds 0.92, width 0.26
+  house spread sd 0.15, 20 houses: holds 0.94, width 0.21
+  house spread sd 0.15, 50 houses: holds 0.95, width 0.13

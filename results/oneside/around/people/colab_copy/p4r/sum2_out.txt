@@ -1,0 +1,2 @@
+# G501 1 empty T 240 K 192 set-up 7 s
+  three draws 12 s, memory 964 MiB

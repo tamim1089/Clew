@@ -1,0 +1,17 @@
+metal        V front mirror -0.98+0.02j | mirror -0.99+0.01j | through -0.94+0.29j should be -0.96+0.27j
+metal        V back  mirror -0.98+0.02j | mirror -0.99+0.01j | through -0.94+0.29j should be -0.96+0.27j
+metal        H front mirror -0.98+0.02j | mirror -0.99+0.01j | through +0.94-0.29j should be +0.96-0.27j
+metal        H back  mirror -0.98+0.02j | mirror -0.99+0.01j | through +0.94-0.29j should be +0.96-0.27j
+concrete     V front mirror -0.98+0.02j | mirror -0.99+0.01j | through -0.94+0.29j should be -0.84+0.33j
+concrete     V back  mirror -0.98+0.02j | mirror -0.99+0.01j | through -0.94+0.29j should be -0.84+0.33j
+concrete     H front mirror -0.98+0.02j | mirror -0.99+0.01j | through +0.94-0.29j should be +0.84-0.33j
+concrete     H back  mirror -0.98+0.02j | mirror -0.99+0.01j | through +0.94-0.29j should be +0.84-0.33j
+wood         V front mirror -0.98+0.02j | mirror -0.99+0.01j | through -0.94+0.29j should be -1.49+1.00j
+wood         V back  mirror -0.98+0.02j | mirror -0.99+0.01j | through -0.94+0.29j should be -1.49+1.00j
+wood         H front mirror -0.98+0.02j | mirror -0.99+0.01j | through +0.94-0.29j should be +1.49-1.00j
+wood         H back  mirror -0.98+0.02j | mirror -0.99+0.01j | through +0.94-0.29j should be +1.49-1.00j
+plasterboard V front mirror -0.98+0.02j | mirror -0.99+0.01j | through -0.94+0.29j should be -1.05-0.58j
+plasterboard V back  mirror -0.98+0.02j | mirror -0.99+0.01j | through -0.94+0.29j should be -1.05-0.58j
+plasterboard H front mirror -0.98+0.02j | mirror -0.99+0.01j | through +0.94-0.29j should be +1.05+0.58j
+plasterboard H back  mirror -0.98+0.02j | mirror -0.99+0.01j | through +0.94-0.29j should be +1.05+0.58j
+08:11:33

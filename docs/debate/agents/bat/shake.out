@@ -1,0 +1,15 @@
+tripod 1 uW   person found (5 % false): none   3 % | one ruler   3 % | two rulers   3 % | basis   5 %
+tripod 25 mW  person found (5 % false): none 100 % | one ruler 100 % | two rulers 100 % | basis 100 %
+tripod 1 W    person found (5 % false): none 100 % | one ruler 100 % | two rulers 100 % | basis 100 %
+man    1 uW   person found (5 % false): none  12 % | one ruler   5 % | two rulers   3 % | basis   7 %
+man    25 mW  person found (5 % false): none  10 % | one ruler   5 % | two rulers   7 % | basis 100 %
+man    1 W    person found (5 % false): none  10 % | one ruler   5 % | two rulers   7 % | basis 100 %
+drone  1 uW   person found (5 % false): none   7 % | one ruler   7 % | two rulers   8 % | basis   3 %
+drone  25 mW  person found (5 % false): none   5 % | one ruler   5 % | two rulers   7 % | basis 100 %
+drone  1 W    person found (5 % false): none   5 % | one ruler   5 % | two rulers   7 % | basis 100 %
+man 1 uW: shake left, mm rms: towards house 0.020, along house 0.643 (before 6 and 6)
+man 25 mW: shake left, mm rms: towards house 0.000, along house 0.003 (before 6 and 6)
+man 1 W: shake left, mm rms: towards house 0.000, along house 0.001 (before 6 and 6)
+drone 1 uW: shake left, mm rms: towards house 0.021, along house 0.650 (before 40 and 40)
+drone 25 mW: shake left, mm rms: towards house 0.000, along house 0.003 (before 40 and 40)
+drone 1 W: shake left, mm rms: towards house 0.000, along house 0.001 (before 40 and 40)

@@ -1,0 +1,19 @@
+P5.3.6 | The top of the door is 2.1 metres up, so we must listen from lower down, counted from the floor inside, to find a doorway.
+P5.9.7 | Sofa foam lets the radio pass almost like air, so a sofa is very hard to hear.
+P5.9.18 | A sofa or a mattress in front makes the wall behind look a little deeper than it is.
+P5.11.12 | The test house has 18 pieces of furniture on the ground floor.
+P5.11.13 | Only two of the four test houses have open doors to score.
+P5.11.14 | Yes, only two test houses have open doors.
+P5.11.16 | Next to every score we write what pure luck would get.
+P5.5.9 | One emirate's rules give door sizes: bedroom doors at least 1 metre wide and bathroom doors at least 90 centimetres.
+P7.1.11 | Under a staircase there must be at least 2.30 metres of head room.
+P7.1.13 | Every bedroom and living room needs a window, and it may open onto a yard inside the house.
+P7.1.14 | Corridors inside the house are at least 1.10 metres wide.
+P7.1.15 | The front door is at least 1.10 metres wide and all doors are at least 2.20 metres high.
+P7.1.18 | A floor is 2.70 to 4.50 metres high, and the ground floor sits at least 90 centimetres above the yard.
+P7.1.20 | A villa stands at least 1.50 metres inside its plot wall.
+P7.2.20 | The rules do not let a villa be cut into flats, but we do not know if people do it anyway.
+P7.9.2 | A house habit may help pick between two readings of an echo, but it adds no wall the radar did not hear.
+P7.9.3 | In a test, walls copied from house plans were mostly wrong, so we do not draw them.
+P7.1.5 | In one emirate, new building areas need outer walls at least 20 centimetres thick.
+P7.1.6 | The same rule asks 20 centimetres for walls between rooms and corridors, twice as thick as in our test house.

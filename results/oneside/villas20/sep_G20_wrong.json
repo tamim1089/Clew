@@ -1,0 +1,73 @@
+{
+ "facing_shown": 0.591,
+ "inner_shown": 0.666,
+ "inner_found": 3,
+ "inner_total": 4,
+ "back_shown": 0.054,
+ "all_wall_shown": 0.357,
+ "ghost": 0.105,
+ "dots_inside": 2654,
+ "false_walls": 0,
+ "err_m": 0.02,
+ "detail": {
+  "ground": {
+   "walls": [
+    {
+     "name": "facade",
+     "y": 0.0,
+     "steps": 298,
+     "shown": 298
+    },
+    {
+     "name": "back",
+     "y": 11.573,
+     "steps": 298,
+     "shown": 0
+    },
+    {
+     "name": "g_x0",
+     "y": 5.156,
+     "steps": 298,
+     "shown": 250
+    },
+    {
+     "name": "g_x1",
+     "y": 9.038,
+     "steps": 298,
+     "shown": 122
+    }
+   ],
+   "false_walls": []
+  },
+  "first": {
+   "walls": [
+    {
+     "name": "facade",
+     "y": 0.0,
+     "steps": 298,
+     "shown": 294
+    },
+    {
+     "name": "back",
+     "y": 11.573,
+     "steps": 298,
+     "shown": 32
+    },
+    {
+     "name": "f_x0",
+     "y": 5.49,
+     "steps": 244,
+     "shown": 201
+    },
+    {
+     "name": "f_x1",
+     "y": 8.786,
+     "steps": 243,
+     "shown": 148
+    }
+   ],
+   "false_walls": []
+  }
+ },
+ "villa": "G20"
+}

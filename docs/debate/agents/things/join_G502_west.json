@@ -1,0 +1,78 @@
+{
+ "villa": "G502",
+ "side": "west",
+ "high": "/home/hex/Clew/results/neon/raw_hollow_G502_west_d100_noext_fb40.npz",
+ "high_pairs": 558,
+ "doors": [
+  {
+   "wall": "g_y_street0",
+   "depth": 13.37,
+   "width": 1.41,
+   "state": "shut",
+   "low": {
+    "score": 1.9,
+    "share": 0.5925925925925926,
+    "dprime": 0.18
+   },
+   "join": {
+    "score": 3.5,
+    "share": 1.0,
+    "dprime": 1.42
+   }
+  },
+  {
+   "wall": "g_y_back0",
+   "depth": 11.34,
+   "width": 0.7,
+   "state": "shut",
+   "low": {
+    "score": 10.7,
+    "share": 1.0,
+    "dprime": 8.19
+   },
+   "join": {
+    "score": 12.0,
+    "share": 1.0,
+    "dprime": 26.26
+   }
+  }
+ ],
+ "walls": {
+  "g_y_step": {
+   "depth": 8.75,
+   "within6_join": 1.0,
+   "within6_low": 1.0
+  },
+  "g_y_street0": {
+   "depth": 13.37,
+   "within6_join": 0.8125,
+   "within6_low": 0.6875
+  },
+  "g_y_back0": {
+   "depth": 11.34,
+   "within6_join": 0.9310344827586207,
+   "within6_low": 1.0
+  }
+ },
+ "furniture low rows": {
+  "marks": 18,
+  "found_mid": 2,
+  "found_foot": 5,
+  "near_wall": 3,
+  "names": [
+   "oven",
+   "chair_1"
+  ]
+ },
+ "furniture after the high-row rule": {
+  "marks": 18,
+  "found_mid": 3,
+  "found_foot": 5,
+  "near_wall": 3,
+  "names": [
+   "oven",
+   "chair_1",
+   "chair_0"
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+frozen {"status": "simulated", "villa": "G101", "things": {"fa_long": false, "fa_side": false, "d_down": false, "rdrobe": false, "sher": false, "air_metal": false, "okshelf": false, "idge": true}, "n_things": 8, "found": 1, "blobs": 1, "right": 1, "luck": 0.0, "B": [{"box": [11.73, 12.67, 10.48, 11.43], "dots": 120, "sides": ["back", "east"], "strong": 0.5}]}

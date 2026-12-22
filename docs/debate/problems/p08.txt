@@ -1,0 +1,223 @@
+# The simulator against a real house
+? Can a result from the computer survive the first real villa?
+! Twelve faults were found and repaired. Only scans started after 11:40:40 on 22 December count. Nothing was ever checked against real hardware.
+## Physics that ray tracing leaves out
+Waves inside hollow blocks
+Surface waves along walls
+Near field at contact
+Diffraction by thick edges
+Double diffraction
+Diffraction at window frames
+Scatter from rough plaster
+Scatter from rebar mesh
+Resonance of small objects
+Coupling between close objects
+Creeping waves round a body
+Cavity modes in a small room
+Energy conservation at repeated bounces
+Phase after many bounces
+Lateral waves in slabs
+Polarisation changes at rough walls
+Nonlinear contacts, the rusty bolt effect
+Movement during the sweep
+Doppler of moving parts
+Temperature layers in hot air
+## Faults that were repaired
+Flat facet returned a mirror echo at any size
+Edge sign wrong
+False edges at seams
+Path cap dropped paths in silence
+Duplicate path table too small
+Edge distance factor
+Edges of thin sheets
+Short corner bounces dropped
+Equal antenna heights lost ground echoes
+Rays too few behind walls
+Joints between blocks
+Rims of hollow parts
+Reflection fixed at 3.2 GHz
+Tone dependence at edges
+Two looks that cannot be subtracted
+Old maps mixed with new
+Flags stored in each file
+Cases with known answers
+Check script for each scan
+Repairs still untested in a full wave code
+## Faults still open
+Reflection of doors, glass and furniture at one frequency
+Shut leaf too loud from the side
+Corners of edges missing
+Free wood edges
+Hollow block reduced to layers
+Curved surfaces from flat pieces
+Ground without roughness
+No pipes in walls
+No cables
+No rebar mesh in slabs
+No plaster lath
+No wall fittings
+Furniture as simple boxes
+Fabric and foam
+Bodies as few shapes
+Water content of walls
+Receiver faults added after the trace
+Antenna pattern inside the wall
+Radar body
+Drone body and blades
+## Materials
+Concrete block, dry
+Concrete block, damp
+Block filled with foam
+Thermal block
+Aerated block
+Red brick
+Solid concrete
+Precast panels
+Gypsum board
+Cement plaster
+Gypsum plaster
+Ceramic tile
+Marble
+Stone cladding
+Foam insulation
+Foil
+Single glass
+Double glass
+Coated glass
+Wood
+Steel
+Aluminium
+Mattress
+Books
+Human tissue
+Sand
+Wet soil
+Asphalt
+Pool water
+Paint with metal
+## Missing measurements
+Loss of UAE hollow block from 1 to 5 GHz
+The same after rain
+The same with plaster
+Loss through a corner column
+Loss through a slab
+Echo of a wall face
+Echo of a wall end
+Echo of a door frame
+Echo of a shut door
+Echo of an open door
+Echo of a sofa
+Echo of a bed
+Echo of a fridge
+Echo of a standing person
+Echo of a lying person
+Echo of a cat
+Echo of a garden wall
+Echo of paving
+Noise in a street at night
+Leak between our antennas
+## Houses in the test
+Villas from our own generator
+Real plans
+Range of sizes
+Range of ages
+Number of rooms
+Open plan houses
+Wall types
+Garden wall heights
+Neighbour distances
+Windows
+Furniture density
+Clutter on the floor
+Kitchen metal
+Two floors
+Basement
+Roof rooms
+Bias of the generator
+Villas too tidy
+Villas too much alike
+Share of villas that match UAE statistics
+## Real life at the scene
+Wind
+Rain
+45 degree heat
+Dust
+Smoke and fire
+Water from hoses
+Darkness
+Moving officers
+Police radios
+Phone masts
+Wi-Fi of ten houses
+Jammer of the police
+Generator noise
+Dogs barking
+People leaving the house
+Doors opened during the scan
+Cars driving in
+Sprinklers
+Power cut
+Stress and mistakes of the operator
+## Checks of the simulator
+Infinite plane with a known answer
+Finite plate
+Corner reflector
+Cylinder
+Sphere
+Half plane edge
+Slab with two faces
+Hollow block in a full wave code
+One room in a full wave code
+Reciprocity
+Energy balance
+Same result with twice the rays
+Same result with another seed
+Same result with moved antennas by 1 mm
+Same result on another GPU
+Comparison with a second program
+Comparison with published measurements
+Comparison with our own bench
+Blind prediction before a measurement
+Error bar for each echo
+## Speed
+55 minutes per villa on an L4
+Rays per source
+Number of places
+Number of tones traced
+Interpolation between tones
+Interpolation between places
+Reuse of paths between close places
+Reuse of the outside between villas
+Reuse of the empty house for many people
+Trace once, change materials later
+Coarse trace with a correction
+Learned simulator checked by traces
+Only the paths that matter
+Rank of the scan matrix
+Half precision
+Several villas in one batch
+Memory of the card
+Start up time
+Download time
+Many cheap runs plus few good ones
+## Steps to the first real test
+Analyser with two ports and two antennas
+One block wall in a yard
+Plate behind the wall
+Person behind the wall
+Empty wall
+Second wall as an inner wall
+Doorway in the second wall
+Garden wall made of a plate
+Two sides
+One real room
+One real empty villa
+One furnished villa
+Same place simulated before the measurement
+Prediction written down first
+Laser scan of the truth
+Position by camera
+Permit to transmit
+Consent of the owner
+Price of the kit
+What result would prove us wrong

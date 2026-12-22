@@ -1,0 +1,125 @@
+HIGH=0
+G501: 8 inner walls, 46.5 m | one radar, square on: all four sides 0.85, front only 0.25 | two units, up to 10 deg 0.85, 20 deg 0.86, 30 deg 0.86, 45 deg 0.86, 60 deg 0.86 | wall heights [(0, 3.5)]
+   not square on: g_x_hall1 2.9 m, of which a second unit could reach 0.0 m
+   not square on: g_y_street2 4.1 m, of which a second unit could reach 0.4 m
+   square on from front: 0.25   square on from back: 0.25   square on from west: 0.25   square on from east: 0.26
+   place for g_x_hall1: back face, along wall 0.1 to 12.2 m (4.2 m); front face, along wall 0.1 to 10.4 m (7.0 m)
+   place for g_x_hall2: back face, along wall 7.4 to 14.9 m (6.7 m); front face, along wall 7.4 to 7.4 m (0.1 m)
+   place for g_y_hallend: east face, along wall 6.3 to 12.1 m (5.0 m); west face, along wall 6.3 to 6.9 m (0.7 m)
+   place for g_y_street0: west face, along wall 0.1 to 5.0 m (5.0 m)
+   place for g_y_street1: east face, along wall 0.1 to 5.0 m (4.1 m)
+   place for g_y_street2: east face, along wall 2.2 to 3.0 m (0.9 m)
+   place for g_y_back0: east face, along wall 5.1 to 10.4 m (2.0 m); west face, along wall 5.1 to 12.1 m (6.1 m)
+   place for g_x_closet0: front face, along wall 10.5 to 15.0 m (4.6 m); back face, along wall 12.2 to 13.0 m (0.9 m)
+HIGH=1
+G501: 8 inner walls, 46.5 m | one radar, square on: all four sides 0.83, front only 0.25 | two units, up to 10 deg 0.83, 20 deg 0.83, 30 deg 0.83, 45 deg 0.83, 60 deg 0.83 | wall heights [(0, 3.5)]
+   not square on: g_x_hall1 3.0 m, of which a second unit could reach 0.0 m
+   not square on: g_y_street2 5.0 m, of which a second unit could reach 0.0 m
+   square on from front: 0.25   square on from back: 0.23   square on from west: 0.24   square on from east: 0.22
+   place for g_x_hall1: front face, along wall 0.1 to 10.4 m (7.0 m); back face, along wall 0.1 to 6.5 m (4.1 m)
+   place for g_x_hall2: back face, along wall 7.4 to 14.9 m (6.7 m)
+   place for g_y_hallend: east face, along wall 6.3 to 12.1 m (5.0 m)
+   place for g_y_street0: west face, along wall 0.1 to 5.0 m (5.0 m)
+   place for g_y_street1: east face, along wall 0.1 to 5.0 m (4.1 m)
+   place for g_y_back0: east face, along wall 5.1 to 6.0 m (1.0 m); west face, along wall 5.1 to 12.1 m (6.1 m)
+   place for g_x_closet0: front face, along wall 10.5 to 15.0 m (4.6 m)
+HIGH=0
+G502: 6 inner walls, 27.8 m | one radar, square on: all four sides 1.00, front only 0.47 | two units, up to 10 deg 1.00, 20 deg 1.00, 30 deg 1.00, 45 deg 1.00, 60 deg 1.00 | wall heights [(0, 3.5)]
+   square on from front: 0.47   square on from back: 0.48   square on from west: 0.34   square on from east: 0.34
+   place for g_x_cross1: front face, along wall 0.1 to 8.8 m (8.8 m); back face, along wall 0.1 to 8.8 m (8.8 m)
+   place for g_x_cross2: front face, along wall 8.8 to 14.9 m (3.5 m); back face, along wall 8.8 to 11.3 m (0.8 m)
+   place for g_y_step: east face, along wall 5.6 to 5.7 m (0.2 m); west face, along wall 5.6 to 8.0 m (2.5 m)
+   place for g_y_street0: east face, along wall 0.1 to 8.0 m (6.6 m); west face, along wall 0.1 to 4.3 m (4.3 m)
+   place for g_y_back0: east face, along wall 8.1 to 11.4 m (2.7 m); west face, along wall 8.1 to 11.4 m (2.7 m)
+   place for g_x_closet0: back face, along wall 11.4 to 15.0 m (3.7 m); front face, along wall 13.7 to 14.5 m (0.9 m)
+HIGH=1
+G502: 6 inner walls, 27.8 m | one radar, square on: all four sides 1.00, front only 0.44 | two units, up to 10 deg 1.00, 20 deg 1.00, 30 deg 1.00, 45 deg 1.00, 60 deg 1.00 | wall heights [(0, 3.5)]
+   square on from front: 0.44   square on from back: 0.48   square on from west: 0.34   square on from east: 0.33
+   place for g_x_cross1: back face, along wall 0.1 to 8.8 m (8.8 m); front face, along wall 0.1 to 8.8 m (8.8 m)
+   place for g_x_cross2: back face, along wall 8.8 to 11.3 m (0.8 m); front face, along wall 8.8 to 14.9 m (3.5 m)
+   place for g_y_step: west face, along wall 5.6 to 8.0 m (2.5 m)
+   place for g_y_street0: west face, along wall 0.1 to 4.3 m (4.3 m); east face, along wall 0.1 to 8.0 m (6.6 m)
+   place for g_y_back0: west face, along wall 8.1 to 11.4 m (2.7 m); east face, along wall 8.1 to 11.4 m (2.7 m)
+   place for g_x_closet0: back face, along wall 11.4 to 15.0 m (3.7 m)
+HIGH=0
+G503: 11 inner walls, 50.1 m | one radar, square on: all four sides 0.75, front only 0.25 | two units, up to 10 deg 0.76, 20 deg 0.76, 30 deg 0.77, 45 deg 0.79, 60 deg 0.80 | wall heights [(0, 3.5)]
+   not square on: g_y_hallend 3.1 m, of which a second unit could reach 0.8 m
+   not square on: g_y_street1 3.3 m, of which a second unit could reach 0.7 m
+   not square on: g_y_back0 5.0 m, of which a second unit could reach 0.9 m
+   not square on: g_y_bath0a 0.9 m, of which a second unit could reach 0.0 m
+   square on from front: 0.25   square on from back: 0.25   square on from west: 0.22   square on from east: 0.22
+   place for g_x_hall1: front face, along wall 0.1 to 15.0 m (10.4 m); back face, along wall 2.1 to 15.0 m (6.8 m)
+   place for g_x_hall2: back face, along wall 0.1 to 5.9 m (4.0 m); front face, along wall 4.0 to 5.2 m (1.3 m)
+   place for g_y_street0: east face, along wall 0.1 to 5.0 m (4.2 m)
+   place for g_y_street1: east face, along wall 0.9 to 1.6 m (0.8 m); west face, along wall 2.7 to 3.5 m (0.9 m)
+   place for g_y_street2: west face, along wall 0.1 to 5.0 m (4.1 m)
+   place for g_y_back1: east face, along wall 5.0 to 10.7 m (5.8 m)
+   place for g_y_back2: west face, along wall 6.6 to 10.8 m (4.3 m)
+   place for g_y_bath0a: west face, along wall 5.0 to 6.4 m (1.5 m)
+   place for g_x_bath0b: back face, along wall 8.4 to 10.1 m (1.8 m); front face, along wall 8.8 to 9.6 m (0.9 m)
+HIGH=1
+G503: 11 inner walls, 50.1 m | one radar, square on: all four sides 0.72, front only 0.21 | two units, up to 10 deg 0.72, 20 deg 0.72, 30 deg 0.72, 45 deg 0.72, 60 deg 0.72 | wall heights [(0, 3.5)]
+   not square on: g_y_hallend 3.1 m, of which a second unit could reach 0.0 m
+   not square on: g_y_street1 5.0 m, of which a second unit could reach 0.0 m
+   not square on: g_y_back0 5.0 m, of which a second unit could reach 0.0 m
+   not square on: g_y_bath0a 0.9 m, of which a second unit could reach 0.0 m
+   square on from front: 0.21   square on from back: 0.21   square on from west: 0.20   square on from east: 0.20
+   place for g_x_hall1: front face, along wall 0.1 to 15.0 m (10.4 m); back face, along wall 6.0 to 15.0 m (4.9 m)
+   place for g_x_hall2: back face, along wall 0.1 to 5.9 m (4.0 m)
+   place for g_y_street0: east face, along wall 0.1 to 5.0 m (4.2 m)
+   place for g_y_street2: west face, along wall 0.1 to 5.0 m (4.1 m)
+   place for g_y_back1: east face, along wall 5.0 to 10.7 m (5.8 m)
+   place for g_y_back2: west face, along wall 6.6 to 10.8 m (4.3 m)
+   place for g_y_bath0a: west face, along wall 5.0 to 6.4 m (1.5 m)
+   place for g_x_bath0b: back face, along wall 8.4 to 10.1 m (1.8 m)
+HIGH=0
+G504: 10 inner walls, 50.6 m | one radar, square on: all four sides 0.87, front only 0.27 | two units, up to 10 deg 0.87, 20 deg 0.87, 30 deg 0.89, 45 deg 0.90, 60 deg 0.94 | wall heights [(0, 3.5)]
+   not square on: g_x_hall1 2.7 m, of which a second unit could reach 1.6 m
+   not square on: g_y_hallend 1.1 m, of which a second unit could reach 0.0 m
+   not square on: g_y_back2 2.6 m, of which a second unit could reach 1.6 m
+   square on from front: 0.27   square on from back: 0.27   square on from west: 0.22   square on from east: 0.22
+   place for g_x_hall1: back face, along wall 2.3 to 14.4 m (4.1 m); front face, along wall 5.1 to 15.0 m (8.2 m)
+   place for g_x_hall2: back face, along wall 7.1 to 15.0 m (6.2 m); front face, along wall 12.2 to 12.8 m (0.7 m)
+   place for g_y_hallend: west face, along wall 9.5 to 10.0 m (0.6 m)
+   place for g_y_street0: east face, along wall 0.1 to 8.0 m (7.1 m); west face, along wall 5.3 to 6.2 m (1.0 m)
+   place for g_y_street1: west face, along wall 0.1 to 8.0 m (7.0 m); east face, along wall 6.6 to 7.4 m (0.9 m)
+   place for g_y_back0: west face, along wall 8.0 to 12.0 m (2.5 m); east face, along wall 8.0 to 8.4 m (0.5 m)
+   place for g_y_back1: east face, along wall 9.5 to 12.0 m (2.6 m)
+   place for g_x_closet0: back face, along wall 0.1 to 4.4 m (3.6 m)
+   place for g_x_closet1: front face, along wall 0.1 to 5.0 m (5.0 m)
+HIGH=1
+G504: 10 inner walls, 50.6 m | one radar, square on: all four sides 0.85, front only 0.26 | two units, up to 10 deg 0.85, 20 deg 0.85, 30 deg 0.85, 45 deg 0.85, 60 deg 0.85 | wall heights [(0, 3.5)]
+   not square on: g_x_hall1 3.5 m, of which a second unit could reach 0.0 m
+   not square on: g_y_hallend 1.7 m, of which a second unit could reach 0.0 m
+   not square on: g_y_back2 2.6 m, of which a second unit could reach 0.0 m
+   square on from front: 0.26   square on from back: 0.23   square on from west: 0.19   square on from east: 0.20
+   place for g_x_hall1: back face, along wall 4.5 to 7.0 m (1.7 m); front face, along wall 5.1 to 15.0 m (8.2 m)
+   place for g_x_hall2: back face, along wall 7.1 to 15.0 m (6.2 m)
+   place for g_y_street0: east face, along wall 0.1 to 8.0 m (7.1 m)
+   place for g_y_street1: west face, along wall 0.1 to 8.0 m (7.0 m)
+   place for g_y_back0: west face, along wall 8.0 to 12.0 m (2.5 m); east face, along wall 8.0 to 8.4 m (0.5 m)
+   place for g_y_back1: east face, along wall 9.5 to 12.0 m (2.6 m)
+   place for g_x_closet0: back face, along wall 0.1 to 4.4 m (3.6 m)
+   place for g_x_closet1: front face, along wall 0.1 to 5.0 m (5.0 m)
+HIGH=0
+G505: 8 inner walls, 46.8 m | one radar, square on: all four sides 0.83, front only 0.28 | two units, up to 10 deg 0.83, 20 deg 0.83, 30 deg 0.83, 45 deg 0.83, 60 deg 0.83 | wall heights [(0, 3.5)]
+   not square on: g_y_street0 3.0 m, of which a second unit could reach 0.0 m
+   not square on: g_y_street2 5.0 m, of which a second unit could reach 0.0 m
+   square on from front: 0.28   square on from back: 0.28   square on from west: 0.22   square on from east: 0.22
+   place for g_x_hall1: front face, along wall 0.1 to 15.0 m (11.7 m); back face, along wall 3.1 to 15.0 m (4.8 m)
+   place for g_x_hall2: back face, along wall 0.1 to 9.2 m (8.2 m); front face, along wall 2.3 to 7.2 m (1.3 m)
+   place for g_y_hallend: west face, along wall 6.6 to 11.0 m (3.7 m); east face, along wall 9.9 to 10.1 m (0.3 m)
+   place for g_y_street1: west face, along wall 0.1 to 5.0 m (5.0 m)
+   place for g_y_back0: west face, along wall 5.0 to 9.1 m (1.7 m); east face, along wall 5.0 to 11.0 m (5.2 m)
+   place for g_y_closet0: east face, along wall 0.1 to 5.0 m (5.0 m)
+HIGH=1
+G505: 8 inner walls, 46.8 m | one radar, square on: all four sides 0.83, front only 0.25 | two units, up to 10 deg 0.83, 20 deg 0.83, 30 deg 0.83, 45 deg 0.83, 60 deg 0.83 | wall heights [(0, 3.5)]
+   not square on: g_y_street0 3.0 m, of which a second unit could reach 0.0 m
+   not square on: g_y_street2 5.0 m, of which a second unit could reach 0.0 m
+   square on from front: 0.25   square on from back: 0.26   square on from west: 0.22   square on from east: 0.22
+   place for g_x_hall1: front face, along wall 0.1 to 15.0 m (11.7 m); back face, along wall 9.3 to 15.0 m (4.2 m)
+   place for g_x_hall2: back face, along wall 0.1 to 9.2 m (8.2 m)
+   place for g_y_hallend: west face, along wall 6.6 to 11.0 m (3.7 m)
+   place for g_y_street1: west face, along wall 0.1 to 5.0 m (5.0 m)
+   place for g_y_back0: east face, along wall 5.0 to 11.0 m (5.2 m); west face, along wall 5.0 to 6.5 m (1.6 m)
+   place for g_y_closet0: east face, along wall 0.1 to 5.0 m (5.0 m)

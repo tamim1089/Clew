@@ -1,0 +1,160 @@
+{
+ "status": "simulated",
+ "villa": "G301",
+ "cf_min": 0.0,
+ "method": "Surface spray: put every radar echo on the surface it came from, as a LiDAR puts a dot where its beam hits.\n\nPhysics: at 1.6 to 4.8 GHz (wavelength 6 to 19 cm) walls are smooth, so they reflect like mirrors. A pair at heights\nz_t and z_r, both on the walk line, sees a street-facing surface only at its specular point: x halfway between the two\nelements and z = (z_t + z_r) / 2 (common-midpoint geometry, as in seismic reflection surveys, Mayne 1962). Each pass has\ntwo element rows 0.4 m apart, so one pass gives three midpoint heights (z, z + 0.2, z + 0.4); the chest and pole walks\ngive 12 heights from 1.1 to 5.0 m.\nMethod: split each pass by midpoint height, form the facing-surface map M(x, y) for that height with O.mirror_map\n(coherent per 5 cm specular bin and 2.5 m stretch), then pick surfaces along depth with O.detect (13 dB over the\ncolumn noise floor and 8 dB over its neighbours, rules fixed before this test). Every pick is one dot (x, y, z).",
+ "heights": {
+  "2.00": {
+   "walk": "A_bnd_h_Esoft0boom_vG301_p2.0",
+   "dots": 7514,
+   "hit": 0.639,
+   "ghost": 0.735,
+   "wall5_seen_where_true": null,
+   "wall5_seen_in_gaps": 0.235,
+   "objects_with_dots": [
+    "P1_standing",
+    "P2_walking",
+    "bookshelf",
+    "door_facade_0",
+    "door_g_x0_0",
+    "door_g_x1_0",
+    "door_g_x_nearback_0",
+    "door_g_x_nearstreet_0",
+    "door_g_y_back0_0",
+    "door_g_y_front0_0",
+    "door_g_y_nearside_1",
+    "door_g_y_step_0",
+    "fridge",
+    "wardrobe"
+   ],
+   "per_wall": {
+    "0.00": 1.0,
+    "1.60": NaN,
+    "5.46": NaN,
+    "7.82": 0.762,
+    "10.24": NaN,
+    "11.78": 0.248
+   }
+  },
+  "2.15": {
+   "walk": "A_bnd_h_Esoft0boom_vG301_p2.0",
+   "dots": 7932,
+   "hit": 0.646,
+   "ghost": 0.743,
+   "wall5_seen_where_true": null,
+   "wall5_seen_in_gaps": 0.228,
+   "objects_with_dots": [
+    "bookshelf",
+    "door_facade_0",
+    "door_g_x0_0",
+    "door_g_x1_0",
+    "door_g_x_nearback_0",
+    "door_g_x_nearstreet_0",
+    "door_g_y_back0_0",
+    "door_g_y_front0_0",
+    "door_g_y_nearside_1",
+    "door_g_y_step_0",
+    "wardrobe"
+   ],
+   "per_wall": {
+    "0.00": 1.0,
+    "1.60": NaN,
+    "5.46": NaN,
+    "7.82": 0.835,
+    "10.24": NaN,
+    "11.78": 0.171
+   }
+  },
+  "2.30": {
+   "walk": "A_bnd_h_Esoft0boom_vG301_p2.0",
+   "dots": 7138,
+   "hit": 0.552,
+   "ghost": 0.746,
+   "wall5_seen_where_true": null,
+   "wall5_seen_in_gaps": 0.094,
+   "objects_with_dots": [
+    "bookshelf",
+    "door_facade_0",
+    "door_g_x0_0",
+    "door_g_x1_0",
+    "door_g_x_nearback_0",
+    "door_g_x_nearstreet_0",
+    "door_g_y_back0_0",
+    "door_g_y_front0_0",
+    "door_g_y_nearside_1",
+    "door_g_y_step_0",
+    "wardrobe"
+   ],
+   "per_wall": {
+    "0.00": 1.0,
+    "1.60": NaN,
+    "5.46": NaN,
+    "7.82": 0.817,
+    "10.24": NaN,
+    "11.78": 0.144
+   }
+  },
+  "2.55": {
+   "walk": "A_bnd_h_Esoft0boom_vG301_p2.5",
+   "dots": 7164,
+   "hit": 0.604,
+   "ghost": 0.809,
+   "wall5_seen_where_true": null,
+   "wall5_seen_in_gaps": 0.064,
+   "objects_with_dots": [
+    "water_heater_0",
+    "water_heater_1"
+   ],
+   "per_wall": {
+    "0.00": 1.0,
+    "1.60": NaN,
+    "5.46": NaN,
+    "7.82": 1.0,
+    "10.24": NaN,
+    "11.78": 0.034
+   }
+  },
+  "2.67": {
+   "walk": "A_bnd_h_Esoft0boom_vG301_p2.5",
+   "dots": 8217,
+   "hit": 0.71,
+   "ghost": 0.821,
+   "wall5_seen_where_true": null,
+   "wall5_seen_in_gaps": 0.104,
+   "objects_with_dots": [
+    "water_heater_0",
+    "water_heater_1"
+   ],
+   "per_wall": {
+    "0.00": 1.0,
+    "1.60": NaN,
+    "5.46": NaN,
+    "7.82": 1.0,
+    "10.24": NaN,
+    "11.78": 0.198
+   }
+  },
+  "2.80": {
+   "walk": "A_bnd_h_Esoft0boom_vG301_p2.5",
+   "dots": 7421,
+   "hit": 0.634,
+   "ghost": 0.793,
+   "wall5_seen_where_true": null,
+   "wall5_seen_in_gaps": 0.017,
+   "objects_with_dots": [
+    "water_heater_0",
+    "water_heater_1"
+   ],
+   "per_wall": {
+    "0.00": 1.0,
+    "1.60": NaN,
+    "5.46": NaN,
+    "7.82": 1.0,
+    "10.24": NaN,
+    "11.78": 0.097
+   }
+  }
+ },
+ "n_dots": 45386,
+ "runtime_s": 11
+}

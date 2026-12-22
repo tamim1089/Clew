@@ -1,0 +1,47 @@
+21 houses, 318 pieces, simulated house files
+gap to nearest wall face: under 1 cm 0 %, under 4.7 cm 12 %, 4.7 to 10 cm 14 %, over 10 cm 75 %, over 30 cm 61 %, over 1 m 19 %
+hide behind rule (top over 1.0 m and gap over 0.3 m): 54 of 318 pieces; taller than 1.0 m at all: 99
+hide inside rule (two sides over 0.6 and 1.2 m, height over 1.8 m): 21 of 318
+  bed           63 pieces, 13 different sizes at 0.1 m, gap under 4.7 cm 8 %
+  cabinet       10 pieces,  8 different sizes at 0.1 m, gap under 4.7 cm 40 %
+  chair         10 pieces,  2 different sizes at 0.1 m, gap under 4.7 cm 0 %
+  kitchen       10 pieces,  8 different sizes at 0.1 m, gap under 4.7 cm 60 %
+  metal         68 pieces, 11 different sizes at 0.1 m, gap under 4.7 cm 15 %
+  sofa          42 pieces,  6 different sizes at 0.1 m, gap under 4.7 cm 7 %
+  table         47 pieces, 10 different sizes at 0.1 m, gap under 4.7 cm 4 %
+  wardrobe      68 pieces, 12 different sizes at 0.1 m, gap under 4.7 cm 10 %
+roof: antenna 2.0 m up, 1 m out -> lying (0.2 m) seen within 0.04 m of the edge, standing head (1.7 m) within 0.34 m (no parapet)
+roof: antenna 2.0 m up, 10 m out -> lying (0.2 m) seen within 0.40 m of the edge, standing head (1.7 m) within 3.40 m (no parapet)
+roof: antenna 3.5 m up, 1 m out -> lying (0.2 m) seen within 0.06 m of the edge, standing head (1.7 m) within 0.49 m (no parapet)
+roof: antenna 3.5 m up, 10 m out -> lying (0.2 m) seen within 0.57 m of the edge, standing head (1.7 m) within 4.86 m (no parapet)
+roof: antenna 5.5 m up, 1 m out -> lying (0.2 m) seen within 0.13 m of the edge, standing head (1.7 m) within 1.13 m (no parapet)
+roof: antenna 5.5 m up, 10 m out -> lying (0.2 m) seen within 1.33 m of the edge, standing head (1.7 m) within 11.33 m (no parapet)
+left after subtraction, dB under the still thing itself: 0.1 mm -37.1, 1 mm -17.1, 5 mm -3.3, 10 mm +2.0, 20 mm +5.2
+G41-46     78 pieces: gap under 4.7 cm 0 %, 2 to 10 cm 0 %, over 30 cm 76 %; bed sizes 2, sofa sizes 2
+G101-110  130 pieces: gap under 4.7 cm 0 %, 2 to 10 cm 0 %, over 30 cm 82 %; bed sizes 2, sofa sizes 2
+G501-505  110 pieces: gap under 4.7 cm 34 %, 2 to 10 cm 72 %, over 30 cm 25 %; bed sizes 12, sofa sizes 6
+G501: 667 spots, clearest place needs 0 / 1 / 2 / 3+ inner walls: 100 % / 0 % / 0 % / 0 %; spots with 4 or fewer of 32 places free of inner walls: 10 %
+G502: 638 spots, clearest place needs 0 / 1 / 2 / 3+ inner walls: 100 % / 0 % / 0 % / 0 %; spots with 4 or fewer of 32 places free of inner walls: 3 %
+G503: 580 spots, clearest place needs 0 / 1 / 2 / 3+ inner walls: 99 % / 1 % / 0 % / 0 %; spots with 4 or fewer of 32 places free of inner walls: 24 %
+G504: 667 spots, clearest place needs 0 / 1 / 2 / 3+ inner walls: 100 % / 0 % / 0 % / 0 %; spots with 4 or fewer of 32 places free of inner walls: 17 %
+G505: 609 spots, clearest place needs 0 / 1 / 2 / 3+ inner walls: 100 % / 0 % / 0 % / 0 %; spots with 4 or fewer of 32 places free of inner walls: 31 %
+G501 doors open: places of 32 with no inner wall in the way, middle 9, 1 spot in 10 has at most 4; no clear place 0 % of spots; best place still crosses 2+ walls 0 %
+G502 doors open: places of 32 with no inner wall in the way, middle 14, 1 spot in 10 has at most 9; no clear place 0 % of spots; best place still crosses 2+ walls 0 %
+G503 doors open: places of 32 with no inner wall in the way, middle 7, 1 spot in 10 has at most 3; no clear place 1 % of spots; best place still crosses 2+ walls 0 %
+G504 doors open: places of 32 with no inner wall in the way, middle 7, 1 spot in 10 has at most 4; no clear place 0 % of spots; best place still crosses 2+ walls 0 %
+G505 doors open: places of 32 with no inner wall in the way, middle 7, 1 spot in 10 has at most 3; no clear place 0 % of spots; best place still crosses 2+ walls 0 %
+G501 doors taken as wall: places of 32 with no inner wall in the way, middle 6, 1 spot in 10 has at most 2; no clear place 0 % of spots; best place still crosses 2+ walls 0 %
+G502 doors taken as wall: places of 32 with no inner wall in the way, middle 12, 1 spot in 10 has at most 7; no clear place 0 % of spots; best place still crosses 2+ walls 0 %
+G503 doors taken as wall: places of 32 with no inner wall in the way, middle 5, 1 spot in 10 has at most 2; no clear place 3 % of spots; best place still crosses 2+ walls 0 %
+G504 doors taken as wall: places of 32 with no inner wall in the way, middle 5, 1 spot in 10 has at most 2; no clear place 0 % of spots; best place still crosses 2+ walls 0 %
+G505 doors taken as wall: places of 32 with no inner wall in the way, middle 5, 1 spot in 10 has at most 1; no clear place 0 % of spots; best place still crosses 2+ walls 0 %
+G501 within 60 deg, doors open: clear places, middle 8, 1 spot in 10 at most 4, none at all 0 % of spots
+G502 within 60 deg, doors open: clear places, middle 11, 1 spot in 10 at most 5, none at all 0 % of spots
+G503 within 60 deg, doors open: clear places, middle 6, 1 spot in 10 at most 2, none at all 1 % of spots
+G504 within 60 deg, doors open: clear places, middle 6, 1 spot in 10 at most 3, none at all 0 % of spots
+G505 within 60 deg, doors open: clear places, middle 6, 1 spot in 10 at most 3, none at all 0 % of spots
+G501 within 45 deg, doors open: clear places, middle 6, 1 spot in 10 at most 3, none at all 0 % of spots
+G502 within 45 deg, doors open: clear places, middle 9, 1 spot in 10 at most 4, none at all 0 % of spots
+G503 within 45 deg, doors open: clear places, middle 5, 1 spot in 10 at most 2, none at all 1 % of spots
+G504 within 45 deg, doors open: clear places, middle 5, 1 spot in 10 at most 2, none at all 0 % of spots
+G505 within 45 deg, doors open: clear places, middle 5, 1 spot in 10 at most 2, none at all 0 % of spots

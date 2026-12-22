@@ -1,0 +1,286 @@
+{
+ "status": "simulated",
+ "router_truth": [
+  4.0,
+  4.4,
+  1.8
+ ],
+ "router_est": [
+  4.000000000000001,
+  4.700000000000001,
+  1.8
+ ],
+ "router_err_m": 0.3000000000000007,
+ "planes": [
+  {
+   "copy": [
+    4.0,
+    6.1
+   ],
+   "level_db": 0.0,
+   "kind": "y-plane (facing wall)",
+   "wall_at": 5.4
+  },
+  {
+   "copy": [
+    5.5,
+    5.7
+   ],
+   "level_db": -0.4,
+   "kind": "diagonal (rejected)",
+   "wall_at": 5.2
+  },
+  {
+   "copy": [
+    8.7,
+    2.4
+   ],
+   "level_db": -4.6,
+   "kind": "diagonal (rejected)",
+   "wall_at": 3.55
+  },
+  {
+   "copy": [
+    2.6,
+    5.6
+   ],
+   "level_db": -6.0,
+   "kind": "diagonal (rejected)",
+   "wall_at": 5.15
+  },
+  {
+   "copy": [
+    6.9,
+    5.0
+   ],
+   "level_db": -9.2,
+   "kind": "x-plane (side wall)",
+   "wall_at": 5.45
+  },
+  {
+   "copy": [
+    7.9,
+    4.8
+   ],
+   "level_db": -11.3,
+   "kind": "x-plane (side wall)",
+   "wall_at": 5.95
+  },
+  {
+   "copy": [
+    1.8,
+    5.5
+   ],
+   "level_db": -11.5,
+   "kind": "diagonal (rejected)",
+   "wall_at": 5.1
+  },
+  {
+   "copy": [
+    4.7,
+    3.1
+   ],
+   "level_db": -12.6,
+   "kind": "diagonal (rejected)",
+   "wall_at": 3.9
+  },
+  {
+   "copy": [
+    4.0,
+    3.5
+   ],
+   "level_db": -12.9,
+   "kind": "y-plane (facing wall)",
+   "wall_at": 4.1
+  },
+  {
+   "copy": [
+    0.5,
+    4.7
+   ],
+   "level_db": -13.3,
+   "kind": "x-plane (side wall)",
+   "wall_at": 2.25
+  },
+  {
+   "copy": [
+    6.9,
+    7.2
+   ],
+   "level_db": -14.2,
+   "kind": "diagonal (rejected)",
+   "wall_at": 5.95
+  },
+  {
+   "copy": [
+    10.6,
+    0.0
+   ],
+   "level_db": -14.2,
+   "kind": "diagonal (rejected)",
+   "wall_at": 2.35
+  },
+  {
+   "copy": [
+    10.7,
+    3.3
+   ],
+   "level_db": -14.5,
+   "kind": "diagonal (rejected)",
+   "wall_at": 4.0
+  },
+  {
+   "copy": [
+    4.0,
+    8.7
+   ],
+   "level_db": -14.7,
+   "kind": "y-plane (facing wall)",
+   "wall_at": 6.7
+  },
+  {
+   "copy": [
+    10.2,
+    5.6
+   ],
+   "level_db": -15.2,
+   "kind": "x-plane (side wall)",
+   "wall_at": 7.1
+  },
+  {
+   "copy": [
+    4.1,
+    10.4
+   ],
+   "level_db": -15.6,
+   "kind": "y-plane (facing wall)",
+   "wall_at": 7.55
+  },
+  {
+   "copy": [
+    0.1,
+    5.8
+   ],
+   "level_db": -15.9,
+   "kind": "diagonal (rejected)",
+   "wall_at": 5.25
+  },
+  {
+   "copy": [
+    9.7,
+    4.8
+   ],
+   "level_db": -16.0,
+   "kind": "x-plane (side wall)",
+   "wall_at": 6.85
+  },
+  {
+   "copy": [
+    -0.3,
+    6.9
+   ],
+   "level_db": -16.3,
+   "kind": "diagonal (rejected)",
+   "wall_at": 5.8
+  },
+  {
+   "copy": [
+    11.4,
+    2.6
+   ],
+   "level_db": -16.5,
+   "kind": "diagonal (rejected)",
+   "wall_at": 3.65
+  },
+  {
+   "copy": [
+    12.5,
+    0.4
+   ],
+   "level_db": -16.8,
+   "kind": "diagonal (rejected)",
+   "wall_at": 2.55
+  },
+  {
+   "copy": [
+    4.1,
+    1.2
+   ],
+   "level_db": -17.0,
+   "kind": "y-plane (facing wall)",
+   "wall_at": 2.95
+  },
+  {
+   "copy": [
+    6.4,
+    0.9
+   ],
+   "level_db": -17.2,
+   "kind": "diagonal (rejected)",
+   "wall_at": 2.8
+  },
+  {
+   "copy": [
+    0.1,
+    7.8
+   ],
+   "level_db": -17.4,
+   "kind": "diagonal (rejected)",
+   "wall_at": 6.25
+  },
+  {
+   "copy": [
+    9.2,
+    5.4
+   ],
+   "level_db": -17.7,
+   "kind": "x-plane (side wall)",
+   "wall_at": 6.6
+  },
+  {
+   "copy": [
+    -0.7,
+    6.2
+   ],
+   "level_db": -17.9,
+   "kind": "diagonal (rejected)",
+   "wall_at": 5.45
+  },
+  {
+   "copy": [
+    7.7,
+    7.6
+   ],
+   "level_db": -18.1,
+   "kind": "diagonal (rejected)",
+   "wall_at": 6.15
+  },
+  {
+   "copy": [
+    -1.1,
+    3.3
+   ],
+   "level_db": -18.7,
+   "kind": "diagonal (rejected)",
+   "wall_at": 4.0
+  },
+  {
+   "copy": [
+    12.5,
+    4.5
+   ],
+   "level_db": -18.8,
+   "kind": "x-plane (side wall)",
+   "wall_at": 8.25
+  },
+  {
+   "copy": [
+    0.7,
+    8.4
+   ],
+   "level_db": -19.2,
+   "kind": "diagonal (rejected)",
+   "wall_at": 6.55
+  }
+ ]
+}

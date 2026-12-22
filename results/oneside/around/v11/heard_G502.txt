@@ -1,0 +1,11 @@
+G502 west  11.8 m: heard either row 0.70 | either row, walls moved 0.00 | mean of rows 0.58 | mean of rows, walls moved 0.00
+G502 east  11.8 m: heard either row 0.04 | either row, walls moved 0.01 | mean of rows 0.00 | mean of rows, walls moved 0.00
+G502 back  15.8 m: heard either row 0.18 | either row, walls moved 0.00 | mean of rows 0.16 | mean of rows, walls moved 0.00
+G502 front 15.8 m: heard either row 0.40 | either row, walls moved 0.03 | mean of rows 0.41 | mean of rows, walls moved 0.01
+four sides joined, either row: heard 0.57 of 27.6 m; g_x_closet0 0.00, g_x_cross1 0.57, g_x_cross2 0.71, g_y_back0 0.56, g_y_step 0.32, g_y_street0 0.91
+four sides joined, either row, walls moved 2.5 m: heard 0.02 of 27.6 m; 
+four sides joined, mean of rows: heard 0.51 of 27.6 m; g_x_closet0 0.00, g_x_cross1 0.47, g_x_cross2 0.89, g_y_back0 0.56, g_y_step 0.00, g_y_street0 0.82
+four sides joined, mean of rows, walls moved 2.5 m: heard 0.01 of 27.6 m; 
+true walls: 158 heard pieces, 233 loud false ones | true beats false, side left out: 0.77 (pairs from the same side) | per side (number, true, false) {'west': (0.72, 69, 123), 'east': (nan, 0, 11), 'back': (0.81, 25, 36), 'front': (0.85, 64, 63)}
+     one feature alone, all sides: level 0.74, main minus high row 0.61, band 1 0.24, band 2 0.63, band 3 0.72, length along the wall 0.68, depth 0.51, excess over the shell 0.72
+CONTROL walls moved 2.5 m: 2 heard pieces, 437 loud false ones, no side has both, no number

@@ -1,0 +1,213 @@
+# Is the inside of the house in the echoes at all?
+? For each wall, door, object and person: is the information missing, buried, or thrown away by us?
+! Yes for the ground floor walls of G502: 99 % of them stand above the noise (simulated, one villa). The garden wall and the neighbour's house cover them. Upper floor, doors, furniture and people are not answered yet.
+## What a wall can send back
+Mirror echo from a wall face parallel to our path
+Second echo from the back face of the same wall
+Corner echo where wall meets floor
+Corner echo where wall meets ceiling
+Corner echo where two walls meet
+Echo from a free wall end at a doorway
+Echo from door frames and steel lintels
+Echo from pipes and conduit inside the wall
+Echo from reinforcement in columns
+Echo from hollow block cells, which repeats with the block pitch
+Diffuse echo from plaster roughness
+Echo from tiles on a bathroom or kitchen wall
+Loss of signal behind the wall, seen on objects further in
+Delay added to everything behind the wall
+Shadow edge the wall throws on the far outer wall
+Resonance of the room the wall closes
+Change of polarisation at the wall
+Change with frequency from the wall thickness
+Echo that exists only for a separated sender and receiver
+No echo at all: walls that point along our path
+## Walls that no place outside can hear directly
+Walls at right angles to the nearest facade
+Walls hidden behind two or more other walls
+Walls behind a tiled bathroom
+Walls behind a metal kitchen or fridge
+Walls behind a lift or a stair core
+Walls in the middle of a deep house
+Short walls under 1 m
+Walls broken by many doorways
+Curved or slanted walls
+Glass partitions
+Gypsum partitions with metal studs
+Half height walls and kitchen counters
+Walls on the upper floor seen from below at a steep angle
+Walls close behind the outer wall, inside its ringing
+Walls that line up with the depth of a repeated echo
+Walls at the depth where the range repeats
+Two parallel walls closer than one range cell
+Walls behind mirrors or metal wardrobes
+Walls behind foil backed insulation
+Walls next to a car or a water tank
+## Loss on the way in and out
+Dry hollow block, one way: 11 to 15 dB (measured by others)
+Damp block
+Solid concrete columns and shear walls
+Steel reinforcement in columns and slabs
+Stone cladding
+Foam insulation with foil
+Metal mesh in the plaster
+Low emission glass coating
+Aluminium shutters and roller blinds
+Steel front doors
+Inner block walls, each crossed twice
+Floor slab between the two floors
+False ceilings with ducts
+Roof slab with waterproof layers
+Furniture between us and the wall
+Oblique passage through the outer wall
+Loss that rises with frequency
+Loss that differs from block to block
+Bending and delay inside the wall
+Energy trapped inside the hollow cells
+## What the received signal is made of
+Direct leak from sender to receiver
+Outer wall front face
+Outer wall back face
+Ringing inside the outer wall
+Ground bounce
+Garden wall behind us
+Neighbour house
+Street wall further than the repeat distance
+Echo of the roof edge and parapet
+Window frames
+Air conditioner units outside
+Inner walls
+Furniture
+Floor and ceiling
+People, a tiny part of the total
+Receiver noise
+Interference from phones and Wi-Fi
+Timing jitter of our own radar
+Echoes that bounce between inside and outside
+Echoes that cross the whole house and return
+## How many unknowns a villa has
+Outer outline
+Number of rooms
+Position of each inner wall
+Length of each inner wall
+Thickness of each inner wall
+Material of each inner wall
+Position of each doorway
+State of each door
+Position of the stairs
+Floor height
+Slab thickness
+Number of furniture pieces
+Place and turn of each piece
+Size of each piece
+Material of each piece
+Number of people
+Place and pose of each person
+Moisture of each wall
+Position error of each measuring place
+Colour of the noise in our own radar
+## How many facts one scan delivers
+Independent range cells in 3.2 GHz of bandwidth
+Independent angles in one row
+Independent heights
+Independent polarisations
+Independent sides
+Independent times
+Rank of the measurement matrix for one side
+Rank for all four sides
+Singular values above the noise
+Singular values above the outside clutter
+Bits per second at 1 microwatt
+Bits lost to the dynamic range of the receiver
+Bits lost to unknown wall delay
+Bits lost to position error
+Bits lost by keeping only the strength
+Bits lost by averaging in depth
+Bits lost by scoring only the peaks
+Bits lost at every threshold
+Overlap between neighbouring places
+Information that repeats and adds nothing
+## Tests that can show what is missing
+Fisher information for each wall position
+Cramér-Rao bound for each wall position
+Two different houses that give nearly the same echoes
+Search for the most different house with the same scan
+Remove one wall and measure the change in the data
+Move one wall by 10 cm and measure the change
+Remove the furniture and measure the change
+Perfect removal of the outside as an upper limit
+Infinite power as an upper limit
+Infinite bandwidth as an upper limit
+Antennas on the wall as an upper limit
+Antennas inside the house as an upper limit
+A judge that knows the truth and picks the best threshold
+A judge that may only rank true against moved walls
+Mutual information between scan and plan
+Learning curve against the number of houses
+Same test on one bare room
+Same test on two rooms and one door
+Same test with one material at a time
+Same test with a real wall in a yard
+## The east side riddle in G502
+West hears 70 %, east 4 % of the same house
+Distance to the garden wall on each side
+Height of the garden wall on each side
+Windows on each side
+Kitchen or bathroom on the east side
+A long wall close to the east facade that hides the rest
+Neighbour distance on each side
+Ground type on each side
+Walls that run at right angles to the east facade
+Furniture close to the east facade
+Depth of the first inner wall
+Doorways that line up and open a path
+A coding fault for that side
+A wrong coordinate flip for that side
+Scan with fewer places on that side
+Wall in the shadow of the outer wall ringing
+Noise level per side
+Which single wall makes the difference
+Whether other villas have such a deaf side
+Whether a deaf side can be predicted from outside
+## Limits set by physics
+Range cell of 4.7 cm
+Cross range grows with distance
+Aperture cannot be longer than the facade
+Garden wall limits the standing distance
+Ground limits the height
+Wall crossing twice for every echo
+Noise floor of the receiver
+Legal power
+Time an officer can stay
+Speed of moving people blurs the still picture
+Mirror walls show only the piece that faces us
+Total size of the outer wall echo against the inner ones
+Causality: early echoes always hide weaker late ones in a real receiver
+Reciprocity: swapping sender and receiver adds nothing
+Phase needs millimetres of position knowledge
+A bound for 99 % walls from any outside places
+A bound for 99 % people from any outside places
+A bound for the upper floor from the ground
+Which of these are laws and which are habits
+Which limit bites first
+## Questions both sides must answer
+Which walls are missing from every scan, by name
+Which walls are buried, and by how many dB
+Which walls are visible and lost in our processing
+What share belongs to each group, per villa
+Does the share change with the simulator settings
+Does it change when the furniture is removed
+Does a second frequency band change it
+Does a separated sender change it
+Does a drone above the garden wall change it
+Does contact with the wall change it
+Which single extra measurement adds the most
+Which measurement could we drop without loss
+How much does a known outline add
+How much does a known facade add
+How much does a known plan type add
+Is 99 % possible from outside with radar alone
+If not, what is the highest honest number
+What must be placed or sensed inside to reach 99 %
+What would a professor attack first here
+What result would make us give up a route for good

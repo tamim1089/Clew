@@ -1,0 +1,61 @@
+P3.1.1 | test | 20 m: walls in both directions still need two sides at right angles; four sides of a 15 by 11.4 m house at 22 m is a loop of about 233 m, 4 minutes at 1 m/s (calculated); not scored from far. | sim/lab/raven_far_p3.py
+P3.1.2 | test | 20 m: front only hears walls parallel to the front; the straight-line share from one side is 0.19 to 0.48 of inner wall metres on five houses (geometry), no far score yet. | sim/lab/raven_sight.py
+P3.1.3 | ruled out | 20 m: 1 m is not the setup: the house face is 22.5 m away; a person 5 m inside then has about 16 dB at 1 microwatt and 63 dB at 25 mW over noise in 120 s (calculated). | sim/lab/raven_far_p3.py
+P3.1.5 | test | 20 m: a 15 m walk covers the house and turns the look angle by 31 degrees, a 3 m walk by 6; a flat wall shows only where the walk faces it, so the walk must be as long as the wall (calculated). | sim/lab/raven_far_p3.py
+P3.1.6 | test | 20 m: 3 m past the corner changes the look angle to the side wall by 8 degrees only, so it cannot replace a side walk (calculated). | sim/lab/raven_far_p3.py
+P3.1.7 | test | 20 m: a mirror spot on a wall is about 1.0 m wide at 20 m, so 0.4 m steps give some 5 places across it; spacing scores were from 1 m and are not redone (calculated). | sim/lab/raven_far_p3.py
+P3.1.8 | test | 20 m: the trade of places against listening time is not redone at 20 m, where the echo of a person is far weaker; Owl's far sums set the minutes. | sim/lab/claude_far_sums.py
+P3.1.9 | test | 20 m: from plot corners at 20 m a flat wall seen obliquely still mirrors away; corner views can serve people only, not traced from far. | sim/lab/raven_far_p3.py
+P3.1.10 | ruled out | 20 m: standing inside the garden wall is not the setup; the order is 20 m outside it. | docs/debate/agents/FAR.md
+P3.1.11 | hex | 20 m: may officers use a neighbour's roof or plot? From 20 m the neighbours of G502 stand where the man would be on west and east (3.16 and 2.07 m past the garden wall). | sim/villa_hard.py
+P3.1.14 | test | 20 m: lining up with an open inner door from 22 m needs the sideways place right to the door width, 0.9 m, which is easy to walk; the gain is not measured. | sim/lab/raven_far_p3.py
+P3.1.15 | test | 20 m: the mirror spot is about 1.0 m wide, so thin spots of the outer wall can only be ranked in pieces about that size (calculated). | sim/lab/raven_far_p3.py
+P3.1.16 | solved | 20 m: the man's surroundings matter, not only metal at the antenna: a flat thing behind him comes back at -32, -42, -52 dB against the face for front to back 15, 20, 25 dB, plus 10 dB if metal or coated glass; two men 0.25 to 0.5 m apart remove it (calculated). | sim/lab/raven_far_p3.py; sim/lab/raven_behind.py
+P3.1.18 | test | 20 m: side-to-side lines through two rooms are now 37 m and longer with two more garden crossings; the 40 percent was from a near run and is not redone. | sim/lab/raven_far_p3.py
+P3.1.19 | test | 20 m: a quick look then long stops still works as a plan; the 0.14 to 0.41 sitter numbers were from near and must be redone with far power. | sim/lab/claude_far_sums.py
+P3.1.20 | hex | 20 m: which sides can officers use? A 20 m stand needs 20 m free plus the street; the villa file has a 9 to 15 m road, so one side may offer only 13 m. | sim/villa_hard.py
+P3.2.1 | ruled out | 20 m: a 0.2 m row from 20 m is behind the garden wall: the line to anything low must go through it (two way loss over the wall 47 dB, through about 25 dB assumed) (calculated). | sim/lab/raven_far_p3.py; sim/lab/raven_far.py
+P3.2.2 | test | 20 m: rows at 0.5 to 1.2 m look through the garden wall from 20 m, about 25 dB assumed, and door dips found at 1 m are not carried over (calculated). | sim/lab/raven_far_p3.py; sim/lab/raven_far.py
+P3.2.3 | test | 20 m: a 2.3 m row clears the garden wall but looks at walls above the 2.1 m door head, so doorways stay hidden to it (geometry); doors need another height or a drone. | sim/lab/raven_far_p3.py
+P3.2.4 | test | 20 m: a pole of 2.3 to 2.8 m is enough to clear the 1.96 m wall for ground-floor walls; 3 to 4 m is only for upstairs, where the free pole tips about 11 mm in 5 m/s wind (calculated). | sim/lab/raven_far_p3.py; sim/lab/raven_far.py
+P3.2.5 | test | 20 m: above the garden wall the level ray passes over and the wall-to-house copy is gone; loss on a wall at 2.3 m height is 0 dB against about 25 dB through the wall at 1.5 m (calculated); compare the far files. | sim/lab/raven_far_p3.py; sim/lab/raven_far.py
+P3.2.7 | test | 20 m: looking down from a drone sees over the garden wall only beyond some depth: a target 0.5 m high is clear beyond 9.0 m inside from 4.5 m up and beyond 4.7 m from 6 m up (calculated); walls give no mirror echo from above their top. | sim/lab/raven_far_p3.py
+P3.2.9 | test | 20 m: heights 2.3 and 2.8 m differ by only 1.3 degrees at 22 m, so several pole heights separate little; a drone at 6 m differs by 9 degrees (calculated). | sim/lab/raven_far_p3.py
+P3.2.10 | ruled out | 20 m: no single height cancels the ground: the extra ground path for a 0.5 m target at 25 m is 5 cm from 1.2 m, 9 cm from 2.3 m and 24 cm from 6 m, all different (calculated). | sim/lab/raven_far_p3.py
+P3.2.11 | test | 20 m: doorway heights were measured at 1 m; from 20 m anything under 1.96 m looks through the garden wall, so the question is open there. | sim/lab/raven_far_p3.py; sim/lab/raven_far.py
+P3.2.12 | ruled out | 20 m: a tilt from the ground does not help at 20 m: the upper floor at 5 m height is only 8 degrees above a 2 m antenna (calculated). | sim/lab/raven_far_p3.py
+P3.2.13 | solved | 20 m: from 20 m, height h sees a 0.5 m target over the garden wall only deeper than: 4.5 m up 9.0 m, 6 m up 4.7 m inside; at pole height never, it must go through (calculated). | sim/lab/raven_far_p3.py
+P3.2.14 | test | 20 m: two rows 0.3 m apart give 0.8 degrees at 22 m and cannot sort floors; a 4 m spread gives 10 degrees (calculated). | sim/lab/raven_far_p3.py
+P3.2.15 | hardware | 20 m: a sliding pole must still hold about 1 mm along the line of sight (7.7 degrees of phase per mm at 3.2 GHz); test with an encoder pole and the house face echo. | sim/lab/raven_far_p3.py
+P3.2.16 | test | 20 m: two officers' sway of 2 mm each is the same at any distance; the ruler is the house face echo, which at 20 m must still be read to 1 mm; not simulated far. | sim/lab/raven_far_p3.py
+P3.2.17 | test | 20 m: the 1 mm line-of-sight need is unchanged (7.7 degrees per mm); at 20 m the line is nearly level, so a height error of 1 cm moves the path by only 0.1 cm for a target 1.8 m lower (calculated). | sim/lab/raven_far_p3.py
+P3.2.18 | test | 20 m: a 2.8 m pole is shorter than the 4 m one that tips 11 mm in 5 m/s wind; its sway has not been computed or simulated against the far ruler. | sim/lab/raven_far_p3.py
+P3.2.19 | hex | 20 m: from 20 m a man with a 2.3 to 2.8 m pole can be seen from upper windows; is that acceptable? | docs/debate/agents/FAR.md
+P3.3.4 | test | 20 m: a drone still moves 1.15 to 1.64 cm (measured by others) against a need near 2 mm; at 20 m the correction has only the house face echo and is not simulated. | sim/lab/claude_far_sums.py
+P3.3.5 | test | 20 m: a flown radar near the wall is not the 20 m setup; the 38 to 45 dB was measured by others at short range and loses by the distance. | sim/lab/raven_far_p3.py
+P3.3.6 | ruled out | 20 m: a drone bumper on the wall touches the house and is far from the 20 m setup. | docs/debate/agents/FAR.md
+P3.3.7 | ruled out | 20 m: a rail along the facade is not possible from outside the garden wall in an arrest setup: the walk is 15 m or more at 22 m from the house. | docs/debate/agents/FAR.md
+P3.3.10 | test | 20 m: a hand-held set from 20 m has a person echo tens of dB weaker than near; the sway result at 1 m is not carried over. | sim/lab/claude_far_sums.py
+P3.3.11 | ruled out | 20 m: a 0.5 m arm gives 2.1 degrees at 27 m and a sharpness of 1.3 m, against 0.63 m for a 2 m row and 6 cm for a 20 m walk (calculated). | sim/lab/raven_far_p3.py
+P3.3.14 | ruled out | 20 m: a second distance keeps the garden-wall copy at the same depth; it does remove what lies behind the man, which moves by twice the step (calculated). | sim/lab/raven_far_p3.py; sim/lab/raven_behind.py
+P3.3.15 | test | 20 m: steering the carrier by the house face echo works on phase, but from 20 m the face echo also carries the man's pointing; noise margin not computed. | sim/lab/raven_far_p3.py
+P3.3.16 | test | 20 m: places around one point inside are now 22 to 30 m out on several sides; three places on two sides is a walk of tens of metres, not traced. | sim/lab/raven_far_p3.py
+P3.3.18 | test | 20 m: the 5 and 10 mm blur scores were at 1 m with the yard removed; the phase per mm is the same at 20 m, the score is not redone. | sim/lab/raven_far_p3.py
+P3.3.19 | hardware | 20 m: measure the drain of our radio and computer on battery for one hour; a drone's 30 minutes is its authors' figure. | sim/lab/raven_far_p3.py
+P3.3.20 | hardware | 20 m: no hover noise figure found; record a small drone at 20 m at night with a sound meter. | sim/lab/raven_far_p3.py
+P3.4.1 | test | 20 m: camera tracking at 22 m must still give mm along the line of sight; a 1 degree pointing error alone moves a point inside by 47 cm (calculated). | sim/lab/raven_far_p3.py
+P3.4.2 | test | 20 m: phone tracking drifts in cm, far from the 1 mm need, at any distance; use it for rough place only. | https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9785098/
+P3.4.3 | test | 20 m: a hand laser distance meter at 20 m in daylight may not return from a garden wall; the radar's own face echo gives the distance (not measured). | sim/lab/raven_far_p3.py
+P3.4.4 | test | 20 m: the face echo is still the depth ruler at 20 m but is weaker and passes outdoor paths; its noise at 22 m is not computed. | sim/lab/raven_far_p3.py
+P3.4.6 | test | 20 m: a wheel encoder gives place along the walk; distance and sway to the house still come from the face echo, 22 m away. | sim/lab/raven_far_p3.py
+P3.4.7 | test | 20 m: a total station works at 20 m and more by design and is specified at a few mm; still borderline for 3.6 mm (maker spec, seen as summary). | https://arxiv.org/pdf/2104.14396
+P3.4.8 | test | 20 m: satellite positioning is good to 1 to 2 cm (search summary), too coarse for phase work at any distance; use it for the walk's place only. | https://arxiv.org/pdf/2504.07843
+P3.4.9 | hex | 20 m: stickers or laser dots on the house cannot be placed from 20 m without crossing the garden wall; are dots from outside allowed? | docs/debate/agents/FAR.md
+P3.4.10 | test | 20 m: the autofocus result was at 1 m; from 20 m the walk is longer and errors along it grow, so it is open again. | sim/lab/raven_far_p3.py
+P3.4.13 | test | 20 m: two units at 20 m that are not joined in phase need only cm to each other; keep them separate, as before. | sim/lab/raven_far_p3.py
+P3.4.17 | test | 20 m: a wandering position error over a loop of about 230 m is far longer than the 12 m tested at 1 m; the face echo must reset it per side, not tested. | sim/lab/raven_far_p3.py
+P3.1.12 | test | 20 m: not fully moot: from 20 m a flat coated window mirrors only where the walk faces it, over about 1.0 m; a person behind a clear window is not scored from far. | sim/lab/raven_far_p3.py
+P3.1.13 | test | 20 m: not fully moot: the front door's material still decides who is heard behind it from far; not traced from 20 m. | sim/lab/raven_far_p3.py
+P3.1.17 | ruled out | 20 m: a pool is a flat level surface that mirrors an almost level ray away from the man; its effect on the ground path from 20 m is not traced and no officer choice hangs on it. | sim/lab/raven_far_p3.py
+P3.2.8 | ruled out | 20 m: a unit set on the roof touches the house and is not the 20 m setup. | docs/debate/agents/FAR.md
+P3.3.8 | hardware | 20 m: a small ground car would now drive outside the garden wall on street paving; log its bumps with an accelerometer on a real street. | sim/lab/raven_far_p3.py

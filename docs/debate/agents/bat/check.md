@@ -1,0 +1,104 @@
+# Bat checking Wolf
+Wolf's list was there at 20:29. Rows marked solved or ruled out, checked against TEAM.md's meaning of solved.
+P6.5.1 | weaker | paper.md gives the 12 dB; the row gives the size of the lack but not what we do about it
+P6.5.2 | weaker | paper.md gives 16.5 and 27.5 dB; no remedy stated, so size known only
+P6.5.4 | weaker | cosine and Kiriazi figures stand; no answer to what we do (other sides)
+P6.5.8 | ok | paper.md line 13
+P6.5.10 | ok | budget.out
+P6.5.11 | ok | budget.out
+P6.5.12 | ok | paper.md line 11
+P6.5.14 | weaker | opened V4.0: 25 mW at 2400-2483.5 MHz is there; that band is 83 MHz wide, so depth cell becomes about 1.8 m, not said
+P6.5.15 | weaker | fan.out has the numbers; one block formula, resolution loss and net result not said
+P6.6.18 | weaker | people.md 3.6 has the 2 mm limit; I did not find 5 to 54 mm in that file
+P6.7.12 | ok | people.md lines 46, 130
+P6.7.13 | ok | people.md 130, code header
+P6.7.14 | ok | code header, same physics
+P6.7.16 | ok | code header, physics
+P6.8.3 | ok | opened PMC11383104: median 19, 9-37, 57 cats
+P6.8.6 | ok | opened PMC10832729: 132, SD 19, 16 cats
+P6.9.6 | weaker | people.md lines 188-191 hold; path unnamed and no fix finished
+P6.9.7 | ok | people.md line 161
+P6.9.8 | ok | people_v4_sum.py line 15
+P6.9.9 | ok | budget.out 15 and 37
+P6.9.18 | weaker | score.out 0 of 69, but only matched marks were looked at; false marks are the danger
+P6.9.19 | weaker | budget.out 11 to 8 holds; the row itself says the cost is unmeasured
+P6.10.3 | weaker | ruled out holds on shake; the aircraft rule is ETSI EN 302 066 scope (wall-probing class, Owl items), not shown by people.md
+P6.10.13 | weaker | hard20 line 14: 30 dB is an estimate and no slab was checked; no remedy
+P6.10.19 | ok | TEAM.md ban, people.md
+P6.11.3 | ok | opened 1810.10109 p.10: 69.29 % at 1 packet/s
+P6.11.7 | ok | opened V4.0 p.10; V5 in Lynx sources
+P6.11.8 | ok | TEAM.md ban on touching
+P6.11.9 | ok | TEAM.md
+P6.11.11 | ok | done.txt line 42
+P6.11.18 | ok | TEAM.md
+P6.11.19 | ok | TEAM.md
+P6.11.20 | ok | TEAM.md
+P6.12.1 | ok | score.out
+P6.12.2 | ok | score.out
+P6.12.10 | ok | people.md line 34
+P6.12.11 | ok | budget.out
+P6.12.12 | ok | score.out
+P6.12.15 | wrong | people_v4_run.py line 145: motion is slow random noise scaled to 48 people's rms values, no recording is replayed; default MOVE is made up
+P6.12.16 | ok | people.md line 127
+Rows checked: 40. ok 28, weaker 11, wrong 1.
+
+## Mole's list (full check, 20:34)
+P4.11.1 | ok | DECISIONS.md lines 35, 36
+P4.11.2 | wrong | DECISIONS.md line 37: the other third is hidden from every side; the row says other sides cover it
+P4.11.3 | ok | DECISIONS.md lines 9, 24
+P4.11.4 | wrong | simulator_and_realism.md 14:31: 0.03 and 0.01 are the predictions; the result was 0.0003
+P4.11.8 | ok | walls.md 13:13 step 1
+P4.11.15 | weaker | outbox 19:50 table: 0.76 is at 20 % wrong with the yard fully removed and true wall places used to score; rate not stated
+P5.1.16 | ok | recalculated: -23 dB
+P5.2.6 | ok | rerun mole_stairs_doors.py
+P5.2.16 | ok | things_physics.py run
+P5.2.19 | ok | metal passes nothing
+P5.3.1 | ok | mole_things table, doors log
+P5.3.5 | ok | textbook metals
+P5.3.7 | ok | 3_doors.md table
+P5.3.8 | ok | mole_things.txt
+P5.3.9 | weaker | handover 3.13 figure is for a flat table board edge; a tall door edge was not calculated
+P5.3.10 | ok | rerun matches
+P5.3.12 | ok | rerun matches
+P5.3.16 | ok | things_physics.py run
+P5.3.17 | ok | mole_things.txt; code 3.6.3 opened
+P5.4.1 | weaker | doors6_wall.py: weight zero is per row group in JOINT mode; 'cannot tell' is per wall no low row shows
+P5.4.3 | weaker | mole_things.txt: mirror is -4 dB at its worst row, so 'never a gap' is not shown
+P5.4.4 | wrong | things_score.py line 342 drops marks in outer openings themselves, not wall places behind them
+P5.4.8 | ok | things_physics.py run
+P5.4.11 | ok | mole_things.txt
+P5.4.12 | ok | DECISIONS.md line 9
+P5.4.19 | weaker | numbers hold (handover trap 2, log pooled table) but the simulator fault is only worked around
+P5.5.4 | ok | TEAM.md ban on touching
+P5.5.6 | ok | FLIR page, opened earlier by me
+P5.5.8 | ok | realism table result column
+P5.5.9 | ok | code 3.5.1 opened; villa_real.py widths
+P5.5.14 | ok | code Table 3.2 opened
+P5.6.4 | weaker | rerun matches; 'about 5 dB over wall' holds at the 1.2 and 1.5 m rows only, at 0.5 m it is under the wall
+P5.6.5 | weaker | rerun matches; the thin tile is treated as solid marble
+P5.6.7 | ok | geometry, atan of rise over run
+P5.7.4 | ok | low table edge -20.6 to -28.9 (things_physics run)
+P5.7.28 | ok | geometry
+Rows checked: 36. ok 26, weaker 7, wrong 3, unchecked 0.
+
+## Second keys for Heron and Raven (21:20)
+P11.4.17 | weaker | breathing overlap holds (PMC11383104, cats 9 to 37 a minute). "no cat rule has a valid score" is too wide: Wolf's low.out has the height cut at 8 of 11 cats low, 2 of 101 people low (simulated, saved marks). Say "no cat rule is validated".
+P11.6.3 | ok | room.out: 0 of 14 plus 1 of 17 = 1 of 31 across a drawn wall, 0 of 31 across a true wall. The two run sets may share houses, so 31 is not 31 independent marks.
+P11.6.7 | wrong | 1 of 48 and 0 of 48 are in people.md line 163, but "inside the 1 in 10 this row allows" is not: the row text allows nothing, and people.md line 18 sets at most 1 in 100 houses, which 1 of 48 floors (24 houses) fails.
+P11.6.11 | ok | door_classes.txt: open beats shut 0.50 (0.27 to 0.74), 9 open, 20 shut. Holds for the dip-depth test only.
+P2.8.4 | weaker | results.txt lines 110, 111: the fall 0.94 to 0.53 is at the 20 % wrong level only; at 10 % and 1 % nothing changes (0.42, 0.43 and 0.39, 0.40). Limit picked with the true plan, one villa.
+
+## Second keys for Lynx's repaired rows (21:25, marked recheck 22:47; lynx/items.md unchanged since 21:16). Opened lynx/results_tests.txt, results_hand.txt and the outline code; nothing rerun.
+P3.5.6 | ok | recheck: 2.4 GHz gap filled 0.759 as whole; left empty 0.000 at the old limit, 0.688 with a new one; limits from the true plan, said.
+P3.5.7 | weaker | recheck: 10 % missing 0.586 and 0.664 filled are right, but the same file has 20 % missing at 0.762, no loss at all. "Holes are not free" holds for one of two settings and the 2.4 GHz gap costs nothing once filled. Put 20 % in the row and say the trend is not monotonic.
+P3.5.18 | ok | recheck: -127 dB from the code length rule, says no pair simulated; under -90 dB also with the leak (-103).
+P3.6.9 | ok | recheck: results_hand.txt: 0.76 at 5 cm strength only, 0.11 jitter and 0.71 drift at 3 cm with phase; swept over 0 to 10 cm.
+P3.6.19 | ok | recheck: 0.759, wrong 1.2 to 2.3 m, 3 draws, limit from true plan, said.
+P3.7.4 | ok | recheck: 0.46/0.79 against 0.46/0.78; an expected share from simulated echoes, "at best" said.
+P3.7.18 | ok | recheck: 0.61 of 85 true, 0 of 12 false; limit said.
+P3.8.7 | ok | recheck: 0.738 at 0.3 deg, 0.717 at 5 deg, floor -65.6 to -51.7 dB; now says the limit is picked with the true plan.
+P3.10.18 | ok | recheck: 0.42/0.66 against 6 new places 0.38/0.70. "No clear gain" is against new places; both beat 0.19/0.44 at 8 places.
+P4.2.8 | ok | recheck: 0.75 to 0.76, and 0.00 at +20 cm; -20 cm keeps 0.76, so the one-sided drop sits on G502 already reading 12 cm deep.
+P4.2.10 | ok | recheck: 72 places, 24 and 32.7 cm, search window said.
+P4.2.12 | ok | recheck: 15 and 18 cm, window said.
+P4.2.13 | ok | recheck: 103 places, 3 and 24 cm, window said.

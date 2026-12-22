@@ -1,0 +1,10 @@
+library  , field along  the edge, height step 0 m, front: error mean 0.110, 95 % 0.53, largest 1.00; edges off 0.099, 0.52; 282 places, 6 without an edge path
+library  , field across the edge, height step 0 m, front: error mean 0.126, 95 % 0.53, largest 1.07; edges off 0.090, 0.53; 282 places, 6 without an edge path
+library  , field along  the edge, height step 0 m, back : error mean 0.110, 95 % 0.53, largest 1.00; edges off 0.099, 0.52; 282 places, 6 without an edge path
+library  , field across the edge, height step 0 m, back : error mean 0.126, 95 % 0.53, largest 1.07; edges off 0.090, 0.53; 282 places, 6 without an edge path
+library  , field along  the edge, height step 3 m, front: error mean 0.114, 95 % 0.53, largest 1.00; edges off 0.105, 0.52; 282 places, 6 without an edge path
+library  , field across the edge, height step 3 m, front: error mean 0.130, 95 % 0.47, largest 1.00; edges off 0.095, 0.55; 282 places, 6 without an edge path
+library  , edge tilted  0 deg, echo back: (place, simulated, exact) (-1.00, 0.06, 0.08) (-0.50, 0.12, 0.14) (-0.25, 0.21, 0.23) (-0.10, 0.34, 0.36) (-0.03, 0.44, 0.46) (+0.03, 1.45, 0.57) (+0.10, 1.32, 0.72) (+0.25, 0.95, 1.08) (+0.50, 1.13, 0.92) (+1.00, 1.00, 1.09) mean error 0.472
+library  , edge tilted 30 deg, echo back: (place, simulated, exact) (-1.00, 0.06, 0.07) (-0.50, 0.12, 0.13) (-0.25, 0.21, 0.22) (-0.10, 0.35, 0.35) (-0.03, 0.45, 0.45) (+0.03, 1.45, 0.56) (+0.10, 1.31, 0.72) (+0.25, 0.95, 1.09) (+0.50, 1.13, 0.91) (+1.00, 1.00, 1.10) mean error 0.472
+library  , edge tilted 45 deg, echo back: (place, simulated, exact) (-1.00, 0.07, 0.06) (-0.50, 0.13, 0.12) (-0.25, 0.22, 0.21) (-0.10, 0.35, 0.34) (-0.03, 0.45, 0.44) (+0.03, 1.44, 0.55) (+0.10, 1.31, 0.72) (+0.25, 0.96, 1.09) (+0.50, 1.12, 0.90) (+1.00, 1.01, 1.11) mean error 0.473
+library  , edge tilted 90 deg, echo back: (place, simulated, exact) (-1.00, 0.08, 0.04) (-0.50, 0.14, 0.10) (-0.25, 0.23, 0.19) (-0.10, 0.36, 0.32) (-0.03, 0.46, 0.43) (+0.03, 1.43, 0.54) (+0.10, 1.30, 0.71) (+0.25, 0.96, 1.11) (+0.50, 1.11, 0.88) (+1.00, 1.02, 1.13) mean error 0.473

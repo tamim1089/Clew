@@ -1,0 +1,56 @@
+MADE UP, rows at 2.0/2.3 and 2.9/3.2 m, all exact | true ceiling 2.763, model told 2.80
+  rest after the shell, dB under the outer wall: empty places middle -38, 95 % under -27 | own echo at true walls 0 in front -21 (71 places); 1 in front -49 (57 places) | same number at empty places -37, 95 % under -27
+  free         true depth beats the wrong depths of the same place: 0 in front 0.88, over their 95 % line 0.84 (67 places); 1 in front 0.27, over their 95 % line 0.00 (53 places) | explained at wrong depths middle 3.3 dB, 95 % 10.1 dB
+  bounded      true depth beats the wrong depths of the same place: 0 in front 0.93, over their 95 % line 0.88 (67 places); 1 in front 0.64, over their 95 % line 0.30 (53 places) | explained at wrong depths middle 0.5 dB, 95 % 3.1 dB
+  tied         true depth beats the wrong depths of the same place: 0 in front 0.95, over their 95 % line 0.90 (67 places); 1 in front 0.73, over their 95 % line 0.45 (53 places) | explained at wrong depths middle 0.3 dB, 95 % 1.7 dB
+  pattern      true depth beats the wrong depths of the same place: 0 in front 0.99, over their 95 % line 0.94 (67 places); 1 in front 0.95, over their 95 % line 0.72 (53 places) | explained at wrong depths middle -0.0 dB, 95 % 0.1 dB
+  tied+pattern true depth beats the wrong depths of the same place: 0 in front 0.96, over their 95 % line 0.93 (67 places); 1 in front 0.78, over their 95 % line 0.51 (53 places) | explained at wrong depths middle 0.3 dB, 95 % 1.5 dB
+  -- wall 1.40 m deep, 8.0 to 15.0 m, judged after the OTHER true walls are taken out (best case):
+  rest after the shell, dB under the outer wall: empty places middle -42, 95 % under -27 | own echo at true walls 0 in front -21 (31 places) | same number at empty places -44, 95 % under -29
+  free         true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (29 places) | explained at wrong depths middle 2.2 dB, 95 % 9.5 dB
+  bounded      true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (29 places) | explained at wrong depths middle 0.7 dB, 95 % 3.3 dB
+  tied         true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (29 places) | explained at wrong depths middle 0.4 dB, 95 % 1.8 dB
+  pattern      true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (29 places) | explained at wrong depths middle -0.0 dB, 95 % 0.2 dB
+  tied+pattern true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (29 places) | explained at wrong depths middle 0.3 dB, 95 % 1.6 dB
+  -- wall 1.90 m deep, 0.0 to 6.0 m, judged after the OTHER true walls are taken out (best case):
+  rest after the shell, dB under the outer wall: empty places middle -43, 95 % under -32 | own echo at true walls 0 in front -19 (26 places) | same number at empty places -44, 95 % under -30
+  free         true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (24 places) | explained at wrong depths middle 2.1 dB, 95 % 8.1 dB
+  bounded      true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (24 places) | explained at wrong depths middle 0.4 dB, 95 % 2.1 dB
+  tied         true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (24 places) | explained at wrong depths middle 0.3 dB, 95 % 1.2 dB
+  pattern      true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (24 places) | explained at wrong depths middle -0.0 dB, 95 % 0.2 dB
+  tied+pattern true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (24 places) | explained at wrong depths middle 0.2 dB, 95 % 1.2 dB
+  -- wall 3.20 m deep, 0.0 to 15.0 m, judged after the OTHER true walls are taken out (best case):
+  rest after the shell, dB under the outer wall: empty places middle -44, 95 % under -33 | own echo at true walls 0 in front -38 (14 places); 1 in front -49 (57 places) | same number at empty places -46, 95 % under -32
+  free         true depth beats the wrong depths of the same place: 1 in front 0.43, over their 95 % line 0.21 (53 places); 0 in front 0.55, over their 95 % line 0.21 (14 places) | explained at wrong depths middle 2.1 dB, 95 % 4.4 dB
+  bounded      true depth beats the wrong depths of the same place: 1 in front 0.64, over their 95 % line 0.34 (53 places); 0 in front 0.75, over their 95 % line 0.43 (14 places) | explained at wrong depths middle 0.7 dB, 95 % 2.4 dB
+  tied         true depth beats the wrong depths of the same place: 1 in front 0.73, over their 95 % line 0.43 (53 places); 0 in front 0.80, over their 95 % line 0.50 (14 places) | explained at wrong depths middle 0.4 dB, 95 % 1.4 dB
+  pattern      true depth beats the wrong depths of the same place: 1 in front 0.88, over their 95 % line 0.62 (53 places); 0 in front 0.95, over their 95 % line 0.71 (14 places) | explained at wrong depths middle -0.0 dB, 95 % 0.3 dB
+  tied+pattern true depth beats the wrong depths of the same place: 1 in front 0.77, over their 95 % line 0.60 (53 places); 0 in front 0.85, over their 95 % line 0.71 (14 places) | explained at wrong depths middle 0.4 dB, 95 % 1.4 dB
+MADE UP, the same, every echo wrong by 5 mm | true ceiling 2.763, model told 2.80
+  rest after the shell, dB under the outer wall: empty places middle -38, 95 % under -27 | own echo at true walls 0 in front -21 (71 places); 1 in front -44 (57 places) | same number at empty places -36, 95 % under -27
+  free         true depth beats the wrong depths of the same place: 0 in front 0.89, over their 95 % line 0.84 (67 places); 1 in front 0.27, over their 95 % line 0.00 (53 places) | explained at wrong depths middle 3.1 dB, 95 % 10.2 dB
+  bounded      true depth beats the wrong depths of the same place: 0 in front 0.94, over their 95 % line 0.88 (67 places); 1 in front 0.64, over their 95 % line 0.30 (53 places) | explained at wrong depths middle 0.5 dB, 95 % 2.7 dB
+  tied         true depth beats the wrong depths of the same place: 0 in front 0.94, over their 95 % line 0.88 (67 places); 1 in front 0.70, over their 95 % line 0.40 (53 places) | explained at wrong depths middle 0.3 dB, 95 % 1.3 dB
+  pattern      true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 0.97 (67 places); 1 in front 0.97, over their 95 % line 0.77 (53 places) | explained at wrong depths middle -0.0 dB, 95 % 0.1 dB
+  tied+pattern true depth beats the wrong depths of the same place: 0 in front 0.96, over their 95 % line 0.93 (67 places); 1 in front 0.78, over their 95 % line 0.51 (53 places) | explained at wrong depths middle 0.2 dB, 95 % 1.2 dB
+  -- wall 1.40 m deep, 8.0 to 15.0 m, judged after the OTHER true walls are taken out (best case):
+  rest after the shell, dB under the outer wall: empty places middle -41, 95 % under -27 | own echo at true walls 0 in front -21 (31 places) | same number at empty places -43, 95 % under -28
+  free         true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (29 places) | explained at wrong depths middle 2.1 dB, 95 % 9.6 dB
+  bounded      true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (29 places) | explained at wrong depths middle 0.7 dB, 95 % 2.9 dB
+  tied         true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (29 places) | explained at wrong depths middle 0.3 dB, 95 % 1.6 dB
+  pattern      true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (29 places) | explained at wrong depths middle -0.0 dB, 95 % 0.2 dB
+  tied+pattern true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (29 places) | explained at wrong depths middle 0.3 dB, 95 % 1.4 dB
+  -- wall 1.90 m deep, 0.0 to 6.0 m, judged after the OTHER true walls are taken out (best case):
+  rest after the shell, dB under the outer wall: empty places middle -42, 95 % under -31 | own echo at true walls 0 in front -18 (26 places) | same number at empty places -42, 95 % under -30
+  free         true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (24 places) | explained at wrong depths middle 2.0 dB, 95 % 7.7 dB
+  bounded      true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (24 places) | explained at wrong depths middle 0.4 dB, 95 % 2.0 dB
+  tied         true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (24 places) | explained at wrong depths middle 0.2 dB, 95 % 1.1 dB
+  pattern      true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (24 places) | explained at wrong depths middle -0.0 dB, 95 % 0.3 dB
+  tied+pattern true depth beats the wrong depths of the same place: 0 in front 1.00, over their 95 % line 1.00 (24 places) | explained at wrong depths middle 0.2 dB, 95 % 1.0 dB
+  -- wall 3.20 m deep, 0.0 to 15.0 m, judged after the OTHER true walls are taken out (best case):
+  rest after the shell, dB under the outer wall: empty places middle -44, 95 % under -33 | own echo at true walls 0 in front -32 (14 places); 1 in front -44 (57 places) | same number at empty places -45, 95 % under -32
+  free         true depth beats the wrong depths of the same place: 1 in front 0.43, over their 95 % line 0.21 (53 places); 0 in front 0.55, over their 95 % line 0.21 (14 places) | explained at wrong depths middle 1.9 dB, 95 % 4.4 dB
+  bounded      true depth beats the wrong depths of the same place: 1 in front 0.63, over their 95 % line 0.32 (53 places); 0 in front 0.72, over their 95 % line 0.43 (14 places) | explained at wrong depths middle 0.6 dB, 95 % 2.2 dB
+  tied         true depth beats the wrong depths of the same place: 1 in front 0.70, over their 95 % line 0.34 (53 places); 0 in front 0.76, over their 95 % line 0.43 (14 places) | explained at wrong depths middle 0.3 dB, 95 % 1.3 dB
+  pattern      true depth beats the wrong depths of the same place: 1 in front 0.88, over their 95 % line 0.66 (53 places); 0 in front 0.95, over their 95 % line 0.79 (14 places) | explained at wrong depths middle -0.0 dB, 95 % 0.3 dB
+  tied+pattern true depth beats the wrong depths of the same place: 1 in front 0.78, over their 95 % line 0.62 (53 places); 0 in front 0.83, over their 95 % line 0.64 (14 places) | explained at wrong depths middle 0.3 dB, 95 % 1.0 dB

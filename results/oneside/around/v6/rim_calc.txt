@@ -1,0 +1,6 @@
+block 20 cm beside door_wood      |T| 0.21 and 0.72, |R| 0.31 and 0.26: right 0.73, ours 0.43, error 0.87 of the free field
+block 20 cm beside glass 6 mm     |T| 0.21 and 0.75, |R| 0.31 and 0.64: right 0.76, ours 0.43, error 0.73 of the free field
+block 20 cm beside wood 4 cm      |T| 0.21 and 0.89, |R| 0.31 and 0.21: right 0.89, ours 0.57, error 0.84 of the free field
+block 10 cm beside door_wood      |T| 0.43 and 0.72, |R| 0.31 and 0.26: right 0.76, ours 0.42, error 0.89 of the free field
+block 10 cm beside glass 6 mm     |T| 0.43 and 0.75, |R| 0.31 and 0.64: right 0.81, ours 0.43, error 0.76 of the free field
+block 10 cm beside wood 4 cm      |T| 0.43 and 0.89, |R| 0.31 and 0.21: right 0.95, ours 0.61, error 0.91 of the free field

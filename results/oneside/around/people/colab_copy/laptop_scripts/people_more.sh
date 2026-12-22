@@ -1,0 +1,4 @@
+# pair test: 24 more floors on G502 with new seeds, by the rule fixed before (fewer than 10 false marks); one floor at a time, lock free between
+exec 9>/content/p4r/more.lock; flock -n 9 || { echo "a second copy, stopped"; exit 0; }
+X=/content/p4r/frozen_step2b; M=/content/p4r/line; cd $X; export HARD=1 NOPEOPLE=1 PYTHONPATH=$M:$X/sim:$X/sim/lab P4ROOT=/content/p4s3 OMP_NUM_THREADS=2 PANEL=one MOVE=measured BODY=-11 T=120 PLACES=32 VILLA=G502 START=24 DRAWS=12; R=/content/out/results/oneside/around/people/v4/s3/echo
+for f in 0 1; do o=$R/own_G502_${f}b.jsonl; [ -s $o ] && continue; FLOOR=$f OUT3=/content/p4r/part_more.jsonl bash $M/people_card.sh 2600 python3 -W ignore $M/people_v4_echo.py > /content/p4r/more_out.txt 2>&1 && mv /content/p4r/part_more.jsonl $o; tail -1 /content/p4r/more_out.txt | cut -c1-160; done; echo END

@@ -1,0 +1,26 @@
+dB against the outer wall's echo at the same place, strongest within 0.15 m of the depth: 4.0 m / 5.5 m / step
+  0.5 m field inner, 0.3 m:  -31.7  -41.6   -9.9 | field inner, all offsets:  -33.6  -40.2   -6.6 | field all, 0.3 m:   -9.0   -9.2   -0.2 | scan before:  -29.5  -29.9   -0.4 | scan after:  -29.5  -29.9   -0.4
+  1.0 m field inner, 0.3 m:  -41.3  -78.9  -37.6 | field inner, all offsets:  -43.6  -75.2  -31.6 | field all, 0.3 m:  -43.1  -49.6   -6.5 | scan before:  -26.4  -26.1   +0.3 | scan after:  -26.4  -26.1   +0.3
+  1.5 m field inner, 0.3 m:  -80.8  -92.9  -12.1 | field inner, all offsets:  -73.7  -94.3  -20.7 | field all, 0.3 m:  -63.2  -63.9   -0.7 | scan before:  -54.4  -48.1   +6.3 | scan after:  -54.4  -48.1   +6.3
+  2.0 m field inner, 0.3 m:  -98.3  -82.2  +16.1 | field inner, all offsets:  -97.0  -85.5  +11.5 | field all, 0.3 m:  -39.8  -53.3  -13.5 | scan before:  -55.6  -56.4   -0.8 | scan after:  -55.6  -56.4   -0.8
+  2.5 m field inner, 0.3 m:  -66.5  -50.4  +16.1 | field inner, all offsets:  -55.4  -53.1   +2.3 | field all, 0.3 m:  -23.2  -22.1   +1.1 | scan before:  -39.3  -38.4   +1.0 | scan after:  -39.3  -38.4   +1.0
+  3.0 m field inner, 0.3 m:  -62.8  -58.8   +4.0 | field inner, all offsets:  -53.1  -60.9   -7.9 | field all, 0.3 m:  -31.0  -30.5   +0.5 | scan before:  -48.0  -43.4   +4.6 | scan after:  -48.1  -46.1   +2.0
+  3.5 m field inner, 0.3 m:  -87.0  -97.4  -10.4 | field inner, all offsets:  -70.1  -96.9  -26.8 | field all, 0.3 m:  -16.6  -53.4  -36.8 | scan before:  -35.8  -29.5   +6.3 | scan after:  -47.3  -32.6  +14.8
+  4.0 m field inner, 0.3 m: -108.3 -111.9   -3.6 | field inner, all offsets: -103.2 -115.1  -11.8 | field all, 0.3 m:  -16.7  -57.7  -41.1 | scan before:  -58.5  -62.6   -4.1 | scan after:  -58.5  -62.6   -4.1
+  4.5 m field inner, 0.3 m: -110.9 -100.9  +10.0 | field inner, all offsets:  -99.7 -103.5   -3.8 | field all, 0.3 m:  -23.1  -52.9  -29.7 | scan before:  -60.2  -61.8   -1.5 | scan after:  -60.2  -61.8   -1.5
+  5.0 m field inner, 0.3 m:  -75.8  -69.0   +6.8 | field inner, all offsets:  -74.2  -71.6   +2.6 | field all, 0.3 m:  -22.4  -20.1   +2.3 | scan before:  -54.5  -63.5   -8.9 | scan after:  -54.5  -63.5   -8.9
+  5.5 m field inner, 0.3 m:  -56.4  -76.7  -20.3 | field inner, all offsets:  -54.4  -78.8  -24.4 | field all, 0.3 m:  -21.0  -16.9   +4.0 | scan before:  -35.4  -28.4   +7.1 | scan after:  -46.8  -31.4  +15.4
+  6.0 m field inner, 0.3 m:  -56.7  -58.5   -1.8 | field inner, all offsets:  -57.0  -56.1   +0.9 | field all, 0.3 m:  -43.6  -34.2   +9.5 | scan before:  -46.6  -40.2   +6.4 | scan after:  -54.3  -42.9  +11.4
+  6.5 m field inner, 0.3 m:  -62.3  -56.5   +5.8 | field inner, all offsets:  -60.8  -52.7   +8.1 | field all, 0.3 m:  -62.0  -21.1  +40.9 | scan before:  -55.2  -50.9   +4.3 | scan after:  -55.2  -50.9   +4.3
+  7.0 m field inner, 0.3 m:  -66.0  -63.4   +2.6 | field inner, all offsets:  -66.5  -59.4   +7.1 | field all, 0.3 m:  -56.0  -24.5  +31.4 | scan before:  -56.6  -65.4   -8.8 | scan after:  -56.6  -65.4   -8.8
+  7.5 m field inner, 0.3 m:  -86.2  -68.8  +17.3 | field inner, all offsets:  -78.2  -63.2  +14.9 | field all, 0.3 m:  -61.2  -17.1  +44.2 | scan before:  -54.6  -67.7  -13.0 | scan after:  -54.6  -67.7  -13.0
+  8.0 m field inner, 0.3 m:  -69.8  -76.9   -7.1 | field inner, all offsets:  -75.6  -74.6   +1.0 | field all, 0.3 m:  -60.2  -25.7  +34.5 | scan before:  -66.5  -60.9   +5.6 | scan after:  -66.5  -60.9   +5.6
+  8.5 m field inner, 0.3 m:  -74.5  -69.6   +4.9 | field inner, all offsets:  -75.9  -67.6   +8.3 | field all, 0.3 m:  -24.1  -23.3   +0.8 | scan before:  -64.1  -74.5  -10.5 | scan after:  -64.0  -74.5  -10.5
+  9.0 m field inner, 0.3 m:  -87.3  -73.1  +14.2 | field inner, all offsets:  -75.2  -67.8   +7.4 | field all, 0.3 m:  -14.5  -41.0  -26.5 | scan before:  -60.0  -45.5  +14.5 | scan after:  -64.3  -46.2  +18.0
+  3.3 m field inner, 0.3 m:  -71.3  -77.0   -5.7 | field inner, all offsets:  -60.9  -78.9  -18.0 | field all, 0.3 m:  -16.6  -48.6  -32.0 | scan before:  -35.8  -29.5   +6.3 | scan after:  -47.3  -32.6  +14.8
+  4.2 m field inner, 0.3 m: -110.4 -114.9   -4.5 | field inner, all offsets: -109.2 -116.3   -7.0 | field all, 0.3 m:  -16.8  -59.0  -42.2 | scan before:  -64.4  -60.9   +3.5 | scan after:  -64.4  -60.9   +3.5
+  6.3 m field inner, 0.3 m:  -63.3  -56.1   +7.2 | field inner, all offsets:  -58.0  -52.7   +5.2 | field all, 0.3 m:  -57.4  -21.2  +36.2 | scan before:  -55.2  -53.4   +1.8 | scan after:  -55.2  -53.4   +1.8
+scan after, level by place along (3.5 to 6.5 m):
+  3.3 m deep: -47 -49 -47 -50 -47 -47 -44 -42 -40 -39 -38 -38 -32 -33 -33 -33 -33 -37 -37 -34 -33 -34 -33 -33 -32 -33 -34 -34 -36 -41 -38
+  4.2 m deep: -63 -62 -64 -62 -62 -64 -62 -63 -64 -63 -64 -62 -58 -59 -58 -59 -59 -59 -60 -60 -61 -60 -61 -61 -61 -61 -58 -59 -62 -64 -62
+  6.3 m deep: -55 -56 -54 -55 -55 -55 -54 -54 -55 -55 -55 -52 -49 -49 -49 -51 -53 -53 -54 -53 -53 -54 -53 -54 -54 -52 -49 -49 -51 -54 -55

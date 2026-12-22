@@ -1,0 +1,145 @@
+Tue Dec 22 12:51:46 PM +04 2026
+G503 settings ["(8000000, '1 gamma 0 pass 0.8', '1')"] {'x': (30, 216, 70), 'y': (22, 300, 70)} true pieces {'x': 30, 'y': 22}
+G502 settings ["(8000000, '1 gamma 0 pass 0.8', '1')"] {'x': (30, 229, 70), 'y': (23, 300, 70)} true pieces {'x': 30, 'y': 23}
+G503 settings ["(8000000, '1 gamma 0 pass 0.8', '1')"] {'x': (30, 216, 70), 'y': (22, 300, 70)} true pieces {'x': 30, 'y': 22}
+G502 settings ["(8000000, '1 gamma 0 pass 0.8', '1')"] {'x': (30, 229, 70), 'y': (23, 300, 70)} true pieces {'x': 30, 'y': 23}
+
+=== clean 0, band 0
+WITHOUT the band features (the score that counts)
+rows and sides used, home for every villa: ['far high', 'far low', 'near high', 'near low']
+as scanned
+scan settings {'["(8000000, \'1 gamma 0 pass 0.8\', \'1\')"]'} 
+G503 | a true place beats an empty one at the same depth (0.5 = chance), nearer side
+  near low level               nothing in front 0.92, against copy depths 0.65 (461 places) | one wall in front 0.85, against copy depths 0.00 (165 places) | all 0.88, against copy depths 0.57 (638 places)
+  near low over 2 m level      nothing in front 0.91, against copy depths 0.61 (461 places) | one wall in front 0.83, against copy depths 0.22 (165 places) | all 0.87, against copy depths 0.56 (638 places)
+  near low contrast            nothing in front 0.88, against copy depths 0.44 (461 places) | one wall in front 0.84, against copy depths 0.21 (165 places) | all 0.86, against copy depths 0.41 (638 places)
+  near low phase pairs         nothing in front 0.61, against copy depths 0.42 (461 places) | one wall in front 0.66, against copy depths 0.32 (165 places) | all 0.62, against copy depths 0.41 (638 places)
+  near high level              nothing in front 0.91, against copy depths 0.88 (461 places) | one wall in front 0.74, against copy depths 1.00 (165 places) | all 0.86, against copy depths 0.89 (638 places)
+  near high over 2 m level     nothing in front 0.91, against copy depths 0.96 (461 places) | one wall in front 0.65, against copy depths 0.96 (165 places) | all 0.83, against copy depths 0.96 (638 places)
+  near high contrast           nothing in front 0.93, against copy depths 0.92 (461 places) | one wall in front 0.76, against copy depths 1.00 (165 places) | all 0.88, against copy depths 0.93 (638 places)
+  near high phase pairs        nothing in front 0.45, against copy depths 0.57 (461 places) | one wall in front 0.47, against copy depths 0.74 (165 places) | all 0.46, against copy depths 0.59 (638 places)
+  near high level, by NEIGHBOUR nothing in front 0.91, against copy depths nan (461 places) | one wall in front 0.74, against copy depths nan (165 places) | all 0.86, against copy depths nan (638 places)
+  LEARNED on the other villas  nothing in front 0.86, against copy depths 0.44 (461 places) | one wall in front 0.89, against copy depths 0.99 (165 places) | all 0.87, against copy depths 0.50 (638 places)
+  LEARNED, copies by NEIGHBOUR nothing in front 0.86, against copy depths nan (461 places) | one wall in front 0.89, against copy depths nan (165 places) | all 0.87, against copy depths nan (638 places)
+G502 | a true place beats an empty one at the same depth (0.5 = chance), nearer side
+  near low level               nothing in front 0.73, against copy depths 0.29 (348 places) | all 0.73, against copy depths 0.29 (348 places)
+  near low over 2 m level      nothing in front 0.79, against copy depths 0.49 (348 places) | all 0.79, against copy depths 0.49 (348 places)
+  near low contrast            nothing in front 0.77, against copy depths 0.25 (348 places) | all 0.77, against copy depths 0.25 (348 places)
+  near low phase pairs         nothing in front 0.52, against copy depths 0.43 (348 places) | all 0.52, against copy depths 0.43 (348 places)
+  near high level              nothing in front 0.61, against copy depths 0.49 (348 places) | all 0.61, against copy depths 0.49 (348 places)
+  near high over 2 m level     nothing in front 0.61, against copy depths 0.52 (348 places) | all 0.61, against copy depths 0.52 (348 places)
+  near high contrast           nothing in front 0.44, against copy depths 0.33 (348 places) | all 0.44, against copy depths 0.33 (348 places)
+  near high phase pairs        nothing in front 0.32, against copy depths 0.23 (348 places) | all 0.32, against copy depths 0.23 (348 places)
+  near high level, by NEIGHBOUR nothing in front 0.61, against copy depths 0.16 (348 places) | all 0.61, against copy depths 0.16 (348 places)
+  LEARNED on the other villas  nothing in front 0.91, against copy depths 0.78 (348 places) | all 0.91, against copy depths 0.78 (348 places)
+  LEARNED, copies by NEIGHBOUR nothing in front 0.91, against copy depths 0.77 (348 places) | all 0.91, against copy depths 0.77 (348 places)
+
+=== clean 1, band 0
+WITHOUT the band features (the score that counts)
+rows and sides used, home for every villa: ['far high', 'far low', 'near high', 'near low']
+cleaned
+scan settings {'["(8000000, \'1 gamma 0 pass 0.8\', \'1\')"]'} 
+G503 | a true place beats an empty one at the same depth (0.5 = chance), nearer side
+  near low level               nothing in front 0.92, against copy depths 0.65 (461 places) | one wall in front 0.85, against copy depths 0.00 (165 places) | all 0.88, against copy depths 0.57 (638 places)
+  near low over 2 m level      nothing in front 0.91, against copy depths 0.61 (461 places) | one wall in front 0.83, against copy depths 0.22 (165 places) | all 0.87, against copy depths 0.56 (638 places)
+  near low contrast            nothing in front 0.88, against copy depths 0.44 (461 places) | one wall in front 0.84, against copy depths 0.21 (165 places) | all 0.86, against copy depths 0.41 (638 places)
+  near low phase pairs         nothing in front 0.61, against copy depths 0.42 (461 places) | one wall in front 0.66, against copy depths 0.32 (165 places) | all 0.62, against copy depths 0.41 (638 places)
+  near high level              nothing in front 0.91, against copy depths 0.88 (461 places) | one wall in front 0.74, against copy depths 1.00 (165 places) | all 0.86, against copy depths 0.89 (638 places)
+  near high over 2 m level     nothing in front 0.91, against copy depths 0.96 (461 places) | one wall in front 0.65, against copy depths 0.96 (165 places) | all 0.83, against copy depths 0.96 (638 places)
+  near high contrast           nothing in front 0.93, against copy depths 0.92 (461 places) | one wall in front 0.76, against copy depths 1.00 (165 places) | all 0.88, against copy depths 0.93 (638 places)
+  near high phase pairs        nothing in front 0.45, against copy depths 0.57 (461 places) | one wall in front 0.47, against copy depths 0.74 (165 places) | all 0.46, against copy depths 0.59 (638 places)
+  near high level, by NEIGHBOUR nothing in front 0.91, against copy depths nan (461 places) | one wall in front 0.74, against copy depths nan (165 places) | all 0.86, against copy depths nan (638 places)
+  LEARNED on the other villas  nothing in front 0.89, against copy depths 0.58 (461 places) | one wall in front 0.87, against copy depths 1.00 (165 places) | all 0.89, against copy depths 0.63 (638 places)
+  LEARNED, copies by NEIGHBOUR nothing in front 0.89, against copy depths nan (461 places) | one wall in front 0.87, against copy depths nan (165 places) | all 0.89, against copy depths nan (638 places)
+G502 | a true place beats an empty one at the same depth (0.5 = chance), nearer side
+  near low level               nothing in front 0.73, against copy depths 0.29 (348 places) | all 0.73, against copy depths 0.29 (348 places)
+  near low over 2 m level      nothing in front 0.79, against copy depths 0.49 (348 places) | all 0.79, against copy depths 0.49 (348 places)
+  near low contrast            nothing in front 0.77, against copy depths 0.25 (348 places) | all 0.77, against copy depths 0.25 (348 places)
+  near low phase pairs         nothing in front 0.52, against copy depths 0.43 (348 places) | all 0.52, against copy depths 0.43 (348 places)
+  near high level              nothing in front 0.56, against copy depths 0.46 (348 places) | all 0.56, against copy depths 0.46 (348 places)
+  near high over 2 m level     nothing in front 0.56, against copy depths 0.50 (348 places) | all 0.56, against copy depths 0.50 (348 places)
+  near high contrast           nothing in front 0.52, against copy depths 0.49 (348 places) | all 0.52, against copy depths 0.49 (348 places)
+  near high phase pairs        nothing in front 0.33, against copy depths 0.26 (348 places) | all 0.33, against copy depths 0.26 (348 places)
+  near high level, by NEIGHBOUR nothing in front 0.56, against copy depths 0.11 (348 places) | all 0.56, against copy depths 0.11 (348 places)
+  LEARNED on the other villas  nothing in front 0.92, against copy depths 0.85 (348 places) | all 0.92, against copy depths 0.85 (348 places)
+  LEARNED, copies by NEIGHBOUR nothing in front 0.92, against copy depths 0.76 (348 places) | all 0.92, against copy depths 0.76 (348 places)
+
+=== clean 0, band 1
+WITH the band features
+rows and sides used, home for every villa: ['far high', 'far low', 'near high', 'near low']
+as scanned
+scan settings {'["(8000000, \'1 gamma 0 pass 0.8\', \'1\')"]'} 
+G503 | a true place beats an empty one at the same depth (0.5 = chance), nearer side
+  near low level               nothing in front 0.92, against copy depths 0.65 (461 places) | one wall in front 0.85, against copy depths 0.00 (165 places) | all 0.88, against copy depths 0.57 (638 places)
+  near low over 2 m level      nothing in front 0.91, against copy depths 0.61 (461 places) | one wall in front 0.83, against copy depths 0.22 (165 places) | all 0.87, against copy depths 0.56 (638 places)
+  near low contrast            nothing in front 0.88, against copy depths 0.44 (461 places) | one wall in front 0.84, against copy depths 0.21 (165 places) | all 0.86, against copy depths 0.41 (638 places)
+  near low shape distance      nothing in front 0.77, against copy depths 0.90 (461 places) | one wall in front 0.65, against copy depths 0.99 (165 places) | all 0.73, against copy depths 0.91 (638 places)
+  near low phase pairs         nothing in front 0.61, against copy depths 0.42 (461 places) | one wall in front 0.66, against copy depths 0.32 (165 places) | all 0.62, against copy depths 0.41 (638 places)
+  near high level              nothing in front 0.91, against copy depths 0.88 (461 places) | one wall in front 0.74, against copy depths 1.00 (165 places) | all 0.86, against copy depths 0.89 (638 places)
+  near high over 2 m level     nothing in front 0.91, against copy depths 0.96 (461 places) | one wall in front 0.65, against copy depths 0.96 (165 places) | all 0.83, against copy depths 0.96 (638 places)
+  near high contrast           nothing in front 0.93, against copy depths 0.92 (461 places) | one wall in front 0.76, against copy depths 1.00 (165 places) | all 0.88, against copy depths 0.93 (638 places)
+  near high shape distance     nothing in front 0.44, against copy depths 0.37 (461 places) | one wall in front 0.56, against copy depths 0.47 (165 places) | all 0.48, against copy depths 0.38 (638 places)
+  near high phase pairs        nothing in front 0.45, against copy depths 0.57 (461 places) | one wall in front 0.47, against copy depths 0.74 (165 places) | all 0.46, against copy depths 0.59 (638 places)
+  near high level, by NEIGHBOUR nothing in front 0.91, against copy depths nan (461 places) | one wall in front 0.74, against copy depths nan (165 places) | all 0.86, against copy depths nan (638 places)
+  LEARNED on the other villas  nothing in front 0.87, against copy depths 0.43 (461 places) | one wall in front 0.89, against copy depths 0.98 (165 places) | all 0.88, against copy depths 0.50 (638 places)
+  LEARNED, copies by NEIGHBOUR nothing in front 0.87, against copy depths nan (461 places) | one wall in front 0.89, against copy depths nan (165 places) | all 0.88, against copy depths nan (638 places)
+G502 | a true place beats an empty one at the same depth (0.5 = chance), nearer side
+  near low level               nothing in front 0.73, against copy depths 0.29 (348 places) | all 0.73, against copy depths 0.29 (348 places)
+  near low over 2 m level      nothing in front 0.79, against copy depths 0.49 (348 places) | all 0.79, against copy depths 0.49 (348 places)
+  near low contrast            nothing in front 0.77, against copy depths 0.25 (348 places) | all 0.77, against copy depths 0.25 (348 places)
+  near low shape distance      nothing in front 0.65, against copy depths 0.76 (348 places) | all 0.65, against copy depths 0.76 (348 places)
+  near low phase pairs         nothing in front 0.52, against copy depths 0.43 (348 places) | all 0.52, against copy depths 0.43 (348 places)
+  near high level              nothing in front 0.61, against copy depths 0.49 (348 places) | all 0.61, against copy depths 0.49 (348 places)
+  near high over 2 m level     nothing in front 0.61, against copy depths 0.52 (348 places) | all 0.61, against copy depths 0.52 (348 places)
+  near high contrast           nothing in front 0.44, against copy depths 0.33 (348 places) | all 0.44, against copy depths 0.33 (348 places)
+  near high shape distance     nothing in front 0.64, against copy depths 0.61 (348 places) | all 0.64, against copy depths 0.61 (348 places)
+  near high phase pairs        nothing in front 0.32, against copy depths 0.23 (348 places) | all 0.32, against copy depths 0.23 (348 places)
+  near high level, by NEIGHBOUR nothing in front 0.61, against copy depths 0.16 (348 places) | all 0.61, against copy depths 0.16 (348 places)
+  LEARNED on the other villas  nothing in front 0.93, against copy depths 0.82 (348 places) | all 0.93, against copy depths 0.82 (348 places)
+  LEARNED, copies by NEIGHBOUR nothing in front 0.93, against copy depths 0.79 (348 places) | all 0.93, against copy depths 0.79 (348 places)
+
+=== clean 1, band 1
+WITH the band features
+rows and sides used, home for every villa: ['far high', 'far low', 'near high', 'near low']
+cleaned
+scan settings {'["(8000000, \'1 gamma 0 pass 0.8\', \'1\')"]'} 
+G503 | a true place beats an empty one at the same depth (0.5 = chance), nearer side
+  near low level               nothing in front 0.92, against copy depths 0.65 (461 places) | one wall in front 0.85, against copy depths 0.00 (165 places) | all 0.88, against copy depths 0.57 (638 places)
+  near low over 2 m level      nothing in front 0.91, against copy depths 0.61 (461 places) | one wall in front 0.83, against copy depths 0.22 (165 places) | all 0.87, against copy depths 0.56 (638 places)
+  near low contrast            nothing in front 0.88, against copy depths 0.44 (461 places) | one wall in front 0.84, against copy depths 0.21 (165 places) | all 0.86, against copy depths 0.41 (638 places)
+  near low shape distance      nothing in front 0.77, against copy depths 0.90 (461 places) | one wall in front 0.65, against copy depths 0.99 (165 places) | all 0.73, against copy depths 0.91 (638 places)
+  near low phase pairs         nothing in front 0.61, against copy depths 0.42 (461 places) | one wall in front 0.66, against copy depths 0.32 (165 places) | all 0.62, against copy depths 0.41 (638 places)
+  near high level              nothing in front 0.91, against copy depths 0.88 (461 places) | one wall in front 0.74, against copy depths 1.00 (165 places) | all 0.86, against copy depths 0.89 (638 places)
+  near high over 2 m level     nothing in front 0.91, against copy depths 0.96 (461 places) | one wall in front 0.65, against copy depths 0.96 (165 places) | all 0.83, against copy depths 0.96 (638 places)
+  near high contrast           nothing in front 0.93, against copy depths 0.92 (461 places) | one wall in front 0.76, against copy depths 1.00 (165 places) | all 0.88, against copy depths 0.93 (638 places)
+  near high shape distance     nothing in front 0.44, against copy depths 0.37 (461 places) | one wall in front 0.56, against copy depths 0.47 (165 places) | all 0.48, against copy depths 0.38 (638 places)
+  near high phase pairs        nothing in front 0.45, against copy depths 0.57 (461 places) | one wall in front 0.47, against copy depths 0.74 (165 places) | all 0.46, against copy depths 0.59 (638 places)
+  near high level, by NEIGHBOUR nothing in front 0.91, against copy depths nan (461 places) | one wall in front 0.74, against copy depths nan (165 places) | all 0.86, against copy depths nan (638 places)
+  LEARNED on the other villas  nothing in front 0.89, against copy depths 0.58 (461 places) | one wall in front 0.88, against copy depths 1.00 (165 places) | all 0.89, against copy depths 0.63 (638 places)
+  LEARNED, copies by NEIGHBOUR nothing in front 0.89, against copy depths nan (461 places) | one wall in front 0.88, against copy depths nan (165 places) | all 0.89, against copy depths nan (638 places)
+G502 | a true place beats an empty one at the same depth (0.5 = chance), nearer side
+  near low level               nothing in front 0.73, against copy depths 0.29 (348 places) | all 0.73, against copy depths 0.29 (348 places)
+  near low over 2 m level      nothing in front 0.79, against copy depths 0.49 (348 places) | all 0.79, against copy depths 0.49 (348 places)
+  near low contrast            nothing in front 0.77, against copy depths 0.25 (348 places) | all 0.77, against copy depths 0.25 (348 places)
+  near low shape distance      nothing in front 0.65, against copy depths 0.76 (348 places) | all 0.65, against copy depths 0.76 (348 places)
+  near low phase pairs         nothing in front 0.52, against copy depths 0.43 (348 places) | all 0.52, against copy depths 0.43 (348 places)
+  near high level              nothing in front 0.56, against copy depths 0.46 (348 places) | all 0.56, against copy depths 0.46 (348 places)
+  near high over 2 m level     nothing in front 0.56, against copy depths 0.50 (348 places) | all 0.56, against copy depths 0.50 (348 places)
+  near high contrast           nothing in front 0.52, against copy depths 0.49 (348 places) | all 0.52, against copy depths 0.49 (348 places)
+  near high shape distance     nothing in front 0.60, against copy depths 0.56 (348 places) | all 0.60, against copy depths 0.56 (348 places)
+  near high phase pairs        nothing in front 0.33, against copy depths 0.26 (348 places) | all 0.33, against copy depths 0.26 (348 places)
+  near high level, by NEIGHBOUR nothing in front 0.56, against copy depths 0.11 (348 places) | all 0.56, against copy depths 0.11 (348 places)
+  LEARNED on the other villas  nothing in front 0.94, against copy depths 0.87 (348 places) | all 0.94, against copy depths 0.87 (348 places)
+  LEARNED, copies by NEIGHBOUR nothing in front 0.94, against copy depths 0.78 (348 places) | all 0.94, against copy depths 0.78 (348 places)
+
+BY DEPTH, learned on the other villas, data/err/v8_places/clean0, without band features
+  G503 under 4 m       nothing in front 0.68, against copy depths 0.41 (87 places) | all 0.68, against copy depths 0.41 (87 places)
+  G503 4 m and deeper  nothing in front 0.91, against copy depths 0.47 (374 places) | one wall in front 0.89, against copy depths 0.99 (165 places) | all 0.90, against copy depths 0.57 (551 places)
+  G502 under 4 m       nothing in front 0.95, against copy depths 0.78 (210 places) | all 0.95, against copy depths 0.78 (210 places)
+  G502 4 m and deeper  nothing in front 0.84, against copy depths 0.77 (138 places) | all 0.84, against copy depths 0.77 (138 places)
+
+BY DEPTH, learned on the other villas, data/err/v8_places/clean1, without band features
+  G503 under 4 m       nothing in front 0.72, against copy depths 0.49 (87 places) | all 0.72, against copy depths 0.49 (87 places)
+  G503 4 m and deeper  nothing in front 0.93, against copy depths 0.66 (374 places) | one wall in front 0.87, against copy depths 1.00 (165 places) | all 0.91, against copy depths 0.72 (551 places)
+  G502 under 4 m       nothing in front 0.96, against copy depths 0.94 (210 places) | all 0.96, against copy depths 0.94 (210 places)
+  G502 4 m and deeper  nothing in front 0.86, against copy depths 0.76 (138 places) | all 0.86, against copy depths 0.76 (138 places)

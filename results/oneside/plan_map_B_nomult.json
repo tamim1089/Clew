@@ -1,0 +1,167 @@
+{
+ "ground from chest": {
+  "best_plan": {
+   "depth": 12.0,
+   "walls": [
+    [
+     4.25,
+     0.0,
+     8.5
+    ]
+   ]
+  },
+  "margin_to_next_different_layout": 24.6,
+  "next_layout": {
+   "depth": 12.0,
+   "walls": [
+    [
+     4.25,
+     0.0,
+     8.5
+    ],
+    [
+     2.5,
+     8.5,
+     15.0
+    ]
+   ]
+  },
+  "plan_error": {
+   "missed": 120,
+   "false": 52,
+   "true": 838,
+   "error": 0.205
+  },
+  "pixel_error": {
+   "missed": 441,
+   "false": 412,
+   "true": 838,
+   "error": 1.018
+  }
+ },
+ "ground from mast3": {
+  "best_plan": {
+   "depth": 12.0,
+   "walls": [
+    [
+     4.25,
+     0.0,
+     12.0
+    ],
+    [
+     6.5,
+     12.0,
+     15.0
+    ]
+   ]
+  },
+  "margin_to_next_different_layout": 79.5,
+  "next_layout": {
+   "depth": 11.0,
+   "walls": [
+    [
+     4.25,
+     0.0,
+     12.0
+    ],
+    [
+     6.5,
+     12.0,
+     15.0
+    ]
+   ]
+  },
+  "plan_error": {
+   "missed": 60,
+   "false": 122,
+   "true": 838,
+   "error": 0.217
+  },
+  "pixel_error": {
+   "missed": 368,
+   "false": 1281,
+   "true": 838,
+   "error": 1.968
+  }
+ },
+ "ground from chest+mast3": {
+  "best_plan": {
+   "depth": 12.0,
+   "walls": [
+    [
+     4.25,
+     0.0,
+     12.0
+    ],
+    [
+     6.5,
+     12.0,
+     15.0
+    ]
+   ]
+  },
+  "margin_to_next_different_layout": 76.1,
+  "next_layout": {
+   "depth": 12.0,
+   "walls": [
+    [
+     4.25,
+     0.0,
+     12.0
+    ]
+   ]
+  },
+  "plan_error": {
+   "missed": 60,
+   "false": 122,
+   "true": 838,
+   "error": 0.217
+  },
+  "pixel_error": {
+   "missed": 441,
+   "false": 412,
+   "true": 838,
+   "error": 1.018
+  }
+ },
+ "first from mast46": {
+  "best_plan": {
+   "depth": 12.0,
+   "walls": [
+    [
+     7.0,
+     0.0,
+     15.0
+    ]
+   ]
+  },
+  "margin_to_next_different_layout": 54.2,
+  "next_layout": {
+   "depth": 12.0,
+   "walls": [
+    [
+     7.0,
+     0.0,
+     15.0
+    ],
+    [
+     8.0,
+     0.0,
+     15.0
+    ]
+   ]
+  },
+  "plan_error": {
+   "missed": 0,
+   "false": 60,
+   "true": 840,
+   "error": 0.071
+  },
+  "pixel_error": {
+   "missed": 263,
+   "false": 1214,
+   "true": 840,
+   "error": 1.758
+  }
+ }
+}

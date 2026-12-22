@@ -1,0 +1,7 @@
+aa4fd7c00b41cb84a7d1b5b21d3cfba27caaeeac22a76ee0abd12d8379abf0af  sim/lab/upstairs_score.py
+93b795336bb97c44826609a96730b0f6763d76d38fd21ecd64f9b3512bc50e69  sim/lab/claude_wall_rule.py
+3e6058f04537e10dc873634a1487aa3b840caf4d0cc67ebd0c456fcf127477dd  sim/lab/proof_edge_rule.py
+96e000a9690e75ec90f88dcdb9812b8e6217b66cc09163593ed34e087ceb4399  sim/lab/crane_factory.py
+a3d0caeb3ca898f097d7026f6bdec4acd7cfbac64741cd4aa2e0aa625cb36df7  sim/lab/neon_hood_reconstruct.py
+8853f9011c9d1cc3a1f6c4b57aa3ef364e453f73e477fbc1ee0189440dd5b515  sim/lab/crane_controls.py
+frozen 2026-12-22 22:51:41, no upstairs file in results/neon then

@@ -1,0 +1,255 @@
+# People, and a person against a cat or a shoe
+? How do we find every person, standing, sitting or lying, on the right floor, and never call an animal or an object a person?
+! 27 % found: standing 67 %, sitting 11 %, lying 3 %. 0.39 false people per house (simulated). Sitting misses about 12 dB, lying about 17 dB. The goal is presence and human or not. Breathing is only a means.
+## What gives a person away
+Chest movement from breathing
+Heart beat
+Sway while standing
+Small shifts while sitting
+Turns in sleep
+Arm and head movement
+Walking
+Talking and gestures
+Typing or phone use
+Body as a still object with water inside
+Body as a shadow
+Body heat
+Sound of the voice
+Footsteps
+Snoring and coughing
+Smell and carbon dioxide
+Phone and watch signals
+Clothes with metal
+Weapon
+Changes in the room between two scans
+## Poses
+Standing free
+Standing against a wall
+Leaning in a doorway
+Walking slowly
+Walking fast
+Sitting on a chair
+Sitting on the floor
+Sitting against a wall
+Kneeling
+Crouching
+Lying on the back
+Lying on the side
+Lying face down
+Lying on a bed
+Lying on the floor
+Lying under a bed
+Curled up
+Tied to a chair
+Carried by another person
+Two people close together
+## Who the person is
+Adult
+Older person
+Child
+Baby
+Pregnant woman
+Large person
+Small person
+Unconscious person
+Wounded person with weak breathing
+Person holding the breath
+Person in a panic, fast breathing
+Sleeping person, slow breathing
+Person with a vest
+Person in thick clothes
+Person under a blanket
+Person in water or a bath
+Person behind a shield
+Hostage and taker side by side
+Group of ten
+Nobody at all
+## Where the person is
+Near the outer wall
+In the middle of the house
+Behind one inner wall
+Behind two inner walls
+Behind three inner walls
+In a tiled bathroom
+In a kitchen with metal
+Behind a fridge
+Inside a wardrobe
+On the stairs
+In a lift
+In a garage behind a car
+On the upper floor
+On the roof
+On a balcony
+In the garden
+In the neighbour house
+In the street behind us
+Under a table
+In a corner between two walls
+## The missing decibels
+12 dB for sitting
+17 dB for lying
+Strength of the moving part of the body
+Direction of the chest movement
+Body strength between minus 8 and minus 11 dBsm
+Loss of two outer wall crossings
+Loss of each inner wall
+Distance
+Time on target
+Number of places
+Best place against average place
+Aperture of the receiver
+Two by two antenna patch
+Power
+Frequency
+Noise figure
+Leak and phase noise
+Clutter that moves in the wind
+Movement of our own radar
+Losses in the detection rule itself
+## Movement that is not a person
+Ceiling fan
+Standing fan
+Air conditioner blades
+Curtain in the draught
+Swinging lamp
+Washing machine
+Fridge compressor
+Water in pipes
+Water in a tank
+Pump
+TV picture and speaker
+Plant in the wind outside
+Tree in the garden
+Passing car
+Person in the street
+Person next door
+Officer near the radar
+Drone vibration
+House shaking from traffic
+Aquarium
+## Animals and objects
+Cat walking
+Cat sleeping
+Cat on a table
+Cat on a bed, high above the floor
+Small dog
+Large dog lying down
+Large dog standing
+Falcon on a perch
+Goat in the yard
+Bird in a cage
+Robot vacuum
+Shoe
+Bag
+Bottle of water
+Toy that moves
+Doll or mannequin
+Coat on a stand
+Balloon
+Roller chair that still turns
+Animal and person together
+## How to tell a human
+Height above the floor
+Size of the moving part
+Breathing rate
+Depth of the movement
+Second harmonic of the breathing
+Heart rate
+Body length
+Limb swing while walking
+Step length
+Speed
+Change of pose over minutes
+Movement in several parts at once
+Reaction to a sound
+Reaction to a phone call
+Answer to a loudspeaker
+Voice
+Strength over frequency
+Change with polarisation
+Path through doors that a cat can't open
+Unknown shown as unknown
+## False people
+Copy of a real person by a wall
+Copy by the ground
+Copy by the garden wall
+Person outside seen at an inside depth
+Same movement at two places
+Mark at 12.8, 8.6 in G501 and the true person at 12.94, 2.7
+Noise peak from many cells
+Threshold per cell or per house
+Number of cells tested
+Leakage of a strong walker
+Body of the officer
+Second radar of our team
+Alarm rate per hour with units left behind
+Pair test between marks
+Match in time as proof of a copy
+Match in time of two real people walking in step
+Mark on the wrong floor
+Mark on the wrong side of a wall
+Two marks for one person
+One mark for two people
+## Which floor
+Two antenna heights
+Pole
+Drone
+Units on two facades
+Slab as a separator
+Echo path through the stairs
+Copy by the ceiling
+Person above a person
+Height of a lying person on a bed
+Height of a cat on a wardrobe
+Error of the height in deep rooms
+Heights 0.8 and 0.55 m never traced
+Strength of the slab
+Footsteps heard through the slab
+Phone signal height
+Change of floor during the scan
+Void over the hall
+Landing between floors
+Upper floor from the roof
+Rule when the floor is unsure
+## Routes never finished
+Router inside the house as the sender
+Direct signal cancelled by 70 dB or more
+Router switched off or no power
+Phones as senders
+Units left on the walls for an hour
+Large movements as evidence during the hour
+More power with a permit
+Unit on the roof looking down
+Contact with the wall
+Opposite sides and the shadow of a body
+Join all places before the decision
+Join all times before the decision
+Track a person through doors
+Use walls found by the other part
+Use furniture as likely places
+Ask the building: water and power use
+Loudspeaker, then listen
+Knock, then watch what moves
+Tag thrown through a window
+Small robot under the door
+## The people score
+Found within 0.5 m
+Found in the right room
+Found on the right floor
+People per house
+Share of lying people in the test
+Share of sitting people in the test
+Children in the test
+Houses with nobody
+Houses with only a cat
+False people per 100 houses
+Cases needed to prove 1 in 100
+Same house used many times is not many houses
+Different bodies
+Different breathing traces
+Real recorded movement against made up movement
+Radar that moves
+Neighbours that move
+Fans running
+One real person behind one real wall
+What an officer loses with each miss

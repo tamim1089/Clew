@@ -1,0 +1,22 @@
+G111: 8 boxes, right 0.62 (with stairs 0.62), pieces 5 of 8; width error 0.15 m (always the middle width: 0.20), depth error 0.20 m; seen from two sides 1: 0.10 by 0.10 m; height class right 5 of 5 = 1.00 (always the commoner one: 0.80); size kind right 0.80
+    doorways: 3 marks, 2 right, found 2 of 3
+G112: 3 boxes, right 0.33 (with stairs 0.67), pieces 1 of 10; width error 0.20 m (always the middle width: 0.00), depth error 0.00 m; seen from two sides 0; height class right 1 of 1 = 1.00 (always the commoner one: 1.00); size kind right 1.00
+    doorways: 0 marks, 0 right, found 0 of 9
+G113: 9 boxes, right 0.78 (with stairs 0.89), pieces 6 of 9; width error 0.10 m (always the middle width: 0.60), depth error 0.15 m; seen from two sides 2: 0.15 by 0.05 m; height class right 6 of 7 = 0.86 (always the commoner one: 0.57); size kind right 0.43
+    doorways: 6 marks, 4 right, found 4 of 6
+G114: 8 boxes, right 0.88 (with stairs 0.88), pieces 6 of 9; width error 0.10 m (always the middle width: 0.15), depth error 0.77 m; seen from two sides 2: 0.13 by 0.39 m; height class right 7 of 7 = 1.00 (always the commoner one: 0.57); size kind right 0.71
+    doorways: 3 marks, 3 right, found 3 of 3
+G115: 6 boxes, right 0.83 (with stairs 0.83), pieces 4 of 8; width error 0.10 m (always the middle width: 0.40), depth error 0.14 m; seen from two sides 2: 0.76 by 0.74 m; height class right 3 of 5 = 0.60 (always the commoner one: 1.00); size kind right 0.60
+    doorways: 4 marks, 2 right, found 2 of 6
+G116: 2 boxes, right 0.50 (with stairs 1.00), pieces 1 of 8; width error 0.10 m (always the middle width: 0.00), depth error 0.21 m; seen from two sides 0; height class right 1 of 1 = 1.00 (always the commoner one: 1.00); size kind right 1.00
+    doorways: 2 marks, 2 right, found 2 of 6
+G117: 3 boxes, right 0.67 (with stairs 0.67), pieces 2 of 9; width error 0.27 m (always the middle width: 0.17), depth error 0.18 m; seen from two sides 0; height class right 2 of 2 = 1.00 (always the commoner one: 0.50); size kind right 0.50
+    doorways: 5 marks, 4 right, found 4 of 8
+G118: 10 boxes, right 0.60 (with stairs 0.60), pieces 5 of 9; width error 0.05 m (always the middle width: 0.25), depth error 0.19 m; seen from two sides 2: 0.00 by 0.14 m; height class right 6 of 6 = 1.00 (always the commoner one: 0.67); size kind right 1.00
+    doorways: 6 marks, 4 right, found 4 of 10
+G119: 10 boxes, right 0.60 (with stairs 0.80), pieces 6 of 8; width error 0.35 m (always the middle width: 0.17), depth error 0.18 m; seen from two sides 3: 0.15 by 0.01 m; height class right 5 of 6 = 0.83 (always the commoner one: 0.67); size kind right 0.83
+    doorways: 2 marks, 2 right, found 2 of 4
+G120: 8 boxes, right 0.50 (with stairs 0.62), pieces 4 of 8; width error 0.70 m (always the middle width: 0.65), depth error 0.20 m; seen from two sides 0; height class right 4 of 4 = 1.00 (always the commoner one: 0.75); size kind right 1.00
+    doorways: 2 marks, 2 right, found 2 of 8
+ALL: 67 boxes, right 0.66 (with stairs 0.75), pieces 40 of 86; width error 0.15 m (always the middle width: 0.35), depth error 0.20 m; seen from two sides 12: 0.10 by 0.10 m; height class right 40 of 44 = 0.91 (always the commoner one: 0.59); size kind right 0.75
+ALL doorways: 33 marks, 0.76 right (luck 0.09), open 9 of 25, shut 16 of 38, open or shut told right 0.80, width error 0.15 m

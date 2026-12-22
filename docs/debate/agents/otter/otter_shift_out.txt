@@ -1,0 +1,44 @@
+== shift 0.0 cm per side
+same-spot agreement, real yard, limit picked with truth: shown 0.40 at 0.20 wrong
+same-spot agreement, real yard, limit picked with truth, walls moved 1.0 m: shown 0.00 at 0.20 wrong
+same-spot agreement, real yard, limit picked with truth, walls moved 2.5 m: shown 0.00 at 0.20 wrong
+far-wall limit, real yard, east AND west
+  whole              shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  first half         shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  second half        shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  walls moved +1.0 m shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn
+  walls moved +2.5 m shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn
+Crane frozen limit, whole: shown 0.75 wrong 0.19, 10.4 m
+Crane frozen limit, first half: shown 0.97 wrong 0.29, 5.5 m
+Crane frozen limit, second half: shown 0.62 wrong 0.08, 4.9 m
+Crane frozen limit, walls moved 1.0 m: shown 0.00 wrong 0.92, 10.4 m
+Crane frozen limit, walls moved 2.5 m: shown 0.00 wrong 1.00, 10.4 m
+== shift 10.5 cm per side
+same-spot agreement, real yard, limit picked with truth: shown 0.46 at 0.20 wrong
+same-spot agreement, real yard, limit picked with truth, walls moved 1.0 m: shown 0.00 at 0.20 wrong
+same-spot agreement, real yard, limit picked with truth, walls moved 2.5 m: shown 0.00 at 0.20 wrong
+far-wall limit, real yard, east AND west
+  whole              shown 0.21 wrong 0.00 (0.00 doorways forgiven), 2.4 m drawn FAIL
+  first half         shown 0.25 wrong 0.00 (0.00 doorways forgiven), 1.0 m drawn FAIL
+  second half        shown 0.19 wrong 0.00 (0.00 doorways forgiven), 1.4 m drawn FAIL
+  walls moved +1.0 m shown 0.00 wrong 1.00 (1.00 doorways forgiven), 2.4 m drawn
+  walls moved +2.5 m shown 0.00 wrong 1.00 (1.00 doorways forgiven), 2.4 m drawn
+Crane frozen limit, whole: shown 0.75 wrong 0.15, 9.9 m
+Crane frozen limit, first half: shown 0.97 wrong 0.22, 5.0 m
+Crane frozen limit, second half: shown 0.62 wrong 0.08, 4.9 m
+Crane frozen limit, walls moved 1.0 m: shown 0.00 wrong 1.00, 9.9 m
+Crane frozen limit, walls moved 2.5 m: shown 0.00 wrong 1.00, 9.9 m
+eps the code assumes 3.87; drawn blocks: outer 20 cm eps 6.36 share 0.64, inner 10 cm eps 6.30 share 0.60
+outer wall, one passage: 34.2 cm longer than air; the code removes 19.4 cm; left over +14.8 cm of depth per side
+one inner wall crossed: +9.2 cm of depth (not removed by the code)
+inner block's own echo lands -0.8 cm behind its sheet; outer block's own echo +0.6 cm
+TOTAL calculated offset of a first inner wall, per side: +14.0 cm (+ 9.2 cm per inner wall in front)
+G503 0 inner walls in front: +25.0 cm
+G503 1 inner walls in front: +50.0 cm
+eps the code assumes 3.15; drawn blocks: outer 20 cm eps 5.63 share 0.65, inner 10 cm eps 5.46 share 0.65
+outer wall, one passage: 24.6 cm longer than air; the code removes 15.5 cm; left over +9.1 cm of depth per side
+one inner wall crossed: +12.0 cm of depth (not removed by the code)
+inner block's own echo lands -1.0 cm behind its sheet; outer block's own echo +0.2 cm
+TOTAL calculated offset of a first inner wall, per side: +8.1 cm (+ 12.0 cm per inner wall in front)
+G504 0 inner walls in front: +5.7 cm
+G504 1 inner walls in front: +17.9 cm

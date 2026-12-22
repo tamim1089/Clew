@@ -1,0 +1,181 @@
+{
+ "status": "simulated",
+ "scene": "A_bnd vs B_bnd",
+ "stops_x_m": [
+  0.0,
+  3.0,
+  6.0,
+  9.0,
+  12.0,
+  15.0
+ ],
+ "stop_s": 10.0,
+ "rule": "human if differential RCS >= -14 dBsm, else animal if peak below 1 m, else human",
+ "notes": "frames A and B differ only by people motion (breath 5 mm, walk 5 cm, cat 3 cm); the shoes do not move, so they never form a motion blob; P3 lies on a bed and breathes vertically",
+ "method": "sim/lab/people_fast.py: oneside.m4 with path lengths reused across trials (check mode compares against oneside.bp_points)",
+ "by_jitter": {
+  "1.0mm": {
+   "threshold_from_empty_p95": 6.288273666967686e-14,
+   "false_alarm_empty": 0.05,
+   "per_target": {
+    "P1_standing_majlis": {
+     "hit": 1.0,
+     "class_right": 1.0,
+     "floor_right": 1.0,
+     "rcs_db": [
+      26.7,
+      26.7,
+      26.7,
+      26.7,
+      26.7,
+      26.7,
+      26.7,
+      26.7,
+      26.7,
+      26.7,
+      26.7,
+      26.7
+     ],
+     "xy_error_m": [
+      0.41,
+      0.41,
+      0.41,
+      0.41,
+      0.41,
+      0.41,
+      0.41,
+      0.41,
+      0.41,
+      0.41,
+      0.41,
+      0.41
+     ]
+    },
+    "P2_walking_living": {
+     "hit": 0.4166666666666667,
+     "class_right": 1.0,
+     "floor_right": 1.0,
+     "rcs_db": [
+      6.8,
+      7.4,
+      6.7,
+      7.1,
+      5.7
+     ],
+     "xy_error_m": [
+      0.18,
+      0.48,
+      0.13,
+      0.13,
+      0.4
+     ]
+    },
+    "P3_lying_maid_bed": {
+     "hit": 1.0,
+     "class_right": 1.0,
+     "floor_right": 0.0,
+     "rcs_db": [
+      30.3,
+      30.8,
+      30.6,
+      30.3,
+      31.4,
+      29.8,
+      29.7,
+      31.7,
+      30.8,
+      30.2,
+      30.9,
+      29.9
+     ],
+     "xy_error_m": [
+      0.45,
+      0.23,
+      0.37,
+      0.23,
+      0.37,
+      0.37,
+      0.23,
+      0.37,
+      0.37,
+      0.31,
+      0.37,
+      0.23
+     ]
+    },
+    "P4_standing_up": {
+     "hit": 1.0,
+     "class_right": 1.0,
+     "floor_right": 1.0,
+     "rcs_db": [
+      28.6,
+      28.0,
+      28.5,
+      27.9,
+      27.8,
+      28.1,
+      28.7,
+      28.6,
+      28.6,
+      28.2,
+      28.8,
+      28.5
+     ],
+     "xy_error_m": [
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3
+     ]
+    },
+    "cat_living": {
+     "hit": 0.8333333333333334,
+     "class_right": 0.0,
+     "floor_right": 0.2,
+     "rcs_db": [
+      54.1,
+      53.2,
+      52.0,
+      18.3,
+      53.8,
+      50.9,
+      53.5,
+      53.7,
+      52.0,
+      19.0
+     ],
+     "xy_error_m": [
+      0.33,
+      0.19,
+      0.48,
+      0.44,
+      0.22,
+      0.23,
+      0.25,
+      0.33,
+      0.4,
+      0.5
+     ]
+    }
+   },
+   "hit_0p5m": 0.85,
+   "human_animal_object_right": 0.804,
+   "floor_right": 0.608,
+   "extra_blobs_per_scan": 255.58
+  }
+ },
+ "hit_0p5m": 0.85,
+ "human_animal_object_right": 0.804,
+ "false_alarm_empty": 0.05,
+ "floor_right": 0.608,
+ "runtime_s": 323,
+ "shake_fix": true
+}

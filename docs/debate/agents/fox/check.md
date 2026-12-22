@@ -1,0 +1,59 @@
+# Fox checks Otter, rows marked solved or ruled out
+
+P1.9.1 | ok | reran sim/lab/otter_yard.py, output identical
+P1.9.2 | ok | reran sim/lab/otter_yard.py, output identical; formula gives 2.5 and 7.4
+P1.9.3 | ok | reran sim/lab/otter_yard.py, output identical (patch 0.61 to 1.06 m); redid the geometry by hand
+P1.9.4 | ok | gaps match the sim/villa.py geometry I dumped
+P1.9.5 | ok | redid: path difference 1.08 m, null every 277 MHz, typical case only
+P1.9.6 | ok | opened sim/villa.py header; my NIST refit gives 10.9 to 14.9 over our band
+P1.9.7 | ok | reran claude_p1_noise.py, 99 % of 255; people margins from Owl not rechecked
+P1.9.10 | ok | redid: 15.6 mm at 1 m/s is 16 ms
+P1.9.11 | ok | reran sim/lab/otter_yard.py, output identical
+P1.9.12 | ok | opened docs/debate/DECISIONS.md; reran claude_p1_window.py
+P1.9.14 | ok | standard reciprocity theorem; link not reopened
+P1.9.15 | ok | redid with exp(-(4 pi s/lambda)^2): matches
+P1.9.19 | weaker | The script output does not list laws or habits; this is Otter's own judgement, keep it as judgement
+P1.9.20 | ok | opened docs/debate/DECISIONS.md; reran claude_p1_window.py
+P1.10.1 | ok | reran claude_p1_window.py, closet wall -7 and -11
+P1.10.2 | ok | reran claude_p1_window.py, all six values match
+P1.10.10 | ok | opened docs/debate/DECISIONS.md line 42
+P1.10.19 | ok | opened done.txt P1.7.8 and P10.5.14
+P1.10.20 | ok | opened ai-bridge/queue.json dead_if lines
+P2.1.10 | ok | reran sim/lab/otter_yard.py, output identical (-45 dB at 16 m)
+P2.2.2 | ok | redid lambda/8: 8 to 23 mm
+P2.2.14 | weaker | Holds as geometry: a pipe lands within a few cm of the face. DECISIONS.md says nothing about pipes, so cite geometry
+P2.2.20 | ok | opened the Khartoum paper: 11.5 dB/km at 0.083 km, 21 GHz link; 30 m both ways is 0.7 dB
+P2.3.1 | weaker | -92 dB is the taper's side lobe in ideal mathematics. Real echoes behind the face are -26 to -35 dB (Otter's own P2.3.2)
+P2.3.2 | ok | reran sim/lab/otter_height.py, output identical (0.42 m, -26 dB with and without yard)
+P2.3.3 | wrong | The peaks 0.42 -26, 0.65 -35, 0.82 -49, 0.95 -48 m are not evenly spaced, so they are not shown to be one bounce series and 9 to 13 dB per bounce does not follow. What holds: behind the face we read -26, -35 and -48 dB at those depths
+P2.3.14 | ok | sheet steel over 100 dB by slab calculation
+P2.3.19 | weaker | Holds as geometry; DECISIONS.md does not mention set backs, so cite geometry
+P2.3.20 | ok | redid lambda/8 at 4.8 GHz: 7.8 mm
+P2.4.5 | weaker | Holds only as a threshold: the no-yard scan has a -50 dB peak at 1.23 m on row 2.0 (see P2.4.6)
+P2.4.6 | weaker | Row 2.0 no-yard scan has a -50 dB peak at 1.23 m, the predicted 1.24 m, and row 2.3 does not. So say: own wall by way of ground is at or under about -50 dB, not absent
+P2.4.9 | ok | reran sim/lab/otter_yard.py, output identical
+P2.4.13 | wrong | Rests on the same uneven peaks as P2.3.3, so about 10 dB per round is not shown. A slab calculation or a bare wall trace is needed
+P2.4.18 | ok | reran sim/lab/otter_yard.py, output identical
+P2.4.20 | weaker | Second beam figures hold for 8.75 cm spacing (which spans 26 cm with 4 elements, not 35). A beam straight ahead needs spacing under 6.2 cm; 3.1 cm is needed only for any steering or two way path
+P2.5.1 | ok | reran sim/lab/otter_height.py, output identical (1.0 m only); distance drops out of the mirrored path by geometry
+P2.5.2 | ok | redid the geometry by hand
+P2.5.3 | ok | reran sim/lab/otter_height.py, output identical (2.09 and 4.16 m on both rows; strengths do differ)
+P2.5.4 | ok | redid the geometry by hand
+P2.5.6 | ok | opened docs/debate/DECISIONS.md (84 dB)
+P2.5.7 | ok | reran claude_p1_shield.py
+P2.5.10 | weaker | A line past the corner is not an inner wall, but no score script I searched computes metres beyond the wall end; DECISIONS.md only orders it
+P2.5.11 | weaker | Outline gate is a rule we could apply; claude_p2_score.py treats 0.5 m behind the face, and I found no score that drops marks deeper than the house
+P2.5.18 | ok | reran claude_p1_shield.py: -27 to -47 on the back path, front paths unchanged
+P2.6.1 | ok | reran claude_p1_shield.py
+P2.6.2 | ok | reran sim/lab/otter_yard.py, output identical; holds only for a plate large against the beam
+P2.6.5 | weaker | -20 dB is the flat metal limit (the steel gate line). The script's car row is -24 dB at 3 m
+P2.6.6 | ok | opened docs/debate/DECISIONS.md line 42
+P2.6.7 | ok | hex's no touching rule in DECISIONS
+P2.6.8 | ok | same rule
+P2.6.11 | ok | reran sim/lab/otter_yard.py, output identical; redid pattern 12(t/65)^2: 17 and 2.3 dB
+P2.6.13 | ok | opened docs/debate/DECISIONS.md circular polarisation paragraph
+P2.6.16 | ok | redid the geometry by hand
+P2.6.17 | ok | redid the geometry by hand
+P2.6.18 | ok | redid the geometry by hand
+P2.6.19 | ok | reran sim/lab/otter_yard.py, output identical
+P2.6.20 | weaker | True for the 2 m antenna case worked. With the antenna near the ground the path difference is under 9 cm and there are no nulls in band; ground then adds smoothly

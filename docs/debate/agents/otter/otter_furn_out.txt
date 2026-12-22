@@ -1,0 +1,10 @@
+focused map, dB against the outer wall; per depth band: median and 90th percentile over the facade of the loudest point
+depth 0.3-1 m: whole scan   -31 /  -29   furniture change   -55 /  -32
+depth 1-2 m: whole scan   -50 /  -40   furniture change   -61 /  -40
+depth 2-3 m: whole scan   -67 /  -46   furniture change   -74 /  -58
+depth 3-4 m: whole scan   -68 /  -54   furniture change   -74 /  -54
+depth 4-6 m: whole scan   -60 /  -45   furniture change   -66 /  -45
+depth 6-9 m: whole scan   -42 /  -24   furniture change   -49 /  -27
+wall g_y_step      8.75 m: scan at wall  -26, furniture change at same depth  -28, places where change is within 6 dB of the scan 0.80
+wall g_y_street0  13.37 m: scan at wall  -28, furniture change at same depth  -40, places where change is within 6 dB of the scan 0.58
+wall g_y_back0    11.34 m: scan at wall  -25, furniture change at same depth  -35, places where change is within 6 dB of the scan 0.38

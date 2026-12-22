@@ -1,0 +1,16 @@
+G504 back       made OK
+G504 back       2 m  NOT TESTABLE rays 8M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 207; garden copy: other echo on top
+G504 back       3 m  OK           rays 8M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 207; neighbour copy -31 dB: off by +3, missing 0.00 of 207
+G504 east       made OK
+G504 east       2 m  OK           rays 8M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 324; garden copy -27 dB: off by +1, missing 0.00 of 324
+G504 east       3 m  NOT TESTABLE rays 8M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 324
+G504 west       made OK
+G504 west       2 m  NOT TESTABLE rays 8M 1 gamma 0 pass 0.8   outer wall 0 dB: off by +0, missing 0.00 of 324; garden copy: other echo on top
+G504 west       3 m  OK           rays 8M 1 gamma 0 pass 0.8   outer wall 0 dB: off by +0, missing 0.00 of 324; neighbour copy -31 dB: off by +2, missing 0.00 of 324
+Inside:
+G504 back       2 m  INSIDE OK     missing 0.00 of 32, off by +3; under a copy 24, cancelled by ceiling or floor 0, too strong 1; g_x_hall2 at 2.64 m (-51 dB): +3, 0.00 of 32
+G504 back       3 m  NOT TESTABLE  missing 0.00 of 11, off by +2; under a copy 0, cancelled by ceiling or floor 14, too strong 0; g_x_hall2 at 2.64 m (-51 dB): +2, 0.00 of 11
+G504 east       2 m  INSIDE OK     missing 0.00 of 83, off by +1; under a copy 0, cancelled by ceiling or floor 0, too strong 4; g_y_street0 at 4.94 m (-52 dB): +1, 0.00 of 32; g_y_back1 at 1.73 m (-47 dB): +1, 0.00 of 51
+G504 east       3 m  INSIDE OK     missing 0.00 of 65, off by +5; under a copy 0, cancelled by ceiling or floor 0, too strong 1; g_y_street0 at 4.94 m (-52 dB): +6, 0.00 of 48; g_y_back1 at 1.73 m (-47 dB): +4, 0.00 of 17
+G504 west       2 m  NOT TESTABLE  missing 0.00 of 12, off by +4; under a copy 135, cancelled by ceiling or floor 0, too strong 0; g_y_back0 at 4.42 m (-54 dB): +4, 0.00 of 12
+G504 west       3 m  NOT TESTABLE  missing 0.00 of 4, off by +2; under a copy 35, cancelled by ceiling or floor 0, too strong 0; g_y_back0 at 4.42 m (-54 dB): +2, 0.00 of 4

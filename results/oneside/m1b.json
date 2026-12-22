@@ -1,0 +1,44 @@
+{
+ "status": "simulated",
+ "case": "A_bnd",
+ "window": true,
+ "column": true,
+ "boundary_wall": true,
+ "note": "sway applied to the believed panel path (rigid panel, offset taken at the Tx position); the data come from the straight path, so the ruler must recover the difference from the boundary-wall echo",
+ "runs": {
+  "5cm": {
+   "wall_0.0": {
+    "loss_swayed_db": 2.89,
+    "loss_ruler_db": 0.29
+   },
+   "wall_5.0": {
+    "loss_swayed_db": 1.31,
+    "loss_ruler_db": 0.34
+   },
+   "wall_12.0": {
+    "loss_swayed_db": 1.62,
+    "loss_ruler_db": 0.02
+   },
+   "ruler_residual_mm_rms": 3.1,
+   "ruler_residual_mm_p95": 6.51
+  },
+  "10cm": {
+   "wall_0.0": {
+    "loss_swayed_db": 3.57,
+    "loss_ruler_db": 1.08
+   },
+   "wall_5.0": {
+    "loss_swayed_db": 2.93,
+    "loss_ruler_db": 1.15
+   },
+   "wall_12.0": {
+    "loss_swayed_db": 2.82,
+    "loss_ruler_db": 0.17
+   },
+   "ruler_residual_mm_rms": 6.2,
+   "ruler_residual_mm_p95": 13.03
+  }
+ },
+ "sway_cm": 5.0,
+ "peak_loss_db": 1.15
+}

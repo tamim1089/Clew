@@ -1,0 +1,19 @@
+box corner door_wood straight V | shadow edge old 0.686 new 0.685 | mirror edge old 0.330 new 0.003
+box corner door_wood straight H | shadow edge old 0.711 new 0.711 | mirror edge old 0.258 new 0.003
+box corner door_wood slanted  V | shadow edge old 0.684 new 0.684 | mirror edge old 0.323 new 0.004
+box corner door_wood slanted  H | shadow edge old 0.705 new 0.705 | mirror edge old 0.270 new 0.004
+box corner itu_metal straight V | shadow edge old 0.003 new 0.003 | mirror edge old 1.004 new 0.010
+box corner itu_metal straight H | shadow edge old 0.004 new 0.004 | mirror edge old 1.004 new 0.010
+box corner itu_metal slanted  V | shadow edge old 0.002 new 0.002 | mirror edge old 1.003 new 0.009
+box corner itu_metal slanted  H | shadow edge old 0.003 new 0.003 | mirror edge old 1.004 new 0.010
+three pieces, height 0.00 m (pane to 1.00, concrete to 1.30): shadow edge old 1.499 new 0.004 | mirror edge old 0.494 new 0.003 | edge paths kept 24, pairs at one point 0
+three pieces, height 0.90 m (pane to 1.00, concrete to 1.30): shadow edge old 1.775 new 0.290 | mirror edge old 0.618 new 0.131 | edge paths kept 28, pairs at one point 0
+three pieces, height 1.03 m (pane to 1.00, concrete to 1.30): shadow edge old 0.454 new 0.398 | mirror edge old 0.192 new 0.172 | edge paths kept 28, pairs at one point 0
+three pieces, height 1.15 m (pane to 1.00, concrete to 1.30): shadow edge old 0.301 new 0.283 | mirror edge old 0.095 new 0.093 | edge paths kept 28, pairs at one point 0
+three pieces, height 1.33 m (pane to 1.00, concrete to 1.30): shadow edge old 0.320 new 0.223 | mirror edge old 0.150 new 0.105 | edge paths kept 20, pairs at one point 0
+three pieces, height 2.00 m (pane to 1.00, concrete to 1.30): shadow edge old 0.000 new 0.000 | mirror edge old 0.000 new 0.000 | edge paths kept 16, pairs at one point 0
+1.6 GHz glass 6 mm: |T| 0.885 phase -39 deg, |R| 0.453 | door wood 2 cm: |T| 0.702 phase -53 deg, |R| 0.328 | block 20 cm: |T| 0.207 phase -2 deg, |R| 0.300
+3.2 GHz glass 6 mm: |T| 0.739 phase -66 deg, |R| 0.662 | door wood 2 cm: |T| 0.719 phase -107 deg, |R| 0.291 | block 20 cm: |T| 0.205 phase 1 deg, |R| 0.292
+4.8 GHz glass 6 mm: |T| 0.681 phase -87 deg, |R| 0.719 | door wood 2 cm: |T| 0.732 phase -163 deg, |R| 0.115 | block 20 cm: |T| 0.205 phase 2 deg, |R| 0.291
+G501 back x 6.0: edge paths kept 83, pairs at one point still both there 0
+G501 back x 9.02: edge paths kept 121, pairs at one point still both there 0

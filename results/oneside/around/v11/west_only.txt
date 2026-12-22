@@ -1,0 +1,27 @@
+G502 west | shell: none | shown at a wrong share of at most 0.50 / 0.20 / 0.10 / 0.05, best limit
+  mean    0.00  0.00  0.00  0.00   | least wrong share with 2 m drawn 0.88 | walls moved, 0.50 / 0.20: 0.00 0.00
+     curve, excess over dB: -10: 0.74 shown 0.92 wrong (158 m)  -7: 0.74 shown 0.92 wrong (158 m)  -4: 0.74 shown 0.92 wrong (158 m)  -1: 0.74 shown 0.92 wrong (158 m)  2: 0.74 shown 0.92 wrong (157 m)  5: 0.74 shown 0.92 wrong (156 m)  8: 0.74 shown 0.92 wrong (153 m)  11: 0.74 shown 0.92 wrong (150 m)  14: 0.63 shown 0.92 wrong (145 m)  17: 0.59 shown 0.93 wrong (138 m)  20: 0.59 shown 0.92 wrong (134 m)  23: 0.59 shown 0.92 wrong (124 m)  26: 0.59 shown 0.91 wrong (113 m)  29: 0.59 shown 0.89 wrong (90 m)  32: 0.33 shown 0.92 wrong (60 m)  35: 0.05 shown 0.98 wrong (37 m)  38: 0.00 shown 1.00 wrong (29 m)  41: 0.00 shown 1.00 wrong (27 m)  44: 0.00 shown 1.00 wrong (21 m)
+     at 30.5 dB west : 7.0 of 11.8 m shown, 78.2 m drawn, 68.8 m wrong before doorways
+     wrong metres by what stands there: {'furniture': 37.9, 'other': 15.5, 'copy of the outer wall': 11.6, 'copy of an inner wall': 3.8}
+  main    0.00  0.00  0.00  0.00   | least wrong share with 2 m drawn 0.86 | walls moved, 0.50 / 0.20: 0.00 0.00
+  high    0.00  0.00  0.00  0.00   | least wrong share with 2 m drawn 0.91 | walls moved, 0.50 / 0.20: 0.00 0.00
+  weaker  0.00  0.00  0.00  0.00   | least wrong share with 2 m drawn 0.91 | walls moved, 0.50 / 0.20: 0.00 0.00
+  (11.8 m of wall, each side counted)
+G502 west | shell: fair_slab | shown at a wrong share of at most 0.50 / 0.20 / 0.10 / 0.05, best limit
+  mean    0.42  0.41  0.41  0.41   | least wrong share with 2 m drawn 0.00 | walls moved, 0.50 / 0.20: 0.00 0.00
+     curve, excess over dB: -10: 0.74 shown 0.92 wrong (158 m)  -7: 0.74 shown 0.92 wrong (158 m)  -4: 0.74 shown 0.92 wrong (157 m)  -1: 0.74 shown 0.92 wrong (153 m)  2: 0.67 shown 0.90 wrong (121 m)  5: 0.67 shown 0.85 wrong (80 m)  8: 0.67 shown 0.84 wrong (70 m)  11: 0.67 shown 0.82 wrong (57 m)  14: 0.53 shown 0.82 wrong (39 m)  17: 0.45 shown 0.82 wrong (29 m)  20: 0.44 shown 0.66 wrong (15 m)  23: 0.43 shown 0.60 wrong (13 m)  26: 0.42 shown 0.48 wrong (10 m)  29: 0.41 shown 0.25 wrong (6 m)  32: 0.19 shown 0.00 wrong (2 m)
+     at 24.5 dB west : 5.0 of 11.8 m shown, 11.2 m drawn, 6.2 m wrong before doorways
+     wrong metres by what stands there: {'other': 6.2}
+  main    0.45  0.41  0.41  0.41   | least wrong share with 2 m drawn 0.00 | walls moved, 0.50 / 0.20: 0.00 0.00
+  high    0.45  0.43  0.42  0.42   | least wrong share with 2 m drawn 0.00 | walls moved, 0.50 / 0.20: 0.00 0.00
+  weaker  0.43  0.42  0.42  0.42   | least wrong share with 2 m drawn 0.00 | walls moved, 0.50 / 0.20: 0.00 0.00
+  (11.8 m of wall, each side counted)
+G502 west | shell: fair_hollow | shown at a wrong share of at most 0.50 / 0.20 / 0.10 / 0.05, best limit
+  mean    0.48  0.31  0.31  0.31   | least wrong share with 2 m drawn 0.00 | walls moved, 0.50 / 0.20: 0.00 0.00
+     curve, excess over dB: -10: 0.74 shown 0.92 wrong (157 m)  -7: 0.74 shown 0.92 wrong (157 m)  -4: 0.74 shown 0.92 wrong (155 m)  -1: 0.74 shown 0.92 wrong (148 m)  2: 0.59 shown 0.74 wrong (35 m)  5: 0.59 shown 0.72 wrong (27 m)  8: 0.58 shown 0.69 wrong (24 m)  11: 0.58 shown 0.63 wrong (20 m)  14: 0.43 shown 0.46 wrong (10 m)  17: 0.35 shown 0.34 wrong (6 m)  20: 0.31 shown 0.23 wrong (5 m)  23: 0.31 shown 0.00 wrong (4 m)  26: 0.31 shown 0.00 wrong (4 m)  29: 0.31 shown 0.00 wrong (4 m)  32: 0.06 shown 0.00 wrong (1 m)
+     at 13.5 dB west : 5.7 of 11.8 m shown, 13.6 m drawn, 7.3 m wrong before doorways
+     wrong metres by what stands there: {'other': 4.7, 'furniture': 2.6}
+  main    0.69  0.40  0.31  0.31   | least wrong share with 2 m drawn 0.00 | walls moved, 0.50 / 0.20: 0.00 0.00
+  high    0.43  0.42  0.41  0.41   | least wrong share with 2 m drawn 0.00 | walls moved, 0.50 / 0.20: 0.00 0.00
+  weaker  0.32  0.31  0.31  0.31   | least wrong share with 2 m drawn 0.00 | walls moved, 0.50 / 0.20: 0.00 0.00
+  (11.8 m of wall, each side counted)

@@ -1,0 +1,17 @@
+both | 0.5: 45 shown, 98 wrong; 0.8: 40 shown, 70 wrong; 0.95: 33 shown, 48 wrong; 0.98: 32 shown, 39 wrong; 0.993: 29 shown, 17 wrong; 0.998: 3 shown, 0 wrong; 0.999: 0 shown, 0 wrong
+low | 0.5: 52 shown, 184 wrong; 0.8: 48 shown, 145 wrong; 0.95: 46 shown, 95 wrong; 0.98: 41 shown, 63 wrong; 0.993: 28 shown, 47 wrong; 0.998: 20 shown, 10 wrong; 0.999: 0 shown, 0 wrong
+high | 0.5: 40 shown, 232 wrong; 0.8: 36 shown, 201 wrong; 0.95: 37 shown, 165 wrong; 0.98: 34 shown, 143 wrong; 0.993: 28 shown, 115 wrong; 0.998: 16 shown, 42 wrong; 0.999: 0 shown, 0 wrong
+both, limit 0.98, lines:
+  y = 3.02, 0.0 to 4.0, wrong 4.0 of 4.0 m
+  y = 4.13, 10.5 to 12.5, wrong 0.0 of 2.1 m
+  y = 4.98, 0.0 to 7.0, wrong 0.0 of 7.1 m
+  y = 6.05, 0.0 to 10.5, wrong 7.1 of 10.6 m
+  y = 6.07, 12.5 to 15.0, wrong 0.0 of 2.6 m
+  y = 6.28, 11.0 to 12.5, wrong 0.0 of 1.6 m
+  y = 8.94, 3.0 to 7.5, wrong 4.5 of 4.5 m
+  y = 8.99, 10.5 to 15.0, wrong 4.5 of 4.5 m
+  y = 9.13, 0.0 to 2.0, wrong 2.1 of 2.1 m
+  x = 4.08, 0.0 to 5.0, wrong 0.0 of 5.1 m
+  x = 7.41, 6.5 to 12.1, wrong 0.0 of 5.7 m
+  x = 10.69, 0.0 to 12.1, wrong 6.8 of 12.2 m
+  x = 12.72, 0.0 to 9.5, wrong 9.6 of 9.6 m

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clew</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #14130f; color: #f2efe6; font: 16px/1.35 -apple-system, "Helvetica Neue", Arial, sans-serif; overflow: hidden; }
+  #next { position: fixed; left: 16px; top: calc(14px + env(safe-area-inset-top)); font-size: 20px; font-weight: 600; pointer-events: none; }
+  #floors { position: fixed; right: 16px; top: calc(10px + env(safe-area-inset-top)); display: flex; }
+  #floors button { font: 600 15px/1 -apple-system, "Helvetica Neue", Arial, sans-serif; min-height: 44px; padding: 0 14px; color: #f2efe6; background: #14130f; border: 1px solid #f2efe6; }
+  #floors button[aria-pressed="true"] { background: #f2efe6; color: #14130f; }
+  #floors button + button { border-left: 0; }
+  #note { position: fixed; left: 16px; right: 16px; bottom: calc(12px + env(safe-area-inset-bottom)); font-size: 14px; pointer-events: none; }
+  .m { font-size: 12px; color: #f2efe6; }
+  #next, #note, .m { text-shadow: 0 0 3px #14130f, 0 0 3px #14130f; }
+  @media (max-width: 600px) { #floors { left: 16px; right: auto; top: calc(48px + env(safe-area-inset-top)); } }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="next"></div>
+<div id="floors" role="group" aria-label="Floor"><button data-f="0" aria-pressed="true">Ground floor</button><button data-f="1" aria-pressed="false">First floor</button></div>
+<div id="note"></div>
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { CSS2DRenderer, CSS2DObject } from "three/addons/renderers/CSS2DRenderer.js";
+
+const SLAB = 3.5;                                   // first-floor slab height in the villa model (m)
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.localClippingEnabled = true;
+document.body.prepend(renderer.domElement);
+const labels = new CSS2DRenderer(); Object.assign(labels.domElement.style, { position: "fixed", inset: "0", pointerEvents: "none" });
+document.body.prepend(labels.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x14130f);
+const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 200);
+const controls = new OrbitControls(camera, renderer.domElement);
+const P = (x, y, z = 0) => new THREE.Vector3(x, z, -y);     // radar frame (x along the street, y into the house, z up) to three.js
+
+// floor grid every metre, brighter every 5 m, with distances
+const grid = new THREE.Group(); scene.add(grid);
+const seg = (g, a, b, c) => g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([a, b]), new THREE.LineBasicMaterial({ color: c })));
+for (let x = 0; x <= 15; x++) seg(grid, P(x, -2, 0), P(x, 12, 0), x % 5 ? 0x26241e : 0x48443a);
+for (let y = -2; y <= 12; y++) seg(grid, P(0, y, 0), P(15, y, 0), y % 5 ? 0x26241e : 0x48443a);
+const mark = (g, t, p) => { const d = document.createElement("div"); d.className = "m"; d.textContent = t; const o = new CSS2DObject(d); o.position.copy(p); g.add(o); };
+for (const x of [0, 5, 10, 15]) mark(grid, `${x} m`, P(x, -2.5, 0));
+for (const y of [5, 10]) mark(grid, `${y} m in`, P(-0.8, y, 0));
+const street = new THREE.Group(); scene.add(street);
+seg(street, P(-3, -3, 0.01), P(18, -3, 0.01), 0xf2efe6); mark(street, "Walk", P(0, -3.5, 0));
+
+async function bin(file) { return new Float32Array(await (await fetch(`data/${file}`, { cache: "no-store" })).arrayBuffer()); }
+
+// surfaces: one round dot per echo, on the street-facing surface it came from, in rows at the measured heights
+function surfels(a) {
+  const n = a.length / 5, mesh = new THREE.InstancedMesh(new THREE.CircleGeometry(0.03, 10), new THREE.MeshBasicMaterial({ side: THREE.DoubleSide }), n);
+  const m = new THREE.Matrix4(), c = new THREE.Color();
+  for (let i = 0; i < n; i++) {
+    m.makeTranslation(a[5 * i], a[5 * i + 2], -a[5 * i + 1]); mesh.setMatrixAt(i, m);
+    const v = 0.3 + 0.7 * a[5 * i + 3]; mesh.setColorAt(i, c.setRGB(0.95 * v, 0.94 * v, 0.9 * v));
+  }
+  return mesh;
+}
+// movement: motion-image cells over the alarm level, as red points
+function motion(a) {
+  const pos = [];
+  for (let i = 0; i < a.length / 5; i++) if ((a[5 * i + 4] | 0) === 1) pos.push(a[5 * i], a[5 * i + 2], -a[5 * i + 1]);
+  const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+  return new THREE.Points(g, new THREE.PointsMaterial({ color: 0xff5a2e, size: 0.06 }));
+}
+
+let floor = 0, layers = [];
+function fit() {                                    // the house (15 m by 14 m) from the street side, raised 35 degrees
+  const w = innerWidth, h = innerHeight; renderer.setSize(w, h); labels.setSize(w, h);
+  camera.aspect = w / h; camera.updateProjectionMatrix();
+  const v = THREE.MathUtils.degToRad(camera.fov) / 2, hz = Math.atan(Math.tan(v) * camera.aspect);
+  const d = Math.max(10.5 / Math.tan(hz), 9 / Math.tan(v)), el = THREE.MathUtils.degToRad(35);
+  controls.target.copy(P(7.5, 4.5, (floor ? SLAB : 0) + 1.2));
+  camera.position.copy(controls.target).add(new THREE.Vector3(0, d * Math.sin(el), d * Math.cos(el))); controls.update();
+}
+function showFloor(f) {
+  floor = f; grid.position.y = f ? SLAB : 0;
+  for (const b of document.querySelectorAll("#floors button")) b.setAttribute("aria-pressed", String(+b.dataset.f === f));
+  const lo = new THREE.Plane(new THREE.Vector3(0, 1, 0), f ? -SLAB : 0.5), hi = new THREE.Plane(new THREE.Vector3(0, -1, 0), f ? 9 : SLAB);
+  for (const l of layers) l.material.clippingPlanes = [lo, hi];   // keep only the chosen storey
+  fit();
+}
+for (const b of document.querySelectorAll("#floors button")) b.onclick = () => showFloor(+b.dataset.f);
+addEventListener("resize", fit);
+(function loop() { renderer.render(scene, camera); labels.render(scene, camera); requestAnimationFrame(loop); })();
+
+const q = new URLSearchParams(location.search);
+const s = await (await fetch(`data/frames/${(q.get("frame") || "903").padStart(3, "0")}.json`, { cache: "no-store" })).json();
+layers = [surfels(await bin(s.surfaces))];
+if (s.motion) layers.push(motion(await bin(s.motion)));
+for (const l of layers) scene.add(l);
+document.getElementById("next").textContent = s.next;
+document.getElementById("note").textContent = s.note;
+showFloor(q.get("floor") === "1" ? 1 : 0);
+</script>
+</body>
+</html>

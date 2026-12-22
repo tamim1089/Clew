@@ -1,0 +1,91 @@
+solid block 10 cm [-10.0, -10.1, -10.1, -10.2]
+hollow block 10 cm (2.5 + 5 + 2.5) [-5.3, -12.1, -15.0, -5.1]
+solid wood {'3.0 cm': [-10.2, -13.9, -22.8, -13.3], '4.0 cm': [-12.8, -19.8, -11.5, -11.7], '5.0 cm': [-18.2, -12.0, -12.3, -18.3]}
+chipboard {'3.0 cm': [-8.8, -15.5, -13.6, -9.1], '4.0 cm': [-13.4, -12.3, -9.3, -14.4], '5.0 cm': [-14.9, -9.4, -14.6, -10.7]}
+hollow core {'3.0 cm': [-24.2, -28.7, -16.5, -11.1], '4.0 cm': [-30.1, -16.9, -11.6, -10.4], '5.0 cm': [-21.7, -13.7, -12.4, -18.7]}
+
+solid block 10 cm, clutter spread, 1 separate heights
+  4 dB: 0.55 (knows nothing 0.52; found at 1 false in 100 0.01; solid wood 0.53, chipboard 0.54, hollow core 0.59)
+  8 dB: 0.65 (knows nothing 0.62; found at 1 false in 100 0.05; solid wood 0.61, chipboard 0.61, hollow core 0.71)
+  12 dB: 0.79 (knows nothing 0.78; found at 1 false in 100 0.21; solid wood 0.76, chipboard 0.74, hollow core 0.88)
+  16 dB: 0.94 (knows nothing 0.93; found at 1 false in 100 0.64; solid wood 0.93, chipboard 0.90, hollow core 0.98)
+  20 dB: 1.00 (knows nothing 0.99; found at 1 false in 100 0.95; solid wood 1.00, chipboard 0.99, hollow core 1.00)
+
+solid block 10 cm, clutter spread, 2 separate heights
+  4 dB: 0.58 (knows nothing 0.54; found at 1 false in 100 0.03; solid wood 0.55, chipboard 0.56, hollow core 0.63)
+  8 dB: 0.69 (knows nothing 0.66; found at 1 false in 100 0.08; solid wood 0.64, chipboard 0.66, hollow core 0.76)
+  12 dB: 0.88 (knows nothing 0.86; found at 1 false in 100 0.38; solid wood 0.85, chipboard 0.84, hollow core 0.94)
+  16 dB: 0.99 (knows nothing 0.98; found at 1 false in 100 0.87; solid wood 0.98, chipboard 0.98, hollow core 1.00)
+  20 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 1.00; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+
+solid block 10 cm, clutter spread, 6 separate heights
+  4 dB: 0.63 (knows nothing 0.60; found at 1 false in 100 0.04; solid wood 0.58, chipboard 0.63, hollow core 0.70)
+  8 dB: 0.83 (knows nothing 0.81; found at 1 false in 100 0.24; solid wood 0.79, chipboard 0.81, hollow core 0.90)
+  12 dB: 0.98 (knows nothing 0.98; found at 1 false in 100 0.83; solid wood 0.98, chipboard 0.98, hollow core 1.00)
+  16 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 1.00; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+  20 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 1.00; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+
+solid block 10 cm, clutter same depth, 1 separate heights
+  4 dB: 0.72 (knows nothing 0.70; found at 1 false in 100 0.09; solid wood 0.68, chipboard 0.68, hollow core 0.80)
+  8 dB: 0.88 (knows nothing 0.86; found at 1 false in 100 0.41; solid wood 0.86, chipboard 0.83, hollow core 0.95)
+  12 dB: 0.98 (knows nothing 0.97; found at 1 false in 100 0.80; solid wood 0.98, chipboard 0.96, hollow core 1.00)
+  16 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 0.99; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+  20 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 1.00; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+
+solid block 10 cm, clutter same depth, 2 separate heights
+  4 dB: 0.79 (knows nothing 0.76; found at 1 false in 100 0.20; solid wood 0.75, chipboard 0.75, hollow core 0.85)
+  8 dB: 0.95 (knows nothing 0.94; found at 1 false in 100 0.65; solid wood 0.94, chipboard 0.93, hollow core 0.99)
+  12 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 0.97; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+  16 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 1.00; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+  20 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 1.00; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+
+solid block 10 cm, clutter same depth, 6 separate heights
+  4 dB: 0.93 (knows nothing 0.91; found at 1 false in 100 0.54; solid wood 0.91, chipboard 0.91, hollow core 0.96)
+  8 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 0.97; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+  12 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 1.00; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+  16 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 1.00; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+  20 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 1.00; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+
+hollow block 10 cm (2.5 + 5 + 2.5), clutter spread, 1 separate heights
+  4 dB: 0.69 (knows nothing 0.59; found at 1 false in 100 0.06; solid wood 0.68, chipboard 0.70, hollow core 0.70)
+  8 dB: 0.83 (knows nothing 0.72; found at 1 false in 100 0.20; solid wood 0.81, chipboard 0.82, hollow core 0.85)
+  12 dB: 0.92 (knows nothing 0.87; found at 1 false in 100 0.53; solid wood 0.90, chipboard 0.92, hollow core 0.96)
+  16 dB: 0.97 (knows nothing 0.95; found at 1 false in 100 0.83; solid wood 0.95, chipboard 0.97, hollow core 1.00)
+  20 dB: 0.99 (knows nothing 0.98; found at 1 false in 100 0.93; solid wood 0.98, chipboard 0.99, hollow core 1.00)
+
+hollow block 10 cm (2.5 + 5 + 2.5), clutter spread, 2 separate heights
+  4 dB: 0.76 (knows nothing 0.63; found at 1 false in 100 0.09; solid wood 0.75, chipboard 0.76, hollow core 0.77)
+  8 dB: 0.90 (knows nothing 0.81; found at 1 false in 100 0.39; solid wood 0.88, chipboard 0.90, hollow core 0.92)
+  12 dB: 0.97 (knows nothing 0.94; found at 1 false in 100 0.77; solid wood 0.95, chipboard 0.97, hollow core 0.99)
+  16 dB: 0.99 (knows nothing 0.98; found at 1 false in 100 0.92; solid wood 0.98, chipboard 0.99, hollow core 1.00)
+  20 dB: 1.00 (knows nothing 0.99; found at 1 false in 100 0.97; solid wood 0.99, chipboard 1.00, hollow core 1.00)
+
+hollow block 10 cm (2.5 + 5 + 2.5), clutter spread, 6 separate heights
+  4 dB: 0.89 (knows nothing 0.77; found at 1 false in 100 0.30; solid wood 0.88, chipboard 0.88, hollow core 0.90)
+  8 dB: 0.98 (knows nothing 0.95; found at 1 false in 100 0.81; solid wood 0.97, chipboard 0.98, hollow core 0.99)
+  12 dB: 1.00 (knows nothing 0.99; found at 1 false in 100 0.96; solid wood 0.99, chipboard 0.99, hollow core 1.00)
+  16 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 0.99; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+  20 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 1.00; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+
+hollow block 10 cm (2.5 + 5 + 2.5), clutter same depth, 1 separate heights
+  4 dB: 0.88 (knows nothing 0.79; found at 1 false in 100 0.37; solid wood 0.85, chipboard 0.88, hollow core 0.90)
+  8 dB: 0.95 (knows nothing 0.92; found at 1 false in 100 0.71; solid wood 0.92, chipboard 0.96, hollow core 0.98)
+  12 dB: 0.98 (knows nothing 0.97; found at 1 false in 100 0.88; solid wood 0.97, chipboard 0.99, hollow core 1.00)
+  16 dB: 0.99 (knows nothing 0.99; found at 1 false in 100 0.96; solid wood 0.99, chipboard 1.00, hollow core 1.00)
+  20 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 0.99; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+
+hollow block 10 cm (2.5 + 5 + 2.5), clutter same depth, 2 separate heights
+  4 dB: 0.94 (knows nothing 0.88; found at 1 false in 100 0.59; solid wood 0.92, chipboard 0.94, hollow core 0.97)
+  8 dB: 0.98 (knows nothing 0.97; found at 1 false in 100 0.87; solid wood 0.97, chipboard 0.98, hollow core 1.00)
+  12 dB: 0.99 (knows nothing 0.99; found at 1 false in 100 0.95; solid wood 0.99, chipboard 1.00, hollow core 1.00)
+  16 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 0.99; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+  20 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 1.00; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+
+hollow block 10 cm (2.5 + 5 + 2.5), clutter same depth, 6 separate heights
+  4 dB: 0.99 (knows nothing 0.98; found at 1 false in 100 0.90; solid wood 0.99, chipboard 0.99, hollow core 1.00)
+  8 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 0.98; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+  12 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 1.00; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+  16 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 1.00; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+  20 dB: 1.00 (knows nothing 1.00; found at 1 false in 100 1.00; solid wood 1.00, chipboard 1.00, hollow core 1.00)
+
+[exited with code 0]

@@ -1,0 +1,48 @@
+== strength, limit held 23.5 dB
+picked limit 23.5 dB, shown 0.78
+strength ind       0.0 cm  limit None: shown 0.78 (0.78 to 0.78), wrong 0.16 (0.16 to 0.16), drawn 10.4 m, walls moved 2.5 m 0.00, draws 1
+strength ind       1.0 cm  limit 23.5: shown 0.78 (0.78 to 0.78), wrong 0.17 (0.14 to 0.22), drawn 10.5 m, walls moved 2.5 m 0.00, draws 5
+strength ind       3.0 cm  limit 23.5: shown 0.78 (0.77 to 0.78), wrong 0.16 (0.16 to 0.16), drawn 10.3 m, walls moved 2.5 m 0.00, draws 5
+strength ind       5.0 cm  limit 23.5: shown 0.76 (0.71 to 0.78), wrong 0.15 (0.14 to 0.17), drawn 10.2 m, walls moved 2.5 m 0.00, draws 5
+strength ind      10.0 cm  limit 23.5: shown 0.70 (0.66 to 0.75), wrong 0.14 (0.11 to 0.16), drawn 9.9 m, walls moved 2.5 m 0.00, draws 5
+strength wander    1.0 cm  limit 23.5: shown 0.74 (0.71 to 0.78), wrong 0.18 (0.15 to 0.24), drawn 10.1 m, walls moved 2.5 m 0.00, draws 5
+strength wander    3.0 cm  limit 23.5: shown 0.77 (0.76 to 0.78), wrong 0.17 (0.13 to 0.22), drawn 10.4 m, walls moved 2.5 m 0.00, draws 5
+strength wander    5.0 cm  limit 23.5: shown 0.74 (0.69 to 0.77), wrong 0.21 (0.15 to 0.28), drawn 11.0 m, walls moved 2.5 m 0.00, draws 5
+strength wander   10.0 cm  limit 23.5: shown 0.64 (0.52 to 0.70), wrong 0.26 (0.17 to 0.35), drawn 12.2 m, walls moved 2.5 m 0.00, draws 5
+strength keepdist  1.0 cm  limit 23.5: shown 0.76 (0.71 to 0.78), wrong 0.16 (0.15 to 0.16), drawn 10.1 m, walls moved 2.5 m 0.00, draws 5
+strength keepdist  3.0 cm  limit 23.5: shown 0.78 (0.77 to 0.78), wrong 0.16 (0.16 to 0.16), drawn 10.3 m, walls moved 2.5 m 0.00, draws 5
+strength keepdist  5.0 cm  limit 23.5: shown 0.76 (0.71 to 0.78), wrong 0.16 (0.16 to 0.17), drawn 10.2 m, walls moved 2.5 m 0.00, draws 5
+strength keepdist 10.0 cm  limit 23.5: shown 0.76 (0.71 to 0.79), wrong 0.16 (0.15 to 0.17), drawn 10.1 m, walls moved 2.5 m 0.00, draws 5
+strength ind      30.0 cm  limit 23.5: shown 0.35 (0.24 to 0.47), wrong 0.42 (0.20 to 0.55), drawn 10.0 m, walls moved 2.5 m 0.00, draws 3
+strength ind      100.0 cm  limit 23.5: shown 0.00 (0.00 to 0.00), wrong 1.00 (1.00 to 1.00), drawn 13.9 m, walls moved 2.5 m 0.04, draws 3
+strength keepdist 100.0 cm  limit 23.5: shown 0.79 (0.76 to 0.82), wrong 0.38 (0.34 to 0.42), drawn 14.3 m, walls moved 2.5 m 0.03, draws 3
+== with phase, limit held 33 dB
+picked limit 33.0 dB, shown 0.76
+phase    ind       0.0 cm  limit None: shown 0.76 (0.76 to 0.76), wrong 0.12 (0.12 to 0.12), drawn 9.7 m, walls moved 2.5 m 0.00, draws 1
+phase    ind       1.0 cm  limit 33.0: shown 0.67 (0.64 to 0.68), wrong 0.09 (0.06 to 0.10), drawn 8.2 m, walls moved 2.5 m 0.00, draws 3
+phase    ind       3.0 cm  limit 33.0: shown 0.11 (0.10 to 0.13), wrong 0.00 (0.00 to 0.00), drawn 1.3 m, walls moved 2.5 m 0.00, draws 3
+phase    ind       5.0 cm  limit 33.0: shown 0.04 (0.00 to 0.12), wrong 0.00 (0.00 to 0.00), drawn 0.4 m, walls moved 2.5 m 0.00, draws 3
+phase    wander    1.0 cm  limit 33.0: shown 0.74 (0.71 to 0.76), wrong 0.14 (0.13 to 0.15), drawn 9.6 m, walls moved 2.5 m 0.00, draws 3
+phase    wander    3.0 cm  limit 33.0: shown 0.71 (0.66 to 0.74), wrong 0.12 (0.10 to 0.15), drawn 9.1 m, walls moved 2.5 m 0.00, draws 3
+phase    wander    5.0 cm  limit 33.0: shown 0.62 (0.56 to 0.71), wrong 0.14 (0.11 to 0.17), drawn 8.7 m, walls moved 2.5 m 0.00, draws 3
+== places shuffled, strength, 0 cm
+  places shuffled 1: shown 0.38, wrong 0.59
+  places shuffled 2: shown 0.38, wrong 0.59
+  places shuffled 3: shown 0.37, wrong 0.61
+strength ind       0.0 cm  limit 23.5: shown 0.78 (0.78 to 0.78), wrong 0.16 (0.16 to 0.16), drawn 10.4 m, walls moved 2.5 m 0.00, draws 1
+== share of antenna pairs kept 0.25
+strength ind       5.0 cm  limit 23.5: shown 0.76 (0.76 to 0.78), wrong 0.14 (0.13 to 0.14), drawn 10.1 m, walls moved 2.5 m 0.00, draws 3
+== share of antenna pairs kept 0.06
+strength ind       5.0 cm  limit 23.5: shown 0.76 (0.76 to 0.77), wrong 0.11 (0.07 to 0.15), drawn 9.7 m, walls moved 2.5 m 0.00, draws 3
+== fixed phase error per tone 0.3 deg
+strength ind       5.0 cm  limit 23.5: shown 0.68 (0.68 to 0.68), wrong 0.10 (0.10 to 0.10), drawn 8.4 m, walls moved 2.5 m 0.00, draws 1
+picked limit 18.0 dB, shown 0.71
+strength ind       5.0 cm  limit None: shown 0.71 (0.71 to 0.71), wrong 0.18 (0.18 to 0.18), drawn 9.6 m, walls moved 2.5 m 0.00, draws 1
+== fixed phase error per tone 1 deg
+strength ind       5.0 cm  limit 23.5: shown 0.00 (0.00 to 0.00), wrong 0.00 (0.00 to 0.00), drawn 0.0 m, walls moved 2.5 m 0.00, draws 1
+picked limit 16.5 dB, shown 0.64
+strength ind       5.0 cm  limit None: shown 0.64 (0.64 to 0.64), wrong 0.10 (0.10 to 0.10), drawn 8.0 m, walls moved 2.5 m 0.00, draws 1
+== fixed phase error per tone 5 deg
+strength ind       5.0 cm  limit 23.5: shown 0.00 (0.00 to 0.00), wrong 0.00 (0.00 to 0.00), drawn 0.0 m, walls moved 2.5 m 0.00, draws 1
+draw 0: no limit gives at most 20 % wrong
+strength ind       5.0 cm  limit None: shown 0.00 (0.00 to 0.00), wrong 0.00 (0.00 to 0.00), drawn 0.0 m, walls moved 2.5 m 0.00, draws 1

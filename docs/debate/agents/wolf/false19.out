@@ -1,0 +1,6 @@
+false 'person' marks 19
+  second mark within 1 m of a person already marked: 4 | same breathing rate as a found person 3 | kept by the two-opposite-sides rule 1
+  satellite 1 to 2.5 m from a person: 8 | same breathing rate as a found person 5 | kept by the two-opposite-sides rule 3
+  none of these: 7 | same breathing rate as a found person 6 | kept by the two-opposite-sides rule 4
+mirror test hits 2/19; a random point passes it 15 % of the time, so it says little
+two-opposite-sides rule: false marks 19 -> 8, true person marks 99 -> 46

@@ -1,0 +1,30 @@
+G501 seed 1 | Bee as given: all points, 0.6 m, 3 walks | heard 1.00 | rank 5 | rivals within 1: 4
+G501 seed 1 | honest, 32 radars at once, 3 walks | heard 0.80 | rank 3 | rivals within 1: 3
+G501 seed 1 | honest, 8 radars, 3 walks | heard 0.04 | rank 1 | rivals within 1: 159
+G501 seed 1 | honest, 8 radars +20 dB, 3 walks | heard 0.64 | rank 9 | rivals within 1: 13
+G501 seed 1 | honest, 32 radars, 12 walks | heard 0.79 | rank 1 | rivals within 1: 0
+G501 seed 1 | honest, 32 radars, 12 walks, two people | heard 0.80 | rank 6 | rivals within 1: 5
+G502 seed 1 | Bee as given: all points, 0.6 m, 3 walks | heard 1.00 | rank 10 | rivals within 1: 18
+G502 seed 1 | honest, 32 radars at once, 3 walks | heard 0.97 | rank 13 | rivals within 1: 13
+G502 seed 1 | honest, 8 radars, 3 walks | heard 0.35 | rank 33 | rivals within 1: 46
+G502 seed 1 | honest, 8 radars +20 dB, 3 walks | heard 0.84 | rank 14 | rivals within 1: 18
+G502 seed 1 | honest, 32 radars, 12 walks | heard 0.98 | rank 1 | rivals within 1: 0
+G502 seed 1 | honest, 32 radars, 12 walks, two people | heard 0.94 | rank 1 | rivals within 1: 0
+G503 seed 1 | Bee as given: all points, 0.6 m, 3 walks | heard 1.00 | rank 3 | rivals within 1: 4
+G503 seed 1 | honest, 32 radars at once, 3 walks | heard 0.86 | rank 7 | rivals within 1: 8
+G503 seed 1 | honest, 8 radars, 3 walks | heard 0.10 | rank 1 | rivals within 1: 182
+G503 seed 1 | honest, 8 radars +20 dB, 3 walks | heard 0.45 | rank 28 | rivals within 1: 49
+G503 seed 1 | honest, 32 radars, 12 walks | heard 0.78 | rank 5 | rivals within 1: 4
+G503 seed 1 | honest, 32 radars, 12 walks, two people | heard 0.74 | rank 1 | rivals within 1: 0
+G504 seed 1 | Bee as given: all points, 0.6 m, 3 walks | heard 1.00 | rank 9 | rivals within 1: 10
+G504 seed 1 | honest, 32 radars at once, 3 walks | heard 0.70 | rank 1 | rivals within 1: 0
+G504 seed 1 | honest, 8 radars, 3 walks | heard 0.28 | rank 30 | rivals within 1: 48
+G504 seed 1 | honest, 8 radars +20 dB, 3 walks | heard 0.36 | rank 22 | rivals within 1: 41
+G504 seed 1 | honest, 32 radars, 12 walks | heard 0.72 | rank 1 | rivals within 1: 0
+G504 seed 1 | honest, 32 radars, 12 walks, two people | heard 0.72 | rank 1 | rivals within 1: 0
+G505 seed 1 | Bee as given: all points, 0.6 m, 3 walks | heard 1.00 | rank 3 | rivals within 1: 4
+G505 seed 1 | honest, 32 radars at once, 3 walks | heard 0.55 | rank 9 | rivals within 1: 8
+G505 seed 1 | honest, 8 radars, 3 walks | heard 0.07 | rank 1 | rivals within 1: 91
+G505 seed 1 | honest, 8 radars +20 dB, 3 walks | heard 0.43 | rank 5 | rivals within 1: 4
+G505 seed 1 | honest, 32 radars, 12 walks | heard 0.61 | rank 1 | rivals within 1: 0
+G505 seed 1 | honest, 32 radars, 12 walks, two people | heard 0.61 | rank 1 | rivals within 1: 0

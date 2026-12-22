@@ -1,0 +1,1018 @@
+{
+ "villa": "G502",
+ "sides": [
+  "west"
+ ],
+ "versions": [
+  "v1_base",
+  "v2_no_furn",
+  "v4_people",
+  "v5_cat_shoe"
+ ],
+ "files": {
+  "west:v1_base": "/home/hex/Clew/results/neon/raw_hollow_G502_west_low_v1_base.npz",
+  "west:v2_no_furn": "/home/hex/Clew/results/neon/raw_hollow_G502_west_low_v2_no_furn.npz",
+  "west:v4_people": "/home/hex/Clew/results/neon/raw_hollow_G502_west_low_v4_people.npz",
+  "west:v5_cat_shoe": "/home/hex/Clew/results/neon/raw_hollow_G502_west_low_v5_cat_shoe.npz"
+ },
+ "doors": {
+  "v1_base": [
+   {
+    "side": "west",
+    "wall": "g_y_street0",
+    "door": 0,
+    "depth": 13.37,
+    "width": 1.41,
+    "state": "shut",
+    "contrast": 1.9239425659179688,
+    "share": 0.5925925925925926,
+    "solid": 27,
+    "moved": [],
+    "behind_opening": false,
+    "share_low": 0.7037037037037037,
+    "share_high": 0.4444444444444444
+   },
+   {
+    "side": "west",
+    "wall": "g_y_back0",
+    "door": 0,
+    "depth": 11.34,
+    "width": 0.7,
+    "state": "shut",
+    "contrast": 10.711219787597656,
+    "share": 1.0,
+    "solid": 7,
+    "moved": [
+     0.5
+    ],
+    "behind_opening": false,
+    "share_low": 1.0,
+    "share_high": 1.0
+   }
+  ],
+  "noise": [
+   {
+    "side": "west",
+    "wall": "g_y_street0",
+    "door": 0,
+    "depth": 13.37,
+    "width": 1.41,
+    "state": "shut",
+    "contrast": -1.81121826171875,
+    "share": 0.07407407407407407,
+    "solid": 27,
+    "moved": [],
+    "behind_opening": false,
+    "share_low": 0.25925925925925924,
+    "share_high": 0.1111111111111111
+   },
+   {
+    "side": "west",
+    "wall": "g_y_back0",
+    "door": 0,
+    "depth": 11.34,
+    "width": 0.7,
+    "state": "shut",
+    "contrast": -3.139129638671875,
+    "share": 0.7142857142857143,
+    "solid": 7,
+    "moved": [
+     0.6428571428571429
+    ],
+    "behind_opening": false,
+    "share_low": 0.5714285714285714,
+    "share_high": 0.7142857142857143
+   }
+  ]
+ },
+ "furniture": {
+  "v1_base": {
+   "mid": {
+    "found": 2,
+    "of": 18,
+    "marks": 18,
+    "wrong": 16,
+    "luck": 2.2,
+    "names": [
+     "oven",
+     "chair_1"
+    ]
+   },
+   "foot": {
+    "found": 5,
+    "of": 18,
+    "marks": 18,
+    "wrong": 13,
+    "luck": 3.8,
+    "names": [
+     "bookshelf",
+     "oven",
+     "sofa_long",
+     "dining_table",
+     "chair_1"
+    ]
+   },
+   "over10": {
+    "marks": 30,
+    "found": 3
+   },
+   "over15": {
+    "marks": 23,
+    "found": 3
+   },
+   "top": [
+    {
+     "score": 52.5,
+     "side": "west",
+     "x": 5.8,
+     "y": 11.4,
+     "level": -8.9
+    },
+    {
+     "score": 44.6,
+     "side": "west",
+     "x": 5.75,
+     "y": 0.0,
+     "level": -25.8
+    },
+    {
+     "score": 39.0,
+     "side": "west",
+     "x": 5.7,
+     "y": 0.6,
+     "level": -32.8
+    },
+    {
+     "score": 38.4,
+     "side": "west",
+     "x": 0.35,
+     "y": 0.05,
+     "level": -13.6
+    },
+    {
+     "score": 35.2,
+     "side": "west",
+     "x": 0.35,
+     "y": 11.35,
+     "level": -13.9
+    },
+    {
+     "score": 33.9,
+     "side": "west",
+     "x": 2.75,
+     "y": 0.0,
+     "level": -12.3
+    },
+    {
+     "score": 28.5,
+     "side": "west",
+     "x": 3.75,
+     "y": 0.0,
+     "level": -41.6
+    },
+    {
+     "score": 26.5,
+     "side": "west",
+     "x": 0.35,
+     "y": 5.65,
+     "level": -12.7
+    },
+    {
+     "score": 24.8,
+     "side": "west",
+     "x": 6.3,
+     "y": 5.4,
+     "level": -48.6
+    },
+    {
+     "score": 23.1,
+     "side": "west",
+     "x": 0.9,
+     "y": 5.3,
+     "level": -26.0
+    },
+    {
+     "score": 23.0,
+     "side": "west",
+     "x": 6.65,
+     "y": 0.0,
+     "level": -48.7
+    },
+    {
+     "score": 22.1,
+     "side": "west",
+     "x": 1.45,
+     "y": 5.15,
+     "level": -38.2
+    },
+    {
+     "score": 21.2,
+     "side": "west",
+     "x": 4.45,
+     "y": 10.8,
+     "level": -49.9
+    },
+    {
+     "score": 20.0,
+     "side": "west",
+     "x": 1.65,
+     "y": 2.2,
+     "level": -47.9
+    },
+    {
+     "score": 19.3,
+     "side": "west",
+     "x": 0.6,
+     "y": 4.95,
+     "level": -26.8
+    },
+    {
+     "score": 19.2,
+     "side": "west",
+     "x": 1.6,
+     "y": 1.65,
+     "level": -48.7
+    },
+    {
+     "score": 18.9,
+     "side": "west",
+     "x": 1.7,
+     "y": 10.4,
+     "level": -47.6
+    },
+    {
+     "score": 18.0,
+     "side": "west",
+     "x": 1.95,
+     "y": 1.15,
+     "level": -46.5
+    }
+   ]
+  },
+  "v2_no_furn": {
+   "mid": {
+    "found": 0,
+    "of": 18,
+    "marks": 18,
+    "wrong": 18,
+    "luck": 1.2,
+    "names": []
+   },
+   "foot": {
+    "found": 3,
+    "of": 18,
+    "marks": 18,
+    "wrong": 15,
+    "luck": 3.0,
+    "names": [
+     "chair_1",
+     "sofa_long",
+     "kitchen_base"
+    ]
+   },
+   "over10": {
+    "marks": 26,
+    "found": 0
+   },
+   "over15": {
+    "marks": 18,
+    "found": 0
+   },
+   "top": [
+    {
+     "score": 52.8,
+     "side": "west",
+     "x": 5.8,
+     "y": 11.4,
+     "level": -8.8
+    },
+    {
+     "score": 43.6,
+     "side": "west",
+     "x": 0.35,
+     "y": 5.65,
+     "level": -12.7
+    },
+    {
+     "score": 43.5,
+     "side": "west",
+     "x": 5.75,
+     "y": 0.0,
+     "level": -25.8
+    },
+    {
+     "score": 39.9,
+     "side": "west",
+     "x": 0.35,
+     "y": 11.35,
+     "level": -13.9
+    },
+    {
+     "score": 39.7,
+     "side": "west",
+     "x": 0.35,
+     "y": 0.05,
+     "level": -13.6
+    },
+    {
+     "score": 38.6,
+     "side": "west",
+     "x": 5.7,
+     "y": 0.65,
+     "level": -33.2
+    },
+    {
+     "score": 34.0,
+     "side": "west",
+     "x": 2.75,
+     "y": 0.0,
+     "level": -12.3
+    },
+    {
+     "score": 28.8,
+     "side": "west",
+     "x": 3.75,
+     "y": 0.0,
+     "level": -41.7
+    },
+    {
+     "score": 28.1,
+     "side": "west",
+     "x": 2.6,
+     "y": 0.95,
+     "level": -35.4
+    },
+    {
+     "score": 24.9,
+     "side": "west",
+     "x": 1.15,
+     "y": 11.4,
+     "level": -43.9
+    },
+    {
+     "score": 24.7,
+     "side": "west",
+     "x": 6.65,
+     "y": 0.0,
+     "level": -48.6
+    },
+    {
+     "score": 24.3,
+     "side": "west",
+     "x": 1.15,
+     "y": 0.0,
+     "level": -43.7
+    },
+    {
+     "score": 21.7,
+     "side": "west",
+     "x": 2.2,
+     "y": 11.4,
+     "level": -55.0
+    },
+    {
+     "score": 21.5,
+     "side": "west",
+     "x": 6.7,
+     "y": 11.4,
+     "level": -48.6
+    },
+    {
+     "score": 20.7,
+     "side": "west",
+     "x": 1.05,
+     "y": 8.45,
+     "level": -45.7
+    },
+    {
+     "score": 19.4,
+     "side": "west",
+     "x": 1.6,
+     "y": 8.3,
+     "level": -54.8
+    },
+    {
+     "score": 16.2,
+     "side": "west",
+     "x": 5.1,
+     "y": 11.4,
+     "level": -59.2
+    },
+    {
+     "score": 15.5,
+     "side": "west",
+     "x": 3.5,
+     "y": 11.35,
+     "level": -61.0
+    }
+   ]
+  },
+  "v4_people": {
+   "mid": {
+    "found": 1,
+    "of": 18,
+    "marks": 18,
+    "wrong": 17,
+    "luck": 2.2,
+    "names": [
+     "oven"
+    ]
+   },
+   "foot": {
+    "found": 4,
+    "of": 18,
+    "marks": 18,
+    "wrong": 14,
+    "luck": 4.0,
+    "names": [
+     "bookshelf",
+     "oven",
+     "sofa_long",
+     "dining_table"
+    ]
+   },
+   "over10": {
+    "marks": 34,
+    "found": 3
+   },
+   "over15": {
+    "marks": 25,
+    "found": 3
+   },
+   "top": [
+    {
+     "score": 52.8,
+     "side": "west",
+     "x": 5.8,
+     "y": 11.4,
+     "level": -8.9
+    },
+    {
+     "score": 42.9,
+     "side": "west",
+     "x": 5.75,
+     "y": 0.0,
+     "level": -25.8
+    },
+    {
+     "score": 38.3,
+     "side": "west",
+     "x": 0.35,
+     "y": 0.05,
+     "level": -13.6
+    },
+    {
+     "score": 36.4,
+     "side": "west",
+     "x": 5.7,
+     "y": 0.6,
+     "level": -32.8
+    },
+    {
+     "score": 35.2,
+     "side": "west",
+     "x": 0.35,
+     "y": 11.35,
+     "level": -13.9
+    },
+    {
+     "score": 34.0,
+     "side": "west",
+     "x": 2.75,
+     "y": 0.0,
+     "level": -12.3
+    },
+    {
+     "score": 28.3,
+     "side": "west",
+     "x": 3.75,
+     "y": 0.0,
+     "level": -41.6
+    },
+    {
+     "score": 26.6,
+     "side": "west",
+     "x": 0.35,
+     "y": 5.65,
+     "level": -12.7
+    },
+    {
+     "score": 25.0,
+     "side": "west",
+     "x": 6.3,
+     "y": 5.4,
+     "level": -48.6
+    },
+    {
+     "score": 23.8,
+     "side": "west",
+     "x": 6.65,
+     "y": 0.0,
+     "level": -48.6
+    },
+    {
+     "score": 22.5,
+     "side": "west",
+     "x": 0.9,
+     "y": 5.3,
+     "level": -26.0
+    },
+    {
+     "score": 22.1,
+     "side": "west",
+     "x": 1.45,
+     "y": 5.15,
+     "level": -38.3
+    },
+    {
+     "score": 22.1,
+     "side": "west",
+     "x": 4.45,
+     "y": 10.8,
+     "level": -49.7
+    },
+    {
+     "score": 21.2,
+     "side": "west",
+     "x": 1.05,
+     "y": 0.0,
+     "level": -42.0
+    },
+    {
+     "score": 19.9,
+     "side": "west",
+     "x": 1.95,
+     "y": 5.15,
+     "level": -47.0
+    },
+    {
+     "score": 19.8,
+     "side": "west",
+     "x": 1.65,
+     "y": 2.2,
+     "level": -48.0
+    },
+    {
+     "score": 19.1,
+     "side": "west",
+     "x": 1.7,
+     "y": 10.55,
+     "level": -45.9
+    },
+    {
+     "score": 19.0,
+     "side": "west",
+     "x": 1.6,
+     "y": 1.65,
+     "level": -48.5
+    }
+   ]
+  },
+  "v5_cat_shoe": {
+   "mid": {
+    "found": 1,
+    "of": 18,
+    "marks": 18,
+    "wrong": 17,
+    "luck": 2.2,
+    "names": [
+     "oven"
+    ]
+   },
+   "foot": {
+    "found": 4,
+    "of": 18,
+    "marks": 18,
+    "wrong": 14,
+    "luck": 3.8,
+    "names": [
+     "bookshelf",
+     "oven",
+     "sofa_long",
+     "dining_table"
+    ]
+   },
+   "over10": {
+    "marks": 34,
+    "found": 4
+   },
+   "over15": {
+    "marks": 24,
+    "found": 3
+   },
+   "top": [
+    {
+     "score": 52.4,
+     "side": "west",
+     "x": 5.8,
+     "y": 11.4,
+     "level": -8.9
+    },
+    {
+     "score": 44.5,
+     "side": "west",
+     "x": 5.75,
+     "y": 0.0,
+     "level": -25.8
+    },
+    {
+     "score": 39.0,
+     "side": "west",
+     "x": 5.7,
+     "y": 0.65,
+     "level": -33.2
+    },
+    {
+     "score": 38.4,
+     "side": "west",
+     "x": 0.35,
+     "y": 0.05,
+     "level": -13.6
+    },
+    {
+     "score": 35.0,
+     "side": "west",
+     "x": 0.35,
+     "y": 11.35,
+     "level": -13.9
+    },
+    {
+     "score": 33.9,
+     "side": "west",
+     "x": 2.75,
+     "y": 0.0,
+     "level": -12.3
+    },
+    {
+     "score": 29.0,
+     "side": "west",
+     "x": 3.75,
+     "y": 0.0,
+     "level": -41.6
+    },
+    {
+     "score": 26.6,
+     "side": "west",
+     "x": 0.35,
+     "y": 5.65,
+     "level": -12.7
+    },
+    {
+     "score": 24.5,
+     "side": "west",
+     "x": 6.3,
+     "y": 5.4,
+     "level": -48.6
+    },
+    {
+     "score": 23.1,
+     "side": "west",
+     "x": 0.9,
+     "y": 5.3,
+     "level": -26.0
+    },
+    {
+     "score": 22.9,
+     "side": "west",
+     "x": 6.65,
+     "y": 0.0,
+     "level": -48.6
+    },
+    {
+     "score": 22.2,
+     "side": "west",
+     "x": 1.45,
+     "y": 5.15,
+     "level": -38.2
+    },
+    {
+     "score": 21.9,
+     "side": "west",
+     "x": 4.45,
+     "y": 10.8,
+     "level": -49.8
+    },
+    {
+     "score": 21.3,
+     "side": "west",
+     "x": 1.15,
+     "y": 0.0,
+     "level": -43.6
+    },
+    {
+     "score": 20.5,
+     "side": "west",
+     "x": 1.65,
+     "y": 2.2,
+     "level": -47.9
+    },
+    {
+     "score": 19.9,
+     "side": "west",
+     "x": 1.95,
+     "y": 5.15,
+     "level": -47.0
+    },
+    {
+     "score": 19.3,
+     "side": "west",
+     "x": 0.6,
+     "y": 4.95,
+     "level": -26.9
+    },
+    {
+     "score": 19.2,
+     "side": "west",
+     "x": 1.6,
+     "y": 1.65,
+     "level": -48.8
+    }
+   ]
+  },
+  "noise": {
+   "mid": {
+    "found": 0,
+    "of": 18,
+    "marks": 18,
+    "wrong": 18,
+    "luck": 1.0,
+    "names": []
+   },
+   "foot": {
+    "found": 4,
+    "of": 18,
+    "marks": 18,
+    "wrong": 14,
+    "luck": 4.2,
+    "names": [
+     "tv_unit",
+     "kitchen_base",
+     "low_table",
+     "bed_down"
+    ]
+   },
+   "over10": {
+    "marks": 0,
+    "found": 0
+   },
+   "over15": {
+    "marks": 0,
+    "found": 0
+   },
+   "top": [
+    {
+     "score": 6.7,
+     "side": "west",
+     "x": 4.85,
+     "y": 0.1,
+     "level": -72.4
+    },
+    {
+     "score": 6.6,
+     "side": "west",
+     "x": 1.05,
+     "y": 9.0,
+     "level": -70.1
+    },
+    {
+     "score": 6.5,
+     "side": "west",
+     "x": 6.35,
+     "y": 11.25,
+     "level": -72.8
+    },
+    {
+     "score": 6.0,
+     "side": "west",
+     "x": 0.7,
+     "y": 10.95,
+     "level": -69.7
+    },
+    {
+     "score": 5.7,
+     "side": "west",
+     "x": 4.5,
+     "y": 3.4,
+     "level": -74.3
+    },
+    {
+     "score": 5.7,
+     "side": "west",
+     "x": 1.55,
+     "y": 6.95,
+     "level": -72.4
+    },
+    {
+     "score": 5.6,
+     "side": "west",
+     "x": 5.8,
+     "y": 7.95,
+     "level": -74.3
+    },
+    {
+     "score": 5.5,
+     "side": "west",
+     "x": 6.45,
+     "y": 5.85,
+     "level": -74.7
+    },
+    {
+     "score": 5.5,
+     "side": "west",
+     "x": 6.25,
+     "y": 9.0,
+     "level": -74.2
+    },
+    {
+     "score": 5.3,
+     "side": "west",
+     "x": 6.65,
+     "y": 10.4,
+     "level": -73.9
+    },
+    {
+     "score": 5.3,
+     "side": "west",
+     "x": 0.35,
+     "y": 2.75,
+     "level": -70.6
+    },
+    {
+     "score": 5.3,
+     "side": "west",
+     "x": 4.3,
+     "y": 5.3,
+     "level": -74.4
+    },
+    {
+     "score": 5.3,
+     "side": "west",
+     "x": 6.7,
+     "y": 3.15,
+     "level": -74.9
+    },
+    {
+     "score": 5.2,
+     "side": "west",
+     "x": 6.15,
+     "y": 4.65,
+     "level": -74.6
+    },
+    {
+     "score": 5.2,
+     "side": "west",
+     "x": 2.6,
+     "y": 7.75,
+     "level": -74.3
+    },
+    {
+     "score": 5.2,
+     "side": "west",
+     "x": 5.6,
+     "y": 11.2,
+     "level": -74.2
+    },
+    {
+     "score": 5.1,
+     "side": "west",
+     "x": 2.05,
+     "y": 3.6,
+     "level": -73.6
+    },
+    {
+     "score": 5.1,
+     "side": "west",
+     "x": 0.95,
+     "y": 2.5,
+     "level": -71.4
+    }
+   ]
+  }
+ },
+ "doors_pooled": {
+  "v1_base|west|shut": [
+   0.7962962962962963,
+   2
+  ],
+  "v1_base|all looks|shut": [
+   0.7962962962962963,
+   2
+  ],
+  "v1_base|nearest side|shut": [
+   0.7962962962962963,
+   2
+  ],
+  "noise|west|shut": [
+   0.3941798941798942,
+   2
+  ],
+  "noise|all looks|shut": [
+   0.3941798941798942,
+   2
+  ],
+  "noise|nearest side|shut": [
+   0.3941798941798942,
+   2
+  ]
+ },
+ "pieces": {
+  "kitchen_base": {
+   "side": "west",
+   "depth": 6.18,
+   "echo_db": -46.9,
+   "over_noise": 32.6,
+   "over_clutter": 19.8
+  },
+  "kitchen_wall_units": {
+   "side": "west",
+   "depth": 6.18,
+   "echo_db": -46.9,
+   "over_noise": 32.6,
+   "over_clutter": 19.0
+  },
+  "bed_down": {
+   "side": "west",
+   "depth": 0.19,
+   "echo_db": -45.1,
+   "over_noise": 30.1,
+   "over_clutter": 7.3
+  },
+  "sofa_long": {
+   "side": "west",
+   "depth": 1.3,
+   "echo_db": -44.9,
+   "over_noise": 33.2,
+   "over_clutter": 16.5
+  },
+  "bookshelf": {
+   "side": "west",
+   "depth": 5.88,
+   "echo_db": -48.5,
+   "over_noise": 31.1,
+   "over_clutter": 23.0
+  },
+  "dining_table": {
+   "side": "west",
+   "depth": 1.39,
+   "echo_db": -46.8,
+   "over_noise": 31.4,
+   "over_clutter": 18.2
+  },
+  "chair_0": {
+   "side": "west",
+   "depth": 2.61,
+   "echo_db": -49.9,
+   "over_noise": 29.7,
+   "over_clutter": 9.6
+  },
+  "chair_1": {
+   "side": "west",
+   "depth": 1.73,
+   "echo_db": -45.1,
+   "over_noise": 33.7,
+   "over_clutter": 21.2
+  },
+  "tv_unit": {
+   "side": "west",
+   "depth": 0.13,
+   "echo_db": -43.9,
+   "over_noise": 31.2,
+   "over_clutter": 6.1
+  },
+  "low_table": {
+   "side": "west",
+   "depth": 5.23,
+   "echo_db": -66.7,
+   "over_noise": 12.9,
+   "over_clutter": 6.3
+  },
+  "oven": {
+   "side": "west",
+   "depth": 0.53,
+   "echo_db": -25.9,
+   "over_noise": 50.5,
+   "over_clutter": 24.4
+  },
+  "shoe_cabinet": {
+   "side": "west",
+   "depth": 0.17,
+   "echo_db": -31.6,
+   "over_noise": 43.7,
+   "over_clutter": 8.3
+  }
+ },
+ "shadow": {
+  "west:shoe_cabinet->g_y_step": -2.1,
+  "west:mirror_4->g_y_step": -2.3,
+  "west:bed_down->g_y_street0": 1.6,
+  "west:sofa_side->g_y_street0": 7.8,
+  "west:dining_table->g_y_street0": 2.4,
+  "west:chair_0->g_y_street0": 2.2,
+  "west:chair_1->g_y_street0": 2.2,
+  "west:shoe_cabinet->g_y_street0": 8.7,
+  "west:chair_metal->g_y_street0": 2.5,
+  "west:mirror_4->g_y_street0": 6.2,
+  "west:tv_unit->g_y_back0": 1.8,
+  "west:low_table->g_y_back0": 1.8
+ }
+}

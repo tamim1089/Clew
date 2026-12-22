@@ -1,0 +1,20 @@
+# Where app/villa.html gets each part from. For every villa the first line of a part whose file exists is used, so a new frozen rule goes on a new line above the old one.
+# {v} is the villa (G113), {n} its number (113). Files: walls {"walls": {"x": [[at, from, to], ...], "y": ...}} or marks x, y in an .npz; doors "doorways" [[axis, at, from, to, "open" or "shut"]] or things4 files; furniture "boxes" [[x0, x1, y0, y1, height]] or things4 files (name + name_sure draw a shape); people .people files.
+# part	file under results/oneside/around	rule	villas it was tested on, once	test result (simulated)
+walls	page/first/{v}.json	version 3 with tidy	G48-G54 G111-G120	G111 to G120: 248.8 of 324.5 m shown, 15.0 of 265.8 m drawn wrong
+upper	up4/test/{v}.npz	up4	G111-G120	10 villas: 291.3 of 346.4 m shown, 46.9 of 372.3 m drawn wrong
+upper	up4/plan4/{v}.npz	up4		practice
+upper	page/first/{v}_up.json	up3	G101-G109	9 villas: 0.680 shown, 0.059 false (marks)
+doors	things4/v2/{v}.json	things4 rule 2	G47-G54	4 villas: 15 of 25 marks right, 7 of 9 open and 8 of 22 shut ones found
+doors	things4/v1/{v}.json	things4 rule 1	G111-G120	10 villas: 25 of 33 marks right, 9 of 25 open and 16 of 38 shut ones found
+doors	things4/page/{v}.json	things4 rule 2, villa left out		practice
+doors	page/first/{v}.json	open_doors		practice
+furniture	things4/v2/{v}.json	things4 rule 2	G47-G54	4 villas: 19 of 37 pieces found, 0.71 of 31 boxes right
+furniture	things4/v1/{v}.json	things4 rule 1	G111-G120	10 villas: 40 of 86 pieces found, 44 of 67 boxes right
+furniture	things4/page/{v}.json	things4 rule 2, villa left out		practice
+furniture	page/first/{v}.json	first rule		practice
+upper_furniture	up4/blocks/{v}.json	up4_things	G45-G46 G101-G104	6 villas: 13 of 20 boxes right, 11 of 18 pieces found
+# A new people detector for G111 to G120: put its files in one folder and add one line here, for example: people	people/v4/{v}.people	people version 4	G111-G120	(its test result)
+people	people/v3/{v}.people	people version 3	G101-G109	9 villas: 0.79 of the people in threes called person, 0.32 false people per house
+people	people/v3/b8/h_{n}.d	people version 3		practice
+floor_seen	page/first/{v}.json	shadows		practice

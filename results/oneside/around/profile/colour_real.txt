@@ -1,0 +1,43 @@
+  west   walls   2.6 (79), loud copies   0.2 (50), told apart 0.77
+  east   walls   3.5 (47), loud copies  -0.3 (109), told apart 0.93
+  back   walls   1.7 (98), loud copies   0.0 (245), told apart 0.79
+  front  walls   1.8 (98), loud copies  -0.0 (159), told apart 0.88
+  west   walls   1.3 (98), loud copies   0.1 (56), told apart 0.86
+  east   walls  -0.1 (65), loud copies   0.1 (299), told apart 0.29
+  back   walls
+322 wall places, 563 loud copy places, 63 of them by the neighbour without the outer wall
+                                                          tilt: flat, squared; shape: flat, squared
+nothing added                                                  0.84  0.85  0.91  0.91   | houses under 0.75 with a threshold of their own:   0 %,   0 %
+ripple 1 dB on all walls                                       0.75  0.73  0.89  0.95   | houses under 0.75 with a threshold of their own:  41 %,  40 %
+ripple 2 dB on all walls                                       0.67  0.64  0.82  0.93   | houses under 0.75 with a threshold of their own:  47 %,  46 %
+ripple 3 dB on all walls                                       0.62  0.60  0.78  0.92   | houses under 0.75 with a threshold of their own:  49 %,  49 %
+ripple 5 dB on all walls                                       0.58  0.56  0.76  0.93   | houses under 0.75 with a threshold of their own:  51 %,  51 %
+ripple 1 dB on the outer wall only                             0.79  0.76  0.93  0.97   | houses under 0.75 with a threshold of their own:  37 %,  37 %
+ripple 2 dB on the outer wall only                             0.71  0.67  0.90  0.97   | houses under 0.75 with a threshold of their own:  45 %,  45 %
+ripple 3 dB on the outer wall only                             0.63  0.61  0.89  0.97   | houses under 0.75 with a threshold of their own:  47 %,  47 %
+ripple 5 dB on the outer wall only                             0.61  0.59  0.87  0.97   | houses under 0.75 with a threshold of their own:  45 %,  45 %
+ripple 1 dB on garden wall and neighbour only                  0.81  0.82  0.81  0.82   | houses under 0.75 with a threshold of their own:  21 %,  20 %
+ripple 2 dB on garden wall and neighbour only                  0.78  0.79  0.65  0.66   | houses under 0.75 with a threshold of their own:  35 %,  34 %
+ripple 3 dB on garden wall and neighbour only                  0.75  0.75  0.45  0.45   | houses under 0.75 with a threshold of their own:  41 %,  40 %
+ripple 5 dB on garden wall and neighbour only                  0.71  0.71  0.22  0.22   | houses under 0.75 with a threshold of their own:  49 %,  49 %
+antenna error 0.5 dB per part, the same at all places          0.84  0.83  0.91  0.90   | houses under 0.75 with a threshold of their own:   0 %,   0 %
+antenna error 1 dB per part, the same at all places            0.84  0.81  0.91  0.87   | houses under 0.75 with a threshold of their own:   0 %,   0 %
+antenna error 0.5 dB per part, different at each place         0.83  0.83  0.90  0.90   | houses under 0.75 with a threshold of their own:   0 %,   0 %
+antenna error 1 dB per part, different at each place           0.81  0.81  0.87  0.87   | houses under 0.75 with a threshold of their own:   0 %,   0 %
+noise at -70 dB under the outer wall                           0.68  0.69  0.89  0.89   | houses under 0.75 with a threshold of their own: 100 %, 100 %
+noise at -60 dB under the outer wall                           0.58  0.58  0.82  0.83   | houses under 0.75 with a threshold of their own: 100 %, 100 %
+noise at -55 dB under the outer wall                           0.55  0.55  0.78  0.78   | houses under 0.75 with a threshold of their own: 100 %, 100 %
+damp: once through changes by [ -8.9 -10.  -10.8 -11.4] dB
+outer wall 1.5 times as damp                                   0.99  0.99  0.99  0.99   | houses under 0.75 with a threshold of their own:   0 %,   0 %
+the same, noise at -70 dB                                      0.60  0.60  0.97  0.97   | houses under 0.75 with a threshold of their own: 100 %, 100 %
+ripple 1 dB on all, error 0.5 same + 0.5 by place, noise -70   0.65  0.64  0.87  0.91   | houses under 0.75 with a threshold of their own:  61 %,  60 %
+   and garden wall and neighbour measured on site              0.65  0.64  0.87  0.95   | houses under 0.75 with a threshold of their own:  62 %,  61 %
+ripple 2 dB on all, error 0.5 same + 0.5 by place, noise -70   0.62  0.60  0.80  0.91   | houses under 0.75 with a threshold of their own:  55 %,  55 %
+   and garden wall and neighbour measured on site              0.60  0.59  0.80  0.96   | houses under 0.75 with a threshold of their own:  63 %,  62 %
+ripple 3 dB on all, error 0.5 same + 0.5 by place, noise -70   0.62  0.60  0.74  0.90   | houses under 0.75 with a threshold of their own:  53 %,  53 %
+   and garden wall and neighbour measured on site              0.60  0.59  0.74  0.96   | houses under 0.75 with a threshold of their own:  58 %,  55 %
+60 calculated hollow blocks: ripple (standard deviation of a band part) reflection 2.3 dB, once through 3.0 dB, largest minus smallest part, middle 5.5
+calculated hollow blocks, each wall its own                    0.67  0.65  0.86  0.94   | houses under 0.75 with a threshold of their own:  44 %,  44 %
+   garden wall the same block as the outer wall                0.67  0.66  0.74  0.95   | houses under 0.75 with a threshold of their own:  45 %,  45 %
+   each its own, garden wall and neighbour measured on site    0.69  0.67  0.84  0.98   | houses under 0.75 with a threshold of their own:  43 %,  44 %
+   that, with error 0.5 + 0.5 dB and noise at -70 dB           0.62  0.59  0.79  0.97   | houses under 0.75 with a threshold of their own:  59 %,  56 %

@@ -1,0 +1,1619 @@
+{
+ "status": "simulated",
+ "rule": "pick max S over y>0.3 m, image only",
+ "truth": {
+  "t": 0.2,
+  "eps": 3.5,
+  "delay_m": 0.17416573867739416
+ },
+ "picked": {
+  "t": 0.26,
+  "eps": 4.5,
+  "delay_m": 0.2915,
+  "S": 0.0019057329697575775,
+  "entropy": 7.293071128744122,
+  "scores": {
+   "found_facing": 0.383,
+   "found": 0.21,
+   "ghost": 0.631,
+   "wall_err_m": 0.1,
+   "n_detections": 837,
+   "facing_len_m": 35.3,
+   "perp_len_m": 38.1,
+   "per_wall_found": {
+    "0.0": 1.0,
+    "5.0": 0.136,
+    "12.0": 0.0
+   },
+   "boundary_to_facade_m": 1.9000000000000017,
+   "n_walls_segments": 14
+  },
+  "seconds": 7
+ },
+ "min_entropy_case": {
+  "t": 0.26,
+  "eps": 4.5,
+  "delay_m": 0.2915,
+  "entropy": 7.293071128744122
+ },
+ "top5_S": [
+  {
+   "t": 0.26,
+   "eps": 4.5,
+   "delay_m": 0.2915,
+   "S": 0.0019057329697575775,
+   "found": 0.21,
+   "ghost": 0.631
+  },
+  {
+   "t": 0.26,
+   "eps": 4.25,
+   "delay_m": 0.276,
+   "S": 0.0017526782852240195,
+   "found": 0.267,
+   "ghost": 0.565
+  },
+  {
+   "t": 0.24,
+   "eps": 4.5,
+   "delay_m": 0.2691,
+   "S": 0.0017455858112813611,
+   "found": 0.268,
+   "ghost": 0.383
+  },
+  {
+   "t": 0.26,
+   "eps": 4.0,
+   "delay_m": 0.26,
+   "S": 0.0017151915933137684,
+   "found": 0.254,
+   "ghost": 0.573
+  },
+  {
+   "t": 0.24,
+   "eps": 4.25,
+   "delay_m": 0.2548,
+   "S": 0.0016877866371365381,
+   "found": 0.255,
+   "ghost": 0.525
+  }
+ ],
+ "baseline_grid_truth": {
+  "t": 0.2,
+  "eps": 3.5,
+  "delay_m": 0.1742,
+  "S": 0.0015103071896437298,
+  "entropy": 7.546188598282972,
+  "scores": {
+   "found_facing": 0.516,
+   "found": 0.283,
+   "ghost": 0.061,
+   "wall_err_m": 0.0,
+   "n_detections": 656,
+   "facing_len_m": 35.3,
+   "perp_len_m": 38.1,
+   "per_wall_found": {
+    "0.0": 1.0,
+    "5.0": 0.399,
+    "12.0": 0.157
+   },
+   "boundary_to_facade_m": 2.0000000000000018,
+   "n_walls_segments": 11
+  },
+  "seconds": 6
+ },
+ "runs": [
+  {
+   "t": 0.14,
+   "eps": 2.5,
+   "delay_m": 0.0814,
+   "S": 0.0014489308831420787,
+   "entropy": 7.650649468869196,
+   "scores": {
+    "found_facing": 0.345,
+    "found": 0.189,
+    "ghost": 0.319,
+    "wall_err_m": 0.0,
+    "n_detections": 684,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.0,
+     "12.0": 0.0
+    },
+    "boundary_to_facade_m": 2.120000000000002,
+    "n_walls_segments": 15
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.14,
+   "eps": 2.75,
+   "delay_m": 0.0922,
+   "S": 0.0014615987899266121,
+   "entropy": 7.631037812476477,
+   "scores": {
+    "found_facing": 0.339,
+    "found": 0.186,
+    "ghost": 0.461,
+    "wall_err_m": 0.0,
+    "n_detections": 777,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 0.982,
+     "5.0": 0.0,
+     "12.0": 0.0
+    },
+    "boundary_to_facade_m": 2.100000000000002,
+    "n_walls_segments": 20
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.14,
+   "eps": 3.0,
+   "delay_m": 0.1025,
+   "S": 0.0014761506122962238,
+   "entropy": 7.608115988449317,
+   "scores": {
+    "found_facing": 0.345,
+    "found": 0.189,
+    "ghost": 0.329,
+    "wall_err_m": 0.05,
+    "n_detections": 964,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.0,
+     "12.0": 0.0
+    },
+    "boundary_to_facade_m": 2.100000000000002,
+    "n_walls_segments": 22
+   },
+   "seconds": 6
+  },
+  {
+   "t": 0.14,
+   "eps": 3.25,
+   "delay_m": 0.1124,
+   "S": 0.0014793130630711595,
+   "entropy": 7.604875182576023,
+   "scores": {
+    "found_facing": 0.423,
+    "found": 0.232,
+    "ghost": 0.535,
+    "wall_err_m": 0.05,
+    "n_detections": 1143,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 0.975,
+     "5.0": 0.189,
+     "12.0": 0.09
+    },
+    "boundary_to_facade_m": 2.080000000000002,
+    "n_walls_segments": 24
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.14,
+   "eps": 3.5,
+   "delay_m": 0.1219,
+   "S": 0.0014797757705427338,
+   "entropy": 7.600320442928532,
+   "scores": {
+    "found_facing": 0.404,
+    "found": 0.222,
+    "ghost": 0.449,
+    "wall_err_m": 0.05,
+    "n_detections": 1126,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 0.921,
+     "5.0": 0.189,
+     "12.0": 0.09
+    },
+    "boundary_to_facade_m": 2.080000000000002,
+    "n_walls_segments": 26
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.14,
+   "eps": 3.75,
+   "delay_m": 0.1311,
+   "S": 0.0014934463613855951,
+   "entropy": 7.58669486695184,
+   "scores": {
+    "found_facing": 0.445,
+    "found": 0.245,
+    "ghost": 0.337,
+    "wall_err_m": 0.05,
+    "n_detections": 661,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 0.971,
+     "5.0": 0.189,
+     "12.0": 0.153
+    },
+    "boundary_to_facade_m": 2.060000000000002,
+    "n_walls_segments": 17
+   },
+   "seconds": 5
+  },
+  {
+   "t": 0.14,
+   "eps": 4.0,
+   "delay_m": 0.14,
+   "S": 0.0015175030685651567,
+   "entropy": 7.552554811237491,
+   "scores": {
+    "found_facing": 0.484,
+    "found": 0.266,
+    "ghost": 0.103,
+    "wall_err_m": 0.05,
+    "n_detections": 827,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.285,
+     "12.0": 0.157
+    },
+    "boundary_to_facade_m": 2.060000000000002,
+    "n_walls_segments": 15
+   },
+   "seconds": 3
+  },
+  {
+   "t": 0.14,
+   "eps": 4.25,
+   "delay_m": 0.1486,
+   "S": 0.0015263413420670874,
+   "entropy": 7.538578357664095,
+   "scores": {
+    "found_facing": 0.473,
+    "found": 0.26,
+    "ghost": 0.072,
+    "wall_err_m": 0.0,
+    "n_detections": 460,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.338,
+     "12.0": 0.087
+    },
+    "boundary_to_facade_m": 2.040000000000002,
+    "n_walls_segments": 7
+   },
+   "seconds": 4
+  },
+  {
+   "t": 0.14,
+   "eps": 4.5,
+   "delay_m": 0.157,
+   "S": 0.001520439616863813,
+   "entropy": 7.542578045147651,
+   "scores": {
+    "found_facing": 0.491,
+    "found": 0.27,
+    "ghost": 0.075,
+    "wall_err_m": 0.0,
+    "n_detections": 653,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.404,
+     "12.0": 0.087
+    },
+    "boundary_to_facade_m": 2.040000000000002,
+    "n_walls_segments": 11
+   },
+   "seconds": 4
+  },
+  {
+   "t": 0.16,
+   "eps": 2.5,
+   "delay_m": 0.093,
+   "S": 0.0014617053999760933,
+   "entropy": 7.629761370426179,
+   "scores": {
+    "found_facing": 0.344,
+    "found": 0.189,
+    "ghost": 0.387,
+    "wall_err_m": 0.05,
+    "n_detections": 948,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 0.996,
+     "5.0": 0.0,
+     "12.0": 0.0
+    },
+    "boundary_to_facade_m": 2.100000000000002,
+    "n_walls_segments": 22
+   },
+   "seconds": 4
+  },
+  {
+   "t": 0.16,
+   "eps": 2.75,
+   "delay_m": 0.1053,
+   "S": 0.0014928179139216465,
+   "entropy": 7.596996220527121,
+   "scores": {
+    "found_facing": 0.398,
+    "found": 0.219,
+    "ghost": 0.473,
+    "wall_err_m": 0.05,
+    "n_detections": 947,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.189,
+     "12.0": 0.0
+    },
+    "boundary_to_facade_m": 2.080000000000002,
+    "n_walls_segments": 25
+   },
+   "seconds": 4
+  },
+  {
+   "t": 0.16,
+   "eps": 3.0,
+   "delay_m": 0.1171,
+   "S": 0.0014756545229452462,
+   "entropy": 7.605105475898691,
+   "scores": {
+    "found_facing": 0.422,
+    "found": 0.232,
+    "ghost": 0.452,
+    "wall_err_m": 0.05,
+    "n_detections": 1167,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 0.971,
+     "5.0": 0.189,
+     "12.0": 0.09
+    },
+    "boundary_to_facade_m": 2.080000000000002,
+    "n_walls_segments": 26
+   },
+   "seconds": 4
+  },
+  {
+   "t": 0.16,
+   "eps": 3.25,
+   "delay_m": 0.1284,
+   "S": 0.0014886377602218025,
+   "entropy": 7.590187060022048,
+   "scores": {
+    "found_facing": 0.439,
+    "found": 0.241,
+    "ghost": 0.39,
+    "wall_err_m": 0.05,
+    "n_detections": 713,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 0.953,
+     "5.0": 0.189,
+     "12.0": 0.153
+    },
+    "boundary_to_facade_m": 2.060000000000002,
+    "n_walls_segments": 18
+   },
+   "seconds": 4
+  },
+  {
+   "t": 0.16,
+   "eps": 3.5,
+   "delay_m": 0.1393,
+   "S": 0.001516003110443494,
+   "entropy": 7.554493767576993,
+   "scores": {
+    "found_facing": 0.485,
+    "found": 0.266,
+    "ghost": 0.098,
+    "wall_err_m": 0.05,
+    "n_detections": 793,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.289,
+     "12.0": 0.157
+    },
+    "boundary_to_facade_m": 2.060000000000002,
+    "n_walls_segments": 15
+   },
+   "seconds": 4
+  },
+  {
+   "t": 0.16,
+   "eps": 3.75,
+   "delay_m": 0.1498,
+   "S": 0.0015264611946411168,
+   "entropy": 7.53820026253482,
+   "scores": {
+    "found_facing": 0.44,
+    "found": 0.242,
+    "ghost": 0.076,
+    "wall_err_m": 0.0,
+    "n_detections": 433,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.338,
+     "12.0": 0.0
+    },
+    "boundary_to_facade_m": 2.040000000000002,
+    "n_walls_segments": 6
+   },
+   "seconds": 4
+  },
+  {
+   "t": 0.16,
+   "eps": 4.0,
+   "delay_m": 0.16,
+   "S": 0.0015156552323474957,
+   "entropy": 7.545544287420667,
+   "scores": {
+    "found_facing": 0.464,
+    "found": 0.255,
+    "ghost": 0.073,
+    "wall_err_m": 0.0,
+    "n_detections": 674,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.307,
+     "12.0": 0.087
+    },
+    "boundary_to_facade_m": 2.040000000000002,
+    "n_walls_segments": 9
+   },
+   "seconds": 4
+  },
+  {
+   "t": 0.16,
+   "eps": 4.25,
+   "delay_m": 0.1698,
+   "S": 0.001508067689930486,
+   "entropy": 7.549501009223496,
+   "scores": {
+    "found_facing": 0.517,
+    "found": 0.284,
+    "ghost": 0.083,
+    "wall_err_m": 0.0,
+    "n_detections": 481,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.408,
+     "12.0": 0.153
+    },
+    "boundary_to_facade_m": 2.020000000000002,
+    "n_walls_segments": 7
+   },
+   "seconds": 4
+  },
+  {
+   "t": 0.16,
+   "eps": 4.5,
+   "delay_m": 0.1794,
+   "S": 0.0015168012070994731,
+   "entropy": 7.538430252035628,
+   "scores": {
+    "found_facing": 0.517,
+    "found": 0.284,
+    "ghost": 0.056,
+    "wall_err_m": 0.0,
+    "n_detections": 710,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.399,
+     "12.0": 0.16
+    },
+    "boundary_to_facade_m": 2.0000000000000018,
+    "n_walls_segments": 11
+   },
+   "seconds": 3
+  },
+  {
+   "t": 0.18,
+   "eps": 2.5,
+   "delay_m": 0.1046,
+   "S": 0.0014908092507849822,
+   "entropy": 7.5977324514861255,
+   "scores": {
+    "found_facing": 0.398,
+    "found": 0.219,
+    "ghost": 0.413,
+    "wall_err_m": 0.05,
+    "n_detections": 847,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.189,
+     "12.0": 0.0
+    },
+    "boundary_to_facade_m": 2.100000000000002,
+    "n_walls_segments": 23
+   },
+   "seconds": 3
+  },
+  {
+   "t": 0.18,
+   "eps": 2.75,
+   "delay_m": 0.1185,
+   "S": 0.0014767441301177964,
+   "entropy": 7.603783936624794,
+   "scores": {
+    "found_facing": 0.421,
+    "found": 0.231,
+    "ghost": 0.466,
+    "wall_err_m": 0.05,
+    "n_detections": 1134,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 0.968,
+     "5.0": 0.189,
+     "12.0": 0.09
+    },
+    "boundary_to_facade_m": 2.080000000000002,
+    "n_walls_segments": 26
+   },
+   "seconds": 5
+  },
+  {
+   "t": 0.18,
+   "eps": 3.0,
+   "delay_m": 0.1318,
+   "S": 0.001498290628909483,
+   "entropy": 7.578449899482909,
+   "scores": {
+    "found_facing": 0.435,
+    "found": 0.239,
+    "ghost": 0.347,
+    "wall_err_m": 0.05,
+    "n_detections": 657,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 0.942,
+     "5.0": 0.189,
+     "12.0": 0.153
+    },
+    "boundary_to_facade_m": 2.060000000000002,
+    "n_walls_segments": 17
+   },
+   "seconds": 4
+  },
+  {
+   "t": 0.18,
+   "eps": 3.25,
+   "delay_m": 0.1445,
+   "S": 0.0015243449003827835,
+   "entropy": 7.542650451859955,
+   "scores": {
+    "found_facing": 0.474,
+    "found": 0.26,
+    "ghost": 0.164,
+    "wall_err_m": 0.05,
+    "n_detections": 788,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.342,
+     "12.0": 0.087
+    },
+    "boundary_to_facade_m": 2.040000000000002,
+    "n_walls_segments": 13
+   },
+   "seconds": 4
+  },
+  {
+   "t": 0.18,
+   "eps": 3.5,
+   "delay_m": 0.1567,
+   "S": 0.0015207200410820702,
+   "entropy": 7.542413576395621,
+   "scores": {
+    "found_facing": 0.49,
+    "found": 0.269,
+    "ghost": 0.075,
+    "wall_err_m": 0.0,
+    "n_detections": 651,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.399,
+     "12.0": 0.087
+    },
+    "boundary_to_facade_m": 2.040000000000002,
+    "n_walls_segments": 11
+   },
+   "seconds": 5
+  },
+  {
+   "t": 0.18,
+   "eps": 3.75,
+   "delay_m": 0.1686,
+   "S": 0.0015078933872403502,
+   "entropy": 7.549889068528089,
+   "scores": {
+    "found_facing": 0.517,
+    "found": 0.284,
+    "ghost": 0.083,
+    "wall_err_m": 0.0,
+    "n_detections": 481,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.408,
+     "12.0": 0.153
+    },
+    "boundary_to_facade_m": 2.020000000000002,
+    "n_walls_segments": 7
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.18,
+   "eps": 4.0,
+   "delay_m": 0.18,
+   "S": 0.0015181563607279903,
+   "entropy": 7.537060555643332,
+   "scores": {
+    "found_facing": 0.517,
+    "found": 0.284,
+    "ghost": 0.056,
+    "wall_err_m": 0.0,
+    "n_detections": 710,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.399,
+     "12.0": 0.16
+    },
+    "boundary_to_facade_m": 2.0000000000000018,
+    "n_walls_segments": 11
+   },
+   "seconds": 5
+  },
+  {
+   "t": 0.18,
+   "eps": 4.25,
+   "delay_m": 0.1911,
+   "S": 0.0015392268071863103,
+   "entropy": 7.51467215305326,
+   "scores": {
+    "found_facing": 0.465,
+    "found": 0.255,
+    "ghost": 0.076,
+    "wall_err_m": 0.0,
+    "n_detections": 527,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.215,
+     "12.0": 0.16
+    },
+    "boundary_to_facade_m": 2.0000000000000018,
+    "n_walls_segments": 10
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.18,
+   "eps": 4.5,
+   "delay_m": 0.2018,
+   "S": 0.0015495400523200785,
+   "entropy": 7.503512501278425,
+   "scores": {
+    "found_facing": 0.543,
+    "found": 0.298,
+    "ghost": 0.327,
+    "wall_err_m": 0.0,
+    "n_detections": 823,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.386,
+     "12.0": 0.24
+    },
+    "boundary_to_facade_m": 2.0000000000000018,
+    "n_walls_segments": 17
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.2,
+   "eps": 2.5,
+   "delay_m": 0.1162,
+   "S": 0.0014750419771838213,
+   "entropy": 7.605805651152716,
+   "scores": {
+    "found_facing": 0.429,
+    "found": 0.236,
+    "ghost": 0.446,
+    "wall_err_m": 0.05,
+    "n_detections": 1212,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 0.993,
+     "5.0": 0.189,
+     "12.0": 0.09
+    },
+    "boundary_to_facade_m": 2.080000000000002,
+    "n_walls_segments": 26
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.2,
+   "eps": 2.75,
+   "delay_m": 0.1317,
+   "S": 0.0014981105125122822,
+   "entropy": 7.579481913616313,
+   "scores": {
+    "found_facing": 0.438,
+    "found": 0.24,
+    "ghost": 0.343,
+    "wall_err_m": 0.05,
+    "n_detections": 656,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 0.95,
+     "5.0": 0.189,
+     "12.0": 0.153
+    },
+    "boundary_to_facade_m": 2.060000000000002,
+    "n_walls_segments": 17
+   },
+   "seconds": 6
+  },
+  {
+   "t": 0.2,
+   "eps": 3.0,
+   "delay_m": 0.1464,
+   "S": 0.0015261351563682648,
+   "entropy": 7.540156775139433,
+   "scores": {
+    "found_facing": 0.473,
+    "found": 0.26,
+    "ghost": 0.073,
+    "wall_err_m": 0.0,
+    "n_detections": 436,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.338,
+     "12.0": 0.087
+    },
+    "boundary_to_facade_m": 2.040000000000002,
+    "n_walls_segments": 6
+   },
+   "seconds": 6
+  },
+  {
+   "t": 0.2,
+   "eps": 3.25,
+   "delay_m": 0.1606,
+   "S": 0.0015151471104683327,
+   "entropy": 7.546143166862733,
+   "scores": {
+    "found_facing": 0.464,
+    "found": 0.255,
+    "ghost": 0.072,
+    "wall_err_m": 0.0,
+    "n_detections": 666,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.307,
+     "12.0": 0.087
+    },
+    "boundary_to_facade_m": 2.040000000000002,
+    "n_walls_segments": 9
+   },
+   "seconds": 6
+  },
+  {
+   "t": 0.2,
+   "eps": 3.5,
+   "delay_m": 0.1742,
+   "S": 0.0015103071896437298,
+   "entropy": 7.546188598282972,
+   "scores": {
+    "found_facing": 0.516,
+    "found": 0.283,
+    "ghost": 0.061,
+    "wall_err_m": 0.0,
+    "n_detections": 656,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.399,
+     "12.0": 0.157
+    },
+    "boundary_to_facade_m": 2.0000000000000018,
+    "n_walls_segments": 11
+   },
+   "seconds": 6
+  },
+  {
+   "t": 0.2,
+   "eps": 3.75,
+   "delay_m": 0.1873,
+   "S": 0.0015329096793419209,
+   "entropy": 7.521887434247648,
+   "scores": {
+    "found_facing": 0.519,
+    "found": 0.285,
+    "ghost": 0.083,
+    "wall_err_m": 0.0,
+    "n_detections": 482,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.404,
+     "12.0": 0.16
+    },
+    "boundary_to_facade_m": 2.0000000000000018,
+    "n_walls_segments": 7
+   },
+   "seconds": 6
+  },
+  {
+   "t": 0.2,
+   "eps": 4.0,
+   "delay_m": 0.2,
+   "S": 0.0015484199294059108,
+   "entropy": 7.5039860372325204,
+   "scores": {
+    "found_facing": 0.545,
+    "found": 0.299,
+    "ghost": 0.342,
+    "wall_err_m": 0.0,
+    "n_detections": 855,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.386,
+     "12.0": 0.243
+    },
+    "boundary_to_facade_m": 2.0000000000000018,
+    "n_walls_segments": 18
+   },
+   "seconds": 6
+  },
+  {
+   "t": 0.2,
+   "eps": 4.25,
+   "delay_m": 0.2123,
+   "S": 0.0015496003608778466,
+   "entropy": 7.505902577278549,
+   "scores": {
+    "found_facing": 0.486,
+    "found": 0.267,
+    "ghost": 0.319,
+    "wall_err_m": 0.05,
+    "n_detections": 706,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.285,
+     "12.0": 0.163
+    },
+    "boundary_to_facade_m": 1.9800000000000018,
+    "n_walls_segments": 12
+   },
+   "seconds": 6
+  },
+  {
+   "t": 0.2,
+   "eps": 4.5,
+   "delay_m": 0.2243,
+   "S": 0.0015549889534183811,
+   "entropy": 7.49866931947288,
+   "scores": {
+    "found_facing": 0.512,
+    "found": 0.281,
+    "ghost": 0.403,
+    "wall_err_m": 0.05,
+    "n_detections": 692,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.373,
+     "12.0": 0.167
+    },
+    "boundary_to_facade_m": 1.9600000000000017,
+    "n_walls_segments": 10
+   },
+   "seconds": 6
+  },
+  {
+   "t": 0.22,
+   "eps": 2.5,
+   "delay_m": 0.1279,
+   "S": 0.0014886752212008802,
+   "entropy": 7.5907815784569665,
+   "scores": {
+    "found_facing": 0.438,
+    "found": 0.24,
+    "ghost": 0.377,
+    "wall_err_m": 0.05,
+    "n_detections": 740,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 0.95,
+     "5.0": 0.189,
+     "12.0": 0.153
+    },
+    "boundary_to_facade_m": 2.060000000000002,
+    "n_walls_segments": 18
+   },
+   "seconds": 8
+  },
+  {
+   "t": 0.22,
+   "eps": 2.75,
+   "delay_m": 0.1448,
+   "S": 0.0015248698982156604,
+   "entropy": 7.54210945422898,
+   "scores": {
+    "found_facing": 0.473,
+    "found": 0.26,
+    "ghost": 0.096,
+    "wall_err_m": 0.05,
+    "n_detections": 731,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.338,
+     "12.0": 0.087
+    },
+    "boundary_to_facade_m": 2.040000000000002,
+    "n_walls_segments": 12
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.22,
+   "eps": 3.0,
+   "delay_m": 0.1611,
+   "S": 0.0015145888099671648,
+   "entropy": 7.546625126351963,
+   "scores": {
+    "found_facing": 0.464,
+    "found": 0.255,
+    "ghost": 0.072,
+    "wall_err_m": 0.0,
+    "n_detections": 667,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.307,
+     "12.0": 0.087
+    },
+    "boundary_to_facade_m": 2.040000000000002,
+    "n_walls_segments": 9
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.22,
+   "eps": 3.25,
+   "delay_m": 0.1766,
+   "S": 0.0015134903722607692,
+   "entropy": 7.542947652091726,
+   "scores": {
+    "found_facing": 0.516,
+    "found": 0.283,
+    "ghost": 0.06,
+    "wall_err_m": 0.0,
+    "n_detections": 663,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.399,
+     "12.0": 0.157
+    },
+    "boundary_to_facade_m": 2.0000000000000018,
+    "n_walls_segments": 11
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.22,
+   "eps": 3.5,
+   "delay_m": 0.1916,
+   "S": 0.0015403157326127328,
+   "entropy": 7.513752102538435,
+   "scores": {
+    "found_facing": 0.516,
+    "found": 0.283,
+    "ghost": 0.07,
+    "wall_err_m": 0.0,
+    "n_detections": 569,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.395,
+     "12.0": 0.16
+    },
+    "boundary_to_facade_m": 2.0000000000000018,
+    "n_walls_segments": 12
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.22,
+   "eps": 3.75,
+   "delay_m": 0.206,
+   "S": 0.001549781396985652,
+   "entropy": 7.5038142060683555,
+   "scores": {
+    "found_facing": 0.512,
+    "found": 0.281,
+    "ghost": 0.104,
+    "wall_err_m": 0.05,
+    "n_detections": 461,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.377,
+     "12.0": 0.163
+    },
+    "boundary_to_facade_m": 1.9800000000000018,
+    "n_walls_segments": 6
+   },
+   "seconds": 8
+  },
+  {
+   "t": 0.22,
+   "eps": 4.0,
+   "delay_m": 0.22,
+   "S": 0.0015508359569499485,
+   "entropy": 7.503999570562986,
+   "scores": {
+    "found_facing": 0.512,
+    "found": 0.281,
+    "ghost": 0.401,
+    "wall_err_m": 0.05,
+    "n_detections": 689,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.373,
+     "12.0": 0.167
+    },
+    "boundary_to_facade_m": 1.9800000000000018,
+    "n_walls_segments": 10
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.22,
+   "eps": 4.25,
+   "delay_m": 0.2335,
+   "S": 0.0015774339159581065,
+   "entropy": 7.473853319481867,
+   "scores": {
+    "found_facing": 0.512,
+    "found": 0.281,
+    "ghost": 0.444,
+    "wall_err_m": 0.05,
+    "n_detections": 743,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.39,
+     "12.0": 0.153
+    },
+    "boundary_to_facade_m": 1.9600000000000017,
+    "n_walls_segments": 9
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.22,
+   "eps": 4.5,
+   "delay_m": 0.2467,
+   "S": 0.001640734057683875,
+   "entropy": 7.413729533080174,
+   "scores": {
+    "found_facing": 0.459,
+    "found": 0.252,
+    "ghost": 0.34,
+    "wall_err_m": 0.1,
+    "n_detections": 630,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.206,
+     "12.0": 0.15
+    },
+    "boundary_to_facade_m": 1.9400000000000017,
+    "n_walls_segments": 10
+   },
+   "seconds": 6
+  },
+  {
+   "t": 0.24,
+   "eps": 2.5,
+   "delay_m": 0.1395,
+   "S": 0.0015163006177703814,
+   "entropy": 7.554059979370937,
+   "scores": {
+    "found_facing": 0.485,
+    "found": 0.266,
+    "ghost": 0.103,
+    "wall_err_m": 0.05,
+    "n_detections": 827,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.289,
+     "12.0": 0.157
+    },
+    "boundary_to_facade_m": 2.060000000000002,
+    "n_walls_segments": 15
+   },
+   "seconds": 6
+  },
+  {
+   "t": 0.24,
+   "eps": 2.75,
+   "delay_m": 0.158,
+   "S": 0.0015188126820451968,
+   "entropy": 7.543617026676454,
+   "scores": {
+    "found_facing": 0.467,
+    "found": 0.256,
+    "ghost": 0.075,
+    "wall_err_m": 0.0,
+    "n_detections": 652,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.316,
+     "12.0": 0.087
+    },
+    "boundary_to_facade_m": 2.040000000000002,
+    "n_walls_segments": 10
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.24,
+   "eps": 3.0,
+   "delay_m": 0.1757,
+   "S": 0.0015119687951424515,
+   "entropy": 7.544268156427347,
+   "scores": {
+    "found_facing": 0.516,
+    "found": 0.283,
+    "ghost": 0.061,
+    "wall_err_m": 0.0,
+    "n_detections": 661,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.399,
+     "12.0": 0.157
+    },
+    "boundary_to_facade_m": 2.0000000000000018,
+    "n_walls_segments": 11
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.24,
+   "eps": 3.25,
+   "delay_m": 0.1927,
+   "S": 0.0015417726929589067,
+   "entropy": 7.511961187370547,
+   "scores": {
+    "found_facing": 0.501,
+    "found": 0.275,
+    "ghost": 0.345,
+    "wall_err_m": 0.0,
+    "n_detections": 797,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.342,
+     "12.0": 0.16
+    },
+    "boundary_to_facade_m": 2.0000000000000018,
+    "n_walls_segments": 14
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.24,
+   "eps": 3.5,
+   "delay_m": 0.209,
+   "S": 0.0015494644635058452,
+   "entropy": 7.504715989298702,
+   "scores": {
+    "found_facing": 0.427,
+    "found": 0.234,
+    "ghost": 0.102,
+    "wall_err_m": 0.05,
+    "n_detections": 440,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.18,
+     "12.0": 0.083
+    },
+    "boundary_to_facade_m": 1.9800000000000018,
+    "n_walls_segments": 5
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.24,
+   "eps": 3.75,
+   "delay_m": 0.2248,
+   "S": 0.0015560803046037834,
+   "entropy": 7.497670244978069,
+   "scores": {
+    "found_facing": 0.514,
+    "found": 0.282,
+    "ghost": 0.39,
+    "wall_err_m": 0.05,
+    "n_detections": 679,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.377,
+     "12.0": 0.167
+    },
+    "boundary_to_facade_m": 1.9600000000000017,
+    "n_walls_segments": 10
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.24,
+   "eps": 4.0,
+   "delay_m": 0.24,
+   "S": 0.0016043881333491494,
+   "entropy": 7.44639930385477,
+   "scores": {
+    "found_facing": 0.47,
+    "found": 0.258,
+    "ghost": 0.476,
+    "wall_err_m": 0.05,
+    "n_detections": 723,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.136,
+     "12.0": 0.233
+    },
+    "boundary_to_facade_m": 1.9600000000000017,
+    "n_walls_segments": 8
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.24,
+   "eps": 4.25,
+   "delay_m": 0.2548,
+   "S": 0.0016877866371365381,
+   "entropy": 7.374090867105237,
+   "scores": {
+    "found_facing": 0.464,
+    "found": 0.255,
+    "ghost": 0.525,
+    "wall_err_m": 0.1,
+    "n_detections": 889,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.197,
+     "12.0": 0.17
+    },
+    "boundary_to_facade_m": 1.9400000000000017,
+    "n_walls_segments": 14
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.24,
+   "eps": 4.5,
+   "delay_m": 0.2691,
+   "S": 0.0017455858112813611,
+   "entropy": 7.323134953631664,
+   "scores": {
+    "found_facing": 0.489,
+    "found": 0.268,
+    "ghost": 0.383,
+    "wall_err_m": 0.1,
+    "n_detections": 639,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.193,
+     "12.0": 0.24
+    },
+    "boundary_to_facade_m": 1.9200000000000017,
+    "n_walls_segments": 12
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.26,
+   "eps": 2.5,
+   "delay_m": 0.1511,
+   "S": 0.0015259717314738085,
+   "entropy": 7.5383879136815,
+   "scores": {
+    "found_facing": 0.455,
+    "found": 0.25,
+    "ghost": 0.095,
+    "wall_err_m": 0.0,
+    "n_detections": 431,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.39,
+     "12.0": 0.0
+    },
+    "boundary_to_facade_m": 2.040000000000002,
+    "n_walls_segments": 6
+   },
+   "seconds": 5
+  },
+  {
+   "t": 0.26,
+   "eps": 2.75,
+   "delay_m": 0.1712,
+   "S": 0.0015085189513506805,
+   "entropy": 7.5488061789957595,
+   "scores": {
+    "found_facing": 0.517,
+    "found": 0.284,
+    "ghost": 0.083,
+    "wall_err_m": 0.0,
+    "n_detections": 481,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.408,
+     "12.0": 0.153
+    },
+    "boundary_to_facade_m": 2.0000000000000018,
+    "n_walls_segments": 7
+   },
+   "seconds": 6
+  },
+  {
+   "t": 0.26,
+   "eps": 3.0,
+   "delay_m": 0.1903,
+   "S": 0.0015377547112622513,
+   "entropy": 7.516032595100009,
+   "scores": {
+    "found_facing": 0.465,
+    "found": 0.255,
+    "ghost": 0.08,
+    "wall_err_m": 0.0,
+    "n_detections": 502,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.215,
+     "12.0": 0.16
+    },
+    "boundary_to_facade_m": 2.0000000000000018,
+    "n_walls_segments": 9
+   },
+   "seconds": 8
+  },
+  {
+   "t": 0.26,
+   "eps": 3.25,
+   "delay_m": 0.2087,
+   "S": 0.0015494252842622018,
+   "entropy": 7.504744785189738,
+   "scores": {
+    "found_facing": 0.452,
+    "found": 0.248,
+    "ghost": 0.098,
+    "wall_err_m": 0.05,
+    "n_detections": 460,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.268,
+     "12.0": 0.083
+    },
+    "boundary_to_facade_m": 1.9800000000000018,
+    "n_walls_segments": 6
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.26,
+   "eps": 3.5,
+   "delay_m": 0.2264,
+   "S": 0.0015589459687361143,
+   "entropy": 7.494555368532836,
+   "scores": {
+    "found_facing": 0.515,
+    "found": 0.283,
+    "ghost": 0.098,
+    "wall_err_m": 0.05,
+    "n_detections": 460,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.382,
+     "12.0": 0.167
+    },
+    "boundary_to_facade_m": 1.9600000000000017,
+    "n_walls_segments": 6
+   },
+   "seconds": 8
+  },
+  {
+   "t": 0.26,
+   "eps": 3.75,
+   "delay_m": 0.2435,
+   "S": 0.001622685742898697,
+   "entropy": 7.429586841709101,
+   "scores": {
+    "found_facing": 0.439,
+    "found": 0.241,
+    "ghost": 0.445,
+    "wall_err_m": 0.05,
+    "n_detections": 723,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.132,
+     "12.0": 0.153
+    },
+    "boundary_to_facade_m": 1.9600000000000017,
+    "n_walls_segments": 8
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.26,
+   "eps": 4.0,
+   "delay_m": 0.26,
+   "S": 0.0017151915933137684,
+   "entropy": 7.350672492213583,
+   "scores": {
+    "found_facing": 0.463,
+    "found": 0.254,
+    "ghost": 0.573,
+    "wall_err_m": 0.1,
+    "n_detections": 874,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.193,
+     "12.0": 0.17
+    },
+    "boundary_to_facade_m": 1.9400000000000017,
+    "n_walls_segments": 14
+   },
+   "seconds": 8
+  },
+  {
+   "t": 0.26,
+   "eps": 4.25,
+   "delay_m": 0.276,
+   "S": 0.0017526782852240195,
+   "entropy": 7.316149037659317,
+   "scores": {
+    "found_facing": 0.486,
+    "found": 0.267,
+    "ghost": 0.565,
+    "wall_err_m": 0.1,
+    "n_detections": 901,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.189,
+     "12.0": 0.237
+    },
+    "boundary_to_facade_m": 1.9200000000000017,
+    "n_walls_segments": 15
+   },
+   "seconds": 7
+  },
+  {
+   "t": 0.26,
+   "eps": 4.5,
+   "delay_m": 0.2915,
+   "S": 0.0019057329697575775,
+   "entropy": 7.293071128744122,
+   "scores": {
+    "found_facing": 0.383,
+    "found": 0.21,
+    "ghost": 0.631,
+    "wall_err_m": 0.1,
+    "n_detections": 837,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+     "0.0": 1.0,
+     "5.0": 0.136,
+     "12.0": 0.0
+    },
+    "boundary_to_facade_m": 1.9000000000000017,
+    "n_walls_segments": 14
+   },
+   "seconds": 7
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+  score #1: shown 0.00, random lines of the same lengths 0.00, excess +0.00, 0.0 m
+G504 base                           shown 0.00 wrong 0.00,   0.0 m drawn
+  score #2: shown 0.00, random lines of the same lengths 0.00, excess +0.00, 0.0 m
+G504 run 0.4 m                      shown 0.00 wrong 0.00,   0.0 m drawn | change +0.00 +0.00
+  score #3: shown 0.00, random lines of the same lengths 0.00, excess +0.00, 0.0 m
+G504 run 1.2 m                      shown 0.00 wrong 0.00,   0.0 m drawn | change +0.00 +0.00
+  score #4: shown 0.00, random lines of the same lengths 0.00, excess +0.00, 0.0 m
+G504 far half -3 dB                 shown 0.00 wrong 0.00,   0.0 m drawn | change +0.00 +0.00
+  score #5: shown 0.00, random lines of the same lengths 0.00, excess +0.00, 0.0 m
+G504 depth +5.7 cm                  shown 0.00 wrong 0.00,   0.0 m drawn | change +0.00 +0.00
+  score #6: shown 0.00, random lines of the same lengths 0.00, excess +0.00, 0.0 m
+G504 control mirrored front-back    shown 0.00 wrong 0.00,   0.0 m drawn | control FAILS as it should
+  score #7: shown 0.00, random lines of the same lengths 0.00, excess +0.00, 0.0 m
+G504 control sides swapped          shown 0.00 wrong 0.00,   0.0 m drawn | control FAILS as it should
+  score #8: shown 0.00, random lines of the same lengths 0.00, excess +0.00, 0.0 m
+G504 control walls moved 2.5 m      shown 0.00 wrong 0.00,   0.0 m drawn | control FAILS as it should
+  score #9: shown 0.82, random lines of the same lengths 0.50, excess +0.32, 274.9 m
+G504 control tones shuffled         shown 0.82 wrong 0.89, 274.9 m drawn | control SCORES OVER 0.10
+G504 control random lines (mean 200) shown 0.00 wrong 0.00,   0.0 m drawn | control FAILS as it should
+G504 random lines: 95th percentile shown 0.00

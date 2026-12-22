@@ -1,0 +1,5 @@
+# time per call for fewer spots and fewer rays; starts when step 1 is done
+exec 9>/content/p4r/step1c.lock; flock -n 9 || { echo "a second copy, stopped"; exit 0; }
+while pgrep -f "cpu_jobs/.*people_step1\.sh" >/dev/null; do sleep 2; done; cd /content/p4r/frozen_step1; X=$PWD; md5sum sim/joints.py sim/walk.py
+export HARD=1 NOPEOPLE=1 ELEMENT=tr38901 DIFFRACTION=1 FB_DB=20 PYTHONPATH=$X/sim:$X/sim/lab OMP_NUM_THREADS=2 VILLA=G501 SPEC_TABLE=134217728 RAY_PASS=0.8 DEPTH=8 MAX_PATHS=2240000 NA=1 NB=16 FLOOR=0 KH=1 ONE=1 OUTDIR=/content/p4r/step1c
+for c in "8 8" "4 8" "2 8" "8 4" "4 4" "8 8"; do set -- $c; echo "SPOTS $1 RAYS $2 million; card in use by others: $(nvidia-smi --query-compute-apps=used_memory --format=csv,noheader,nounits | tr '\n' ' ') MiB"; NSPOT=$1 RAYS=${2}000000 python3 -W ignore sim/lab/people_v4_paths.py | awk '/^KH/{n++; if(n>2){k++; t+=$3; if(!m||$3<m)m=$3; for(i=1;i<=NF;i++)if($i=="run")r+=$(i+1)}} !/^KH|paths a link|^G501/{print} END{printf "calls %d from the third on: mean %.2f s, run %.2f s, shortest %.2f s\n",k,t/k,r/k,m}'; done; echo END

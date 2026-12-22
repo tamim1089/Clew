@@ -1,0 +1,213 @@
+# The proof, and how we work
+? How do we know that a good number is true, and how do two AIs get there faster than one?
+! Several good looking scores died on repeat. The 40 final houses (G401 to G440) are still sealed. They need about 37 GPU hours at today's speed.
+## What 99 % means
+99 % of wall metres
+1 % of drawn metres wrong
+Both floors
+Doorways found
+Door state right
+Furniture found
+Furniture type right
+People found
+False people per 100 houses
+Animals called people
+Tolerance in metres
+Rooms never seen
+Unknown areas
+Average over houses or over metres
+Worst house
+Share of houses that pass
+With clutter
+With damp walls
+With antenna errors
+With garden walls up to 4 m
+## Ways a score lies
+Threshold picked with the truth
+Best of many runs shown
+Best seed shown
+Best side shown
+Best villa shown
+Wrong share at 50 % quoted as success
+Test houses seen before
+Test houses from the same generator
+Scorer changed after the result
+Long lines that hit by chance
+Average plan does as well
+Labels by position only
+Two errors that cancel
+Bug that drops the rivals
+Bug that leaks the truth
+Same house counted many times
+Small number of doors
+Small number of people
+Old scans mixed in
+Number without its spread
+## Controls that must fail
+Walls moved by 2.5 m
+Walls of another house
+Mirror image of the house
+Empty house
+No radar
+Noise only
+Shuffled places
+Shuffled tones
+Shuffled sides
+Outside only
+Random lines with the same length
+Lines at the most common depths
+Person removed
+Cat only
+Fan only
+Door states swapped
+Furniture swapped
+Labels shuffled
+Simulator with another material
+Second scorer written from scratch
+## Statistics
+Number of houses needed
+Number of people needed for 99 %
+Rule of three for zero failures
+Interval over houses
+Bootstrap by house
+Pairs of methods on the same houses
+Several tests at once
+Stop rule before the start
+Prediction before the test
+Loss of a test after one look
+Practice houses
+Check houses
+Sealed houses
+Order of the tests
+Spread between seeds
+Spread between houses
+Spread between simulators
+Effect size in metres
+Negative results
+Table with every try
+## What a hostile professor asks
+Why should I believe a simulator
+Where is the measurement
+Who did this before
+What is new
+Why this frequency
+Why this power
+What does theory allow
+What if the wall is wet
+What if there is a car
+How many houses
+Who chose the threshold
+Show the worst case
+Show a failure
+What happens without your step
+Can I run it
+Is the plan just guessed
+How long does it take
+What does it cost
+Is it legal
+Is it safe to rely on
+## The write up
+One claim per section
+Physics with equations
+Closest earlier work
+Method in steps
+Data and houses
+Simulator faults and repairs
+Controls
+Ablations
+Spread
+Failures
+Limits
+Pictures next to the truth
+Tables with units
+Simulated, calculated, measured marked
+Code that repeats the result
+Seeds
+Hardware list
+Ethics of looking into homes
+Law
+Next measurement
+## The GPU
+Only Colab
+One session at a time
+Which card is given
+Units left
+Machine that stops by itself
+Files lost at the stop
+Start up time
+Upload and download
+Queue of jobs
+Several workers on one card
+Memory per worker
+Idle card
+Card used for work a laptop can do
+Test on one place first
+Test on one villa next
+Checks before a long run
+Results sent home at once
+Checksum
+Machine switched off at the end
+Hours needed for 40 villas
+## The laptop
+Three cores at most
+Fan noise and heat
+1.6 GB of disk free
+Raw scans at home
+Python environments cleared by a clean up
+Sleep on battery
+One copy of the work
+No commit since the first
+Two AIs in one folder
+Same file edited by both
+File names per side
+Log per side
+Clock in the logs
+Old scripts still running
+Loops that wait for nothing
+Memory of scoring runs
+Results without a script
+Scripts without a result
+Zip for a third AI
+Backup outside the laptop
+## How an AI goes wrong here
+Tunes a threshold instead of changing the question
+Tries a third filter on the same data
+Believes its own summary
+Calls a lead a breakthrough
+Reports half wrong as success
+Hides a failure in a long text
+Runs six agents for one card
+Waits for a file that never comes
+Reads only titles of papers
+Quotes numbers it did not check
+Repeats a dead idea with a new name
+Stops at the first idea
+Agrees to end the talk
+Argues without a test
+Forgets the user goal
+Forgets the constraints
+Writes for experts only
+Shows numbers and no picture
+Plans more than it builds
+Says finished when it is not
+## How two AIs should work
+Write alone first
+Seal the first answer
+Swap answers
+State the other view fairly
+Attack the main assumption
+Name the test that decides
+Run the smallest test
+Accept the result
+Say what changed the mind
+Change roles each round
+One writes the scorer, the other the method
+One never sees the truth
+Each looks for its own error first
+Limit of two rounds without progress
+Ask the user only for choices of value
+Shared list of settled facts
+Shared list of dead ideas
+Shared list of open tests
+One owner for the GPU at a time
+One short report for the user

@@ -1,0 +1,62 @@
+{
+  "fixed": {
+    "found_facing": 0.0,
+    "found": 0.0,
+    "ghost": 1.0,
+    "wall_err_m": null,
+    "n_detections": 155,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+      "0.0": 0.0,
+      "5.0": 0.0,
+      "12.0": 0.0
+    },
+    "pairs": 80,
+    "elapsed_s": 1.8057137960022374,
+    "cleaned": {
+      "found_facing": 0.0,
+      "found": 0.0,
+      "ghost": 0.0,
+      "wall_err_m": null,
+      "n_detections": 0,
+      "facing_len_m": 35.3,
+      "perp_len_m": 38.1,
+      "per_wall_found": {
+        "0.0": 0.0,
+        "5.0": 0.0,
+        "12.0": 0.0
+      }
+    }
+  },
+  "walk": {
+    "found_facing": 0.351,
+    "found": 0.193,
+    "ghost": 0.917,
+    "wall_err_m": 0.02,
+    "n_detections": 3396,
+    "facing_len_m": 35.3,
+    "perp_len_m": 38.1,
+    "per_wall_found": {
+      "0.0": 1.0,
+      "5.0": 0.022,
+      "12.0": 0.0
+    },
+    "pairs": 7512,
+    "elapsed_s": 2.5764721230007126,
+    "cleaned": {
+      "found_facing": 0.345,
+      "found": 0.189,
+      "ghost": 0.844,
+      "wall_err_m": 0.0,
+      "n_detections": 1780,
+      "facing_len_m": 35.3,
+      "perp_len_m": 38.1,
+      "per_wall_found": {
+        "0.0": 1.0,
+        "5.0": 0.0,
+        "12.0": 0.0
+      }
+    }
+  }
+}

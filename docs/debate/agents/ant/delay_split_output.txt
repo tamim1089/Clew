@@ -1,0 +1,6 @@
+G502 Blackman-Harris: removed 15.3 | outer passage left over +7.8 | inner block's own echo +0.7 | one-pulse chain +10.5 cm
+G502 Hann           : removed 15.3 | outer passage left over +8.7 | inner block's own echo +0.3 | one-pulse chain +11.1 cm
+G503 Blackman-Harris: removed 19.4 | outer passage left over +6.9 | inner block's own echo -0.8 | one-pulse chain +25.0 cm
+G503 Hann           : removed 19.4 | outer passage left over +15.2 | inner block's own echo -0.5 | one-pulse chain +24.6 cm
+G504 Blackman-Harris: removed 15.5 | outer passage left over +7.2 | inner block's own echo -1.0 | one-pulse chain +5.7 cm
+G504 Hann           : removed 15.5 | outer passage left over +6.9 | inner block's own echo -0.4 | one-pulse chain +6.4 cm

@@ -1,0 +1,8 @@
+moved +0.0 m: 1.00 of the metres in range, heard there 0.33 each side counted, joined 0.57
+moved -2.5 m: 0.82 of the metres in range, heard there 0.05 each side counted, joined 0.09
+moved -1.5 m: 0.82 of the metres in range, heard there 0.08 each side counted, joined 0.12
+moved -1.0 m: 0.93 of the metres in range, heard there 0.00 each side counted, joined 0.00
+moved +1.0 m: 0.82 of the metres in range, heard there 0.16 each side counted, joined 0.21
+moved +1.5 m: 0.82 of the metres in range, heard there 0.02 each side counted, joined 0.03
+moved +2.5 m: 0.82 of the metres in range, heard there 0.01 each side counted, joined 0.02
+moved +4.0 m: 0.70 of the metres in range, heard there 0.01 each side counted, joined 0.01

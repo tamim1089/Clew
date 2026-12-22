@@ -1,0 +1,318 @@
+{
+ "status": "simulated",
+ "villa": "A",
+ "scan": "pole_new_A",
+ "lmin_db": 29.5,
+ "cfar_threshold_db": 3.8,
+ "before": {
+  "corners": [
+   [
+    1.7,
+    5.0,
+    14.2
+   ],
+   [
+    2.85,
+    5.0,
+    15.1
+   ],
+   [
+    6.0,
+    5.0,
+    32.4
+   ],
+   [
+    10.05,
+    5.0,
+    31.6
+   ],
+   [
+    12.5,
+    5.0,
+    15.8
+   ],
+   [
+    12.95,
+    12.0,
+    35.8
+   ]
+  ],
+  "found": 0.574,
+  "false": 0.747,
+  "truth_m": 14.1,
+  "drawn_m": 32.0
+ },
+ "after": {
+  "corners": [
+   [
+    6.0,
+    5.0,
+    32.4
+   ],
+   [
+    10.05,
+    5.0,
+    31.6
+   ]
+  ],
+  "found": 0.574,
+  "false": 0.19,
+  "truth_m": 14.1,
+  "drawn_m": 10.0
+ },
+ "before_pauli_score": {
+  "found": 0.574,
+  "ghost": 0.747,
+  "truth_m": 14.1,
+  "drawn_m": 32.0
+ },
+ "false_length_m_by_class_before": {
+  "door jamb": 15.0,
+  "true corner": 1.9,
+  "furniture": 7.0
+ },
+ "labels_before": {
+  "(1.7, 5.0)": "door jamb",
+  "(2.85, 5.0)": "door jamb",
+  "(6.0, 5.0)": "true corner",
+  "(10.05, 5.0)": "true corner",
+  "(12.5, 5.0)": "door jamb",
+  "(12.95, 12.0)": "furniture"
+ },
+ "baselines_for_k_after": {
+  "random_k": 2,
+  "random_mean_found": 0.026,
+  "random_mean_false": 0.964,
+  "random_share_passing_mark": 0.0013,
+  "grid5": {
+   "found": 0.291,
+   "false": 0.59,
+   "truth_m": 14.1,
+   "drawn_m": 10.0
+  },
+  "dense_0p3": {
+   "found": 0.574,
+   "false": 0.963,
+   "truth_m": 14.1,
+   "drawn_m": 220.0
+  }
+ },
+ "baselines_for_k_before": {
+  "random_k": 6,
+  "random_mean_found": 0.078,
+  "random_mean_false": 0.963,
+  "random_share_passing_mark": 0.0,
+  "grid5": {
+   "found": 0.291,
+   "false": 0.59,
+   "truth_m": 14.1,
+   "drawn_m": 10.0
+  },
+  "dense_0p3": {
+   "found": 0.574,
+   "false": 0.963,
+   "truth_m": 14.1,
+   "drawn_m": 220.0
+  }
+ },
+ "peaks": [
+  {
+   "x": 0.95,
+   "y": 5.0,
+   "level_db": 13.6,
+   "odd_minus_dbl_db": 19.1,
+   "on_plan": true,
+   "first_row": true,
+   "label": "furniture"
+  },
+  {
+   "x": 1.7,
+   "y": 5.0,
+   "level_db": 14.2,
+   "odd_minus_dbl_db": 19.2,
+   "on_plan": true,
+   "first_row": true,
+   "label": "door jamb"
+  },
+  {
+   "x": 2.3,
+   "y": 5.0,
+   "level_db": 11.9,
+   "odd_minus_dbl_db": 21.4,
+   "on_plan": true,
+   "first_row": true,
+   "label": "door jamb"
+  },
+  {
+   "x": 2.85,
+   "y": 5.0,
+   "level_db": 15.1,
+   "odd_minus_dbl_db": 20.0,
+   "on_plan": true,
+   "first_row": true,
+   "label": "door jamb"
+  },
+  {
+   "x": 4.45,
+   "y": 5.0,
+   "level_db": 19.3,
+   "odd_minus_dbl_db": 14.7,
+   "on_plan": true,
+   "first_row": true,
+   "label": "furniture"
+  },
+  {
+   "x": 5.1,
+   "y": 5.0,
+   "level_db": 21.5,
+   "odd_minus_dbl_db": 10.0,
+   "on_plan": true,
+   "first_row": true,
+   "label": "same x as a column"
+  },
+  {
+   "x": 6.0,
+   "y": 5.0,
+   "level_db": 32.4,
+   "odd_minus_dbl_db": 8.2,
+   "on_plan": true,
+   "first_row": true,
+   "label": "true corner"
+  },
+  {
+   "x": 7.0,
+   "y": 5.0,
+   "level_db": 16.8,
+   "odd_minus_dbl_db": 18.9,
+   "on_plan": true,
+   "first_row": true,
+   "label": "door jamb"
+  },
+  {
+   "x": 7.8,
+   "y": 5.0,
+   "level_db": 9.7,
+   "odd_minus_dbl_db": 25.5,
+   "on_plan": true,
+   "first_row": true,
+   "label": "door jamb"
+  },
+  {
+   "x": 8.4,
+   "y": 5.0,
+   "level_db": 9.4,
+   "odd_minus_dbl_db": 17.9,
+   "on_plan": true,
+   "first_row": true,
+   "label": "door jamb"
+  },
+  {
+   "x": 10.05,
+   "y": 5.0,
+   "level_db": 31.6,
+   "odd_minus_dbl_db": 7.2,
+   "on_plan": true,
+   "first_row": true,
+   "label": "true corner"
+  },
+  {
+   "x": 11.85,
+   "y": 5.0,
+   "level_db": 14.2,
+   "odd_minus_dbl_db": 20.7,
+   "on_plan": true,
+   "first_row": true,
+   "label": "door jamb"
+  },
+  {
+   "x": 12.5,
+   "y": 5.0,
+   "level_db": 15.8,
+   "odd_minus_dbl_db": 15.3,
+   "on_plan": true,
+   "first_row": true,
+   "label": "door jamb"
+  },
+  {
+   "x": 13.05,
+   "y": 5.0,
+   "level_db": 10.1,
+   "odd_minus_dbl_db": 24.8,
+   "on_plan": true,
+   "first_row": true,
+   "label": "door jamb"
+  },
+  {
+   "x": 14.1,
+   "y": 5.0,
+   "level_db": 12.3,
+   "odd_minus_dbl_db": 23.3,
+   "on_plan": true,
+   "first_row": true,
+   "label": "other"
+  },
+  {
+   "x": 1.0,
+   "y": 12.0,
+   "level_db": 37.2,
+   "odd_minus_dbl_db": 1.7,
+   "on_plan": true,
+   "first_row": false,
+   "label": "other"
+  },
+  {
+   "x": 1.8,
+   "y": 12.0,
+   "level_db": 34.0,
+   "odd_minus_dbl_db": 2.2,
+   "on_plan": true,
+   "first_row": false,
+   "label": "other"
+  },
+  {
+   "x": 2.2,
+   "y": 12.0,
+   "level_db": 33.9,
+   "odd_minus_dbl_db": 0.3,
+   "on_plan": true,
+   "first_row": false,
+   "label": "other"
+  },
+  {
+   "x": 7.35,
+   "y": 12.0,
+   "level_db": 3.1,
+   "odd_minus_dbl_db": 11.2,
+   "on_plan": true,
+   "first_row": false,
+   "label": "furniture"
+  },
+  {
+   "x": 12.95,
+   "y": 12.0,
+   "level_db": 35.8,
+   "odd_minus_dbl_db": 2.1,
+   "on_plan": true,
+   "first_row": false,
+   "label": "furniture"
+  },
+  {
+   "x": 13.35,
+   "y": 12.0,
+   "level_db": 33.5,
+   "odd_minus_dbl_db": 2.4,
+   "on_plan": true,
+   "first_row": false,
+   "label": "other"
+  },
+  {
+   "x": 14.05,
+   "y": 12.0,
+   "level_db": 36.3,
+   "odd_minus_dbl_db": 2.0,
+   "on_plan": true,
+   "first_row": false,
+   "label": "furniture"
+  }
+ ]
+}

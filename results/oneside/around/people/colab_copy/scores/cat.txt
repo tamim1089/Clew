@@ -1,0 +1,17 @@
+G501 floor 0 draw 0 mark [12.8, 2.75, 170.28] cat [12.94, 2.7] called cat nearest person 4.7
+   cat at 12.94,2.7, draw 0 mark near 12.8,8.6: []
+   spot 12.8,8.6 draw 1 who at 12.94,2.7: person ['standing'] cat False counted as false
+G501 floor 0 draw 10 mark [12.8, 2.75, 144.28] cat [12.94, 2.7] called not a person nearest person 5.2
+   cat at 12.94,2.7, draw 10 mark near 12.8,8.6: []
+   spot 12.8,8.6 draw 12 who at 12.94,2.7: person ['standing'] cat False counted as false
+   spot 12.8,8.6 draw 13 who at 12.94,2.7: person ['standing'] cat False counted as false
+   spot 12.8,8.6 draw 16 who at 12.94,2.7: person ['standing'] cat False counted as false
+G501 floor 0 draw 19 mark [12.8, 2.75, 5266.72] cat [12.94, 2.7] called not a person nearest person 5.2
+   cat at 12.94,2.7, draw 19 mark near 12.8,8.6: []
+   spot 12.8,8.6 draw 23 who at 12.94,2.7: person ['standing'] cat False counted as false
+G502 floor 0 draw 10 mark [4.4, 4.4, 13.69] cat [4.52, 4.64] called not a person nearest person 4.5
+  person only by a mark NOT called a person: G502 0 13 [([0.83, 7.06], 'standing')]
+G502 floor 0 draw 23 mark [4.25, 4.55, 8.24] cat [4.52, 4.64] called not a person nearest person 4.2
+G502 floor 1 draw 9 mark [2.0, 2.0, 2.78] cat [1.99, 1.9] called not a person nearest person 5.7
+G502 floor 1 draw 19 mark [12.95, 10.85, 7.26] cat [12.82, 10.99] called not a person nearest person 4.8
+floors with a mark at the cat 7 {'lying': 3, 'standing': 73, 'sitting': 12} {'lying': 108, 'standing': 109, 'sitting': 107}

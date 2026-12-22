@@ -1,0 +1,16 @@
+rows (0.5, 0.8, 1.2, 1.5)
+open 0.9 m doorway                   12.4  12.0  12.7  13.4
+shut wood leaf                        3.0   4.8   5.9   5.3
+kitchen hatch 0.9 x 0.6, 1.0-1.6 m    0.3  -0.1   5.5   4.6
+open + metal chair 0.5 m behind        -5.2   3.9   7.5  12.6
+open + metal chair 1.0 m behind        12.7  12.0  12.7  13.5
+open + washer 0.5 m behind        -7.0   4.6   8.3  13.2
+open + washer 1.0 m behind        12.8  12.0  12.7  13.4
+sliding, half (0.45 m open + glass)   0.1   0.9   0.8   0.7
+double 1.4 m, one leaf shut           7.6  11.7  13.1  12.8
+double 1.4 m, both open              16.3  15.5  15.9  21.2
+double 1.4 m, both shut               2.8   7.5   8.3   6.8
+5 cm wood frame strip:  -29.4 dB vs wall,  -22.8 dB vs wood leaf
+5 cm steel frame strip:  -10.0 dB vs wall,   -3.4 dB vs wood leaf
+hollow leaf against solid leaf, part that differs:  -16.8 dB under the wall echo
+8 mm glass against metal, part that differs:        -24.1 dB under the wall echo

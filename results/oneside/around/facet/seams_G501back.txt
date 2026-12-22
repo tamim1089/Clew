@@ -1,0 +1,7 @@
+G501 back, 600,000 rays, corrected edges, simulated, absolute dB. Columns: seam_rays, seams
+0 0 x 2.0 paths 2635 with an edge 2385 | outer wall -3.6 dB, by depth in the same dB: {'0.5 to 1': -35.7, '1 to 2': -58.9, '2 to 3': -60.4, '3 to 4': -45.9, '4 to 6': -54.0, '6 to 8': -61.4}
+0 0 x 6.0 paths 2980 with an edge 2698 | outer wall -3.6 dB, by depth in the same dB: {'0.5 to 1': -35.9, '1 to 2': -56.9, '2 to 3': -65.2, '3 to 4': -47.5, '4 to 6': -65.5, '6 to 8': -59.4}
+1 0 x 2.0 paths 1667 with an edge 1306 | outer wall -6.3 dB, by depth in the same dB: {'0.5 to 1': -35.5, '1 to 2': -59.5, '2 to 3': -62.0, '3 to 4': -43.8, '4 to 6': -50.9, '6 to 8': -68.8}
+1 0 x 6.0 paths 1819 with an edge 1417 | outer wall -6.3 dB, by depth in the same dB: {'0.5 to 1': -35.5, '1 to 2': -66.8, '2 to 3': -64.9, '3 to 4': -44.1, '4 to 6': -65.8, '6 to 8': -60.7}
+1 1 x 2.0 paths 1665 with an edge 1304 | outer wall -6.3 dB, by depth in the same dB: {'0.5 to 1': -35.5, '1 to 2': -60.7, '2 to 3': -58.5, '3 to 4': -44.2, '4 to 6': -51.2, '6 to 8': -69.6}
+1 1 x 6.0 paths 1821 with an edge 1419 | outer wall -6.3 dB, by depth in the same dB: {'0.5 to 1': -35.6, '1 to 2': -57.6, '2 to 3': -64.9, '3 to 4': -44.0, '4 to 6': -64.8, '6 to 8': -63.8}

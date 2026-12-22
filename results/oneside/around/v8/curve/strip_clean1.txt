@@ -1,0 +1,16 @@
+LEARNED ON THE SCORED VILLA TOO, WITHOUT THE STRIP BEING SCORED: CEILING ONLY
+   strip left out G502 done, 42 s
+   strip left out G503 done, 81 s
+   strip left out G504 done, 118 s
+   strip left out G505 done, 155 s
+strip left out                     aim 0.05: all together shown 0.216, wrong 0.027 (1.2 of 47 m) | single: shown middle 0.16, 0.00 to 0.43; wrong middle 0.00, 0.00 to 0.07 (1 of 4 drew nothing)
+strip left out                     aim 0.01: all together shown 0.038, wrong 0.000 (0.0 of 8 m) | single: shown middle 0.00, 0.00 to 0.13; wrong middle 0.00, 0.00 to 0.00 (3 of 4 drew nothing)
+    every limit, shown/wrong: 0.3: 0.64/0.422  0.5: 0.52/0.269  0.7: 0.40/0.249  0.8: 0.34/0.187  0.9: 0.29/0.051  0.95: 0.22/0.027  0.97: 0.16/0.022  0.98: 0.11/0.011  0.99: 0.04/0.000  0.995: 0.00/0.000
+   CONTROL, walls moved G502 done, 204 s
+   CONTROL, walls moved G503 done, 244 s
+   CONTROL, walls moved G504 done, 285 s
+   CONTROL, walls moved G505 done, 325 s
+CONTROL, walls moved               aim 0.05: all together shown 0.000, wrong 0.000 (0.0 of 0 m) | single: shown middle 0.00, 0.00 to 0.00; wrong - (4 of 4 drew nothing)
+CONTROL, walls moved               aim 0.01: all together shown 0.000, wrong 0.000 (0.0 of 0 m) | single: shown middle 0.00, 0.00 to 0.00; wrong - (4 of 4 drew nothing)
+    every limit, shown/wrong: 0.3: 0.00/0.000  0.5: 0.00/0.000  0.7: 0.00/0.000  0.8: 0.00/0.000  0.9: 0.00/0.000  0.95: 0.00/0.000  0.97: 0.00/0.000  0.98: 0.00/0.000  0.99: 0.00/0.000  0.995: 0.00/0.000
+335 s

@@ -1,0 +1,22 @@
+copy of a house behind, dB above (+) or below (-) the inner wall at 2 / 5 / 8 m; block face | coated glass or metal face (+10)
+  FB 15 dB: -11 / -11 / -11   |   -1 / -1 / -1
+  FB 20 dB: -21 / -21 / -21   |   -11 / -11 / -11
+  FB 25 dB: -31 / -31 / -31   |   -21 / -21 / -21
+  FB 30 dB: -41 / -41 / -41   |   -31 / -31 / -31
+things standing in the street behind, straight behind the man, before front to back:
+  car 10 m2                 at 10 m +2 at 24.5 m -13 at 30.5 m -17
+  car door square on 100 m2 at 10 m +12 at 24.5 m -3 at 30.5 m -7
+  lamp post 20 m2           at 10 m +5 at 24.5 m -10 at 30.5 m -14
+walk that bends (known positions), copy level against a straight walk:
+  slant 0.5 m over 15 m    -10 dB
+  slant 1.5 m over 15 m    -22 dB
+  slant 3 m over 15 m      -27 dB
+  arc bow 1.5 m            -26 dB
+  weave 0.1 m each 2 m     -27 dB
+  weave 0.3 m each 2 m     -16 dB
+two walks at distances apart by D, true walls line up, the copy moves 2 D:
+  D 0.05 m: keep what both see -7 dB, add them up -6 dB
+  D 0.10 m: keep what both see -32 dB, add them up -6 dB
+  D 0.25 m: keep what both see -55 dB, add them up -6 dB
+  D 0.50 m: keep what both see -73 dB, add them up -6 dB
+  D 1.00 m: keep what both see -91 dB, add them up -6 dB

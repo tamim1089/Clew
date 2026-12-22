@@ -1,0 +1,2143 @@
+{
+  "track": "Separate Track (Known Building Plan - requires user decision before counting)",
+  "villas": [
+    "G501",
+    "G502",
+    "G503",
+    "G504",
+    "G505"
+  ],
+  "dev_villas": [
+    "G501",
+    "G502",
+    "G503"
+  ],
+  "val_villas": [
+    "G504",
+    "G505"
+  ],
+  "pre_registered_prediction": "Combining (a) exterior copy masking + (b) DORT SVD k=3 + (c) 4-row depth-consistency & 2D opposite-side agreement pushes the true plan into Top-5 on >= 4/5 villas (G501-G505), zero tuning on G504-G505.",
+  "pre_registered_kill_criterion": "Median rank > 10 across G501-G505 (or G503/G505 > 20).",
+  "configs": {
+    "baseline_raw_2row": {
+      "params": {
+        "rows": [
+          "main",
+          "high"
+        ],
+        "k_svd": 0,
+        "mask_mode": "none",
+        "row_mode": "mean",
+        "pre_bg_mean": true,
+        "opp_mode": "none"
+      },
+      "per_villa": {
+        "G501": {
+          "rank": 21,
+          "n_cands": 202,
+          "fit_db": 4.911,
+          "best_wrong_db": 6.948,
+          "best_wrong_id": "643",
+          "margin_over_best_wrong_db": -2.037,
+          "wrong_mean_db": 3.771,
+          "wrong_std_db": 0.96,
+          "z_score": 1.188
+        },
+        "G502": {
+          "rank": 1,
+          "n_cands": 202,
+          "fit_db": 8.271,
+          "best_wrong_db": 8.108,
+          "best_wrong_id": "681",
+          "margin_over_best_wrong_db": 0.164,
+          "wrong_mean_db": 4.251,
+          "wrong_std_db": 1.215,
+          "z_score": 3.309
+        },
+        "G503": {
+          "rank": 128,
+          "n_cands": 202,
+          "fit_db": 3.268,
+          "best_wrong_db": 6.612,
+          "best_wrong_id": "693",
+          "margin_over_best_wrong_db": -3.344,
+          "wrong_mean_db": 3.577,
+          "wrong_std_db": 0.883,
+          "z_score": -0.35
+        },
+        "G504": {
+          "rank": 20,
+          "n_cands": 202,
+          "fit_db": 4.852,
+          "best_wrong_db": 7.474,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -2.622,
+          "wrong_mean_db": 3.439,
+          "wrong_std_db": 1.113,
+          "z_score": 1.269
+        },
+        "G505": {
+          "rank": 98,
+          "n_cands": 202,
+          "fit_db": 5.213,
+          "best_wrong_db": 8.883,
+          "best_wrong_id": "672",
+          "margin_over_best_wrong_db": -3.67,
+          "wrong_mean_db": 5.172,
+          "wrong_std_db": 1.311,
+          "z_score": 0.031
+        }
+      },
+      "median_rank": 21.0,
+      "top5_count": 1,
+      "top1_count": 1,
+      "mean_margin_db": -2.302,
+      "mean_z": 1.089
+    },
+    "abl_a_mask_all_2row": {
+      "params": {
+        "rows": [
+          "main",
+          "high"
+        ],
+        "k_svd": 0,
+        "mask_mode": "all",
+        "row_mode": "mean",
+        "pre_bg_mean": true,
+        "opp_mode": "none"
+      },
+      "per_villa": {
+        "G501": {
+          "rank": 34,
+          "n_cands": 202,
+          "fit_db": 4.619,
+          "best_wrong_db": 9.37,
+          "best_wrong_id": "643",
+          "margin_over_best_wrong_db": -4.751,
+          "wrong_mean_db": 3.65,
+          "wrong_std_db": 1.344,
+          "z_score": 0.721
+        },
+        "G502": {
+          "rank": 2,
+          "n_cands": 202,
+          "fit_db": 7.095,
+          "best_wrong_db": 7.209,
+          "best_wrong_id": "681",
+          "margin_over_best_wrong_db": -0.114,
+          "wrong_mean_db": 3.927,
+          "wrong_std_db": 1.224,
+          "z_score": 2.588
+        },
+        "G503": {
+          "rank": 142,
+          "n_cands": 202,
+          "fit_db": 3.104,
+          "best_wrong_db": 7.542,
+          "best_wrong_id": "716",
+          "margin_over_best_wrong_db": -4.437,
+          "wrong_mean_db": 3.702,
+          "wrong_std_db": 1.044,
+          "z_score": -0.573
+        },
+        "G504": {
+          "rank": 18,
+          "n_cands": 202,
+          "fit_db": 5.103,
+          "best_wrong_db": 7.602,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -2.499,
+          "wrong_mean_db": 3.466,
+          "wrong_std_db": 1.163,
+          "z_score": 1.407
+        },
+        "G505": {
+          "rank": 50,
+          "n_cands": 202,
+          "fit_db": 5.639,
+          "best_wrong_db": 7.756,
+          "best_wrong_id": "772",
+          "margin_over_best_wrong_db": -2.118,
+          "wrong_mean_db": 4.736,
+          "wrong_std_db": 1.175,
+          "z_score": 0.768
+        }
+      },
+      "median_rank": 34.0,
+      "top5_count": 1,
+      "top1_count": 0,
+      "mean_margin_db": -2.784,
+      "mean_z": 0.982
+    },
+    "abl_a_mask_old_2row": {
+      "params": {
+        "rows": [
+          "main",
+          "high"
+        ],
+        "k_svd": 0,
+        "mask_mode": "old",
+        "row_mode": "mean",
+        "pre_bg_mean": true,
+        "opp_mode": "none"
+      },
+      "per_villa": {
+        "G501": {
+          "rank": 27,
+          "n_cands": 202,
+          "fit_db": 4.813,
+          "best_wrong_db": 7.055,
+          "best_wrong_id": "643",
+          "margin_over_best_wrong_db": -2.242,
+          "wrong_mean_db": 3.561,
+          "wrong_std_db": 1.076,
+          "z_score": 1.164
+        },
+        "G502": {
+          "rank": 1,
+          "n_cands": 202,
+          "fit_db": 7.372,
+          "best_wrong_db": 7.22,
+          "best_wrong_id": "604",
+          "margin_over_best_wrong_db": 0.153,
+          "wrong_mean_db": 3.943,
+          "wrong_std_db": 1.241,
+          "z_score": 2.763
+        },
+        "G503": {
+          "rank": 125,
+          "n_cands": 202,
+          "fit_db": 3.15,
+          "best_wrong_db": 6.4,
+          "best_wrong_id": "693",
+          "margin_over_best_wrong_db": -3.249,
+          "wrong_mean_db": 3.495,
+          "wrong_std_db": 0.892,
+          "z_score": -0.386
+        },
+        "G504": {
+          "rank": 15,
+          "n_cands": 202,
+          "fit_db": 4.992,
+          "best_wrong_db": 7.629,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -2.636,
+          "wrong_mean_db": 3.372,
+          "wrong_std_db": 1.119,
+          "z_score": 1.447
+        },
+        "G505": {
+          "rank": 36,
+          "n_cands": 202,
+          "fit_db": 5.819,
+          "best_wrong_db": 7.839,
+          "best_wrong_id": "761",
+          "margin_over_best_wrong_db": -2.02,
+          "wrong_mean_db": 4.699,
+          "wrong_std_db": 1.157,
+          "z_score": 0.969
+        }
+      },
+      "median_rank": 27.0,
+      "top5_count": 1,
+      "top1_count": 1,
+      "mean_margin_db": -1.999,
+      "mean_z": 1.191
+    },
+    "abl_b_svd3_2row": {
+      "params": {
+        "rows": [
+          "main",
+          "high"
+        ],
+        "k_svd": 3,
+        "mask_mode": "none",
+        "row_mode": "mean",
+        "pre_bg_mean": true,
+        "opp_mode": "none"
+      },
+      "per_villa": {
+        "G501": {
+          "rank": 28,
+          "n_cands": 202,
+          "fit_db": 4.039,
+          "best_wrong_db": 8.732,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -4.693,
+          "wrong_mean_db": 2.787,
+          "wrong_std_db": 1.151,
+          "z_score": 1.088
+        },
+        "G502": {
+          "rank": 4,
+          "n_cands": 202,
+          "fit_db": 7.863,
+          "best_wrong_db": 8.187,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -0.324,
+          "wrong_mean_db": 3.088,
+          "wrong_std_db": 1.292,
+          "z_score": 3.696
+        },
+        "G503": {
+          "rank": 63,
+          "n_cands": 202,
+          "fit_db": 3.49,
+          "best_wrong_db": 10.792,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -7.302,
+          "wrong_mean_db": 3.326,
+          "wrong_std_db": 1.358,
+          "z_score": 0.121
+        },
+        "G504": {
+          "rank": 14,
+          "n_cands": 202,
+          "fit_db": 5.046,
+          "best_wrong_db": 10.025,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -4.979,
+          "wrong_mean_db": 2.777,
+          "wrong_std_db": 1.404,
+          "z_score": 1.616
+        },
+        "G505": {
+          "rank": 61,
+          "n_cands": 202,
+          "fit_db": 4.24,
+          "best_wrong_db": 12.629,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -8.389,
+          "wrong_mean_db": 4.008,
+          "wrong_std_db": 1.554,
+          "z_score": 0.149
+        }
+      },
+      "median_rank": 28.0,
+      "top5_count": 1,
+      "top1_count": 0,
+      "mean_margin_db": -5.137,
+      "mean_z": 1.334
+    },
+    "abl_ab_mask_svd3_2row": {
+      "params": {
+        "rows": [
+          "main",
+          "high"
+        ],
+        "k_svd": 3,
+        "mask_mode": "all",
+        "row_mode": "mean",
+        "pre_bg_mean": true,
+        "opp_mode": "none"
+      },
+      "per_villa": {
+        "G501": {
+          "rank": 19,
+          "n_cands": 202,
+          "fit_db": 4.222,
+          "best_wrong_db": 7.499,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -3.277,
+          "wrong_mean_db": 2.627,
+          "wrong_std_db": 1.157,
+          "z_score": 1.379
+        },
+        "G502": {
+          "rank": 3,
+          "n_cands": 202,
+          "fit_db": 7.158,
+          "best_wrong_db": 8.693,
+          "best_wrong_id": "716",
+          "margin_over_best_wrong_db": -1.536,
+          "wrong_mean_db": 2.771,
+          "wrong_std_db": 1.196,
+          "z_score": 3.668
+        },
+        "G503": {
+          "rank": 108,
+          "n_cands": 202,
+          "fit_db": 2.863,
+          "best_wrong_db": 9.822,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -6.96,
+          "wrong_mean_db": 3.104,
+          "wrong_std_db": 1.176,
+          "z_score": -0.205
+        },
+        "G504": {
+          "rank": 11,
+          "n_cands": 202,
+          "fit_db": 5.003,
+          "best_wrong_db": 8.354,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -3.35,
+          "wrong_mean_db": 2.517,
+          "wrong_std_db": 1.271,
+          "z_score": 1.956
+        },
+        "G505": {
+          "rank": 31,
+          "n_cands": 202,
+          "fit_db": 4.91,
+          "best_wrong_db": 8.484,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -3.574,
+          "wrong_mean_db": 3.704,
+          "wrong_std_db": 1.443,
+          "z_score": 0.836
+        }
+      },
+      "median_rank": 19.0,
+      "top5_count": 1,
+      "top1_count": 0,
+      "mean_margin_db": -3.739,
+      "mean_z": 1.527
+    },
+    "abl_c_4row_mean": {
+      "params": {
+        "rows": [
+          "foot",
+          "low",
+          "main",
+          "high"
+        ],
+        "k_svd": 0,
+        "mask_mode": "none",
+        "row_mode": "mean",
+        "pre_bg_mean": false,
+        "opp_mode": "none"
+      },
+      "per_villa": {
+        "G501": {
+          "rank": 15,
+          "n_cands": 202,
+          "fit_db": 5.871,
+          "best_wrong_db": 8.115,
+          "best_wrong_id": "643",
+          "margin_over_best_wrong_db": -2.244,
+          "wrong_mean_db": 4.566,
+          "wrong_std_db": 0.925,
+          "z_score": 1.41
+        },
+        "G502": {
+          "rank": 2,
+          "n_cands": 202,
+          "fit_db": 8.091,
+          "best_wrong_db": 9.214,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -1.123,
+          "wrong_mean_db": 4.746,
+          "wrong_std_db": 0.98,
+          "z_score": 3.413
+        },
+        "G503": {
+          "rank": 150,
+          "n_cands": 202,
+          "fit_db": 4.089,
+          "best_wrong_db": 6.646,
+          "best_wrong_id": "693",
+          "margin_over_best_wrong_db": -2.557,
+          "wrong_mean_db": 4.547,
+          "wrong_std_db": 0.805,
+          "z_score": -0.569
+        },
+        "G504": {
+          "rank": 27,
+          "n_cands": 202,
+          "fit_db": 5.565,
+          "best_wrong_db": 8.616,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -3.051,
+          "wrong_mean_db": 4.526,
+          "wrong_std_db": 1.038,
+          "z_score": 1.001
+        },
+        "G505": {
+          "rank": 94,
+          "n_cands": 202,
+          "fit_db": 5.739,
+          "best_wrong_db": 8.293,
+          "best_wrong_id": "695",
+          "margin_over_best_wrong_db": -2.554,
+          "wrong_mean_db": 5.609,
+          "wrong_std_db": 1.094,
+          "z_score": 0.119
+        }
+      },
+      "median_rank": 27.0,
+      "top5_count": 1,
+      "top1_count": 0,
+      "mean_margin_db": -2.306,
+      "mean_z": 1.075
+    },
+    "abl_c_4row_median": {
+      "params": {
+        "rows": [
+          "foot",
+          "low",
+          "main",
+          "high"
+        ],
+        "k_svd": 0,
+        "mask_mode": "none",
+        "row_mode": "median",
+        "pre_bg_mean": false,
+        "opp_mode": "none"
+      },
+      "per_villa": {
+        "G501": {
+          "rank": 19,
+          "n_cands": 202,
+          "fit_db": 5.863,
+          "best_wrong_db": 8.834,
+          "best_wrong_id": "643",
+          "margin_over_best_wrong_db": -2.971,
+          "wrong_mean_db": 4.588,
+          "wrong_std_db": 0.948,
+          "z_score": 1.345
+        },
+        "G502": {
+          "rank": 2,
+          "n_cands": 202,
+          "fit_db": 8.338,
+          "best_wrong_db": 9.87,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -1.533,
+          "wrong_mean_db": 4.815,
+          "wrong_std_db": 1.056,
+          "z_score": 3.337
+        },
+        "G503": {
+          "rank": 155,
+          "n_cands": 202,
+          "fit_db": 4.115,
+          "best_wrong_db": 6.972,
+          "best_wrong_id": "754",
+          "margin_over_best_wrong_db": -2.857,
+          "wrong_mean_db": 4.682,
+          "wrong_std_db": 0.858,
+          "z_score": -0.661
+        },
+        "G504": {
+          "rank": 29,
+          "n_cands": 202,
+          "fit_db": 5.584,
+          "best_wrong_db": 8.368,
+          "best_wrong_id": "722",
+          "margin_over_best_wrong_db": -2.784,
+          "wrong_mean_db": 4.587,
+          "wrong_std_db": 1.072,
+          "z_score": 0.93
+        },
+        "G505": {
+          "rank": 83,
+          "n_cands": 202,
+          "fit_db": 5.818,
+          "best_wrong_db": 8.488,
+          "best_wrong_id": "695",
+          "margin_over_best_wrong_db": -2.67,
+          "wrong_mean_db": 5.589,
+          "wrong_std_db": 1.128,
+          "z_score": 0.202
+        }
+      },
+      "median_rank": 29.0,
+      "top5_count": 1,
+      "top1_count": 0,
+      "mean_margin_db": -2.563,
+      "mean_z": 1.031
+    },
+    "abl_c_4row_opp_mean": {
+      "params": {
+        "rows": [
+          "foot",
+          "low",
+          "main",
+          "high"
+        ],
+        "k_svd": 0,
+        "mask_mode": "none",
+        "row_mode": "median",
+        "pre_bg_mean": false,
+        "opp_mode": "mean"
+      },
+      "per_villa": {
+        "G501": {
+          "rank": 23,
+          "n_cands": 202,
+          "fit_db": 5.815,
+          "best_wrong_db": 9.302,
+          "best_wrong_id": "643",
+          "margin_over_best_wrong_db": -3.487,
+          "wrong_mean_db": 4.68,
+          "wrong_std_db": 1.001,
+          "z_score": 1.134
+        },
+        "G502": {
+          "rank": 4,
+          "n_cands": 202,
+          "fit_db": 8.187,
+          "best_wrong_db": 10.176,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -1.989,
+          "wrong_mean_db": 4.939,
+          "wrong_std_db": 1.181,
+          "z_score": 2.751
+        },
+        "G503": {
+          "rank": 159,
+          "n_cands": 202,
+          "fit_db": 4.124,
+          "best_wrong_db": 7.172,
+          "best_wrong_id": "719",
+          "margin_over_best_wrong_db": -3.048,
+          "wrong_mean_db": 4.815,
+          "wrong_std_db": 0.904,
+          "z_score": -0.764
+        },
+        "G504": {
+          "rank": 36,
+          "n_cands": 202,
+          "fit_db": 5.556,
+          "best_wrong_db": 9.642,
+          "best_wrong_id": "722",
+          "margin_over_best_wrong_db": -4.086,
+          "wrong_mean_db": 4.666,
+          "wrong_std_db": 1.162,
+          "z_score": 0.767
+        },
+        "G505": {
+          "rank": 93,
+          "n_cands": 202,
+          "fit_db": 5.806,
+          "best_wrong_db": 9.066,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -3.26,
+          "wrong_mean_db": 5.734,
+          "wrong_std_db": 1.201,
+          "z_score": 0.06
+        }
+      },
+      "median_rank": 36.0,
+      "top5_count": 1,
+      "top1_count": 0,
+      "mean_margin_db": -3.174,
+      "mean_z": 0.79
+    },
+    "abl_c_4row_opp_min": {
+      "params": {
+        "rows": [
+          "foot",
+          "low",
+          "main",
+          "high"
+        ],
+        "k_svd": 0,
+        "mask_mode": "none",
+        "row_mode": "median",
+        "pre_bg_mean": false,
+        "opp_mode": "min"
+      },
+      "per_villa": {
+        "G501": {
+          "rank": 8,
+          "n_cands": 202,
+          "fit_db": 3.525,
+          "best_wrong_db": 4.05,
+          "best_wrong_id": "643",
+          "margin_over_best_wrong_db": -0.525,
+          "wrong_mean_db": 2.105,
+          "wrong_std_db": 0.857,
+          "z_score": 1.657
+        },
+        "G502": {
+          "rank": 1,
+          "n_cands": 202,
+          "fit_db": 5.105,
+          "best_wrong_db": 4.592,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": 0.512,
+          "wrong_mean_db": 2.317,
+          "wrong_std_db": 0.798,
+          "z_score": 3.491
+        },
+        "G503": {
+          "rank": 166,
+          "n_cands": 202,
+          "fit_db": 1.59,
+          "best_wrong_db": 4.194,
+          "best_wrong_id": "789",
+          "margin_over_best_wrong_db": -2.604,
+          "wrong_mean_db": 2.19,
+          "wrong_std_db": 0.779,
+          "z_score": -0.77
+        },
+        "G504": {
+          "rank": 5,
+          "n_cands": 202,
+          "fit_db": 3.396,
+          "best_wrong_db": 4.662,
+          "best_wrong_id": "mirror",
+          "margin_over_best_wrong_db": -1.266,
+          "wrong_mean_db": 1.504,
+          "wrong_std_db": 1.01,
+          "z_score": 1.874
+        },
+        "G505": {
+          "rank": 58,
+          "n_cands": 202,
+          "fit_db": 3.892,
+          "best_wrong_db": 5.586,
+          "best_wrong_id": "715",
+          "margin_over_best_wrong_db": -1.694,
+          "wrong_mean_db": 3.19,
+          "wrong_std_db": 1.103,
+          "z_score": 0.636
+        }
+      },
+      "median_rank": 8.0,
+      "top5_count": 2,
+      "top1_count": 1,
+      "mean_margin_db": -1.115,
+      "mean_z": 1.378
+    },
+    "combined_4row_mean_opp": {
+      "params": {
+        "rows": [
+          "foot",
+          "low",
+          "main",
+          "high"
+        ],
+        "k_svd": 3,
+        "mask_mode": "all",
+        "row_mode": "mean",
+        "pre_bg_mean": false,
+        "opp_mode": "mean"
+      },
+      "per_villa": {
+        "G501": {
+          "rank": 17,
+          "n_cands": 202,
+          "fit_db": 4.966,
+          "best_wrong_db": 9.283,
+          "best_wrong_id": "722",
+          "margin_over_best_wrong_db": -4.317,
+          "wrong_mean_db": 3.355,
+          "wrong_std_db": 1.148,
+          "z_score": 1.403
+        },
+        "G502": {
+          "rank": 2,
+          "n_cands": 202,
+          "fit_db": 8.05,
+          "best_wrong_db": 9.314,
+          "best_wrong_id": "716",
+          "margin_over_best_wrong_db": -1.264,
+          "wrong_mean_db": 3.668,
+          "wrong_std_db": 1.239,
+          "z_score": 3.538
+        },
+        "G503": {
+          "rank": 111,
+          "n_cands": 202,
+          "fit_db": 3.693,
+          "best_wrong_db": 10.414,
+          "best_wrong_id": "716",
+          "margin_over_best_wrong_db": -6.721,
+          "wrong_mean_db": 4.119,
+          "wrong_std_db": 1.473,
+          "z_score": -0.289
+        },
+        "G504": {
+          "rank": 18,
+          "n_cands": 202,
+          "fit_db": 5.576,
+          "best_wrong_db": 11.017,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -5.441,
+          "wrong_mean_db": 3.525,
+          "wrong_std_db": 1.536,
+          "z_score": 1.336
+        },
+        "G505": {
+          "rank": 50,
+          "n_cands": 202,
+          "fit_db": 5.552,
+          "best_wrong_db": 12.245,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -6.693,
+          "wrong_mean_db": 4.93,
+          "wrong_std_db": 1.689,
+          "z_score": 0.368
+        }
+      },
+      "median_rank": 18.0,
+      "top5_count": 1,
+      "top1_count": 0,
+      "mean_margin_db": -4.887,
+      "mean_z": 1.271
+    },
+    "combined_4row_med_opp": {
+      "params": {
+        "rows": [
+          "foot",
+          "low",
+          "main",
+          "high"
+        ],
+        "k_svd": 3,
+        "mask_mode": "all",
+        "row_mode": "median",
+        "pre_bg_mean": false,
+        "opp_mode": "mean"
+      },
+      "per_villa": {
+        "G501": {
+          "rank": 17,
+          "n_cands": 202,
+          "fit_db": 4.906,
+          "best_wrong_db": 9.291,
+          "best_wrong_id": "722",
+          "margin_over_best_wrong_db": -4.385,
+          "wrong_mean_db": 3.332,
+          "wrong_std_db": 1.166,
+          "z_score": 1.349
+        },
+        "G502": {
+          "rank": 2,
+          "n_cands": 202,
+          "fit_db": 8.02,
+          "best_wrong_db": 9.125,
+          "best_wrong_id": "716",
+          "margin_over_best_wrong_db": -1.105,
+          "wrong_mean_db": 3.634,
+          "wrong_std_db": 1.186,
+          "z_score": 3.699
+        },
+        "G503": {
+          "rank": 110,
+          "n_cands": 202,
+          "fit_db": 3.694,
+          "best_wrong_db": 10.457,
+          "best_wrong_id": "716",
+          "margin_over_best_wrong_db": -6.763,
+          "wrong_mean_db": 4.073,
+          "wrong_std_db": 1.453,
+          "z_score": -0.261
+        },
+        "G504": {
+          "rank": 16,
+          "n_cands": 202,
+          "fit_db": 5.676,
+          "best_wrong_db": 9.867,
+          "best_wrong_id": "794",
+          "margin_over_best_wrong_db": -4.191,
+          "wrong_mean_db": 3.526,
+          "wrong_std_db": 1.514,
+          "z_score": 1.42
+        },
+        "G505": {
+          "rank": 45,
+          "n_cands": 202,
+          "fit_db": 5.566,
+          "best_wrong_db": 10.786,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -5.22,
+          "wrong_mean_db": 4.862,
+          "wrong_std_db": 1.655,
+          "z_score": 0.426
+        }
+      },
+      "median_rank": 17.0,
+      "top5_count": 1,
+      "top1_count": 0,
+      "mean_margin_db": -4.333,
+      "mean_z": 1.327
+    },
+    "combined_4row_med_noopp": {
+      "params": {
+        "rows": [
+          "foot",
+          "low",
+          "main",
+          "high"
+        ],
+        "k_svd": 3,
+        "mask_mode": "all",
+        "row_mode": "median",
+        "pre_bg_mean": false,
+        "opp_mode": "none"
+      },
+      "per_villa": {
+        "G501": {
+          "rank": 14,
+          "n_cands": 202,
+          "fit_db": 4.91,
+          "best_wrong_db": 7.505,
+          "best_wrong_id": "722",
+          "margin_over_best_wrong_db": -2.595,
+          "wrong_mean_db": 3.265,
+          "wrong_std_db": 1.062,
+          "z_score": 1.55
+        },
+        "G502": {
+          "rank": 1,
+          "n_cands": 202,
+          "fit_db": 7.887,
+          "best_wrong_db": 7.694,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": 0.193,
+          "wrong_mean_db": 3.527,
+          "wrong_std_db": 1.035,
+          "z_score": 4.212
+        },
+        "G503": {
+          "rank": 89,
+          "n_cands": 202,
+          "fit_db": 4.043,
+          "best_wrong_db": 9.891,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -5.847,
+          "wrong_mean_db": 4.002,
+          "wrong_std_db": 1.216,
+          "z_score": 0.034
+        },
+        "G504": {
+          "rank": 13,
+          "n_cands": 202,
+          "fit_db": 5.767,
+          "best_wrong_db": 8.904,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -3.136,
+          "wrong_mean_db": 3.379,
+          "wrong_std_db": 1.369,
+          "z_score": 1.744
+        },
+        "G505": {
+          "rank": 29,
+          "n_cands": 202,
+          "fit_db": 5.826,
+          "best_wrong_db": 9.547,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -3.721,
+          "wrong_mean_db": 4.581,
+          "wrong_std_db": 1.422,
+          "z_score": 0.875
+        }
+      },
+      "median_rank": 14.0,
+      "top5_count": 1,
+      "top1_count": 1,
+      "mean_margin_db": -3.021,
+      "mean_z": 1.683
+    },
+    "combined_4row_min_opp": {
+      "params": {
+        "rows": [
+          "foot",
+          "low",
+          "main",
+          "high"
+        ],
+        "k_svd": 3,
+        "mask_mode": "all",
+        "row_mode": "min",
+        "pre_bg_mean": false,
+        "opp_mode": "min"
+      },
+      "per_villa": {
+        "G501": {
+          "rank": 1,
+          "n_cands": 202,
+          "fit_db": 1.372,
+          "best_wrong_db": 1.071,
+          "best_wrong_id": "620",
+          "margin_over_best_wrong_db": 0.301,
+          "wrong_mean_db": -0.784,
+          "wrong_std_db": 0.865,
+          "z_score": 2.492
+        },
+        "G502": {
+          "rank": 128,
+          "n_cands": 202,
+          "fit_db": -1.394,
+          "best_wrong_db": 0.939,
+          "best_wrong_id": "632",
+          "margin_over_best_wrong_db": -2.333,
+          "wrong_mean_db": -1.102,
+          "wrong_std_db": 0.986,
+          "z_score": -0.296
+        },
+        "G503": {
+          "rank": 27,
+          "n_cands": 202,
+          "fit_db": 0.447,
+          "best_wrong_db": 2.021,
+          "best_wrong_id": "692",
+          "margin_over_best_wrong_db": -1.575,
+          "wrong_mean_db": -0.59,
+          "wrong_std_db": 1.023,
+          "z_score": 1.014
+        },
+        "G504": {
+          "rank": 7,
+          "n_cands": 202,
+          "fit_db": 0.528,
+          "best_wrong_db": 1.177,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -0.649,
+          "wrong_mean_db": -1.497,
+          "wrong_std_db": 1.141,
+          "z_score": 1.774
+        },
+        "G505": {
+          "rank": 14,
+          "n_cands": 202,
+          "fit_db": 0.807,
+          "best_wrong_db": 1.86,
+          "best_wrong_id": "775",
+          "margin_over_best_wrong_db": -1.053,
+          "wrong_mean_db": -0.879,
+          "wrong_std_db": 1.167,
+          "z_score": 1.445
+        }
+      },
+      "median_rank": 14.0,
+      "top5_count": 1,
+      "top1_count": 1,
+      "mean_margin_db": -1.062,
+      "mean_z": 1.286
+    },
+    "combined_4row_med_geom": {
+      "params": {
+        "rows": [
+          "foot",
+          "low",
+          "main",
+          "high"
+        ],
+        "k_svd": 3,
+        "mask_mode": "all",
+        "row_mode": "median",
+        "pre_bg_mean": false,
+        "opp_mode": "geom"
+      },
+      "per_villa": {
+        "G501": {
+          "rank": 4,
+          "n_cands": 202,
+          "fit_db": 3.963,
+          "best_wrong_db": 4.618,
+          "best_wrong_id": "643",
+          "margin_over_best_wrong_db": -0.655,
+          "wrong_mean_db": 2.403,
+          "wrong_std_db": 0.717,
+          "z_score": 2.177
+        },
+        "G502": {
+          "rank": 25,
+          "n_cands": 202,
+          "fit_db": 3.651,
+          "best_wrong_db": 5.738,
+          "best_wrong_id": "632",
+          "margin_over_best_wrong_db": -2.087,
+          "wrong_mean_db": 2.602,
+          "wrong_std_db": 0.93,
+          "z_score": 1.129
+        },
+        "G503": {
+          "rank": 61,
+          "n_cands": 202,
+          "fit_db": 3.732,
+          "best_wrong_db": 6.689,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -2.957,
+          "wrong_mean_db": 3.127,
+          "wrong_std_db": 1.059,
+          "z_score": 0.571
+        },
+        "G504": {
+          "rank": 4,
+          "n_cands": 202,
+          "fit_db": 5.138,
+          "best_wrong_db": 6.876,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -1.737,
+          "wrong_mean_db": 2.511,
+          "wrong_std_db": 1.03,
+          "z_score": 2.551
+        },
+        "G505": {
+          "rank": 5,
+          "n_cands": 202,
+          "fit_db": 5.708,
+          "best_wrong_db": 6.809,
+          "best_wrong_id": "772",
+          "margin_over_best_wrong_db": -1.101,
+          "wrong_mean_db": 3.221,
+          "wrong_std_db": 1.135,
+          "z_score": 2.191
+        }
+      },
+      "median_rank": 5.0,
+      "top5_count": 3,
+      "top1_count": 0,
+      "mean_margin_db": -1.707,
+      "mean_z": 1.724
+    }
+  },
+  "controls": {
+    "baseline_raw_2row": {
+      "shift_2p5m": {
+        "G501": {
+          "rank": 157,
+          "n_cands": 202,
+          "fit_db": 2.724,
+          "best_wrong_db": 7.217,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -4.493,
+          "wrong_mean_db": 3.379,
+          "wrong_std_db": 0.854,
+          "z_score": -0.766
+        },
+        "G502": {
+          "rank": 12,
+          "n_cands": 202,
+          "fit_db": 6.569,
+          "best_wrong_db": 8.804,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -2.235,
+          "wrong_mean_db": 4.103,
+          "wrong_std_db": 1.277,
+          "z_score": 1.931
+        },
+        "G503": {
+          "rank": 82,
+          "n_cands": 202,
+          "fit_db": 3.027,
+          "best_wrong_db": 5.35,
+          "best_wrong_id": "761",
+          "margin_over_best_wrong_db": -2.322,
+          "wrong_mean_db": 2.878,
+          "wrong_std_db": 0.722,
+          "z_score": 0.207
+        },
+        "G504": {
+          "rank": 89,
+          "n_cands": 202,
+          "fit_db": 2.838,
+          "best_wrong_db": 5.187,
+          "best_wrong_id": "693",
+          "margin_over_best_wrong_db": -2.349,
+          "wrong_mean_db": 2.751,
+          "wrong_std_db": 0.772,
+          "z_score": 0.112
+        },
+        "G505": {
+          "rank": 40,
+          "n_cands": 202,
+          "fit_db": 5.39,
+          "best_wrong_db": 9.712,
+          "best_wrong_id": "754",
+          "margin_over_best_wrong_db": -4.323,
+          "wrong_mean_db": 4.47,
+          "wrong_std_db": 1.196,
+          "z_score": 0.769
+        }
+      },
+      "shift_2p5m_median": 82.0,
+      "cross_villa_swap": {
+        "G501": {
+          "rank": 157,
+          "n_cands": 202,
+          "fit_db": 3.327,
+          "best_wrong_db": 8.02,
+          "best_wrong_id": "693",
+          "margin_over_best_wrong_db": -4.693,
+          "wrong_mean_db": 4.352,
+          "wrong_std_db": 1.182,
+          "z_score": -0.868
+        },
+        "G502": {
+          "rank": 64,
+          "n_cands": 202,
+          "fit_db": 3.957,
+          "best_wrong_db": 6.837,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -2.88,
+          "wrong_mean_db": 3.525,
+          "wrong_std_db": 1.044,
+          "z_score": 0.415
+        },
+        "G503": {
+          "rank": 24,
+          "n_cands": 202,
+          "fit_db": 4.772,
+          "best_wrong_db": 6.6,
+          "best_wrong_id": "643",
+          "margin_over_best_wrong_db": -1.828,
+          "wrong_mean_db": 3.458,
+          "wrong_std_db": 1.071,
+          "z_score": 1.227
+        },
+        "G504": {
+          "rank": 108,
+          "n_cands": 202,
+          "fit_db": 4.855,
+          "best_wrong_db": 11.096,
+          "best_wrong_id": "769",
+          "margin_over_best_wrong_db": -6.241,
+          "wrong_mean_db": 5.081,
+          "wrong_std_db": 1.464,
+          "z_score": -0.154
+        },
+        "G505": {
+          "rank": 155,
+          "n_cands": 202,
+          "fit_db": 3.061,
+          "best_wrong_db": 6.582,
+          "best_wrong_id": "772",
+          "margin_over_best_wrong_db": -3.521,
+          "wrong_mean_db": 3.689,
+          "wrong_std_db": 0.914,
+          "z_score": -0.687
+        }
+      },
+      "cross_villa_swap_median": 108.0
+    },
+    "abl_ab_mask_svd3_2row": {
+      "shift_2p5m": {
+        "G501": {
+          "rank": 69,
+          "n_cands": 202,
+          "fit_db": 2.55,
+          "best_wrong_db": 3.926,
+          "best_wrong_id": "668",
+          "margin_over_best_wrong_db": -1.376,
+          "wrong_mean_db": 2.344,
+          "wrong_std_db": 0.605,
+          "z_score": 0.341
+        },
+        "G502": {
+          "rank": 1,
+          "n_cands": 202,
+          "fit_db": 5.104,
+          "best_wrong_db": 5.083,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": 0.021,
+          "wrong_mean_db": 2.246,
+          "wrong_std_db": 0.875,
+          "z_score": 3.264
+        },
+        "G503": {
+          "rank": 48,
+          "n_cands": 202,
+          "fit_db": 2.768,
+          "best_wrong_db": 4.883,
+          "best_wrong_id": "622",
+          "margin_over_best_wrong_db": -2.116,
+          "wrong_mean_db": 2.327,
+          "wrong_std_db": 0.764,
+          "z_score": 0.577
+        },
+        "G504": {
+          "rank": 199,
+          "n_cands": 202,
+          "fit_db": 0.627,
+          "best_wrong_db": 4.568,
+          "best_wrong_id": "693",
+          "margin_over_best_wrong_db": -3.941,
+          "wrong_mean_db": 2.196,
+          "wrong_std_db": 0.724,
+          "z_score": -2.166
+        },
+        "G505": {
+          "rank": 161,
+          "n_cands": 202,
+          "fit_db": 2.11,
+          "best_wrong_db": 6.595,
+          "best_wrong_id": "716",
+          "margin_over_best_wrong_db": -4.485,
+          "wrong_mean_db": 2.873,
+          "wrong_std_db": 0.984,
+          "z_score": -0.775
+        }
+      },
+      "shift_2p5m_median": 69.0,
+      "cross_villa_swap": {
+        "G501": {
+          "rank": 154,
+          "n_cands": 202,
+          "fit_db": 1.752,
+          "best_wrong_db": 8.609,
+          "best_wrong_id": "716",
+          "margin_over_best_wrong_db": -6.857,
+          "wrong_mean_db": 2.678,
+          "wrong_std_db": 1.305,
+          "z_score": -0.71
+        },
+        "G502": {
+          "rank": 20,
+          "n_cands": 202,
+          "fit_db": 4.895,
+          "best_wrong_db": 10.396,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -5.501,
+          "wrong_mean_db": 3.106,
+          "wrong_std_db": 1.373,
+          "z_score": 1.303
+        },
+        "G503": {
+          "rank": 46,
+          "n_cands": 202,
+          "fit_db": 2.988,
+          "best_wrong_db": 7.022,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -4.034,
+          "wrong_mean_db": 2.297,
+          "wrong_std_db": 1.219,
+          "z_score": 0.566
+        },
+        "G504": {
+          "rank": 112,
+          "n_cands": 202,
+          "fit_db": 3.298,
+          "best_wrong_db": 10.45,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -7.152,
+          "wrong_mean_db": 3.643,
+          "wrong_std_db": 1.576,
+          "z_score": -0.219
+        },
+        "G505": {
+          "rank": 130,
+          "n_cands": 202,
+          "fit_db": 2.056,
+          "best_wrong_db": 7.17,
+          "best_wrong_id": "611",
+          "margin_over_best_wrong_db": -5.114,
+          "wrong_mean_db": 2.638,
+          "wrong_std_db": 1.15,
+          "z_score": -0.506
+        }
+      },
+      "cross_villa_swap_median": 112.0
+    },
+    "combined_4row_mean_opp": {
+      "shift_2p5m": {
+        "G501": {
+          "rank": 59,
+          "n_cands": 202,
+          "fit_db": 3.442,
+          "best_wrong_db": 5.046,
+          "best_wrong_id": "668",
+          "margin_over_best_wrong_db": -1.605,
+          "wrong_mean_db": 3.107,
+          "wrong_std_db": 0.694,
+          "z_score": 0.483
+        },
+        "G502": {
+          "rank": 1,
+          "n_cands": 202,
+          "fit_db": 4.959,
+          "best_wrong_db": 4.89,
+          "best_wrong_id": "645",
+          "margin_over_best_wrong_db": 0.069,
+          "wrong_mean_db": 2.999,
+          "wrong_std_db": 0.767,
+          "z_score": 2.557
+        },
+        "G503": {
+          "rank": 67,
+          "n_cands": 202,
+          "fit_db": 3.61,
+          "best_wrong_db": 5.618,
+          "best_wrong_id": "680",
+          "margin_over_best_wrong_db": -2.009,
+          "wrong_mean_db": 3.326,
+          "wrong_std_db": 0.744,
+          "z_score": 0.381
+        },
+        "G504": {
+          "rank": 183,
+          "n_cands": 202,
+          "fit_db": 2.09,
+          "best_wrong_db": 5.975,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -3.885,
+          "wrong_mean_db": 3.03,
+          "wrong_std_db": 0.711,
+          "z_score": -1.323
+        },
+        "G505": {
+          "rank": 108,
+          "n_cands": 202,
+          "fit_db": 3.631,
+          "best_wrong_db": 5.948,
+          "best_wrong_id": "781",
+          "margin_over_best_wrong_db": -2.317,
+          "wrong_mean_db": 3.73,
+          "wrong_std_db": 0.897,
+          "z_score": -0.111
+        }
+      },
+      "shift_2p5m_median": 67.0,
+      "cross_villa_swap": {
+        "G501": {
+          "rank": 169,
+          "n_cands": 202,
+          "fit_db": 2.374,
+          "best_wrong_db": 10.473,
+          "best_wrong_id": "716",
+          "margin_over_best_wrong_db": -8.099,
+          "wrong_mean_db": 3.608,
+          "wrong_std_db": 1.44,
+          "z_score": -0.857
+        },
+        "G502": {
+          "rank": 9,
+          "n_cands": 202,
+          "fit_db": 8.172,
+          "best_wrong_db": 12.413,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -4.242,
+          "wrong_mean_db": 4.324,
+          "wrong_std_db": 1.732,
+          "z_score": 2.222
+        },
+        "G503": {
+          "rank": 81,
+          "n_cands": 202,
+          "fit_db": 3.243,
+          "best_wrong_db": 9.186,
+          "best_wrong_id": "794",
+          "margin_over_best_wrong_db": -5.942,
+          "wrong_mean_db": 3.224,
+          "wrong_std_db": 1.427,
+          "z_score": 0.013
+        },
+        "G504": {
+          "rank": 46,
+          "n_cands": 202,
+          "fit_db": 5.967,
+          "best_wrong_db": 17.635,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -11.668,
+          "wrong_mean_db": 4.969,
+          "wrong_std_db": 2.0,
+          "z_score": 0.499
+        },
+        "G505": {
+          "rank": 146,
+          "n_cands": 202,
+          "fit_db": 2.697,
+          "best_wrong_db": 8.934,
+          "best_wrong_id": "611",
+          "margin_over_best_wrong_db": -6.237,
+          "wrong_mean_db": 3.358,
+          "wrong_std_db": 1.116,
+          "z_score": -0.593
+        }
+      },
+      "cross_villa_swap_median": 81.0
+    },
+    "combined_4row_med_opp": {
+      "shift_2p5m": {
+        "G501": {
+          "rank": 51,
+          "n_cands": 202,
+          "fit_db": 3.486,
+          "best_wrong_db": 5.014,
+          "best_wrong_id": "668",
+          "margin_over_best_wrong_db": -1.528,
+          "wrong_mean_db": 3.075,
+          "wrong_std_db": 0.698,
+          "z_score": 0.589
+        },
+        "G502": {
+          "rank": 2,
+          "n_cands": 202,
+          "fit_db": 4.934,
+          "best_wrong_db": 5.04,
+          "best_wrong_id": "713",
+          "margin_over_best_wrong_db": -0.106,
+          "wrong_mean_db": 2.99,
+          "wrong_std_db": 0.772,
+          "z_score": 2.517
+        },
+        "G503": {
+          "rank": 60,
+          "n_cands": 202,
+          "fit_db": 3.625,
+          "best_wrong_db": 5.653,
+          "best_wrong_id": "680",
+          "margin_over_best_wrong_db": -2.028,
+          "wrong_mean_db": 3.286,
+          "wrong_std_db": 0.739,
+          "z_score": 0.459
+        },
+        "G504": {
+          "rank": 180,
+          "n_cands": 202,
+          "fit_db": 2.152,
+          "best_wrong_db": 6.635,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -4.484,
+          "wrong_mean_db": 2.994,
+          "wrong_std_db": 0.734,
+          "z_score": -1.148
+        },
+        "G505": {
+          "rank": 112,
+          "n_cands": 202,
+          "fit_db": 3.605,
+          "best_wrong_db": 6.175,
+          "best_wrong_id": "781",
+          "margin_over_best_wrong_db": -2.57,
+          "wrong_mean_db": 3.729,
+          "wrong_std_db": 0.919,
+          "z_score": -0.135
+        }
+      },
+      "shift_2p5m_median": 60.0,
+      "cross_villa_swap": {
+        "G501": {
+          "rank": 160,
+          "n_cands": 202,
+          "fit_db": 2.55,
+          "best_wrong_db": 10.247,
+          "best_wrong_id": "716",
+          "margin_over_best_wrong_db": -7.697,
+          "wrong_mean_db": 3.6,
+          "wrong_std_db": 1.385,
+          "z_score": -0.758
+        },
+        "G502": {
+          "rank": 8,
+          "n_cands": 202,
+          "fit_db": 8.668,
+          "best_wrong_db": 12.882,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -4.214,
+          "wrong_mean_db": 4.299,
+          "wrong_std_db": 1.724,
+          "z_score": 2.535
+        },
+        "G503": {
+          "rank": 84,
+          "n_cands": 202,
+          "fit_db": 3.141,
+          "best_wrong_db": 9.406,
+          "best_wrong_id": "794",
+          "margin_over_best_wrong_db": -6.265,
+          "wrong_mean_db": 3.189,
+          "wrong_std_db": 1.41,
+          "z_score": -0.034
+        },
+        "G504": {
+          "rank": 39,
+          "n_cands": 202,
+          "fit_db": 6.135,
+          "best_wrong_db": 18.177,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -12.042,
+          "wrong_mean_db": 4.925,
+          "wrong_std_db": 2.02,
+          "z_score": 0.599
+        },
+        "G505": {
+          "rank": 149,
+          "n_cands": 202,
+          "fit_db": 2.623,
+          "best_wrong_db": 8.996,
+          "best_wrong_id": "611",
+          "margin_over_best_wrong_db": -6.374,
+          "wrong_mean_db": 3.347,
+          "wrong_std_db": 1.13,
+          "z_score": -0.641
+        }
+      },
+      "cross_villa_swap_median": 84.0
+    },
+    "combined_4row_min_opp": {
+      "shift_2p5m": {
+        "G501": {
+          "rank": 70,
+          "n_cands": 202,
+          "fit_db": -0.468,
+          "best_wrong_db": 1.223,
+          "best_wrong_id": "779",
+          "margin_over_best_wrong_db": -1.691,
+          "wrong_mean_db": -0.775,
+          "wrong_std_db": 0.858,
+          "z_score": 0.358
+        },
+        "G502": {
+          "rank": 131,
+          "n_cands": 202,
+          "fit_db": -1.899,
+          "best_wrong_db": 0.765,
+          "best_wrong_id": "608",
+          "margin_over_best_wrong_db": -2.664,
+          "wrong_mean_db": -1.624,
+          "wrong_std_db": 0.871,
+          "z_score": -0.316
+        },
+        "G503": {
+          "rank": 29,
+          "n_cands": 202,
+          "fit_db": -0.563,
+          "best_wrong_db": 1.303,
+          "best_wrong_id": "680",
+          "margin_over_best_wrong_db": -1.867,
+          "wrong_mean_db": -1.468,
+          "wrong_std_db": 0.837,
+          "z_score": 1.081
+        },
+        "G504": {
+          "rank": 170,
+          "n_cands": 202,
+          "fit_db": -2.731,
+          "best_wrong_db": 2.014,
+          "best_wrong_id": "756",
+          "margin_over_best_wrong_db": -4.746,
+          "wrong_mean_db": -1.734,
+          "wrong_std_db": 1.01,
+          "z_score": -0.987
+        },
+        "G505": {
+          "rank": 51,
+          "n_cands": 202,
+          "fit_db": -0.508,
+          "best_wrong_db": 1.527,
+          "best_wrong_id": "716",
+          "margin_over_best_wrong_db": -2.036,
+          "wrong_mean_db": -1.129,
+          "wrong_std_db": 1.058,
+          "z_score": 0.587
+        }
+      },
+      "shift_2p5m_median": 70.0,
+      "cross_villa_swap": {
+        "G501": {
+          "rank": 178,
+          "n_cands": 202,
+          "fit_db": -2.319,
+          "best_wrong_db": 1.77,
+          "best_wrong_id": "681",
+          "margin_over_best_wrong_db": -4.089,
+          "wrong_mean_db": -0.929,
+          "wrong_std_db": 1.14,
+          "z_score": -1.22
+        },
+        "G502": {
+          "rank": 201,
+          "n_cands": 202,
+          "fit_db": -4.556,
+          "best_wrong_db": 3.068,
+          "best_wrong_id": "632",
+          "margin_over_best_wrong_db": -7.624,
+          "wrong_mean_db": -0.694,
+          "wrong_std_db": 1.136,
+          "z_score": -3.401
+        },
+        "G503": {
+          "rank": 121,
+          "n_cands": 202,
+          "fit_db": -1.923,
+          "best_wrong_db": 1.152,
+          "best_wrong_id": "672",
+          "margin_over_best_wrong_db": -3.074,
+          "wrong_mean_db": -1.628,
+          "wrong_std_db": 1.148,
+          "z_score": -0.257
+        },
+        "G504": {
+          "rank": 189,
+          "n_cands": 202,
+          "fit_db": -2.617,
+          "best_wrong_db": 1.725,
+          "best_wrong_id": "679",
+          "margin_over_best_wrong_db": -4.343,
+          "wrong_mean_db": -0.711,
+          "wrong_std_db": 1.118,
+          "z_score": -1.705
+        },
+        "G505": {
+          "rank": 123,
+          "n_cands": 202,
+          "fit_db": -0.883,
+          "best_wrong_db": 1.039,
+          "best_wrong_id": "616",
+          "margin_over_best_wrong_db": -1.922,
+          "wrong_mean_db": -0.748,
+          "wrong_std_db": 0.783,
+          "z_score": -0.172
+        }
+      },
+      "cross_villa_swap_median": 178.0
+    },
+    "combined_4row_med_geom": {
+      "shift_2p5m": {
+        "G501": {
+          "rank": 57,
+          "n_cands": 202,
+          "fit_db": 2.475,
+          "best_wrong_db": 4.325,
+          "best_wrong_id": "779",
+          "margin_over_best_wrong_db": -1.85,
+          "wrong_mean_db": 2.174,
+          "wrong_std_db": 0.587,
+          "z_score": 0.514
+        },
+        "G502": {
+          "rank": 5,
+          "n_cands": 202,
+          "fit_db": 3.671,
+          "best_wrong_db": 4.25,
+          "best_wrong_id": "673",
+          "margin_over_best_wrong_db": -0.579,
+          "wrong_mean_db": 1.95,
+          "wrong_std_db": 0.693,
+          "z_score": 2.484
+        },
+        "G503": {
+          "rank": 31,
+          "n_cands": 202,
+          "fit_db": 2.825,
+          "best_wrong_db": 5.478,
+          "best_wrong_id": "680",
+          "margin_over_best_wrong_db": -2.653,
+          "wrong_mean_db": 1.959,
+          "wrong_std_db": 0.87,
+          "z_score": 0.996
+        },
+        "G504": {
+          "rank": 152,
+          "n_cands": 202,
+          "fit_db": 1.661,
+          "best_wrong_db": 5.704,
+          "best_wrong_id": "604",
+          "margin_over_best_wrong_db": -4.044,
+          "wrong_mean_db": 2.276,
+          "wrong_std_db": 0.844,
+          "z_score": -0.729
+        },
+        "G505": {
+          "rank": 74,
+          "n_cands": 202,
+          "fit_db": 3.113,
+          "best_wrong_db": 6.228,
+          "best_wrong_id": "730",
+          "margin_over_best_wrong_db": -3.115,
+          "wrong_mean_db": 2.853,
+          "wrong_std_db": 1.079,
+          "z_score": 0.241
+        }
+      },
+      "shift_2p5m_median": 57.0,
+      "cross_villa_swap": {
+        "G501": {
+          "rank": 157,
+          "n_cands": 202,
+          "fit_db": 1.856,
+          "best_wrong_db": 5.348,
+          "best_wrong_id": "681",
+          "margin_over_best_wrong_db": -3.492,
+          "wrong_mean_db": 2.728,
+          "wrong_std_db": 0.993,
+          "z_score": -0.877
+        },
+        "G502": {
+          "rank": 170,
+          "n_cands": 202,
+          "fit_db": 1.827,
+          "best_wrong_db": 6.504,
+          "best_wrong_id": "632",
+          "margin_over_best_wrong_db": -4.677,
+          "wrong_mean_db": 2.874,
+          "wrong_std_db": 1.041,
+          "z_score": -1.006
+        },
+        "G503": {
+          "rank": 102,
+          "n_cands": 202,
+          "fit_db": 2.247,
+          "best_wrong_db": 7.46,
+          "best_wrong_id": "672",
+          "margin_over_best_wrong_db": -5.213,
+          "wrong_mean_db": 2.38,
+          "wrong_std_db": 0.94,
+          "z_score": -0.142
+        },
+        "G504": {
+          "rank": 192,
+          "n_cands": 202,
+          "fit_db": 1.443,
+          "best_wrong_db": 6.583,
+          "best_wrong_id": "715",
+          "margin_over_best_wrong_db": -5.139,
+          "wrong_mean_db": 3.207,
+          "wrong_std_db": 1.142,
+          "z_score": -1.544
+        },
+        "G505": {
+          "rank": 173,
+          "n_cands": 202,
+          "fit_db": 1.838,
+          "best_wrong_db": 4.964,
+          "best_wrong_id": "737",
+          "margin_over_best_wrong_db": -3.126,
+          "wrong_mean_db": 2.523,
+          "wrong_std_db": 0.691,
+          "z_score": -0.992
+        }
+      },
+      "cross_villa_swap_median": 170.0
+    }
+  },
+  "entropy": {
+    "G501": {
+      "library_log2_202_bits": 7.66,
+      "villa_prior_entropy": [
+        {
+          "delta_m": 0.1,
+          "walls_only_bits": 63.4,
+          "with_doors_bits": 108.55,
+          "components": {
+            "kind": 1.49,
+            "cross": 11.21,
+            "street_y": 14.35,
+            "back_y": 18.21,
+            "closets_baths": 15.15,
+            "room_assign": 3.0
+          }
+        },
+        {
+          "delta_m": 0.2,
+          "walls_only_bits": 53.8,
+          "with_doors_bits": 90.95,
+          "components": {
+            "kind": 1.49,
+            "cross": 9.11,
+            "street_y": 12.35,
+            "back_y": 15.71,
+            "closets_baths": 12.15,
+            "room_assign": 3.0
+          }
+        },
+        {
+          "delta_m": 0.5,
+          "walls_only_bits": 41.11,
+          "with_doors_bits": 67.68,
+          "components": {
+            "kind": 1.49,
+            "cross": 6.33,
+            "street_y": 9.71,
+            "back_y": 12.4,
+            "closets_baths": 8.18,
+            "room_assign": 3.0
+          }
+        }
+      ],
+      "raw_2row_stats": {
+        "n_wall_bins": 767,
+        "total_wall_m_4sides": 76.7,
+        "n_indep_1p5m_segs": 51.1,
+        "mu_wall_db": 4.911,
+        "sd_wall_db": 3.64,
+        "mu_bg_db": 4.562,
+        "sd_bg_db": 6.569,
+        "d_prime": 0.066,
+        "bin_auc": 0.589,
+        "est_gaussian_channel_bits": 0.14
+      },
+      "clean_4row_stats": {
+        "n_wall_bins": 728,
+        "total_wall_m_4sides": 72.8,
+        "n_indep_1p5m_segs": 48.5,
+        "mu_wall_db": 4.91,
+        "sd_wall_db": 3.02,
+        "mu_bg_db": 4.626,
+        "sd_bg_db": 8.192,
+        "d_prime": 0.046,
+        "bin_auc": 0.65,
+        "est_gaussian_channel_bits": 0.07
+      }
+    },
+    "G502": {
+      "library_log2_202_bits": 7.66,
+      "villa_prior_entropy": [
+        {
+          "delta_m": 0.1,
+          "walls_only_bits": 63.4,
+          "with_doors_bits": 108.55,
+          "components": {
+            "kind": 1.49,
+            "cross": 11.21,
+            "street_y": 14.35,
+            "back_y": 18.21,
+            "closets_baths": 15.15,
+            "room_assign": 3.0
+          }
+        },
+        {
+          "delta_m": 0.2,
+          "walls_only_bits": 53.8,
+          "with_doors_bits": 90.95,
+          "components": {
+            "kind": 1.49,
+            "cross": 9.11,
+            "street_y": 12.35,
+            "back_y": 15.71,
+            "closets_baths": 12.15,
+            "room_assign": 3.0
+          }
+        },
+        {
+          "delta_m": 0.5,
+          "walls_only_bits": 41.11,
+          "with_doors_bits": 67.68,
+          "components": {
+            "kind": 1.49,
+            "cross": 6.33,
+            "street_y": 9.71,
+            "back_y": 12.4,
+            "closets_baths": 8.18,
+            "room_assign": 3.0
+          }
+        }
+      ],
+      "raw_2row_stats": {
+        "n_wall_bins": 457,
+        "total_wall_m_4sides": 45.7,
+        "n_indep_1p5m_segs": 30.5,
+        "mu_wall_db": 8.271,
+        "sd_wall_db": 4.685,
+        "mu_bg_db": 5.271,
+        "sd_bg_db": 7.521,
+        "d_prime": 0.479,
+        "bin_auc": 0.722,
+        "est_gaussian_channel_bits": 1.5
+      },
+      "clean_4row_stats": {
+        "n_wall_bins": 362,
+        "total_wall_m_4sides": 36.2,
+        "n_indep_1p5m_segs": 24.1,
+        "mu_wall_db": 7.887,
+        "sd_wall_db": 6.439,
+        "mu_bg_db": 4.641,
+        "sd_bg_db": 7.578,
+        "d_prime": 0.462,
+        "bin_auc": 0.742,
+        "est_gaussian_channel_bits": 1.31
+      }
+    },
+    "G503": {
+      "library_log2_202_bits": 7.66,
+      "villa_prior_entropy": [
+        {
+          "delta_m": 0.1,
+          "walls_only_bits": 63.4,
+          "with_doors_bits": 108.55,
+          "components": {
+            "kind": 1.49,
+            "cross": 11.21,
+            "street_y": 14.35,
+            "back_y": 18.21,
+            "closets_baths": 15.15,
+            "room_assign": 3.0
+          }
+        },
+        {
+          "delta_m": 0.2,
+          "walls_only_bits": 53.8,
+          "with_doors_bits": 90.95,
+          "components": {
+            "kind": 1.49,
+            "cross": 9.11,
+            "street_y": 12.35,
+            "back_y": 15.71,
+            "closets_baths": 12.15,
+            "room_assign": 3.0
+          }
+        },
+        {
+          "delta_m": 0.5,
+          "walls_only_bits": 41.11,
+          "with_doors_bits": 67.68,
+          "components": {
+            "kind": 1.49,
+            "cross": 6.33,
+            "street_y": 9.71,
+            "back_y": 12.4,
+            "closets_baths": 8.18,
+            "room_assign": 3.0
+          }
+        }
+      ],
+      "raw_2row_stats": {
+        "n_wall_bins": 833,
+        "total_wall_m_4sides": 83.3,
+        "n_indep_1p5m_segs": 55.5,
+        "mu_wall_db": 3.268,
+        "sd_wall_db": 3.488,
+        "mu_bg_db": 4.849,
+        "sd_bg_db": 7.229,
+        "d_prime": -0.279,
+        "bin_auc": 0.474,
+        "est_gaussian_channel_bits": 0.0
+      },
+      "clean_4row_stats": {
+        "n_wall_bins": 678,
+        "total_wall_m_4sides": 67.8,
+        "n_indep_1p5m_segs": 45.2,
+        "mu_wall_db": 4.043,
+        "sd_wall_db": 3.27,
+        "mu_bg_db": 5.279,
+        "sd_bg_db": 8.688,
+        "d_prime": -0.188,
+        "bin_auc": 0.556,
+        "est_gaussian_channel_bits": 0.0
+      }
+    },
+    "G504": {
+      "library_log2_202_bits": 7.66,
+      "villa_prior_entropy": [
+        {
+          "delta_m": 0.1,
+          "walls_only_bits": 63.4,
+          "with_doors_bits": 108.55,
+          "components": {
+            "kind": 1.49,
+            "cross": 11.21,
+            "street_y": 14.35,
+            "back_y": 18.21,
+            "closets_baths": 15.15,
+            "room_assign": 3.0
+          }
+        },
+        {
+          "delta_m": 0.2,
+          "walls_only_bits": 53.8,
+          "with_doors_bits": 90.95,
+          "components": {
+            "kind": 1.49,
+            "cross": 9.11,
+            "street_y": 12.35,
+            "back_y": 15.71,
+            "closets_baths": 12.15,
+            "room_assign": 3.0
+          }
+        },
+        {
+          "delta_m": 0.5,
+          "walls_only_bits": 41.11,
+          "with_doors_bits": 67.68,
+          "components": {
+            "kind": 1.49,
+            "cross": 6.33,
+            "street_y": 9.71,
+            "back_y": 12.4,
+            "closets_baths": 8.18,
+            "room_assign": 3.0
+          }
+        }
+      ],
+      "raw_2row_stats": {
+        "n_wall_bins": 821,
+        "total_wall_m_4sides": 82.1,
+        "n_indep_1p5m_segs": 54.7,
+        "mu_wall_db": 4.852,
+        "sd_wall_db": 4.098,
+        "mu_bg_db": 4.46,
+        "sd_bg_db": 7.025,
+        "d_prime": 0.068,
+        "bin_auc": 0.595,
+        "est_gaussian_channel_bits": 0.16
+      },
+      "clean_4row_stats": {
+        "n_wall_bins": 788,
+        "total_wall_m_4sides": 78.8,
+        "n_indep_1p5m_segs": 52.5,
+        "mu_wall_db": 5.767,
+        "sd_wall_db": 6.306,
+        "mu_bg_db": 4.844,
+        "sd_bg_db": 9.186,
+        "d_prime": 0.117,
+        "bin_auc": 0.692,
+        "est_gaussian_channel_bits": 0.39
+      }
+    },
+    "G505": {
+      "library_log2_202_bits": 7.66,
+      "villa_prior_entropy": [
+        {
+          "delta_m": 0.1,
+          "walls_only_bits": 63.4,
+          "with_doors_bits": 108.55,
+          "components": {
+            "kind": 1.49,
+            "cross": 11.21,
+            "street_y": 14.35,
+            "back_y": 18.21,
+            "closets_baths": 15.15,
+            "room_assign": 3.0
+          }
+        },
+        {
+          "delta_m": 0.2,
+          "walls_only_bits": 53.8,
+          "with_doors_bits": 90.95,
+          "components": {
+            "kind": 1.49,
+            "cross": 9.11,
+            "street_y": 12.35,
+            "back_y": 15.71,
+            "closets_baths": 12.15,
+            "room_assign": 3.0
+          }
+        },
+        {
+          "delta_m": 0.5,
+          "walls_only_bits": 41.11,
+          "with_doors_bits": 67.68,
+          "components": {
+            "kind": 1.49,
+            "cross": 6.33,
+            "street_y": 9.71,
+            "back_y": 12.4,
+            "closets_baths": 8.18,
+            "room_assign": 3.0
+          }
+        }
+      ],
+      "raw_2row_stats": {
+        "n_wall_bins": 802,
+        "total_wall_m_4sides": 80.2,
+        "n_indep_1p5m_segs": 53.5,
+        "mu_wall_db": 5.213,
+        "sd_wall_db": 3.655,
+        "mu_bg_db": 6.347,
+        "sd_bg_db": 7.906,
+        "d_prime": -0.184,
+        "bin_auc": 0.524,
+        "est_gaussian_channel_bits": 0.0
+      },
+      "clean_4row_stats": {
+        "n_wall_bins": 682,
+        "total_wall_m_4sides": 68.2,
+        "n_indep_1p5m_segs": 45.5,
+        "mu_wall_db": 5.826,
+        "sd_wall_db": 3.167,
+        "mu_bg_db": 6.125,
+        "sd_bg_db": 10.209,
+        "d_prime": -0.04,
+        "bin_auc": 0.657,
+        "est_gaussian_channel_bits": 0.0
+      }
+    }
+  }
+}

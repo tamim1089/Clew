@@ -1,0 +1,4 @@
+0 walls: n 111, median -13 dB, 75th -3 dB
+1 walls: n 87, median -120 dB, 75th -120 dB
+2 walls: n 55, median -120 dB, 75th -120 dB
+3 walls: n 35, median -120 dB, 75th -120 dB

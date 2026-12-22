@@ -1,0 +1,1 @@
+{"status": "simulated", "villa": "G101", "T": 0.88, "SUP": 0.5, "doors": 7, "found": 1, "shut": 4, "shut_found": 0, "open_found": 1, "marks": 3, "wrong": 2, "open_marks": 1, "open_wrong": 0, "gaps": [["x", 9.54, 9.7, 11.3, "open", "back"], ["x", 9.54, 4.7, 5.6, "shut", "back"], ["x", 9.54, 2.4, 3.5, "shut", "back"]]}

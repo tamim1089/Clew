@@ -1,0 +1,7 @@
+G502 west: garden 2.49 m deep, garden wall 1.959 m high, antennas 22.49 m from the house at (2.3, 2.8) m
+otter band patch: 1 to 2 GHz, FC 1.5 GHz
+otter band patch: 1 to 2 GHz, FC 1.5 GHz
+table: ['hollow_G502_hollow_1-2GHz.npz'] | tones 401 step 2.5 MHz
+inner wall       two passages take  10.9 dB at 0 deg,  14.5 dB at 20 deg | echo  -6.4 dB
+house outer wall two passages take  13.5 dB at 0 deg,  21.2 dB at 20 deg | echo  -7.9 dB
+garden wall      two passages take  12.5 dB at 0 deg,  19.9 dB at 20 deg | echo  -8.9 dB

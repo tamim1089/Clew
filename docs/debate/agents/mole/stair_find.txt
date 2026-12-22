@@ -1,0 +1,16 @@
+same-everywhere part removed
+  true stair          : true x beaten by   21 % of positions, best position x = 14.0 (stair 7.78), score there -0.5 dB
+  wrong start +14 cm  : true x beaten by   16 % of positions, best position x = 14.0 (stair 7.78), score there +0.6 dB
+  wrong start +1 m    : true x beaten by    7 % of positions, best position x =  8.5 (stair 7.78), score there +11.1 dB
+  wrong start +2.5 m  : true x beaten by   25 % of positions, best position x = 14.2 (stair 7.78), score there -0.8 dB
+  flat row, no rise   : true x beaten by    6 % of positions, best position x =  8.2 (stair 7.78), score there +9.7 dB
+  wrong run 0.40      : true x beaten by    7 % of positions, best position x =  8.2 (stair 7.78), score there +4.6 dB
+  UAE rise 0.175      : true x beaten by   13 % of positions, best position x = 14.0 (stair 7.78), score there +2.3 dB
+raw
+  true stair          : true x beaten by   14 % of positions, best position x = 14.0 (stair 7.78), score there +7.0 dB
+  wrong start +14 cm  : true x beaten by   13 % of positions, best position x = 14.0 (stair 7.78), score there +8.0 dB
+  wrong start +1 m    : true x beaten by    7 % of positions, best position x =  8.5 (stair 7.78), score there +25.8 dB
+  wrong start +2.5 m  : true x beaten by    4 % of positions, best position x =  8.1 (stair 7.78), score there +6.8 dB
+  flat row, no rise   : true x beaten by    5 % of positions, best position x =  8.2 (stair 7.78), score there +26.7 dB
+  wrong run 0.40      : true x beaten by    3 % of positions, best position x =  8.1 (stair 7.78), score there +17.3 dB
+  UAE rise 0.175      : true x beaten by   14 % of positions, best position x = 14.0 (stair 7.78), score there +9.1 dB

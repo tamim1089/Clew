@@ -1,0 +1,125 @@
+edge                                                       at      |  H middle largest | hollow middle largest |
+hollow_block 20 cm out, free rim                           shadow  |    0.004   0.011 |        0.004   0.010 | pass
+hollow_block 20 cm out, free rim                           mirror  |    0.002   0.005 |        0.002   0.005 | pass
+hollow_block 20 cm out, free rim level edge                shadow  |    0.004   0.011 |        0.004   0.010 | pass
+hollow_block 20 cm out, free rim level edge                mirror  |    0.002   0.005 |        0.002   0.005 | pass
+rc 20 cm, free rim flat sheet                              shadow  |    0.007   0.010 |        0.007   0.010 | pass
+rc 20 cm, free rim flat sheet                              mirror  |    0.003   0.006 |        0.005   0.014 | pass
+rc 20 cm, free rim level edge                              shadow  |    0.004   0.009 |        0.004   0.009 | pass
+rc 20 cm, free rim level edge                              mirror  |    0.003   0.006 |        0.003   0.006 | pass
+hollow_block 10 cm in, free rim level edge                 shadow  |    0.005   0.012 |        0.005   0.009 | pass
+hollow_block 10 cm in, free rim level edge                 mirror  |    0.002   0.005 |        0.003   0.006 | pass
+hollow_block 20 cm bnd, free rim                           shadow  |    0.005   0.008 |        0.004   0.010 | pass
+hollow_block 20 cm bnd, free rim                           mirror  |    0.002   0.005 |        0.003   0.005 | pass
+plasterboard 1.25 cm, free rim flat sheet                  shadow  |    0.008   0.013 |        0.017   0.035 | pass
+plasterboard 1.25 cm, free rim flat sheet                  mirror  |    0.003   0.006 |        0.007   0.012 | pass
+concrete 5 cm, free rim                                    shadow  |    0.005   0.009 |        0.004   0.013 | pass
+concrete 5 cm, free rim                                    mirror  |    0.003   0.006 |        0.003   0.008 | pass
+concrete 5 cm, free rim level edge                         shadow  |    0.005   0.009 |        0.004   0.013 | pass
+concrete 5 cm, free rim level edge                         mirror  |    0.003   0.006 |        0.002   0.007 | pass
+medium_dry_ground 100 cm, free rim flat sheet              shadow  |    0.006   0.010 |        0.006   0.010 | pass
+medium_dry_ground 100 cm, free rim flat sheet              mirror  |    0.003   0.007 |        0.005   0.007 | pass
+chipboard 1.8 cm, free rim flat sheet                      shadow  |    0.010   0.013 |        0.017   0.036 | pass
+chipboard 1.8 cm, free rim flat sheet                      mirror  |    0.003   0.006 |        0.007   0.012 | pass
+chipboard 1.8 cm, free rim level edge                      shadow  |    0.006   0.013 |        0.006   0.015 | pass
+chipboard 1.8 cm, free rim level edge                      mirror  |    0.003   0.006 |        0.003   0.005 | pass
+mattress 20 cm, free rim flat sheet                        shadow  |    0.007   0.009 |        0.007   0.009 | pass
+mattress 20 cm, free rim flat sheet                        mirror  |    0.002   0.005 |        0.007   0.030 | pass
+mattress 20 cm, free rim level edge                        shadow  |    0.004   0.009 |        0.004   0.009 | pass
+mattress 20 cm, free rim level edge                        mirror  |    0.002   0.005 |        0.002   0.004 | pass
+sofa 10 cm, free rim flat sheet                            shadow  |    0.009   0.010 |        0.008   0.015 | pass
+sofa 10 cm, free rim flat sheet                            mirror  |    0.002   0.003 |        0.003   0.040 | pass
+sofa 10 cm, free rim level edge                            shadow  |    0.007   0.010 |        0.006   0.015 | pass
+sofa 10 cm, free rim level edge                            mirror  |    0.002   0.003 |        0.002   0.005 | pass
+wood 3 cm, free rim flat sheet                             shadow  |    0.013   0.016 |        0.031   0.041 | pass
+wood 3 cm, free rim flat sheet                             mirror  |    0.003   0.005 |        0.011   0.173 | FAILS
+wood 3 cm, free rim level edge                             shadow  |    0.008   0.016 |        0.008   0.017 | pass
+wood 3 cm, free rim level edge                             mirror  |    0.003   0.005 |        0.003   0.006 | pass
+metal 0.2 cm, free rim flat sheet                          shadow  |    0.006   0.011 |        0.006   0.011 | pass
+metal 0.2 cm, free rim flat sheet                          mirror  |    0.006   0.012 |        0.006   0.012 | pass
+metal 0.2 cm, free rim level edge                          shadow  |    0.005   0.011 |        0.005   0.011 | pass
+metal 0.2 cm, free rim level edge                          mirror  |    0.005   0.011 |        0.005   0.011 | pass
+door_wood 2 cm, free rim flat sheet                        shadow  |    0.009   0.012 |        0.012   0.018 | pass
+door_wood 2 cm, free rim flat sheet                        mirror  |    0.003   0.004 |        0.008   0.021 | pass
+door_wood 2 cm, free rim level edge                        shadow  |    0.006   0.012 |        0.005   0.013 | pass
+door_wood 2 cm, free rim level edge                        mirror  |    0.002   0.005 |        0.002   0.004 | pass
+human 25 cm, free rim flat sheet                           shadow  |    0.006   0.011 |        0.006   0.011 | pass
+human 25 cm, free rim flat sheet                           mirror  |    0.004   0.009 |        0.005   0.010 | pass
+human 25 cm, free rim level edge                           shadow  |    0.005   0.011 |        0.005   0.011 | pass
+human 25 cm, free rim level edge                           mirror  |    0.004   0.009 |        0.004   0.009 | pass
+leather 1 cm, free rim flat sheet                          shadow  |    0.007   0.010 |        0.020   0.036 | pass
+leather 1 cm, free rim flat sheet                          mirror  |    0.003   0.006 |        0.007   0.016 | pass
+leather 1 cm, free rim level edge                          shadow  |    0.005   0.010 |        0.004   0.011 | pass
+leather 1 cm, free rim level edge                          mirror  |    0.003   0.006 |        0.003   0.006 | pass
+hollow_block 20 cm out beside rc 20 cm level edge          shadow  |    0.002   0.008 |        0.002   0.008 | pass
+hollow_block 20 cm out beside rc 20 cm level edge          mirror  |    0.002   0.008 |        0.002   0.007 | pass
+hollow_block 20 cm out beside coat 0.001 cm                shadow  |    0.002   0.011 |        0.002   0.011 | pass
+hollow_block 20 cm out beside coat 0.001 cm                mirror  |    0.003   0.014 |        0.004   0.014 | pass
+rc 20 cm beside hollow_block 10 cm in level edge           shadow  |    0.004   0.012 |        0.003   0.008 | pass
+rc 20 cm beside hollow_block 10 cm in level edge           mirror  |    0.002   0.008 |        0.002   0.007 | pass
+rc 20 cm beside coat 0.001 cm                              shadow  |    0.002   0.011 |        0.002   0.011 | pass
+rc 20 cm beside coat 0.001 cm                              mirror  |    0.003   0.014 |        0.003   0.014 | pass
+rc 20 cm beside concrete 5 cm flat sheet                   shadow  |    0.004   0.010 |        0.016   0.029 | pass
+rc 20 cm beside concrete 5 cm flat sheet                   mirror  |    0.002   0.007 |        0.015   0.025 | pass
+rc 20 cm beside chipboard 1.8 cm flat sheet                shadow  |    0.006   0.011 |        0.019   0.041 | pass
+rc 20 cm beside chipboard 1.8 cm flat sheet                mirror  |    0.002   0.009 |        0.016   0.148 | FAILS
+rc 20 cm beside human 25 cm flat sheet                     shadow  |    0.003   0.010 |        0.003   0.010 | pass
+rc 20 cm beside human 25 cm flat sheet                     mirror  |    0.003   0.008 |        0.005   0.012 | pass
+medium_dry_ground 100 cm beside chipboard 1.8 cm flat sheet shadow  |    0.006   0.011 |        0.019   0.041 | pass
+medium_dry_ground 100 cm beside chipboard 1.8 cm flat sheet mirror  |    0.003   0.011 |        0.006   0.013 | pass
+medium_dry_ground 100 cm beside sofa 10 cm flat sheet      shadow  |    0.005   0.008 |        0.011   0.017 | pass
+medium_dry_ground 100 cm beside sofa 10 cm flat sheet      mirror  |    0.002   0.006 |        0.004   0.013 | pass
+medium_dry_ground 100 cm beside wood 3 cm flat sheet       shadow  |    0.007   0.012 |        0.024   0.040 | pass
+medium_dry_ground 100 cm beside wood 3 cm flat sheet       mirror  |    0.005   0.013 |        0.007   0.018 | pass
+medium_dry_ground 100 cm beside human 25 cm flat sheet     shadow  |    0.002   0.011 |        0.002   0.011 | pass
+medium_dry_ground 100 cm beside human 25 cm flat sheet     mirror  |    0.002   0.009 |        0.003   0.008 | pass
+medium_dry_ground 100 cm beside leather 1 cm flat sheet    shadow  |    0.005   0.012 |        0.015   0.039 | pass
+medium_dry_ground 100 cm beside leather 1 cm flat sheet    mirror  |    0.002   0.009 |        0.013   0.026 | pass
+box corner door_wood 2 cm, corner in front                 mirror  |    0.003   0.005 |        0.005   0.006 | pass
+box corner metal 0.2 cm, corner at the side                shadow  |    0.007   0.015 |        0.007   0.015 | pass
+corner of two outer walls (L), corner at the side          shadow  |    0.176   0.230 |        0.088   0.161 | FAILS
+box corner metal 0.2 cm, corner in front                   mirror  |    0.009   0.012 |        0.009   0.012 | pass
+corner of two outer walls (L), from outside                mirror  |    0.002   0.006 |        0.003   0.005 | pass
+shut door as built (box 4 cm, 2 cm gap) in 10 cm wall      shadow  |    0.005   0.015 |        0.008   0.016 | pass
+shut door as built (box 4 cm, 2 cm gap) in 10 cm wall      mirror  |    0.005   0.014 |        0.004   0.012 | pass
+rc 20 cm, free rim                                         shadow  |    0.004   0.009 |        0.004   0.009 | pass
+rc 20 cm, free rim                                         mirror  |    0.003   0.006 |        0.003   0.006 | pass
+hollow_block 10 cm in, free rim                            shadow  |    0.005   0.012 |        0.004   0.009 | pass
+hollow_block 10 cm in, free rim                            mirror  |    0.002   0.006 |        0.003   0.006 | pass
+hollow_block 20 cm bnd, free rim level edge                shadow  |    0.005   0.008 |        0.004   0.010 | pass
+hollow_block 20 cm bnd, free rim level edge                mirror  |    0.002   0.004 |        0.003   0.005 | pass
+concrete 5 cm, free rim flat sheet                         shadow  |    0.006   0.009 |        0.011   0.034 | pass
+concrete 5 cm, free rim flat sheet                         mirror  |    0.003   0.006 |        0.010   0.020 | pass
+chipboard 1.8 cm, free rim                                 shadow  |    0.006   0.013 |        0.006   0.015 | pass
+chipboard 1.8 cm, free rim                                 mirror  |    0.003   0.006 |        0.003   0.005 | pass
+mattress 20 cm, free rim                                   shadow  |    0.004   0.009 |        0.004   0.009 | pass
+mattress 20 cm, free rim                                   mirror  |    0.002   0.005 |        0.002   0.005 | pass
+sofa 10 cm, free rim                                       shadow  |    0.007   0.010 |        0.006   0.015 | pass
+sofa 10 cm, free rim                                       mirror  |    0.002   0.003 |        0.002   0.005 | pass
+wood 3 cm, free rim                                        shadow  |    0.008   0.016 |        0.008   0.017 | pass
+wood 3 cm, free rim                                        mirror  |    0.003   0.006 |        0.003   0.006 | pass
+metal 0.2 cm, free rim                                     shadow  |    0.005   0.011 |        0.005   0.011 | pass
+metal 0.2 cm, free rim                                     mirror  |    0.005   0.012 |        0.005   0.012 | pass
+door_wood 2 cm, free rim                                   shadow  |    0.006   0.012 |        0.005   0.013 | pass
+door_wood 2 cm, free rim                                   mirror  |    0.002   0.005 |        0.002   0.005 | pass
+human 25 cm, free rim                                      shadow  |    0.005   0.011 |        0.005   0.011 | pass
+human 25 cm, free rim                                      mirror  |    0.004   0.009 |        0.004   0.009 | pass
+leather 1 cm, free rim                                     shadow  |    0.005   0.010 |        0.004   0.011 | pass
+leather 1 cm, free rim                                     mirror  |    0.003   0.006 |        0.003   0.006 | pass
+hollow_block 20 cm out beside rc 20 cm                     shadow  |    0.003   0.008 |        0.002   0.008 | pass
+hollow_block 20 cm out beside rc 20 cm                     mirror  |    0.002   0.008 |        0.002   0.007 | pass
+hollow_block 20 cm out beside coat 0.001 cm level edge     shadow  |    0.002   0.011 |        0.002   0.011 | pass
+hollow_block 20 cm out beside coat 0.001 cm level edge     mirror  |    0.003   0.014 |        0.004   0.014 | pass
+rc 20 cm beside coat 0.001 cm level edge                   shadow  |    0.002   0.011 |        0.002   0.011 | pass
+rc 20 cm beside coat 0.001 cm level edge                   mirror  |    0.003   0.014 |        0.003   0.014 | pass
+rc 20 cm beside mattress 20 cm flat sheet                  shadow  |    0.003   0.008 |        0.003   0.008 | pass
+rc 20 cm beside mattress 20 cm flat sheet                  mirror  |    0.002   0.007 |        0.004   0.018 | pass
+medium_dry_ground 100 cm beside mattress 20 cm flat sheet  shadow  |    0.003   0.008 |        0.003   0.008 | pass
+medium_dry_ground 100 cm beside mattress 20 cm flat sheet  mirror  |    0.002   0.008 |        0.008   0.032 | pass
+medium_dry_ground 100 cm beside metal 0.2 cm flat sheet    shadow  |    0.002   0.012 |        0.002   0.012 | pass
+medium_dry_ground 100 cm beside metal 0.2 cm flat sheet    mirror  |    0.004   0.010 |        0.004   0.011 | pass
+mattress 20 cm beside human 25 cm flat sheet               shadow  |    0.003   0.010 |        0.003   0.010 | pass
+mattress 20 cm beside human 25 cm flat sheet               mirror  |    0.004   0.008 |        0.007   0.028 | pass
+box corner door_wood 2 cm, corner at the side              shadow  |    0.690   0.709 |        0.691   0.730 | FAILS
+inner wall ends on outer wall (T)                          shadow  |    0.183   0.234 |        0.130   0.189 | FAILS
+5 rows fail of 123

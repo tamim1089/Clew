@@ -1,0 +1,17 @@
+cd /content/clew; export HARD=1 OMP_NUM_THREADS=3 PYTHONPATH=sim:sim/lab VILLA=VVV JOINT=1; O=/content/out/results/oneside/around/things5; date +%T
+sha256sum sim/lab/doors6_solve.py sim/lab/doors6_wall.py | cut -c1-16
+python3 - <<'P' || { echo "RAW FILES REFUSED, not scored"; echo END; exit; }
+import numpy as np, sys, inspect
+sys.path.insert(0, "sim/lab"); sys.argv = ["x"]
+import scan_check as K
+ok = "short_bounces" in inspect.getsource(K.made)
+if not ok: print("scan_check.py on this machine is an old one")
+for s in ("west", "east", "back", "front"):
+    for k in ("", "foot", "low"):
+        try: z = np.load(f"data/oneside/walk_A_bnd_h_{s}{k}_vVVV.npz"); e = K.made(z)
+        except Exception as x: e = [f"cannot be read: {x}"]
+        ok &= not e; print("raw", s + k, "ok" if not e else "REFUSED " + ", ".join(e))
+sys.exit(not ok)
+P
+if [ VVV = G501 ]; then T=$(mktemp -d); for m in west westfoot westlow east eastfoot eastlow back backfoot backlow frontfoot; do ln -s /content/clew/data/oneside/walk_A_bnd_h_${m}_vG501.npz $T/; done; echo "same ten scans as the debug run"; nice -n 10 python3 -W ignore sim/lab/doors6_wall.py $T $O/solve_G501_true_debug_uncut.json; echo "== SECOND VERSION, only places in front"; nice -n 10 python3 -W ignore sim/lab/doors9_front.py score $T $O/solve_G501_front_uncut.json
+else nice -n 10 python3 -W ignore sim/lab/doors6_wall.py data/oneside $O/solve_VVV_true_frozen.json; echo "== SECOND VERSION, only places in front"; nice -n 10 python3 -W ignore sim/lab/doors9_front.py score data/oneside $O/solve_VVV_front_frozen.json; fi; date +%T; echo END

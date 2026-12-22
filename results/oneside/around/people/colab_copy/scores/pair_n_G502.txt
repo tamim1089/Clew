@@ -1,0 +1,2 @@
+G502 own: 60 floors, people 180, found 58, false 10, cat 0
+G502 same: 0 floors, people 0, found 0, false 0, cat 0

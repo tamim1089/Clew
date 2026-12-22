@@ -1,0 +1,10 @@
+all other lines  0 dB lower: wrong share at 0.30 / 0.60 / 0.90 shown 0.88 / 0.90 / not reached | shown at 0.01 wrong 0.00
+all other lines  5 dB lower: wrong share at 0.30 / 0.60 / 0.90 shown 0.84 / 0.85 / not reached | shown at 0.01 wrong 0.00
+all other lines 10 dB lower: wrong share at 0.30 / 0.60 / 0.90 shown 0.79 / 0.79 / not reached | shown at 0.01 wrong 0.00
+all other lines 15 dB lower: wrong share at 0.30 / 0.60 / 0.90 shown 0.72 / 0.73 / not reached | shown at 0.01 wrong 0.00
+all other lines 20 dB lower: wrong share at 0.30 / 0.60 / 0.90 shown 0.65 / 0.65 / not reached | shown at 0.01 wrong 0.02
+all other lines 25 dB lower: wrong share at 0.30 / 0.60 / 0.90 shown 0.59 / 0.59 / not reached | shown at 0.01 wrong 0.06
+all other lines 30 dB lower: wrong share at 0.30 / 0.60 / 0.90 shown 0.48 / 0.55 / not reached | shown at 0.01 wrong 0.12
+all other lines 35 dB lower: wrong share at 0.30 / 0.60 / 0.90 shown 0.18 / 0.50 / not reached | shown at 0.01 wrong 0.17
+all other lines 40 dB lower: wrong share at 0.30 / 0.60 / 0.90 shown 0.00 / 0.16 / not reached | shown at 0.01 wrong 0.44
+left after b) at limit -37.0 dB: {'other': 49.0, 'furniture': 22.3, 'copy of an inner wall': 3.2}

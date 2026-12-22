@@ -1,0 +1,27 @@
+raised 0.9 m; left on the yard: ['ground', 'furn_ac_unit_0', 'furn_ac_unit_1', 'furn_ac_unit_side0']
+  floor_raised                 z (0.9, 0.9)   x   0.00 to  15.00
+  furn_door_east_0             z (0.91, 2.99)   x  14.98 to  15.02
+  furn_door_f_x_bath0b_0       z (4.41, 6.49)   x  11.73 to  12.47
+  furn_door_f_x_cross_0        z (4.41, 6.49)   x   2.25 to   3.90
+  furn_door_f_x_cross_1        z (4.41, 6.49)   x   6.49 to   7.80
+  furn_door_f_x_cross_2        z (4.41, 6.49)   x   9.66 to  10.44
+  furn_door_f_x_cross_3        z (4.41, 6.49)   x  13.34 to  14.22
+  furn_door_f_y_back0_0        z (4.41, 6.49)   x   5.95 to   5.99
+  furn_door_facade_0           z (0.91, 2.99)   x   2.63 to   3.70
+  ground                       z (0.0, 0.0)   x -25.00 to  40.00
+  plinth                       z (0.0, 0.9)   x   0.00 to  15.00
+  slabs                        z (4.4, 7.9)   x   0.00 to  15.00
+  stairs                       z (0.9, 4.4)   x   6.98 to   8.58
+  wall_in_x_0.10               z (0.9, 7.9)   x   0.00 to  15.00
+  wall_in_y_0.10               z (0.9, 7.9)   x   5.97 to  13.37
+  wall_out_x_0.20              z (0.9, 7.36)   x   0.15 to  14.85
+  wall_out_y_0.20              z (0.9, 7.36)   x   0.00 to  15.00
+  win_coat_x                   z (1.9, 6.6)   x   1.59 to  14.35
+  win_coat_y                   z (2.5, 6.6)   x   0.00 to  15.00
+  furniture lowest point 0.1
+  door heads (DOOR_TOP above floor): 2.1
+  front face: covered at 0.895 m 100.0 %, at 0.92 m  92.6 %, overlap with plinth 0.0000 m2, joint seen as seam on  92.3 % of the run
+  back  face: covered at 0.895 m 100.0 %, at 0.92 m 100.0 %, overlap with plinth 0.0000 m2, joint seen as seam on  99.9 % of the run
+  west  face: covered at 0.895 m 100.0 %, at 0.92 m 100.0 %, overlap with plinth 0.0000 m2, joint seen as seam on  99.8 % of the run
+  east  face: covered at 0.895 m 100.0 %, at 0.92 m  92.0 %, overlap with plinth 0.0000 m2, joint seen as seam on  91.7 % of the run
+  rows ((0.5, 0.8, 1.4, 1.7),) xml /tmp/claude-1000/s/314614984985/scratchpad/mesh/scene_A_nob_vG502_p5p6_east_v3_doors_open_raised09_ell_hard/scene.xml

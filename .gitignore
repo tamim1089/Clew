@@ -4,3 +4,44 @@ __pycache__/
 *.pdf
 # not reviewed before publishing
 *.mp4
+.venv/
+data/
+app/node_modules/
+app/data/
+
+# drawings of property developers, for our own use only
+results/figures/progress/big_plans_overlay.png
+
+# scan data: large, made again with sim/lab (see results/README.md)
+results/**/*.npz
+results/**/*.npy
+results/**/*.bin
+results/**/*.tgz
+results/**/*.zst
+*.pkl
+# other people's work: shop page, paper texts, villa pictures, developer drawings
+LibreVNA 2 ports full VNA 100kHz - 6GHz.html
+LibreVNA 2 ports full VNA 100kHz - 6GHz_files/
+results/oneside/around/people/colab_copy/paper_texts/
+docs/handover/parts/page_pictures/
+results/figures/progress/villa_wide_12.png
+# private machines and notes
+docs/clew-ssh-checklist.md
+docs/handover/memory/
+tools/pc1*
+tools/pc_keepalive*
+tools/make_handover_zip.py
+results/cpu_logs/
+results/oneside/held/night_watch.log
+results/people2/probe.log
+results/structural/2026-12-16/layout-runs.log
+local/
+.unlazy*
+.claude/settings.local.json
+# job markers and run logs
+*.done
+*.list
+*.log
+*.err
+*.d
+docs/debate/**/*.npz

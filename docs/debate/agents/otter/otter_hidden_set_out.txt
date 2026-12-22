@@ -1,0 +1,23 @@
+0 of 36 settings pass the conditions
+-- front D 24 gap 0.5: mean rise 0.046, passes False
+  G502: frozen rule alone 0.74/0.13; joined 0.74/0.98; added 424.5 m, of it 424.5 m where no wall stands; added marks alone show 0.000, against walls moved 1.0 m 0.116, 2.5 m 0.000
+  G503: frozen rule alone 0.50/0.11; joined 0.55/0.67; added 55.5 m, of it 46.9 m where no wall stands; added marks alone show 0.050, against walls moved 1.0 m 0.107, 2.5 m 0.217
+  G504: frozen rule alone 0.80/0.28; joined 0.88/0.60; added 65.4 m, of it 46.9 m where no wall stands; added marks alone show 0.202, against walls moved 1.0 m 0.288, 2.5 m 0.091
+-- front D 24 gap 0.8: mean rise 0.046, passes False
+  G502: frozen rule alone 0.74/0.13; joined 0.74/0.98; added 410.0 m, of it 410.0 m where no wall stands; added marks alone show 0.000, against walls moved 1.0 m 0.116, 2.5 m 0.000
+  G503: frozen rule alone 0.50/0.11; joined 0.55/0.68; added 56.6 m, of it 48.0 m where no wall stands; added marks alone show 0.050, against walls moved 1.0 m 0.107, 2.5 m 0.114
+  G504: frozen rule alone 0.80/0.28; joined 0.88/0.74; added 61.7 m, of it 56.1 m where no wall stands; added marks alone show 0.202, against walls moved 1.0 m 0.361, 2.5 m 0.000
+-- front D 24 gap 1.2: mean rise 0.046, passes False
+  G502: frozen rule alone 0.74/0.13; joined 0.74/0.98; added 374.4 m, of it 374.4 m where no wall stands; added marks alone show 0.000, against walls moved 1.0 m 0.116, 2.5 m 0.000
+  G503: frozen rule alone 0.50/0.11; joined 0.55/0.59; added 40.2 m, of it 31.6 m where no wall stands; added marks alone show 0.050, against walls moved 1.0 m 0.144, 2.5 m 0.077
+  G504: frozen rule alone 0.80/0.28; joined 0.88/0.78; added 63.0 m, of it 60.5 m where no wall stands; added marks alone show 0.087, against walls moved 1.0 m 0.495, 2.5 m 0.000
+house D  4 | G502 +0.00 shown, added 0.0 m (0.0 wrong), joined wrong 0.13 | G503 +0.00 shown, added 0.0 m (0.0 wrong), joined wrong 0.11 | G504 +0.00 shown, added 0.0 m (0.0 wrong), joined wrong 0.28
+house D  8 | G502 +0.00 shown, added 0.8 m (0.8 wrong), joined wrong 0.19 | G503 +0.00 shown, added 0.0 m (0.0 wrong), joined wrong 0.11 | G504 +0.00 shown, added 3.1 m (0.0 wrong), joined wrong 0.25
+house D 12 | G502 +0.00 shown, added 7.9 m (7.9 wrong), joined wrong 0.52 | G503 +0.00 shown, added 0.0 m (0.0 wrong), joined wrong 0.11 | G504 +0.00 shown, added 3.1 m (0.0 wrong), joined wrong 0.25
+house D 16 | G502 +0.00 shown, added 13.8 m (13.8 wrong), joined wrong 0.64 | G503 +0.00 shown, added 12.9 m (9.7 wrong), joined wrong 0.39 | G504 +0.03 shown, added 5.9 m (2.1 wrong), joined wrong 0.30
+house D 20 | G502 +0.00 shown, added 19.1 m (19.1 wrong), joined wrong 0.71 | G503 +0.02 shown, added 24.2 m (19.7 wrong), joined wrong 0.53 | G504 +0.03 shown, added 24.0 m (20.2 wrong), joined wrong 0.57
+front D  4 | G502 +0.00 shown, added 369.2 m (369.2 wrong), joined wrong 0.98 | G503 +0.00 shown, added 1.1 m (1.1 wrong), joined wrong 0.17 | G504 +0.00 shown, added 3.1 m (0.0 wrong), joined wrong 0.25
+front D  8 | G502 +0.00 shown, added 373.3 m (373.3 wrong), joined wrong 0.98 | G503 +0.00 shown, added 1.1 m (1.1 wrong), joined wrong 0.17 | G504 +0.00 shown, added 3.1 m (0.0 wrong), joined wrong 0.25
+front D 12 | G502 +0.00 shown, added 383.8 m (383.8 wrong), joined wrong 0.98 | G503 +0.00 shown, added 1.1 m (1.1 wrong), joined wrong 0.17 | G504 +0.00 shown, added 4.3 m (1.2 wrong), joined wrong 0.28
+front D 16 | G502 +0.00 shown, added 389.4 m (389.4 wrong), joined wrong 0.98 | G503 +0.00 shown, added 17.1 m (13.3 wrong), joined wrong 0.45 | G504 +0.03 shown, added 15.0 m (11.2 wrong), joined wrong 0.46
+front D 20 | G502 +0.00 shown, added 398.9 m (398.9 wrong), joined wrong 0.98 | G503 +0.05 shown, added 32.2 m (25.7 wrong), joined wrong 0.56 | G504 +0.03 shown, added 36.1 m (32.3 wrong), joined wrong 0.66

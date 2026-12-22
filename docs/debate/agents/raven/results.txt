@@ -1,0 +1,192 @@
+All simulated, G502 east and west at 1.0 m, 2026-12-22 20:26:23
+## yard weakened by a uniform number of dB (claude_p2_blend.py, drop:own)
+blend    10:99       : shown at wrong up to 0.50/0.20/0.10/0.01  0.53/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.60: 25 m drawn, 18 m wrong, 16 m of them mirrored yard (11.2 m of wall)
+blend    11:99       : shown at wrong up to 0.50/0.20/0.10/0.01  0.59/0.18/0.18/0.18  walls moved 2.5 m 0.00 | at the limit that shows 0.60: 21 m drawn, 14 m wrong, 13 m of them mirrored yard (11.2 m of wall)
+blend    12:99       : shown at wrong up to 0.50/0.20/0.10/0.01  0.59/0.46/0.44/0.19  walls moved 2.5 m 0.00 | at the limit that shows 0.60: 15 m drawn, 8 m wrong, 7 m of them mirrored yard (11.2 m of wall)
+blend    13:99       : shown at wrong up to 0.50/0.20/0.10/0.01  0.60/0.51/0.51/0.18  walls moved 2.5 m 0.00 | at the limit that shows 0.60: 14 m drawn, 7 m wrong, 6 m of them mirrored yard (11.2 m of wall)
+blend    14:99       : shown at wrong up to 0.50/0.20/0.10/0.01  0.68/0.66/0.59/0.18  walls moved 2.5 m 0.00 | at the limit that shows 0.61: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+blend    15:99       : shown at wrong up to 0.50/0.20/0.10/0.01  0.68/0.66/0.60/0.19  walls moved 2.5 m 0.00 | at the limit that shows 0.60: 7 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+blend    18:99       : shown at wrong up to 0.50/0.20/0.10/0.01  0.75/0.72/0.65/0.19  walls moved 2.5 m 0.00 | at the limit that shows 0.64: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+blend    20:99       : shown at wrong up to 0.50/0.20/0.10/0.01  0.76/0.73/0.65/0.18  walls moved 2.5 m 0.00 | at the limit that shows 0.62: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+blend    25:99       : shown at wrong up to 0.50/0.20/0.10/0.01  0.79/0.74/0.65/0.19  walls moved 2.5 m 0.00 | at the limit that shows 0.62: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+blend    99:99       : shown at wrong up to 0.50/0.20/0.10/0.01  0.80/0.76/0.64/0.19  walls moved 2.5 m 0.00 | at the limit that shows 0.62: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+blend    15:30       : shown at wrong up to 0.50/0.20/0.10/0.01  0.52/0.18/0.18/0.18  walls moved 2.5 m 0.00 | at the limit that shows 0.60: 18 m drawn, 11 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+blend    15:36       : shown at wrong up to 0.50/0.20/0.10/0.01  0.66/0.66/0.60/0.26  walls moved 2.5 m 0.00 | at the limit that shows 0.60: 7 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+## average along the facade removed (raven_lowrank.py mean:drop, 1:drop = one SVD pattern)
+mean:none
+  west pair groups 140, sizes 1 to 31
+get      mean:none   : shown at wrong up to 0.50/0.20/0.10/0.01  0.00/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.59: 17 m drawn, 11 m wrong, 8 m of them mirrored yard (11.2 m of wall)
+mean:noext
+  west pair groups 140, sizes 1 to 31
+get      mean:noext  : shown at wrong up to 0.50/0.20/0.10/0.01  0.88/0.82/0.70/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.62: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+mean:4
+  west pair groups 140, sizes 1 to 31
+get      mean:4      : shown at wrong up to 0.50/0.20/0.10/0.01  0.00/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.60: 16 m drawn, 9 m wrong, 7 m of them mirrored yard (11.2 m of wall)
+mean:6
+  west pair groups 140, sizes 1 to 31
+get      mean:6      : shown at wrong up to 0.50/0.20/0.10/0.01  0.27/0.09/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.59: 14 m drawn, 8 m wrong, 7 m of them mirrored yard (11.2 m of wall)
+mean:8
+  west pair groups 140, sizes 1 to 31
+get      mean:8      : shown at wrong up to 0.50/0.20/0.10/0.01  0.80/0.46/0.46/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.58: 14 m drawn, 7 m wrong, 7 m of them mirrored yard (11.2 m of wall)
+mean:10
+  west pair groups 140, sizes 1 to 31
+get      mean:10     : shown at wrong up to 0.50/0.20/0.10/0.01  0.65/0.53/0.46/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.65: 14 m drawn, 7 m wrong, 6 m of them mirrored yard (11.2 m of wall)
+mean:12
+  west pair groups 140, sizes 1 to 31
+get      mean:12     : shown at wrong up to 0.50/0.20/0.10/0.01  0.73/0.64/0.52/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.61: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+mean:15
+  west pair groups 140, sizes 1 to 31
+get      mean:15     : shown at wrong up to 0.50/0.20/0.10/0.01  0.85/0.79/0.71/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.61: 7 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+1:none
+  west pair groups 140, sizes 1 to 31
+get      1:none      : shown at wrong up to 0.50/0.20/0.10/0.01  0.00/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.59: 18 m drawn, 11 m wrong, 9 m of them mirrored yard (11.2 m of wall)
+1:noext
+  west pair groups 140, sizes 1 to 31
+get      1:noext     : shown at wrong up to 0.50/0.20/0.10/0.01  0.94/0.80/0.64/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.62: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+1:8
+  west pair groups 140, sizes 1 to 31
+get      1:8         : shown at wrong up to 0.50/0.20/0.10/0.01  0.80/0.46/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.61: 15 m drawn, 8 m wrong, 7 m of them mirrored yard (11.2 m of wall)
+4:none
+  west pair groups 140, sizes 1 to 31
+get      4:none      : shown at wrong up to 0.50/0.20/0.10/0.01  0.00/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.56: 15 m drawn, 8 m wrong, 7 m of them mirrored yard (11.2 m of wall)
+4:noext
+  west pair groups 140, sizes 1 to 31
+get      4:noext     : shown at wrong up to 0.50/0.20/0.10/0.01  0.95/0.57/0.55/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.57: 8 m drawn, 2 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+off:8
+  west pair groups 140, sizes 1 to 31
+get      off:8       : shown at wrong up to 0.50/0.20/0.10/0.01  0.00/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.60: 27 m drawn, 21 m wrong, 17 m of them mirrored yard (11.2 m of wall)
+## position error 1 mm, mean removal
+mean:10
+  west pair groups 140, sizes 1 to 31
+get      mean:10     : shown at wrong up to 0.50/0.20/0.10/0.01  0.66/0.52/0.46/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.55: 13 m drawn, 6 m wrong, 6 m of them mirrored yard (11.2 m of wall)
+mean:15
+  west pair groups 140, sizes 1 to 31
+get      mean:15     : shown at wrong up to 0.50/0.20/0.10/0.01  0.84/0.79/0.72/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.61: 7 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+## position error 3 mm, mean removal
+mean:10
+  west pair groups 140, sizes 1 to 31
+get      mean:10     : shown at wrong up to 0.50/0.20/0.10/0.01  0.52/0.46/0.45/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.60: 15 m drawn, 8 m wrong, 7 m of them mirrored yard (11.2 m of wall)
+mean:15
+  west pair groups 140, sizes 1 to 31
+get      mean:15     : shown at wrong up to 0.50/0.20/0.10/0.01  0.83/0.79/0.62/0.12  walls moved 2.5 m 0.00 | at the limit that shows 0.61: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+## position error 6 mm, mean removal
+mean:10
+  west pair groups 140, sizes 1 to 31
+get      mean:10     : shown at wrong up to 0.50/0.20/0.10/0.01  0.52/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.60: 23 m drawn, 16 m wrong, 12 m of them mirrored yard (11.2 m of wall)
+mean:15
+  west pair groups 140, sizes 1 to 31
+get      mean:15     : shown at wrong up to 0.50/0.20/0.10/0.01  0.73/0.65/0.65/0.13  walls moved 2.5 m 0.00 | at the limit that shows 0.56: 7 m drawn, 0 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+## crude fit of yard from outer wall echo (raven_yard_fit.py)
+  west taps 10: yard part 1.3 to 9 m behind the wall: left -0.7 dB; inside part changed by -9.5 dB (removed energy over inside energy)
+  east taps 10: yard part 1.3 to 9 m behind the wall: left -0.2 dB; inside part changed by -5.8 dB (removed energy over inside energy)
+<lambda> 0.0         : shown at wrong up to 0.50/0.20/0.10/0.01  0.00/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.54: 164 m drawn, 156 m wrong, 26 m of them mirrored yard (11.2 m of wall)
+  west taps 50: yard part 1.3 to 9 m behind the wall: left -0.9 dB; inside part changed by -7.3 dB (removed energy over inside energy)
+  east taps 50: yard part 1.3 to 9 m behind the wall: left -0.3 dB; inside part changed by -3.8 dB (removed energy over inside energy)
+<lambda> 0.1         : shown at wrong up to 0.50/0.20/0.10/0.01  0.00/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.59: 155 m drawn, 146 m wrong, 26 m of them mirrored yard (11.2 m of wall)
+  west taps 90: yard part 1.3 to 9 m behind the wall: left -0.9 dB; inside part changed by -6.7 dB (removed energy over inside energy)
+  east taps 90: yard part 1.3 to 9 m behind the wall: left -0.3 dB; inside part changed by -3.4 dB (removed energy over inside energy)
+<lambda> 0.2         : shown at wrong up to 0.50/0.20/0.10/0.01  0.00/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.59: 107 m drawn, 99 m wrong, 25 m of them mirrored yard (11.2 m of wall)
+## desk numbers (raven_calc.py)
+phase per mm, two way (deg): {2440000000.0: 5.86, 3200000000.0: 7.69, 4800000000.0: 11.53}
+2.44 GHz: position rms for 1 dB focus loss 4.7 mm; to cancel an echo by 20/40 dB 0.98/0.098 mm
+3.2 GHz: position rms for 1 dB focus loss 3.6 mm; to cancel an echo by 20/40 dB 0.75/0.075 mm
+4.8 GHz: position rms for 1 dB focus loss 2.4 mm; to cancel an echo by 20/40 dB 0.50/0.050 mm
+ruler over 0.25 s: wall echo/noise 90 dB, thermal depth error 0.167 um
+ruler over 120.0 s: wall echo/noise 117 dB, thermal depth error 0.008 um
+pole: tip 11 mm, own frequency 1.6 Hz
+tilt 1 degree at 4 m moves the box 70 mm
+antenna 4.0 m, 1.0 m out, target 0.5 m high: enters below the slab only up to 3.4 m inside
+antenna 4.0 m, 1.0 m out, target 1.1 m high: enters below the slab only up to 2.6 m inside
+antenna 4.0 m, 3.0 m out, target 0.5 m high: enters below the slab only up to 10.1 m inside
+antenna 4.0 m, 3.0 m out, target 1.1 m high: enters below the slab only up to 7.9 m inside
+antenna 6.0 m, 1.0 m out, target 0.5 m high: enters below the slab only up to 1.0 m inside
+antenna 6.0 m, 1.0 m out, target 1.1 m high: enters below the slab only up to 0.8 m inside
+antenna 6.0 m, 3.0 m out, target 0.5 m high: enters below the slab only up to 2.9 m inside
+antenna 6.0 m, 3.0 m out, target 1.1 m high: enters below the slab only up to 2.2 m inside
+target 0.6 m high 2.0 m in: window path needs antenna 1.2 to 3.0 m
+target 0.6 m high 4.0 m in: window path needs antenna 1.1 to 2.6 m
+target 1.0 m high 3.0 m in: window path needs antenna 1.0 to 2.6 m
+## screen 5 cm from wall, front and back (raven_hood.py)
+get      off:none    : shown at wrong up to 0.50/0.20/0.10/0.01  0.94/0.94/0.42/0.39  walls moved 2.5 m 0.00 | at the limit that shows 0.56: 10 m drawn, 2 m wrong, 2 m of them mirrored yard (14.5 m of wall)
+get      mean:none   : shown at wrong up to 0.50/0.20/0.10/0.01  0.97/0.53/0.43/0.40  walls moved 2.5 m 0.00 | at the limit that shows 0.62: 17 m drawn, 8 m wrong, 2 m of them mirrored yard (14.5 m of wall)
+## screen own echo 30 dB down, then mean removal
+get      mean:15     : shown at wrong up to 0.50/0.20/0.10/0.01  0.96/0.83/0.83/0.12  walls moved 2.5 m 0.00 | at the limit that shows 0.60: 7 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+## screen own echo 36 dB down, then mean removal
+get      mean:15     : shown at wrong up to 0.50/0.20/0.10/0.01  0.96/0.91/0.83/0.11  walls moved 2.5 m 0.00 | at the limit that shows 0.60: 7 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+## predictions before running raven_tests.py (20:39)
+model: exact model gives 0.76; 1 mm keeps over 0.6; 10 mm gives 0. mag: strength subtraction shows 0. jit 5 mm: under 0.5. drift 5 mm/m: under 0.5.
+every 2: keeps 0.7; every 4: under 0.4. len 3 m and 6 m: share follows the length. noise: no receiver noise changes nothing (under 0.05). srme: removes under 6 dB and shows 0.
+## raven_tests.py
+  west: 8 of 32 places
+  east: 8 of 32 places
+  west: yard part 1.3 to 9 m behind the wall changed by -0.9 dB (minus = removed)
+  east: yard part 1.3 to 9 m behind the wall changed by -0.8 dB (minus = removed)
+get      model:0     : shown at wrong up to 0.50/0.20/0.10/0.01  0.80/0.76/0.64/0.19  walls moved 2.5 m 0.00 | at the limit that shows 0.62: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+get      model:1     : shown at wrong up to 0.50/0.20/0.10/0.01  0.79/0.74/0.65/0.19  walls moved 2.5 m 0.00 | at the limit that shows 0.63: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+get      model:3     : shown at wrong up to 0.50/0.20/0.10/0.01  0.71/0.65/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.64: 9 m drawn, 2 m wrong, 1 m of them mirrored yard (11.2 m of wall)
+get      model:10    : shown at wrong up to 0.50/0.20/0.10/0.01  0.00/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.60: 27 m drawn, 19 m wrong, 17 m of them mirrored yard (11.2 m of wall)
+get      mag:0       : shown at wrong up to 0.50/0.20/0.10/0.01  0.00/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.59: 92 m drawn, 84 m wrong, 23 m of them mirrored yard (11.2 m of wall)
+get      jit:2       : shown at wrong up to 0.50/0.20/0.10/0.01  0.80/0.76/0.64/0.18  walls moved 2.5 m 0.00 | at the limit that shows 0.62: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+get      jit:5       : shown at wrong up to 0.50/0.20/0.10/0.01  0.78/0.74/0.67/0.10  walls moved 2.5 m 0.00 | at the limit that shows 0.57: 7 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+get      jit:10      : shown at wrong up to 0.50/0.20/0.10/0.01  0.71/0.71/0.51/0.13  walls moved 2.5 m 0.00 | at the limit that shows 0.59: 7 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+get      drift:2     : shown at wrong up to 0.50/0.20/0.10/0.01  0.80/0.76/0.64/0.19  walls moved 2.5 m 0.00 | at the limit that shows 0.62: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+get      drift:5     : shown at wrong up to 0.50/0.20/0.10/0.01  0.79/0.75/0.64/0.19  walls moved 2.5 m 0.00 | at the limit that shows 0.62: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+  west: 16 of 32 places
+  east: 16 of 32 places
+get      every:2     : shown at wrong up to 0.50/0.20/0.10/0.01  0.69/0.67/0.46/0.11  walls moved 2.5 m 0.00 | at the limit that shows 0.59: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+  west: 8 of 32 places
+  east: 8 of 32 places
+get      every:4     : shown at wrong up to 0.50/0.20/0.10/0.01  0.37/0.29/0.16/0.16  walls moved 2.5 m 0.00 | at the limit that shows 0.37: 47 m drawn, 43 m wrong, 2 m of them mirrored yard (11.2 m of wall)
+  west: 8 of 32 places
+  east: 8 of 32 places
+get      len:3       : shown at wrong up to 0.50/0.20/0.10/0.01  0.00/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.21: 46 m drawn, 44 m wrong, 3 m of them mirrored yard (11.2 m of wall)
+  west: 16 of 32 places
+  east: 16 of 32 places
+get      len:6       : shown at wrong up to 0.50/0.20/0.10/0.01  0.35/0.35/0.27/0.21  walls moved 2.5 m 0.00 | at the limit that shows 0.35: 68 m drawn, 64 m wrong, 1 m of them mirrored yard (11.2 m of wall)
+get      noise:0     : shown at wrong up to 0.50/0.20/0.10/0.01  0.76/0.71/0.64/0.32  walls moved 2.5 m 0.00 | at the limit that shows 0.57: 7 m drawn, 0 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+get      full:0      : shown at wrong up to 0.50/0.20/0.10/0.01  0.00/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.61: 127 m drawn, 118 m wrong, 24 m of them mirrored yard (11.2 m of wall)
+  west: yard part 1.3 to 9 m behind the wall changed by -0.9 dB (minus = removed)
+  east: yard part 1.3 to 9 m behind the wall changed by -0.8 dB (minus = removed)
+get      srme:0.6    : shown at wrong up to 0.50/0.20/0.10/0.01  0.00/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.54: 137 m drawn, 128 m wrong, 19 m of them mirrored yard (11.2 m of wall)
+  west: yard part 1.3 to 9 m behind the wall changed by -0.8 dB (minus = removed)
+  east: yard part 1.3 to 9 m behind the wall changed by -0.6 dB (minus = removed)
+get      srme:1.5    : shown at wrong up to 0.50/0.20/0.10/0.01  0.00/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.54: 133 m drawn, 125 m wrong, 19 m of them mirrored yard (11.2 m of wall)
+## predictions (20:41): low rows: the doorway is 5 dB or more below the wall at 0.5, 0.8, 1.2 and 1.5 m. Filter on screen 5 cm, east and west: loses walls, as on front and back.
+row 0.5 m  g_y_street0  depth 13.37 m: wall -31.7 dB, inside doorway -49.7 dB, doorway below wall by 18.0 dB (58/10 places)
+row 0.5 m  g_y_back0    depth 11.34 m: wall -26.5 dB, inside doorway -37.7 dB, doorway below wall by 11.2 dB (23/2 places)
+row 0.8 m  g_y_street0  depth 13.37 m: wall -25.7 dB, inside doorway -34.9 dB, doorway below wall by 9.2 dB (58/10 places)
+row 0.8 m  g_y_back0    depth 11.34 m: wall -22.4 dB, inside doorway -32.3 dB, doorway below wall by 10.0 dB (23/2 places)
+row 1.2 m  g_y_street0  depth 13.37 m: wall -31.6 dB, inside doorway -34.9 dB, doorway below wall by 3.3 dB (58/10 places)
+row 1.2 m  g_y_back0    depth 11.34 m: wall -28.0 dB, inside doorway -33.0 dB, doorway below wall by 5.0 dB (23/2 places)
+row 1.5 m  g_y_street0  depth 13.37 m: wall -30.4 dB, inside doorway -29.3 dB, doorway below wall by -1.2 dB (58/10 places)
+row 1.5 m  g_y_back0    depth 11.34 m: wall -24.7 dB, inside doorway -26.8 dB, doorway below wall by 2.1 dB (23/2 places)
+get      off:none    : shown at wrong up to 0.50/0.20/0.10/0.01  0.72/0.72/0.58/0.14  walls moved 2.5 m 0.00 | at the limit that shows 0.61: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+get      mean:none   : shown at wrong up to 0.50/0.20/0.10/0.01  0.96/0.88/0.64/0.23  walls moved 2.5 m 0.00 | at the limit that shows 0.61: 7 m drawn, 0 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+template 1 mm off in depth: what is left after subtracting is -17.1 dB of the original
+template 10 mm off in depth: what is left after subtracting is +2.0 dB of the original
+template 30 mm off in depth: what is left after subtracting is +4.1 dB of the original
+
+== 22:49 curtain from the full wave put into the frozen wall rule (simulated, G502 = practice house, west+east) ==
+clean 0.74/0.13 | garden 0.15/0.90 | garden through curtain (27 dB less) 0.74/0.13 | plus own echo 0.9-1.45 m 0.74/0.13 | plus own echo 0.5-3.0 m 0.72/0.82 (false lines 2 to 2.5 m behind each face)
+script sim/lab/raven_curtain.py; expectation curtain_expect.txt
+
+== 22:49 sight count (geometry only, ground floor; full runs in sight.txt) ==
+square-on free line from at least one of four sides, doors open / above door tops: G501 0.85/0.83, G502 1.00/1.00, G503 0.75/0.72, G504 0.87/0.85, G505 0.83/0.83; one side alone 0.19 to 0.48
+
+== 22:52 the late echo 2.0 to 2.4 m (calculated paths, traces of fd_garden_wide) ==
+depth behind face: side rim 1.90, wall-side rim corner 2.07, curtain-wall twice 2.36, back rim via wall 2.43, curtain once 1.18, ground-wall 0.80, top rim 0.64 m
+without curtain: peaks 2.06 (-30), 2.18 (-25), 2.32 (-29), 2.48 (-37) dB; change the curtain makes: 2.07 (-36), 2.24 (-35), 2.52 (-47)
+QUEUE fd_box | 10 | /content/clew | LXMIN=7.4 ZA=1.5 DOWN=1 GAP=0 INNER=0 CELL=0.009 SAVE=/content/claude/fd_garden_wide74.npz python3 -u sim/lab/claude_p2_fdtd3d.py 1.0 2.08 1.96 1.2
+== today against the ceiling (shown / square-on reach): G501 front-back walls 0.52/0.84, G502 0.74/1.00, G503 0.50/0.64 and left-right 0.81/1.00 (wrong 0.39), G504 0.80/0.84 and 0.35/0.90 (wrong 0.41), G505 0.55/0.70; all four sides G503 0.60/0.76, G504 0.56/0.87 ==
+
+== 23:01 behind the man (calculated, sim/lab/raven_behind.py, table in behind.txt) ==
+card far scans use front to back 40 dB (claude_far_card.py), real antennas 15 to 25 (assumed, not checked)
+test line: street_fb20 | 10 | /content/clew | FB=20 ROWS="2.3,2.8" NEON_RAYS=8000000 python3 -u sim/lab/raven_behind_card.py G502 front 20 far20_street_fb20  (control STREET=0; second walk: 20.5 and tag far205_street_fb20)
+expect: false wall at 2.5 m behind the front face about -11 dB (block, FB 20: 21 dB under inner walls at that level); gone after keep-what-both-see
+
+== street scan, scoring frozen 23:0x (sim/lab/raven_behind_score.py sha256 7e376ac0..., expectations in its first lines) ==
+Correction: at front to back 20 dB the copy is -41 dB against the house face, not "about -11"; -11 was at 10 dB suppression relative to inner walls. At 20 dB it is under the -34 limit: no false line expected. Keep-both can only be tested at 10 dB.
+st20 | 10 | /content/clew | FB=20 ROWS="2.3,2.8" NEON_RAYS=8000000 python3 -u sim/lab/raven_behind_card.py G502 front 20 far20_street_fb20
+ct20 | 10 | /content/clew | STREET=0 FB=20 ROWS="2.3,2.8" NEON_RAYS=8000000 python3 -u sim/lab/raven_behind_card.py G502 front 20 far20_nostreet_fb20
+st10 | 10 | /content/clew | FB=10 ROWS="2.3,2.8" NEON_RAYS=8000000 python3 -u sim/lab/raven_behind_card.py G502 front 20 far20_street_fb10
+st10b | 10 | /content/clew | FB=10 ROWS="2.3,2.8" NEON_RAYS=8000000 python3 -u sim/lab/raven_behind_card.py G502 front 20.5 far205_street_fb10

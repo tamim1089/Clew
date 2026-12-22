@@ -1,0 +1,2 @@
+shared air run G502: 2664 offsets, 4.1 million cells, left -145 dB, 236 s
+shared against 9 own air runs, 1397 lines: level off by at most 0.054 dB, delay by at most 0.10 cm -> PASS (limits 0.2 dB, 1 cm)

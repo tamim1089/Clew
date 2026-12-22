@@ -1,0 +1,213 @@
+# What to carry, where to stand, how to move
+? Which measurement would make the inside easy to see, before any clever processing?
+! Today: 1.6 to 4.8 GHz, 401 tones, 1 microwatt, rows 2 to 4 m from the wall. The 77 % that a drone at 4.2 m seemed to give on G502 was the yard (garden wall and neighbour), mirrored in the house wall (simulated, settled 22 December).
+## Places around the house
+All four sides against two sides
+Front only, when the back is closed
+Distance to the wall
+Contact with the wall
+Row length along the facade
+Row past the corner of the house
+Spacing between places
+Few good places against many
+Corners of the plot
+Inside the garden against the street
+Neighbour roof or balcony
+Next to windows
+Next to the front door
+Opposite an open doorway inside
+Where the outer wall is thinnest
+Away from metal
+Away from the pool
+Places that see through two rooms in one line
+Places chosen after the first quick look
+Places an officer may not reach
+## Height
+Foot row at 0.2 m
+Chest row at 1.2 m
+Row at 2 m above the furniture
+Pole at 3 to 4 m
+Above the garden wall
+Level with the upper floor
+Above the roof looking down
+Roof contact with a unit put down by a drone
+Several heights at once
+Height that cancels the ground
+Height between table top and door head
+Tilt up from the ground to the upper floor
+Tilt down to the ground floor through the slab
+Vertical aperture for floor separation
+Pole that slides up during the walk
+Two officers at two heights
+Height known to the millimetre or centimetre
+Wind sway of a pole
+Reach over the wall without being seen
+Height limits near a power line
+## Movement
+Slow walk
+Fast walk
+Stop and go
+Drone hover
+Drone flight along the wall
+Drone against the wall with a bumper
+Ceiling rail or cable
+Small car along the wall
+Trolley with wheels
+Handheld sweep like a metal detector
+Rotating arm
+Random walk against straight walk
+Repeat of the same path for averaging
+Second pass at another distance
+Path that keeps the outer wall echo constant
+Path that circles one point inside
+Vibration of the carrier
+Blur during the walk
+Battery time
+Noise of a drone at 3 a.m.
+## Knowing where the antenna is
+Camera tracking
+Camera with inertial sensor
+Laser distance to the wall
+Radar echo of the outer wall as a ruler
+Ultra-wideband beacons
+Wheel encoder
+Total station
+Satellite position with phase
+Markers stuck to the wall
+Autofocus from the data
+Time stamp match between radar and position
+Rotation of the antenna
+Distance between two units
+Position in the dark
+Position in smoke or rain
+Position without features on a white wall
+Drift over 60 m of walk
+Accuracy needed for strength only
+Accuracy needed for phase
+Accuracy needed for subtraction
+## Waveform and band
+Lower band under 1 GHz for wet walls
+1 to 2 GHz
+2 to 5 GHz as today
+5 to 8 GHz for fine shape
+24 or 60 GHz through windows
+Several bands at once
+Holes in the band for legal limits
+Tone spacing and repeat distance
+Tone order
+Pulse against stepped tones
+Coded waveforms
+Noise waveform
+Dwell time per tone
+Tones where the outer wall is nearly transparent
+Tones where hollow block opens a pass band
+Band chosen after measuring the wall
+Waveform that changes with each echo
+Two tones and their mix product
+Phase coded sender and receiver pairs
+Time reversal of the measured echo
+## Antennas
+Single patch
+Two by two patch
+Horn
+Vivaldi
+Spiral with circular polarisation
+Loop for near field contact
+Array on a board
+Array on a vest
+Array along a pole
+Foldable reflector
+Lens
+Metasurface plate
+Back lobe level
+Side lobe level
+Pattern through the wall when close
+Coupling between sender and receiver
+Cross polarisation purity
+Weight and wind load
+Price per antenna
+Calibration of each antenna
+## Sender and receiver apart
+Two officers on one side
+Two officers on neighbouring sides
+Two officers on opposite sides
+One fixed on the wall, one walking
+One drone and one officer
+Units left on the wall
+Unit thrown onto the roof
+Unit slid under the door
+Router inside as the sender
+Phones inside as senders
+TV or mobile mast as the sender
+Shared clock by cable
+Shared clock by radio
+Clock drift removed by the direct signal
+Shadow behind objects on the line
+Travel time map through the house
+Loss map through the house
+Paths under 1 m apart as a check
+Number of pairs that give new facts
+Pairs that hear walls at right angles to the facade
+## The receiver and its faults
+Noise figure
+Dynamic range
+Leak from sender to receiver
+Phase noise next to a strong echo
+Clock jitter
+Gain drift with heat
+Tone to tone phase error
+Cable that moves
+Nonlinearity on the strong wall echo
+Number of bits
+Sampling speed
+Warm up time
+Interference from Wi-Fi and phones
+Jammers
+Two of our own units disturbing each other
+Self test in the field
+Temperature of 45 degrees
+Dust and rain
+Battery voltage
+Screen and computer noise
+## Power and time
+1 microwatt with today's rule
+10 milliwatt with a permit
+100 milliwatt with a permit
+Licence for police use
+Power against dynamic range
+Averaging in time
+Averaging while walking
+Two minutes per place
+One hour with units left behind
+Time until entry in a real case
+Time to set up
+Time to compute the picture
+First rough picture in one minute
+Better picture while the scan runs
+Stop rule when the picture is good enough
+Energy per joule on the target
+Heat of the unit
+Charging in the field
+Spare units
+What happens when one unit fails
+## Choosing the next place
+Map of what is still unknown
+Expected gain of each next place
+Cost of walking there
+Danger of standing there
+Places that split two rival plans
+Places that test one suspected false echo
+Greedy choice against a full plan
+Choice made by the officer
+Choice shown as one arrow
+Budget of 5, 10, 20 minutes
+Same places for people and walls
+First pass wide, second pass narrow
+Two units planned together
+Drones that share a map
+Place where a deaf side can be heard
+Place to separate the two floors
+Place to look through an open door
+Place to test one doubtful person
+When more places add nothing
+How to prove the choice beats a fixed route

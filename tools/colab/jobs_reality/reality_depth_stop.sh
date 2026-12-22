@@ -1,0 +1,1 @@
+for p in $(pgrep -f "/content/rd/depth_need.py") $(pgrep -f "cpu_jobs/reality_depth.sh"); do echo "stop $p: $(tr '\0' ' ' < /proc/$p/cmdline | cut -c1-120)"; kill $p; done; sleep 4; nvidia-smi --query-compute-apps=pid,used_memory --format=csv,noheader; ps -eo pid,etimes,args | grep -E "around|depth_need" | grep -v grep | cut -c1-140; echo END

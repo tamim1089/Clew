@@ -1,0 +1,31 @@
+body spots 600 | median four-side geometry: far against 1 m, dB -28.6
+
+2.4 GHz 25 mW | minutes per unit | standing | sitting | lying | cat asleep (false) | false copies of people
+one unit                |  2 | 0.51 | 0.12 | 0.06 | 0.04 per cat | 0.13 per 3 people
+one unit                |  8 | 0.63 | 0.23 | 0.13 | 0.06 per cat | 0.19 per 3 people
+one unit                | 16 | 0.67 | 0.31 | 0.19 | 0.09 per cat | 0.22 per 3 people
+two, neighbouring sides |  2 | 0.66 | 0.17 | 0.08 | 0.05 per cat | 0.17 per 3 people
+two, neighbouring sides |  8 | 0.78 | 0.33 | 0.19 | 0.09 per cat | 0.25 per 3 people
+two, neighbouring sides | 16 | 0.82 | 0.43 | 0.27 | 0.12 per cat | 0.29 per 3 people
+two, opposite sides     |  2 | 0.75 | 0.20 | 0.09 | 0.06 per cat | 0.20 per 3 people
+two, opposite sides     |  8 | 0.88 | 0.37 | 0.21 | 0.11 per cat | 0.28 per 3 people
+two, opposite sides     | 16 | 0.93 | 0.48 | 0.30 | 0.14 per cat | 0.33 per 3 people
+
+1 microwatt | minutes per unit | standing | sitting | lying | cat asleep (false) | false copies of people
+one unit                |  2 | 0.02 | 0.00 | 0.00 | 0.00 per cat | 0.00 per 3 people
+one unit                |  8 | 0.04 | 0.00 | 0.00 | 0.00 per cat | 0.01 per 3 people
+one unit                | 16 | 0.05 | 0.00 | 0.00 | 0.00 per cat | 0.01 per 3 people
+two, neighbouring sides |  2 | 0.03 | 0.00 | 0.00 | 0.00 per cat | 0.01 per 3 people
+two, neighbouring sides |  8 | 0.06 | 0.00 | 0.00 | 0.00 per cat | 0.01 per 3 people
+two, neighbouring sides | 16 | 0.08 | 0.00 | 0.00 | 0.00 per cat | 0.01 per 3 people
+two, opposite sides     |  2 | 0.03 | 0.00 | 0.00 | 0.00 per cat | 0.01 per 3 people
+two, opposite sides     |  8 | 0.07 | 0.00 | 0.00 | 0.00 per cat | 0.01 per 3 people
+two, opposite sides     | 16 | 0.09 | 0.00 | 0.00 | 0.00 per cat | 0.02 per 3 people
+
+for comparison, same spots, 1 microwatt, 4 sides at 1 m, 64 min: {'standing': 0.57, 'sitting': 0.08, 'lying': 0.06}
+height error at 27 m from two rows, m (rows apart 0.5 / 3.7 m; distance error 1 or 4.7 cm): ['0.76', '3.58', '0.10', '0.48']
+
+ADDED after Raven's line check: below about 6 m height the line to a person 3 m inside goes through the garden wall too. 25 mW, garden wall -25 dB two ways (guess, as the house wall), standing/sitting/lying:
+  one unit                 2 min 0.10/0.00/0.00 | 8 min 0.15/0.02/0.01 | 16 min 0.19/0.03/0.02
+  two, neighbouring sides  2 min 0.13/0.01/0.01 | 8 min 0.20/0.03/0.02 | 16 min 0.26/0.04/0.03
+  two, opposite sides      2 min 0.16/0.01/0.01 | 8 min 0.23/0.03/0.02 | 16 min 0.29/0.04/0.03

@@ -1,0 +1,19 @@
+check against the simulator's slab formula, largest difference 2.3e-15
+no loss, one beam only (0.7 GHz): R + T = 1.0
+                             reflection dB in 1.6-2.4, 2.4-3.2, 3.2-4.0, 4.0-4.8 GHz | spread, tilt | through once dB | tilt | lowest and highest reflection at a single tone
+simulator, outer wall        as the map reads it [-10.5 -10.7 -10.8 -10.8] spread 0.4 tilt +0.2 | power [-10.5 -10.7 -10.8 -10.8] |  0.3  +0.2 | [-19.4 -21.3 -22.8 -24. ] |  +
+simulator, garden wall       as the map reads it [ -9.9 -10.  -10.  -10. ] spread 0.2 tilt +0.1 | power [ -9.9 -10.  -10.  -10. ] |  0.1  +0.1 | [-14.5 -15.9 -16.9 -17.8] |  +
+hollow, plaster both sides   as the map reads it [ -5.1 -14.1  -7.   -7.9] spread 9.0 tilt +0.3 | power [ -4.4 -13.   -6.4  -6.9] |  8.6  +0.2 | [-7.4 -5.9 -7.4 -6.5] |  -0.3 
+hollow, bare                 as the map reads it [-14.9  -4.3  -9.6  -5.3] spread 10.6 tilt -4.7 | power [-14.1  -3.8  -8.3  -4.8] | 10.3  -4.7 | [-3.4 -7.7 -6.2 -7.4] |  +2.1
+hollow, shells 30 mm         as the map reads it [-6.6 -9.5 -6.8 -9.9] spread 3.3 tilt +1.4 | power [-5.6 -7.6 -5.9 -8.8] |  3.2  +1.6 | [-5.4 -9.6 -7.  -7.1] |  +0.5 | -41 -3
+hollow, shells 45 mm         as the map reads it [-6.3 -7.6 -9.7 -9. ] spread 3.4 tilt +2.0 | power [-5.1 -7.  -8.  -7.6] |  2.9  +1.7 | [ -8.5  -5.1 -10.3  -7.5] |  +0.5 | -4
+hollow, webs 13 cm apart     as the map reads it [ -6.3 -16.1  -7.3  -8.8] spread 9.8 tilt -0.3 | power [ -5.3 -11.5  -7.3  -8.1] |  6.1  +0.8 | [-4.4 -9.5 -6.5 -7.3] |  +1.1 
+hollow, eps 4                as the map reads it [ -6.2 -10.2  -7.3 -13.8] spread 7.6 tilt +4.0 | power [ -5.1  -8.6  -7.4 -14.2] |  9.1  +5.2 | [-13.1  -3.9  -8.   -5.8] |  -
+hollow, eps 6.5 damp         as the map reads it [-5.9 -6.3 -8.8 -6.9] spread 3.0 tilt +1.1 | power [-5.1 -5.9 -8.8 -6.8] |  3.7  +1.6 | [-12.5 -15.4 -13.1 -18.4] |  +3.1 | -1
+hollow, 15 cm, plaster       as the map reads it [ -7.6 -13.3  -8.1 -10.4] spread 5.6 tilt +0.6 | power [ -6.5 -13.   -7.9  -9.2] |  6.5  +0.6 | [-12.6  -5.   -4.3  -6.9] |  -
+With NIST's gate (1 ns Kaiser-Bessel window round the first strong arrival) on the calculated curves, 3 to 8 GHz, then 0.5 to 2 GHz:
+calculated, eps 4.0, loss 0.03: [-10.1 -11.1 -12.4 -23.2 -17.4 -13.5 -11.2 -10.1 -10. ] middle difference 0.4 scatter 3.8
+calculated, eps 5.0, loss 0.03: [ -9.1  -9.8 -11.  -16.1 -13.3 -11.8 -11.3 -11.3 -11.4] middle difference 1.9 scatter 1.5
+calculated, eps 5.0, loss 0.08: [-11.4 -12.2 -13.4 -19.1 -16.3 -14.8 -14.3 -14.4 -14.6] middle difference -0.9 scatter 1.4
+calculated, eps 6.0, loss 0.05: [-10.  -10.8 -11.9 -16.6 -14.6 -13.6 -13.4 -13.5 -13.6] middle difference 0.5 scatter 1.0
+calculated, eps 6.0, loss 0.1: [-12.5 -13.3 -14.6 -20.  -17.8 -16.8 -16.6 -16.9 -17.2] middle difference -2.6 scatter 1.0

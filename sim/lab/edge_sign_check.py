@@ -1,0 +1,16 @@
+"""Rim of a metal plate, no sheets: the textbook half plane, field along the rim (soft) and across it (hard), against the simulator, for several receiver angles. EDGE_FIX=0 or 1 from the caller. Also incident + mirror + edge must be smooth. Calculated against simulated."""
+import sys, os; sys.path[:0] = ["sim", "sim/lab"]; import numpy as np, sionna.rt as S, mitsuba as mi, edge_fix, s_fix
+from scipy.special import fresnel
+OUT = "/tmp/claude-1000/s/314614984985/scratchpad"; lam = 299792458. / 3.2e9; k = 2 * np.pi / lam; Q = np.array([0., .5, 0.]); T = np.array([5., 1.6, 0.])
+def F(x): s, c = fresnel(np.sqrt(2 * x / np.pi)); return 2j * np.sqrt(x) * np.exp(1j * x) * np.sqrt(np.pi / 2) * ((.5 - c) - 1j * (.5 - s))
+def hand(R, sg_):
+    s, sp = np.linalg.norm(R - Q), np.linalg.norm(T - Q); f, fp = (np.arctan2(p[0], -(p[1] - Q[1])) % (2 * np.pi) for p in (R, T)); L = s * sp / (s + sp); n = 2.
+    def term(b, sg): N = np.round((b + sg * np.pi) / (2 * np.pi * n)); a = 2 * np.cos((2 * n * np.pi * N - b) / 2) ** 2; return F(k * L * a) / np.tan((np.pi + sg * b) / (2 * n))
+    D = -np.exp(-1j * np.pi / 4) / (2 * n * np.sqrt(2 * np.pi * k)) * (term(f - fp, 1) + term(f - fp, -1) + sg_ * (term(f + fp, 1) + term(f + fp, -1))); return D / np.sqrt(s * sp * (s + sp)) * np.exp(-1j * k * (s + sp)) * lam / (4 * np.pi)
+db = lambda x: round(float(20 * np.log10(abs(x) + 1e-30)), 2)
+open(f"{OUT}/half0.xml", "w").write(f'<scene version="2.1.0">\n<bsdf type="itu-radio-material" id="m"><string name="type" value="metal"/><float name="thickness" value="0.1"/></bsdf>\n<shape type="ply" id="pl"><string name="filename" value="{OUT}/pl.ply"/><boolean name="face_normals" value="true"/><ref id="m"/></shape>\n</scene>')
+for pol, sg in (("V", -1), ("H", 1)):
+    for R in ([6., .9, 0.], [6., 3., 0.], [4., -1.5, 0.], [1., 4., 0.], [-3., 2., 0.], [-4., -1., 0.]):
+        R = np.array(R); sc = S.load_scene(f"{OUT}/half0.xml", merge_shapes=False); sc.frequency = 3.2e9; sc.tx_array = sc.rx_array = S.PlanarArray(num_rows=1, num_cols=1, pattern="iso", polarization=pol); sc.add(S.Transmitter("t", mi.Point3f(*map(float, T)))); sc.add(S.Receiver("r", mi.Point3f(*map(float, R))))
+        p = S.PathSolver()(sc, max_depth=1, samples_per_src=1000000, los=False, specular_reflection=False, refraction=False, diffuse_reflection=False, diffraction=True, edge_diffraction=True, diffraction_lit_region=True, synthetic_array=True, seed=1); a = np.asarray(p.cir(normalize_delays=False, out_type="numpy")[0]).reshape(-1); it = np.asarray(p.interactions.numpy()).reshape(1, -1)[0]; v = np.asarray(p.vertices.numpy()).reshape(-1, 3); ok = np.asarray(p.valid.numpy()).reshape(-1).astype(bool); j = [q for q in np.flatnonzero(ok) if abs(v[q, 1] - .5) < 1e-3]; h = hand(R, sg); w = hand(R, -sg)
+        print(pol, R[:2], "textbook", db(h), "| simulator", [db(a[q]) for q in j], "ratio to textbook", [complex(np.round(a[q] / h, 2)) for q in j], "| textbook of the other polarisation", db(w), flush=True)

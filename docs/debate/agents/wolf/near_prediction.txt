@@ -1,0 +1,13 @@
+Written 20:46, before any run.
+No rule: standing found about 6 in 10, sitting 2 in 10, lying 1 in 10. At 0.7 m at most one of two (marks closer than 0.8 m are one mark). With a fan and a curtain: more than 1 false person per house.
+20 times rule: deletes more than 2 in 10 second people.
+Rhythm rule: deletes at most 5 in 100 second people at 2.5 m, more at 1.5 m; leaves more than 0.39 false people per house, because fan and curtain have their own rhythm. So I expect it to FAIL the kill line.
+
+Seven skills, on paper (20:57):
+step-back, weakest claims, worst first: (1) the 61 to 100 % / 0 to 2 % for the rhythm rule came from a toy with noise only; (2) "about 15 dB" for shuffled looks was one toy fan; (3) "low" rule rests on 11 cat marks.
+question: does the rhythm rule delete a real weaker person when the stronger one leaks into the same cell? If yes, no drop rule at all ships.
+case of: telling a sidelobe from a second source that is weak. Solved relative: CLEAN in radio astronomy (subtract the strong source's full response, then look again). find() already subtracts the trace; CLEAN subtracts it in space too.
+by hand: at 1.5 m the strong one leaks about -13 to -20 dB, so only a person under 1/20 to 1/100 of the other can be deleted: I expect 0 to 10 of 100 found second people. At 0.7 m the 0.8 m mark rule joins them first.
+
+Verdict (22:50): prediction held on false people (1.06 a house, line 0.39): the rhythm rule fails. Delete line untested, 2 pairs.
+Three rules to keep: (1) drop no mark: trace match removed 0 of 9 false marks. (2) never read "low" as cat: 2 of 101 found people were "low". (3) test a rule on traces with all movement patterns before quoting a toy number.

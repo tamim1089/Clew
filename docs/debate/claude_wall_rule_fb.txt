@@ -1,0 +1,6 @@
+G503 left-to-right walls: limit -34.0 dB, shown 0.81 of 14.4 m, wrong 0.39 of 19.8 m drawn; moved 1.0 m 0.00, 2.5 m 0.00: DEAD
+   g_x_hall1 at 4.99 m, 9.3 m, 0.74; g_x_hall2 at 6.53 m, 3.4 m, 0.97; g_x_bath0b at 7.36 m, 1.7 m, 0.82
+G504 left-to-right walls: limit -39.5 dB, shown 0.35 of 24.5 m, wrong 0.41 of 14.3 m drawn; moved 1.0 m 0.00, 2.5 m 0.00: DEAD
+   g_x_hall1 at 7.99 m, 11.3 m, 0.16; g_x_hall2 at 9.42 m, 5.5 m, 0.45; g_x_closet0 at 11.11 m, 3.2 m, 0.38; g_x_closet1 at 7.12 m, 4.5 m, 0.67
+G501 left-to-right walls: limit -35.1 dB, shown 0.41 of 19.1 m, wrong 0.40 of 13.1 m drawn; moved 1.0 m 0.00, 2.5 m 0.04: DEAD
+   g_x_hall1 at 5.00 m, 8.9 m, 0.35; g_x_hall2 at 6.28 m, 6.2 m, 0.52; g_x_closet0 at 4.19 m, 4.0 m, 0.38

@@ -1,0 +1,50 @@
+{
+ "A_bnd_dir": {
+  "perr_raw_leftover_rel": 1.2195,
+  "perr_fit_leftover_rel": 0.1653,
+  "perr_raw chest+raised": {
+   "per_wall": {
+    "0.0": 1.0,
+    "5.0": 0.58,
+    "12.0": 0.17
+   },
+   "false": [
+    0.16,
+    582
+   ],
+   "scene_false": 0.322,
+   "objects": [
+    "P1_standing_majlis",
+    "maid_wardrobe",
+    "majlis_sofa_long",
+    "majlis_sofa_side",
+    "majlis_table",
+    "shoes_hall",
+    "step"
+   ]
+  },
+  "perr_fit chest+raised": {
+   "per_wall": {
+    "0.0": 1.0,
+    "5.0": 0.58,
+    "12.0": 0.17
+   },
+   "false": [
+    0.39,
+    799
+   ],
+   "scene_false": 0.301,
+   "objects": [
+    "P1_standing_majlis",
+    "P3_lying_maid_bed",
+    "maid_bed",
+    "maid_wardrobe",
+    "majlis_sofa_long",
+    "majlis_sofa_side",
+    "majlis_table",
+    "shoes_hall",
+    "step"
+   ]
+  }
+ }
+}

@@ -1,0 +1,4 @@
+echo runs, radar-drawn walls: 1 of 17 matched marks are across a wall from the person
+echo runs, true walls: 0 of 17 matched marks are across a wall from the person
+sum runs, radar-drawn walls: 0 of 14 matched marks are across a wall from the person
+sum runs, true walls: 0 of 14 matched marks are across a wall from the person

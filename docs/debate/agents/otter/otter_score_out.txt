@@ -1,0 +1,30 @@
+off:noext either side:
+  west pair groups 140, sizes 1 to 31
+  threshold for 0.2 wrong: drawn 9.7 m, wrong 1.2 m, of which past a wall end 1.2 m; share of each wall marked {'g_y_step': 0.88, 'g_y_street0': 0.63, 'g_y_back0': 0.96}
+  threshold for 0.5 wrong: drawn 17.9 m, wrong 8.9 m, of which past a wall end 3.0 m; share of each wall marked {'g_y_step': 0.92, 'g_y_street0': 0.68, 'g_y_back0': 1.0}
+get      off:noext   : shown at wrong up to 0.50/0.20/0.10/0.01  0.80/0.76/0.64/0.19  walls moved 2.5 m 0.00 | at the limit that shows 0.62: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+off:noext both sides must agree:
+  west pair groups 140, sizes 1 to 31
+get      off:noext   : shown at wrong up to 0.50/0.20/0.10/0.01  0.73/0.70/0.45/0.37  walls moved 2.5 m 0.00 | at the limit that shows 0.62: 8 m drawn, 1 m wrong, 0 m of them mirrored yard (11.2 m of wall)
+off:none either side:
+  west pair groups 140, sizes 1 to 31
+get      off:none    : shown at wrong up to 0.50/0.20/0.10/0.01  0.00/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.59: 92 m drawn, 84 m wrong, 23 m of them mirrored yard (11.2 m of wall)
+off:none both sides must agree:
+  west pair groups 140, sizes 1 to 31
+get      off:none    : shown at wrong up to 0.50/0.20/0.10/0.01  0.69/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.62: 14 m drawn, 7 m wrong, 3 m of them mirrored yard (11.2 m of wall)
+off:12 either side:
+  west pair groups 140, sizes 1 to 31
+  threshold for 0.2 wrong: drawn 6.3 m, wrong 1.2 m, of which past a wall end 0.4 m; share of each wall marked {'g_y_step': 0.68, 'g_y_street0': 0.39, 'g_y_back0': 0.4}
+  threshold for 0.5 wrong: drawn 13.0 m, wrong 6.4 m, of which past a wall end 1.2 m; share of each wall marked {'g_y_step': 0.8, 'g_y_street0': 0.58, 'g_y_back0': 0.4}
+get      off:12      : shown at wrong up to 0.50/0.20/0.10/0.01  0.59/0.46/0.44/0.19  walls moved 2.5 m 0.00 | at the limit that shows 0.60: 15 m drawn, 8 m wrong, 7 m of them mirrored yard (11.2 m of wall)
+off:12 both sides must agree:
+  west pair groups 140, sizes 1 to 31
+get      off:12      : shown at wrong up to 0.50/0.20/0.10/0.01  0.68/0.46/0.46/0.46  walls moved 2.5 m 0.00 | at the limit that shows 0.60: 10 m drawn, 3 m wrong, 2 m of them mirrored yard (11.2 m of wall)
+mean:none either side:
+  share of pairs in groups under 4: 0.005
+  west pair groups 140, sizes 1 to 31
+get      mean:none   : shown at wrong up to 0.50/0.20/0.10/0.01  0.00/0.00/0.00/0.00  walls moved 2.5 m 0.00 | at the limit that shows 0.59: 17 m drawn, 11 m wrong, 8 m of them mirrored yard (11.2 m of wall)
+mean:none both sides must agree:
+  share of pairs in groups under 4: 0.005
+  west pair groups 140, sizes 1 to 31
+get      mean:none   : shown at wrong up to 0.50/0.20/0.10/0.01  0.80/0.49/0.41/0.41  walls moved 2.5 m 0.00 | at the limit that shows 0.64: 9 m drawn, 2 m wrong, 1 m of them mirrored yard (11.2 m of wall)

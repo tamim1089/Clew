@@ -1,0 +1,7 @@
+dB under the outer wall echo: echo | difference between two seeds | difference to the largest run (rms over pairs)
+G501 back 3.1      4 million: 0.5-2 m -39|-64|-64   2-4 m -43|-70|-71   4-7 m -49|-61|-59   7-10 m -69|-76|-76
+G501 back 3.1      8 million: 0.5-2 m -39|-61|-67   2-4 m -43|-77|-71   4-7 m -48|-60|-58   7-10 m -69|-77|-75
+G501 back 6.1      4 million: 0.5-2 m -40|-45|-66   2-4 m -43|-69|-68   4-7 m -52|-67|-70   7-10 m -59|-64|-65
+G501 back 6.1      8 million: 0.5-2 m -39|-45|-45   2-4 m -43|-74|-69   4-7 m -52|-71|-70   7-10 m -58|-68|-66
+G501 back 9.1      4 million: 0.5-2 m -43|-49|-51   2-4 m -32|-48|-56   4-7 m -47|-57|-56   7-10 m -62|-60|-68
+G501 back 9.1      8 million: 0.5-2 m -43|-75|-51   2-4 m -32|-53|-53   4-7 m -47|-58|-58   7-10 m -62|-71|-69

@@ -1,0 +1,3 @@
+G502 west pole: face echo late by +0.00 m of depth, garden wall echo 3.73 m in front of it
+  west pole ground floor A: limit -31.4 dB | shown 0.68 of 11.2 m, wrong 0.50 of 15.2 m drawn | walls moved 1.0 m 0.00, 2.5 m 0.00 | no inner walls (cut): 22.1 m drawn
+  west pole ground floor B: limit -34.0 dB | shown 0.77 of 11.2 m, wrong 0.63 of 23.5 m drawn | walls moved 1.0 m 0.00, 2.5 m 0.00 | no inner walls (cut): 16.3 m drawn

@@ -1,0 +1,8 @@
+corner echo 40 dB under the wall   man   25 mW basis 100 % | basis+ 100 %
+corner echo 40 dB under the wall   man   1 W   basis 100 % | basis+ 100 %
+corner echo 40 dB under the wall   drone 25 mW basis 100 % | basis+ 100 %
+case 6 cut by the 90 s limit
+corner 60 dB under the wall        man   25 mW basis 100 % | basis+ 100 %
+corner 60 dB under the wall        man   1 W   basis 100 % | basis+ 100 %
+corner 60 dB under the wall        drone 25 mW basis 100 % | basis+ 100 %
+case 7 cut by the 90 s limit

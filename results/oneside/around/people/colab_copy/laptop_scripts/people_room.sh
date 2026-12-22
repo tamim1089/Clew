@@ -1,0 +1,1 @@
+echo 4608 > /content/p4r/room_mib; date +%T; cat /content/p4r/room_mib; pgrep -af "people_v4_sill" | cut -c1-100; nvidia-smi --query-gpu=memory.free --format=csv,noheader; echo "new FAILED lines:"; grep FAILED /content/logs/jobs.log | tail -4 | cut -c1-160; echo END

@@ -1,0 +1,11 @@
+G502 west: rows pole [2.299999952316284, 2.799999952316284], low []; wall lines found at [2.38, 0.98, 11.45, 13.95] m behind the house face
+  line  0.98 m (R-pole): ###################..###################.#
+  line  2.38 m (R-pole): ########.####.DDDDDDDDDDDDDDDDDDDDDD..#...
+  line 11.45 m (R-pole): .######....#......#.....##################
+  line 13.95 m (R-pole): ..############..DD.#######################
+truth door :   3 cells of 0.3 m | called doorway 0, wall 3, can't tell 0
+truth wall :   8 cells of 0.3 m | called doorway 0, wall 8, can't tell 0
+truth none : 157 cells of 0.3 m | called doorway 24, wall 102, can't tell 31
+true wall depths from this side: [8.75, 11.34, 13.37]
+doorway cells found 0.00, solid wall called doorway 0.00; kill line (found < 0.30 or solid > 0.20 or found < 2 x solid): DEAD
+sha256 of this script 4e10d126641bd093

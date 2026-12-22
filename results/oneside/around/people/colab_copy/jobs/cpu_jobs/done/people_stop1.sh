@@ -1,0 +1,1 @@
+date; if tr '\0' ' ' < /proc/12768/cmdline | grep -q people_v4_paths.py; then kill 12768; echo stopped 12768; else echo "12768 is not my trace"; fi; sleep 3; ps -eo pid,etimes,args | grep -E "people_" | grep -v grep; echo END

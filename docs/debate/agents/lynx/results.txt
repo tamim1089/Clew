@@ -1,0 +1,114 @@
+== sim/lab/lynx_ruler.py
+person at 2.0 m
+  common gain noise only                     K=1: fault removed   59.8 dB, person kept   -0.0 dB
+  common gain noise only                     K=2: fault removed   61.2 dB, person kept   -1.5 dB
+  common gain noise only                     K=3: fault removed   76.0 dB, person kept  -16.2 dB
+  noise with 10 % tilt across the band       K=1: fault removed   34.0 dB, person kept   -0.0 dB
+  noise with 10 % tilt across the band       K=2: fault removed   61.2 dB, person kept   -1.5 dB
+  noise with 10 % tilt across the band       K=3: fault removed   75.8 dB, person kept  -16.2 dB
+  antenna sway 0.1 mm, person 30 deg off     K=1: fault removed    2.4 dB, person kept   -0.0 dB
+  antenna sway 0.1 mm, person 30 deg off     K=2: fault removed    9.2 dB, person kept   -1.5 dB
+  antenna sway 0.1 mm, person 30 deg off     K=3: fault removed   57.6 dB, person kept  -16.2 dB
+  antenna sway 1 mm, person 30 deg off       K=1: fault removed    2.4 dB, person kept   -0.0 dB
+  antenna sway 1 mm, person 30 deg off       K=2: fault removed    9.2 dB, person kept   -1.5 dB
+  antenna sway 1 mm, person 30 deg off       K=3: fault removed   57.6 dB, person kept  -16.2 dB
+person at 3.0 m
+  common gain noise only                     K=1: fault removed   59.9 dB, person kept   -0.2 dB
+  common gain noise only                     K=2: fault removed   60.1 dB, person kept   -0.2 dB
+  common gain noise only                     K=3: fault removed   65.6 dB, person kept   -6.3 dB
+  noise with 10 % tilt across the band       K=1: fault removed   33.8 dB, person kept   -0.2 dB
+  noise with 10 % tilt across the band       K=2: fault removed   59.9 dB, person kept   -0.2 dB
+  noise with 10 % tilt across the band       K=3: fault removed   65.7 dB, person kept   -6.3 dB
+  antenna sway 0.1 mm, person 30 deg off     K=1: fault removed    2.4 dB, person kept   -0.2 dB
+  antenna sway 0.1 mm, person 30 deg off     K=2: fault removed    9.2 dB, person kept   -0.2 dB
+  antenna sway 0.1 mm, person 30 deg off     K=3: fault removed   57.6 dB, person kept   -6.3 dB
+  antenna sway 1 mm, person 30 deg off       K=1: fault removed    2.4 dB, person kept   -0.2 dB
+  antenna sway 1 mm, person 30 deg off       K=2: fault removed    9.2 dB, person kept   -0.2 dB
+  antenna sway 1 mm, person 30 deg off       K=3: fault removed   57.6 dB, person kept   -6.3 dB
+person at 5.0 m
+  common gain noise only                     K=1: fault removed   59.8 dB, person kept   -0.0 dB
+  common gain noise only                     K=2: fault removed   59.7 dB, person kept   -0.1 dB
+  common gain noise only                     K=3: fault removed   64.5 dB, person kept   -4.2 dB
+  noise with 10 % tilt across the band       K=1: fault removed   33.7 dB, person kept   -0.0 dB
+  noise with 10 % tilt across the band       K=2: fault removed   59.8 dB, person kept   -0.1 dB
+  noise with 10 % tilt across the band       K=3: fault removed   64.4 dB, person kept   -4.2 dB
+  antenna sway 0.1 mm, person 30 deg off     K=1: fault removed    2.4 dB, person kept   -0.0 dB
+  antenna sway 0.1 mm, person 30 deg off     K=2: fault removed    9.2 dB, person kept   -0.1 dB
+  antenna sway 0.1 mm, person 30 deg off     K=3: fault removed   57.6 dB, person kept   -4.2 dB
+  antenna sway 1 mm, person 30 deg off       K=1: fault removed    2.4 dB, person kept   -0.0 dB
+  antenna sway 1 mm, person 30 deg off       K=2: fault removed    9.2 dB, person kept   -0.1 dB
+  antenna sway 1 mm, person 30 deg off       K=3: fault removed   57.6 dB, person kept   -4.2 dB
+with 20 still reflectors (2 to 8 m, -65 to -85 dB, angles up to 60 deg), sway 0.1 mm
+  K=1: sway fault removed   2.2 dB; what is left vs the person echo   6.0 dB
+  K=2: sway fault removed   7.2 dB; what is left vs the person echo   1.0 dB
+  K=3: sway fault removed  25.8 dB; what is left vs the person echo -13.4 dB
+overload budget
+  isolation 15 dB: leak  -7.0 dBm, 10.5 effective bits at 20 MS/s: noise figure 35.0 dB
+  isolation 15 dB: leak  -7.0 dBm, 14 effective bits at 20 MS/s: noise figure 14.6 dB
+  isolation 25 dB: leak -17.0 dBm, 10.5 effective bits at 20 MS/s: noise figure 25.1 dB
+  isolation 25 dB: leak -17.0 dBm, 14 effective bits at 20 MS/s: noise figure  8.1 dB
+  isolation 35 dB: leak -27.0 dBm, 10.5 effective bits at 20 MS/s: noise figure 15.5 dB
+  isolation 35 dB: leak -27.0 dBm, 14 effective bits at 20 MS/s: noise figure  6.3 dB
+  isolation 55 dB: leak -47.0 dBm, 10.5 effective bits at 20 MS/s: noise figure  6.3 dB
+  isolation 55 dB: leak -47.0 dBm, 14 effective bits at 20 MS/s: noise figure  6.0 dB
+== sim/lab/lynx_errors.py
+extra apparent depth t(sqrt(eps)-1): {'block_outer': '17.4 cm', 'block_inner': '8.7 cm', 'concrete': '25.8 cm', 'gypsum': '6.5 cm'}
+thickness +-2 cm, eps 3.5: +-1.7 cm
+outer block 0.2 m, eps 2.5 instead of 3.5: -5.8 cm
+outer block 0.2 m, eps 4.5 instead of 3.5: +5.0 cm
+hollow block (3.5) taken as solid concrete (5.24): +8.4 cm
+behind outer + 0 inner walls: apparent shift 17.4 cm
+behind outer + 1 inner walls: apparent shift 26.1 cm
+behind outer + 2 inner walls: apparent shift 34.8 cm
+seen at 15 deg: sideways shift 2.5 cm, extra path 17.7 cm
+seen at 30 deg: sideways shift 5.2 cm, extra path 18.7 cm
+seen at 45 deg: sideways shift 8.4 cm, extra path 20.5 cm
+seen at 60 deg: sideways shift 12.1 cm, extra path 23.2 cm
+row tilted 0.5 deg to the wall: depth error 4 cm at 5 m along the walk
+row tilted 1 deg to the wall: depth error 9 cm at 5 m along the walk
+row tilted 2 deg to the wall: depth error 17 cm at 5 m along the walk
+own position error 2 mm rms: phase 15 deg, summed image loses 0.3 dB
+own position error 5 mm rms: phase 38 deg, summed image loses 2.0 dB
+own position error 10 mm rms: phase 77 deg, summed image loses 7.8 dB
+own position error 20 mm rms: phase 154 deg, summed image loses 31.2 dB
+rounding to a 5 cm grid: up to 2.5 cm, rms 1.4 cm
+rounding to a 10 cm grid: up to 5.0 cm, rms 2.9 cm
+wall 2 m inside: the echo's mirror point is straight ahead; a wall end shifts at most by the beam, +-1.7 m of walk hears it within 30 deg
+wall 4 m inside: the echo's mirror point is straight ahead; a wall end shifts at most by the beam, +-2.9 m of walk hears it within 30 deg
+wall 6 m inside: the echo's mirror point is straight ahead; a wall end shifts at most by the beam, +-4.0 m of walk hears it within 30 deg
+== sim/lab/lynx_forward.py
+0.0 m off the line: bistatic angle 180.0 deg, phase swing against same-side   -inf dB, arrives  0.00 ns after the direct signal
+0.5 m off the line: bistatic angle 170.5 deg, phase swing against same-side  -21.6 dB, arrives  0.14 ns after the direct signal
+1.0 m off the line: bistatic angle 161.1 deg, phase swing against same-side  -15.7 dB, arrives  0.55 ns after the direct signal
+3.0 m off the line: bistatic angle 126.9 deg, phase swing against same-side   -7.0 dB, arrives  4.72 ns after the direct signal
+6.0 m off the line: bistatic angle  90.0 deg, phase swing against same-side   -3.0 dB, arrives 16.57 ns after the direct signal
+forward cross-section 227 m2 (still shadow) = +27 dB over 0.5 m2 back echo
+breathing part: forward -12.4 dBsm, back -9.0 dBsm
+== sim/lab/lynx_places.py
+G501 all 32 places find 0.69
+G502 all 32 places find 0.81
+places | even route | random route (mean) | list chosen on the other villa | best possible for this villa (cheat)
+ 4 G501: 0.10 | 0.10 | 0.12 | 0.44
+ 4 G502: 0.20 | 0.20 | 0.25 | 0.38
+ 8 G501: 0.19 | 0.21 | 0.19 | 0.62
+ 8 G502: 0.44 | 0.38 | 0.56 | 0.75
+12 G501: 0.31 | 0.30 | 0.19 | 0.69
+12 G502: 0.64 | 0.54 | 0.62 | 0.75
+16 G501: 0.44 | 0.40 | 0.50 | 0.69
+16 G502: 0.78 | 0.65 | 0.75 | 0.81
+24 G501: 0.61 | 0.57 | 0.56 | 0.69
+24 G502: 0.80 | 0.78 | 0.81 | 0.81
+honest follow-up: 8 even places, then 8 more next to where each body was loudest, against 8 more even places
+G501: after 8 places 0.19 | 8 more even 0.44 | 8 more where it was loudest 0.66
+G502: after 8 places 0.44 | 8 more even 0.78 | 8 more where it was loudest 0.78
+== sim/lab/lynx_pairs.py
+G501 side ids [np.int64(0), np.int64(1), np.int64(2), np.int64(3)] pair beats both its single places in 1.0 % of cases
+   same side : share   2.1 %, middle pair/best single  -13.2 dB
+   neighbour : share   0.4 %, middle pair/best single  -25.2 dB
+   opposite  : share   1.1 %, middle pair/best single  -20.3 dB
+   bodies not found by 32 singles: 5 of 16; of those, a single cross pair reaches 60: 0
+G502 side ids [np.int64(0), np.int64(1), np.int64(2), np.int64(3)] pair beats both its single places in 0.9 % of cases
+   same side : share   1.7 %, middle pair/best single  -12.4 dB
+   neighbour : share   0.6 %, middle pair/best single  -23.9 dB
+   opposite  : share   0.6 %, middle pair/best single  -20.8 dB
+   bodies not found by 32 singles: 3 of 16; of those, a single cross pair reaches 60: 0

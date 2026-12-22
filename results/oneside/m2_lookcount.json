@@ -1,0 +1,52 @@
+{
+ "status": "simulated",
+ "rule": "local max 0.5 m, >= 13 dB over house median, look count >= 2, on a kept facing wall",
+ "corners": [],
+ "implied": [],
+ "perp_found_or_implied": 0.0,
+ "ghost": 0.0,
+ "true_corners_level_db_and_looks": [
+  [
+   6.0,
+   5.0,
+   15.3,
+   2.23
+  ],
+  [
+   10.0,
+   5.0,
+   -0.7,
+   4.42
+  ],
+  [
+   0.0,
+   5.0,
+   94.0,
+   3.67
+  ],
+  [
+   15.0,
+   5.0,
+   92.4,
+   3.75
+  ],
+  [
+   0.0,
+   12.0,
+   111.0,
+   2.98
+  ],
+  [
+   15.0,
+   12.0,
+   110.2,
+   3.21
+  ],
+  [
+   10.0,
+   12.0,
+   91.4,
+   3.85
+  ]
+ ]
+}

@@ -1,0 +1,106 @@
+== library, depth 8 -> 10
+   example: (8, 4, 1, 1, 4, 4, 1, 4) ['wall_bnd_x_0.20', 'wall_out_x_0.20', 'ceilings', 'wall_in_x_0.10', 'wall_out_x_0.20', 'wall_bnd_x_0.20', 'wall_out_x_0.20', 'wall_bnd_x_0.20'] -9.42 dB, spreading alone would give -0.29 dB
+   example: (4, 1, 4, 1, 8, 4, 4, 4) ['wall_out_x_0.20', 'wall_out_y_0.20', 'wall_in_x_0.10', 'slabs', 'furn_wardrobe_up', 'furn_wardrobe_up', 'wall_in_y_0.10', 'wall_out_x_0.20'] -4.75 dB, spreading alone would give -4.75 dB
+   example: (4, 1, 8, 1, 4, 4, 4, 1) ['wall_out_x_0.20', 'ceilings', 'wall_in_x_0.10', 'ground', 'live_P2_walking', 'live_P2_walking', 'wall_out_x_0.20', 'wall_bnd_x_0.20'] -7.12 dB, spreading alone would give -7.42 dB
+   example: (4, 1, 8, 4, 1, 1, 4, 4) ['wall_bnd_x_0.20', 'wall_out_x_0.20', 'rc_out_x', 'ceilings', 'wall_out_y_0.20', 'wall_in_x_0.10', 'wall_in_y_0.10', 'rc_out_x'] -7.37 dB, spreading alone would give -1.92 dB
+   edge is the last touch  1 touches:     2 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  2 touches:     9 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  3 touches:    20 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  4 touches:    43 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  5 touches:    52 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  6 touches:    42 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  7 touches:    17 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  8 touches:    12 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 1 touches:     6 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 2 touches:    10 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 3 touches:    15 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 4 touches:    33 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 5 touches:    52 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 6 touches:    55 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 7 touches:    63 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 8 touches:    51 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   touches after the edge  2 touches:    13 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   touches after the edge  3 touches:    66 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   touches after the edge  4 touches:   116 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   touches after the edge  5 touches:   142 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   touches after the edge  6 touches:    99 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   touches after the edge  7 touches:    83 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   touches after the edge  8 touches:    42 matched, 100.0% differ over 0.5 dB, these hold 1.0e+00 of the group's power, middle -6.6 dB (spreading alone -4.3), same points in 100%
+== s_fix, depth 8 -> 10
+   edge is the last touch  1 touches:     2 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  2 touches:     9 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  3 touches:    20 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  4 touches:    43 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  5 touches:    52 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  6 touches:    42 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  7 touches:    17 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  8 touches:    12 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 1 touches:     6 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 2 touches:    10 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 3 touches:    15 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 4 touches:    33 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 5 touches:    52 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 6 touches:    55 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 7 touches:    63 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 8 touches:    51 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   touches after the edge  2 touches:    13 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   touches after the edge  3 touches:    66 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   touches after the edge  4 touches:   116 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   touches after the edge  5 touches:   142 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   touches after the edge  6 touches:    99 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   touches after the edge  7 touches:    83 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   touches after the edge  8 touches:    42 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+== depth 8, library -> s_fix
+   edge is the last touch  1 touches:     2 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  2 touches:     9 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  3 touches:    20 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  4 touches:    43 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  5 touches:    52 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  6 touches:    42 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  7 touches:    17 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  8 touches:    12 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 1 touches:     6 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 2 touches:    10 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 3 touches:    15 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 4 touches:    33 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 5 touches:    52 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 6 touches:    55 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 7 touches:    63 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 8 touches:    51 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   touches after the edge  2 touches:    13 matched,  76.9% differ over 0.5 dB, these hold 8.9e-01 of the group's power, middle +6.0 dB (spreading alone -1.5), same points in 100%
+   touches after the edge  3 touches:    66 matched, 100.0% differ over 0.5 dB, these hold 1.0e+00 of the group's power, middle +5.7 dB (spreading alone -1.8), same points in 100%
+   touches after the edge  4 touches:   117 matched, 100.0% differ over 0.5 dB, these hold 1.0e+00 of the group's power, middle +6.7 dB (spreading alone -4.1), same points in 100%
+   touches after the edge  5 touches:   142 matched,  99.3% differ over 0.5 dB, these hold 1.0e+00 of the group's power, middle +6.5 dB (spreading alone -3.9), same points in 100%
+   touches after the edge  6 touches:    99 matched, 100.0% differ over 0.5 dB, these hold 1.0e+00 of the group's power, middle +6.4 dB (spreading alone -3.4), same points in 100%
+   touches after the edge  7 touches:    83 matched, 100.0% differ over 0.5 dB, these hold 1.0e+00 of the group's power, middle +6.2 dB (spreading alone -4.2), same points in 100%
+   touches after the edge  8 touches:    42 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+== depth 10, library -> s_fix
+   edge is the last touch  1 touches:     2 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  2 touches:     9 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  3 touches:    20 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  4 touches:    43 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  5 touches:    52 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  6 touches:    42 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  7 touches:    17 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  8 touches:    12 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  9 touches:    10 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   edge is the last touch  10 touches:     5 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 1 touches:     6 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 2 touches:    10 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 3 touches:    15 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 4 touches:    33 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 5 touches:    52 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 6 touches:    55 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 7 touches:    63 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 8 touches:    51 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 9 touches:    29 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   no edge                 10 touches:    15 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power
+   touches after the edge  2 touches:    13 matched,  76.9% differ over 0.5 dB, these hold 8.9e-01 of the group's power, middle +6.0 dB (spreading alone -1.5), same points in 100%
+   touches after the edge  3 touches:    66 matched, 100.0% differ over 0.5 dB, these hold 1.0e+00 of the group's power, middle +5.7 dB (spreading alone -1.8), same points in 100%
+   touches after the edge  4 touches:   116 matched, 100.0% differ over 0.5 dB, these hold 1.0e+00 of the group's power, middle +6.7 dB (spreading alone -4.1), same points in 100%
+   touches after the edge  5 touches:   142 matched,  99.3% differ over 0.5 dB, these hold 1.0e+00 of the group's power, middle +6.5 dB (spreading alone -3.9), same points in 100%
+   touches after the edge  6 touches:    99 matched, 100.0% differ over 0.5 dB, these hold 1.0e+00 of the group's power, middle +6.4 dB (spreading alone -3.4), same points in 100%
+   touches after the edge  7 touches:    83 matched, 100.0% differ over 0.5 dB, these hold 1.0e+00 of the group's power, middle +6.2 dB (spreading alone -4.2), same points in 100%
+   touches after the edge  8 touches:    42 matched, 100.0% differ over 0.5 dB, these hold 1.0e+00 of the group's power, middle +6.6 dB (spreading alone -4.3), same points in 100%
+   touches after the edge  9 touches:    26 matched, 100.0% differ over 0.5 dB, these hold 1.0e+00 of the group's power, middle +6.8 dB (spreading alone -4.4), same points in 100%
+   touches after the edge  10 touches:     8 matched,   0.0% differ over 0.5 dB, these hold 0.0e+00 of the group's power

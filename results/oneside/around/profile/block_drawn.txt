@@ -1,0 +1,1 @@
+Stone [-10.9 -11.3 -14.9 -14.8] | 24 drawn blocks: middle [-10.2 -12.4 -18.3 -16. ] weakest [-12.  -14.4 -26.8 -19.7] strongest [ -8.9 -10.8 -15.7 -13.8] | mean over tones: middle -14.4 Stone -13.0

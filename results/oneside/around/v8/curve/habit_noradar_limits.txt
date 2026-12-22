@@ -1,0 +1,14 @@
+highest chance [np.float64(0.27), np.float64(0.04), np.float64(0.25), np.float64(0.05)]
+0.05 shown 0.038 wrong 0.887 drawn 73 m
+0.1 shown 0.038 wrong 0.880 drawn 69 m
+0.15 shown 0.038 wrong 0.789 drawn 39 m
+0.2 shown 0.038 wrong 0.789 drawn 39 m
+0.3 shown 0.000 wrong 0.000 drawn 0 m
+0.5 shown 0.000 wrong 0.000 drawn 0 m
+highest chance [np.float64(0.27), np.float64(0.04), np.float64(0.25), np.float64(0.05)]
+0.05 shown 0.038 wrong 0.887 drawn 73 m
+0.1 shown 0.038 wrong 0.880 drawn 69 m
+0.15 shown 0.038 wrong 0.789 drawn 39 m
+0.2 shown 0.038 wrong 0.789 drawn 39 m
+0.3 shown 0.000 wrong 0.000 drawn 0 m
+0.5 shown 0.000 wrong 0.000 drawn 0 m

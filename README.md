@@ -1,86 +1,117 @@
 # Clew
 
-Clew helps a rescue team find people trapped inside a damaged building without going in first.
+Clew is a plan for a radar that lets police or rescue teams see inside a villa before they go in: walls, rooms, doors, furniture and people, on both floors. So far it exists only as computer simulation: no radar has been built, bought or tried on a real wall.
 
-Two trucks park outside and send low-power radio (1 to 3 GHz, the same range as Wi-Fi) through the walls. From the echoes we draw a map of the walls and pick out people by the small movement of their breathing. A small drone then flies in through a door along a route planned on that map and carries a pod to the person.
+![Ground floor drawing of a simulated house](docs/figures/ground_floor_1m.png)
 
-Everything in this repository is a simulation. No hardware has been built yet. The idea is to test every part on a computer before buying anything.
+*A simulated house, ground floor, scanned from 1 metre away (method test). Black dashed lines are walls the computer drew, dashed boxes are things it marked, grey means it can't tell. People were not listened for in this picture and upstairs was not searched.*
 
-![Wall map from two trucks, both floors](results/figures/e10_mirror.png)
+## The goal: see inside from 20 m
 
-## The five steps
+Two people, or two drones, stay about 20 m outside the garden wall, send weak radio waves at the villa while they move round it, and build a live picture from the echoes. Any part of the picture that is old should turn red.
 
-1. **Scan.** Each truck carries a row of transmitters (one every 1 m) and receivers (one every 5 cm). It sweeps 1 to 3 GHz and records the echo between every transmitter and receiver.
-2. **Map the walls.** Inside walls are assumed to run parallel or at right angles to the outer walls. Each wall then reflects like a mirror, so for every pair of antennas and every candidate wall line there is one spot where the echo must come from. We add the echoes at those spots. This is about 10 times faster than the standard point-by-point radar image (measured: 27.9 s against 273.7 s for 57,072 antenna pairs).
-3. **Clean the map.** The echo that bounces off the ground before reaching a wall is predicted from the known outer walls and cut out. A wall inside the building counts only where the trucks on opposite sides both see it.
-4. **Find people.** Two scans a moment apart are subtracted. Walls stay the same and a breathing chest moves a few millimetres, so the person stands out.
-5. **Fly in.** The map becomes a grid of occupied, free and unknown cubes (20 cm). A path planner finds a route from the door to the person, and a drone model flies it with an estimated position, an onboard depth sensor and replanning.
+That is the goal, and it is not reached. **The first result from 20 m is a fail.** On the west side of one practice house the computer drew 68 % of the wall length, but 50 % of what it drew was wrong, and it still drew 22 m of wall when the inner walls were taken out ([result](docs/debate/agents/crane/far_rules.md), simulated). Two of the wrong lines are walls of the floor above, so telling the floors apart comes next. The other results below come from 1 metre and tell us about the method only.
 
-Each truck works on its own clock. The two trucks need no cable or shared timing between them (experiment E8).
+## Results so far: some walls pass, people mostly missed
 
-## Results so far (simulated)
+All numbers are simulated. "Shown" is the share of the true wall length that got drawn. "Wrong" is the share of the drawn length that is not on a wall.
 
-All numbers below come from simulation (Sionna RT ray tracing of a two-floor, 12 m by 8 m building, no receiver noise unless stated).
+| What | Result from 1 metre, method test | Source |
+|---|---|---|
+| Walls running front to back, ground floor, two houses the rule was not tuned on | 52 % shown, 9 % wrong and 55 % shown, 16 % wrong | [result](docs/debate/claude_wall_rule_G501_G505.txt) |
+| Walls running left to right, two other houses | **Failed.** 81 % shown with 39 % wrong, and 35 % shown with 41 % wrong | [result](docs/debate/claude_wall_rule_fb.txt) |
+| A house with no inner walls | **Failed.** The rule still draws 7.5 to 39.8 m of wall. It cannot say "nothing here" | [test](docs/debate/agents/crane/hall_and_control.md) |
+| Walls behind another inner wall | Not found | [split](docs/debate/claude_wall_split.txt) |
+| Doors | Open doors can sometimes be cut out of a wall line. Shut doors mostly can't | [test](docs/debate/agents/mole/door_cut.md) |
+| People (32 listening places, 2 minutes each) | 88 of 324 found. Standing 73 of 109, sitting 12 of 107, lying 3 of 108 | [notes](docs/handover/parts/people.md) |
+| False people | 0.39 false marks per house. The goal is 0.01 | [notes](docs/handover/parts/people.md) |
+| Furniture | One house: 7 marks right, 4 wrong. No names, no depth | [marks](docs/debate/agents/fox/boxes_G503.json) |
+| Upstairs and stairs | Not known | |
 
-| Part | Result |
+Three things make the wall numbers kinder than real life:
+
+- The garden and everything outside it were taken out of the simulation.
+- The program was told the thickness and material of the outer wall.
+- The simulated houses all come from one generator, with 10 cm inner walls.
+
+The goal set for this project is 99 % on walls, doors, furniture and people. Nothing is near it. People can be in any empty area of the picture.
+
+## How two people or two drones would use it
+
+None of this plan has been tried. Twenty metres of free ground is normal only on the street side of a UAE villa, and on the other sides the neighbour's house is usually 0 to 5 m behind the shared wall, so there the person would have to work from the neighbour's garden or roof ([reading of public street and setback rules](docs/debate/agents/bee/far_plots.md)).
+
+1. Both stand about 20 m outside the garden wall, on different sides.
+2. They walk round the villa. A pole holds the antenna at 2.3 to 2.8 m to look over a 2 m garden wall. A drone would fly at 4.5 to 6 m and look down into the ground floor.
+3. The screen shows a 3D grid of the house. Old blocks turn red.
+4. People who stand still have to be listened to for minutes. Sitting and lying people are often missed.
+
+[app/live.html](app/live.html) shows how that screen could look. Open the file in a browser and two markers walk round a simulated house. It is a mock-up: the walls and things come from 1 metre scans, and the walking, the ageing and the lost link follow a demo rule.
+
+Distance costs a lot of signal. In a first calculation, a person 5 m inside gives an echo 26 dB weaker (400 times less power) than from 1 m ([sums](docs/debate/claude_far_sums.txt), script `sim/lab/claude_far_sums.py`).
+
+Rescaling the simulated echoes for a 25 milliwatt radio that looks through the garden wall, a standing person is found about 25 times in 100 with 16 minutes of listening and 53 times in 100 with 64 minutes. Sitting and lying people are almost never found (4 and 2 in 100, with 64 minutes). Looking over the wall gives far better numbers, but these are best cases that count receiver noise only and leave out shake and clutter (`sim/lab/gecko_far.py` and `sim/lab/wolf_people_far.py`, calculated).
+
+## Parts to buy: nothing bought yet
+
+The parts list with prices is in [docs/hardware.md](docs/hardware.md).
+
+## A block wall costs 25 dB, and metal stops the radar
+
+**The radar can't look into a house whose outside walls are poured concrete or are lined with metal.** The figures below are the loss there and back through a dry wall at 2.4 GHz. Every 10 dB means ten times less signal. Some are measured by others on samples abroad and some are calculated. No UAE wall has been measured. The full table, with damp walls, other frequencies and the source of each number, is in [docs/materials.md](docs/materials.md).
+
+| Outside wall | Loss there and back at 2.4 GHz |
 |---|---|
-| Wall map, two trucks driven round all four sides, smooth walls | wall error 0.5 to 2.6 cm, ghost walls 0 to 2.4%, missed wall 23% (ground floor) and 7.9% (first floor) |
-| Same method on a second building it was not tuned on | within 4 points of the first building |
-| People, two trucks south and north, legal power, receiver noise on | both people found within 0.16 m in 100 of 100 scans; false alarm in 4.3% of empty scans |
-| Drone on a route planned on the true walls | 149 of 150 flights delivered at 2 m/s |
-| Experiments meeting their requirement | 4 of 16 (run `python3 tools/verify.py status`) |
+| Hollow block, 20 cm (the usual wall here) | 25 dB |
+| Solid block, 20 cm | 29 dB, calculated |
+| Brick, one leaf | 9 dB at 2.4 GHz, 30 dB at 3.2 GHz |
+| Coated (low-e) glass | 50 dB |
+| Poured concrete, 20 cm, with or without steel | 75 to 79 dB |
+| Foil insulation | over 100 dB |
 
-Open problems we are working on:
+## Run it on your computer with Python 3.12
 
-- Most inner walls on the ground floor are still missed.
-- With edge diffraction switched on in the simulator, door frames and wall ends add ghost walls.
-- The full chain from radar map to drone does not deliver yet, because a missed wall looks like free space.
-
-The full log of every run, with commands, settings and pictures, is in [the plan, section 20](through-wall-rescue-plan.md). The current gate status is in [docs/STATUS.md](docs/STATUS.md). What each result takes from the simulator for free is listed in [docs/realism-register.md](docs/realism-register.md).
-
-## Files
-
-| Path | What it holds |
-|---|---|
-| `through-wall-rescue-plan.md` | The project plan: physics, experiments, decision log, and the progress log (section 20) |
-| `design_draft.md` | The two-truck redesign: problem, goals, and the open choice of where the trucks go |
-| `project-realism-review.md` | A 160-point review of what the simulation assumes |
-| `GATES.md` | Pass or fail checks for every experiment |
-| `sim/building.py` | The simulated building (walls, doors, floors, people); `CLEW_BLDG=2` gives a second building |
-| `sim/e3_scene.py` | Builds the scene and runs the Sionna ray tracer |
-| `sim/e10_specular.py` | Mirror wall imaging, ground-bounce cut, two-truck agreement |
-| `sim/e4_image.py` | Standard radar image (back-projection) and the scoring used by every map |
-| `sim/people2.py` | People detector with receiver noise and false-alarm counting |
-| `sim/chain.py` | Map to path to drone flight, with no ground truth as input |
-| `sim/e1_wall.py`, `sim/e2_breath.py` | gprMax tests: wall loss and a breathing target |
-| `drone/` | Drone models (D0 to D3): six-degree-of-freedom flight, controller, door passes |
-| `tools/verify.py` | Recomputes every gate from the stored results |
-| `results/` | Small result files (JSON) and all figures (`results/figures/`) |
-| `docs/research/` | Literature notes for the radar side and the mission side |
-
-## Run it
-
-You need Python 3.12 with numpy, scipy and matplotlib. The ray tracing also needs Sionna RT 2.2.1 (with Mitsuba and Dr.Jit) and an NVIDIA GPU. We used an RTX 5060 with 8 GB. The gprMax tests need gprMax 4.0.2.
+You need Python 3.12. The first command installs the packages, the second runs the distance calculation and needs no graphics card.
 
 ```bash
-# quick self-checks, no GPU needed
-python3 sim/e10_specular.py check
-python3 tools/verify.py status
-
-# generate echo data for the building (GPU, several minutes per floor);
-# writes to ~/clew/e3/
-python sim/e3_scene.py people      # building with people, deterministic solver
-python sim/e3_scene.py emptyD      # ground only, used as the background
-
-# image the walls with two trucks and score both floors; writes to ~/clew/e4D/gated/
-CLEW_DET=1 python sim/e10_specular.py fused
-
-# redraw all figures
-bash sim/figs/make_all.sh
+uv venv --python /usr/bin/python3.12 .venv && uv pip install --python .venv/bin/python -r tools/requirements.txt
+.venv/bin/python sim/lab/claude_far_sums.py
 ```
 
-Large data files (`.npz`, about 250 MB each) are not stored here. The commands above make them again.
+The scans are made with the Sionna RT ray tracer and need an NVIDIA graphics card. This command traces the west side of one villa from 20 m and writes a file of echoes. It was written for a Google Colab machine and saves under `/content`.
 
-## Sources
+```bash
+ROWS="2.3,2.8" .venv/bin/python sim/lab/claude_far_card.py G502 west 20 far20_pole
+```
 
-The mirror wall model follows Lagunas, Amin, Ahmad and Najar, "Determining building interior structures using compressive sensing", Journal of Electronic Imaging 22(2), 2013 ([open copy](https://orbilu.uni.lu/bitstream/10993/25000/1/DEFINITIU.pdf)). Every other source is listed in the plan's reading list (section 19) and in `docs/research/`.
+The large scan files are not stored in this repository.
+
+## The folders
+
+| Folder | What is in it |
+|---|---|
+| `sim/` | The simulator: villas, walls, people, ray tracing |
+| `sim/lab/` | Trial scripts. Many are one-off tries without a second check |
+| `results/` | Stored results and figures |
+| `docs/handover/` | What was tried, what failed and why. Start with `START_HERE.md` |
+| `docs/debate/` | The work log: open questions, checks and attacks on our own results |
+| `docs/research/` | Reading notes on papers, standards and hardware |
+| `app/` | The 3D view in the browser |
+| `drone/` | Older drone flight models |
+| `tools/` | Setup and helper scripts |
+
+## Still untested on a real wall
+
+- How much a real block wall, window and garden wall weaken the signal, dry and damp.
+- Whether an echo from an inner wall can be seen at all with the radio we can buy.
+- Whether a person who sits still behind a wall can be found, and how long it takes.
+- Whether a cat, a fan or a curtain is taken for a person.
+- How much the shake of a hand or a drone spoils the picture, and whether two units can share one clock.
+- Whether any of this works from 20 m outside a computer.
+
+## The law
+
+As we read the UAE rules, sending radar into a building from 20 m away or from a drone needs a permit from the telecom regulator. This is not legal advice.
+
+## Older work
+
+Earlier versions studied two trucks that image walls from the street and a small drone that flies in along a planned route. That code is still in `sim/` and `drone/`. The mirror method for walls used there follows the paper [Determining building interior structures using compressive sensing](https://orbilu.uni.lu/bitstream/10993/25000/1/DEFINITIU.pdf) (Journal of Electronic Imaging, 2013).

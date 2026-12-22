@@ -1,0 +1,148 @@
+{
+ "A_bnd_dir chest+raised": {
+  "leftover_energy_rel": 0.0708,
+  "A_bnd_dir": {
+   "per_wall": {
+    "0.0": 1.0,
+    "5.0": 0.58,
+    "12.0": 0.17
+   },
+   "false": [
+    0.33,
+    1070
+   ],
+   "scene_false": 0.382,
+   "objects": [
+    "P1_standing_majlis",
+    "maid_wardrobe",
+    "majlis_sofa_long",
+    "majlis_sofa_side",
+    "majlis_table",
+    "shoes_hall",
+    "step"
+   ]
+  },
+  "A_bnd_dir_res": {
+   "per_wall": {
+    "0.0": 1.0,
+    "5.0": 0.58,
+    "12.0": 0.17
+   },
+   "false": [
+    0.29,
+    692
+   ],
+   "scene_false": 0.168,
+   "objects": [
+    "P1_standing_majlis",
+    "P3_lying_maid_bed",
+    "maid_bed",
+    "maid_wardrobe",
+    "majlis_sofa_long",
+    "majlis_table",
+    "step"
+   ]
+  }
+ },
+ "A_bnd_mast_dir (3.0,)": {
+  "leftover_energy_rel": 0.1187,
+  "A_bnd_mast_dir": {
+   "per_wall": {
+    "0.0": 1.0,
+    "5.0": 0.62,
+    "12.0": 0.0
+   },
+   "false": [
+    0.68,
+    2480
+   ],
+   "scene_false": 0.589,
+   "objects": [
+    "P1_standing_majlis",
+    "P3_lying_maid_bed",
+    "bookshelf",
+    "cat_living",
+    "chair_metal_1",
+    "chair_metal_2",
+    "dining_table",
+    "fridge",
+    "kitchen_island",
+    "maid_bed",
+    "maid_wardrobe",
+    "majlis_sofa_long",
+    "majlis_sofa_side",
+    "majlis_table",
+    "majlis_tv",
+    "shoes_hall",
+    "step"
+   ]
+  },
+  "A_bnd_mast_dir_res": {
+   "per_wall": {
+    "0.0": 1.0,
+    "5.0": 0.72,
+    "12.0": 0.0
+   },
+   "false": [
+    0.38,
+    1005
+   ],
+   "scene_false": 0.465,
+   "objects": [
+    "P1_standing_majlis",
+    "P3_lying_maid_bed",
+    "cat_living",
+    "chair_metal_1",
+    "chair_metal_2",
+    "dining_table",
+    "fridge",
+    "maid_bed",
+    "maid_wardrobe",
+    "majlis_sofa_long",
+    "majlis_sofa_side",
+    "majlis_table",
+    "step",
+    "washing_machine"
+   ]
+  }
+ },
+ "A_bnd_mast_dir (4.6,)": {
+  "leftover_energy_rel": 0.1187,
+  "A_bnd_mast_dir": {
+   "per_wall": {
+    "0.0": 1.0,
+    "6.0": 0.99,
+    "12.0": 0.27
+   },
+   "false": [
+    0.63,
+    2737
+   ],
+   "scene_false": 0.701,
+   "objects": [
+    "P4_standing_up",
+    "bed_up_1",
+    "bed_up_2",
+    "wardrobe_up_1"
+   ]
+  },
+  "A_bnd_mast_dir_res": {
+   "per_wall": {
+    "0.0": 1.0,
+    "6.0": 0.99,
+    "12.0": 0.27
+   },
+   "false": [
+    0.27,
+    1069
+   ],
+   "scene_false": 0.494,
+   "objects": [
+    "P4_standing_up",
+    "bed_up_1",
+    "bed_up_2",
+    "wardrobe_up_1"
+   ]
+  }
+ }
+}

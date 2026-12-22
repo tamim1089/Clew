@@ -1,0 +1,6 @@
+cd /content/clew; export PYTHONPATH=sim:sim/lab VILLA=G501 HARD=1 FB_DB=20 ELEMENT=tr38901 DIFFRACTION=1 RAYS=200000 DEPTH=8 OMP_NUM_THREADS=2 EDGE_FIX=1; f=data/oneside; O=/content/out/results/oneside/around/facet/full; mkdir -p $O
+while pgrep -f cpu_jobs/done/reality_full.sh > /dev/null; do sleep 5; done      # one trace at a time
+for s in west east back; do n=walk_A_bnd_h_${s}_vG501_seam; for k in 1 2 3; do [ -s $f/$n.npz ] && break; OUTX=_seam python3 -W ignore sim/lab/around_seam.py trace $s 2>&1 | tail -4; done; [ -s $f/$n.npz ] || { echo "$s NO SCAN"; continue; }
+ echo "$(date +%T) $s seam traced"; b=$f/walk_A_bnd_h_${s}_vG501; python3 sim/lab/edge_raw.py $b.npz ${b}_seam.npz; [ -s ${b}_again.npz ] && python3 sim/lab/edge_where.py $b.npz ${b}_again.npz ${b}_seam.npz
+ python3 -W ignore sim/lab/split_rows.py $f/$n.npz; C=$(ls $f/${n}_p*.npz | sed -E 's#.*/walk_(.*)\.npz#\1#' | paste -sd,); WALK_Y=-1.8 POS_SIG=0 CF_LABEL=0.3 CASES=$C OUTTAG=_h_FS$s python3 -W ignore sim/lab/audit4_map2.py > /dev/null 2> $O/${s}_seam.err && rm $O/${s}_seam.err || echo "$s map FAILED"
+ mkdir -p $O/seam/strict $O/seam/soft; mv app/data/spray_G501_h_FS${s}_cf0.3_rep.bin $O/seam/strict/spray_G501_h_${s}_cf0.3_rep.bin; mv app/data/spray_G501_h_FS${s}_cf0.3.bin $O/seam/soft/spray_G501_h_${s}_cf0.3_rep.bin; rm -f $f/${n}_p*.npz; done

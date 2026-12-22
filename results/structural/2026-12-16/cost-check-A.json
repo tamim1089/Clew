@@ -1,0 +1,170 @@
+[
+  {
+    "x": 1.4,
+    "stride": 1,
+    "pairs": 64,
+    "per_wall_raw": {
+      "0.0": 0.047,
+      "5.0": 0.0,
+      "12.0": 0.0
+    },
+    "raw_ghost": 0.906,
+    "detections": 139
+  },
+  {
+    "x": 1.4,
+    "stride": 2,
+    "pairs": 32,
+    "per_wall_raw": {
+      "0.0": 0.047,
+      "5.0": 0.0,
+      "12.0": 0.0
+    },
+    "raw_ghost": 0.913,
+    "detections": 149
+  },
+  {
+    "x": 3.4,
+    "stride": 1,
+    "pairs": 72,
+    "per_wall_raw": {
+      "0.0": 0.05,
+      "5.0": 0.0,
+      "12.0": 0.0
+    },
+    "raw_ghost": 0.917,
+    "detections": 168
+  },
+  {
+    "x": 3.4,
+    "stride": 2,
+    "pairs": 40,
+    "per_wall_raw": {
+      "0.0": 0.05,
+      "5.0": 0.0,
+      "12.0": 0.0
+    },
+    "raw_ghost": 0.92,
+    "detections": 174
+  },
+  {
+    "x": 5.4,
+    "stride": 1,
+    "pairs": 80,
+    "per_wall_raw": {
+      "0.0": 0.054,
+      "5.0": 0.0,
+      "12.0": 0.0
+    },
+    "raw_ghost": 0.899,
+    "detections": 148
+  },
+  {
+    "x": 5.4,
+    "stride": 2,
+    "pairs": 40,
+    "per_wall_raw": {
+      "0.0": 0.05,
+      "5.0": 0.0,
+      "12.0": 0.0
+    },
+    "raw_ghost": 0.902,
+    "detections": 143
+  },
+  {
+    "x": 7.4,
+    "stride": 1,
+    "pairs": 80,
+    "per_wall_raw": {
+      "0.0": 0.0,
+      "5.0": 0.0,
+      "12.0": 0.0
+    },
+    "raw_ghost": 1.0,
+    "detections": 155
+  },
+  {
+    "x": 7.4,
+    "stride": 2,
+    "pairs": 40,
+    "per_wall_raw": {
+      "0.0": 0.0,
+      "5.0": 0.0,
+      "12.0": 0.0
+    },
+    "raw_ghost": 1.0,
+    "detections": 173
+  },
+  {
+    "x": 9.4,
+    "stride": 1,
+    "pairs": 72,
+    "per_wall_raw": {
+      "0.0": 0.05,
+      "5.0": 0.0,
+      "12.0": 0.0
+    },
+    "raw_ghost": 0.915,
+    "detections": 165
+  },
+  {
+    "x": 9.4,
+    "stride": 2,
+    "pairs": 40,
+    "per_wall_raw": {
+      "0.0": 0.05,
+      "5.0": 0.0,
+      "12.0": 0.0
+    },
+    "raw_ghost": 0.923,
+    "detections": 183
+  },
+  {
+    "x": 11.4,
+    "stride": 1,
+    "pairs": 72,
+    "per_wall_raw": {
+      "0.0": 0.05,
+      "5.0": 0.0,
+      "12.0": 0.0
+    },
+    "raw_ghost": 0.907,
+    "detections": 150
+  },
+  {
+    "x": 11.4,
+    "stride": 2,
+    "pairs": 40,
+    "per_wall_raw": {
+      "0.0": 0.05,
+      "5.0": 0.0,
+      "12.0": 0.0
+    },
+    "raw_ghost": 0.931,
+    "detections": 203
+  },
+  {
+    "x": 13.4,
+    "stride": 1,
+    "pairs": 72,
+    "per_wall_raw": {
+      "0.0": 0.05,
+      "5.0": 0.0,
+      "12.0": 0.0
+    },
+    "raw_ghost": 0.879,
+    "detections": 124
+  },
+  {
+    "x": 13.4,
+    "stride": 2,
+    "pairs": 40,
+    "per_wall_raw": {
+      "0.0": 0.05,
+      "5.0": 0.0,
+      "12.0": 0.0
+    },
+    "raw_ghost": 0.887,
+    "detections": 124
+  }
+]

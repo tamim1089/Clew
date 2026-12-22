@@ -1,0 +1,1 @@
+date +%T; nvidia-smi --query-gpu=memory.used,memory.free --format=csv,noheader; nvidia-smi --query-compute-apps=pid,used_memory --format=csv,noheader; ps -eo pid,etimes,args | grep -E "gpu_test.lock|corner_rays|around|until" | grep -v grep | cut -c1-170; echo END

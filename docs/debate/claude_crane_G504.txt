@@ -1,0 +1,6 @@
+limit -38.5 (-6 dB): whole shown 0.76 wrong 0.27 | first half shown 0.98 wrong 0.26 | second half shown 0.56 wrong 0.29 | 21.9 m drawn
+limit -35.5 (-3 dB): whole shown 0.48 wrong 0.24 | first half shown 0.90 wrong 0.25 | second half shown 0.08 wrong 0.00 | 13.1 m drawn
+limit -32.5 (+0 dB): whole shown 0.00 wrong 0.00 | first half shown 0.00 wrong 0.00 | second half shown 0.00 wrong 0.00 | 0.0 m drawn
+limit -29.5 (+3 dB): whole shown 0.00 wrong 0.00 | first half shown 0.00 wrong 0.00 | second half shown 0.00 wrong 0.00 | 0.0 m drawn
+limit -26.5 (+6 dB): whole shown 0.00 wrong 0.00 | first half shown 0.00 wrong 0.00 | second half shown 0.00 wrong 0.00 | 0.0 m drawn
+VERDICT: DEAD (shown 0.00, wrong 0.00; kill: wrong over 0.30 or shown under 0.50)

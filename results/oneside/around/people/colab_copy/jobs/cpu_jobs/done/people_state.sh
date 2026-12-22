@@ -1,0 +1,2 @@
+date +%T; q=$(pgrep -f "^python3 .*people_v4_paths.py" | head -1); echo "step 2 process ${q:-none}, running $(ps -o etimes= -p ${q:-0}) s, cpu time $(ps -o time= -p ${q:-0})"
+for i in 1 2 3 4 5 6; do echo "$(date +%T) free $(nvidia-smi --query-gpu=memory.free --format=csv,noheader) | $(nvidia-smi --query-compute-apps=pid,used_memory --format=csv,noheader | tr '\n' ';') | mine: $(nvidia-smi --query-compute-apps=pid,used_memory --format=csv,noheader | grep "^${q:-0}," || echo not on the card)"; sleep 5; done; ls -la /content/p4s2 | tail -3; echo END

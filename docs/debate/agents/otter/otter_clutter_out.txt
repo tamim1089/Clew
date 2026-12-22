@@ -1,0 +1,10 @@
+G503 west, 0 walls in front, 9.3 m: at wall -27.7 / beside -46.8 dB with noise; -27.7 / -46.8 dB without noise
+G503 west, 1 walls in front, 9.1 m: at wall -55.0 / beside -50.3 dB with noise; -55.5 / -50.5 dB without noise
+G503 west, 2+ walls in front, 13.5 m: at wall -61.1 / beside -48.5 dB with noise; -71.4 / -48.2 dB without noise
+G503 east, 0 walls in front, 9.4 m: at wall -28.5 / beside -47.7 dB with noise; -28.5 / -47.7 dB without noise
+G503 east, 1 walls in front, 9.4 m: at wall -56.0 / beside -49.5 dB with noise; -56.1 / -49.7 dB without noise
+G503 east, 2+ walls in front, 13.1 m: at wall -60.9 / beside -52.6 dB with noise; -71.9 / -54.0 dB without noise
+G502 west, 0 walls in front, 8.9 m: at wall -22.2 / beside -43.0 dB with noise; -22.2 / -43.0 dB without noise
+G502 west, 1 walls in front, 2.3 m: at wall -45.5 / beside -61.1 dB with noise; -45.4 / -64.2 dB without noise
+G502 east, 0 walls in front, 8.7 m: at wall -26.0 / beside -40.3 dB with noise; -26.0 / -40.3 dB without noise
+G502 east, 1 walls in front, 2.5 m: at wall -51.8 / beside -62.8 dB with noise; -51.4 / -65.0 dB without noise

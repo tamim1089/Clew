@@ -1,0 +1,13 @@
+draw 0, pass 2                     aim 0.05: all together shown 0.142, wrong 0.000 (0.0 of 29 m) | single: shown middle 0.09, 0.00 to 0.33; wrong middle 0.00, 0.00 to 0.00 (2 of 4 drew nothing)
+draw 0, pass 2                     aim 0.01: all together shown 0.142, wrong 0.000 (0.0 of 29 m) | single: shown middle 0.09, 0.00 to 0.33; wrong middle 0.00, 0.00 to 0.00 (2 of 4 drew nothing)
+draw 1, pass 2                     aim 0.05: all together shown 0.020, wrong 0.837 (20.8 of 25 m) | single: shown middle 0.00, 0.00 to 0.13; wrong middle 0.84, 0.84 to 0.84 (3 of 4 drew nothing)
+draw 1, pass 2                     aim 0.01: all together shown 0.020, wrong 0.837 (20.8 of 25 m) | single: shown middle 0.00, 0.00 to 0.13; wrong middle 0.84, 0.84 to 0.84 (3 of 4 drew nothing)
+draw 2, pass 2                     aim 0.05: all together shown 0.050, wrong 0.692 (23.7 of 34 m) | single: shown middle 0.04, 0.00 to 0.19; wrong middle 0.39, 0.00 to 0.78 (2 of 4 drew nothing)
+draw 2, pass 2                     aim 0.01: all together shown 0.050, wrong 0.692 (23.7 of 34 m) | single: shown middle 0.04, 0.00 to 0.19; wrong middle 0.39, 0.00 to 0.78 (2 of 4 drew nothing)
+draw 3, pass 2                     aim 0.05: all together shown 0.018, wrong 0.650 (6.6 of 10 m) | single: shown middle 0.00, 0.00 to 0.07; wrong middle 0.50, 0.00 to 1.00 (2 of 4 drew nothing)
+draw 3, pass 2                     aim 0.01: all together shown 0.018, wrong 0.650 (6.6 of 10 m) | single: shown middle 0.00, 0.00 to 0.07; wrong middle 0.50, 0.00 to 1.00 (2 of 4 drew nothing)
+draw 4, pass 2                     aim 0.05: all together shown 0.271, wrong 0.218 (15.8 of 72 m) | single: shown middle 0.29, 0.00 to 0.39; wrong middle 0.00, 0.00 to 0.51 (1 of 4 drew nothing)
+draw 4, pass 2                     aim 0.01: all together shown 0.271, wrong 0.218 (15.8 of 72 m) | single: shown middle 0.29, 0.00 to 0.39; wrong middle 0.00, 0.00 to 0.51 (1 of 4 drew nothing)
+SCATTER aim 0.05, 5 draws: shown mean 0.100, sd 0.108, 0.018 to 0.271 | wrong mean 0.479, sd 0.354, 0.000 to 0.837
+SCATTER aim 0.01, 5 draws: shown mean 0.100, sd 0.108, 0.018 to 0.271 | wrong mean 0.479, sd 0.354, 0.000 to 0.837
+166 s

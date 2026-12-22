@@ -1,0 +1,13 @@
+Ground floor, inner walls only. INNER_WALL=20. net = without doors and openings
+                                 rect m2  floor m2 | net m of wall | per m2 rect | per m2 real floor | first in line | at most one in front | with the stepped outer walls in front: first, at most one
+Jubail V5 Executive                  265      230 |     49.8 | 0.188 | 0.216 | 0.735 | 0.936 | 0.721, 0.934
+Jubail V6 Select                     429      337 |     66.8 | 0.156 | 0.198 | 0.693 | 0.950 | 0.445, 0.893
+Jubail V6 Elite                      527      381 |     84.8 | 0.161 | 0.223 | 0.637 | 0.906 | 0.428, 0.827
+Jubail V4 Select (H541)              177      177 |     43.9 | 0.247 | 0.247 | 0.700 | 0.999
+Nawayef Homes 06 (H542)              178      178 |     40.5 | 0.227 | 0.227 | 0.836 | 0.995
+three large plans together          1222      948 |    201.4 | 0.165 | 0.212 | 0.680 | 0.928 | 0.506, 0.875
+generator   0 to 999 m2 (200)        333          |    117.6 | 0.353 (5 to 95 % of villas 0.28 to 0.40) | first 0.567 | 0.901
+generator 100 to 200 m2 ( 21)        166          |     49.5 | 0.298 (5 to 95 % of villas 0.23 to 0.34) | first 0.825 | 0.991
+generator 200 to 300 m2 ( 63)        251          |     83.5 | 0.333 (5 to 95 % of villas 0.27 to 0.37) | first 0.677 | 0.962
+generator 300 to 400 m2 ( 68)        345          |    122.4 | 0.355 (5 to 95 % of villas 0.32 to 0.39) | first 0.574 | 0.916
+generator 400 to 700 m2 ( 48)        500          |    185.2 | 0.371 (5 to 95 % of villas 0.33 to 0.41) | first 0.467 | 0.840

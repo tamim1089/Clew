@@ -1,0 +1,2 @@
+G502 base           : shown 0.75, same drawing slid in depth 0.01 (428 slides), excess +0.74, 10.4 m
+G502 tones shuffled : shown 0.76, same drawing slid in depth 0.70 (428 slides), excess +0.06, 268.1 m

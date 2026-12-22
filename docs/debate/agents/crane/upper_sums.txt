@@ -1,0 +1,33 @@
+concrete slab 15 cm,  0 deg from straight up: one way 14 dB (band 9 to 18), there and back 28 dB
+concrete slab 15 cm, 30 deg from straight up: one way 14 dB (band 9 to 19), there and back 29 dB
+concrete slab 15 cm, 45 deg from straight up: one way 15 dB (band 10 to 20), there and back 31 dB
+concrete slab 15 cm, 60 deg from straight up: one way 17 dB (band 12 to 22), there and back 35 dB
+concrete slab 20 cm,  0 deg from straight up: one way 18 dB (band 11 to 24), there and back 36 dB
+concrete slab 20 cm, 30 deg from straight up: one way 19 dB (band 12 to 25), there and back 37 dB
+concrete slab 20 cm, 45 deg from straight up: one way 20 dB (band 13 to 26), there and back 40 dB
+concrete slab 20 cm, 60 deg from straight up: one way 22 dB (band 15 to 28), there and back 44 dB
+concrete slab 25 cm,  0 deg from straight up: one way 22 dB (band 13 to 30), there and back 44 dB
+concrete slab 25 cm, 30 deg from straight up: one way 23 dB (band 14 to 31), there and back 46 dB
+concrete slab 25 cm, 45 deg from straight up: one way 24 dB (band 15 to 32), there and back 48 dB
+concrete slab 25 cm, 60 deg from straight up: one way 26 dB (band 17 to 35), there and back 53 dB
+antenna height that faces an upper wall square on: 3.5 to 7.0 m (floor to ceiling of floor 1)
+radar 2.0 m, 1.0 m out: square-on echo from a wall 3.0 m inside returns at height 2.0 m, ground floor only
+radar 3.2 m, 1.0 m out: square-on echo from a wall 3.0 m inside returns at height 3.2 m, ground floor only
+radar 4.0 m, 1.0 m out: square-on echo from a wall 3.0 m inside returns at height 4.0 m, upper floor
+radar 5.9 m, 1.0 m out: square-on echo from a wall 3.0 m inside returns at height 5.9 m, upper floor
+corner of upper floor and inner wall from 2.0 m: under it lies the slab, so the ray must cross the slab
+  radar 1.0 m out, corner 1.0 m in: ray meets the slab 50 deg from upright, one way 20 dB
+  radar 6.0 m out, corner 1.0 m in: ray meets the slab 76 deg from upright, one way 27 dB
+  radar 1.0 m out, corner 6.0 m in: ray meets the slab 76 deg from upright, one way 27 dB
+  radar 6.0 m out, corner 6.0 m in: ray meets the slab 82 deg from upright, one way 31 dB
+radar 4.15 m high, 1.0 m out: elevation to a wall at 1 m high of floor 0: 46 deg; ground echo from straight below lands at depth 3.15 m
+radar 4.15 m high, 1.57 m out: elevation to a wall at 1 m high of floor 0: 41 deg; ground echo from straight below lands at depth 2.58 m
+radar 5.8 m high, 1.0 m out: elevation to a wall at 1 m high of floor 0: 58 deg; ground echo from straight below lands at depth 4.80 m
+radar 5.8 m high, 1.57 m out: elevation to a wall at 1 m high of floor 0: 53 deg; ground echo from straight below lands at depth 4.23 m
+radar 6.3 m high, 1.0 m out: elevation to a wall at 1 m high of floor 0: 60 deg; ground echo from straight below lands at depth 5.30 m
+radar 6.3 m high, 1.57 m out: elevation to a wall at 1 m high of floor 0: 56 deg; ground echo from straight below lands at depth 4.73 m
+spreading there and back, wall 3 m in against 1 m in (antenna 1 m out): 6 dB (flat wall)
+spreading there and back, wall 7.5 m in against 1 m in (antenna 1 m out): 13 dB (flat wall)
+spreading there and back, wall 11.4 m in against 1 m in (antenna 1 m out): 16 dB (flat wall)
+tile layer 1 cm, er 6.0: adds 2.4 cm of echo depth, depth cell 4.7 cm before the window widens it
+tile layer 3 cm, er 4.0: adds 6.0 cm of echo depth, depth cell 4.7 cm before the window widens it

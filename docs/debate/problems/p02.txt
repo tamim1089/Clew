@@ -1,0 +1,213 @@
+# The outside that pretends to be inside
+? How do we tell an echo that came from the garden, street or ground from one that came through the wall?
+! 5 to 6 metres of false wall for each true metre on G502 and G503. All 30 of the strongest false echoes that were traced came from outside (simulated). It must fall by 30 to 40 dB.
+## Sources behind us
+Our own garden wall, face towards us
+Our own garden wall, top edge
+Our own garden wall, foot and ground corner
+Corner between two garden walls
+Garden gate made of steel
+Gate posts
+Neighbour garden wall
+Neighbour house front
+Neighbour windows
+Wall across the street
+Parked cars
+Street lamps and poles
+Trees and palms
+Rubbish bins
+Metal fence or mesh
+Garden shed or guard room
+Water tank on the ground
+People of our own team
+Police cars
+Passing traffic
+## Sources between us and the house
+Bare ground
+Paving with joints
+Wet grass
+Pool and its water surface
+Irrigation pipes and valves
+Manhole covers
+Steps to the front door
+Garden furniture
+Bushes
+Air conditioner units on the ground
+Gas bottles
+Hoses and cables
+Satellite dish cable
+Drain pipes on the facade
+Outdoor kitchen
+Shade sails and their posts
+Toys and bicycles
+Pets in the garden
+Rain
+Dust and sand in the air
+## Sources on the house itself
+Outer wall front face
+Outer wall back face
+Repeated bounces in the outer wall
+Window glass, front and back pane
+Window frame
+Window sill and reveal
+Security bars
+Balcony slab
+Balcony rail
+Roof edge and parapet
+Rain spouts
+Cornices and decoration
+Front door and its frame
+Garage door
+Columns of a porch
+Satellite dish
+Roof water tank
+Outer corner of the house
+Set backs in the facade
+Cladding joints
+## Paths that fake an inside depth
+Garden wall once, at depth equal to its distance behind us
+Garden wall by way of the ground
+House, garden wall, house
+House, ground, house
+Ground only, seen under a slant
+Own wall by way of the ground
+Side wing of the house seen along the facade
+Neighbour by way of our own wall
+Echo beyond 18.74 m that folds back
+Sender, own body, receiver
+Bounces between radar and wall
+Window reveal ringing
+Outer wall ringing through ten bounces
+Inner wall seen twice through the outer wall
+Inner wall copied by the ground
+Inner wall copied by the ceiling
+Edge of the scan row
+Sidelobe of the outer wall in range
+Sidelobe of the outer wall in angle
+Grating lobes from wide spacing
+## Marks that could give the outside away
+Delay that changes with our distance to the house
+Delay that changes with our distance to the garden wall
+Delay that changes with our height
+Curvature along the row
+Loss with frequency from two wall crossings
+Order of polarisation after an odd or even number of bounces
+Direction of arrival behind or in front
+Arrival under or over the horizon
+Same depth along the whole facade
+Continues past the corner of the house
+Appears where the house has no inside
+Does not change at a window
+Does not change when a door inside moves
+Changes when we put a screen behind us
+Changes with rain on the ground
+Seen from one side only at a place both sides should see
+Mirror partner on the other side of the row
+Strength that follows the antenna back lobe
+Too sharp for something behind a wall
+Same echo at the neighbour's house
+## Ways to stop it at the source
+Antenna with a stronger front to back ratio
+Metal plate behind the antenna
+Absorbing foam behind the antenna
+Curtain or umbrella behind the officer
+Vehicle as a screen behind the radar
+Antenna pressed to the wall
+Hood that touches the wall
+Gel or rubber lip against the wall
+Drone above the garden wall
+Drone above the neighbour
+Beam tilted up to miss the ground
+Beam tilted down from above
+Circular polarisation
+Narrow beam by an array
+Null steered to the ground
+Null steered to the garden wall
+Time gate in the receiver
+Coded pulse that is quiet at one delay
+Finer tone spacing against folding
+Antenna height where the ground cancels
+## Ways to learn it and subtract it
+Scan the yard alone with the antenna turned round
+Scan the house with a plate in front of the antenna
+Scan at two distances and solve for both parts
+Scan at two heights and solve for both parts
+Scan with and without the screen
+Photo or laser scan of the outside, then simulate it
+Learn the outside with neural fields
+Fit the outside with few bright points
+Project out patterns that stay constant along the facade
+Low rank plus sparse split
+Subtract the neighbour side of the same row
+Use the part beyond the house corner as a template
+Use the windows as a second template
+Adaptive filter with a reference antenna pointing back
+Surface multiple removal from seismic work
+Predict bounces of the outer wall from its own echo
+Marchenko focusing behind the outer wall
+Coronagraph idea: cancel the bright wall in hardware
+Angular difference imaging: move so only the false one moves
+Closure quantities that cancel the common part
+## Why earlier tries failed
+Level subtraction with a 3 cm error only works on strengths
+Phase subtraction needs about 1 mm at 2.8 GHz
+Fair shell model still leaves the furniture echo
+Removing constant patterns also removes long walls
+Masking the known copy depths hides real walls there
+Foam at 2 m did not shield enough
+Loudness against distance did not separate them
+Window edges were mistaken for walls
+Two witnesses agreed on the same false echo
+A learned rule learned the depth and not the wall
+The labels were mostly chance hits
+Too few houses to learn from
+Garden wall height differs between houses
+Neighbour is too different to model
+The ground was assumed flat and dry
+Radar body echo was missing in the model
+Each filter was tuned on the same scans
+Opposite sides were never joined until today
+Folding was found late
+Only strengths were kept in most tests
+## How much is needed
+dB of removal for 30 % of the walls
+dB of removal for 60 % of the walls
+dB of removal for 90 % of the walls
+dB of removal for one lying person
+Removal per source, ranked by harm
+Removal by the antenna alone
+Removal by the screen alone
+Removal by height alone
+Removal by processing alone
+Sum of the independent parts, checked for overlap
+Position accuracy each method needs
+Time each method costs at the scene
+Weight each method adds
+Price each method adds
+Whether it survives wind
+Whether it survives wet ground
+Whether it survives a neighbour at 3 m
+Whether it survives a 4 m garden wall
+What remains after the best pair
+What remains after everything together
+## Tests that settle it
+One bare wall, one garden wall, nothing else
+House removed, outside kept
+Outside removed, house kept
+Garden wall moved by 1 m
+Neighbour removed
+Ground replaced by absorber
+Antenna turned round
+Row lifted by 1 m
+Row moved back by 0.5 m
+Tone spacing halved
+Polarisation changed
+Screen with holes and edges
+Real yard test with one plate as the garden wall
+Phone photo model of the yard against a perfect model
+Blind test on a villa with a different garden
+Count of false metres before and after, same true metres
+Moved wall control
+Empty house control
+No radar control
+Score on G503 to G505 without a change

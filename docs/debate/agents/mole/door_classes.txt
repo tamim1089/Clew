@@ -1,0 +1,29 @@
+DOORWAYS (32, of them with a matching window: 29)
+  all                          29 doorways: share 0.69 (range over doorways 0.60 to 0.78), marked 16
+  open                          9 doorways: share 0.67 (range over doorways 0.50 to 0.83), marked 6
+  shut                         20 doorways: share 0.69 (range over doorways 0.58 to 0.79), marked 10
+  width under 0.8 m             3 doorways: share 0.76 (range over doorways 0.52 to 0.89), marked 2
+  width 0.8 to 1.05 m          22 doorways: share 0.66 (range over doorways 0.56 to 0.77), marked 12
+  width over 1.2 m (double)     4 doorways: share 0.76 (range over doorways 0.48 to 0.98), marked 2
+  in a corner (<0.35 m)         8 doorways: share 0.67 (range over doorways 0.49 to 0.82), marked 5
+  not in a corner              21 doorways: share 0.69 (range over doorways 0.59 to 0.80), marked 11
+  under 4 m from a side         7 doorways: share 0.70 (range over doorways 0.49 to 0.88), marked 4
+  over 6 m from both sides      1 doorways: share 0.56 (range over doorways 0.56 to 0.56), marked 1
+  furniture within 0.6 m       no doorway
+  no furniture near            29 doorways: share 0.69 (range over doorways 0.60 to 0.77), marked 16
+  door in a parallel wall       7 doorways: share 0.62 (range over doorways 0.46 to 0.78), marked 2
+  no door opposite             22 doorways: share 0.71 (range over doorways 0.60 to 0.81), marked 14
+  another door within 0.8 m     3 doorways: share 0.71 (range over doorways 0.39 to 0.87), marked 2
+
+SOLID WALL WINDOWS (4166): share that would be marked (3 dB or more)
+  all 12.7 %
+  at a wall end            yes:  11.7 % of 794
+  at a wall end            no :  12.9 % of 3372
+  crossing wall meets it   yes:  14.6 % of 652
+  crossing wall meets it   no :  12.3 % of 3514
+  furniture within 0.6 m   yes:  14.6 % of 2239
+  furniture within 0.6 m   no :  10.4 % of 1927
+  depth under 4 m         :   6.7 % of 1269
+  depth over 6 m          :  12.3 % of 416
+
+OPEN against SHUT by dip depth: open beats shut 0.50 (range 0.27 to 0.74), 9 open, 20 shut; median dip open 2.3 dB, shut 1.3 dB

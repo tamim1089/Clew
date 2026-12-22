@@ -1,0 +1,234 @@
+# The officer, the picture, the law and the price
+? Will a police officer at 3 a.m. trust it, understand it in seconds, carry it and be allowed to use it?
+! The page app/villa.html exists. No officer has seen it. The kit has no fixed price and no permit.
+## Who uses it
+Officer with the radar
+Second officer with the radar
+Drone pilot
+Team leader
+Entry team
+Sniper
+Negotiator
+Fire commander
+Medic
+Control room
+Trainer
+Technician
+Judge after the event
+Family of the hostage
+Neighbours
+Press
+Attacker who learns about it
+Someone who abuses it
+Person who pays
+Person who approves it
+## Situations
+Hostage in a villa
+Armed man alone
+Drug raid
+Fire with people inside
+Smoke filled house
+Collapsed house
+Person who fell and can't open
+Suicide threat
+Kidnapped child
+Burglar inside
+Terror attack
+Gas leak
+Flood
+Welfare check
+Search with a warrant
+Training house
+Embassy or palace
+Labour housing
+Block of flats
+Empty house, to be sure
+## Seconds that count
+Arrival
+Unpacking
+Switch on
+Self test
+First walk
+First picture
+Second pass
+Picture good enough
+Briefing of the team
+Entry
+Live update during entry
+Person moved since the scan
+Radio contact lost
+Battery low
+One unit dead
+Rain starts
+Shots fired
+Retreat
+Handover to the medic
+Report afterwards
+## What must be on the screen
+House with the roof off
+Both floors
+Switch between floors
+Where I stand
+Which way is north or the street
+Walls that are sure
+Walls that are likely
+Areas we don't know
+Doors open
+Doors shut
+Stairs
+Furniture that gives cover
+People
+How sure for each person
+When each person was last seen
+Moving direction
+Possible animal
+Best entry
+Next place to scan
+Time left
+## What must stay off the screen
+Radar plots
+Decibels
+Settings
+Method names
+Long text
+Second menus
+Decoration
+Colours without meaning
+Numbers with three decimals
+Fake detail
+Furniture nobody measured
+Faces or bodies that look real
+Certainty we don't have
+Alarm sounds in the dark
+Bright white at night
+Small buttons
+Pop ups
+Ads and logos
+Loading screens
+Anything not needed for this step
+## Ways the picture can kill
+Missing person
+Person on the wrong floor
+Person in the wrong room
+Hostage shown as attacker
+Attacker shown as hostage
+Child shown as a cat
+Cat shown as a person
+Wall that isn't there
+Missing wall
+Door that isn't there
+Open door that is shut
+Old picture taken as live
+Left and right swapped
+Floors swapped
+Scale wrong
+Guess taken as a fact
+Unknown area taken as empty
+Two people shown as one
+Late update
+Blind trust in the machine
+## Look and feel
+144p feeling of depth
+Light from one side
+Cut walls with thickness
+Rooms with shade
+Labels on rooms
+Labels on doors
+Dark mode
+Gloves
+One hand
+Phone
+Tablet
+Laptop in the car
+Glasses or helmet display
+Print
+Sun on the screen
+Colour blind officer
+Arabic and English
+Turn by finger
+Zoom
+Back to start with one tap
+## Law and ethics
+Radio permit
+Ultra-wideband limits
+More power for police
+Warrant
+Emergency without a warrant
+Privacy of neighbours
+Data kept or deleted
+Data as evidence
+Who may see it
+Export rules
+Drone permit
+Flight at night
+Flight near an airport
+Radiation safety
+Medical devices nearby
+Misuse by thieves
+Misuse by stalkers
+Lock on lost units
+Log of every use
+Approval by the municipality for plans
+## Kit and cost
+Radar chip
+Analyser for the first tests
+Antennas
+Cables
+Computer
+Battery
+Pole
+Drone
+Tablet
+Case
+Position sensor
+Screen behind the officer
+Wall contact pad
+Clock link
+Spare parts
+Calibration plate
+Weight per officer
+Price per set
+Price of the Xaver 1000
+Price of training
+## Against the market
+Camero Xaver 100
+Camero Xaver 400
+Camero Xaver 1000
+Range-R by L3Harris
+Lumineye Lux
+Retia
+Iceni Labs
+MaXentric
+Research at MIT
+Research at Villanova
+Research at Darmstadt
+Wi-Fi sensing start ups
+Drones with cameras
+Robots that enter
+Fibre cameras under the door
+What each of them shows today (names above are from memory, check them)
+What they can't show
+Their price
+Their permit
+What we do that none of them does
+## Proof for the user
+Officer draws the room after 10 seconds
+Officer names the next step after 10 seconds
+Officer spots the unknown area
+Officer finds the exit
+Officer tells sure from likely
+Same test with gloves
+Same test in the dark
+Same test under stress
+Test with a wrong picture on purpose
+Test with a late picture
+Ten officers
+One trainer
+Comparison with a paper plan
+Comparison with no plan
+Time to decide
+Number of wrong turns
+Trust after a failure
+Words they use themselves
+What they remove from the screen
+Whether they would take it along

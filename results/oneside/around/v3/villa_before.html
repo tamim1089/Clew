@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clew villa view</title>
+<style>
+  :root { --paper: #f6f2ea; --ink: #1d1b17; --pad: 16px; }
+  html, body { margin: 0; height: 100%; background: var(--paper); color: var(--ink); font: 16px/1.4 "Helvetica Neue", Arial, sans-serif; overflow: hidden; }
+  canvas { position: fixed; inset: 0; touch-action: none; }
+  header { position: fixed; left: var(--pad); right: var(--pad); top: calc(12px + env(safe-area-inset-top)); display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; pointer-events: none; }
+  header > * { pointer-events: auto; }
+  select, button { font: inherit; min-height: 44px; padding: 0 14px; color: var(--ink); background: var(--paper); border: 1px solid var(--ink); border-radius: 0; }
+  #view { display: flex; }
+  #view button + button { border-left: 0; }
+  #view button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+  :focus-visible { outline: 3px solid #b4481e; outline-offset: 2px; }
+  footer { position: fixed; left: var(--pad); right: var(--pad); bottom: calc(12px + env(safe-area-inset-bottom)); pointer-events: none; }
+  footer p { margin: 0 0 4px; max-width: 46ch; }
+  .key { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 14px; }
+  .key i { display: inline-block; width: 14px; height: 14px; margin-right: 6px; vertical-align: -2px; border: 1px solid var(--ink); box-sizing: border-box; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<header>
+  <label>Villa <select id="villa"></select></label>
+  <label id="floors" hidden>Floor <select id="floor"><option value="0">Ground</option><option value="1">Upper</option></select></label>
+  <div id="view" role="group" aria-label="What to show"><button data-v="radar" aria-pressed="true">Radar</button><button data-v="real" aria-pressed="false">Real villa</button><button data-v="both" aria-pressed="false">Both</button></div>
+</header>
+<footer><p id="say" role="status"></p><div class="key" id="key"></div></footer>
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+
+const CUT = 2.4, SEEN = 0xb4481e, REAL = 0xfffdf8, OUT = 0xd9d0bf, THING = 0x9fb3a8, DOOR = 0x8a5a3c, HARD = 0x5b7a6b, UNSEEN = 0xe3dac6, BODY = 0x1f4e8c, MAYBE = 0x8fa8cc, REALP = 0x3d3a35, LINTEL = 2.1;      // walls are cut at 2.4 m, below the ceiling
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.shadowMap.enabled = true; document.body.prepend(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0xf6f2ea);
+const camera = new THREE.PerspectiveCamera(35, 1, 0.1, 200), controls = new OrbitControls(camera, renderer.domElement); controls.maxPolarAngle = 1.5;
+scene.add(new THREE.HemisphereLight(0xffffff, 0xcfc4b0, 2.2)); const sun = new THREE.DirectionalLight(0xffffff, 1.8);
+sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -14, right: 14, top: 14, bottom: -14 }); scene.add(sun, sun.target);
+
+let D, F, house, view = "radar", floor = 0;
+const box = (g, x0, x1, y0, y1, z0, z1, color, opacity = 1) => {      // house frame: x along the street, y into the house, z up
+  const geo = new THREE.BoxGeometry(x1 - x0, z1 - z0, y1 - y0), m = new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ color, transparent: opacity < 1, opacity, depthWrite: opacity === 1 }));
+  m.position.set((x0 + x1) / 2, (z0 + z1) / 2, -(y0 + y1) / 2); m.castShadow = opacity === 1; m.receiveShadow = true; g.add(m);
+  m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo), new THREE.LineBasicMaterial({ color: 0x1d1b17, transparent: true, opacity: opacity < 1 ? 0.35 : 0.8 })));
+};
+const wall = (g, axis, at, a, b, z0, z1, t, color, opacity) => axis === "x" ? box(g, a, b, at - t / 2, at + t / 2, z0, z1, color, opacity) : box(g, at - t / 2, at + t / 2, a, b, z0, z1, color, opacity);
+
+const cut = (axis, at, a, b) => {      // a found wall without the doorways found in it: [from, to, bottom]
+  const gaps = (F.doors ?? []).filter(d => d[0] === axis && Math.abs(d[1] - at) < 0.2 && d[2] < b && d[3] > a).sort((p, q) => p[2] - q[2]), out = []; let from = a;
+  for (const [, , g0, g1] of gaps) { if (g0 > from) out.push([from, g0, 0.005]); out.push([Math.max(g0, a), Math.min(g1, b), LINTEL]); from = Math.max(from, g1); }
+  if (from < b) out.push([from, b, 0.005]); return out;
+};
+const floorPatch = (g, x0, x1, y0, y1) => {      // no outline: many patches make one area
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(x1 - x0, y1 - y0), new THREE.MeshLambertMaterial({ color: UNSEEN })); m.rotation.x = -Math.PI / 2; m.position.set((x0 + x1) / 2, 0.012, -(y0 + y1) / 2); m.receiveShadow = true; g.add(m);
+};
+const person = (g, x, y, color) => {
+  const m = new THREE.MeshLambertMaterial({ color }), body = new THREE.Mesh(new THREE.CapsuleGeometry(0.2, 1.0, 6, 16), m), head = new THREE.Mesh(new THREE.SphereGeometry(0.13, 16, 12), m);
+  body.position.set(x, 0.7, -y); head.position.set(x, 1.57, -y); for (const o of [body, head]) { o.castShadow = true; g.add(o); }
+};
+const low = (g, x, y, h, color) => {      // something that moves but whose height the radar could not tell, or the real cat
+  const o = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, h, 20), new THREE.MeshLambertMaterial({ color })); o.position.set(x, h / 2, -y); o.castShadow = true; g.add(o);
+};
+
+function build() {
+  F = D.floors[floor] ?? D.floors[0];
+  if (house) { house.traverse(o => { o.geometry?.dispose(); o.material?.dispose(); }); scene.remove(house); }
+  house = new THREE.Group(); scene.add(house);
+  box(house, -0.1, D.width + 0.1, -0.1, D.depth + 0.1, -0.12, 0, 0xece4d4);
+  const real = view !== "radar", radar = view !== "real";
+  for (const w of F.truth.walls) if (w.outer || real) for (const [a, b, z0, z1] of w.pieces) if (z0 < (w.outer && !real ? 0.9 : CUT))
+    wall(house, w.axis, w.at, a, b, z0, Math.min(z1, w.outer && !real ? 0.9 : CUT), w.outer ? 0.2 : 0.1, w.outer ? OUT : REAL, view === "both" && !w.outer ? 0.45 : 1);
+  if (real) for (const { box: b, cls } of F.truth.things) box(house, b[0], b[1], b[2], b[3], b[4], Math.min(b[5], CUT), cls === "door" ? DOOR : THING, view === "both" ? 0.45 : 1);
+  if (radar) for (const axis of ["x", "y"]) {
+    for (const [at, a, b] of F.found[axis]) for (const [p, q, z] of cut(axis, at, a, b)) wall(house, axis, at, p, q, z, CUT, 0.12, SEEN);
+    for (const [at, a, b] of F.filled[axis]) for (const [p, q, z] of cut(axis, at, a, b)) wall(house, axis, at, p, q, z, CUT, 0.08, SEEN, 0.18);
+  }
+  if (radar) for (const [x0, x1, y0, y1] of F.blocks ?? []) box(house, x0 - 0.05, x1 + 0.05, y0 - 0.05, y1 + 0.05, 0.005, 0.7, HARD);
+  if (radar) for (const [x0, x1, y0, y1] of F.unseen ?? []) floorPatch(house, x0, x1, y0, y1);
+  if (radar) { for (const [x, y] of F.people ?? []) person(house, x, y, BODY); for (const [x, y] of F.bodies ?? []) low(house, x, y, 0.8, MAYBE); }
+  if (real && F.truth.people) { for (const [x, y] of F.truth.people) person(house, x, y, REALP); low(house, ...F.truth.cat, 0.3, REALP); }
+  const w = F.wall_score, d = F.door_score, t = F.thing_score, p = F.people_score, many = (n, one, more) => `${n} ${n === 1 ? one : more}`;
+  const found = [`${Math.round(w[0])} of ${Math.round(w[1])} m of inner wall`, ...(d ? [`${d.open_found} of ${d.open} open doorways`] : []), ...(F.low ? [`${t.found} of ${t.n_things} pieces of furniture`] : []), ...(p ? [`${p.found} of ${p.people} people`] : [])];
+  const wrong = [...(w[3] >= 0.5 ? [`${Math.round(w[3])} m of wall`] : []), ...(d && d.marks > d.right ? [many(d.marks - d.right, "doorway", "doorways")] : []), ...(F.low && t.blobs > t.right ? [many(t.blobs - t.right, "furniture block", "furniture blocks")] : []), ...(p?.wrong ? [many(p.wrong, "person", "people")] : [])];
+  const list = a => a.length > 1 ? a.slice(0, -1).join(", ") + " and " + a.at(-1) : a[0];
+  document.getElementById("say").textContent = `Simulated. Found: ${list(found)}. Drawn but not there: ${wrong.length ? list(wrong) : "nothing"}. A shut door looks like wall to the radar.`;
+  const key = [["#d9d0bf", "Outer wall"], ...(radar ? [["#b4481e", "Wall found"], ...(F.filled.x.length + F.filled.y.length ? [["#ecd3c5", "Wall not seen, guessed"]] : []), ...(F.blocks?.length ? [["#5b7a6b", "Something hard"]] : []), ...(F.unseen?.length ? [["#e3dac6", "Floor not seen"]] : []), ...(F.people?.length ? [["#1f4e8c", "Person"]] : []), ...(F.bodies?.length ? [["#8fa8cc", "Moves, height unclear"]] : [])] : []), ...(real ? [["#fffdf8", "Real inner wall"], ["#8a5a3c", "Real door"], ["#9fb3a8", "Real furniture"], ...(F.truth.people ? [["#3d3a35", "Real people, and the cat on the floor"]] : [])] : [])];
+  document.getElementById("key").replaceChildren(...key.map(([c, t]) => { const s = document.createElement("span"), i = document.createElement("i"); i.style.background = c; s.append(i, t); return s; }));
+}
+function fit() {
+  const w = innerWidth, h = innerHeight; renderer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix();
+  const top = document.querySelector("header").offsetHeight + 24, low = document.querySelector("footer").offsetHeight + 24, free = (h - top - low) / h;   // keep the house clear of the text
+  const v = THREE.MathUtils.degToRad(camera.fov) / 2, d = Math.max(10.4 / (Math.tan(v) * camera.aspect), 8.6 / (Math.tan(v) * free)), el = 0.95, az = -0.45;
+  camera.setViewOffset(w, h, 0, (low - top) / 2, w, h);
+  controls.target.set(D.width / 2, 0.6, -D.depth / 2); camera.position.set(d * Math.cos(el) * Math.sin(az), d * Math.sin(el), d * Math.cos(el) * Math.cos(az)).add(controls.target); controls.update();
+  sun.target.position.copy(controls.target); sun.position.copy(controls.target).add(new THREE.Vector3(-6, 14, 7));
+}
+async function load(v) { floor = 0; document.getElementById("floor").value = "0"; D = await (await fetch(`villas/${v}.json`, { cache: "no-store" })).json(); document.getElementById("floors").hidden = D.floors.length < 2; build(); fit(); }
+document.getElementById("floor").onchange = e => { floor = +e.target.value; build(); };
+const list = await (await fetch("villas/list.json", { cache: "no-store" })).json(), pick = document.getElementById("villa"), q = new URLSearchParams(location.search);
+pick.append(...list.map(v => new Option(v, v))); pick.value = list.includes(q.get("villa")) ? q.get("villa") : list[0]; pick.onchange = () => load(pick.value);
+const show = v => { view = v; for (const b of document.querySelectorAll("#view button")) b.setAttribute("aria-pressed", String(b.dataset.v === v)); if (D) build(); };
+for (const b of document.querySelectorAll("#view button")) b.onclick = () => show(b.dataset.v);
+show(["radar", "real", "both"].includes(q.get("view")) ? q.get("view") : "radar"); addEventListener("resize", () => D && fit()); await load(pick.value); document.body.dataset.ready = "1";
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+</script>
+</body>
+</html>

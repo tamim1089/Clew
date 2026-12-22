@@ -1,0 +1,362 @@
+{
+"status": "simulated",
+"rule": "see docs/agents/2026-12-22/upper.md",
+"info": {
+"west": {
+"outer_wall_db": -62.08730986590611,
+"dist": 1.7,
+"garden": 1.95,
+"neighbour": 3.55,
+"plain_m": 10.8
+},
+"east": {
+"outer_wall_db": -66.23428486733914,
+"dist": 2.77,
+"garden": 3.02,
+"neighbour": null,
+"plain_m": 6.0
+},
+"back": {
+"outer_wall_db": -62.47403443534829,
+"dist": 1.78,
+"garden": 2.03,
+"neighbour": 3.81,
+"plain_m": 1.9
+}
+},
+"candidates": 14652,
+"spots": [
+{
+"villa": "G504",
+"side": "west",
+"x": 0.1,
+"d": 7.53,
+"db": -24.5,
+"expected": -76.79,
+"over": 52.29,
+"walls_in_front": 1,
+"behind": "plain"
+},
+{
+"villa": "G504",
+"side": "east",
+"x": 0.1,
+"d": 4.35,
+"db": -26.26,
+"expected": -50.4,
+"over": 24.14,
+"walls_in_front": 0,
+"behind": "plain"
+},
+{
+"villa": "G504",
+"side": "east",
+"x": 0.5,
+"d": 4.57,
+"db": -28.07,
+"expected": -50.66,
+"over": 22.59,
+"walls_in_front": 0,
+"behind": "plain"
+},
+{
+"villa": "G504",
+"side": "west",
+"x": 0.0,
+"d": 2.68,
+"db": -28.34,
+"expected": -50.42,
+"over": 22.08,
+"walls_in_front": 0,
+"behind": "plain"
+},
+{
+"villa": "G504",
+"side": "back",
+"x": 1.3,
+"d": 2.67,
+"db": -28.67,
+"expected": -70.05,
+"over": 41.38,
+"walls_in_front": 1,
+"behind": "window"
+},
+{
+"villa": "G504",
+"side": "back",
+"x": 2.1,
+"d": 2.67,
+"db": -28.68,
+"expected": -70.05,
+"over": 41.37,
+"walls_in_front": 1,
+"behind": "window"
+},
+{
+"villa": "G504",
+"side": "back",
+"x": 5.3,
+"d": 2.67,
+"db": -28.99,
+"expected": -50.16,
+"over": 21.17,
+"walls_in_front": 0,
+"behind": "window"
+},
+{
+"villa": "G504",
+"side": "back",
+"x": 6.2,
+"d": 2.67,
+"db": -29.4,
+"expected": -50.16,
+"over": 20.76,
+"walls_in_front": 0,
+"behind": "window"
+},
+{
+"villa": "G504",
+"side": "west",
+"x": 0.9,
+"d": 7.9,
+"db": -29.66,
+"expected": -77.13,
+"over": 47.47,
+"walls_in_front": 1,
+"behind": "plain"
+},
+{
+"villa": "G504",
+"side": "back",
+"x": 5.1,
+"d": 1.0,
+"db": -30.91,
+"expected": -46.07,
+"over": 15.16,
+"walls_in_front": 0,
+"behind": "window"
+},
+{
+"villa": "G504",
+"side": "back",
+"x": 7.7,
+"d": 3.2,
+"db": -30.94,
+"expected": -71.03,
+"over": 40.09,
+"walls_in_front": 1,
+"behind": "door"
+},
+{
+"villa": "G504",
+"side": "east",
+"x": 12.0,
+"d": 1.05,
+"db": -31.56,
+"expected": -44.99,
+"over": 13.43,
+"walls_in_front": 0,
+"behind": "plain"
+},
+{
+"villa": "G504",
+"side": "back",
+"x": 8.7,
+"d": 1.01,
+"db": -31.67,
+"expected": -46.1,
+"over": 14.43,
+"walls_in_front": 0,
+"behind": "plain"
+},
+{
+"villa": "G504",
+"side": "back",
+"x": 8.2,
+"d": 3.15,
+"db": -31.99,
+"expected": -70.94,
+"over": 38.95,
+"walls_in_front": 1,
+"behind": "door"
+},
+{
+"villa": "G504",
+"side": "back",
+"x": 7.3,
+"d": 1.0,
+"db": -32.04,
+"expected": -46.07,
+"over": 14.03,
+"walls_in_front": 0,
+"behind": "door"
+}
+],
+"second_list_by_strength_over_a_wall": [
+{
+"villa": "G504",
+"side": "back",
+"x": 2.1,
+"d": 6.09,
+"db": -37.36,
+"expected": -114.79,
+"over": 77.43,
+"walls_in_front": 3,
+"behind": "window"
+},
+{
+"villa": "G504",
+"side": "back",
+"x": 1.3,
+"d": 6.09,
+"db": -37.38,
+"expected": -114.79,
+"over": 77.41,
+"walls_in_front": 3,
+"behind": "window"
+},
+{
+"villa": "G504",
+"side": "back",
+"x": 8.2,
+"d": 4.66,
+"db": -36.85,
+"expected": -93.16,
+"over": 56.3,
+"walls_in_front": 2,
+"behind": "door"
+},
+{
+"villa": "G504",
+"side": "back",
+"x": 7.7,
+"d": 4.66,
+"db": -38.47,
+"expected": -93.16,
+"over": 54.69,
+"walls_in_front": 2,
+"behind": "door"
+},
+{
+"villa": "G504",
+"side": "west",
+"x": 0.1,
+"d": 7.53,
+"db": -24.5,
+"expected": -76.79,
+"over": 52.29,
+"walls_in_front": 1,
+"behind": "plain"
+},
+{
+"villa": "G504",
+"side": "back",
+"x": 4.3,
+"d": 5.58,
+"db": -62.72,
+"expected": -114.2,
+"over": 51.48,
+"walls_in_front": 3,
+"behind": "plain"
+},
+{
+"villa": "G504",
+"side": "back",
+"x": 7.9,
+"d": 5.28,
+"db": -43.94,
+"expected": -93.96,
+"over": 50.01,
+"walls_in_front": 2,
+"behind": "door"
+},
+{
+"villa": "G504",
+"side": "east",
+"x": 11.9,
+"d": 7.06,
+"db": -44.98,
+"expected": -92.99,
+"over": 48.01,
+"walls_in_front": 2,
+"behind": "plain"
+},
+{
+"villa": "G504",
+"side": "west",
+"x": 0.9,
+"d": 7.9,
+"db": -29.66,
+"expected": -77.13,
+"over": 47.47,
+"walls_in_front": 1,
+"behind": "plain"
+},
+{
+"villa": "G504",
+"side": "east",
+"x": 9.7,
+"d": 8.93,
+"db": -67.14,
+"expected": -114.39,
+"over": 47.25,
+"walls_in_front": 3,
+"behind": "plain"
+},
+{
+"villa": "G504",
+"side": "back",
+"x": 8.9,
+"d": 5.57,
+"db": -48.23,
+"expected": -94.3,
+"over": 46.08,
+"walls_in_front": 2,
+"behind": "plain"
+},
+{
+"villa": "G504",
+"side": "east",
+"x": 11.9,
+"d": 8.87,
+"db": -69.3,
+"expected": -114.34,
+"over": 45.04,
+"walls_in_front": 3,
+"behind": "plain"
+},
+{
+"villa": "G504",
+"side": "west",
+"x": 11.9,
+"d": 7.98,
+"db": -52.13,
+"expected": -97.1,
+"over": 44.97,
+"walls_in_front": 2,
+"behind": "plain"
+},
+{
+"villa": "G504",
+"side": "west",
+"x": 12.0,
+"d": 8.43,
+"db": -53.42,
+"expected": -97.49,
+"over": 44.07,
+"walls_in_front": 2,
+"behind": "plain"
+},
+{
+"villa": "G504",
+"side": "east",
+"x": 12.0,
+"d": 7.52,
+"db": -50.05,
+"expected": -93.39,
+"over": 43.33,
+"walls_in_front": 2,
+"behind": "plain"
+}
+]
+}

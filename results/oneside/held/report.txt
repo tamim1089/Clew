@@ -1,0 +1,33 @@
+20 villas with both mounts (simulated)
+                 shown  luck  false  villas with shown >= 0.50 and false < 0.30
+pole             0.295 0.049 0.806  0
+boom             0.326 0.029 0.690  0
+pole_filtered    0.248 0.032 0.739  1
+boom_filtered    0.275 0.018 0.584  2
+union            0.468 0.075 0.748  0
+union_filtered   0.418 0.049 0.629  1
+settle           0.424 0.049 0.620  1
+agree            0.132 0.003 0.371  0
+boom_filtered minus pole_filtered: shown less luck +0.040, better in 14, worse in 6, p 0.1769; garden wall 2.53 m and over +0.165 (n 7), lower -0.027
+settle minus boom_filtered: shown less luck +0.119, better in 12, worse in 8, p 0.0240; garden wall 2.53 m and over +0.046 (n 7), lower +0.158
+settle minus pole_filtered: shown less luck +0.159, better in 19, worse in 1, p 0.0001; garden wall 2.53 m and over +0.211 (n 7), lower +0.131
+G21 2.248 pole 0.79/0.49 pole_filtered 0.79/0.29 boom 0.06/0.95 boom_filtered 0.06/0.81 settle 0.80/0.38 agree 0.07/0.15
+G22 2.475 pole 0.62/0.59 pole_filtered 0.62/0.37 boom 0.07/0.85 boom_filtered 0.07/0.59 settle 0.63/0.41 agree 0.08/0.04
+G23 2.516 pole 0.28/0.49 pole_filtered 0.28/0.39 boom 0.37/0.49 boom_filtered 0.37/0.40 settle 0.39/0.39 agree 0.30/0.17
+G24 2.662 pole 0.00/1.00 pole_filtered 0.00/1.00 boom 0.07/0.85 boom_filtered 0.07/0.76 settle 0.07/0.78 agree 0.00/0.00
+G25 2.684 pole 0.11/0.83 pole_filtered 0.10/0.70 boom 0.41/0.52 boom_filtered 0.33/0.36 settle 0.34/0.45 agree 0.11/0.13
+G26 2.395 pole 0.56/0.80 pole_filtered 0.56/0.72 boom 0.65/0.78 boom_filtered 0.26/0.87 settle 0.70/0.74 agree 0.27/0.70
+G27 2.293 pole 0.37/0.77 pole_filtered 0.37/0.63 boom 0.36/0.66 boom_filtered 0.36/0.35 settle 0.54/0.54 agree 0.25/0.10
+G28 2.763 pole 0.00/1.00 pole_filtered 0.00/1.00 boom 0.73/0.32 boom_filtered 0.73/0.20 settle 0.73/0.28 agree 0.00/0.57
+G29 2.698 pole 0.00/0.99 pole_filtered 0.00/1.00 boom 0.10/0.81 boom_filtered 0.07/0.66 settle 0.07/0.88 agree 0.00/1.00
+G30 2.282 pole 0.16/0.83 pole_filtered 0.10/0.78 boom 0.06/0.95 boom_filtered 0.06/0.93 settle 0.16/0.85 agree 0.00/1.00
+G31 2.361 pole 0.15/0.94 pole_filtered 0.03/0.96 boom 0.20/0.94 boom_filtered 0.20/0.93 settle 0.24/0.93 agree 0.00/0.99
+G32 2.43 pole 0.33/0.77 pole_filtered 0.22/0.78 boom 0.42/0.71 boom_filtered 0.36/0.59 settle 0.48/0.66 agree 0.15/0.19
+G33 2.406 pole 0.11/0.93 pole_filtered 0.11/0.85 boom 0.55/0.35 boom_filtered 0.10/0.67 settle 0.18/0.77 agree 0.06/0.42
+G34 2.182 pole 0.10/0.91 pole_filtered 0.10/0.92 boom 0.14/0.91 boom_filtered 0.14/0.87 settle 0.20/0.90 agree 0.06/0.90
+G35 2.589 pole 0.72/0.66 pole_filtered 0.56/0.62 boom 0.41/0.54 boom_filtered 0.41/0.38 settle 0.75/0.49 agree 0.29/0.15
+G36 2.666 pole 0.06/0.86 pole_filtered 0.05/0.70 boom 0.06/0.88 boom_filtered 0.06/0.79 settle 0.11/0.75 agree 0.02/0.43
+G37 2.188 pole 0.56/0.72 pole_filtered 0.33/0.74 boom 0.65/0.58 boom_filtered 0.65/0.50 settle 0.74/0.59 agree 0.32/0.27
+G38 2.189 pole 0.35/0.80 pole_filtered 0.35/0.60 boom 0.33/0.43 boom_filtered 0.33/0.30 settle 0.44/0.49 agree 0.28/0.06
+G39 2.142 pole 0.62/0.74 pole_filtered 0.39/0.75 boom 0.75/0.50 boom_filtered 0.75/0.24 settle 0.77/0.52 agree 0.40/0.16
+G40 2.628 pole 0.00/1.00 pole_filtered 0.00/0.98 boom 0.11/0.75 boom_filtered 0.11/0.48 settle 0.11/0.58 agree 0.00/0.00

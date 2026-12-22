@@ -1,0 +1,252 @@
+{
+ "status": "simulated",
+ "test_seeds": "2001 to 2200",
+ "train_seeds": "1001 to 1200",
+ "scorer": "sim/lab/villas20_score.py score(), unchanged",
+ "mean_depth_train_m": 11.447,
+ "plan_c": {
+  "floors": {
+   "ground": [],
+   "first": []
+  },
+  "back_y": null,
+  "greedy_steps": []
+ },
+ "a_facade_only": {
+  "facing_shown": {
+   "mean": 0.327,
+   "sd": 0.026,
+   "min": 0.259,
+   "max": 0.355
+  },
+  "inner_shown": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "all_wall_shown": {
+   "mean": 0.178,
+   "sd": 0.01,
+   "min": 0.151,
+   "max": 0.207
+  },
+  "ghost": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "false_walls": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "inner_found": 0.0,
+  "inner_total": 3.18,
+  "dots_inside": 0.0
+ },
+ "b_facade_back": {
+  "facing_shown": {
+   "mean": 0.36,
+   "sd": 0.106,
+   "min": 0.259,
+   "max": 0.71
+  },
+  "inner_shown": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "all_wall_shown": {
+   "mean": 0.196,
+   "sd": 0.055,
+   "min": 0.151,
+   "max": 0.392
+  },
+  "ghost": {
+   "mean": 0.848,
+   "sd": 0.357,
+   "min": 0.0,
+   "max": 1.0
+  },
+  "false_walls": {
+   "mean": 1.725,
+   "sd": 0.748,
+   "min": 0.0,
+   "max": 4.0
+  },
+  "inner_found": 0.0,
+  "inner_total": 3.18,
+  "dots_inside": 596.0
+ },
+ "c_best_fixed_plan": {
+  "facing_shown": {
+   "mean": 0.327,
+   "sd": 0.026,
+   "min": 0.259,
+   "max": 0.355
+  },
+  "inner_shown": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "all_wall_shown": {
+   "mean": 0.178,
+   "sd": 0.01,
+   "min": 0.151,
+   "max": 0.207
+  },
+  "ghost": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "false_walls": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "inner_found": 0.0,
+  "inner_total": 3.18,
+  "dots_inside": 0.0
+ },
+ "c_on_training_seeds": {
+  "facing_shown": {
+   "mean": 0.324,
+   "sd": 0.028,
+   "min": 0.259,
+   "max": 0.356
+  },
+  "inner_shown": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "all_wall_shown": {
+   "mean": 0.177,
+   "sd": 0.011,
+   "min": 0.147,
+   "max": 0.208
+  },
+  "ghost": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "false_walls": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "inner_found": 0.0,
+  "inner_total": 3.1,
+  "dots_inside": 0.0
+ },
+ "d_random_inner_walls": {
+  "facing_shown": {
+   "mean": 0.375,
+   "sd": 0.116,
+   "min": 0.259,
+   "max": 0.862
+  },
+  "inner_shown": {
+   "mean": 0.05,
+   "sd": 0.123,
+   "min": 0.0,
+   "max": 0.57
+  },
+  "all_wall_shown": {
+   "mean": 0.204,
+   "sd": 0.059,
+   "min": 0.151,
+   "max": 0.437
+  },
+  "ghost": {
+   "mean": 0.879,
+   "sd": 0.185,
+   "min": 0.289,
+   "max": 1.0
+  },
+  "false_walls": {
+   "mean": 5.115,
+   "sd": 1.25,
+   "min": 2.0,
+   "max": 9.0
+  },
+  "inner_found": 0.15,
+  "inner_total": 3.18,
+  "dots_inside": 1329.0
+ },
+ "villas_A_B_for_reference": {
+  "A": {
+   "a": {
+    "facing_shown": 0.345,
+    "inner_shown": 0.0,
+    "all_wall_shown": 0.176,
+    "ghost": 0.0,
+    "false_walls": 0,
+    "inner_found": 0,
+    "inner_total": 2
+   },
+   "b": {
+    "facing_shown": 0.345,
+    "inner_shown": 0.0,
+    "all_wall_shown": 0.176,
+    "ghost": 1.0,
+    "false_walls": 2,
+    "inner_found": 0,
+    "inner_total": 2
+   },
+   "c": {
+    "facing_shown": 0.345,
+    "inner_shown": 0.0,
+    "all_wall_shown": 0.176,
+    "ghost": 0.0,
+    "false_walls": 0,
+    "inner_found": 0,
+    "inner_total": 2
+   }
+  },
+  "B": {
+   "a": {
+    "facing_shown": 0.345,
+    "inner_shown": 0.0,
+    "all_wall_shown": 0.186,
+    "ghost": 0.0,
+    "false_walls": 0,
+    "inner_found": 0,
+    "inner_total": 3
+   },
+   "b": {
+    "facing_shown": 0.345,
+    "inner_shown": 0.0,
+    "all_wall_shown": 0.186,
+    "ghost": 1.0,
+    "false_walls": 2,
+    "inner_found": 0,
+    "inner_total": 3
+   },
+   "c": {
+    "facing_shown": 0.345,
+    "inner_shown": 0.0,
+    "all_wall_shown": 0.186,
+    "ghost": 0.0,
+    "false_walls": 0,
+    "inner_found": 0,
+    "inner_total": 3
+   }
+  }
+ },
+ "runtime_s": 122,
+ "note": "ghost share is 0 when no dot is drawn behind the facade (facade only), so compare it with the other columns, not alone"
+}

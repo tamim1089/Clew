@@ -1,0 +1,61 @@
+{
+ "facing_shown": 0.803,
+ "inner_shown": 0.77,
+ "inner_found": 2,
+ "inner_total": 2,
+ "back_shown": 0.636,
+ "all_wall_shown": 0.462,
+ "ghost": 0.064,
+ "dots_inside": 2661,
+ "false_walls": 0,
+ "err_m": 0.003,
+ "detail": {
+  "ground": {
+   "walls": [
+    {
+     "name": "facade",
+     "y": 0.0,
+     "steps": 298,
+     "shown": 298
+    },
+    {
+     "name": "back",
+     "y": 12.01,
+     "steps": 298,
+     "shown": 176
+    },
+    {
+     "name": "g_x0",
+     "y": 5.402,
+     "steps": 298,
+     "shown": 240
+    }
+   ],
+   "false_walls": []
+  },
+  "first": {
+   "walls": [
+    {
+     "name": "facade",
+     "y": 0.0,
+     "steps": 298,
+     "shown": 298
+    },
+    {
+     "name": "back",
+     "y": 12.01,
+     "steps": 298,
+     "shown": 203
+    },
+    {
+     "name": "f_x0",
+     "y": 7.363,
+     "steps": 255,
+     "shown": 186
+    }
+   ],
+   "false_walls": []
+  }
+ },
+ "villa": "G8"
+}

@@ -1,0 +1,33 @@
+G501 bodies 144 places 32
+standing median share of summed echo in best 1 / 4 / 8 places: [0.55, 0.99, 1.0] | median best place over average place, dB 12.5 | median summed 174.0
+sitting median share of summed echo in best 1 / 4 / 8 places: [nan, nan, nan] | median best place over average place, dB nan | median summed 2.5
+lying median share of summed echo in best 1 / 4 / 8 places: [nan, nan, nan] | median best place over average place, dB nan | median summed 1.0
+ideal detector, one spot known, 4 places: half found at summed echo 7; today's rule 82 = 11.0 dB worse
+ideal detector, one spot known, 32 places: half found at summed echo 15; today's rule 82 = 7.4 dB worse
+ideal detector, house searched, 4e4 cells, 4 places: half found at summed echo 19; today's rule 82 = 6.2 dB worse
+ideal detector, house searched, 4e4 cells, 32 places: half found at summed echo 37; today's rule 82 = 3.4 dB worse
+('standing', 'sitting') pairs 37 echo ratio 20 or more: 0.68 median ratio 67
+('standing', 'lying') pairs 25 echo ratio 20 or more: 0.88 median ratio 318
+('standing', 'standing') pairs 13 echo ratio 20 or more: 0.62 median ratio 56
+('sitting', 'sitting') pairs 15 echo ratio 20 or more: 0.47 median ratio 6
+median standing over median sitting = 68.2
+median standing over median lying = 174.0
+angle between sender and receiver   0 deg: phase swing of a 4 mm chest 0.536 rad
+angle between sender and receiver  90 deg: phase swing of a 4 mm chest 0.379 rad
+angle between sender and receiver 150 deg: phase swing of a 4 mm chest 0.139 rad
+angle between sender and receiver 170 deg: phase swing of a 4 mm chest 0.047 rad
+angle between sender and receiver 180 deg: phase swing of a 4 mm chest 0.000 rad
+shadow of a 0.3 m wide chest growing by 5 mm across the line: -36 dB under the whole shadow
+shadow of a 0.45 m wide chest growing by 5 mm across the line: -39 dB under the whole shadow
+heart 0.1 mm against breathing 5 mm: -34 dB
+heart 0.5 mm against breathing 5 mm: -20 dB
+0 failures in n cases proves rate below 1 in 100 with 95 % only from n = 299
+0 failures in n cases proves rate below 1 in 100 with 95 % only from n = 299
+with 1 failures allowed: 473 independent cases
+with 3 failures allowed: 773 independent cases
+with 5 failures allowed: 1049 independent cases
+3 people per house, same-house likeness 0.3: design effect 1.6, so 299 independent people become 478 people
+two rows 1.4 m apart, range 3.0 m, distance error 1.0 cm each: height error 0.03 m
+two rows 1.4 m apart, range 3.0 m, distance error 4.7 cm each: height error 0.14 m
+two rows 1.4 m apart, range 6.0 m, distance error 1.0 cm each: height error 0.06 m
+two rows 1.4 m apart, range 6.0 m, distance error 4.7 cm each: height error 0.28 m

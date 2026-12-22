@@ -1,0 +1,22 @@
+DISTS {'front': 2.86, 'west': 1.76, 'east': 1.98, 'back': 2.79}
+west: heights [2.   2.15 2.3  2.9  3.05 3.2 ]
+   empty places marked on half or more: low 0.11, high 0.10, both 0.02, both if they had nothing to do with each other 0.02
+   true places, nothing in front: low 0.93, high 0.89, both 0.83 (72)
+   true places, one wall in front: low 0.03, high 0.30, both 0.00 (63)
+   true places, two or more in front: low 0.00, high 0.00, both 0.00 (30)
+   false lines low: [(1.73, 0.59), (2.02, 0.65), (3.33, 0.69), (3.93, 0.62)] | copies expected [1.84, 2.09, 3.85]
+   false lines high: [(1.18, 0.76), (1.78, 0.67), (1.83, 0.67), (2.43, 0.69), (2.48, 0.69)] | copies expected []
+east: heights [2.   2.15 2.3  2.9  3.05 3.2 ]
+   empty places marked on half or more: low 0.07, high 0.19, both 0.01, both if they had nothing to do with each other 0.01
+   true places, nothing in front: low 0.39, high 0.76, both 0.35 (72)
+   true places, one wall in front: low 0.00, high 0.00, both 0.00 (63)
+   true places, two or more in front: low 0.00, high 0.00, both 0.00 (30)
+   false lines low: [(3.18, 0.7)] | copies expected [2.06, 2.31, 4.29]
+   false lines high: [(0.73, 0.93), (0.78, 0.93), (0.83, 0.93), (2.18, 0.67), (2.68, 0.95), (2.73, 0.95), (2.78, 0.95), (2.83, 0.95), (4.78, 1.0), (7.43, 0.93), (7.48, 0.93), (7.53, 0.93), (7.58, 0.93), (7.62, 0.93)] | copies expected [4.68, 2.7, 0.72]
+back: heights [2.   2.15 2.3  2.9  3.05 3.2 ]
+   empty places marked on half or more: low 0.20, high 0.22, both 0.04, both if they had nothing to do with each other 0.04
+   true places, nothing in front: low 0.68, high 0.46, both 0.38 (90)
+   true places, one wall in front: low 0.00, high 0.00, both 0.00 (45)
+   true places, two or more in front: low 0.00, high 0.15, both 0.00 (27)
+   false lines low: [(2.93, 0.79), (2.98, 0.79), (4.17, 0.56)] | copies expected [2.87, 3.12, 5.91]
+   false lines high: [(1.98, 0.7), (3.33, 0.93), (3.38, 0.93), (3.43, 0.93), (3.48, 0.93), (3.98, 0.6), (4.67, 0.75), (6.23, 0.94), (6.28, 0.94)] | copies expected [6.17, 3.38, 0.59]

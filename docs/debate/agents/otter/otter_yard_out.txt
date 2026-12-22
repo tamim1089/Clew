@@ -1,0 +1,45 @@
+check: garden wall mirror, antennas 1.83 m, wall 2.08 m in front: -26.6 dB (Sionna -25)
+object, m behind antennas, rcs m2 | by way of house wall | straight, front/back 20 dB | 40 dB | depth it shows at (mirror)
+officer own body            0.3     1.00 |    -29 |    -14 |    -54 | 1.3 m
+team member                 2.0     1.00 |    -39 |    -47 |    -87 | 3.0 m
+car side on                 3.0    79.43 |    -24 |    -35 |    -75 | 4.0 m
+car oblique mean            3.0     1.12 |    -42 |    -54 |    -94 | 4.0 m
+car across street          12.0    79.43 |    -42 |    -59 |    -99 | 13.0 m
+steel pole                  3.0     2.63 |    -39 |    -50 |    -90 | 4.0 m
+palm trunk                  3.0     1.64 |    -41 |    -52 |    -92 | 4.0 m
+bin, flat metal square on   1.5   515.43 |    -10 |    -15 |    -55 | 2.5 m
+gas bottle                  0.5     3.62 |    -25 |    -17 |    -57 | 1.5 m
+ac unit face on             1.0   742.22 |     -5 |     -6 |    -46 | 2.0 m
+water tank                  2.0    12.62 |    -28 |    -36 |    -76 | 3.0 m
+bicycle or toy              1.5     1.00 |    -37 |    -42 |    -82 | 2.5 m
+cat                         1.5     0.05 |    -50 |    -55 |    -95 | 2.5 m
+flat steel gate 1 m behind: mirror -20 dB at depth 2.0 m
+flat block wall 1 m behind: mirror -29 dB at depth 2.0 m
+flat neighbour wall 3.15 m behind: mirror -34 dB at depth 4.2 m
+flat across street 15 m: mirror -45 dB at depth 16.0 m
+bare metal plate right behind the antennas (8 cm): -17 dB at depth 1.08 m
+
+rain 50 mm/h at 5 GHz over 30 m: 0.0050 dB (ITU-R P.838-3)
+dry ground: flat reflection -11.4 dB
+water / soaked surface: flat reflection -2.0 dB
+fold: tone step 8 MHz 18.74 m, 4 MHz 37.47 m
+range cell 4.7 cm
+1.6 GHz: cross range at 4 m, 65 deg beam 7.4 cm; specular patch 1.06 m across at 3 m; smooth if bumps < 23 mm
+3.2 GHz: cross range at 4 m, 65 deg beam 3.7 cm; specular patch 0.75 m across at 3 m; smooth if bumps < 12 mm
+4.8 GHz: cross range at 4 m, 65 deg beam 2.5 cm; specular patch 0.61 m across at 3 m; smooth if bumps < 8 mm
+position error 1 mm: signal at 4.8 GHz -0.2 dB
+position error 2 mm: signal at 4.8 GHz -0.7 dB
+position error 5 mm: signal at 4.8 GHz -4.4 dB
+position error 10 mm: signal at 4.8 GHz -17.6 dB
+walking 1 m/s: a quarter wave at 4.8 GHz takes 16 ms
+tilt up 10 deg: ground corner at 63 deg down loses 8 dB more, wall straight ahead 0.6 dB
+tilt up 20 deg: ground corner at 63 deg down loses 17 dB more, wall straight ahead 2.3 dB
+tilt up 30 deg: ground corner at 63 deg down loses 27 dB more, wall straight ahead 5.1 dB
+ground two-ray, antenna 2 m, target 1 m, 3 m away: path difference 1.08 m, a null every 277 MHz, 12 nulls in our band
+4 elements in 35 cm, 3.2 GHz: second beam at none (beam straight ahead)
+4 elements in 35 cm, 4.8 GHz: second beam at 46 deg (beam straight ahead)
+balcony edge 1.5 m above, 0.5 m out: slant echo shows at depth 0.6 m
+roof edge 5 m above: slant echo shows at depth 4.1 m
+none: worst side echo -13 dB, half-power width 4.2 cm
+Hann: worst side echo -31 dB, half-power width 6.9 cm
+Blackman-Harris: worst side echo -92 dB, half-power width 8.9 cm

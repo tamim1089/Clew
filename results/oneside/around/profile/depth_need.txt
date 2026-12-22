@@ -1,0 +1,64 @@
+x 6.1 8: 9 s, paths by touches [0, 450, 1620, 3591, 5535, 7143, 6955, 5770, 4477, 0, 0, 0, 0], most wanted 1,084,115
+x 6.1 8 again: 4 s, paths by touches [0, 450, 1620, 3591, 5535, 7143, 6955, 5770, 4477, 0, 0, 0, 0], most wanted 1,084,115
+x 6.1 8 seed 43: 3 s, paths by touches [0, 450, 1575, 3579, 5606, 7076, 6778, 5555, 4488, 0, 0, 0, 0], most wanted 1,088,163
+x 6.1 8 library distance: 5 s, paths by touches [0, 450, 1620, 3591, 5535, 7143, 6955, 5770, 4477, 0, 0, 0, 0], most wanted 1,084,115
+x 6.1 8 metal form: 18 s, paths by touches [0, 450, 1620, 3591, 5535, 7143, 6955, 5770, 4477, 0, 0, 0, 0], most wanted 1,084,115
+x 6.1 8 thin slab: 17 s, paths by touches [0, 450, 1620, 3591, 5535, 7143, 6955, 5770, 4477, 0, 0, 0, 0], most wanted 1,084,115
+x 6.1 9: 18 s, paths by touches [0, 450, 1611, 3591, 5518, 7133, 6927, 5752, 4468, 3724, 0, 0, 0], most wanted 1,405,124
+x 6.1 12: 21 s, paths by touches [0, 450, 1611, 3588, 5479, 7087, 6842, 5708, 4457, 3718, 2657, 1834, 1187], most wanted 2,217,706
+same setting twice, largest difference 1.9e-04
+x 6.1 m, dB under the outer wall echo, parts 0.5-2, 2-4, 4-7, 7-10 m deep
+  echo, depth 8                -36.9  -40.8  -57.5  -57.9
+  echo, depth 12               -36.9  -40.8  -57.5  -58.0
+  8 minus 8 again             -112.1 -115.0  -94.2 -103.7
+  8 minus 8 seed 43            -75.8  -71.6  -65.9  -64.5
+  8 minus 9 cut                -78.1 -102.8 -100.5  -86.7
+  8 minus 9                    -78.1 -102.7  -99.0  -86.7
+  8 minus 12                   -76.0  -88.5  -97.7  -79.6
+  8 minus 8 library distance   -74.8  -62.0  -69.3  -72.4
+  8 minus 8 metal form         -51.2  -57.8  -66.7  -71.2
+  8 minus 8 thin slab          -50.6  -57.6  -66.5  -71.0
+  only  1 touches (depth 12)   -47.5  -61.3  -64.2  -67.4
+  only  2 touches (depth 12)   -37.3  -73.5  -61.5  -65.9
+  only  3 touches (depth 12)   -57.0  -40.9  -65.3  -67.5
+  only  4 touches (depth 12)   -84.9  -62.3  -64.1  -59.4
+  only  5 touches (depth 12)  -104.4  -83.6  -63.5  -70.8
+  only  6 touches (depth 12)   -94.8 -102.8  -70.7  -80.9
+  only  7 touches (depth 12)  -104.2 -110.4  -79.0  -94.6
+  only  8 touches (depth 12)  -117.5 -124.9 -107.1  -92.1
+  only  9 touches (depth 12)  -119.2 -130.5 -104.4 -106.8
+  only 10 touches (depth 12)  -129.0 -148.2 -120.7 -119.4
+  only 11 touches (depth 12)  -149.7 -137.4 -114.5 -131.8
+  only 12 touches (depth 12)  -169.7 -138.7 -127.1 -136.4
+x 9.1 8: 6 s, paths by touches [0, 486, 1785, 3811, 6298, 8229, 8089, 7205, 5615, 0, 0, 0, 0], most wanted 1,062,191
+x 9.1 8 again: 5 s, paths by touches [0, 486, 1785, 3811, 6298, 8233, 8089, 7205, 5615, 0, 0, 0, 0], most wanted 1,062,191
+x 9.1 8 seed 43: 5 s, paths by touches [0, 486, 1788, 3912, 6339, 7527, 8258, 7484, 5893, 0, 0, 0, 0], most wanted 1,060,483
+x 9.1 8 library distance: 5 s, paths by touches [0, 486, 1785, 3811, 6298, 8230, 8089, 7205, 5615, 0, 0, 0, 0], most wanted 1,062,191
+x 9.1 8 metal form: 5 s, paths by touches [0, 486, 1785, 3811, 6298, 8233, 8089, 7205, 5616, 0, 0, 0, 0], most wanted 1,062,191
+x 9.1 8 thin slab: 5 s, paths by touches [0, 486, 1785, 3811, 6298, 8230, 8089, 7205, 5615, 0, 0, 0, 0], most wanted 1,062,191
+x 9.1 9: 6 s, paths by touches [0, 486, 1783, 3810, 6283, 8219, 8074, 7159, 5607, 4853, 0, 0, 0], most wanted 1,375,868
+x 9.1 12: 8 s, paths by touches [0, 486, 1774, 3778, 6266, 8185, 8022, 7112, 5596, 4837, 3718, 2606, 2190], most wanted 2,217,308
+same setting twice, largest difference 2.3e-04
+x 9.1 m, dB under the outer wall echo, parts 0.5-2, 2-4, 4-7, 7-10 m deep
+  echo, depth 8                -46.4  -37.3  -53.1  -67.7
+  echo, depth 12               -46.4  -37.3  -53.1  -67.7
+  8 minus 8 again             -169.1 -119.7 -114.1 -154.6
+  8 minus 8 seed 43            -78.8  -52.6  -59.9  -67.3
+  8 minus 9 cut                -85.6 -103.5  -92.5 -110.6
+  8 minus 9                    -85.6 -103.4  -92.3  -94.8
+  8 minus 12                   -85.6 -101.3  -91.7  -94.5
+  8 minus 8 library distance   -68.0  -51.5  -66.8  -78.0
+  8 minus 8 metal form         -57.0  -63.8  -80.0  -84.6
+  8 minus 8 thin slab          -56.3  -64.2  -77.7  -84.4
+  only  1 touches (depth 12)   -52.8  -79.6  -76.2  -79.5
+  only  2 touches (depth 12)   -48.0  -92.7  -75.1  -76.0
+  only  3 touches (depth 12)   -66.1  -37.4  -60.2  -83.9
+  only  4 touches (depth 12)   -92.9  -57.4  -68.1  -69.4
+  only  5 touches (depth 12)  -114.4  -76.0  -54.4  -78.8
+  only  6 touches (depth 12)   -83.2 -102.4  -71.9  -88.4
+  only  7 touches (depth 12)   -98.7 -102.1  -77.5  -74.9
+  only  8 touches (depth 12)  -109.1 -114.6  -91.6  -97.3
+  only  9 touches (depth 12)  -164.9 -137.1 -106.2  -94.9
+  only 10 touches (depth 12)  -168.3 -132.3 -103.6 -112.5
+  only 11 touches (depth 12)  -165.0 -139.4 -112.3 -111.6
+  only 12 touches (depth 12)  -182.8 -182.0 -112.1 -111.9

@@ -1,0 +1,45 @@
+{
+ "status": "measured in Sionna RT 2.2.1 (simulator test), PO = 4 pi A^2 / lambda^2 at 3.2 GHz (formula)",
+ "date": "2026-12-14",
+ "script": "scratchpad facet_test.py (copied to tools/facet_test.py)",
+ "setup": "square metal plate facing a colocated iso Tx/Rx pair 0.1 m apart, max_depth 1, 200k rays",
+ "finding": "Sionna returns pi d^2 for any plate size: the specular image of an infinite plane",
+ "rows": [
+  {
+   "d_m": 3.0,
+   "plate_m": 0.1,
+   "sionna_dbsm": 14.5,
+   "po_dbsm": -8.4
+  },
+  {
+   "d_m": 3.0,
+   "plate_m": 0.3,
+   "sionna_dbsm": 14.5,
+   "po_dbsm": 10.6
+  },
+  {
+   "d_m": 3.0,
+   "plate_m": 1.0,
+   "sionna_dbsm": 14.5,
+   "po_dbsm": 31.6
+  },
+  {
+   "d_m": 6.0,
+   "plate_m": 0.1,
+   "sionna_dbsm": 20.5,
+   "po_dbsm": -8.4
+  },
+  {
+   "d_m": 6.0,
+   "plate_m": 0.3,
+   "sionna_dbsm": 20.5,
+   "po_dbsm": 10.6
+  },
+  {
+   "d_m": 6.0,
+   "plate_m": 1.0,
+   "sionna_dbsm": 20.5,
+   "po_dbsm": 31.6
+  }
+ ]
+}

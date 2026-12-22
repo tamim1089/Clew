@@ -1,0 +1,41 @@
+All numbers are simulated. Test villas G111 to G120. Written 2026-12-22 07:32.
+Picked by share of real inner wall found on the ground floor: best, sixth of ten, worst. Ties: less wrong wall, then more metres.
+people is not from that set: of G101 to G109, whose people were searched, it is the villa with both floors drawn best (metres found less metres wrong, as a share of the real wall). Its people search is a test, its walls, doorways and furniture are practice. upper_floor: of the other G111 to G120, the one with the most upstairs wall found.
+Each picture: what the radar found on the left, the real villa on the right.
+
+best: G113
+  ground floor: 28.9 of 28.9 m of inner wall found (100%), 0.0 of 29.4 m drawn where no wall stands
+    furniture: 6 of 9 pieces found, 7 of 9 blocks right
+    doorways: 3 of 3 open and 1 of 3 shut ones found, 4 of 6 marks right
+    people: not searched
+  upper floor: 25.9 of 25.9 m of inner wall found (100%), 0.0 of 31.5 m drawn where no wall stands
+    doorways: not scored
+middle: G118
+  ground floor: 38.8 of 48.0 m of inner wall found (81%), 0.0 of 38.3 m drawn where no wall stands
+    furniture: 5 of 9 pieces found, 6 of 10 blocks right
+    doorways: 2 of 6 open and 2 of 4 shut ones found, 4 of 6 marks right
+    people: not searched
+  upper floor: 41.1 of 42.6 m of inner wall found (96%), 13.9 of 64.0 m drawn where no wall stands
+    doorways: not scored
+worst: G112
+  ground floor: 17.5 of 42.1 m of inner wall found (42%), 0.0 of 17.6 m drawn where no wall stands
+    furniture: 1 of 10 pieces found, 1 of 3 blocks right
+    doorways: 0 of 3 open and 0 of 6 shut ones found, 0 of 0 marks right
+    people: not searched
+  upper floor: 16.5 of 38.7 m of inner wall found (43%), 0.0 of 16.6 m drawn where no wall stands
+    doorways: not scored
+people: G102
+  ground floor: 34.8 of 36.1 m of inner wall found (96%), 0.0 of 34.6 m drawn where no wall stands
+    furniture: 6 of 9 pieces found, 8 of 13 blocks right
+    doorways: 1 of 1 open and 2 of 4 shut ones found, 3 of 5 marks right
+    people: 3 of 3 found, 1 false
+  upper floor: 45.9 of 49.4 m of inner wall found (93%), 0.8 of 47.0 m drawn where no wall stands
+    furniture: 4 of 5 pieces found, 5 of 7 blocks right
+    doorways: not scored
+upper_floor: G120
+  ground floor: 21.1 of 34.9 m of inner wall found (60%), 0.3 of 21.6 m drawn where no wall stands
+    furniture: 4 of 8 pieces found, 4 of 8 blocks right
+    doorways: 1 of 3 open and 1 of 5 shut ones found, 2 of 2 marks right
+    people: not searched
+  upper floor: 24.4 of 24.4 m of inner wall found (100%), 11.8 of 37.3 m drawn where no wall stands
+    doorways: not scored

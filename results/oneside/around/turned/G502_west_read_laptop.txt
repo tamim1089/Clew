@@ -1,0 +1,14 @@
+G502 west: turned walk from 3.2 to 7.4 m, neighbour 3.41 m away, antennas 2.24 m from the own wall
+neighbour's own strength, dB, by place (window about 0, block about -11): 3.2:-12 3.5:-12 3.8:-12 4.1:-11 4.4:-10 4.7:-5 5.0:-5 5.3:-5 5.6:-5 5.9:-5 6.2:-5 6.5:-9 6.8:-11 7.1:-12 7.4:-12
+  as scanned                 | 3.41 m: middle  -27.6, 90 %  -26.2 | 5.65 m: middle  -27.8, 90 %  -25.1 | other depths 1.5 to 9 m, middle  -62.6
+  today's removal            | 3.41 m: middle  -31.1, 90 %  -29.3 | 5.65 m: middle  -32.4, 90 %  -27.9 | other depths 1.5 to 9 m, middle  -62.6
+  turned, no fitted number   | 3.41 m: middle  -34.8, 90 %  -33.0 | 5.65 m: middle  -30.3, 90 %  -28.7 | other depths 1.5 to 9 m, middle  -61.7
+  turned, one number each    | 3.41 m: middle  -44.9, 90 %  -41.4 | 5.65 m: middle  -37.9, 90 %  -35.5 | other depths 1.5 to 9 m, middle  -61.7
+  made-up wall all along at 3.41 m loses 0.0 dB without, 8.2 dB with a fitted number; false wall at 5.65 m, against the made-up one: -62 dB without, -64 dB with
+  made-up wall 3 m long at 3.41 m loses 0.0 dB without, 16.0 dB with a fitted number; false wall at 5.65 m, against the made-up one: -62 dB without, -64 dB with
+  made-up wall all along at 5.65 m loses 0.0 dB without, 9.7 dB with a fitted number; false wall at 3.41 m, against the made-up one: -59 dB without, -60 dB with
+  made-up wall 3 m long at 5.65 m loses 0.0 dB without, 11.0 dB with a fitted number; false wall at 3.41 m, against the made-up one: -59 dB without, -60 dB with
+  second walk off by 2 mm      : rest without fit -31.1, -29.1; with -44.9, -37.8 dB (worse of the two directions)
+  second walk off by 5 mm      : rest without fit -27.2, -26.9; with -42.8, -37.6 dB (worse of the two directions)
+  second walk off by 10 mm     : rest without fit -23.5, -24.0; with -37.9, -35.6 dB (worse of the two directions)
+  second walk off by 2 cm along: rest without fit -34.7, -30.3; with -45.2, -37.9 dB (worse of the two directions)

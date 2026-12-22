@@ -1,0 +1,58 @@
+G501, from the plan: 55.2 m of inner wall, first in line from its better side 0.828, one in front 0.172, more 0.000
+G502, from the plan: 32.8 m of inner wall, first in line from its better side 1.000, one in front 0.000, more 0.000
+
+MADE UP, second wall at 2.5 m, clear of the shell, exact. Picked = among the two walls chosen | over = beats 95 % of the wrong depths of its place
+  row 2.0/2.3 only          partner free, 2 m       | FIRST  picked: single 0.94, pair 1.00; over: single 0.92, pair 0.95 (65) | SECOND picked: single 0.00, pair 0.57; over: single 0.00, pair 1.00 (51)
+  row 2.0/2.3 only          partner tied, one place | FIRST  picked: single 0.94, pair 0.97; over: single 0.94, pair 0.94 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  row 2.0/2.3 only          partner tied, 1 m       | FIRST  picked: single 0.95, pair 1.00; over: single 0.94, pair 0.94 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  row 2.0/2.3 only          partner tied, 2 m       | FIRST  picked: single 0.97, pair 1.00; over: single 0.94, pair 0.95 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  rows 2.0/2.3 and 2.9/3.2  partner free, 2 m       | FIRST  picked: single 0.95, pair 1.00; over: single 0.92, pair 0.97 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  rows 2.0/2.3 and 2.9/3.2  partner tied, one place | FIRST  picked: single 0.94, pair 0.97; over: single 0.94, pair 0.94 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  rows 2.0/2.3 and 2.9/3.2  partner tied, 1 m       | FIRST  picked: single 0.97, pair 1.00; over: single 0.94, pair 0.95 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  rows 2.0/2.3 and 2.9/3.2  partner tied, 2 m       | FIRST  picked: single 0.98, pair 1.00; over: single 0.94, pair 0.97 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.02, pair 1.00 (51)
+  all four rows             partner free, 2 m       | FIRST  picked: single 0.94, pair 1.00; over: single 0.92, pair 0.95 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  all four rows             partner tied, one place | FIRST  picked: single 0.94, pair 0.97; over: single 0.94, pair 0.94 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  all four rows             partner tied, 1 m       | FIRST  picked: single 0.97, pair 1.00; over: single 0.94, pair 0.95 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  all four rows             partner tied, 2 m       | FIRST  picked: single 0.97, pair 1.00; over: single 0.94, pair 0.97 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+
+MADE UP, second wall at 2.5 m, clear of the shell, 5 mm error. Picked = among the two walls chosen | over = beats 95 % of the wrong depths of its place
+  row 2.0/2.3 only          partner free, 2 m       | FIRST  picked: single 0.92, pair 1.00; over: single 0.89, pair 0.92 (65) | SECOND picked: single 0.00, pair 0.57; over: single 0.00, pair 1.00 (51)
+  row 2.0/2.3 only          partner tied, one place | FIRST  picked: single 0.94, pair 0.98; over: single 0.94, pair 0.94 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  row 2.0/2.3 only          partner tied, 1 m       | FIRST  picked: single 0.94, pair 1.00; over: single 0.94, pair 0.94 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  row 2.0/2.3 only          partner tied, 2 m       | FIRST  picked: single 0.94, pair 1.00; over: single 0.91, pair 0.94 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  rows 2.0/2.3 and 2.9/3.2  partner free, 2 m       | FIRST  picked: single 0.92, pair 1.00; over: single 0.92, pair 0.97 (65) | SECOND picked: single 0.00, pair 0.59; over: single 0.00, pair 1.00 (51)
+  rows 2.0/2.3 and 2.9/3.2  partner tied, one place | FIRST  picked: single 0.94, pair 0.97; over: single 0.94, pair 0.94 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  rows 2.0/2.3 and 2.9/3.2  partner tied, 1 m       | FIRST  picked: single 0.94, pair 1.00; over: single 0.94, pair 0.94 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  rows 2.0/2.3 and 2.9/3.2  partner tied, 2 m       | FIRST  picked: single 0.97, pair 1.00; over: single 0.94, pair 0.97 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  all four rows             partner free, 2 m       | FIRST  picked: single 0.94, pair 1.00; over: single 0.91, pair 0.95 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  all four rows             partner tied, one place | FIRST  picked: single 0.94, pair 0.97; over: single 0.94, pair 0.94 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  all four rows             partner tied, 1 m       | FIRST  picked: single 0.94, pair 1.00; over: single 0.94, pair 0.94 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+  all four rows             partner tied, 2 m       | FIRST  picked: single 0.94, pair 1.00; over: single 0.91, pair 0.92 (65) | SECOND picked: single 0.00, pair 1.00; over: single 0.00, pair 1.00 (51)
+
+MADE UP, second wall at 3.2 m, ON the ground partner of the garden wall copy, exact. Picked = among the two walls chosen | over = beats 95 % of the wrong depths of its place
+  row 2.0/2.3 only          partner free, 2 m       | FIRST  picked: single 0.78, pair 0.78; over: single 0.78, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  row 2.0/2.3 only          partner tied, one place | FIRST  picked: single 0.78, pair 0.78; over: single 0.78, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  row 2.0/2.3 only          partner tied, 1 m       | FIRST  picked: single 0.78, pair 0.78; over: single 0.78, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  row 2.0/2.3 only          partner tied, 2 m       | FIRST  picked: single 0.78, pair 0.78; over: single 0.78, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  rows 2.0/2.3 and 2.9/3.2  partner free, 2 m       | FIRST  picked: single 0.78, pair 0.82; over: single 0.78, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  rows 2.0/2.3 and 2.9/3.2  partner tied, one place | FIRST  picked: single 0.91, pair 0.91; over: single 0.78, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  rows 2.0/2.3 and 2.9/3.2  partner tied, 1 m       | FIRST  picked: single 0.86, pair 0.88; over: single 0.78, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  rows 2.0/2.3 and 2.9/3.2  partner tied, 2 m       | FIRST  picked: single 0.80, pair 0.82; over: single 0.78, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  all four rows             partner free, 2 m       | FIRST  picked: single 0.82, pair 0.82; over: single 0.78, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  all four rows             partner tied, one place | FIRST  picked: single 0.91, pair 0.91; over: single 0.91, pair 0.91 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  all four rows             partner tied, 1 m       | FIRST  picked: single 0.88, pair 0.88; over: single 0.88, pair 0.88 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  all four rows             partner tied, 2 m       | FIRST  picked: single 0.82, pair 0.82; over: single 0.82, pair 0.82 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+
+MADE UP, second wall at 3.2 m, ON the ground partner of the garden wall copy, 5 mm error. Picked = among the two walls chosen | over = beats 95 % of the wrong depths of its place
+  row 2.0/2.3 only          partner free, 2 m       | FIRST  picked: single 0.78, pair 0.78; over: single 0.78, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  row 2.0/2.3 only          partner tied, one place | FIRST  picked: single 0.78, pair 0.78; over: single 0.78, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  row 2.0/2.3 only          partner tied, 1 m       | FIRST  picked: single 0.78, pair 0.78; over: single 0.78, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  row 2.0/2.3 only          partner tied, 2 m       | FIRST  picked: single 0.78, pair 0.78; over: single 0.78, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  rows 2.0/2.3 and 2.9/3.2  partner free, 2 m       | FIRST  picked: single 0.78, pair 0.80; over: single 0.78, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  rows 2.0/2.3 and 2.9/3.2  partner tied, one place | FIRST  picked: single 0.91, pair 0.91; over: single 0.78, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  rows 2.0/2.3 and 2.9/3.2  partner tied, 1 m       | FIRST  picked: single 0.88, pair 0.88; over: single 0.78, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  rows 2.0/2.3 and 2.9/3.2  partner tied, 2 m       | FIRST  picked: single 0.80, pair 0.80; over: single 0.78, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  all four rows             partner free, 2 m       | FIRST  picked: single 0.82, pair 0.82; over: single 0.82, pair 0.78 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  all four rows             partner tied, one place | FIRST  picked: single 0.91, pair 0.91; over: single 0.91, pair 0.91 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  all four rows             partner tied, 1 m       | FIRST  picked: single 0.88, pair 0.88; over: single 0.88, pair 0.88 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)
+  all four rows             partner tied, 2 m       | FIRST  picked: single 0.82, pair 0.82; over: single 0.82, pair 0.82 (65) | SECOND picked: single 0.00, pair 0.00; over: single 0.00, pair 0.00 (51)

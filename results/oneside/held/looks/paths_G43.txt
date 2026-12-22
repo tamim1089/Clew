@@ -1,0 +1,18 @@
+== antenna y -1.8 z 2.65
+679 paths; garden wall 2.267 m; depth without wall delays
+y  10.00  -102.9 dB  0 walls crossed | bounce wall_out_x_0.20 (y 0.00 z 2.61) > edge wall_out_x_0.20 (y -11.79 z 2.37)
+y   9.38  -104.9 dB  2 walls crossed | bounce wall_in_y_0.10 (y 4.62 z 2.65) > bounce wall_in_x_0.10 (y 8.84 z 2.65) > bounce wall_in_y_0.10 (y 2.26 z 2.65)
+y  10.00  -109.7 dB  0 walls crossed | edge wall_out_x_0.20 (y -11.79 z 2.37) > bounce wall_out_x_0.20 (y 0.00 z 2.61)
+y  10.02  -112.8 dB  0 walls crossed | bounce wall_out_x_0.20 (y -11.79 z 2.37) > edge wall_bnd_x_0.20 (y -2.00 z 2.10) > bounce wall_out_x_0.20 (y 0.00 z 2.39)
+y  10.08  -113.5 dB  0 walls crossed | bounce wall_out_x_0.20 (y 0.00 z 2.54) > bounce wall_out_x_0.20 (y -11.79 z 1.82) > edge furn_behind_car (y -6.60 z 1.50)
+y  10.02  -114.7 dB  0 walls crossed | bounce wall_out_x_0.20 (y 0.00 z 2.39) > edge wall_bnd_x_0.20 (y -2.00 z 2.10) > bounce wall_out_x_0.20 (y -11.79 z 2.37)
+y  10.19  -116.1 dB  0 walls crossed | bounce wall_out_x_0.20 (y 0.00 z 2.61) > bounce wall_out_x_0.20 (y -11.79 z 2.33) > edge wall_bnd_x_0.20 (y -2.00 z 2.10)
+== antenna y -3.0 z 2.7
+484 paths; garden wall 2.267 m; depth without wall delays
+y   9.88  -102.9 dB  0 walls crossed | bounce wall_out_x_0.20 (y 0.00 z 2.63) > bounce wall_out_x_0.20 (y -11.79 z 2.34) > edge wall_bnd_x_0.20 (y -2.00 z 2.10)
+y  10.17  -118.3 dB  0 walls crossed | edge wall_bnd_x_0.20 (y -2.00 z 2.27) > bounce wall_out_x_0.20 (y -15.12 z 2.49)
+y  10.21  -138.4 dB  1 walls crossed | edge wall_bnd_x_0.20 (y -2.00 z 2.10) > bounce wall_out_x_0.20 (y -15.12 z 2.41)
+y   9.24  -140.1 dB  2 walls crossed | edge furn_bookshelf (y 6.49 z 0.53) > bounce ground (y 8.81 z 0.00) > bounce wall_in_x_0.10 (y 8.83 z 0.01)
+y   9.86  -144.7 dB  0 walls crossed | edge wall_out_x_0.20 (y -15.12 z 7.00)
+y   9.57  -146.3 dB  2 walls crossed | edge wall_out_x_0.20 (y 0.00 z 2.70) > bounce wall_in_x_0.10 (y 8.84 z 2.70)
+y  10.33  -146.8 dB  0 walls crossed | bounce wall_out_x_0.20 (y -11.79 z 0.82) > bounce ground (y -7.93 z 0.00) > edge wall_bnd_x_0.20 (y -2.00 z 1.26) > bounce furn_gate_0 (y -1.98 z 1.27) > bounce wall_out_x_0.20 (y 0.00 z 1.84

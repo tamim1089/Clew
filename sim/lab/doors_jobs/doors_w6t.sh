@@ -1,0 +1,1 @@
+cd /content/clew; ls data/oneside | grep -E "_(west|east|back)(foot|low)?_vG118" ; ls -d data/*/ ; date +%T; VILLA=G118 HARD=1 OMP_NUM_THREADS=2 PYTHONPATH=sim:sim/lab nice -n 10 python3 -W ignore sim/lab/doors6_wall.py data/oneside /tmp/w6.json; date +%T; echo END

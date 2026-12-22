@@ -1,0 +1,73 @@
+G502, 5554 lines; smoothing picked: l1 0.01, l2 30.0
+  thin line, 1 dB                          ground front-back walls limit 1.0 dB: shown 0.99 wrong 0.00 (11 m drawn) moved 0.00/0.00 ALIVE
+  thin line, 1 dB                          ground side-side walls  limit 1.0 dB: shown 0.78 wrong 0.02 (12 m drawn) moved 0.00/0.17 ALIVE
+  thin line, 3 dB                          ground front-back walls limit 1.0 dB: shown 1.00 wrong 0.07 (12 m drawn) moved 0.00/0.00 ALIVE
+  thin line, 3 dB                          ground side-side walls  limit 1.0 dB: shown 0.97 wrong 0.07 (15 m drawn) moved 0.00/0.18 ALIVE
+  thin, 1 dB, furniture and floor          ground front-back walls limit 1.0 dB: shown 0.96 wrong 0.00 (11 m drawn) moved 0.00/0.00 ALIVE
+  thin, 1 dB, furniture and floor          ground side-side walls  limit 1.0 dB: shown 0.83 wrong 0.03 (12 m drawn) moved 0.00/0.18 ALIVE
+  thin, 3 dB, furniture and floor          ground front-back walls limit 1.0 dB: shown 1.00 wrong 0.05 (12 m drawn) moved 0.00/0.00 ALIVE
+  thin, 3 dB, furniture and floor          ground side-side walls  limit 1.0 dB: shown 0.95 wrong 0.07 (15 m drawn) moved 0.00/0.18 ALIVE
+  2.4 GHz wide, 1 dB                       ground front-back walls limit 1.0 dB: shown 0.00 wrong 0.00 (0 m drawn) moved 0.00/0.00 dead
+  2.4 GHz wide, 1 dB                       ground side-side walls  limit 1.0 dB: shown 0.00 wrong 0.00 (0 m drawn) moved 0.00/0.00 dead
+  6 GHz wide, 1 dB                         ground front-back walls limit 1.0 dB: shown 0.25 wrong 0.00 (3 m drawn) moved 0.00/0.00 dead
+  6 GHz wide, 1 dB                         ground side-side walls  limit 1.0 dB: shown 0.40 wrong 0.00 (7 m drawn) moved 0.00/0.00 dead
+  2.4 GHz wide, 3 dB, furniture and floor  ground front-back walls limit 1.0 dB: shown 0.00 wrong 0.00 (0 m drawn) moved 0.00/0.00 dead
+  2.4 GHz wide, 3 dB, furniture and floor  ground side-side walls  limit 1.0 dB: shown 0.07 wrong 0.00 (1 m drawn) moved 0.00/0.00 dead
+  G503 thin line, 1 dB                     ground front-back walls limit 1.0 dB: shown 0.86 wrong 0.01 (27 m drawn) moved 0.00/0.02 ALIVE
+  G503 thin line, 1 dB                     ground side-side walls  limit 1.0 dB: shown 0.83 wrong 0.11 (13 m drawn) moved 0.00/0.03 ALIVE
+  G503 thin line, 1 dB                     upper  front-back walls limit 1.0 dB: shown 0.92 wrong 0.04 (20 m drawn) moved 0.00/0.43 ALIVE
+  G503 thin line, 1 dB                     upper  side-side walls  limit 1.0 dB: shown 0.81 wrong 0.04 (17 m drawn) moved 0.00/0.00 ALIVE
+  G502 thin line, 1 dB                     upper  front-back walls limit 1.0 dB: shown 0.89 wrong 0.04 (28 m drawn) moved 0.01/0.24 ALIVE
+  G502 thin line, 1 dB                     upper  side-side walls  limit 1.0 dB: shown 0.87 wrong 0.13 (10 m drawn) moved 0.00/0.13 ALIVE
+  G503 thin line, 3 dB                     ground front-back walls limit 1.0 dB: shown 0.94 wrong 0.07 (30 m drawn) moved 0.00/0.02 ALIVE
+  G503 thin line, 3 dB                     ground side-side walls  limit 1.0 dB: shown 0.73 wrong 0.12 (12 m drawn) moved 0.00/0.03 ALIVE
+  G503 thin line, 3 dB                     upper  front-back walls limit 1.0 dB: shown 0.98 wrong 0.07 (22 m drawn) moved 0.00/0.47 ALIVE
+  G503 thin line, 3 dB                     upper  side-side walls  limit 1.0 dB: shown 0.88 wrong 0.09 (20 m drawn) moved 0.00/0.00 ALIVE
+  G502 thin line, 3 dB                     upper  front-back walls limit 1.0 dB: shown 0.99 wrong 0.12 (34 m drawn) moved 0.01/0.32 ALIVE
+  G502 thin line, 3 dB                     upper  side-side walls  limit 1.0 dB: shown 0.79 wrong 0.17 (10 m drawn) moved 0.00/0.13 ALIVE
+  G503 thin, 1 dB, furniture and floor     ground front-back walls limit 1.0 dB: shown 0.80 wrong 0.02 (24 m drawn) moved 0.00/0.02 ALIVE
+  G503 thin, 1 dB, furniture and floor     ground side-side walls  limit 1.0 dB: shown 0.83 wrong 0.04 (12 m drawn) moved 0.00/0.00 ALIVE
+  G503 thin, 1 dB, furniture and floor     upper  front-back walls limit 1.0 dB: shown 0.95 wrong 0.03 (20 m drawn) moved 0.00/0.40 ALIVE
+  G503 thin, 1 dB, furniture and floor     upper  side-side walls  limit 1.0 dB: shown 0.75 wrong 0.09 (17 m drawn) moved 0.00/0.00 ALIVE
+  G502 thin, 1 dB, furniture and floor     upper  front-back walls limit 1.0 dB: shown 0.90 wrong 0.03 (28 m drawn) moved 0.01/0.25 ALIVE
+  G502 thin, 1 dB, furniture and floor     upper  side-side walls  limit 1.0 dB: shown 0.66 wrong 0.26 (9 m drawn) moved 0.00/0.15 ALIVE
+  G503 thin, 3 dB, furniture and floor     ground front-back walls limit 1.0 dB: shown 0.94 wrong 0.07 (30 m drawn) moved 0.00/0.02 ALIVE
+  G503 thin, 3 dB, furniture and floor     ground side-side walls  limit 1.0 dB: shown 0.72 wrong 0.14 (12 m drawn) moved 0.00/0.00 ALIVE
+  G503 thin, 3 dB, furniture and floor     upper  front-back walls limit 1.0 dB: shown 0.94 wrong 0.05 (20 m drawn) moved 0.00/0.45 ALIVE
+  G503 thin, 3 dB, furniture and floor     upper  side-side walls  limit 1.0 dB: shown 0.81 wrong 0.14 (19 m drawn) moved 0.00/0.00 ALIVE
+  G502 thin, 3 dB, furniture and floor     upper  front-back walls limit 1.0 dB: shown 0.99 wrong 0.12 (34 m drawn) moved 0.01/0.32 ALIVE
+  G502 thin, 3 dB, furniture and floor     upper  side-side walls  limit 1.0 dB: shown 0.76 wrong 0.16 (9 m drawn) moved 0.00/0.15 ALIVE
+  G503 2.4 GHz wide, 1 dB                  ground front-back walls limit 1.0 dB: shown 0.00 wrong 0.91 (9 m drawn) moved 0.03/0.00 dead
+  G503 2.4 GHz wide, 1 dB                  ground side-side walls  limit 1.0 dB: shown 0.00 wrong 1.00 (3 m drawn) moved 0.00/0.00 dead
+  G503 2.4 GHz wide, 1 dB                  upper  front-back walls limit 1.0 dB: shown 0.00 wrong 0.00 (0 m drawn) moved 0.00/0.00 dead
+  G503 2.4 GHz wide, 1 dB                  upper  side-side walls  limit 1.0 dB: shown 0.08 wrong 0.44 (5 m drawn) moved 0.01/0.00 dead
+  G502 2.4 GHz wide, 1 dB                  upper  front-back walls limit 1.0 dB: shown 0.09 wrong 0.22 (5 m drawn) moved 0.00/0.00 dead
+  G502 2.4 GHz wide, 1 dB                  upper  side-side walls  limit 1.0 dB: shown 0.00 wrong 0.00 (0 m drawn) moved 0.00/0.00 dead
+  G503 6 GHz wide, 1 dB                    ground front-back walls limit 1.0 dB: shown 0.28 wrong 0.26 (22 m drawn) moved 0.00/0.03 dead
+  G503 6 GHz wide, 1 dB                    ground side-side walls  limit 1.0 dB: shown 0.15 wrong 0.52 (4 m drawn) moved 0.00/0.00 dead
+  G503 6 GHz wide, 1 dB                    upper  front-back walls limit 1.0 dB: shown 0.33 wrong 0.00 (7 m drawn) moved 0.00/0.02 dead
+  G503 6 GHz wide, 1 dB                    upper  side-side walls  limit 1.0 dB: shown 0.18 wrong 0.39 (8 m drawn) moved 0.04/0.00 dead
+  G502 6 GHz wide, 1 dB                    upper  front-back walls limit 1.0 dB: shown 0.22 wrong 0.23 (11 m drawn) moved 0.00/0.13 dead
+  G502 6 GHz wide, 1 dB                    upper  side-side walls  limit 1.0 dB: shown 0.14 wrong 0.00 (1 m drawn) moved 0.00/0.00 dead
+  G503 2.4 GHz wide, 3 dB, furniture and floor ground front-back walls limit 1.0 dB: shown 0.00 wrong 1.00 (7 m drawn) moved 0.06/0.03 dead
+  G503 2.4 GHz wide, 3 dB, furniture and floor ground side-side walls  limit 1.0 dB: shown 0.00 wrong 1.00 (2 m drawn) moved 0.00/0.00 dead
+  G503 2.4 GHz wide, 3 dB, furniture and floor upper  front-back walls limit 1.0 dB: shown 0.12 wrong 0.47 (5 m drawn) moved 0.00/0.08 dead
+  G503 2.4 GHz wide, 3 dB, furniture and floor upper  side-side walls  limit 1.0 dB: shown 0.07 wrong 0.70 (5 m drawn) moved 0.12/0.00 dead
+  G502 2.4 GHz wide, 3 dB, furniture and floor upper  front-back walls limit 1.0 dB: shown 0.16 wrong 0.09 (7 m drawn) moved 0.00/0.08 dead
+  G502 2.4 GHz wide, 3 dB, furniture and floor upper  side-side walls  limit 1.0 dB: shown 0.00 wrong 0.00 (0 m drawn) moved 0.00/0.00 dead
+  G502 2.4 GHz wide, 1 dB, loss averaged in dB, fit exact ground front-back walls limit 1.0 dB: shown 0.96 wrong 0.19 (13 m drawn) moved 0.00/0.00 ALIVE
+  G502 2.4 GHz wide, 1 dB, loss averaged in dB, fit exact ground side-side walls  limit 1.0 dB: shown 0.72 wrong 0.13 (12 m drawn) moved 0.00/0.13 ALIVE
+  G503 2.4 GHz wide, 1 dB, loss averaged in dB, fit exact ground front-back walls limit 1.0 dB: shown 0.72 wrong 0.34 (37 m drawn) moved 0.00/0.02 dead
+  G503 2.4 GHz wide, 1 dB, loss averaged in dB, fit exact ground side-side walls  limit 1.0 dB: shown 0.35 wrong 0.53 (14 m drawn) moved 0.12/0.00 dead
+  G502 6 GHz wide, 1 dB, loss averaged in dB, fit exact ground front-back walls limit 0.5 dB: shown 0.90 wrong 0.04 (10 m drawn) moved 0.00/0.00 ALIVE
+  G502 6 GHz wide, 1 dB, loss averaged in dB, fit exact ground side-side walls  limit 0.5 dB: shown 0.89 wrong 0.08 (14 m drawn) moved 0.00/0.18 ALIVE
+  G503 6 GHz wide, 1 dB, loss averaged in dB, fit exact ground front-back walls limit 0.5 dB: shown 0.88 wrong 0.08 (29 m drawn) moved 0.00/0.01 ALIVE
+  G503 6 GHz wide, 1 dB, loss averaged in dB, fit exact ground side-side walls  limit 0.5 dB: shown 0.74 wrong 0.33 (19 m drawn) moved 0.00/0.00 dead
+  G502 2.4 GHz wide, 1 dB, averaged in amplitude ground front-back walls limit 0.5 dB: shown 0.07 wrong 0.00 (1 m drawn) moved 0.00/0.00 dead
+  G502 2.4 GHz wide, 1 dB, averaged in amplitude ground side-side walls  limit 0.5 dB: shown 0.00 wrong 0.00 (0 m drawn) moved 0.00/0.00 dead
+  G503 2.4 GHz wide, 1 dB, averaged in amplitude ground front-back walls limit 0.5 dB: shown 0.03 wrong 0.50 (2 m drawn) moved 0.00/0.00 dead
+  G503 2.4 GHz wide, 1 dB, averaged in amplitude ground side-side walls  limit 0.5 dB: shown 0.00 wrong 0.00 (0 m drawn) moved 0.00/0.00 dead
+  G502 6 GHz wide, 1 dB, averaged in amplitude ground front-back walls limit 1.5 dB: shown 0.27 wrong 0.00 (3 m drawn) moved 0.00/0.00 dead
+  G502 6 GHz wide, 1 dB, averaged in amplitude ground side-side walls  limit 1.5 dB: shown 0.30 wrong 0.00 (6 m drawn) moved 0.00/0.00 dead
+  G503 6 GHz wide, 1 dB, averaged in amplitude ground front-back walls limit 1.5 dB: shown 0.20 wrong 0.24 (12 m drawn) moved 0.00/0.00 dead
+  G503 6 GHz wide, 1 dB, averaged in amplitude ground side-side walls  limit 1.5 dB: shown 0.09 wrong 0.43 (2 m drawn) moved 0.00/0.00 dead

@@ -1,0 +1,12 @@
+Crane's runs, 2026-12-22 20:19 to 20:32. All simulated, G502 ground floor, antennas 1.0 m from the house, rows 2.0/2.3 m, yard removed (d100_noext), east+west, walls running front to back (11.2 m).
+Variants are tried on the villa they are scored on. Scripts in sim/lab, run through slot.sh.
+
+crane_door_gaps.py: as is, shown at wrong 0.20/0.10/0.01 = 0.76/0.64/0.19. Cut ends 0.1/0.2/0.3 m: 0.71/0.65/0.60 at 0.20. Wrong marks at the forgiven limit: 1.2 m, all in the two doorways.
+  along-wall smoothing (box, median): (5,7) 0.76/0.19; (3,7) 0.76/0.17; (5,3) 0.76/0.12; (3,3) 0.75/0.21; (1,3) 0.65/0.09; (1,1) 0.63/0.00 (shown at 0.20 / at 0.01)
+crane_door_rows.py: doorway below wall, row 2.0 m: 6.2 and 5.4 dB; row 2.3 m: -3.0 and 0.3 dB (doors end at 2.1 m)
+crane_controls.py: per wall 0.88, 0.63, 0.96; west alone 0.76, east alone 0.56; walls moved 2.5 m 0.00; plans of G503/G504/G505 0.00/0.00/0.03; places shuffled 0.35 shown at 0.60 wrong (3 times);
+  average plan of G503-5 0.13 shown at 0.98 wrong; fixed lines and yard depths 0.00; long walls 0.72, short 0.88; within 4 m 0.72, deeper 0.88; five noise seeds 0.76 at 0.20, 0.18-0.19 at 0.01
+crane_controls2.py: limit set on first half of walk: other half 0.58 shown 0.09 wrong; set on second half: 0.98 shown 0.51 wrong; random echo only: 0.0 m drawn
+neon_p2_scorer.py pair (second program): strict 0.759 at 0.20, 0.188 at 0.01; doorways forgiven 0.804 and 0.759
+crane_join.py: stronger of two 0.76/0.19; mean 0.70/0.45; far side -3 dB 0.66/0.53; -10 dB 0.53/0.35; east shifted 0.1-0.3 m in depth no change; 0.3 m along 0.66; flipped 0.48; not mirrored 0.48
+  rows: 2.0 only 0.46/0.00; 2.3 only 0.74/0.49; both rows 0.76/0.33. band: lower half 0.64/0.37; upper half 0.21/0.21; both halves 0.41/0.26. second-face test: no change (0.76/0.19)

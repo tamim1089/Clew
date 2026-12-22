@@ -1,0 +1,1 @@
+cd /content/clew; ls -l /content/p4r/time/smoke.npz; cp /content/p4r/time/smoke.npz /content/p4r/time/place1.npz; nice -n 10 python3 -W ignore sim/lab/people_v4_shift.py /content/p4r/time/place1.npz; echo END

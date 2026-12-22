@@ -1,0 +1,26 @@
+G502 west: outer wall   -0.1 dB raw, middle of the house  -66.8 against it
+   g_y_step     depth  8.75 m, nothing in front on 2.5 m: raw  -22.3, against the outer wall  -22.4 dB, reads   13 cm deep
+   g_y_street0  depth 13.37 m, nothing in front on 3.9 m: raw  -21.1, against the outer wall  -21.1 dB, reads   13 cm deep
+   g_y_back0    depth 11.34 m, nothing in front on 2.5 m: raw  -23.0, against the outer wall  -22.9 dB, reads   12 cm deep
+G502 east: outer wall    nan dB raw, middle of the house    nan against it
+   g_y_street0  depth  1.63 m, nothing in front on 6.2 m: raw    nan, against the outer wall    nan dB, reads   11 cm deep
+   g_y_back0    depth  3.66 m, nothing in front on 2.5 m: raw  -23.1, against the outer wall  -23.1 dB, reads   12 cm deep
+G503 west: outer wall   -0.4 dB raw, middle of the house  -63.1 against it
+   g_y_street1  depth  7.15 m, nothing in front on 1.0 m: raw  -37.4, against the outer wall  -37.1 dB, reads   26 cm deep
+   g_y_street2  depth  5.28 m, nothing in front on 3.5 m: raw  -27.3, against the outer wall  -26.9 dB, reads   27 cm deep
+   g_y_back2    depth  4.09 m, nothing in front on 3.7 m: raw  -28.3, against the outer wall  -27.9 dB, reads   26 cm deep
+   g_y_bath0a   depth  8.30 m, nothing in front on 1.6 m: raw  -35.7, against the outer wall  -35.5 dB, reads   28 cm deep
+G503 east: outer wall   -0.4 dB raw, middle of the house  -63.1 against it
+   g_y_street0  depth  4.85 m, nothing in front on 3.6 m: raw  -28.5, against the outer wall  -28.1 dB, reads   25 cm deep
+   g_y_street1  depth  7.85 m, nothing in front on 0.9 m: raw  -37.7, against the outer wall  -37.3 dB, reads    4 cm deep
+   g_y_back1    depth  2.79 m, nothing in front on 5.3 m: raw  -28.9, against the outer wall  -28.5 dB, reads   24 cm deep
+G504 west: outer wall   -0.3 dB raw, middle of the house  -66.9 against it
+   g_y_hallend  depth  7.04 m, nothing in front on 0.6 m: raw  -45.8, against the outer wall  -45.5 dB, reads    7 cm deep
+   g_y_street0  depth 10.06 m, nothing in front on 1.0 m: raw  -51.1, against the outer wall  -50.8 dB, reads    8 cm deep
+   g_y_street1  depth  4.97 m, nothing in front on 6.5 m: raw  -33.6, against the outer wall  -33.3 dB, reads    7 cm deep
+   g_y_back0    depth  4.42 m, nothing in front on 2.0 m: raw  -35.9, against the outer wall  -35.7 dB, reads    8 cm deep
+G504 east: outer wall   -0.3 dB raw, middle of the house  -67.1 against it
+   g_y_street0  depth  4.94 m, nothing in front on 6.7 m: raw  -34.8, against the outer wall  -34.5 dB, reads    7 cm deep
+   g_y_street1  depth 10.03 m, nothing in front on 0.8 m: raw  -43.9, against the outer wall  -43.6 dB, reads    5 cm deep
+   g_y_back0    depth 10.58 m, nothing in front on 0.5 m: raw  -38.3, against the outer wall  -38.0 dB, reads    7 cm deep
+   g_y_back1    depth  1.73 m, nothing in front on 2.1 m: raw  -36.6, against the outer wall  -36.3 dB, reads    7 cm deep

@@ -1,0 +1,2 @@
+G503 FROZEN RULE: back face 39.0 cm behind front | A (no constant) offset +19.0 cm | B (A + 7.5 cm set on G502 and G503) +26.5 cm
+G502 (first run 21:17): back face 24.0 cm behind front, A +4.0, B +11.5 cm

@@ -1,0 +1,395 @@
+title,year,url,abstract available,abstract mentions experimental or measured evidence
+Dual-Mode Radar Sensor for Indoor Environment Mapping,2021,https://doi.org/10.3390/s21072469,True,False
+See Through Smoke: Robust Indoor Mapping with Low-cost mmWave Radar,2019,https://doi.org/10.48550/arxiv.1911.00398,True,True
+Constructing an Indoor Floor Plan Using Crowdsourcing Based on Magnetic Fingerprinting,2017,https://doi.org/10.3390/s17112678,True,True
+Indoor Mapping with a Mobile Radar Using an EK-PHD Filter,2021,https://doi.org/10.1109/pimrc50174.2021.9569630,True,True
+Indoor positioning and floor plan based ground truth: Can you really click where you are?,2016,https://openalex.org/W2590056645,True,True
+Optimal Sniffers Deployment On Wireless Indoor Localization,2007,https://doi.org/10.1109/icccn.2007.4317828,True,True
+Fingerprints and Floor Plans Construction for Indoor Localisation Based on Crowdsourcing,2019,https://doi.org/10.3390/s19040919,True,True
+Environment-aware Multi-person Tracking in Indoor Environments with MmWave Radars,2023,https://doi.org/10.1145/3610902,True,False
+Sensors for Indoor Mapping and Navigation,2016,https://doi.org/10.3390/s16050655,True,False
+Ubiquitous Indoor Localization and Worldwide Automatic Construction of Floor Plans,2012,https://doi.org/10.48550/arxiv.1204.3328,True,False
+UWB Radar SLAM: An Anchorless Approach in Vision Denied Indoor Environments,2023,https://doi.org/10.1109/lra.2023.3293354,True,True
+Millimeter-Wave Radar Localization Using Indoor Multipath Effect,2022,https://doi.org/10.3390/s22155671,True,True
+The Accuracy Comparison of Three Simultaneous Localization and Mapping (SLAM)-Based Indoor Mapping Technologies,2018,https://doi.org/10.3390/s18103228,True,False
+A Survey of Indoor Localization Systems for Multi-Floor Environments,2025,https://doi.org/10.1109/access.2025.3599785,True,False
+Narrowband radar system for indoor doorway detection,2015,https://doi.org/10.32657/10356/65352,True,True
+RETR: Multi-View Radar Detection Transformer for Indoor Perception,2024,https://doi.org/10.52202/079017-0625,True,False
+Indoor positioning technologies,2012,https://doi.org/10.3929/ethz-a-007313554,True,False
+RadarPDR: Radar-Assisted Indoor Pedestrian Dead Reckoning,2023,https://doi.org/10.3390/s23052782,True,True
+2D indoor localization system with an UWB multistatic radar,2019,https://doi.org/10.70675/01d8220ez384az45b4z84d7zc4136b0c3d81,True,False
+The Combined Use of SLAM Laser Scanning and TLS for the 3D Indoor Mapping,2021,https://doi.org/10.3390/buildings11090386,True,True
+A Low-Complexity Radar Detector Outperforming OS-CFAR for Indoor Drone Obstacle Avoidance,2021,https://doi.org/10.1109/jstars.2021.3107686,True,True
+Millimeter-Wave Radar Detection and Localization of a Human in Indoor Complex Environments,2024,https://doi.org/10.3390/rs16142572,True,True
+INDOOR LOCALIZATION FOR 3D MOBILE CADASTRAL MAPPING USING MACHINE LEARNING TECHNIQUES,2020,https://doi.org/10.5194/isprs-annals-vi-4-w1-2020-159-2020,True,True
+INDOOR MAPPING: EXPERIENCES WITH LIDAR SLAM,2022,https://doi.org/10.5194/isprs-archives-xliii-b1-2022-279-2022,True,False
+RISE: Single Static Radar-based Indoor Scene Understanding,2025,https://doi.org/10.48550/arxiv.2511.14019,True,True
+TOA based localization and tracking in indoor multipath environment,2019,https://doi.org/10.32657/10220/47583,True,True
+Homin: Indoor Sound Source Localization by Learning What the Floor Plan Leaves Out,2026,https://doi.org/10.48550/arxiv.2612.02041,True,False
+SLAM for Indoor Mapping of Wide Area Construction Environments,2024,https://doi.org/10.5194/isprs-annals-x-2-2024-209-2024,True,True
+Multi-Floor Indoor Pedestrian Dead Reckoning with a Backtracking Particle Filter and Viterbi-Based Floor Number Detection,2021,https://doi.org/10.3390/s21134565,True,True
+Simultaneous Localization of a Receiver and Mapping of Multipath Generating Geometry in Indoor Environments,2018,https://doi.org/10.33012/2018.16043,True,True
+Using Robots and SLAM for Indoor Wi-Fi Mapping in Indoor Geolocation,2013,https://openalex.org/W3216961676,True,False
+Distances for wifi based topological indoor mapping,2019,https://doi.org/10.1145/3360774.3360780,True,True
+Algorithms for Enhanced Indoor Positioning and Tracking based on a 60-GHz Radar Platform,2022,https://doi.org/10.1109/metroind4.0iot54413.2022.9831650,True,True
+Navigation with Simultaneous Localization and Mapping: For Indoor Mobile Robot,2013,https://openalex.org/W71136083,True,True
+RadarTwin: Scene-Specific mmWave Radar Simulation and Learning for Mobile Indoor Perception,2026,https://doi.org/10.48550/arxiv.2606.28396,True,True
+Topological Indoor Mapping through WiFi Signals,2021,https://doi.org/10.48550/arxiv.2106.09789,True,True
+Millimeter Wave Radar: From Synthetic Aperture to Probabilistic Mapping,2026,https://doi.org/10.1109/iros61738.2026.11776436,True,True
+Indoor mapping and positioning applications of hand-held LiDAR Simultaneous localization and mapping (SLAM) systems,2021,https://doi.org/10.51946/melid.927004,True,False
+ViFi: Virtual Fingerprinting WiFi-Based Indoor Positioning via Multi-Wall Multi-Floor Propagation Model,2019,https://doi.org/10.1109/tmc.2019.2908865,True,True
+Indoor navigation: state of the art and future trends,2021,https://doi.org/10.1186/s43020-021-00041-3,True,False
+Use of an energy harvesting smart floor for indoor localization of people,2018,https://openalex.org/W2951095583,False,False
+3D ONLINE TERRAIN MAPPING WITH SCANNING RADAR SENSORS,2020,https://doi.org/10.5194/isprs-annals-v-1-2020-125-2020,True,True
+Evolution of Indoor Positioning Technologies: A Survey,2017,https://doi.org/10.1155/2017/2630413,True,False
+CONTRIBUTIONS TO RADIO FREQUENCY INDOOR POSITIONING AND THROUGH-THE-WALL MAPPING,2017,https://doi.org/10.13140/rg.2.2.20203.57124,True,False
+Indoor Localization and Mapping Using Deep Learning Networks,2017,https://openalex.org/W2890218544,True,True
+Depth camera indoor mapping for 3D virtual radio play,2018,https://doi.org/10.1111/phor.12239,True,True
+College Indoor Navigation System,2026,https://doi.org/10.48175/ijarsct-41337,True,False
+Collaborative Indoor Mapping in a Spatial Data Management Context,2015,https://openalex.org/W3112973156,True,False
+HoloLens 2 performance analysis for indoor/outdoor 3D mapping,2025,https://doi.org/10.1016/j.jobe.2025.112826,True,False
+On Calibrating the Sensor Errors of a PDR-Based Indoor Localization System,2013,https://doi.org/10.3390/s130404781,True,True
+"Indoor Tracking: Theory, Methods, and Technologies",2015,https://doi.org/10.1109/tvt.2015.2403868,True,True
+Inverse k-visibility for RSSI-based Indoor geometric mapping,2026,https://doi.org/10.1007/s10514-026-10243-w,False,False
+Indoor Positioning System,2020,https://doi.org/10.37622/ijaer/15.12.2020.1142-1146,True,False
+Radarize: Enhancing Radar SLAM with Generalizable Doppler-Based Odometry,2024,https://doi.org/10.1145/3643832.3661871,True,True
+A Meta-Review of Indoor Positioning Systems,2019,https://doi.org/10.3390/s19204507,True,False
+Toward Robust Human Detection and Geo-Referencing in Complex Indoor Environments via Distributed mmWave Radar,2026,https://doi.org/10.1109/access.2026.3713386,True,True
+Modular device for automated and reliable mapping of indoor installations,2023,https://doi.org/10.70675/1ca94e10zb9fez4ed1zb9cfz6bbdbef15ad4,True,False
+BIM-Aware Indoor Path Planning and Localization,2025,https://doi.org/10.7939/83234,True,True
+Growing an organic indoor location system,2010,https://doi.org/10.1145/1814433.1814461,True,False
+Deep learning based wireless localization for indoor navigation,2020,https://doi.org/10.1145/3372224.3380894,True,False
+ArrayTrack: a fine-grained indoor location system,2013,https://openalex.org/W1585879837,True,True
+Introducing an indoor object classification dataset including sparse point clouds from mmWave radar,2024,https://doi.org/10.1038/s41597-024-03678-2,True,False
+Structure from WiFi (SfW): RSSI-Based Geometric Mapping of Indoor Environments,2024,https://doi.org/10.23919/acc60939.2024.10644833,True,True
+Indoor mapping using audio reflections from mobile devices,2023,https://openalex.org/W7220825149,True,False
+Improving Indoor Cellular Coverage Mapping Using a Mobile Robot,2026,https://doi.org/10.1007/978-3-032-32643-0_22,False,False
+Indexing for Moving Objects in Multi-Floor Indoor Spaces That Supports Complex Semantic Queries,2016,https://doi.org/10.3390/ijgi5100176,True,True
+A Review of Indoor Localization Techniques and Wireless Technologies,2021,https://doi.org/10.1007/s11277-021-08209-5,True,False
+Motion Compatibility for Indoor Localization,2014,https://openalex.org/W1579349745,True,False
+A Survey of Indoor Positioning and Object Locating Systems,2010,https://openalex.org/W2403864116,True,False
+Indoor Path Planning Using Magnetic Positioning,2016,https://openalex.org/W2586790960,True,False
+Indoor Positioning System: A Review,2022,https://doi.org/10.14569/ijacsa.2022.0130659,True,False
+Multimodal Indoor Localization Using Crowdsourced Radio Maps,2024,https://doi.org/10.1109/icra57147.2024.10610683,True,False
+A survey of indoor positioning systems for wireless personal networks,2009,https://doi.org/10.1109/surv.2009.090103,True,False
+Radars for Autonomous Driving: A Review of Deep Learning Methods and Challenges,2023,https://doi.org/10.1109/access.2023.3312382,True,False
+LOCALI: Calibration-Free Systematic Localization Approach for Indoor Positioning,2017,https://doi.org/10.3390/s17061213,True,True
+Review of Indoor Positioning: Radio Wave Technology,2020,https://doi.org/10.3390/app11010279,True,False
+A Review of Techniques for 3D Reconstruction of Indoor Environments,2020,https://doi.org/10.3390/ijgi9050330,True,False
+Novel UWB Synthetic Aperture Radar Imaging for Mobile Robot Mapping,2025,https://doi.org/10.1109/ipin66788.2025.11213156,True,True
+An Unsupervised Learning Technique to Optimize Radio Maps for Indoor Localization,2019,https://doi.org/10.3390/s19040752,True,True
+Overview of WiFi fingerprinting‐based indoor positioning,2022,https://doi.org/10.1049/cmu2.12386,True,False
+Indoor acoustic localization: a survey,2020,https://doi.org/10.1186/s13673-019-0207-4,True,False
+Simultaneous Localization and Mapping (SLAM) for Room Exploration Using Ultrawideband Millimeterwave FMCW Radar,2025,https://doi.org/10.1109/jmw.2025.3541789,True,True
+A Survey on Wireless Indoor Localization from the Device Perspective,2016,https://doi.org/10.1145/2933232,True,False
+Ultra Wideband Indoor Positioning Technologies: Analysis and Recent Advances,2016,https://doi.org/10.3390/s16050707,True,False
+Survey of Architectural Floor Plan Retrieval Technology Based on 3ST Features,2025,https://doi.org/10.3390/ai6040067,True,True
+Recent Advances in Indoor Localization: A Survey on Theoretical Approaches and Applications,2016,https://doi.org/10.1109/comst.2016.2632427,True,False
+CSI-Based Fingerprinting for Indoor Localization: A Deep Learning Approach,2016,https://doi.org/10.1109/tvt.2016.2545523,True,True
+"Guest Editorial Special Section on “Indoor Localization, Tracking, and Mapping With Heterogeneous Technologies”",2015,https://doi.org/10.1109/tvt.2015.2404413,True,False
+Indoor Emergency Path Planning Based on the Q-Learning Optimization Algorithm,2022,https://doi.org/10.3390/ijgi11010066,True,True
+"Toward Joint Radar, Communication, Computation, Localization, and Sensing in IoT",2022,https://doi.org/10.1109/access.2022.3146830,True,False
+A Structure Landmark-Based Radio Signal Mapping Approach for Sustainable Indoor Localization,2021,https://doi.org/10.3390/su13031183,True,True
+"Impact of Common Indoor Materials on 77–81 GHz mmWave Radar Performance: Signal Behaviour, Attenuation and Reflection Characteristics",2026,https://doi.org/10.1049/rsn2.70168,True,True
+An Online Solution of LiDAR Scan Matching Aided Inertial Navigation System for Indoor Mobile Mapping,2017,https://doi.org/10.1155/2017/4802159,True,False
+Self Map: Self-Supervised Radio Mapping for Zero-Calibration Indoor Positioning,2026,https://doi.org/10.65405/bp55vw44,True,True
+A Review of Sensing Technologies for Indoor Autonomous Mobile Robots,2024,https://doi.org/10.3390/s24041222,True,True
+"Lidar-Level Localization With Radar? The CFEAR Approach to Accurate, Fast, and Robust Large-Scale Radar Odometry in Diverse Environments",2022,https://doi.org/10.1109/tro.2022.3221302,True,False
+An Improved Probabilistic Roadmap Planning Method for Safe Indoor Flights of Unmanned Aerial Vehicles,2023,https://doi.org/10.3390/drones7020092,True,True
+Collaborative Indoor Positioning Systems: A Systematic Review,2021,https://doi.org/10.3390/s21031002,True,False
+Indoor Positioning Systems of Mobile Robots: A Review,2023,https://doi.org/10.3390/robotics12020047,True,False
+Robust Indoor Positioning With Lifelong Learning,2015,https://doi.org/10.1109/jsac.2015.2430514,True,True
+Wall compensation algorithm for through-wall-radar building layout imaging,2014,https://doi.org/10.1109/radar.2014.6875757,True,False
+Multichannel and Multiview Imaging Approach to Building Layout Determination of Through-Wall Radar,2013,https://doi.org/10.1109/lgrs.2013.2283778,True,True
+A Fast Building Layout Reconstruction Algorithm for Through-Wall Radar,2019,https://doi.org/10.1109/iccais46528.2019.9074560,True,False
+CWSNet: A Building Layout Sensing Network With Corner and Wall Information Fusion From Through-the-Wall Radar,2026,https://doi.org/10.1109/lsp.2026.3654540,True,True
+Building Layout Reconstruction in Concealed Human Target Sensing via UWB MIMO Through-Wall Imaging Radar,2018,https://doi.org/10.1109/lgrs.2018.2834501,True,True
+Building layout reconstruction via UAV through-the-wall radar based on block sparsity,2026,https://doi.org/10.1049/icp.2026.0416,True,True
+Through-the-Wall Radar Building Layout Reconstruction With Size-Adaptive Block Sparse Constraint,2026,https://doi.org/10.1109/lsens.2026.3712730,True,True
+Building Layout Determination Based on Generative Adversarial Nets in Through-Wall Radar Imaging,2019,https://doi.org/10.1109/icsidp47821.2019.9173253,True,False
+Multi-view imaging of building layout in through-wall-radar based on real data,2013,https://doi.org/10.1049/cp.2013.0333,True,False
+Reconstruction of interior layout of building from through‐the‐wall radar image using MST‐based method,2014,https://doi.org/10.1049/el.2014.0216,True,True
+Joint Building Layout Estimation and Target Tracking with Distributed Through Wall Imaging Radar,2025,https://doi.org/10.1109/igarss55030.2025.11242536,True,True
+Building interior layout reconstruction from through-the-wall radar image using MST-based method,2014,https://doi.org/10.1186/1687-6180-2014-31,True,True
+Through-wall-radar Multi-view Imaging for Architectural Layout of Building,2014,https://doi.org/10.3724/sp.j.1146.2012.01056,True,False
+Knowledge-assisted Building Layout Reconstruction for Through-the-wall Radar Imaging,2020,https://doi.org/10.1109/radarconf2043947.2020.9266707,True,False
+UAV-Based Through-the-Wall Radar Sensing for 3-D Urban Building Layout Reconstruction Using an Enhanced U-Net,2026,https://doi.org/10.1109/jiot.2026.3696031,True,True
+Technologies and Applications of Through-Wall Radar for Urban Buildings,2025,https://doi.org/10.1007/978-981-96-3592-4_53,False,False
+Building layout imaging with spatial filtering based on image optimization,2014,https://doi.org/10.1109/radar.2014.6875758,True,True
+Building structure reconstruction with UAV-borne through-wall radar,2024,https://doi.org/10.1049/icp.2024.1791,True,True
+A graph-theoretic approach to building layout reconstruction from radar measurements,2013,https://openalex.org/W2532123824,True,True
+Physics-Guided Fusion of Transmissive and Reflective Radar Measurements for Building Layout Reconstruction,2026,https://doi.org/10.1109/tim.2026.3738224,True,True
+Single-Side Two-Location Spotlight Imaging for Building Based on MIMO Through-Wall-Radar,2016,https://doi.org/10.3390/s16091441,True,False
+Ultrawideband (UWB) Radar Imaging of Building Interior: Measurements and Predictions,2009,https://doi.org/10.1109/tgrs.2009.2016653,True,True
+A multi-look fusion approach to through-wall radar imaging,2013,https://doi.org/10.1109/radar.2013.6586154,True,True
+Sidewall Detection Using Multipath in Through-Wall Radar Moving Target Tracking,2015,https://doi.org/10.1109/lgrs.2015.2403133,True,True
+Polarimetric characteristics analysis of interior structures of a building in through-the-wall radar imaging,2013,https://doi.org/10.1049/cp.2013.0289,True,True
+Through‐the‐wall radar sparse imaging for building walls,2019,https://doi.org/10.1049/joe.2019.0541,True,False
+Enhanced Imaging of Building Interior for Portable MIMO Through-the-wall Radar,2018,https://doi.org/10.1088/1742-6596/960/1/012023,True,True
+Automated stationary human target detector for 3D through‐wall radar imagery,2017,https://doi.org/10.1049/el.2017.1454,True,False
+Radar imaging of building interiors,2017,https://doi.org/10.1049/sbra512f_ch14,True,False
+Building layout reconstruction via sparsity constraint in wall reverberation environment,2024,https://doi.org/10.1016/j.sigpro.2024.109489,False,False
+Sparsity-Based Multipath Exploitation for Through-the-Wall Radar Imaging,2018,https://doi.org/10.1007/978-3-319-74283-0,False,False
+Indoor imagery with a 3D through-wall synthetic aperture radar,2012,https://doi.org/10.1117/12.919781,True,True
+Wall Compensation for Through-Wall Radar Imaging Based on LiDAR Point Cloud Data,2024,https://doi.org/10.1109/icsidp62679.2024.10868272,True,True
+MIMO Through-Wall-Radar Spotlight Imaging Based on Arithmetic Image Fusion,2018,https://doi.org/10.23919/icif.2018.8455417,True,False
+Structure-coupled Variational Bayesian Method for Building Layout Reconstruction,2024,https://doi.org/10.1109/piers62282.2024.10618659,True,False
+A Multisource Fusion System for Through-Wall Radar Compensation Using LiDAR and SLAM-Based 3-D Reconstruction,2025,https://doi.org/10.1109/jsen.2025.3576879,True,True
+Physics-Based Inverse Processing and Multi-path Exploitation for Through-Wall Radar Imaging,2011,https://openalex.org/W2472056608,True,False
+Radar Imaging Through a Building Corner,2014,https://doi.org/10.1109/tgrs.2014.2301882,True,False
+Imaging Through-The-Wall by Static Radar using Doppler Signature,2017,https://openalex.org/W2795048124,True,True
+AT-BLR: AOA- and TD-Based Multimaterial Building Layout Reconstruction,2024,https://doi.org/10.1109/tgrs.2024.3377001,True,False
+Sense through wall human detection using UWB radar,2011,https://doi.org/10.1186/1687-1499-2011-20,True,True
+Target Imaging Based on Generative Adversarial Nets in Through-wall Radar Imaging,2019,https://doi.org/10.1109/iccais46528.2019.9074694,True,False
+Book Review: Compressive sensing for through-the-wall radar imaging,2013,https://doi.org/10.1117/1.jei.22.3.030901,True,False
+"Design of a Wearable, Low-Cost, Through-Wall Doppler Radar System",2012,https://doi.org/10.1155/2012/840924,True,True
+Concept of operation and preliminary experimental results of the DRDC through-wall SAR system,2010,https://doi.org/10.1117/12.849709,True,True
+Building layout and interior target imaging with SAR using an efficient beamformer,2011,https://doi.org/10.1109/aps.2011.5996921,True,False
+Through Wall Radar Classification of Human Micro-Doppler Using Singular Value Decomposition Analysis,2016,https://doi.org/10.3390/s16091401,True,True
+TWR-MCAE: A Data Augmentation Method for Through-the-Wall Radar Human Motion Recognition,2022,https://doi.org/10.1109/tgrs.2022.3213748,True,True
+A Study on 3D Human Pose Estimation Using Through-Wall IR-UWB Radar and Transformer,2023,https://doi.org/10.1109/access.2023.3244017,True,False
+Advances on Penetrating Imaging of Building Layout Technique Using Low Frequency Radio Waves,2020,https://doi.org/10.12000/jr20119,True,True
+A Novel Method for 3-D Building Structure Determination in Through-the-Wall Radar,2024,https://doi.org/10.1109/jstars.2024.3379213,True,True
+Multifunction radar concept for through-wall surveillance,2013,https://doi.org/10.1109/radar.2013.6586122,True,True
+A low-cost through-the-wall FMCW radar for stand-off operation and activity detection,2017,https://doi.org/10.1117/12.2261680,True,True
+An improved radar system for inside-building awareness,2012,https://doi.org/10.1109/tywrrs.2012.6381109,True,True
+Multipath Ghost and Side/Grating Lobe Suppression Based on Stacked Generative Adversarial Nets in MIMO Through-Wall Radar Imaging,2019,https://doi.org/10.1109/access.2019.2945859,True,False
+"A Multitask Network for People Counting, Motion Recognition, and Localization Using Through-Wall Radar",2023,https://doi.org/10.3390/s23198147,True,False
+Enhanced Velocity Extraction of Moving Subject Using Through-Wall-Imaging Radar,2025,https://doi.org/10.3390/app152011120,True,True
+A beamforming approach to imaging of stationary indoor scenes under known building layout,2013,https://doi.org/10.1109/camsap.2013.6714018,True,False
+Partially sparse reconstruction of behind-the-wall scenes,2012,https://doi.org/10.1117/12.919527,True,True
+Advances in Detection and Classification for Through-the-Wall Radar Imaging,2010,https://doi.org/10.26083/tuprints-00002269,True,True
+Dynamic Joint Reconstruction of Walls and Targets in Through-the-Wall Radar Imaging,2019,https://doi.org/10.1109/access.2019.2941390,True,False
+Experimental Layout and Description of the Building,2007,https://openalex.org/W1590441404,True,True
+Simulation studies on through-wall radar imaging,2006,https://doi.org/10.32657/10356/46943,True,False
+1-Tx/5-Rx Through-Wall UWB Switched-Antenna-Array Radar for Detecting Stationary Humans,2020,https://doi.org/10.3390/s20236828,True,True
+Segmentation and Classification for Through-the-Wall Radar Imaging,2013,https://doi.org/10.26083/tuprints-00003411,True,True
+Study on the application of multi-angle imaging related technology in the construction process,2023,https://doi.org/10.2478/amns.2023.1.00174,True,True
+Detecting and mapping buried buildings with Ground-Penetrating Radar at an ancient village in northwestern Argentina,2010,https://doi.org/10.1016/j.jas.2010.07.025,False,False
+Through-Wall Human Pose Reconstruction via UWB MIMO Radar and 3D CNN,2021,https://doi.org/10.3390/rs13020241,True,True
+SiWa: see into walls via deep UWB radar,2021,https://doi.org/10.1145/3447993.3483258,True,True
+A Multi-Target Detection Method Based on Improved U-Net for UWB MIMO Through-Wall Radar,2023,https://doi.org/10.3390/rs15133434,True,True
+A Through-the-Wall Radar Imaging Method Based on a Realistic Model,2015,https://doi.org/10.1155/2015/539510,True,False
+WiCT: Building Layout Inference via Joint AP and Wall Position Estimation Using COTS Wi-Fi Devices,2026,https://doi.org/10.1109/jiot.2026.3758195,True,True
+Through-Wall Single and Multiple Target Imaging Using MIMO Radar,2017,https://doi.org/10.3390/electronics6040070,True,False
+Mitigation of Through-Wall Distortions of Frontal Radar Images Using Denoising Autoencoders,2020,https://doi.org/10.1109/tgrs.2020.2978440,True,True
+Design and Analysis of a UWB MIMO Radar System with Miniaturized Vivaldi Antenna for Through-Wall Imaging,2019,https://doi.org/10.3390/rs11161867,True,True
+Features of Through-Wall Radars Development for Detecting of Moving Objects behind Optically Opaque Barriers,2020,https://doi.org/10.1088/1742-6596/1632/1/012020,True,True
+The Cylindrical Wave Approach for the Electromagnetic Scattering by Targets behind a Wall,2019,https://doi.org/10.3390/electronics8111262,True,False
+Wall parameters estimation based onsupport vector regression for through wall radar sensing,2015,https://doi.org/10.1186/s13634-015-0244-8,True,True
+Joint Reconstruction of Building Layouts and Concealed Targets via Structural-Prior-Guided Compressive Sensing,2026,https://doi.org/10.1109/jiot.2026.3678323,True,True
+Improved interior wall detection using designated dictionaries in compressive urban sensing problems,2013,https://doi.org/10.1117/12.2015410,True,False
+Through-the-Wall Localization of a Moving Target by Two Independent Ultra Wideband (UWB) Radar Systems,2013,https://doi.org/10.3390/s130911969,True,True
+A Multifrequency Radar System for Detecting Humans and Characterizing Human Activities for Short-Range Through-Wall and Long-Range Foliage Penetration Applications,2014,https://doi.org/10.1155/2014/958905,True,True
+Ultra-wideband Impulse-based Radar Signals for Through-the-wall Imaging,2012,https://doi.org/10.14429/dsj.62.843,True,False
+Experimental comparison of two uwb radar systems for through-wall tracking application,2012,https://doi.org/10.2478/v10198-012-0020-8,True,True
+Compressive sensing based candidate detector and its applications to spectrum sensing and through-the-wall radar imaging,2014,https://doi.org/10.5821/dissertation-2117-95301,True,True
+Joint Compressed Sensing and Spread Spectrum Through-the-Wall Radar Imaging,2020,https://doi.org/10.1109/access.2020.3048184,True,False
+Determining building interior structures using compressive sensing,2013,https://doi.org/10.1117/1.jei.22.2.021003,True,True
+DEVELOPMENT OF AN IR-UWB RADAR SYSTEM FOR HIGH-RESOLUTION THROUGH-WALL IMAGING,2022,https://doi.org/10.2528/pierc22060206,True,True
+Joint Estimation of Target State and Building Layout Based on Range-Doppler Topology in NLOS Scenarios,2026,https://doi.org/10.1109/taes.2026.3749544,True,True
+"Radar, signal, and image processing techniques for through the wall imaging (Keynote Paper)",2005,https://doi.org/10.1117/12.609921,True,False
+Analysis of MIMO Transceiver Signal in Through-The-Wall Imaging Under Multiple Wall Reflection,2017,https://openalex.org/W2792093393,True,False
+UWB Radar Technology for Imaging Applications,2021,https://doi.org/10.1007/978-981-16-3973-9_9,False,False
+The Overview of Human Localization and Vital Sign Signal Measurement Using Handheld IR-UWB Through-Wall Radar,2021,https://doi.org/10.3390/s21020402,True,True
+Compensation method for intensity difference of wall images,2013,https://doi.org/10.1049/cp.2013.0303,True,False
+Integration of GPS and low cost INS for pedestrian navigation aided by building layout,2013,https://doi.org/10.1016/j.cja.2013.07.027,True,True
+A Synchronous Compensation Method for Radar Localization and Refraction Effect Based on Echo History,2024,https://doi.org/10.1109/tgrs.2024.3354325,True,True
+A Survey of Handy See-Through Wall Technology,2020,https://doi.org/10.1109/access.2020.2991201,True,False
+Detection of Delamination in Wall Paintings by Ground Penetrating Radar,2011,https://doi.org/10.5772/16351,True,False
+Effective path-loss compensation model based on multipath exploitation for through-the-wall radar imaging,2023,https://doi.org/10.1186/s13634-023-01004-3,True,True
+Correlation Matching Approach for Through-Wall Corner Detection,2013,https://openalex.org/W2283487981,True,False
+The permittivity and conductivity of concretes at ground-penetrating radar frequencies,1998,https://doi.org/10.1680/adcr.1998.10.4.187,True,True
+The Measurement of Dielectric Constant of the Concrete Using Single-Frequency CW Radar,2008,https://doi.org/10.1109/icinis.2008.139,True,True
+Permittivity Measurement by Imaging Radar,2025,https://doi.org/10.5772/intechopen.1011824,True,True
+Measurement of Complex Permittivity of Asphalt Pavement Materials,1999,https://doi.org/10.1061/(asce)0733-947x(1999)125:4(347),True,True
+Effect of Concrete Moisture on Radar Signal Amplitude,2006,https://doi.org/10.14359/18219,True,True
+Ground penetrating radar (GPR) applications in concrete pavements,2021,https://doi.org/10.1080/10298436.2021.1954182,True,True
+Application of Jonscher model for the characterization of the dielectric permittivity of concrete,2008,https://doi.org/10.1088/0022-3727/41/20/205410,True,True
+Measurement of Accelerated Steel Corrosion in Concrete Using Ground-Penetrating Radar and a Modified Half-Cell Potential Method,2012,https://doi.org/10.1061/(asce)is.1943-555x.0000083,True,True
+Optimising the Complex Refractive Index Model for Estimating the Permittivity of Heterogeneous Concrete Models,2021,https://doi.org/10.3390/rs13040723,True,True
+Use of Ground Penetrating Radar measurement combined to resistivity measurement for characterization of the concrete moisture,2018,https://doi.org/10.1109/icgpr.2018.8441577,True,True
+Influence of Concrete Carbonation On Electromagnetic Permittivity Measured By GPR and Capacitive Techniques,2018,https://doi.org/10.2113/jeeg23.4.443,True,True
+Complex Permittivity Frequency Variations From Multioffset GPR Data: Hydraulic Concrete Characterization,2012,https://doi.org/10.1109/tim.2012.2190330,True,True
+Design and Calibration of a Large Open-Ended Coaxial Probe for the Measurement of the Dielectric Properties of Concrete,2008,https://doi.org/10.1109/tmtt.2008.2003520,True,True
+Permittivities retrieval of a dihedral structure using radar polarimetry,2019,https://doi.org/10.70675/872d9c05zbaccz48d8z989az5ee0f52b93d9,True,False
+State-of-the-Art Radar Tomography for Concrete Structure Assessment,2006,https://doi.org/10.14359/15846,True,True
+Seasonal Variation and Age-related Changes in the Relative Permittivity of Concrete Bridge Decks on Korea Expressways,2018,https://doi.org/10.1186/s40069-018-0239-6,True,True
+A Revised Complex Refractive Index Model for Inferring the Permittivity of Heterogeneous Concrete Models,2021,https://doi.org/10.5194/egusphere-egu21-16517,True,True
+Measurements of the dielectric effective permittivity applied to archaeology,1999,https://doi.org/10.3997/2214-4609.201406429,True,True
+Permittivity measurement of cementitious materials with an open-ended coaxial probe,2019,https://doi.org/10.1016/j.conbuildmat.2019.116946,False,False
+Radar transparencies of mine and tunnel rocks,1975,https://doi.org/10.1190/1.1440573,True,True
+Modelling dielectric-constant values of concrete: an aid to shielding effectiveness prediction and ground-penetrating radar wave technique interpretation,2012,https://doi.org/10.1088/0022-3727/45/40/405401,True,True
+The Assessment of Relative Permittivity on Diesel Vapour in the Moisture Content of Terap Red Soil by Ground Penetrating Radar,2020,https://doi.org/10.1177/1178622120930661,True,True
+Permittivity Measurement in Multi-Phase Heterogeneous Concrete Using Evidential Regression Deep Network and High-Frequency Electromagnetic Waves,2025,https://doi.org/10.3390/ma18163766,True,True
+Ground-Penetrating Radar monitoring of concrete at high temperature,2017,https://doi.org/10.1016/j.conbuildmat.2017.06.114,False,False
+Electromagnetic Properties of Concrete at Microwave Frequency Range,1998,https://doi.org/10.14359/370,True,True
+Effect of concrete carbonation on GPR and capacitive measurements,2017,https://doi.org/10.1109/iwagpr.2017.7996059,True,True
+Real-Time Permittivity Extraction Based on Ultra-Wideband Impulse Radar and Genetic Algorithm for Tunnel Construction Operations,2023,https://doi.org/10.1109/jsen.2023.3312646,True,True
+Permittivity using GPR,2011,https://openalex.org/W2188757563,True,True
+Direct measurements of tree root relative permittivity for the aid of GPR forward models and site surveys,2019,https://doi.org/10.1002/nsg.12043,True,True
+Deep-Learning-Based Method for Estimating Permittivity of Ground-Penetrating Radar Targets,2022,https://doi.org/10.3390/rs14174293,True,True
+Electromagnetic Properties of Concrete and Their Significance in Nondestructive Testing,1997,https://doi.org/10.3141/1574-02,True,True
+Studies on characterization of dielectric composite materials using radar and other microwave sensors,2016,https://openalex.org/W2528601049,True,True
+Ground-Penetrating Radar Signal Characterization for Non-destructive Evaluation of Low-Range Concrete Sub-surface Boundary Conditions,2022,https://doi.org/10.1109/lsens.2022.3158031,True,True
+Ground Penetrating Radar Analysis for Detecting Void in Concrete,2020,https://doi.org/10.30534/ijatcse/2020/3291.52020,True,False
+Development of a Radar System for the Non-Destructive Measurement of Concrete Thickness,2001,https://openalex.org/W7233652645,True,True
+Non-Destructive Evaluation of Concrete Strength Grades Using Dielectric Permittivity Measurements,2026,https://doi.org/10.30880/ijie.2026.18.01.013,True,True
+Using Ground Penetrating Radar Methods to Investigate Reinforced Concrete Structures,2019,https://doi.org/10.1007/s10712-019-09565-5,False,False
+Characterization of pore systems of air/water-cured concrete using ground penetrating radar (GPR) through continuous water injection,2006,https://doi.org/10.1016/j.conbuildmat.2006.08.021,False,False
+Simple empirical formulas to estimate the dielectric constant and conductivity of concrete,2018,https://doi.org/10.1002/mop.31577,True,True
+Coaxial Transmission Lines: Development of Test Procedures for Concrete,2001,https://doi.org/10.1061/(asce)0899-1561(2001)13:3(202),True,True
+Coaxial/cylindrical transition line for broadband permittivity measurement of civil engineering materials,2006,https://doi.org/10.1088/0957-0233/17/8/026,True,True
+Experimental data and supporting materials for concrete permittivity characterization using a large-aperture OECP and MLP inversion,2026,https://doi.org/10.17632/tm28766t6h,True,True
+Martian Ground Penetrating Radar: Toward Automated Diffraction Detection for Dielectric Permittivity,2024,https://doi.org/10.1109/tgrs.2024.3424948,True,True
+Effect of Moisture Content on Calculated Dielectric Properties of Asphalt Concrete Pavements from Ground-Penetrating Radar Measurements,2021,https://doi.org/10.3390/rs14010034,True,False
+Development of a novel approach to detect damage in concrete structures with millimeter wave radar assessment system,2021,https://doi.org/10.1063/5.0045700,True,True
+"Permittivity measurement of cementitious materials and constituents with an open-ended coaxial probe: combination of experimental data, numerical modelling and a capacitive model",2019,https://doi.org/10.21809/rilemtechlett.2019.77,True,True
+A numerical and experimental investigation of radar coupling and propagation through concrete,1996,https://openalex.org/W2335831469,False,False
+A New Planar Microwave Sensor for Building Materials Complex Permittivity Characterization,2020,https://doi.org/10.3390/s20216328,True,True
+DETERMINATION OF THE THICKNESS OF ASPHALT CONCRETE PAVEMENT LAYERS USING GROUND PENETRATING RADAR PROBING METHODS,2025,https://doi.org/10.33042/3083-6727-2025-4-192-243-249,True,True
+Extraction of the frequency variation of the complex permittivity using GPR,2011,https://doi.org/10.1109/iwagpr.2011.5963903,True,True
+Detection of Defects in Concrete With Ground Penetrating Radar,2011,https://openalex.org/W288041511,True,True
+Material Permittivity Estimation Using Analytic Peak Ratio of Air-Coupled GPR Signatures,2022,https://doi.org/10.1109/access.2022.3147217,True,True
+Characterization of porous construction materials using electromagnetic radar wave,2006,https://openalex.org/W1639158888,True,True
+A Permittivity Measurement Sensor Based on Ridge Substrate-Integrated Waveguide,2025,https://doi.org/10.3390/pr13051347,True,True
+Non-Destructive Corrosion Inspection of Reinforced Concrete Using Ground-Penetrating Radar: A Review,2021,https://doi.org/10.3390/ma14040975,True,False
+Complex Permittivity Retrieval Approach With Radar Enhanced Contrast Source Inversion for Microwave Nondestructive Road Evaluation,2023,https://doi.org/10.1109/jstars.2023.3331257,True,True
+Material investigations to facilitate the applicability of microwave radar to energy-related wall structure analysis,2021,https://doi.org/10.1617/s11527-021-01716-8,True,True
+Chlorides and moisture assessment in concrete by GPR full waveform inversion,2010,https://doi.org/10.3997/1873-0604.2010064,True,True
+Non-destructive measurement of the air content of hardened concrete,2018,https://openalex.org/W2905148098,True,True
+Design Of An Induction Probe For Simultaneous Measurements Of Permittivity And Resistivity,2009,https://doi.org/10.48550/arxiv.0908.0651,True,True
+Use of Ground Penetrating Radar for Transportation Infrastructure Maintenance,2015,https://openalex.org/W2489998817,True,True
+A Real-Time Permittivity Estimation Method for Stepped-Frequency Ground-Penetrating Radar by Full-Waveform Inversion,2023,https://doi.org/10.3390/rs15215188,True,True
+StratGAN: Conditional Adversarial Network for Permittivity Inversion of Borehole Radar Data in Stratified Media,2026,https://doi.org/10.3390/s26102946,True,True
+Detection of setting time during cement hydration using ground penetrating radar,2022,https://doi.org/10.1016/j.jobe.2022.105166,False,False
+Experimental Assessment of Rebar Corrosion in Concrete Slab Using Ground Penetrating Radar (GPR),2018,https://doi.org/10.1155/2018/5389829,True,False
+Study of the dielectric gradient values of reinforced concrete sample by considering radar measurements in an inverse problem,2020,https://doi.org/10.1080/17415977.2020.1763339,True,True
+Estimating Moving Targets Behind Reinforced Walls Using Radar,2009,https://doi.org/10.1109/tap.2009.2025974,True,True
+Non-Destructive testing of concrete with ground penetrating radar,2018,https://openalex.org/W2994967281,True,True
+STUDY ON INSPECTION METHOD OF COVER DEPTH OF REBAR BY ELECTRO-MAGNETIC RADAR (PART 1): SETTING METHOD FOR RELATIVE PERMITTIVITY DUE TO WATER CONTENT OF CONCRETE,2024,https://doi.org/10.3130/aijs.89.675,True,False
+"EpsiMu, A toolkit for permittivity and permeability measurement in microwave domain at real time of all materials: Applications to solid and semisolid materials",2010,https://doi.org/10.1002/mop.25570,True,True
+Use of Ground Penetrating Radar for Construction Quality Assurance of Concrete Pavement,2009,https://openalex.org/W1588418915,True,True
+Non destructive evaluation of concrete contamination by chloride. Comparison of methods,2011,https://doi.org/10.1080/19648189.2011.9695294,True,True
+A large diameter transmission line for the measurement of the relative permittivity of construction materials,1995,https://doi.org/10.1016/0963-8695(95)90144-2,False,False
+Ground penetrating radar for assessment of reinforced concrete wastewater treatment plant,2020,https://doi.org/10.1007/s13349-020-00428-x,False,False
+Discrete and continuous subsurface property retrieval from sparse radar observations using physics-informed neural networks,2026,https://doi.org/10.1016/j.measurement.2026.122375,True,True
+MEASURED COMPLEX PERMITTIVITY OF WALLS WITH DIFFERENT HYDRATION LEVELS AND THE EFFECT ON POWER ESTIMATION OF TWRI TARGET RETURNS,2011,https://doi.org/10.2528/pierb10091004,True,True
+An Experimental Study for Quantitative Estimation of Rebar Corrosion in Concrete Using Ground Penetrating Radar,2016,https://doi.org/10.1155/2016/8536850,True,False
+"Electrical Conductivity and Permittivity of Porous Media: Origin, Measurements, and Implications",2025,https://doi.org/10.1021/acsmeasuresciau.5c00070,True,True
+Rock permittivity characterization and application of electromagnetic mixing models for density/compactness assessment of HMA by means of step‐frequency radar,2016,https://doi.org/10.3997/1873-0604.2016031,True,True
+Complex Permittivity Imaging by Incorporating Synthetic Aperture Radar and Inverse Scattering Method for Stratified Ground Medium,2023,https://doi.org/10.1109/jstars.2023.3335299,True,False
+Estimated relative permittivity of contaminated laterite soil: An empirical model for GPR waves,2020,https://doi.org/10.1088/1755-1315/540/1/012056,True,True
+Noise-Robust SegFormer for Ground-Penetrating Radar Permittivity Inversion: A Controlled Multi-Noise Training Study,2026,https://doi.org/10.3390/rs18244304,True,True
+Volumetric water content estimation of C-30 concrete using GPR,2018,https://doi.org/10.1016/j.conbuildmat.2018.01.132,False,False
+Cross-Sectional Complex Permittivity Imaging by Hybrid Scheme of Radar and Tomography for Microwave Nondestructive Pavement Inspection,2026,https://doi.org/10.1109/jstars.2026.3684041,True,False
+A Comprehensive Evaluation for the Tunnel Conditions with Ground Penetrating Radar Measurements,2021,https://doi.org/10.3390/rs13214250,True,False
+Antipodal Vivaldi antennas dedicated to in-situ broadband microwave permittivity measurements,2019,https://openalex.org/W2973468061,True,True
+A Non-destructive Radar Device for Detecting Additive Materials in Concrete,2023,https://doi.org/10.48084/etasr.5900,True,True
+Application of ground-penetrating radar technique to evaluate the waterfront location in hardened concrete,2016,https://doi.org/10.5194/gi-5-567-2016,True,True
+Ground Penetrating Radar: an Application to Estimate Volumetric Water Content and Reinforced Bar Diameter in Concrete Structures,2012,https://doi.org/10.3151/jact.10.411,True,True
+Efficiency of end effect probes for in-situ permittivity measurements in the 0.5–6GHz frequency range and their application for organic soil horizons study,2016,https://doi.org/10.1016/j.sna.2016.12.005,False,False
+Three-Dimensional Meso-Structure-Based Model for Evaluating the Complex Permittivity of Asphalt Concrete,2024,https://doi.org/10.3390/ma17081900,True,True
+Measurement of Soil Water Content Using Ground Penetrating Radar.,2012,https://openalex.org/W417946592,True,True
+Measurement of soil water content using ground-penetrating radar: a review of current methods,2017,https://doi.org/10.1080/17538947.2017.1412520,True,True
+One-to-one comparison between radar results and reality on a concrete bridge,2002,https://doi.org/10.1117/12.462219,True,False
+A Study of Concrete Hydration and Dielectric Relaxation Mechanism Using Ground Penetrating Radar and Short-Time Fourier Transform,2010,https://doi.org/10.1155/2010/317216,True,True
+A Substrate Integrated Waveguide Resonator Sensor for Dual-Band Complex Permittivity Measurement,2022,https://doi.org/10.3390/pr10040708,True,True
+A Study on the Integrity Assessment of Bare Concrete Bridge Deck based on the Attenuation of Radar Signals,2016,https://doi.org/10.11112/jksmi.2016.20.4.084,True,False
+Reverse-Time Migration Imaging of Ground-Penetrating Radar in NDT of Reinforced Concrete Structures,2021,https://doi.org/10.3390/rs13102020,True,True
+Concrete Slabs’ Initial Cracks Assessment using Ground Penetrating Radar,2018,https://doi.org/10.14741/ijcet/v.8.2.22,True,True
+Estimating moving targets behind reinforced walls using radar,2008,https://doi.org/10.1109/aps.2008.4619257,True,True
+Surface and borehole ground-penetrating-radar developments,2010,https://doi.org/10.1190/1.3480619,True,True
+"Airborne Ground Penetrating Radar, Field Test",2021,https://doi.org/10.3390/rs13040667,True,True
+A Review of Ground Penetrating Radar Antenna Design and Optimization,2018,https://doi.org/10.1590/2179-10742018v17i31321,True,False
+IDENTIFICATION OF SUBSURFACE DRAIN LOCATIONS WITH GROUND-PENETRATING RADAR,1989,https://doi.org/10.4141/cjss89-023,True,False
+Applying Ground Penetrating Radar to Detect Concrete Lining Quality in Tunnel Engineering,2008,https://openalex.org/W2387454665,True,False
+Ground penetrating radar characterization of a landfill,2010,https://openalex.org/W3007316485,True,True
+Ground Penetrating Radar Applications on Roads and Highways,1994,https://openalex.org/W7233624622,True,True
+Comparison of soil water content estimation equations using ground penetrating radar,2020,https://doi.org/10.1016/j.jhydrol.2020.125039,False,False
+Advanced Techniques for Ground Penetrating Radar Imaging,2021,https://doi.org/10.3390/books978-3-0365-2150-3,True,True
+A review of Ground Penetrating Radar application in civil engineering: A 30-year journey from Locating and Testing to Imaging and Diagnosis,2017,https://doi.org/10.1016/j.ndteint.2017.04.002,False,False
+Developing Ground-Penetrating Radar for Quantitative Soil Hydrology,2013,https://doi.org/10.11588/heidok.00014329,True,True
+"Ground Penetrating Radar Theory, Data Collection, Processing, and Interpretation: A Guide for Archaeologists",2012,https://doi.org/10.14288/1.0086065,True,False
+GROUND PENETRATING RADAR FOR THE ESTIMATION OF BULKED ROOT MASS,2021,https://openalex.org/W7236529123,True,False
+Non-Destructive Determination of Chloride and Water Content in Concrete Using Ground Penetrating Radar,2012,https://doi.org/10.5075/epfl-thesis-5354,True,True
+Robotic Inspection of Underground Utilities for Construction Survey Using a Ground Penetrating Radar,2022,https://doi.org/10.1061/(asce)cp.1943-5487.0001062,True,True
+Design and simulation of a coded sequence ground penetrating radar,2015,https://doi.org/10.14288/1.0220765,True,False
+Review of moisture measurements in civil engineering with ground penetrating radar – Applied methods and signal features,2021,https://doi.org/10.1016/j.conbuildmat.2021.122250,True,True
+Application of Ground Penetrating Radar in Road Engineering Inspection,2026,https://doi.org/10.2991/978-94-6239-865-8_7,True,True
+Investigation of Electrical Properties of Earth Materials by Ground Penetrating Radar,1987,https://openalex.org/W2339503528,True,True
+Curvelet transform-based identification of void diseases in ballastless track by ground-penetrating radar,2019,https://doi.org/10.1002/stc.2322,True,True
+Guidelines for the application of ground penetrating radar (GPR) to inspection of concrete bridges – reflection mode,2012,https://doi.org/10.7409/rabdim.012.005,True,True
+Improvement and application of ground penetrating radar non-destructive technique for the concrete brigde inspection,2007,https://openalex.org/W2263487098,True,False
+Development of ground penetrating radar image library for setup parameters.,2007,https://doi.org/10.18297/etd/1064,True,False
+Recognition of Rebar in Ground-Penetrating Radar Data for the Second Lining of a Tunnel,2023,https://doi.org/10.3390/app13053203,True,False
+Nondestructive evaluation of wooden logs using ground penetrating radar,2005,https://doi.org/10.33915/etd.1619,True,False
+Common Mid Point (CMP) surveying for depth calibration of ground penetrating radar data,2019,https://openalex.org/W2954709933,False,False
+Waveform Recognition and Analysis of Ground Penetrating Radar in Tunnel Detection,2024,https://doi.org/10.23977/jceup.2024.060301,True,True
+High Gain Compact UWB Antenna for Ground Penetrating Radar Detection and Soil Inspection,2022,https://doi.org/10.3390/s22145183,True,True
+Research on Time Series-Based Pipeline Ground Penetrating Radar Calibration Angle Prediction Algorithm,2024,https://doi.org/10.3390/s24020379,True,True
+Identification of Complex Slope Subsurface Strata Using Ground-Penetrating Radar,2024,https://doi.org/10.3390/rs16020415,True,True
+Ground Penetrating Radar: A Useful Tool for Shallow Subsurface Stratigraphy Characterization,2012,https://doi.org/10.5772/35865,True,True
+Study of diversity techniques for ultra-wideband ground penetrating radar,2017,https://doi.org/10.32657/10356/72338,True,True
+In situ time-zero correction for a ground penetrating radar monitoring system with 3000 antennas,2022,https://doi.org/10.1088/1361-6501/ac632b,True,True
+Third international conference on Ground penetrating radar; abstracts of the technical meeting,1990,https://doi.org/10.3133/ofr90414,False,False
+Research on Leakage Detection at the Joints of Diaphragm Walls of Foundation Pits Based on Ground Penetrating Radar,2022,https://doi.org/10.3390/su15010506,True,True
+Deep learning–based nondestructive evaluation of reinforcement bars using ground-penetrating radar and electromagnetic induction data,2021,https://doi.org/10.1111/mice.12798,True,True
+Nondestructive testing of concrete bridge decks using ground-penetrating radar and the chain drag method,1998,https://doi.org/10.33915/etd.935,True,False
+Modeling Of Dielectric Constant For The Application Of Ground-penetrating Radar In Clayey Soil,2026,https://doi.org/10.31224/8507,True,True
+Algorithms for asphalt concrete density and moisture content prediction using ground penetrating radar data,2022,https://openalex.org/W7220772742,True,True
+Effects of antenna orientation on 3-D ground penetrating radar surveys: an archaeological perspective,2013,https://doi.org/10.1093/gji/ggt421,True,False
+Novel application of ground penetrating radar for damage detection in thick FRP composites,2024,https://doi.org/10.1016/j.compositesb.2024.111716,True,True
+Ultrawideband Polarization-Rotating Antenna for Enhanced Ground Penetrating Radar Detection,2026,https://doi.org/10.1109/tim.2026.3760110,True,True
+"Ground Penetrating Radar for Subsurface Utility Detection: Methods, Challenges, and Future Directions",2026,https://doi.org/10.3390/s26092708,True,False
+Ground Penetrating Radar Survey of the UNESCO Painted Churches in the Troodos Region (Cyprus),2022,https://doi.org/10.3390/heritage5010014,True,False
+"Geophysics and non-destructive testing for transport infrastructure, with special emphasis on ground penetrating radar",2010,https://doi.org/10.3929/ethz-a-006186205,True,True
+Recent Advances in Tree Root Mapping and Assessment Using Non-destructive Testing Methods: A Focus on Ground Penetrating Radar,2019,https://doi.org/10.1007/s10712-019-09548-6,False,False
+RF hardware design of a stepped frequency continuous wave ground penetrating radar,1995,https://openalex.org/W2588660509,True,True
+Masonry texture reconstruction for building seismic assessment: Practical evaluation and potentials of Ground Penetrating Radar methodology,2021,https://doi.org/10.1016/j.conbuildmat.2021.124189,False,False
+Damage assessment of reinforced concrete retaining walls using an automated inspection system integrating impact-echo and ground-penetrating radar,2026,https://doi.org/10.1016/j.dibe.2026.101024,True,False
+TRA-931: USING GROUND PENETRATING RADAR (GPR) TO IDENTIFY TURTLE NESTS,2016,https://openalex.org/W2561350567,True,False
+Ground penetrating radar for road monitoring and damage detection: The Layer-Stripping Algorithm,2006,https://openalex.org/W334031285,True,False
+Experimental and theoretical investigation on road pavements and materials through ground-penetrating radar,2014,https://openalex.org/W2475768327,True,True
+Integrated Ground-Penetrating Radar and Electrical Resistivity Tomography for Concrete and Masonry Assessment: A Critical Review and Research Agenda,2026,https://doi.org/10.3390/ndt4030026,True,True
+Ground Penetrating Radar in the Detection of Subsurface Cavities Related to Sinkhole Activity in Florida,1986,https://openalex.org/W3098330526,True,False
+High‐frequency wide‐angle reflection and refraction method for structural engineering ground‐penetrating radar surveys,2023,https://doi.org/10.1002/nsg.12277,True,False
+Ground Penetrating Radar Simulation for Estimating Track Bed Thickness and Material Characterization.,2024,https://doi.org/10.5281/zenodo.23171959,False,False
+Strapdown inertial navigation for ground penetrating radar data acquisition : theory and experiments,1999,https://openalex.org/W2540917845,True,True
+Delineating shallow Neogene deformation structures in northeastern Pará State using Ground Penetrating Radar,2003,https://doi.org/10.1590/s0001-37652003000200009,True,False
+MAPPING PREFERENTIAL FLOW PATHWAYS IN A RIPARIAN WETLAND USING GROUND-PENETRATING RADAR,2009,https://openalex.org/W1581466829,True,False
+FFDT: Sim-to-Real Domain Transfer Method for Far-Field Ground Penetrating Radar,2026,https://doi.org/10.48550/arxiv.2610.19265,True,True
+Monitoring Shallow Controlled Graves Containing Small Cadavers Using Ground Penetrating Radar,2011,https://openalex.org/W2758534383,True,False
+"Ground penetrating radar characterization of wood piles and the water table in Back Bay, Boston",2003,https://openalex.org/W1511728807,True,False
+Use of ground-penetrating radar to estimate soil erosion rates in a sub-irrigated vineyard,2026,https://doi.org/10.1016/j.heliyon.2026.e45773,True,True
+Electrical Resistivity Tomography and Ground Penetrating Radar in landslide and bridge studies: a bibliographic overview,2026,https://doi.org/10.70465/ber.v3i1.71,True,False
+Study on the Identification Method of Planar Geological Structures in Coal Mines Using Ground-Penetrating Radar,2024,https://doi.org/10.3390/rs16213990,True,True
+Finding Mesolithic Sites: A Multichannel Ground-Penetrating Radar (GPR) Investigation at the Ancient Lake Duvensee,2022,https://doi.org/10.3390/rs14030781,True,False
+High-resolution 3D condition survey of a masonry arch bridge using Ground Penetrating Radar,2011,https://openalex.org/W2249724102,True,False
+Imaging of Scarce Archaeological Remains Using Microwave Tomographic Depictions of Ground Penetrating Radar Data,2012,https://doi.org/10.1155/2012/580454,True,False
+"Ground Penetrating Radar (GPR) Investigations for Architectural Heritage Preservation: The Case of Habib Sakakini Palace, Cairo, Egypt",2012,https://doi.org/10.4236/ojg.2012.23019,True,False
+High‐resolution three‐dimensional ground‐penetrating radar imaging of surface masonry arrangement in frescoed Roman walls at Pompeii,2026,https://doi.org/10.1002/nsg.70085,True,True
+Structure of an Ancient Egyptian Tomb Inferred from Ground‐Penetrating Radar Imaging of Deflected Overburden Horizons,2014,https://doi.org/10.1002/arp.1496,True,False
+Synthesis: Commercial Air-Coupled Ground Penetrating Radar Systems to Be Used for Pavement Evaluations in Texas,2025,https://openalex.org/W7233669624,True,False
+"Practical Use of Ground Penetrating Radar: A Survey of Coastal Historic Cemeteries in Brevard County, Florida",2015,https://openalex.org/W2601059601,True,False
+"Ground penetrating radar geologic field studies of the ejecta of Barringer Meteorite Crater, Arizona, as a planetary analog",2013,https://doi.org/10.1002/jgre.20145,True,True
+Cross-Line Fusion of Ground Penetrating Radar for Full-Space Localization of External Defects in Drainage Pipelines,2025,https://doi.org/10.3390/rs17020194,True,False
+Design and development of enhanced ground-penetrating radar systems for the detection and classification of unexploded ordinances and land mines,1997,https://openalex.org/W2803046554,False,False
+Integration of ground-penetrating radar and gamma-ray detectors for non-intrusive localisation of buried radioactive sources,2020,https://doi.org/10.17635/lancaster/thesis/818,True,True
+"A Comprehensive Review of Full‐Polarimetric Ground‐Penetrating Radar in Underground Detection: Principles, Advancements and Future Prospects",2026,https://doi.org/10.1111/1365-2478.70257,True,True
+Ground penetrating radar for archaeology in Western Norway: Examples from Lyse Abbey and Fana burial mound,2021,https://openalex.org/W3168437699,True,False
+Petrophysical relationship moisture-dielectric of lateritic soils infected by landfill wastewater using ground penetrating radar,2026,https://openalex.org/W7161098471,True,True
+The potential of ground penetrating radar in rock fracture detection: insights from physical model tests and numerical simulations,2025,https://doi.org/10.1016/j.jrmge.2025.04.036,True,True
+Acquisition Of 3D Ground-Penetrating Radar Data by an Autonomous Multiagent Team in Support of In-situ Resource Utilization,2010,https://openalex.org/W2599776789,True,False
+Mechanism and Modeling of Moisture-Dependent Dielectric Properties of Cement-Based Composites for Enhanced Ground Penetrating Radar Applications,2026,https://doi.org/10.3390/ma19081528,True,True
+"Investigating the Internal Deterioration of the Auriga Statue of Mozia Island, Sicily, through Ultrasonic and Ground-Penetrating Radar Studies",2024,https://doi.org/10.3390/s24196450,True,False
+"Application of Ground-Penetrating Radar with the Logging Data Constraint in the Detection of Fractured Rock Mass in Dazu Rock Carvings, Chongqing, China",2023,https://doi.org/10.3390/rs15184452,True,False
+Charters Towers SHARP project – Assessment of Ground Penetrating Radar for the location and risk analysis of abandoned mines shafts,2007,https://doi.org/10.1071/aseg2007ab164,True,False
+Rapid nondestructive assessment of water penetration into cementitious materials using smartphone-equipped handheld ground penetrating radar,2026,https://doi.org/10.1016/j.cemconcomp.2026.106845,True,True
+"An Integrated Hydrogeophysical Approach for Unsaturated Zone Monitoring Using Time Domain Reflectometry, Electrical Resistivity Tomography and Ground Penetrating Radar",2024,https://doi.org/10.3390/w16182559,True,True
+What Indicative Information of a Subsurface Wetted Body Can Be Detected by a Ground-Penetrating Radar (GPR)? A Laboratory Study and Numerical Simulation,2022,https://doi.org/10.3390/rs14184456,True,True
+Real-time and non-destructive characterization of wood log properties using near-infrared and ground penetrating radar sensors,2014,https://openalex.org/W7239925781,True,False
+Archaeological Computer Modeling of Florida's Pre-Columbian Dugout Canoes: Integrating Ground-Penetrating Radar and Geographic Information Science,2019,https://openalex.org/W2988934783,True,False
+A synthetic study to assess the applicability of full-waveform inversion to infer snow stratigraphy from upward-looking ground-penetrating radar data,2016,https://doi.org/10.1190/geo2015-0152.1,True,False
+"Application of Ground Penetrating Radar (GPR) Method for Evaluation of Sediment Structure in Paleotsunami Geopark Development Area, Aceh Besar, Indonesia",2024,https://doi.org/10.29303/jppipa.v10i12.9464,True,False
+Contribution of ultra-wide band and polarization diversity for the non-destructive evaluation of civil engineering structures using the ground penetrating radar (GPR),2015,https://doi.org/10.70675/9a7e20dcz8369z43b8z9938z0d24aa4d1a5f,True,False

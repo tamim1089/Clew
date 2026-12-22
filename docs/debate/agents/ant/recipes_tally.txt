@@ -1,0 +1,17 @@
+G501: own outer block 16.0 dB two ways (dry), margin 18.9, can bear 34.8 dB
+G502: own outer block 20.2 dB two ways (dry), margin 24.2, can bear 44.4 dB
+G503: own outer block 17.5 dB two ways (dry), margin 19.0, can bear 36.5 dB
+G504: own outer block 18.0 dB two ways (dry), margin 12.8, can bear 30.8 dB
+G505: own outer block 23.9 dB two ways (dry), margin 7.5, can bear 31.3 dB
+bearable two-way outer loss: lowest house 31, middle 35, highest 44 dB
+dry  render (24): offset middle 14.3 (5.4 to 23.4) cm, inside -5..35: 24/24 | loss middle 20.0 (16.2 to 24.0) dB, under the middle house's limit 24/24, under the weakest house's 24/24 | both, middle house: 24/24
+dry  bare   (24): offset middle 9.8 (-2.8 to 20.8) cm, inside -5..35: 24/24 | loss middle 19.1 (14.7 to 25.4) dB, under the middle house's limit 24/24, under the weakest house's 24/24 | both, middle house: 24/24
+damp render (24): offset middle 7.9 (4.0 to 27.4) cm, inside -5..35: 24/24 | loss middle 38.6 (32.3 to 48.5) dB, under the middle house's limit 4/24, under the weakest house's 0/24 | both, middle house: 4/24
+damp bare   (24): offset middle 7.6 (2.6 to 19.8) cm, inside -5..35: 24/24 | loss middle 36.1 (29.4 to 43.8) dB, under the middle house's limit 9/24, under the weakest house's 4/24 | both, middle house: 9/24
+measured Stone dry block 194 mm (10.9-14.9 one way)       two ways 22 to 30 dB: passes
+measured Zhekov cavity block 212 mm, band mean            two ways 25 to 26 dB: passes
+measured Zhekov cavity block, worst tones                 two ways 48 to 56 dB: fails
+measured Wilson cinder block dry (6.7-10.3)               two ways 13 to 21 dB: passes
+measured Wilson cinder block wet (7.4-12.4)               two ways 15 to 25 dB: passes
+measured NIST solid concrete 203 mm (40-53)               two ways 80 to 106 dB: fails
+measured ITU dry concrete 200 mm (18)                     two ways 36 to 36 dB: fails

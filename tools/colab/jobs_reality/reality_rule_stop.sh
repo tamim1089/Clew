@@ -1,0 +1,1 @@
+for p in $(pgrep -f 'cpu_jobs/reality_rule.sh') $(pgrep -f '/content/rd/edge_rule.py'); do echo "stop $p: $(tr '\0' ' ' < /proc/$p/cmdline | cut -c1-90)"; kill $p; done; sleep 2; rm -rf /content/clew/data/oneside/scene_A_bnd_vG501_er*; echo END

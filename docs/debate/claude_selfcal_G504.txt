@@ -1,0 +1,7 @@
+G504: from the scan alone walls read nan cm too deep, 0 of 111 lanes agree; false widths get {-2.5: 0, -1.7: 0, -1.0: 0, 1.0: 0, 1.7: 0, 2.5: 0}: REFUSED, no correction
+  plain                              whole              shown 0.00 wrong 0.00, 0.0 m drawn
+  plain                              walls moved 1.0 m  shown 0.00 wrong 0.00, 0.0 m drawn
+  plain                              walls moved 2.5 m  shown 0.00 wrong 0.00, 0.0 m drawn
+  corrected by the scan 0.0 cm       whole              shown 0.00 wrong 0.00, 0.0 m drawn
+  corrected by the scan 0.0 cm       walls moved 1.0 m  shown 0.00 wrong 0.00, 0.0 m drawn
+  corrected by the scan 0.0 cm       walls moved 2.5 m  shown 0.00 wrong 0.00, 0.0 m drawn

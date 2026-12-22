@@ -1,0 +1,11 @@
+G501 done
+G502 done
+G503 done
+G504 done
+G505 done
+  3 walks, error 0.0 m: wall places found 0.01, claims right 0.18, claims 11, true wall places a path 'walked through' 0.02
+  3 walks, error 0.25 m: wall places found 0.00, claims right 0.08, claims 12, true wall places a path 'walked through' 0.05
+ 12 walks, error 0.0 m: wall places found 0.05, claims right 0.11, claims 172, true wall places a path 'walked through' 0.04
+ 12 walks, error 0.25 m: wall places found 0.02, claims right 0.06, claims 120, true wall places a path 'walked through' 0.12
+100 walks, error 0.0 m: wall places found 0.35, claims right 0.19, claims 648, true wall places a path 'walked through' 0.10
+100 walks, error 0.25 m: wall places found 0.17, claims right 0.18, claims 335, true wall places a path 'walked through' 0.47

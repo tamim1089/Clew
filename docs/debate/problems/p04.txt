@@ -1,0 +1,234 @@
+# Walls on both floors
+? How do we turn echoes into a plan with 99 % of the wall metres right and 1 % wrong?
+! 14 % shown with 7 % wrong, a lucky run. Five repeats gave 10 % shown and 48 % wrong (simulated). Joining all four sides on G502 gave 39 % at 20 % wrong with the outer shell known. One villa. The upper floor has no valid number.
+## What counts as a wall
+Block wall
+Concrete wall
+Gypsum wall
+Glass wall
+Half height wall
+Kitchen counter that looks like a wall
+Wardrobe wall
+Column inside a wall
+Wall with a niche
+Wall with a pocket door
+Stair wall
+Shaft wall
+Bathroom wall with tiles
+Balcony wall
+Wall between two doors, under 0.5 m
+Beam under the ceiling
+Curtain in front of a wall
+Garden wall, which is not counted
+Outer wall, which is known
+Door leaf, which is not a wall
+## Position errors
+Delay in the outer wall
+Delay in each inner wall
+Bending at the wall
+Wrong thickness
+Wrong permittivity
+Hollow block taken as solid
+Error of our own position
+Error of the outline
+Tilt of the row
+Front face against back face
+Shift between sides
+Shift between bands
+Shift between heights
+Doorway shifts the visible part
+Mirror point is not in front of us
+Rounding to the grid
+Snapping to a wrong neighbour wall
+Error that grows with depth
+Error that differs left and right
+Tolerance used in the score
+## Extent errors
+Wall drawn too long
+Wall drawn too short
+Wall cut at a doorway
+Doorway closed by mistake
+Wall end hidden by furniture
+Wall end hidden by the row end
+Two walls joined into one
+One wall split into two
+Line that runs through the whole house
+Line beyond the outline
+Wall drawn through a room
+Missing piece behind a column
+Missing piece near a facade
+Missing last metre at a corner
+Wall that ends in the air
+Wall ends that do not meet
+Double line for one thick wall
+Line caused by a table edge
+Line caused by a sofa back
+Line caused by a kitchen block
+## Pulling walls out of the echo
+Peak in depth
+Line along the row
+Two faces with the right gap
+Three faces for wall and tile
+Curved track for an edge
+Match against a full wall model
+Sparse solve
+Least squares with outer wall included
+Full wave fit
+Fit of families of echoes
+Phase along the wall
+Coherence across the band
+Coherence across the heights
+Coherence across the places
+Corner echoes as anchors
+Shadow edges as anchors
+Delay of things behind the wall
+Loss of things behind the wall
+Echo that vanishes at the doorway
+Change between two polarisations
+## Joining the sides
+West and east for one direction of walls
+Front and back for the other
+Same wall seen from both faces
+Wall seen from one side only
+Agreement in position within the error
+Weight by how deaf a side is
+Weight by the number of walls crossed
+False echoes that agree by chance
+Common grid in house coordinates
+Solving the outline errors at the same time
+Solving the wall delay at the same time
+One side turned or flipped by mistake
+Upper and lower floor share walls
+Through signals between opposite sides
+Corner of the house seen from both
+Votes against likelihoods
+Correlated errors between sides
+Missing side
+Side with a neighbour too close
+Order of adding sides
+## Ground floor
+Ground echo close to the wall foot
+Tables and chairs in front
+Kitchen
+Majlis with its own entrance
+Garage
+Maid room
+Stairs
+Open plan rooms with few walls
+Big windows
+Porch columns
+Bathroom next to the entrance
+Storage under the stairs
+Electric room
+Lift
+Wall lines that carry the upper floor
+Floor tiles on wet sand
+Cars in the garage
+Heavy curtains
+Rugs and cushions
+Doors to the garden
+## Upper floor
+Steep view from the ground
+Slab between floors
+Ceiling of the ground floor
+Roof slab
+Parapet
+Balconies
+Bedrooms with wardrobes
+Bathrooms above each other
+Corridor in the middle
+Void over the hall
+Walls standing on beams
+Walls that do not sit over lower walls
+Echo of the lower floor at the same delay
+Echo of the slab edge
+Pole or drone height
+Looking down through the roof
+Roof tanks and air conditioners
+Range to the far side
+Lower power on the target
+No valid test yet
+## Drawing the plan
+Lines from marks
+Rooms from closed loops
+Right angles
+Walls that end at walls
+Minimum room size
+Corridor width
+Doors to every room
+No room without access
+Thickness of outer and inner walls
+Graph of rooms
+Shortest description that explains the echoes
+Several possible plans at once
+Chance for each wall
+Threshold for sure, likely, unknown
+Empty space as proof of no wall
+Regions never seen
+Plan changes when new data comes
+Upper floor drawn over the lower
+Stairs link both floors
+Picture for the officer
+## Rules and learning
+Hand made rule
+Rule with six inputs
+Small trees
+Network on the raw echo
+Network on the plan
+Network that sees all sides
+Physics in the loop
+Training houses against test houses
+Labels by position only
+Labels by traced path
+Weight for rare walls
+Loss that matches the score
+Noise in the training scans
+Different simulator settings in training
+Wall types in training
+Overfit to one house style
+Change of threshold between houses
+Scatter between seeds
+Test on G503 to G505
+Final test on the sealed 40 houses
+## Checks against self deception
+Walls moved by 2.5 m
+Walls of another house
+Empty house
+Shuffled places
+No radar, only the average plan
+Lines at fixed depths
+Lines at the depth of the garden wall
+Only long walls counted
+Only near walls counted
+Score by wall and not by metre
+Score per villa
+Score per side
+Score per depth
+Score per wall material
+Score with doorway pieces left out
+Same score from two programs
+Second person writes the scorer
+Threshold set before the test
+Numbers for five seeds
+Picture next to the truth
+## From 39 % to 99 %
+Walls never heard from any place
+Walls heard but under the false ones
+Walls heard and drawn in the wrong place
+Walls guessed from rules of building
+Walls guessed from the floor above or below
+Walls guessed from doors and furniture
+Walls proven by people walking
+Walls proven by signals through the house
+Walls proven by a known plan
+Walls that stay unknown and are shown as unknown
+What 60 % needs
+What 80 % needs
+What 95 % needs
+What the last 4 % needs
+Which part is measurement
+Which part is inference
+Which part is guesswork, and how it is marked
+Harm of a wrong wall for an officer
+Harm of a missing wall for an officer
+Whether 99 % is the right target for every wall

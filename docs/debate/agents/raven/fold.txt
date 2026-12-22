@@ -1,0 +1,45 @@
+step 8.0 MHz: repeats every 18.7 m, 401 tones, sweep 40 ms at 100 us a tone (assumed), 1.00 x the 8 MHz time
+   west : antenna leak and ground under the man            at   0.0 m lands 15.0 m inside, +30 dB (a leak: far louder than any wall)
+   west : next_e face (behind our house)                   at  41.6 m lands  0.4 m inside, -55 dB
+   west : same house, its far wall                         at  51.6 m lands 10.4 m inside, -82 dB
+   west : person or car in the open past our corner, 45 m  at  45.0 m lands  3.8 m inside, -6 dB
+   west : the same at 55 m                                 at  55.0 m lands 13.8 m inside, -8 dB
+   west : the same at 70 m                                 at  70.0 m lands 10.0 m inside, -10 dB
+   west : house behind the man, 50 m                       at  50.0 m lands  8.8 m inside, -47 dB
+   west : house behind the man, 65 m                       at  65.0 m lands  5.0 m inside, -49 dB
+   east : next_w face (behind our house)                   at  42.7 m lands  1.9 m inside, -56 dB
+   east : same house, its far wall                         at  52.7 m lands 11.9 m inside, -83 dB
+   east : person or car in the open past our corner, 45 m  at  45.0 m lands  4.2 m inside, -6 dB
+   east : the same at 55 m                                 at  55.0 m lands 14.2 m inside, -8 dB
+   east : the same at 70 m                                 at  70.0 m lands 10.4 m inside, -10 dB
+   east : house behind the man, 50 m                       at  50.0 m lands  9.2 m inside, -47 dB
+   east : house behind the man, 65 m                       at  65.0 m lands  5.4 m inside, -49 dB
+   front: same house, its far wall                         at  49.1 m lands  8.5 m inside, -82 dB
+   front: person or car in the open past our corner, 45 m  at  45.0 m lands  4.4 m inside, -6 dB
+   front: the same at 70 m                                 at  70.0 m lands 10.7 m inside, -10 dB
+   front: house behind the man, 50 m                       at  50.0 m lands  9.4 m inside, -47 dB
+   front: house behind the man, 65 m                       at  65.0 m lands  5.7 m inside, -49 dB
+   back : person or car in the open past our corner, 45 m  at  45.0 m lands  2.7 m inside, -6 dB
+   back : the same at 70 m                                 at  70.0 m lands  9.0 m inside, -9 dB
+   back : house behind the man, 50 m                       at  50.0 m lands  7.7 m inside, -47 dB
+   back : house behind the man, 65 m                       at  65.0 m lands  4.0 m inside, -49 dB
+step 4.0 MHz: repeats every 37.5 m, 801 tones, sweep 80 ms at 100 us a tone (assumed), 2.00 x the 8 MHz time
+   west : antenna leak and ground under the man            at   0.0 m lands 15.0 m inside, +30 dB (a leak: far louder than any wall)
+   west : the same at 70 m                                 at  70.0 m lands 10.0 m inside, -10 dB
+   west : house behind the man, 65 m                       at  65.0 m lands  5.0 m inside, -49 dB
+   east : the same at 70 m                                 at  70.0 m lands 10.4 m inside, -10 dB
+   east : house behind the man, 65 m                       at  65.0 m lands  5.4 m inside, -49 dB
+   front: the same at 70 m                                 at  70.0 m lands 10.7 m inside, -10 dB
+   front: house behind the man, 65 m                       at  65.0 m lands  5.7 m inside, -49 dB
+   back : the same at 70 m                                 at  70.0 m lands  9.0 m inside, -9 dB
+   back : house behind the man, 65 m                       at  65.0 m lands  4.0 m inside, -49 dB
+step 3.7 MHz: repeats every 40.5 m, 866 tones, sweep 87 ms at 100 us a tone (assumed), 2.16 x the 8 MHz time
+   west : the same at 70 m                                 at  70.0 m lands  7.0 m inside, -10 dB
+   west : house behind the man, 65 m                       at  65.0 m lands  2.0 m inside, -49 dB
+   east : the same at 70 m                                 at  70.0 m lands  7.4 m inside, -10 dB
+   east : house behind the man, 65 m                       at  65.0 m lands  2.4 m inside, -49 dB
+   front: the same at 70 m                                 at  70.0 m lands  7.7 m inside, -10 dB
+   front: house behind the man, 65 m                       at  65.0 m lands  2.7 m inside, -49 dB
+   back : the same at 70 m                                 at  70.0 m lands  5.9 m inside, -9 dB
+   back : house behind the man, 65 m                       at  65.0 m lands  0.9 m inside, -49 dB
+step 2.5 MHz: repeats every 60.0 m, 1281 tones, sweep 128 ms at 100 us a tone (assumed), 3.20 x the 8 MHz time

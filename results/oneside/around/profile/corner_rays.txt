@@ -1,0 +1,103 @@
+door_wood     20,000 rays: front corner echo -90.64, -90.64, -96.44 dB (3 seeds) | rims found at it (8 = both, for 4 receivers) [8, 8, 4]
+door_wood    100,000 rays: front corner echo -90.64, -90.64, -90.64 dB (3 seeds) | rims found at it (8 = both, for 4 receivers) [8, 8, 8]
+door_wood    500,000 rays: front corner echo -90.64, -90.64, -90.64 dB (3 seeds) | rims found at it (8 = both, for 4 receivers) [8, 8, 8]
+door_wood  2,000,000 rays: front corner echo -90.64, -90.64, -90.64 dB (3 seeds) | rims found at it (8 = both, for 4 receivers) [8, 8, 8]
+door_wood  8,000,000 rays: front corner echo -90.64, -90.64, -90.64 dB (3 seeds) | rims found at it (8 = both, for 4 receivers) [8, 8, 8]
+itu_metal     20,000 rays: front corner echo -87.18, -87.18, -92.19 dB (3 seeds) | rims found at it (8 = both, for 4 receivers) [8, 8, 4]
+itu_metal    100,000 rays: front corner echo -87.18, -87.18, -87.18 dB (3 seeds) | rims found at it (8 = both, for 4 receivers) [8, 8, 8]
+itu_metal    500,000 rays: front corner echo -87.18, -87.18, -87.18 dB (3 seeds) | rims found at it (8 = both, for 4 receivers) [8, 8, 8]
+itu_metal  2,000,000 rays: front corner echo -87.18, -87.18, -87.18 dB (3 seeds) | rims found at it (8 = both, for 4 receivers) [8, 8, 8]
+itu_metal  8,000,000 rays: front corner echo -87.18, -87.18, -87.18 dB (3 seeds) | rims found at it (8 = both, for 4 receivers) [8, 8, 8]
+G501 back x 6.1,   200,000 rays: edge paths 3697, changed by joining 48, second rims taken in 24
+G501 back x 6.1, 2,000,000 rays: edge paths 13345, changed by joining 320, second rims taken in 160
+jit_flush_malloc_cache(): Dr.Jit exhausted the available memory and had to flush its allocation cache to free up additional memory. This is an expensive operation and will have a negative effect on performance. You may want to change your computation so that it uses less memory. This warning will only be displayed once.
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/sionna/rt/path_solvers/paths_buffer.py", line 558, in _loop_body
+    dr.scatter(self._vertices_y.array, vertices.y, indices_t,active)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jit_malloc(): out of memory! Could not allocate 536870912 bytes (backend=CUDA, shared=0).
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/sionna/rt/path_solvers/sb_candidate_generator.py", line 549, in _loop_body
+    paths.add_paths(depth, path_ind, samples_data, valid, t, k_tx,
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    -los_ray.d, store)
+                    ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/sionna/rt/path_solvers/paths_buffer.py", line 541, in add_paths
+    while d <= depth:
+    ^^^^^^^^^^^^^^^^^
+    ...<21 lines>...
+        d += 1
+        ^^
+RuntimeError: dr.while_loop(): encountered an exception (see above).
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/sionna/rt/path_solvers/sb_candidate_generator.py", line 476, in _loop_body
+    while dr.hint(t < num_targets, label="shoot_and_bounce_inner",
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<75 lines>...
+        t += 1
+        ^^
+RuntimeError: dr.while_loop(): encountered an exception (see above).
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/content/rd/corner_rays.py", line 20, in <module>
+    gc.collect(); dr.flush_malloc_cache(); K.SEED = 42; K.run_window(xml, objs, [(*p, "p") for p in A.to_house("back", [(6.1, -D, 2.)])], [(*p, "p") for p in A.to_house("back", [(6 + u, -D, 2.) for u in np.linspace(-.8, .8, 9)])], 8, n)
+                                                        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/ct3/sim/walk_hollow.py", line 400, in run_window
+    paths = PathSolver()(sc, max_depth=depth, samples_per_src=rays, los=False, specular_reflection=True,
+                         refraction=True, diffuse_reflection=False, diffraction=DIFFRACTION, edge_diffraction=edge_diffraction and DIFFRACTION,
+                         synthetic_array=True, seed=SEED, max_num_paths_per_src=room)
+  File "/content/ct3/sim/rim_pairs.py", line 39, in solve
+    def solve(self, *a, **k): r = call(self, *a, **k); _S["paths"] = r if ON[0] else None; return r
+                                  ~~~~^^^^^^^^^^^^^^^
+  File "/content/ct3/sim/joints.py", line 90, in solve
+    _S["table"] = table(scene); _S["nb"] = None; r = _S["solve"](self, scene, *a, **k); _S["nb"] = None; _f.JOINT_[0] = None; return r
+                                                     ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/sionna/rt/path_solvers/path_solver.py", line 260, in __call__
+    paths_buffer = self._candidate_generator(
+        mi_scene=scene.mi_scene,
+    ...<11 lines>...
+        seed=seed,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/sionna/rt/path_solvers/sb_candidate_generator.py", line 137, in __call__
+    self._shoot_and_bounce(mi_scene, src_positions, tgt_positions,
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            paths, samples_per_src, max_num_paths_per_src, max_depth,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            paths_counter_per_source, specular_reflection,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            diffuse_reflection, refraction, diffraction,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            edge_diffraction, seed, src_boxes)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/ct3/sim/walk_hollow.py", line 379, in counted
+    def counted(self, *k, **q): _shoot(self, *k, **q); SBCandidateGenerator._counted = k[7]          # k[7] = paths_counter_per_source
+                                ~~~~~~^^^^^^^^^^^^^^^
+  File "/content/ct3/sim/seam_rays.py", line 17, in _shoot_and_bounce
+    _S["s"] = mi_scene; return _loop(self, mi_scene, *a, **k)
+                               ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/sionna/rt/path_solvers/sb_candidate_generator.py", line 255, in _shoot_and_bounce
+    self._shoot_and_bounce_loop(mi_scene, src_positions, tgt_positions,
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        samples_per_src, max_num_paths_per_src, max_depth, paths,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        paths_counter_per_source, specular_reflection, diffuse_reflection,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        refraction, diffraction, edge_diffraction, self._sampler,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        src_boxes=src_boxes)
+        ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/sionna/rt/path_solvers/sb_candidate_generator.py", line 377, in _shoot_and_bounce_loop
+    while dr.hint(active, label="shoot_and_bounce", exclude=[
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<189 lines>...
+        specular_chain |= diffuse
+        ^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: dr.while_loop(): encountered an exception (see above).

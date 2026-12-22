@@ -1,0 +1,39 @@
+G501 west no neighbour copy in this row
+G501 east: his ends -5.944, 11.075, his windows [(-4.9, -4.0, 1.0, 2.2), (0.1, 1.6, 1.0, 2.2), (8.3, 9.2, 1.0, 2.2)] (plan, only to compare); link [-1.537+0.067j -1.853+0.239j -1.931+0.189j] G501 [-1.452+0.115j -1.789+0.178j -1.932+0.188j]
+  need 0.0, link own, known 0.0: ends [-5.9, 11.1], windows [(0.1, 1.6), (8.3, 9.2)], gains []
+  need 0.0, link dev, known 0.0: ends [-5.9, 11.1], windows [(0.1, 1.6), (8.3, 9.2)], gains []
+  need 0.0, link no, known 0.0: ends [-5.9, 11.1], windows [(0.1, 1.6), (8.3, 9.2)], gains []
+  need 0.3, link own, known None: ends [None, 11.1], windows [], gains [0.38]
+  need 0.3, link dev, known None: ends [None, 11.1], windows [], gains [0.38]
+  need 0.15, link own, known None: ends [None, 11.1], windows [], gains [0.38]
+  now              N-a (87): middle  -53.3, 90 %  -52.2, wall loses  2.8 (worst 19.3), its ghost at the other depth -57.3 dB | N (43): middle  -49.3, 90 %  -45.9, wall loses  2.8 (worst 19.4), its ghost at the other depth -56.6 dB | other depths +0.0, 90 % +0.0
+  known 0 cm own   N-a (87): middle  -57.3, 90 %  -55.9, wall loses  2.7 (worst 27.5), its ghost at the other depth -17.1 dB | N (43): middle  -59.6, 90 %  -56.8, wall loses  3.0 (worst 25.1), its ghost at the other depth -24.1 dB | other depths +0.0, 90 % +0.0
+  known 0 cm dev   N-a (87): middle  -55.4, 90 %  -54.3, wall loses  1.7 (worst  6.3), its ghost at the other depth  -5.1 dB | N (43): middle  -59.9, 90 %  -55.8, wall loses  1.7 (worst  7.3), its ghost at the other depth  -7.9 dB | other depths +0.0, 90 % +0.0
+  known 0 cm no    N-a (87): middle  -57.8, 90 %  -57.4, wall loses  2.2 (worst 23.4), its ghost at the other depth -52.4 dB | N (43): middle  -58.8, 90 %  -57.1, wall loses  2.4 (worst 24.1), its ghost at the other depth -52.3 dB | other depths +0.0, 90 % +0.0
+  face 0.3 own     N-a (87): middle  -57.1, 90 %  -55.8, wall loses  2.7 (worst 27.4), its ghost at the other depth -18.0 dB | N (43): middle  -59.5, 90 %  -57.2, wall loses  2.9 (worst 26.0), its ghost at the other depth -23.5 dB | other depths +0.0, 90 % +0.0
+  face 0.3 dev     N-a (87): middle  -55.0, 90 %  -54.0, wall loses  1.6 (worst  6.3), its ghost at the other depth  -5.0 dB | N (43): middle  -61.0, 90 %  -56.3, wall loses  1.7 (worst  7.6), its ghost at the other depth  -7.7 dB | other depths +0.0, 90 % +0.0
+  face 0.15 own    N-a (87): middle  -57.1, 90 %  -55.8, wall loses  2.7 (worst 27.4), its ghost at the other depth -18.0 dB | N (43): middle  -59.5, 90 %  -57.2, wall loses  2.9 (worst 26.0), its ghost at the other depth -23.5 dB | other depths +0.0, 90 % +0.0
+G501 back: his ends 1.998, 19.449, his windows [(3.2, 4.8, 1.0, 2.2), (8.4, 9.3, 1.0, 2.2), (16.9, 18.4, 1.0, 2.2), (5.2, 6.3, 4.5, 5.7)] (plan, only to compare); link [-1.368+0.163j -1.726+0.116j -1.934+0.188j] G501 [-1.452+0.115j -1.789+0.178j -1.932+0.188j]
+  need 0.0, link own, known 0.0: ends [2.0, 19.4], windows [(3.2, 4.8), (8.4, 9.3), (16.9, 18.4)], gains []
+  need 0.0, link dev, known 0.0: ends [2.0, 19.4], windows [(3.2, 4.8), (8.4, 9.3), (16.9, 18.4)], gains []
+  need 0.0, link no, known 0.0: ends [2.0, 19.4], windows [(3.2, 4.8), (8.4, 9.3), (16.9, 18.4)], gains []
+  need 0.3, link own, known None: ends [2.0, None], windows [], gains [0.71]
+  need 0.3, link dev, known None: ends [2.0, None], windows [], gains [0.7]
+  need 0.15, link own, known None: ends [2.0, None], windows [], gains [0.71]
+  now              N-a (90): middle  -50.6, 90 %  -48.2, wall loses  2.6 (worst 19.3), its ghost at the other depth -58.0 dB | N (56): middle  -47.2, 90 %  -43.4, wall loses  2.4 (worst 18.8), its ghost at the other depth -32.4 dB | other depths -1.1, 90 % +0.0
+  known 0 cm own   N-a (90): middle  -54.9, 90 %  -54.1, wall loses  5.4 (worst 27.1), its ghost at the other depth  -7.5 dB | N (56): middle  -55.9, 90 %  -51.5, wall loses  4.1 (worst 25.0), its ghost at the other depth -19.0 dB | other depths +0.0, 90 % +0.2
+  known 0 cm dev   N-a (90): middle  -56.6, 90 %  -56.1, wall loses  3.5 (worst  7.4), its ghost at the other depth  -4.2 dB | N (56): middle  -56.0, 90 %  -52.2, wall loses  2.7 (worst  7.0), its ghost at the other depth  -8.3 dB | other depths +0.0, 90 % +0.2
+  known 0 cm no    N-a (90): middle  -55.1, 90 %  -50.9, wall loses  5.6 (worst 26.2), its ghost at the other depth -59.7 dB | N (56): middle  -56.6, 90 %  -52.3, wall loses  4.4 (worst 26.6), its ghost at the other depth -35.3 dB | other depths +0.0, 90 % +0.1
+  face 0.3 own     N-a (90): middle  -54.8, 90 %  -54.1, wall loses  3.3 (worst 27.4), its ghost at the other depth -18.3 dB | N (56): middle  -57.6, 90 %  -52.8, wall loses  3.2 (worst 25.2), its ghost at the other depth -23.5 dB | other depths +0.0, 90 % +0.2
+  face 0.3 dev     N-a (90): middle  -56.5, 90 %  -56.0, wall loses  1.2 (worst  7.0), its ghost at the other depth  -4.5 dB | N (56): middle  -57.6, 90 %  -53.4, wall loses  1.3 (worst  7.1), its ghost at the other depth  -8.1 dB | other depths +0.0, 90 % +0.2
+  face 0.15 own    N-a (90): middle  -54.8, 90 %  -54.1, wall loses  3.3 (worst 27.4), its ghost at the other depth -18.3 dB | N (56): middle  -57.6, 90 %  -52.8, wall loses  3.2 (worst 25.2), its ghost at the other depth -23.5 dB | other depths +0.0, 90 % +0.2
+
+ALL SIDES, mean over sides and the two copies: middle, 90 %, wall loses
+  now               -50.1  -47.5   2.7, whole-side wall  19.2, ghost -32.4
+  known 0 cm own    -56.9  -54.6   3.8, whole-side wall  26.1, ghost  -7.5
+  known 0 cm dev    -57.0  -54.6   2.4, whole-side wall   7.0, ghost  -4.2
+  known 0 cm no     -57.1  -54.4   3.6, whole-side wall  25.1, ghost -35.3
+  face 0.3 own      -57.2  -55.0   3.0, whole-side wall  26.5, ghost -18.0
+  face 0.3 dev      -57.5  -54.9   1.5, whole-side wall   7.0, ghost  -4.5
+  face 0.15 own     -57.2  -55.0   3.0, whole-side wall  26.5, ghost -18.0
+VILLA=G501 OMP_NUM_THREADS=1 PYTHONPATH=sim:sim/lab timeout 1500 taskset -c    236.96s user 1.84s system 99% cpu 3:59.22 total

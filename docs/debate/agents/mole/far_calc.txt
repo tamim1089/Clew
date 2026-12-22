@@ -1,0 +1,22 @@
+mean echo of the leaf against the block wall, dB: {'wood': -2.7, 'steel': 10.1}
+
+door 5 m inside (27 m away), walk 12 m: focused width lambda R / (2 L) = 11 cm at 3.2 GHz
+  open : middle  -41.5 dB against solid wall; below -6 dB over 0.88 m of the 0.9; edge falls (75 to 25 %) in 28 cm
+  wood : middle    3.0 dB against solid wall; largest drop -15.0 dB
+  steel: middle   20.9 dB against solid wall; largest drop -4.5 dB
+
+door 8 m inside (30 m away), walk 12 m: focused width lambda R / (2 L) = 12 cm at 3.2 GHz
+  open : middle  -37.7 dB against solid wall; below -6 dB over 0.88 m of the 0.9; edge falls (75 to 25 %) in 30 cm
+  wood : middle    3.0 dB against solid wall; largest drop -15.4 dB
+  steel: middle   20.9 dB against solid wall; largest drop -1.0 dB
+
+height: a level wall returns its echo only level, so the spot looked at is at the antenna's height, and it is tall: one Fresnel radius sqrt(lambda R / 2) = 1.13 m
+row height -> share of the echo left in an OPEN doorway (part above the 2.1 m door top), dB
+  1.2 m at 27 m:  -14.7 dB
+  1.2 m at 30 m:  -14.3 dB
+  1.5 m at 27 m:  -12.2 dB
+  1.5 m at 30 m:  -11.9 dB
+  2.3 m at 27 m:   -3.9 dB
+  2.3 m at 30 m:   -4.0 dB
+  2.8 m at 27 m:    0.5 dB
+  2.8 m at 30 m:    0.3 dB

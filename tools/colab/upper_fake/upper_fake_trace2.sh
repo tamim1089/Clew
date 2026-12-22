@@ -1,0 +1,6 @@
+# upper agent: paths behind the false echoes, the other places of both lists. Settings as tools/colab/jobs.py. Takes the card lock for one sender position at a time (about 20 s) and gives it back.
+set -e; D=/content/upper_fake; mkdir -p $D/sim $D/data/oneside $D/results
+for q in sim data/oneside; do [ "$(readlink -f $D/$q)" = "$D/$q" ] || { echo "$q leads elsewhere, stopped"; exit 1; }; done
+cp -r /content/clew/sim/. $D/sim/; cd $D; sha256sum sim/walk_hollow.py sim/villa_real.py sim/lab/around_hollow.py sim/lab/fake_paths.py sim/lab/fake_spots.py | cut -c1-16,65-; sha256sum /content/out/results/oneside/around/fake/spots_*.json; date
+export LOCK=/content/gpu_test.lock S_FIX=1 EDGE_MIX=2 TX_PER_TRACE=1 SPEC_TABLE=268435456 MAX_PATHS=8388608 PYTHONPATH=$D/sim:$D/sim/lab HARD=1 FB_DB=20 ELEMENT=tr38901 DIFFRACTION=1 RAY_PASS=0.8 RAYS=8000000 DEPTH=8 OMP_NUM_THREADS=2
+O=/content/out/results/oneside/around/fake; for l in _ 2_; do p=$O/paths; [ $l = _ ] || p=$O/paths2_; for v in G501 G502 G504; do i=0; [ $v = G501 ] && i=10; for s in west east back; do VILLA=$v SIDE=$s timeout 5400 python3 -W ignore sim/lab/fake_paths.py /content/clew/data/oneside $O/spots$l$v.json $p $i 15; done; done; done; date; echo END

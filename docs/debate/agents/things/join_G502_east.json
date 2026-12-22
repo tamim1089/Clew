@@ -1,0 +1,77 @@
+{
+ "villa": "G502",
+ "side": "east",
+ "high": "/home/hex/Clew/results/neon/raw_hollow_G502_east_d100_noext_fb40.npz",
+ "high_pairs": 558,
+ "doors": [
+  {
+   "wall": "g_y_street0",
+   "depth": 1.63,
+   "width": 1.41,
+   "state": "shut",
+   "low": {
+    "score": 7.5,
+    "share": 0.5416666666666666,
+    "dprime": 0.52
+   },
+   "join": {
+    "score": 7.6,
+    "share": 1.0,
+    "dprime": 1.8
+   }
+  },
+  {
+   "wall": "g_y_back0",
+   "depth": 3.66,
+   "width": 0.7,
+   "state": "shut",
+   "low": {
+    "score": 7.1,
+    "share": 1.0,
+    "dprime": 12.06
+   },
+   "join": {
+    "score": 9.5,
+    "share": 1.0,
+    "dprime": 19.26
+   }
+  }
+ ],
+ "walls": {
+  "g_y_step": {
+   "depth": 6.25,
+   "within6_join": 0.7142857142857143,
+   "within6_low": 0.9285714285714286
+  },
+  "g_y_street0": {
+   "depth": 1.63,
+   "within6_join": 0.8488372093023255,
+   "within6_low": 0.7093023255813954
+  },
+  "g_y_back0": {
+   "depth": 3.66,
+   "within6_join": 1.0,
+   "within6_low": 1.0
+  }
+ },
+ "furniture low rows": {
+  "marks": 18,
+  "found_mid": 2,
+  "found_foot": 4,
+  "near_wall": 10,
+  "names": [
+   "washer",
+   "fridge"
+  ]
+ },
+ "furniture after the high-row rule": {
+  "marks": 18,
+  "found_mid": 2,
+  "found_foot": 4,
+  "near_wall": 2,
+  "names": [
+   "washer",
+   "fridge"
+  ]
+ }
+}

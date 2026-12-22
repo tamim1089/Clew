@@ -1,0 +1,31 @@
+R1 map alone: shown 0.80, wrong 0.40, 14.9 m drawn, 5.9 m wrong, 11.2 m of wall
+walls scored at x = [8.75, 11.34, 13.37] | walls the walkers avoid at x = [8.75, 11.34, 13.37]
+gaps random  5 walks 0.3 m | 2 walks delete: shown 0.80 wrong 0.39, wrong metres removed per 100 drawn  0.7, wrong marks deleted 2%, right marks deleted 0% | 1 walk:  6.8 removed, shown 0.78 | 3 walks:  0.0 removed, shown 0.80
+gaps random  5 walks 0.6 m | 2 walks delete: shown 0.80 wrong 0.40, wrong metres removed per 100 drawn  0.1, wrong marks deleted 0%, right marks deleted 1% | 1 walk:  5.4 removed, shown 0.77 | 3 walks:  0.0 removed, shown 0.80
+gaps random  5 walks 1.0 m | 2 walks delete: shown 0.80 wrong 0.40, wrong metres removed per 100 drawn  0.0, wrong marks deleted 0%, right marks deleted 1% | 1 walk:  3.8 removed, shown 0.74 | 3 walks:  0.0 removed, shown 0.80
+gaps random 12 walks 0.3 m | 2 walks delete: shown 0.80 wrong 0.38, wrong metres removed per 100 drawn  3.0, wrong marks deleted 8%, right marks deleted 0% | 1 walk: 11.1 removed, shown 0.78 | 3 walks:  0.2 removed, shown 0.80
+gaps random 12 walks 0.6 m | 2 walks delete: shown 0.80 wrong 0.39, wrong metres removed per 100 drawn  1.4, wrong marks deleted 4%, right marks deleted 1% | 1 walk:  9.5 removed, shown 0.74 | 3 walks:  0.4 removed, shown 0.80
+gaps random 12 walks 1.0 m | 2 walks delete: shown 0.79 wrong 0.39, wrong metres removed per 100 drawn  1.4, wrong marks deleted 4%, right marks deleted 1% | 1 walk:  8.3 removed, shown 0.68 | 3 walks:  0.1 removed, shown 0.80
+gaps random 25 walks 0.3 m | 2 walks delete: shown 0.80 wrong 0.35, wrong metres removed per 100 drawn  7.2, wrong marks deleted 18%, right marks deleted 0% | 1 walk: 16.6 removed, shown 0.74 | 3 walks:  2.6 removed, shown 0.80
+gaps random 25 walks 0.6 m | 2 walks delete: shown 0.77 wrong 0.37, wrong metres removed per 100 drawn  4.9, wrong marks deleted 12%, right marks deleted 4% | 1 walk: 14.6 removed, shown 0.65 | 3 walks:  1.9 removed, shown 0.80
+gaps random 25 walks 1.0 m | 2 walks delete: shown 0.74 wrong 0.39, wrong metres removed per 100 drawn  4.6, wrong marks deleted 12%, right marks deleted 8% | 1 walk: 13.0 removed, shown 0.61 | 3 walks:  1.2 removed, shown 0.79
+gaps random 50 walks 0.3 m | 2 walks delete: shown 0.79 wrong 0.29, wrong metres removed per 100 drawn 15.8, wrong marks deleted 40%, right marks deleted 2% | 1 walk: 23.3 removed, shown 0.70 | 3 walks:  8.1 removed, shown 0.80
+gaps random 50 walks 0.6 m | 2 walks delete: shown 0.73 wrong 0.33, wrong metres removed per 100 drawn 13.0, wrong marks deleted 33%, right marks deleted 10% | 1 walk: 21.2 removed, shown 0.57 | 3 walks:  6.4 removed, shown 0.78
+gaps random 50 walks 1.0 m | 2 walks delete: shown 0.67 wrong 0.37, wrong metres removed per 100 drawn 10.7, wrong marks deleted 27%, right marks deleted 17% | 1 walk: 20.1 removed, shown 0.49 | 3 walks:  5.0 removed, shown 0.74
+gaps ant     5 walks 0.3 m | 2 walks delete: shown 0.80 wrong 0.39, wrong metres removed per 100 drawn  1.2, wrong marks deleted 3%, right marks deleted 0% | 1 walk:  6.8 removed, shown 0.78 | 3 walks:  0.2 removed, shown 0.80
+gaps ant     5 walks 0.6 m | 2 walks delete: shown 0.80 wrong 0.40, wrong metres removed per 100 drawn  0.2, wrong marks deleted 1%, right marks deleted 1% | 1 walk:  5.4 removed, shown 0.77 | 3 walks:  0.0 removed, shown 0.80
+gaps ant     5 walks 1.0 m | 2 walks delete: shown 0.80 wrong 0.40, wrong metres removed per 100 drawn  0.0, wrong marks deleted 0%, right marks deleted 1% | 1 walk:  4.1 removed, shown 0.73 | 3 walks:  0.0 removed, shown 0.80
+gaps ant    12 walks 0.3 m | 2 walks delete: shown 0.80 wrong 0.37, wrong metres removed per 100 drawn  3.8, wrong marks deleted 10%, right marks deleted 0% | 1 walk: 11.5 removed, shown 0.77 | 3 walks:  0.9 removed, shown 0.80
+gaps ant    12 walks 0.6 m | 2 walks delete: shown 0.79 wrong 0.39, wrong metres removed per 100 drawn  1.9, wrong marks deleted 5%, right marks deleted 1% | 1 walk: 10.3 removed, shown 0.72 | 3 walks:  0.4 removed, shown 0.80
+gaps ant    12 walks 1.0 m | 2 walks delete: shown 0.79 wrong 0.39, wrong metres removed per 100 drawn  1.5, wrong marks deleted 4%, right marks deleted 2% | 1 walk:  9.1 removed, shown 0.65 | 3 walks:  0.1 removed, shown 0.80
+gaps ant    25 walks 0.3 m | 2 walks delete: shown 0.80 wrong 0.34, wrong metres removed per 100 drawn  9.1, wrong marks deleted 23%, right marks deleted 0% | 1 walk: 18.5 removed, shown 0.74 | 3 walks:  4.4 removed, shown 0.80
+gaps ant    25 walks 0.6 m | 2 walks delete: shown 0.76 wrong 0.36, wrong metres removed per 100 drawn  6.8, wrong marks deleted 17%, right marks deleted 6% | 1 walk: 16.4 removed, shown 0.64 | 3 walks:  2.6 removed, shown 0.80
+gaps ant    25 walks 1.0 m | 2 walks delete: shown 0.72 wrong 0.39, wrong metres removed per 100 drawn  5.2, wrong marks deleted 13%, right marks deleted 11% | 1 walk: 14.3 removed, shown 0.57 | 3 walks:  1.7 removed, shown 0.78
+gaps ant    50 walks 0.3 m | 2 walks delete: shown 0.77 wrong 0.27, wrong metres removed per 100 drawn 17.8, wrong marks deleted 45%, right marks deleted 4% | 1 walk: 25.0 removed, shown 0.69 | 3 walks: 10.5 removed, shown 0.80
+gaps ant    50 walks 0.6 m | 2 walks delete: shown 0.70 wrong 0.32, wrong metres removed per 100 drawn 14.7, wrong marks deleted 37%, right marks deleted 13% | 1 walk: 23.4 removed, shown 0.54 | 3 walks:  8.6 removed, shown 0.77
+gaps ant    50 walks 1.0 m | 2 walks delete: shown 0.64 wrong 0.36, wrong metres removed per 100 drawn 12.1, wrong marks deleted 31%, right marks deleted 20% | 1 walk: 21.5 removed, shown 0.43 | 3 walks:  6.2 removed, shown 0.72
+perfect paths, 60 walks: shown 0.79 wrong 0.18, removed per 100 drawn 26.8; wrong marks standing on walkable floor 80%
+ceiling: 5 true walks pass 57% of doorways
+ceiling: 12 true walks pass 85% of doorways
+ceiling: 25 true walks pass 96% of doorways
+ceiling: 50 true walks pass 98% of doorways

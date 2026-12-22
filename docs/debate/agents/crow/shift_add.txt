@@ -1,0 +1,20 @@
+found standing/sitting/lying; same time (64 min, one radar, one receiver at a time) and same threshold
+
+today, breathing adds with t^1.0
+  sits still awake, 9.6 shifts/h   plain 0.70/0.07/0.03 | two rounds 0.79/0.14/0.04 | shifts 0.74/0.23/0.10 | both 0.82/0.35/0.18
+  desk work, 62 shifts/h           plain 0.70/0.07/0.03 | two rounds 0.79/0.14/0.04 | shifts 0.82/0.55/0.33 | both 0.88/0.65/0.47
+
+today, breathing adds with t^0.5
+  sits still awake, 9.6 shifts/h   plain 0.70/0.07/0.03 | two rounds 0.77/0.13/0.04 | shifts 0.74/0.23/0.10 | both 0.81/0.36/0.19
+  desk work, 62 shifts/h           plain 0.70/0.07/0.03 | two rounds 0.77/0.13/0.04 | shifts 0.82/0.55/0.33 | both 0.88/0.66/0.48
+
+1.0 m + 8 receivers, breathing adds with t^1.0
+  sits still awake, 9.6 shifts/h   plain 0.99/0.61/0.25 | two rounds 0.99/0.73/0.46 | shifts 0.99/0.78/0.52 | both 0.99/0.88/0.72
+  desk work, 62 shifts/h           plain 0.99/0.61/0.25 | two rounds 0.99/0.73/0.46 | shifts 1.00/0.96/0.87 | both 1.00/0.97/0.90
+
+1.0 m + 8 receivers, breathing adds with t^0.5
+  sits still awake, 9.6 shifts/h   plain 0.99/0.61/0.25 | two rounds 0.99/0.71/0.40 | shifts 0.99/0.78/0.52 | both 0.99/0.90/0.73
+  desk work, 62 shifts/h           plain 0.99/0.61/0.25 | two rounds 0.99/0.71/0.40 | shifts 1.00/0.96/0.87 | both 1.00/0.97/0.90
+
+Reading (Crow). Today's kit, sitting still but awake (9.6 shifts an hour): plain 0.07, two rounds 0.14, waiting for shifts 0.23, both 0.35. They add; two rounds does not contain the shift gain.
+Limits: calculated; shift rate from typing adults; a perfectly steady radar (Owl's drifting-radar case cuts the shift gain to about +0.05); noise false rate equal by the same threshold, but shifting cats and fans are not counted.

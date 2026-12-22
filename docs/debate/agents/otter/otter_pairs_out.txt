@@ -1,0 +1,48 @@
+-- each at its own best limit
+right order (west first)           no limit reaches 0.20 wrong with 1 m drawn: 0.00 shown
+wrong order (east first)           T 26.0 shown 0.39 wrong 0.15 (0.13 doorways forgiven), 5.2 m drawn | g_y_step 0.0, g_y_street0 3.5, g_y_back0 0.9
+thick 0.5-0.7, west first          no limit reaches 0.20 wrong with 1 m drawn: 0.00 shown
+thick 0.5-0.7, east first          no limit reaches 0.20 wrong with 1 m drawn: 0.00 shown
+right order, walls +1.0            no limit reaches 0.20 wrong with 1 m drawn: 0.00 shown
+right order, walls -1.0            no limit reaches 0.20 wrong with 1 m drawn: 0.00 shown
+east first, walls +1.0             no limit reaches 0.20 wrong with 1 m drawn: 0.00 shown
+east first, walls -1.0             no limit reaches 0.20 wrong with 1 m drawn: 0.00 shown
+-- all at the right order's best limit (none exists)
+-- all at the east-first best limit
+right order (west first)           T 26.0 shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn | g_y_step 0.0, g_y_street0 0.0, g_y_back0 0.0
+wrong order (east first)           T 26.0 shown 0.39 wrong 0.15 (0.13 doorways forgiven), 5.2 m drawn | g_y_step 0.0, g_y_street0 3.5, g_y_back0 0.9
+thick 0.5-0.7, west first          T 26.0 shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn | g_y_step 0.0, g_y_street0 0.0, g_y_back0 0.0
+thick 0.5-0.7, east first          T 26.0 shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn | g_y_step 0.0, g_y_street0 0.0, g_y_back0 0.0
+right order, walls +1.0            T 26.0 shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn | g_y_step 0.0, g_y_street0 0.0, g_y_back0 0.0
+right order, walls -1.0            T 26.0 shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn | g_y_step 0.0, g_y_street0 0.0, g_y_back0 0.0
+east first, walls +1.0             T 26.0 shown 0.00 wrong 1.00 (1.00 doorways forgiven), 5.2 m drawn | g_y_step 0.0, g_y_street0 0.0, g_y_back0 0.0
+east first, walls -1.0             T 26.0 shown 0.00 wrong 1.00 (1.00 doorways forgiven), 5.2 m drawn | g_y_step 0.0, g_y_street0 0.0, g_y_back0 0.0
+east first, first half: shown 0.88 wrong 0.10
+east first, second half: shown 0.12 wrong 0.31
+CHECK Crane's own case, should read 0.75 / 0.19: shown 0.75 wrong 0.19, 10.4 m
+A: outer wall from the filtered map | marks per side: {'west': 114.1, 'east': 55.9}
+  west first (as set)          shown 0.00 wrong 0.78 (0.75 doorways forgiven), 12.5 m drawn
+    first half   shown 0.00 wrong 0.75
+    second half  shown 0.00 wrong 0.81
+  east first                   shown 0.47 wrong 0.69 (0.64 doorways forgiven), 19.0 m drawn
+    first half   shown 0.97 wrong 0.67
+    second half  shown 0.19 wrong 0.71
+  thick 0.5-0.7, west first    shown 0.00 wrong 1.00 (1.00 doorways forgiven), 4.7 m drawn
+  thick 0.5-0.7, east first    shown 0.00 wrong 1.00 (1.00 doorways forgiven), 11.9 m drawn
+  west first, walls +1.0       shown 0.00 wrong 1.00 (1.00 doorways forgiven), 12.5 m drawn
+  west first, walls -1.0       shown 0.00 wrong 1.00 (1.00 doorways forgiven), 12.5 m drawn
+  east first, walls +1.0       shown 0.12 wrong 0.93 (0.93 doorways forgiven), 19.0 m drawn
+  east first, walls -1.0       shown 0.00 wrong 1.00 (1.00 doorways forgiven), 19.0 m drawn
+B: outer wall from the unfiltered map | marks per side: {'west': 109.6, 'east': 57.3}
+  west first (as set)          shown 0.00 wrong 0.80 (0.77 doorways forgiven), 11.9 m drawn
+    first half   shown 0.00 wrong 0.76
+    second half  shown 0.00 wrong 0.83
+  east first                   shown 0.47 wrong 0.69 (0.63 doorways forgiven), 18.9 m drawn
+    first half   shown 0.97 wrong 0.67
+    second half  shown 0.19 wrong 0.71
+  thick 0.5-0.7, west first    shown 0.00 wrong 1.00 (1.00 doorways forgiven), 4.9 m drawn
+  thick 0.5-0.7, east first    shown 0.00 wrong 1.00 (1.00 doorways forgiven), 12.9 m drawn
+  west first, walls +1.0       shown 0.00 wrong 1.00 (1.00 doorways forgiven), 11.9 m drawn
+  west first, walls -1.0       shown 0.00 wrong 1.00 (1.00 doorways forgiven), 11.9 m drawn
+  east first, walls +1.0       shown 0.12 wrong 0.93 (0.93 doorways forgiven), 18.9 m drawn
+  east first, walls -1.0       shown 0.00 wrong 1.00 (1.00 doorways forgiven), 18.9 m drawn

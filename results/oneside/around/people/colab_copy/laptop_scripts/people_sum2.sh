@@ -1,0 +1,6 @@
+# main run, all places added up: empty houses first (150 per floor and time = 300 houses each), then people with a cat, then a cat alone; 120 s, then 240 s; one turn of the lock per part
+exec 9>/content/p4r/sum2.lock; flock -n 9 || { echo "a second copy, stopped"; exit 0; }
+while pgrep -f "cpu_jobs/done/people_sum1\.sh" >/dev/null; do sleep 2; done
+X=/content/p4r/frozen_step2b; cd $X; export HARD=1 NOPEOPLE=1 PYTHONPATH=$X/sim:$X/sim/lab P4ROOT=/content/p4s3 OMP_NUM_THREADS=2 PLACES=32 PANEL=one; R=/content/out/results/oneside/around/people/v4/s3/sum; mkdir -p $R
+run() { for v in G501 G502; do for f in 0 1; do o=$R/$2_$1_${v}_$f.jsonl; [ -s $o ] && continue; for k in 1 2 3; do T=$1 CASE=$2 DRAWS=$3 VILLA=$v FLOOR=$f OUT3=/content/p4r/part.jsonl flock /content/gpu_test.lock bash -c 'rm -f $OUT3; python3 -W ignore sim/lab/people_v4_sum.py' > /content/p4r/sum2_out.txt 2>&1 && { mv /content/p4r/part.jsonl $o; tail -1 /content/p4r/sum2_out.txt; break; }; echo "try $k failed $v $f $2 $1: $(tail -1 /content/p4r/sum2_out.txt | cut -c1-160)"; sleep 30; done; done; done; }
+run 120 empty 150; run 120 people 12; run 120 cat 12; echo "120 s ready"; run 240 empty 150; run 240 people 12; run 240 cat 12; echo END

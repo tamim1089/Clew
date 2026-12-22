@@ -1,0 +1,223 @@
+# Senses and helpers besides our own radar
+? Which second source of truth breaks the tie that radar alone can't break?
+! Calculated by Gemini today: a router inside helps by 15 to 16 dB if its direct signal is cancelled by 70 dB. Heat of a 20 cm inner wall shows by about 0.09 degrees on a bare facade and vanishes behind foam. None of it was measured.
+## Signals already in the house
+Router beacons
+Router data traffic
+Router at 2.4, 5 and 6 GHz
+Mesh repeaters
+Phones on Wi-Fi
+Phones on the mobile network
+Bluetooth headphones
+Watches
+Smart TV
+Smart speakers
+Smart lights
+Baby monitor
+Cordless phone
+Wireless doorbell and cameras
+Alarm sensors
+Game controllers
+Printer
+Car key and car
+Smart meter
+Radio noise of power supplies
+## Signals from outside that pass through
+Mobile masts
+TV towers
+Digital radio
+Satellite positioning
+Satellite internet
+Airport radar
+Police radio
+Neighbour routers
+Lightning
+Mains field
+Cosmic muons
+Sunlight heat
+Traffic vibration
+Wind pressure
+Call to prayer loudspeakers
+Aircraft noise
+Sea and ground noise
+Water pumps in the street
+Passing lorries as shakers
+Mast that we ask to change its beam
+## Sound and vibration
+Microphone on the wall
+Many microphones on the wall
+Laser on a window
+Laser on the wall
+Geophone in the ground
+Footsteps
+Voices
+Knock on the wall and listen
+Knock on a pipe
+Loudspeaker with a sweep
+Room resonances
+Door state from coupled rooms
+Bass that passes walls
+Ultrasound contact on block
+Air ultrasound through a gap
+Impact echo of the wall thickness
+Vibration of windows
+Water hammer in pipes
+Fan and compressor sound as a source
+Silence as evidence
+## Heat and light
+Thermal camera on the facade
+Heat stripe of an inner wall
+Slow heat wave from the sun
+Morning and evening difference
+Air conditioned rooms against hot rooms
+Heat of a person at a window
+Heat of a kitchen
+Warm pipe in the wall
+Window glass blocks heat rays
+Foam cladding kills the effect
+Emission differences of paint
+Light through curtains
+Light under doors
+Laser scan of the facade
+Photo model of the outside
+View round a corner by scattered light
+Reflections in a window or picture
+Terahertz
+Short wave infrared
+Smoke and fire light
+## Particles, gas and fields
+Neutron backscatter for water
+Gamma backscatter
+X-ray backscatter
+Muon picture over hours
+Gravity
+Magnetic field of steel
+Metal detector for rebar
+Electric field of the mains wiring
+Wiring map from the mains hum
+Current injected into the ground
+Resistance of the ground
+Carbon dioxide at a window gap
+Smell
+Dust flow under a door
+Air pressure test
+Water flow in the meter
+Power use at the meter
+Magnetic induction
+Capacitive sensing at the wall
+Which of these are legal and safe near people
+## Things we can put down
+Tag on the outer wall
+Tag on the window
+Tag through the letter slot
+Ball through a window
+Small robot under the door
+Small robot through a drain
+Drone through a broken window
+Unit on the roof
+Unit in the chimney or vent
+Sticker with a reflector
+Reflector behind the house
+Passive repeater
+Cheap receivers all round
+Fibre cable round the house
+Phone of a hostage
+Phone dropped near the house
+Food delivery with a sensor
+Negotiation phone
+Police dog with a camera
+Rope or pole with a sensor
+## People as sensors
+Person who escaped
+Caller to the police
+Neighbour
+Owner
+Cleaner or guard
+Delivery driver
+Negotiator on the phone
+Officer at the window
+Hostage walks and draws the paths
+Taker walks and draws the paths
+Child who talks
+Voice position
+Video call from inside
+Social media photo
+Doorbell video
+Security camera inside
+Smart home app of the owner
+Phone location history
+Officer who taps what they see on the plan
+Mistakes and lies of witnesses
+## Pairs that could break a tie
+Radar and thermal camera
+Radar and laser scan of the outside
+Radar and window laser
+Radar and router
+Radar and phones
+Radar and footsteps
+Radar and knock
+Radar and plan
+Radar and photo of the windows
+Radar and pipes seen by magnets
+Sound pushes, radar watches
+Heat pushes, radar watches
+Light pushes, sound listens
+Radio pushes, sound listens
+Mains hum moves metal, radar watches
+Passing lorry shakes walls, radar watches
+Fan moves air, radar watches the curtain
+Loudspeaker moves a door, radar watches
+Rain changes the wall, radar compares
+Officer moves outside, inside stays still
+## For each helper, the same questions
+Which hidden thing does it answer
+Which error of the radar does it not share
+How strong is the signal
+How strong is the clutter
+Range
+Time needed
+Cost
+Weight
+Noise and visibility
+Legal
+Safe
+Works at night
+Works in the heat
+Works with foam cladding
+Works with closed shutters
+Works without power in the house
+Works on the upper floor
+Works for lying people
+Smallest test with a known answer
+Number that kills it
+## Fields to steal from
+Bats
+Dolphins
+Electric fish
+Owls
+Spiders on a web
+Ants and slime mould
+Immune system
+Genome assembly
+Cryo-electron microscopy
+Crystal structure from lost phase
+Brain imaging from the scalp
+Ultrasound elastography
+Photoacoustic imaging
+PET scanners
+Full waveform inversion
+Ambient noise tomography
+Exoplanet imaging
+Radio telescopes
+Room acoustics
+Voice separation
+Codebreaking
+Forensics
+Archaeology
+Submarine sonar
+Weld testing
+Mine clearing
+Avalanche rescue
+Safe cracking
+Magic tricks
+Card games with hidden hands

@@ -1,0 +1,25 @@
+LOSS KNOWN. B 6.0 T 3.0 LEN 2.0 Q 0.5
+G501 floor -70 dB
+  rule                               shown 12.5 of 55.4 m (0.23), wrong  0.0 of 11.7 m drawn (0.00)
+     axis x at 6.15 from 11.5 to 14.4; at 4.85 from 2.1 to 4.1
+     axis y at 10.45 from 0.6 to 4.6; at 7.25 from 6.7 to 9.4
+  sides swapped, against the walls   shown  3.0 of 55.4 m (0.05), wrong 10.2 of 12.9 m drawn (0.79)
+                                     fits neither walls nor mirrored walls (clutter alone): 3.3 of 12.9 m
+G501 floor -80 dB
+  rule                               shown 16.9 of 55.4 m (0.30), wrong  9.0 of 24.8 m drawn (0.36)
+     axis x at 6.15 from 11.5 to 14.4; at 4.85 from 2.1 to 4.1; at 3.20 from 11.5 to 14.4 WRONG
+     axis y at 10.45 from 0.6 to 4.6; at 7.25 from 6.7 to 9.4; at 1.55 from 5.2 to 9.2; at 5.10 from 6.9 to 9.4 WRONG; at 6.65 from 5.9 to 9.4 WRONG
+  sides swapped, against the walls   shown  3.0 of 55.4 m (0.05), wrong 23.2 of 26.0 m drawn (0.89)
+                                     fits neither walls nor mirrored walls (clutter alone): 12.3 of 26.0 m
+G502 floor -70 dB
+  rule                               shown  7.4 of 32.7 m (0.22), wrong 15.0 of 22.4 m drawn (0.67)
+     axis x at 7.85 from 3.8 to 6.0 WRONG
+     axis y at 13.30 from 0.6 to 4.8; at 13.50 from 8.0 to 10.9 WRONG; at 2.20 from 7.2 to 10.9 WRONG; at 2.55 from 4.5 to 6.5 WRONG; at 11.40 from 8.0 to 10.9; at 4.15 from 4.5 to 6.5 WRONG; at 9.80 from 0.6 to 3.0 WRONG
+  sides swapped, against the walls   shown  0.0 of 32.7 m (0.00), wrong 22.9 of 22.9 m drawn (1.00)
+                                     fits neither walls nor mirrored walls (clutter alone): 15.5 of 22.9 m
+G502 floor -80 dB
+  rule                               shown  7.4 of 32.7 m (0.22), wrong 23.6 of 31.2 m drawn (0.76)
+     axis x at 7.85 from 3.8 to 6.0 WRONG
+     axis y at 13.30 from 0.6 to 4.8; at 14.00 from 0.6 to 4.8 WRONG; at 13.50 from 8.0 to 10.9 WRONG; at 2.55 from 4.5 to 6.5 WRONG; at 11.30 from 4.5 to 10.9 WRONG; at 2.20 from 7.2 to 10.9 WRONG; at 4.15 from 4.5 to 6.5 WRONG; at 4.50 from 7.4 to 10.9 WRONG
+  sides swapped, against the walls   shown  0.0 of 32.7 m (0.00), wrong 31.0 of 31.0 m drawn (1.00)
+                                     fits neither walls nor mirrored walls (clutter alone): 23.4 of 31.0 m

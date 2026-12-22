@@ -1,0 +1,3 @@
+# walls agent: read only. What stands on the card, which G502 scans and hollow copies are there, how long sides took.
+date; nvidia-smi --query-gpu=memory.free,memory.used,utilization.gpu --format=csv,noheader; cat /content/rays /content/ray_pass 2>/dev/null; ls -la /content/clew/data/oneside | grep -E "G502"; ls -la /content/out/results/oneside/around/profile_hollow | grep -E "G50[1-5]"; grep -E "G50[1-5]" /content/logs/jobs.log | tail -40; tail -5 /content/logs/jobs.log
+ps -eo pid,etimes,args | grep -E "around_|people_|colab_scan|gpu_test.lock" | grep -v grep | cut -c1-170; df -h /content | tail -1; ls /content; ls /content/cpu_jobs | head; cat /content/jobs.txt | head -5; grep -v " ok " /content/logs/farm.log | tail -4; echo END

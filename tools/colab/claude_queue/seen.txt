@@ -1,0 +1,64 @@
+20:13:01 B lane starts
+20:13:01 A lane starts
+20:13:01 A start low_w_v2
+20:13:01 B start down_garden
+20:16:45 B end down_garden rc=0 224s
+20:16:45 B start down_neigh
+20:22:02 A end low_w_v2 rc=0 542s
+20:22:02 A start low_w_v4
+20:27:38 B end down_neigh rc=0 653s
+20:27:38 B start fd_h1.5
+20:33:26 A end low_w_v4 rc=0 684s
+20:33:26 A start low_w_v5
+20:33:49 B end fd_h1.5 rc=0 371s
+20:33:49 B start fd_h1.2
+20:39:49 B end fd_h1.2 rc=0 360s
+20:39:49 B start fd_h0.8
+20:43:59 A end low_w_v5 rc=0 633s
+20:43:59 A start low_e_v1
+20:45:24 B end fd_h0.8 rc=0 335s
+20:45:24 B start people_near
+20:58:04 A end low_e_v1 rc=0 845s
+20:58:04 A start low_e_v1b
+20:58:04 A end low_e_v1b rc=0 0s
+20:58:04 A start g503_w
+21:05:55 A end g503_w rc=0 471s
+21:05:55 A start g503_e
+21:10:14 A end g503_e rc=0 260s
+21:10:14 A start g504_w
+21:18:48 A end g504_w rc=0 513s
+21:18:48 A start g504_e
+21:23:36 A end g504_e rc=0 289s
+21:23:36 A start g503_low_w
+21:37:30 A end g503_low_w rc=0 834s
+21:37:30 A start g503_low_e
+21:48:22 A end g503_low_e rc=0 652s
+21:48:22 A start g503_f
+21:54:01 A end g503_f rc=0 339s
+21:54:01 A start g503_b
+21:59:36 A end g503_b rc=0 335s
+21:59:36 A start g504_f
+22:04:58 A end g504_f rc=0 322s
+22:04:58 A start g504_b
+22:12:07 A end g504_b rc=0 428s
+22:12:07 A start g501_w
+22:20:47 A end g501_w rc=0 521s
+22:20:47 A start g501_e
+22:25:27 A end g501_e rc=0 280s
+22:25:27 A start g505_w
+22:34:00 A end g505_w rc=0 513s
+22:34:00 A start g505_e
+22:38:24 A end g505_e rc=0 263s
+22:38:24 A start fd_wide
+22:45:18 A end fd_wide rc=0 414s
+22:45:18 A start g501_f
+22:51:52 A end g501_f rc=0 394s
+22:51:52 A start g501_b
+22:57:38 A end g501_b rc=0 346s
+22:57:38 A start far_502_w_pole
+23:01:41 A end far_502_w_pole rc=0 244s
+23:01:41 A start far_502_f_pole
+23:05:04 B end people_near rc=-15 8380s
+23:05:04 B start wolf_far
+23:06:00 A end far_502_f_pole rc=0 258s
+23:06:00 A start far_502_f_high

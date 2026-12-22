@@ -1,0 +1,5 @@
+# upper agent: reads the turned walk of G502 west once with the frozen turned.py, processor only, one core, about 1 minute
+for i in $(seq 360); do [ -s /content/out/results/oneside/around/turned/G502_west_raw.npz -o -s /content/upper_turned/G502_west_raw.npz -o -s /content/upper_turned/data/oneside/walk_A_bnd_h_west_vG502.npz ] && break; sleep 10; done; sleep 5
+D=/content/upper_turned_read; mkdir -p $D/sim $D/results/oneside/around/profile $D/data/oneside; [ "$(readlink -f $D/sim)" = "$D/sim" ] || exit 1; cp -r /content/clew/sim/. $D/sim/; cp /content/clew/results/oneside/around/turned_in/G502_west.npz $D/results/oneside/around/profile/ || exit 1; cd $D
+sha256sum sim/lab/turned.py results/oneside/around/profile/G502_west.npz | cut -c1-16,65-; O=/content/out/results/oneside/around/turned; mkdir -p $O
+HARD=1 VILLA=G502 SIDE=west OMP_NUM_THREADS=1 PYTHONPATH=sim:sim/lab nice -n 10 python3 -W ignore sim/lab/turned.py west /content/upper_turned/data/oneside/walk_A_bnd_h_west_vG502.npz > $O/tmp_read.txt 2>&1; mv $O/tmp_read.txt $O/G502_west_read.txt; cat $O/G502_west_read.txt; date; echo END

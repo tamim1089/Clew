@@ -1,0 +1,73 @@
+Tue Dec 22 02:12:34 PM +04 2026
+G502 settings ["(8000000, '1 gamma 0 pass 0.8', '1')"] {'x': (30, 229, 70), 'y': (23, 300, 70)} true pieces {'x': 30, 'y': 23}
+G503 settings ["(8000000, '1 gamma 0 pass 0.8', '1')"] {'x': (30, 216, 70), 'y': (22, 300, 70)} true pieces {'x': 30, 'y': 22}
+G504 settings ["(8000000, '1 gamma 0 pass 0.8', '1')"] {'x': (30, 242, 70), 'y': (25, 300, 70)} true pieces {'x': 30, 'y': 24}
+G505 settings ["(8000000, '1 gamma 0 pass 0.8', '1')"] {'x': (30, 222, 70), 'y': (23, 300, 70)} true pieces {'x': 30, 'y': 22}
+=== row 2, clean 0, band 0
+WITHOUT the band features (the score that counts)
+rows and sides used, home for every villa: ['far high', 'far low', 'near high', 'near low']
+as scanned
+scan settings {'["(8000000, \'1 gamma 0 pass 0.8\', \'1\')"]'} 
+cannot tell zone (10 cm round neighbour copies): 0.0 of 207.8 real metres lie in it, they count as not shown below
+  pass 1, limit 0.3: shown 0.376, wrong 41.0 of 119 m (0.344)
+  pass 1, limit 0.5: shown 0.314, wrong 1.8 of 67 m (0.027)
+  pass 1, limit 0.7: shown 0.252, wrong 1.1 of 53 m (0.020)
+  pass 1, limit 0.8: shown 0.213, wrong 1.1 of 45 m (0.023)
+  pass 1, limit 0.9: shown 0.103, wrong 1.1 of 22 m (0.047)
+  pass 1, limit 0.95: shown 0.015, wrong 0.0 of 3 m (0.000)
+  pass 1, limit 0.97: shown 0.000, wrong 0.0 of 0 m (0.000)
+  pass 1, limit 0.98: shown 0.000, wrong 0.0 of 0 m (0.000)
+  pass 1, limit 0.99: shown 0.000, wrong 0.0 of 0 m (0.000)
+  pass 1, limit 0.995: shown 0.000, wrong 0.0 of 0 m (0.000)
+LEFT OUT pass 1, aim 0.01: shown 0.112, wrong 1.1 of 24 m (0.043); real metres outside the zone shown 0.112 | close 16 of 134 m (0.12) | other 7 of 74 m (0.10) | pair_under_0.95 0 of 10 m (0.00) | pair_0.95_1.7 0 of 23 m (0.01) | pair_1.7_2.5 0 of 28 m (0.00)
+LEFT OUT pass 1, aim 0.05: shown 0.314, wrong 1.8 of 67 m (0.027); real metres outside the zone shown 0.314 | close 28 of 134 m (0.21) | other 38 of 74 m (0.50) | pair_under_0.95 0 of 10 m (0.00) | pair_0.95_1.7 6 of 23 m (0.25) | pair_1.7_2.5 0 of 28 m (0.00)
+LEFT OUT pass 1, aim 0.2: shown 0.314, wrong 1.8 of 67 m (0.027); real metres outside the zone shown 0.314 | close 28 of 134 m (0.21) | other 38 of 74 m (0.50) | pair_under_0.95 0 of 10 m (0.00) | pair_0.95_1.7 6 of 23 m (0.25) | pair_1.7_2.5 0 of 28 m (0.00)
+  pass 2, limit 0.3: shown 0.426, wrong 81.8 of 171 m (0.478)
+  pass 2, limit 0.5: shown 0.346, wrong 28.5 of 101 m (0.283)
+  pass 2, limit 0.7: shown 0.282, wrong 6.1 of 65 m (0.094)
+  pass 2, limit 0.8: shown 0.280, wrong 1.1 of 60 m (0.018)
+  pass 2, limit 0.9: shown 0.248, wrong 0.0 of 51 m (0.000)
+  pass 2, limit 0.95: shown 0.058, wrong 0.0 of 12 m (0.000)
+  pass 2, limit 0.97: shown 0.000, wrong 0.0 of 0 m (0.000)
+  pass 2, limit 0.98: shown 0.000, wrong 0.0 of 0 m (0.000)
+  pass 2, limit 0.99: shown 0.000, wrong 0.0 of 0 m (0.000)
+  pass 2, limit 0.995: shown 0.000, wrong 0.0 of 0 m (0.000)
+LEFT OUT pass 2, aim 0.01: shown 0.255, wrong 1.1 of 54 m (0.019); real metres outside the zone shown 0.255 | close 27 of 134 m (0.20) | other 26 of 74 m (0.35) | pair_under_0.95 0 of 10 m (0.00) | pair_0.95_1.7 6 of 23 m (0.25) | pair_1.7_2.5 0 of 28 m (0.00)
+LEFT OUT pass 2, aim 0.05: shown 0.280, wrong 5.6 of 64 m (0.087); real metres outside the zone shown 0.280 | close 30 of 134 m (0.22) | other 29 of 74 m (0.38) | pair_under_0.95 0 of 10 m (0.00) | pair_0.95_1.7 6 of 23 m (0.25) | pair_1.7_2.5 0 of 28 m (0.00)
+LEFT OUT pass 2, aim 0.2: shown 0.282, wrong 6.1 of 65 m (0.094); real metres outside the zone shown 0.282 | close 30 of 134 m (0.22) | other 29 of 74 m (0.38) | pair_under_0.95 0 of 10 m (0.00) | pair_0.95_1.7 6 of 23 m (0.25) | pair_1.7_2.5 0 of 28 m (0.00)
+G502 settings ["(8000000, '1 gamma 0 pass 0.8', '1')"] {'x': (30, 229, 70), 'y': (23, 300, 70)} true pieces {'x': 30, 'y': 23}
+G503 settings ["(8000000, '1 gamma 0 pass 0.8', '1')"] {'x': (30, 216, 70), 'y': (22, 300, 70)} true pieces {'x': 30, 'y': 22}
+G504 settings ["(8000000, '1 gamma 0 pass 0.8', '1')"] {'x': (30, 242, 70), 'y': (25, 300, 70)} true pieces {'x': 30, 'y': 24}
+G505 settings ["(8000000, '1 gamma 0 pass 0.8', '1')"] {'x': (30, 222, 70), 'y': (23, 300, 70)} true pieces {'x': 30, 'y': 22}
+=== row 2, clean 1, band 0
+WITHOUT the band features (the score that counts)
+rows and sides used, home for every villa: ['far high', 'far low', 'near high', 'near low']
+cleaned
+scan settings {'["(8000000, \'1 gamma 0 pass 0.8\', \'1\')"]'} 
+cannot tell zone (10 cm round neighbour copies): 0.0 of 207.8 real metres lie in it, they count as not shown below
+  pass 1, limit 0.3: shown 0.364, wrong 60.3 of 136 m (0.443)
+  pass 1, limit 0.5: shown 0.331, wrong 29.2 of 98 m (0.298)
+  pass 1, limit 0.7: shown 0.252, wrong 3.9 of 56 m (0.069)
+  pass 1, limit 0.8: shown 0.134, wrong 1.8 of 30 m (0.060)
+  pass 1, limit 0.9: shown 0.038, wrong 1.1 of 9 m (0.115)
+  pass 1, limit 0.95: shown 0.000, wrong 0.0 of 0 m (0.000)
+  pass 1, limit 0.97: shown 0.000, wrong 0.0 of 0 m (0.000)
+  pass 1, limit 0.98: shown 0.000, wrong 0.0 of 0 m (0.000)
+  pass 1, limit 0.99: shown 0.000, wrong 0.0 of 0 m (0.000)
+  pass 1, limit 0.995: shown 0.000, wrong 0.0 of 0 m (0.000)
+LEFT OUT pass 1, aim 0.01: shown 0.000, wrong 1.1 of 1 m (1.000); real metres outside the zone shown 0.000 | close 0 of 134 m (0.00) | other 0 of 74 m (0.00) | pair_under_0.95 0 of 10 m (0.00) | pair_0.95_1.7 0 of 23 m (0.00) | pair_1.7_2.5 0 of 28 m (0.00)
+LEFT OUT pass 1, aim 0.05: shown 0.130, wrong 3.1 of 30 m (0.104); real metres outside the zone shown 0.130 | close 22 of 134 m (0.16) | other 5 of 74 m (0.07) | pair_under_0.95 0 of 10 m (0.00) | pair_0.95_1.7 0 of 23 m (0.00) | pair_1.7_2.5 1 of 28 m (0.03)
+LEFT OUT pass 1, aim 0.2: shown 0.252, wrong 3.9 of 56 m (0.069); real metres outside the zone shown 0.252 | close 25 of 134 m (0.18) | other 28 of 74 m (0.37) | pair_under_0.95 0 of 10 m (0.00) | pair_0.95_1.7 0 of 23 m (0.00) | pair_1.7_2.5 1 of 28 m (0.03)
+  pass 2, limit 0.3: shown 0.372, wrong 61.1 of 140 m (0.437)
+  pass 2, limit 0.5: shown 0.311, wrong 26.9 of 92 m (0.292)
+  pass 2, limit 0.7: shown 0.268, wrong 18.3 of 74 m (0.246)
+  pass 2, limit 0.8: shown 0.223, wrong 10.8 of 57 m (0.188)
+  pass 2, limit 0.9: shown 0.077, wrong 0.0 of 16 m (0.000)
+  pass 2, limit 0.95: shown 0.063, wrong 0.0 of 13 m (0.000)
+  pass 2, limit 0.97: shown 0.027, wrong 0.0 of 6 m (0.000)
+  pass 2, limit 0.98: shown 0.000, wrong 0.0 of 0 m (0.000)
+  pass 2, limit 0.99: shown 0.000, wrong 0.0 of 0 m (0.000)
+  pass 2, limit 0.995: shown 0.000, wrong 0.0 of 0 m (0.000)
+LEFT OUT pass 2, aim 0.01: shown 0.138, wrong 10.6 of 39 m (0.268); real metres outside the zone shown 0.138 | close 7 of 134 m (0.06) | other 21 of 74 m (0.29) | pair_under_0.95 0 of 10 m (0.00) | pair_0.95_1.7 0 of 23 m (0.00) | pair_1.7_2.5 0 of 28 m (0.00)
+LEFT OUT pass 2, aim 0.05: shown 0.138, wrong 10.6 of 39 m (0.268); real metres outside the zone shown 0.138 | close 7 of 134 m (0.06) | other 21 of 74 m (0.29) | pair_under_0.95 0 of 10 m (0.00) | pair_0.95_1.7 0 of 23 m (0.00) | pair_1.7_2.5 0 of 28 m (0.00)
+LEFT OUT pass 2, aim 0.2: shown 0.168, wrong 17.1 of 52 m (0.326); real metres outside the zone shown 0.168 | close 14 of 134 m (0.10) | other 21 of 74 m (0.29) | pair_under_0.95 0 of 10 m (0.00) | pair_0.95_1.7 0 of 23 m (0.00) | pair_1.7_2.5 0 of 28 m (0.00)

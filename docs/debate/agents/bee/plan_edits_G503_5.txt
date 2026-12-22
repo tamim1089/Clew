@@ -1,0 +1,51 @@
+G503 walls 11 | true fit 3.27 dB | best of 200 rivals 6.61 | margin -3.34 | rival sd 0.88 | rank 128 | 0.5 ms per plan
+G503 one wall moved 0.1 m: edited plan beats the true one in 64 %, median change 0.12 dB
+G503 one wall moved 0.3 m: edited plan beats the true one in 82 %, median change 0.19 dB
+G503 one wall moved 0.7 m: edited plan beats the true one in 50 %, median change 0.12 dB
+G503 one wall moved 1.5 m: edited plan beats the true one in 45 %, median change 0.26 dB
+G503 one wall removed: beats true 45 %, change 0.14 dB
+G503 one made-up wall added: beats true 76 %, change 0.12 dB
+G503 scale 0.95: change +1.89 dB
+G503 scale 1.05: change +1.79 dB
+G503 mirrored left-right: fit 6.16 (+2.89), rank among rivals 2
+G503 mirrored front-back: fit 6.26 (+2.99), rank among rivals 2
+G503 corr(number of walls, fit) over rivals -0.04
+G503 length-weighted rank 128
+G503 side west alone: rank 114 of 201
+G503 side east alone: rank 81 of 201
+G503 side back alone: rank 100 of 201
+G503 side front alone: rank 108 of 201
+G504 walls 10 | true fit 4.85 dB | best of 200 rivals 7.47 | margin -2.62 | rival sd 1.11 | rank 19 | 0.8 ms per plan
+G504 one wall moved 0.1 m: edited plan beats the true one in 40 %, median change 0.04 dB
+G504 one wall moved 0.3 m: edited plan beats the true one in 45 %, median change 0.09 dB
+G504 one wall moved 0.7 m: edited plan beats the true one in 30 %, median change 0.19 dB
+G504 one wall moved 1.5 m: edited plan beats the true one in 30 %, median change 0.36 dB
+G504 one wall removed: beats true 50 %, change 0.22 dB
+G504 one made-up wall added: beats true 21 %, change 0.22 dB
+G504 scale 0.95: change -0.23 dB
+G504 scale 1.05: change +0.88 dB
+G504 mirrored left-right: fit 3.16 (-1.69), rank among rivals 118
+G504 mirrored front-back: fit 4.53 (-0.32), rank among rivals 29
+G504 corr(number of walls, fit) over rivals +0.01
+G504 length-weighted rank 20
+G504 side west alone: rank 106 of 201
+G504 side east alone: rank 53 of 201
+G504 side back alone: rank 18 of 201
+G504 side front alone: rank 59 of 201
+G505 walls 8 | true fit 5.21 dB | best of 200 rivals 8.88 | margin -3.67 | rival sd 1.31 | rank 98 | 0.7 ms per plan
+G505 one wall moved 0.1 m: edited plan beats the true one in 75 %, median change 0.04 dB
+G505 one wall moved 0.3 m: edited plan beats the true one in 50 %, median change 0.22 dB
+G505 one wall moved 0.7 m: edited plan beats the true one in 50 %, median change 0.26 dB
+G505 one wall moved 1.5 m: edited plan beats the true one in 62 %, median change 0.41 dB
+G505 one wall removed: beats true 62 %, change 0.14 dB
+G505 one made-up wall added: beats true 56 %, change 0.20 dB
+G505 scale 0.95: change -1.42 dB
+G505 scale 1.05: change -1.29 dB
+G505 mirrored left-right: fit 6.19 (+0.97), rank among rivals 43
+G505 mirrored front-back: fit 3.24 (-1.98), rank among rivals 189
+G505 corr(number of walls, fit) over rivals -0.07
+G505 length-weighted rank 103
+G505 side west alone: rank 30 of 201
+G505 side east alone: rank 109 of 201
+G505 side back alone: rank 103 of 201
+G505 side front alone: rank 107 of 201

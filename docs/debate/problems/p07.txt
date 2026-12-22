@@ -1,0 +1,213 @@
+# What we already know about houses
+? How much of the plan can building knowledge fill in, without inventing walls?
+! With 202 candidate plans the true plan came 1st on G502, 20th and 21st on G504 and G501, 98th and 128th on G505 and G503 (simulated, raw scans). The user hasn't decided yet whether a known plan may be used.
+## Rules of building
+Walls carry slabs
+Column grid
+Spans of 4 to 6 m
+Beams under upper walls
+Wall thickness of 20 cm outside
+Wall thickness of 10 to 20 cm inside
+Bathrooms share pipes
+Kitchen near the service door
+Shafts run through both floors
+Stairs need a fixed length
+Head room above the stairs
+Every room has a door
+Every bedroom has a window
+Corridor at least about 1 m wide
+Door sizes
+Window sizes
+Slab thickness
+Floor height
+Fire exits
+Setback from the plot line
+## How UAE villas are laid out
+Majlis near the entrance
+Separate entrance for guests
+Family living room
+Maid room near the kitchen
+Driver room outside
+Prayer room
+Guest toilet
+Master bedroom with bath and dressing room
+Bedrooms with own bath
+Roof room
+Laundry on the roof
+Outdoor kitchen
+Garage for two or more cars
+Internal courtyard
+Double height hall
+Store under the stairs
+Lift in newer villas
+Compound villas in repeated types
+Older villas with additions
+Villas split into flats
+## What is visible from outside
+Outline
+Number of floors
+Windows and their size
+Frosted window means a bathroom
+Balcony doors
+Air conditioner units and which room they serve
+Drain pipes show wet rooms
+Kitchen exhaust
+Water heater vent
+Satellite cable
+Electric meter
+Front door
+Curtains and light at night
+Roof tanks
+Stair window at half height
+Cracks or lines that show the slab
+Wall temperature
+Sound from rooms
+Cars and shoes at the door
+Neighbour villa of the same type
+## Sources of a plan
+Municipality archive
+Developer brochure
+Real estate listing
+Photos in a listing
+Virtual tour
+Building permit
+Fire department file
+Utility company file
+Security company file
+Owner or relative who draws it
+Cleaner or guard who describes it
+Neighbour with the same villa
+Earlier police visit
+Satellite photo for the outline
+Aerial photo during construction
+Street photo
+3D city model
+Insurance file
+Renovation permit
+No source at all
+## When the plan is wrong
+Room added
+Wall removed
+Wall moved
+Door closed up
+Door added
+Mirrored plan
+Turned plan
+Other type of the same compound
+Upper floor changed only
+Partition of gypsum
+Room divided for workers
+Old plan before renovation
+Scale error
+Drawing without furniture
+Drawing without door state
+Plan of the neighbour
+Plan handed in but never built
+Plan with a secret room missing
+Radar must be able to say the plan is wrong
+How many metres may differ before we reject it
+## Matching a plan to the echoes
+Predict the echoes of each plan
+Predict only strong echoes
+Compare strengths
+Compare phases
+Compare empty places too
+Fit wall material per plan
+Fit outline shift per plan
+Fit one side at a time
+Fit all sides
+Penalty for complex plans
+Chance that no plan fits
+Margin between first and second plan
+Rivals that differ by one wall
+Rivals from the same compound
+Thousands of candidate plans
+Fast screen, slow check
+Which place splits the last two plans
+Local edits of the best plan
+Mirror and turn of each plan
+False echoes that favour one plan
+## Making plans from nothing
+Grammar of rooms
+Random villa generator
+Learned plan generator
+Diffusion model on plans
+Real plan data sets from other countries
+UAE plan data that we lack
+Sampling plans that fit the echoes
+Sampling plans that fit the facade
+Keeping several answers
+Chance for each wall over all samples
+Bias to common houses
+Rare house is erased by the habit
+Radar evidence against habit
+Weight between both
+Mark of guessed walls
+Speed of the sampling
+Mixed moves: add, remove, slide a wall
+Start from the best measured walls
+Stop rule
+Proof that the generator didn't make it up
+## Solving everything together
+Walls and doors
+Walls and furniture
+Doors and people
+People and furniture
+Both floors
+Wall material and position
+Outside and inside
+Radar position and walls
+Noise level
+Scene as a graph
+Scene as a mesh
+Scene as a field
+Scene as a program
+Gradient through the ray tracer
+Search with random moves
+Constraint solver
+Message passing between parts
+Coarse to fine
+Parts that can be frozen
+Errors that spread from one part to the next
+## Honest use of prior knowledge
+Measured wall
+Wall from a rule
+Wall from a plan
+Wall from a plan, confirmed by radar
+Wall from a plan, contradicted by radar
+Wall nobody has checked
+Colour for each
+Officer must not take a guess as measured
+Score without any prior
+Score with rules only
+Score with a plan
+Score of the plan alone without radar
+Gain that radar adds to the plan
+House type never seen in training
+House with a hidden room
+Legal access to plans
+Time to get a plan at night
+Privacy of the plan
+Storage of the plan on the unit
+User decision still open
+## Tests for this part
+Average plan without radar
+Best plan by the facade only
+True plan in the list
+True plan missing from the list
+True plan with one wall moved
+True plan with one door closed
+100 rivals from the same generator
+100 rivals from another generator
+Real plan as the rival
+Radar data of another house
+Noise only
+G501 to G505 as they are
+G506 to G540 when traced
+Sealed houses last
+Rank of the true plan
+Margin in dB
+Metres right after the match
+Metres wrong after the match
+Time per house
+Failure shown as a failure

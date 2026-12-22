@@ -1,0 +1,85 @@
+
+G501: rank 21 of 202; fit true 4.91, best rival 6.95 (643), second rival 6.67; margin true-best -2.04 dB; margin 1st-2nd with true missing 0.28 dB; time 0.38 s for 202 plans
+  100 rivals, 20 draws: median rank 12, first in 0/20
+  rivals from the other generator (H, 200 plans): rank 10, best 5.83 dB; two copied real plans H541 H542 fit 2.78 3.63 dB (true 4.91)
+  west side alone: rank 69
+  east side alone: rank 28
+  back side alone: rank 81
+  front side alone: rank 45
+  inner wall 46.8 m; best plan by radar (true absent): 3.4 m right, 22.4 m wrong; average plan, no radar: 5.4 m right, 23.5 m wrong; rank-1 pick if true listed: 643 (3.4000000000000004, 22.400000000000002)
+  one wall moved 0.25 m: 16 cases, moved plan fits better in 5, change -0.11 dB median, -0.61 to +0.51
+  one wall moved 0.5 m: 16 cases, moved plan fits better in 8, change -0.09 dB median, -0.63 to +0.20
+  one wall moved 1.0 m: 16 cases, moved plan fits better in 6, change -0.26 dB median, -1.05 to +1.63
+  one doorway closed: 8 cases, change -0.06 to +0.06 dB
+== exit 0 20:24:32
+
+G502: rank 1 of 202; fit true 8.27, best rival 8.11 (681), second rival 7.85; margin true-best +0.16 dB; margin 1st-2nd with true missing 0.26 dB; time 0.29 s for 202 plans
+  100 rivals, 20 draws: median rank 1, first in 20/20
+  rivals from the other generator (H, 200 plans): rank 1, best 6.45 dB; two copied real plans H541 H542 fit 5.26 2.64 dB (true 8.27)
+  west side alone: rank 18
+  east side alone: rank 65
+  back side alone: rank 7
+  front side alone: rank 6
+  inner wall 28.1 m; best plan by radar (true absent): 8.7 m right, 37.5 m wrong; average plan, no radar: 0.0 m right, 27.8 m wrong; rank-1 pick if true listed: true (28.1, 0.0)
+  one wall moved 0.25 m: 12 cases, moved plan fits better in 3, change -0.23 dB median, -1.76 to +0.58
+  one wall moved 0.5 m: 12 cases, moved plan fits better in 2, change -0.39 dB median, -1.60 to +0.60
+  one wall moved 1.0 m: 12 cases, moved plan fits better in 2, change -0.64 dB median, -2.08 to +3.37
+  one doorway closed: 4 cases, change -0.25 to +0.02 dB
+== exit 0 20:25:27
+
+G503: rank 128 of 202; fit true 3.27, best rival 6.61 (693), second rival 6.09; margin true-best -3.34 dB; margin 1st-2nd with true missing 0.53 dB; time 0.28 s for 202 plans
+  100 rivals, 20 draws: median rank 65, first in 0/20
+  rivals from the other generator (H, 200 plans): rank 134, best 5.28 dB; two copied real plans H541 H542 fit 3.42 2.80 dB (true 3.27)
+  west side alone: rank 114
+  east side alone: rank 82
+  back side alone: rank 100
+  front side alone: rank 109
+  inner wall 49.9 m; best plan by radar (true absent): 0.0 m right, 44.1 m wrong; average plan, no radar: 4.3 m right, 22.4 m wrong; rank-1 pick if true listed: 693 (0.0, 44.1)
+  one wall moved 0.25 m: 22 cases, moved plan fits better in 18, change +0.17 dB median, -0.21 to +0.65
+  one wall moved 0.5 m: 22 cases, moved plan fits better in 16, change +0.13 dB median, -0.39 to +0.45
+  one wall moved 1.0 m: 22 cases, moved plan fits better in 8, change -0.03 dB median, -0.61 to +0.43
+  one doorway closed: 10 cases, change -0.03 to +0.12 dB
+== exit 0 20:26:17
+
+G504: rank 20 of 202; fit true 4.85, best rival 7.47 (769), second rival 6.17; margin true-best -2.62 dB; margin 1st-2nd with true missing 1.30 dB; time 0.14 s for 202 plans
+  100 rivals, 20 draws: median rank 10, first in 0/20
+  rivals from the other generator (H, 200 plans): rank 12, best 5.91 dB; two copied real plans H541 H542 fit 2.90 3.35 dB (true 4.85)
+  west side alone: rank 106
+  east side alone: rank 54
+  back side alone: rank 18
+  front side alone: rank 60
+  inner wall 51.0 m; best plan by radar (true absent): 6.9 m right, 27.6 m wrong; average plan, no radar: 0.0 m right, 28.5 m wrong; rank-1 pick if true listed: 769 (6.9, 27.6)
+  one wall moved 0.25 m: 20 cases, moved plan fits better in 9, change -0.02 dB median, -0.67 to +0.39
+  one wall moved 0.5 m: 20 cases, moved plan fits better in 11, change +0.00 dB median, -0.76 to +0.44
+  one wall moved 1.0 m: 20 cases, moved plan fits better in 8, change -0.17 dB median, -0.83 to +0.84
+  one doorway closed: 10 cases, change -0.05 to +0.15 dB
+== exit 0 20:26:37
+
+G505: rank 98 of 202; fit true 5.21, best rival 8.88 (672), second rival 8.07; margin true-best -3.67 dB; margin 1st-2nd with true missing 0.81 dB; time 0.13 s for 202 plans
+  100 rivals, 20 draws: median rank 50, first in 0/20
+  rivals from the other generator (H, 200 plans): rank 54, best 7.80 dB; two copied real plans H541 H542 fit 3.84 4.09 dB (true 5.21)
+  west side alone: rank 30
+  east side alone: rank 109
+  back side alone: rank 103
+  front side alone: rank 107
+  inner wall 47.0 m; best plan by radar (true absent): 7.8 m right, 36.8 m wrong; average plan, no radar: 5.0 m right, 22.4 m wrong; rank-1 pick if true listed: 672 (7.800000000000001, 36.800000000000004)
+  one wall moved 0.25 m: 16 cases, moved plan fits better in 8, change -0.03 dB median, -0.90 to +1.33
+  one wall moved 0.5 m: 16 cases, moved plan fits better in 4, change -0.15 dB median, -0.91 to +0.71
+  one wall moved 1.0 m: 16 cases, moved plan fits better in 8, change -0.02 dB median, -0.85 to +0.74
+  one doorway closed: 8 cases, change -0.05 to +0.17 dB
+== exit 0 20:27:02
+
+radar of house (row) against plan of house (column): rank of that plan among the 201 others
+  G501 G501:21(4.9) G502:16(5.2) G503:47(4.4) G504:37(4.7) G505:198(1.8)
+  G502 G501:135(3.8) G502:1(8.3) G503:151(3.4) G504:61(4.8) G505:151(3.5)
+  G503 G501:146(3.1) G502:6(5.4) G503:128(3.3) G504:14(4.9) G505:110(3.5)
+  G504 G501:81(3.7) G502:195(1.5) G503:24(4.7) G504:20(4.9) G505:68(3.8)
+  G505 G501:179(3.6) G502:163(4.1) G503:42(6.3) G504:67(5.7) G505:98(5.2)
+
+noise only (40 draws, G502 shapes): true plan first in 1/40, median rank 118; winner fit 2.26 dB (max 2.39); gap 1st-2nd median 0.03 dB, max 0.16
+
+single wall check, 5 houses: 43 true walls (side by side pooled per wall), 8186 wrong walls; AUC 0.65
+  limit passing 5% of wrong walls (11.9 dB): 5% of true walls confirmed
+  limit passing 1% of wrong walls (23.6 dB): 0% of true walls confirmed
+  true walls below the median wrong wall (would be 'contradicted'): 26%
+== exit 0 20:27:31

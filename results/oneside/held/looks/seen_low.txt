@@ -1,0 +1,10 @@
+=== G41 to G49 without the low antenna
+  K,LEN 0.5,s0.1 shown 0.439 luck 0.002 false 0.167  F 0.575  reach 50/30: 3  empty 0  | misplaced under 35 cm 0.019 invented 0.148
+  K,LEN 1.0,s0.1 shown 0.430 luck 0.002 false 0.161  F 0.568  reach 50/30: 4  empty 0  | misplaced under 35 cm 0.019 invented 0.143
+  K,LEN 1.5,s0.2 shown 0.384 luck 0.001 false 0.126  F 0.534  reach 50/30: 3  empty 0  | misplaced under 35 cm 0.019 invented 0.107
+  K,LEN 2.0,s0.1 shown 0.391 luck 0.001 false 0.158  F 0.534  reach 50/30: 4  empty 0  | misplaced under 35 cm 0.017 invented 0.141
+=== G41 to G49 with the low antenna
+  K,LEN 0.5,s0.1 shown 0.465 luck 0.010 false 0.459  F 0.500  reach 50/30: 0  empty 0  | misplaced under 35 cm 0.027 invented 0.432
+  K,LEN 1.0,s0.1 shown 0.454 luck 0.010 false 0.451  F 0.497  reach 50/30: 1  empty 0  | misplaced under 35 cm 0.022 invented 0.429
+  K,LEN 1.5,s0.2 shown 0.440 luck 0.007 false 0.394  F 0.510  reach 50/30: 2  empty 0  | misplaced under 35 cm 0.015 invented 0.380
+  K,LEN 2.0,s0.1 shown 0.412 luck 0.007 false 0.408  F 0.485  reach 50/30: 2  empty 0  | misplaced under 35 cm 0.020 invented 0.388

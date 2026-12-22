@@ -1,0 +1,19 @@
+  house 0: g 3.23, a 2.62, garden wall top 2.04, walls 1.43 and 2.80, 114 s | one wall: g measured +4 mm, fitted +0; n measured -29, fitted -15 | two walls: g measured +4 mm, fitted +2; n measured -29, fitted -13
+CHECK house 0 walls 1 free: first 1.0000 second 0.0000 score sum 11.928731
+CHECK house 0 walls 2 free: first 1.0000 second 1.0000 score sum 33.108786
+CHECK house 0 walls 1 tied in two groups: first 1.0000 second 0.0000 score sum 3.737925
+CHECK house 0 walls 2 tied in two groups: first 1.0000 second 1.0000 score sum 11.992143
+CHECK house 0 walls 1 tied below, free above: first 1.0000 second 0.0000 score sum 10.211013
+CHECK house 0 walls 2 tied below, free above: first 1.0000 second 1.0000 score sum 14.834989
+CHECK house 0 walls 1 same, top read 0.10 m wrong: first 1.0000 second 0.0000 score sum 10.211013
+CHECK house 0 walls 2 same, top read 0.10 m wrong: first 1.0000 second 1.0000 score sum 14.834989
+CHECK house 0 walls 1 tied, height unknown (2.57): first 1.0000 second 0.0000 score sum 5.818391
+CHECK house 0 walls 2 tied, height unknown (2.57): first 1.0000 second 1.0000 score sum 8.501509
+CHECK house 0 walls 1 ALL MEASURED: g 1 cm, n 5 cm, top 0.10 m: first 1.0000 second 0.0000 score sum 9.428841
+CHECK house 0 walls 2 ALL MEASURED: g 1 cm, n 5 cm, top 0.10 m: first 1.0000 second 1.0000 score sum 11.141136
+CHECK house 0 walls 1 only g 1 cm wrong: first 1.0000 second 0.0000 score sum 9.736237
+CHECK house 0 walls 2 only g 1 cm wrong: first 1.0000 second 1.0000 score sum 15.969724
+CHECK house 0 walls 1 g fitted; n 5 cm, top 0.10 m: first 1.0000 second 0.0000 score sum 9.612082
+CHECK house 0 walls 2 g fitted; n 5 cm, top 0.10 m: first 1.0000 second 1.0000 score sum 10.731305
+CHECK house 0 walls 1 g and n fitted; top 0.10 m: first 1.0000 second 0.0000 score sum 9.611869
+CHECK house 0 walls 2 g and n fitted; top 0.10 m: first 1.0000 second 1.0000 score sum 10.762764

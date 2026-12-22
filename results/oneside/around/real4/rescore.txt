@@ -1,0 +1,26 @@
+my scorer against theirs {'v3': (np.float64(0.8025), np.float64(0.8025)), 'v2': (np.float64(0.4852), np.float64(0.4852))}
+v3 [1.   0.41 1.   1.   0.72 0.6  0.87 0.78 1.   0.64] mean 0.803 bootstrap 95 % [0.676 0.919] t 95 % [0.655 0.95 ]
+v2 [0.65 0.04 0.9  0.88 0.51 0.   0.46 0.29 0.95 0.18] mean 0.485 bootstrap 95 % [0.277 0.694] t 95 % [0.231 0.74 ]
+difference [0.35 0.38 0.1  0.12 0.21 0.6  0.41 0.5  0.05 0.46] mean 0.317 bootstrap 95 % [0.206 0.426] t 95 % [0.183 0.451]
+sign-flip test, two-sided p = 0.001953125 better in 10 of 10
+v3 pooled metres shown 0.766 [0.644 0.892] false pooled 0.105 [0.014 0.201] false, mean of villas 0.07
+v2 pooled metres shown 0.414 [0.233 0.636] false pooled 0.064 [0.014 0.118] false, mean of villas 0.045
+damp dB [2.54 5.95 0.   0.   0.   2.8  5.64 0.   0.   0.  ] dry 0.857 damp 0.721
+== v3
+ truth at 2.7 m (above the doors) | shown by tolerance {0.05: 0.766, 0.1: 0.803, 0.15: 0.806, 0.3: 0.806} | false, furniture excused / not [0.105, 0.11]
+ truth at 1.0 m (doorways are holes) | shown by tolerance {0.05: 0.772, 0.1: 0.809, 0.15: 0.814, 0.3: 0.814} | false, furniture excused / not [0.271, 0.283]
+ x walls, y walls shown (pooled) [0.816, 0.713]
+ whole walls with 50% of their length: [28 42] mean over villas 0.745
+ whole walls with 80% of their length: [28 42] mean over villas 0.745
+ another villa's plan scored on this villa (luck): 0.045
+ tidy.score, raw runs: shown mean 0.810, wrong 37.4 of 306.7 m = 0.122
+ tidy.score, tidy: shown mean 0.804, wrong 25.7 of 277.6 m = 0.093
+== v2
+ truth at 2.7 m (above the doors) | shown by tolerance {0.05: 0.436, 0.1: 0.485, 0.15: 0.497, 0.3: 0.499} | false, furniture excused / not [0.064, 0.064]
+ truth at 1.0 m (doorways are holes) | shown by tolerance {0.05: 0.457, 0.1: 0.508, 0.15: 0.521, 0.3: 0.523} | false, furniture excused / not [0.224, 0.23]
+ x walls, y walls shown (pooled) [0.5, 0.323]
+ whole walls with 50% of their length: [15 42] mean over villas 0.455
+ whole walls with 80% of their length: [11 42] mean over villas 0.345
+ another villa's plan scored on this villa (luck): 0.023
+ tidy.score, raw runs: shown mean 0.516, wrong 11.8 of 150.8 m = 0.078
+ tidy.score, tidy: shown mean 0.504, wrong 0.0 of 134.3 m = 0.000

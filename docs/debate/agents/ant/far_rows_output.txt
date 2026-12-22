@@ -1,0 +1,17 @@
+ground 1 mm rough, 1.6 GHz, cos 0.14: loses 0.000 dB
+ground 1 mm rough, 4.8 GHz, cos 0.14: loses 0.003 dB
+ground 5 mm rough, 1.6 GHz, cos 0.14: loses 0.010 dB
+ground 5 mm rough, 4.8 GHz, cos 0.14: loses 0.087 dB
+air (25, 0.5) to (40, 0.5): 3.3 mm on a 54 m there-and-back path, 13 deg at 3.2 GHz, 19 deg at 4.8
+air (35, 0.2) to (35, 0.8): 7.1 mm on a 54 m there-and-back path, 27 deg at 3.2 GHz, 41 deg at 4.8
+antenna 2.3 m, body at 1 m height 0 m inside: line passes over the garden wall in 0 of 40 villas
+antenna 2.3 m, body at 1 m height 3 m inside: line passes over the garden wall in 0 of 40 villas
+antenna 2.8 m, body at 1 m height 0 m inside: line passes over the garden wall in 0 of 40 villas
+antenna 2.8 m, body at 1 m height 3 m inside: line passes over the garden wall in 0 of 40 villas
+antenna 4.5 m, body at 1 m height 0 m inside: line passes over the garden wall in 0 of 40 villas
+antenna 4.5 m, body at 1 m height 3 m inside: line passes over the garden wall in 0 of 40 villas
+antenna 6.0 m, body at 1 m height 0 m inside: line passes over the garden wall in 0 of 40 villas
+antenna 6.0 m, body at 1 m height 3 m inside: line passes over the garden wall in 6 of 40 villas
+antenna 9.0 m, body at 1 m height 0 m inside: line passes over the garden wall in 2 of 40 villas
+antenna 9.0 m, body at 1 m height 3 m inside: line passes over the garden wall in 36 of 40 villas
+median garden wall 2.44 m stands 1.08 m above that line: one-way bend loss 21 dB at 3.2 GHz (knife edge, ITU-R P.526)

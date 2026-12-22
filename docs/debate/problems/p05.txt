@@ -1,0 +1,244 @@
+# Doors, stairs and furniture
+? How do we find each doorway, tell open from shut, and place each object with its type and size?
+! Frozen doorway test, run by Gemini today with the true walls given: open doors score 0.71, shut doors 0.65 to 0.72 (0.5 is chance), and at best 1 mark in 3 is right (simulated, 4 villas). Furniture has no valid number.
+## Doorways as objects
+Opening in a block wall
+Opening in a gypsum wall
+Width of 0.7 to 1.0 m
+Double doors
+Sliding doors
+Pocket doors
+Folding doors
+Arches without a door
+Glass doors
+Steel doors
+Bathroom doors
+Front door
+Garden doors
+Garage door to the house
+Kitchen hatch
+Curtain instead of a door
+Door behind a door
+Two doors side by side
+Door in a corner
+Door at the end of a corridor
+## Door states
+Open at 90 degrees
+Open against the wall
+Half open
+Open by a hand width
+Shut
+Shut and locked
+Leaf in front of a wardrobe
+Leaf that touches a person behind it
+Door that moves in the draught
+Door opened during the scan
+Double door with one leaf open
+Sliding door half way
+Lift door
+Barricaded door
+Door with a chair behind it
+Door with a person behind it
+Broken door
+Missing leaf
+Shutter down
+State we cannot tell, shown as unknown
+## Marks of a doorway in the echo
+Gap in the wall echo
+Two free wall ends
+Frame of steel
+Frame of wood
+Frame of aluminium
+Lintel over the opening
+Difference between low row and a row above the door
+Leaf as a flat thin plate
+Leaf seen along its edge
+Handle and lock
+Hinge side
+Two faces of the leaf, 4 cm apart
+Hollow leaf against solid leaf
+View through the opening to the next wall
+Louder things behind the opening
+Loss through a shut leaf
+Threshold strip on the floor
+Change of polarisation at the vertical edge
+Frequency shape of the leaf
+Room resonance that changes when open
+## What imitates or hides a doorway
+Deaf piece of wall
+Furniture in front of the wall
+Mirror on the wall
+Window in the outer wall
+Niche
+Column
+Wardrobe door
+Fridge
+Pipe shaft
+Crossing wall behind
+Shut door that is as loud as the wall
+False echo crossing the wall line
+Row end
+Wall end drawn too early
+Wrong wall position
+Wrong wall thickness
+Door opposite another door
+Angled view that never sees the gap
+Simulator that makes shut leaves too loud from the side
+Two doors within one cell
+## Finding doors without radar echoes
+People who walk through
+Path of a person from room to room
+Sound that passes
+Air pressure change
+Light under a door through a window
+Heat on the facade
+Router signal that changes
+Building rules: every room needs a door
+Door width standards
+Doors near corners
+Bathroom doors on corridors
+Same place on both floors
+Plan type of the developer
+Fire rules for exits
+Swing direction rules
+Habit: bedroom doors shut at night
+Habit: majlis door open for guests
+Officer hears a door
+Camera through a window
+Known plan
+## Stairs and links between floors
+Straight stairs
+Stairs with a landing
+Spiral stairs
+Steel stairs
+Concrete steps with tiles
+Repeated echo from equal steps
+Slanted slab under the steps
+Storage under the stairs
+Rail of steel or glass
+Void above the stairs
+Wall along the stairs
+Stair start and end
+Which floor a person on the stairs is on
+Lift shaft
+Lift car position
+Roof exit
+Basement stairs
+Outside stairs
+Stairs in the middle of the house
+Second stairs for staff
+## Furniture types
+Sofa
+Armchair
+Floor seating in a majlis
+Coffee table
+Dining table
+Dining chair
+Bed, single and double
+Bunk bed
+Cot
+Bedside table
+Wardrobe
+Chest of drawers
+Desk
+Office chair
+Bookcase
+TV and its stand
+Fridge
+Oven and cooker
+Washing machine
+Kitchen cabinets
+Kitchen island
+Sink
+Bathtub
+Shower screen
+Toilet
+Water heater
+Mirror
+Carpet
+Lamp
+Indoor plant
+## Properties to report
+Place
+Turn
+Length
+Width
+Height
+Type
+Material
+Can a person hide behind it
+Can a person hide in it
+Can it stop a bullet
+Does it block a door
+Does it block a window
+Can it burn
+Can it fall
+Is it moved since the last scan
+Is it one object or two
+Chance that it is real
+Chance of its type
+Which places saw it
+What it hides
+## Echo of objects
+Metal frame
+Springs in a mattress
+Screws and hinges
+Wood boards
+Glass top
+Marble top
+Foam that is nearly transparent
+Books and paper
+Water in a tank or aquarium
+Flat side that mirrors
+Round side
+Legs
+Gap to the wall
+Gap to the floor
+Corner with the floor
+Corner with the wall
+Shadow behind
+Delay of the wall behind
+Wet towels
+Boxes and clothes
+## Ways to recognise an object
+Fit of known sizes
+Library of echo shapes
+Shape from many sides
+Outline from shadows
+Height from two rows
+Metal from polarisation
+Resonance of legs and frames
+Learning from simulated rooms
+Room type suggests objects
+Objects suggest room type
+Walls suggest places
+Free floor suggests places
+Small set of common sizes
+IKEA style catalogues
+Two objects explained as one
+One object explained as two
+Person standing still taken as a lamp
+Lamp taken as a person
+Object against the wall lost in the wall echo
+Object in the middle of the room
+## Scoring and proof
+Doorway found within 0.4 m
+Open or shut right
+Unknown counted fairly
+Doors in walls we did not find
+True walls given or not
+Object counted when 50 % overlaps
+Type right
+Size within 20 %
+Small objects left out or not
+Score weighted by danger
+Hidden objects left out or not
+Objects per house
+Villas with open doors in the test
+Only two test villas have open doors
+Balance of open and shut
+Chance level written next to each score
+Simulated leaf loudness checked in a yard
+One real door measured from outside
+One real sofa measured through a block wall
+Final test on the sealed houses

@@ -1,0 +1,2 @@
+date +%T; nvidia-smi --query-gpu=memory.used,memory.free --format=csv,noheader; nvidia-smi --query-compute-apps=pid,used_memory --format=csv,noheader; ps -eo pid,etimes,args | grep -E "gpu_test.lock|corner_rays|around|people_v4" | grep -v grep | cut -c1-150
+cd /content; find /content -maxdepth 5 -name "*.log" -mmin -20 2>/dev/null | head -20 | while read f; do echo "$f $(grep -ciE 'out of memory|exhausted|Traceback' $f) | $(tail -c 200 $f | tr '\n' ' ')"; done; echo END

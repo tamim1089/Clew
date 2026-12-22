@@ -1,0 +1,197 @@
+{
+ "A_bnd chest+raised": {
+  "per_wall": {
+   "0.0": 1.0,
+   "5.0": 0.4,
+   "12.0": 0.16
+  },
+  "wall_ghost": 0.06,
+  "wall_bins": 656,
+  "scene_ghost": 0.278,
+  "objects": [
+   "P1_standing_majlis",
+   "P3_lying_maid_bed",
+   "maid_bed",
+   "maid_wardrobe",
+   "majlis_sofa_long",
+   "majlis_sofa_side",
+   "majlis_tv",
+   "shoes_hall",
+   "step",
+   "washing_machine"
+  ]
+ },
+ "A_bnd_dir chest+raised": {
+  "per_wall": {
+   "0.0": 1.0,
+   "5.0": 0.58,
+   "12.0": 0.17
+  },
+  "wall_ghost": 0.33,
+  "wall_bins": 1070,
+  "scene_ghost": 0.382,
+  "objects": [
+   "P1_standing_majlis",
+   "maid_wardrobe",
+   "majlis_sofa_long",
+   "majlis_sofa_side",
+   "majlis_table",
+   "shoes_hall",
+   "step"
+  ]
+ },
+ "A_nob chest+raised": {
+  "per_wall": {
+   "0.0": 1.0,
+   "5.0": 0.86,
+   "12.0": 0.18
+  },
+  "wall_ghost": 0.34,
+  "wall_bins": 1192,
+  "scene_ghost": 0.523,
+  "objects": [
+   "P1_standing_majlis",
+   "P2_walking_living",
+   "P3_lying_maid_bed",
+   "bookshelf",
+   "cat_living",
+   "chair_metal_1",
+   "chair_metal_2",
+   "dining_table",
+   "fridge",
+   "kitchen_island",
+   "living_sofa",
+   "maid_bed",
+   "maid_wardrobe",
+   "majlis_sofa_long",
+   "majlis_sofa_side",
+   "majlis_table",
+   "majlis_tv",
+   "oven",
+   "shoes_hall",
+   "step"
+  ]
+ },
+ "A_nob_dir chest+raised": {
+  "per_wall": {
+   "0.0": 1.0,
+   "5.0": 0.87,
+   "12.0": 0.18
+  },
+  "wall_ghost": 0.59,
+  "wall_bins": 2292,
+  "scene_ghost": 0.544,
+  "objects": [
+   "P1_standing_majlis",
+   "P2_walking_living",
+   "P3_lying_maid_bed",
+   "bookshelf",
+   "cat_living",
+   "chair_metal_1",
+   "chair_metal_2",
+   "dining_table",
+   "fridge",
+   "kitchen_island",
+   "living_sofa",
+   "maid_bed",
+   "maid_wardrobe",
+   "majlis_sofa_long",
+   "majlis_sofa_side",
+   "majlis_table",
+   "majlis_tv",
+   "shoes_hall",
+   "step"
+  ]
+ },
+ "A_bnd_mast (3.0,)": {
+  "per_wall": {
+   "0.0": 1.0,
+   "5.0": 0.51,
+   "12.0": 0.0
+  },
+  "wall_ghost": 0.66,
+  "wall_bins": 2240,
+  "scene_ghost": 0.59,
+  "objects": [
+   "P1_standing_majlis",
+   "P2_walking_living",
+   "P3_lying_maid_bed",
+   "bookshelf",
+   "cat_living",
+   "chair_metal_1",
+   "dining_table",
+   "fridge",
+   "kitchen_island",
+   "maid_bed",
+   "maid_wardrobe",
+   "majlis_sofa_long",
+   "majlis_sofa_side",
+   "majlis_table",
+   "majlis_tv",
+   "shoes_hall",
+   "step",
+   "washing_machine"
+  ]
+ },
+ "A_bnd_mast_dir (3.0,)": {
+  "per_wall": {
+   "0.0": 1.0,
+   "5.0": 0.62,
+   "12.0": 0.0
+  },
+  "wall_ghost": 0.68,
+  "wall_bins": 2480,
+  "scene_ghost": 0.582,
+  "objects": [
+   "P1_standing_majlis",
+   "P3_lying_maid_bed",
+   "bookshelf",
+   "cat_living",
+   "chair_metal_1",
+   "chair_metal_2",
+   "dining_table",
+   "fridge",
+   "kitchen_island",
+   "maid_bed",
+   "maid_wardrobe",
+   "majlis_sofa_long",
+   "majlis_sofa_side",
+   "majlis_table",
+   "majlis_tv",
+   "shoes_hall",
+   "step"
+  ]
+ },
+ "A_bnd_mast (4.6,)": {
+  "per_wall": {
+   "0.0": 1.0,
+   "6.0": 0.98,
+   "12.0": 0.26
+  },
+  "wall_ghost": 0.68,
+  "wall_bins": 3234,
+  "scene_ghost": 0.78,
+  "objects": [
+   "P4_standing_up",
+   "bed_up_1",
+   "bed_up_2",
+   "wardrobe_up_1"
+  ]
+ },
+ "A_bnd_mast_dir (4.6,)": {
+  "per_wall": {
+   "0.0": 1.0,
+   "6.0": 0.99,
+   "12.0": 0.27
+  },
+  "wall_ghost": 0.65,
+  "wall_bins": 2909,
+  "scene_ghost": 0.716,
+  "objects": [
+   "P4_standing_up",
+   "bed_up_1",
+   "bed_up_2",
+   "wardrobe_up_1"
+  ]
+ }
+}

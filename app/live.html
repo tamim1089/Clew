@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clew: how old is each part of the picture</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: #111; font: 17px/1.4 "Times New Roman", "Liberation Serif", serif; padding: 12px; }
+  h1 { font-size: 22px; line-height: 1.25; font-weight: 600; margin: 0 0 10px; max-width: 60em; }
+  button { font: inherit; color: #111; background: #fff; border: 1px solid #111; min-height: 44px; padding: 0 8px; cursor: pointer; }
+  .seg { display: flex; flex-wrap: wrap; margin-bottom: 8px; }
+  .seg button { margin: 0 -1px -1px 0; }
+  .seg button[aria-pressed="true"] { font-weight: 700; box-shadow: inset 0 -4px 0 #111; }
+  #man { background: #111; color: #fff; font-weight: 600; width: 100%; max-width: 22em; margin-bottom: 8px; }
+  :focus-visible { outline: 3px solid #111; outline-offset: 2px; }
+  canvas { display: block; width: 100%; }
+  #house { touch-action: pan-y; cursor: grab; }
+  p { margin: 0 0 10px; max-width: 60em; }
+  .key { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 8px 0 12px; }
+  .key span { display: flex; align-items: center; gap: 6px; }
+  .key i { width: 22px; height: 16px; border: 1px solid #111; display: inline-block; }
+  .k-red { background: #b3001b; }
+  .k-grey { background: repeating-linear-gradient(45deg, #ddd 0 4px, #555 4px 5.5px); }
+  .k-wall { background: #111; }
+  .k-thing { background: #fff; border-width: 3px !important; }
+  #tap { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; border-top: 2px solid #111; padding: 10px 12px; }
+  #tap[hidden] { display: none; }
+  #tap p { margin: 0 0 2px; }
+  #close { float: right; margin-left: 8px; }
+  summary { cursor: pointer; min-height: 44px; line-height: 44px; text-decoration: underline; }
+  @media (min-width: 900px) {
+    body { padding: 20px 28px; }
+    main { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 0 28px; align-items: start; }
+    #tap { left: 28px; right: auto; bottom: 20px; width: 360px; border: 2px solid #111; }
+  }
+</style>
+</head>
+<body>
+<h1 id="line" aria-live="polite">Loading</h1>
+<main>
+  <div>
+    <div class="seg" id="layers" role="group" aria-label="Show"></div>
+    <canvas id="house" role="img" aria-label="3D block picture of the villa. Red blocks are out of date, crossed grey blocks are not searched. Tap a block for its age."></canvas>
+  </div>
+  <div>
+    <button id="man" type="button"></button>
+    <div class="seg" id="speed" role="group" aria-label="Demo clock speed"></div>
+    <canvas id="map" role="img" aria-label="Map from above: the two men 20 metres outside the garden wall"></canvas>
+    <div class="key">
+      <span><i class="k-red"></i>out of date</span>
+      <span><i class="k-grey"></i>not searched</span>
+      <span><i></i>searched, fresh</span>
+      <span><i class="k-wall"></i>maybe a wall</span>
+      <span><i class="k-thing"></i>maybe a thing</span>
+    </div>
+    <p>Drag the house to turn it.</p>
+    <p id="source"></p>
+    <details>
+      <summary>Why each kind goes out of date when it does</summary>
+      <p><b>People, 5 seconds.</b> A person walking covers about 6 metres in that time, one room. Hearing someone who keeps still takes about 2 minutes of listening, so even a new mark is old.</p>
+      <p><b>Doors, 1 minute.</b> A door opens or shuts in a couple of seconds. A minute is the longest we would trust one.</p>
+      <p><b>Furniture, 30 minutes.</b> It is moved rarely, but it can be dragged across a door.</p>
+      <p><b>Garden, 1 minute.</b> A gate opens and a car drives off within that time. The garden wall itself stays put.</p>
+      <p><b>Walls, 2 hours.</b> They do not move. After 2 hours the picture is from an earlier visit and should be checked again.</p>
+      <p>These five limits are our choice. No officer has tried them.</p>
+    </details>
+  </div>
+</main>
+<div id="tap" hidden><button id="close" type="button">Close</button><div id="tapText"></div></div>
+
+<script id="data" type="application/json">/*DATA*/{"name":"G503","practice":true,"dist":1,"house":{"depth":10.8,"width":15},"gaps":{"front":2.39,"west":2.26,"east":2.62,"back":2.42},"floors":[{"searched":{"walls":true,"furniture":true,"doors":false,"people":false},"walls":[{"from":[4.2,6.75],"sure":"maybe","to":[4.2,10.25]},{"from":[5.4,0.45],"sure":"maybe","to":[5.4,4.85]},{"from":[10.02,0.45],"sure":"maybe","to":[10.02,4.85]},{"from":[12.12,5.65],"sure":"maybe","to":[12.12,10.25]},{"from":[5.45,4.98],"sure":"maybe","to":[9.85,4.98]},{"from":[10.35,4.86],"sure":"maybe","to":[14.45,4.86]},{"from":[2.05,5.1],"sure":"maybe","to":[4.85,5.1]},{"from":[0.45,6.42],"sure":"maybe","to":[5.75,6.42]},{"from":[8.35,7.26],"sure":"maybe","to":[9.75,7.26]}],"boxes":[{"d":0.64,"sure":"maybe","w":0.5,"x":3.45,"y":9.12},{"d":0.4,"sure":"maybe","w":0.5,"x":4.15,"y":3.6},{"d":1.92,"sure":"maybe","w":0.5,"x":0.95,"y":7.92},{"d":0.88,"sure":"maybe","w":0.5,"x":1.2,"y":1.76},{"d":0.32,"sure":"maybe","w":0.5,"x":13.0,"y":8.16},{"d":0.48,"sure":"maybe","w":0.5,"x":13.0,"y":7.28},{"d":0.56,"sure":"maybe","w":0.5,"x":12.5,"y":7.28},{"d":0.24,"sure":"maybe","w":0.5,"x":11.95,"y":1.44}],"doors":[],"people":[],"notSearched":[{"d":0.5,"w":15,"x":0,"y":0},{"d":0.5,"w":15,"x":0,"y":10.3}]},{"searched":{"walls":false,"furniture":false,"doors":false,"people":false},"walls":[],"boxes":[],"doors":[],"people":[],"notSearched":[]}],"garden":{"searched":false,"items":[]}}/*END*/</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent.replace(/\/\*(DATA|END)\*\//g, ""));
+const W = D.house.width, H = D.house.depth, G = D.gaps, OUT = 20;          // metres
+const KINDS = ["people", "doors", "garden", "furniture", "walls"];
+const LAYERS = [["all", "Everything"], ["walls", "Walls"], ["furniture", "Furniture"], ["doors", "Doors"], ["people", "People"], ["garden", "Garden"]];
+const LIMIT = { people: 5, doors: 60, garden: 60, furniture: 1800, walls: 7200 };   // seconds
+let now = 0, speed = 10, layer = "all", lost = true, yaw = innerWidth < 900 ? -0.2 : -0.42, tilt = 0.92, picked = null;
+
+// ---- blocks of about 1 m; block edges follow the strips a result file says it did not search
+function edges(from, to, marks, step) {
+  const e = [...new Set([from, to, ...marks.filter(v => v > from && v < to)])].sort((a, b) => a - b), out = [from];
+  for (let i = 1; i < e.length; i++) {
+    const n = Math.max(1, Math.round((e[i] - e[i - 1]) / step));
+    for (let k = 1; k <= n; k++) out.push(e[i - 1] + (e[i] - e[i - 1]) * k / n);
+  }
+  return out;
+}
+const cells = [];
+function block(floor, garden, x0, x1, y0, y1, looked) {
+  const c = { floor, garden, x0, x1, y0, y1, t: {} };
+  for (const k of KINDS) c.t[k] = looked[k] ? 0 : null;
+  cells.push(c);
+}
+D.floors.forEach((f, floor) => {
+  const xs = edges(0, W, f.notSearched.flatMap(r => [r.x, r.x + r.w]), 1), ys = edges(0, H, f.notSearched.flatMap(r => [r.y, r.y + r.d]), 1);
+  for (let j = 1; j < ys.length; j++)
+    for (let i = 1; i < xs.length; i++) {
+      const cx = (xs[i - 1] + xs[i]) / 2, cy = (ys[j - 1] + ys[j]) / 2;
+      const out = f.notSearched.some(r => cx > r.x && cx < r.x + r.w && cy > r.y && cy < r.y + r.d);
+      block(floor, false, xs[i - 1], xs[i], ys[j - 1], ys[j], out ? {} : f.searched);
+    }
+});
+for (const [x0, x1, y0, y1] of [[-G.west, W + G.east, -G.front, 0], [-G.west, W + G.east, H, H + G.back], [-G.west, 0, 0, H], [W, W + G.east, 0, H]]) {
+  const xs = edges(x0, x1, [0, W], 2.5), ys = edges(y0, y1, [], 2.5);
+  for (let j = 1; j < ys.length; j++)
+    for (let i = 1; i < xs.length; i++) block(0, true, xs[i - 1], xs[i], ys[j - 1], ys[j], { garden: D.garden.searched });
+}
+const cellAt = (floor, x, y) => {                          // the block that holds a point, or the nearest one
+  const mine = cells.filter(c => c.floor === floor);
+  return mine.find(c => x >= c.x0 && x < c.x1 && y >= c.y0 && y < c.y1) ||
+         mine.reduce((a, c) => Math.hypot((c.x0 + c.x1) / 2 - x, (c.y0 + c.y1) / 2 - y) < Math.hypot((a.x0 + a.x1) / 2 - x, (a.y0 + a.y1) / 2 - y) ? c : a);
+};
+
+// ---- found things only, straight from the result file
+const things = [];
+function add(floor, kind, x0, x1, y0, y1, h, word) { things.push({ floor, kind, x0, x1, y0, y1, h, word, cell: cellAt(floor, (x0 + x1) / 2, (y0 + y1) / 2) }); }
+function line(floor, kind, from, to, h, thick, word) {     // a line cut into block lengths, so each piece has its own age
+  const [ax, ay] = from, [bx, by] = to, n = Math.max(1, Math.round(Math.hypot(bx - ax, by - ay))), flat = Math.abs(by - ay) < Math.abs(bx - ax);
+  for (let i = 0; i < n; i++) {
+    const x = [ax + (bx - ax) * i / n, ax + (bx - ax) * (i + 1) / n], y = [ay + (by - ay) * i / n, ay + (by - ay) * (i + 1) / n];
+    add(floor, kind, Math.min(...x) - (flat ? 0 : thick), Math.max(...x) + (flat ? 0 : thick), Math.min(...y) - (flat ? thick : 0), Math.max(...y) + (flat ? thick : 0), h, i === Math.floor(n / 2) ? word : "");
+  }
+}
+D.floors.forEach((f, floor) => {
+  for (const w of f.walls) line(floor, "walls", w.from, w.to, 1.3, .09, w.floor === "floor not known" ? "floor?" : "");
+  for (const q of f.doors) line(floor, "doors", q.from, q.to, .9, .05, "door?");
+  for (const q of f.boxes) add(floor, "furniture", q.x, q.x + q.w, q.y, q.y + q.d, .6, "");
+  for (const q of f.people) add(floor, "people", q.at[0] - .25, q.at[0] + .25, q.at[1] - .25, q.at[1] + .25, 1.6, q.sure === "heard" ? "person" : "person?");
+});
+for (const q of D.garden.items) {
+  if (q.kind === "wall") line(0, "garden", q.from, q.to, 1.0, .12, "garden wall?");
+  else add(0, "garden", q.x, q.x + q.w, q.y, q.y + q.d, q.kind === "car" ? 1.0 : 1.2, q.kind + "?");
+}
+
+// ---- the two men: each paces one half of a loop 20 m outside the garden wall
+const L = -G.west - OUT, R = W + G.east + OUT, F = -G.front - OUT, B = H + G.back + OUT;
+const paths = [ [[L, H / 2], [L, F], [R, F], [R, H / 2]], [[R, H / 2], [R, B], [L, B], [L, H / 2]] ];
+const length = p => p.slice(1).reduce((s, q, i) => s + Math.hypot(q[0] - p[i][0], q[1] - p[i][1]), 0);
+function at(p, dist) {
+  const total = length(p); let d = dist % (2 * total); if (d > total) d = 2 * total - d;
+  for (let i = 1; i < p.length; i++) {
+    const [ax, ay] = p[i - 1], [bx, by] = p[i], n = Math.hypot(bx - ax, by - ay);
+    if (d <= n || i === p.length - 1) { const f = Math.min(1, d / n); return [ax + (bx - ax) * f, ay + (by - ay) * f]; }
+    d -= n;
+  }
+}
+const men = paths.map((p, i) => ({ path: p, walked: i ? 40 : 0 }));
+const aim = ([x, y]) => [Math.max(2, Math.min(W - 2, x)), Math.max(2, Math.min(H - 2, y))];   // he points at the house
+const HALFWIDE = 12 * Math.PI / 180;
+function seen(c, pos, own) {                              // demo rule: a 24 degree wedge, each man his own half of the house
+  const cx = (c.x0 + c.x1) / 2, cy = (c.y0 + c.y1) / 2;
+  if ((cy < H / 2) !== (own === 0)) return false;
+  const t = aim(pos), a = Math.atan2(cy - pos[1], cx - pos[0]) - Math.atan2(t[1] - pos[1], t[0] - pos[0]);
+  return Math.abs(Math.atan2(Math.sin(a), Math.cos(a))) <= HALFWIDE;
+}
+function measure(m, i) {
+  const pos = at(m.path, m.walked);
+  for (const c of cells) if (seen(c, pos, i)) for (const k in c.t) if (c.t[k] !== null) c.t[k] = now;   // unsearched stays unsearched
+}
+function advance(dt) {                                    // dt in demo seconds
+  for (let left = dt; left > 1e-6; left -= 2) {
+    const s = Math.min(2, left); now += s;
+    men.forEach((m, i) => { if (i === 1 && lost) return; m.walked += 1.2 * s; measure(m, i); });
+  }
+}
+// opening state: both walked for 6 minutes, then the link to man 2 was lost 40 minutes ago
+lost = false; advance(360); lost = true; advance(2400);
+
+// ---- state of a block or a found thing
+const kinds = () => layer === "all" ? Object.keys(LIMIT) : [layer];
+function state(c) {
+  const have = kinds().filter(k => c.t[k] !== null);
+  if (!have.length) return "never";
+  return have.some(k => now - c.t[k] > LIMIT[k]) ? "old" : "fresh";
+}
+const ago = s => s < 60 ? Math.round(s) + " s" : s < 3600 ? Math.floor(s / 60) + " min" : Math.floor(s / 3600) + " h " + Math.floor(s % 3600 / 60) + " min";
+const searchedAt = (k, floor) => cells.some(c => c.t[k] !== null && (floor === undefined || c.floor === floor));
+
+function headline() {
+  if (!KINDS.some(k => searchedAt(k))) return "Nothing has been searched yet. Anyone may be anywhere.";
+  const bad = [];
+  for (const k of KINDS) {
+    const old = cells.filter(c => c.t[k] !== null && now - c.t[k] > LIMIT[k]);
+    if (!old.length) continue;
+    const back = old.filter(c => (c.y0 + c.y1) / 2 > H / 2).length;
+    const where = back > old.length * .8 ? " at the back" : back < old.length * .2 ? " at the front" : "";
+    bad.push(k + where + " (" + ago(Math.max(...old.map(c => now - c.t[k]))) + ")");
+  }
+  const never = KINDS.filter(k => !searchedAt(k)).concat(searchedAt("walls", 1) || searchedAt("people", 1) ? [] : ["upstairs"]);
+  const none = ["walls", "furniture", "doors", "people", "garden"].filter(k => searchedAt(k) && !things.some(t => t.kind === k));
+  return (things.length ? (none.length ? "Searched, none found: " + none.join(", ") + ". " : "") : "Searched and nothing found. That does not mean empty. ") +
+         (bad.length ? "Out of date: " + bad.join(", ") + "." : "Nothing measured is out of date.") +
+         (never.length ? " Not looked for: " + never.join(", ") + "." : "");
+}
+
+// ---- drawing
+const cv = document.getElementById("house"), g = cv.getContext("2d"), mv = document.getElementById("map"), mg = mv.getContext("2d");
+function sizeTo(c, ctx, w, h) {
+  const r = devicePixelRatio || 1;
+  if (c.width !== Math.round(w * r) || c.height !== Math.round(h * r)) { c.width = Math.round(w * r); c.height = Math.round(h * r); c.style.height = h + "px"; }
+  ctx.setTransform(r, 0, 0, r, 0, 0); ctx.clearRect(0, 0, w, h);
+}
+function hatch(ctx) {
+  const t = document.createElement("canvas"); t.width = t.height = 7;
+  const x = t.getContext("2d"); x.fillStyle = "#dcdcdc"; x.fillRect(0, 0, 7, 7); x.strokeStyle = "#555"; x.lineWidth = 1.2;
+  x.beginPath(); x.moveTo(0, 7); x.lineTo(7, 0); x.moveTo(-1, 1); x.lineTo(1, -1); x.moveTo(6, 8); x.lineTo(8, 6); x.stroke();
+  return ctx.createPattern(t, "repeat");
+}
+const HATCH = hatch(g), RED = "#b3001b", TILT = 0.92;      // TILT: camera height, radians
+let hits = [];
+function poly(pts, fill, stroke, width) {
+  g.beginPath(); pts.forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); g.closePath();
+  if (fill) { g.fillStyle = fill; g.fill(); }
+  if (stroke) { g.strokeStyle = stroke; g.lineWidth = width || 1; g.stroke(); }
+}
+function draw() {
+  const cw = cv.clientWidth, cos = Math.cos(yaw), sin = Math.sin(yaw), sp = Math.sin(tilt), cp = Math.cos(tilt);
+  const rot = (x, y) => [(x - W / 2) * cos - (y - H / 2) * sin, (x - W / 2) * sin + (y - H / 2) * cos];
+  const plate = (l, r, f, b) => {                          // screen box, in metres, of a floor with its margin
+    const c = [[-l, -f], [W + r, -f], [W + r, H + b], [-l, H + b]].map(p => rot(...p));
+    const xs = c.map(p => p[0]), yy = c.map(p => p[1] * sp);
+    return { x0: Math.min(...xs), x1: Math.max(...xs), y0: Math.min(...yy), y1: Math.max(...yy) };
+  };
+  const garden = plate(G.west, G.east, G.front, G.back), upper = plate(0, 0, 0, 0);
+  const half = Math.max(garden.x1, -garden.x0), gh = garden.y1 - garden.y0, uh = upper.y1 - upper.y0;
+  const s = Math.min((cw - 8) / (2 * half), 23), ch = (uh + gh) * s + 84, mid = cw / 2;
+  sizeTo(cv, g, cw, ch);
+  const oy = [uh * s + 56 + garden.y1 * s, 28 + upper.y1 * s];   // upstairs sits straight above the ground floor
+  const P = (floor, x, y, z) => { const [X, Y] = rot(x, y); return [mid + X * s, oy[floor] - (Y * sp + (z || 0) * cp) * s]; };
+  const quad = (f, x0, y0, x1, y1, z) => [P(f, x0, y0, z), P(f, x1, y0, z), P(f, x1, y1, z), P(f, x0, y1, z)];
+  const corners = [[0, 0], [W, 0], [W, H], [0, H]].sort((a, b) => P(0, ...a)[0] - P(0, ...b)[0]);
+  hits = [];
+  function floorOf(f) {
+    for (const c of cells) if (c.floor === f) {
+      const st = state(c), pts = quad(f, c.x0, c.y0, c.x1, c.y1);
+      poly(pts, st === "old" ? RED : st === "never" ? HATCH : "#fff", st === "old" ? "#fff" : "#999", .8);
+      hits.push({ pts, c });
+    }
+    poly(quad(f, 0, 0, W, H), null, "#111", 2);
+    const shown = things.filter(t => t.floor === f && (layer === "all" || layer === t.kind))
+                        .sort((a, b) => rot((b.x0 + b.x1) / 2, (b.y0 + b.y1) / 2)[1] - rot((a.x0 + a.x1) / 2, (a.y0 + a.y1) / 2)[1]);
+    for (const t of shown) {
+      const old = t.cell.t[t.kind] !== null && now - t.cell.t[t.kind] > LIMIT[t.kind];
+      const top = quad(f, t.x0, t.y0, t.x1, t.y1, t.h), base = quad(f, t.x0, t.y0, t.x1, t.y1, 0);
+      const solid = t.kind === "walls" || t.kind === "people";
+      const fill = old ? RED : solid ? "#111" : "#fff", edge = old ? "#3d0009" : "#111", width = solid ? 1 : 2.2;
+      for (let i = 0; i < 4; i++) {
+        const j = (i + 1) % 4;
+        if (base[j][0] > base[i][0]) poly([base[i], base[j], top[j], top[i]], fill, edge, width);   // faces toward the viewer
+      }
+      poly(top, fill, old ? "#fff" : edge, width);
+      if (t.word) { const p = P(f, (t.x0 + t.x1) / 2, (t.y0 + t.y1) / 2, t.h); label(t.word, p[0], p[1] - 4); }
+      hits.push({ pts: top, c: t.cell });
+    }
+    if (picked && picked.floor === f) poly(quad(f, picked.x0, picked.y0, picked.x1, picked.y1, 0), null, "#111", 3.5);
+  }
+  g.textAlign = "center";
+  function label(text, x, y) {
+    g.font = "600 17px 'Times New Roman', serif"; const w = g.measureText(text).width + 8;
+    g.fillStyle = "#fff"; g.fillRect(x - w / 2, y - 15, w, 20); g.fillStyle = "#111"; g.fillText(text, x, y);
+  }
+  poly(quad(0, -G.west, -G.front, W + G.east, H + G.back), "#fff", "#111", 1);
+  floorOf(0);
+  g.setLineDash([3, 4]); g.strokeStyle = "#111"; g.lineWidth = 1;          // two corner lines tie the floors into one house
+  for (const c of [corners[0], corners[3]]) { g.beginPath(); g.moveTo(...P(0, ...c)); g.lineTo(...P(1, ...c)); g.stroke(); }
+  g.setLineDash([]);
+  floorOf(1);
+  label(searchedAt("walls", 1) || searchedAt("people", 1) ? "Upstairs" : "Upstairs: not searched", mid, oy[1] - upper.y1 * s - 8);
+  label("Ground floor and garden", mid, oy[0] - garden.y1 * s - 8);
+  const front = P(0, W / 2, -G.front, 0);
+  label("your side", front[0], Math.max(20, Math.min(front[1] + 22, ch - 4)));
+}
+function drawMap() {
+  const w = mv.clientWidth, span = R - L + 10, s = w / span, h = (B - F + 10) * s;
+  sizeTo(mv, mg, w, h);
+  const P = (x, y) => [(x - L + 5) * s, h - (y - F + 5) * s];
+  const rect = (x0, y0, x1, y1, width) => { const a = P(x0, y1), b = P(x1, y0); mg.lineWidth = width; mg.strokeRect(a[0], a[1], b[0] - a[0], b[1] - a[1]); };
+  mg.strokeStyle = "#111"; mg.fillStyle = "#111";
+  mg.setLineDash([3, 4]); rect(L, F, R, B, 1); mg.setLineDash([]);
+  rect(-G.west, -G.front, W + G.east, H + G.back, 3); rect(0, 0, W, H, 1);
+  mg.textAlign = "center"; mg.font = "15px 'Times New Roman', serif";
+  mg.fillText("house", ...P(W / 2, H / 2 - 1.5));
+  mg.textAlign = "right"; mg.fillText("20 m", ...P(W / 2 - 8, -G.front - OUT / 2)); mg.textAlign = "center";
+  mg.setLineDash([2, 3]); mg.beginPath(); mg.moveTo(...P(W / 2 - 7, -G.front)); mg.lineTo(...P(W / 2 - 7, F)); mg.stroke(); mg.setLineDash([]);
+  men.forEach((m, i) => {
+    const pos = at(m.path, m.walked), off = i === 1 && lost, p = P(...pos);
+    if (!off) {
+      const t = aim(pos), a = Math.atan2(t[1] - pos[1], t[0] - pos[0]), far = Math.hypot(t[0] - pos[0], t[1] - pos[1]) + 3;
+      mg.beginPath(); mg.moveTo(...p);
+      for (const d of [-HALFWIDE, HALFWIDE]) mg.lineTo(...P(pos[0] + far * Math.cos(a + d), pos[1] + far * Math.sin(a + d)));
+      mg.closePath(); mg.globalAlpha = .14; mg.fillStyle = "#111"; mg.fill(); mg.globalAlpha = 1; mg.lineWidth = 1; mg.stroke();
+    }
+    mg.beginPath(); mg.arc(p[0], p[1], 10, 0, 7); mg.fillStyle = off ? RED : "#111"; mg.fill();
+    mg.fillStyle = "#fff"; mg.font = "700 14px 'Times New Roman', serif"; mg.fillText(off ? "!" : i + 1, p[0], p[1] + 5);
+    mg.fillStyle = "#111"; mg.font = "15px 'Times New Roman', serif";
+    if (off) mg.fillText("man 2: link lost", p[0] - (p[0] > w - 60 ? 50 : 0), p[1] + (p[1] < 40 ? 27 : -16));
+  });
+}
+
+// ---- words, controls, tap
+function describe(c) {
+  const where = (c.garden ? "Garden" : c.floor ? "Upstairs" : "Ground floor") + ", " + ((c.y0 + c.y1) / 2 < H / 2 ? "front" : "back") + " " + ((c.x0 + c.x1) / 2 < W / 2 ? "left" : "right");
+  const rows = (c.garden ? ["garden"] : ["walls", "furniture", "doors", "people"]).map(k => {
+    const n = k === "garden" ? "Garden wall, gate, car" : k[0].toUpperCase() + k.slice(1);
+    if (c.t[k] === null) return "<p>" + n + ": not searched.</p>";
+    const age = now - c.t[k], old = age > LIMIT[k];
+    return "<p>" + (old ? "<b>" + n + ": out of date, " : n + ": ") + "measured " + ago(age) + " ago" + (old ? "</b>" : "") + " (limit " + ago(LIMIT[k]).replace(" 0 min", "") + ").</p>";
+  });
+  return "<p><b>" + where + "</b></p>" + rows.join("");
+}
+let lastText = "", lastLine = "";
+function refresh() {
+  const line = headline(); if (line !== lastLine) document.getElementById("line").textContent = lastLine = line;
+  draw(); drawMap();
+  if (picked) { const t = describe(picked); if (t !== lastText) document.getElementById("tapText").innerHTML = lastText = t; }
+}
+function choices(id, list, current, set) {
+  const box = document.getElementById(id);
+  for (const [value, name] of list) {
+    const b = document.createElement("button"); b.type = "button"; b.textContent = name; b.setAttribute("aria-pressed", value === current);
+    b.onclick = () => { set(value); [...box.children].forEach(x => x.setAttribute("aria-pressed", x === b)); refresh(); };
+    box.appendChild(b);
+  }
+}
+choices("layers", LAYERS, layer, v => layer = v);
+choices("speed", [[1, "Real time"], [10, "10 times faster"], [60, "60 times faster"]], speed, v => speed = v);
+const man = document.getElementById("man"), manText = () => man.textContent = lost ? "Bring man 2 back" : "Lose the link to man 2";
+man.onclick = () => { lost = !lost; manText(); refresh(); };
+manText();
+document.getElementById("source").textContent =
+  "Pretend house " + D.name + ", simulated" + (D.practice ? ", a practice house" : "") + ". " +
+  (things.length ? "What is drawn was found from " + D.dist + " m away. " : "The radar drew nothing here. ") + (D.dist < 20 ? "Nothing from 20 m yet. " : "") + (D.note ? D.note + " " : "") + "The two men stand for two men or two drones. Their walking and the ages are a demo, and a real radar would see less of each wedge. Heights are not measured.";
+const inside = (p, pts) => pts.reduce((odd, a, i) => { const b = pts[(i + 1) % pts.length]; return (a[1] > p[1]) !== (b[1] > p[1]) && p[0] < a[0] + (p[1] - a[1]) / (b[1] - a[1]) * (b[0] - a[0]) ? !odd : odd; }, false);
+let down = null;
+cv.addEventListener("pointerdown", e => down = { x: e.clientX, y: e.clientY, yaw, tilt, mouse: e.pointerType === "mouse", moved: false });
+addEventListener("pointermove", e => {                     // drag turns the house; a mouse can also tip it
+  if (!down) return; const dx = e.clientX - down.x, dy = e.clientY - down.y;
+  if (Math.hypot(dx, down.mouse ? dy : 0) > 6) down.moved = true;
+  if (!down.moved) return;
+  yaw = down.yaw + dx / 150;
+  if (down.mouse) tilt = Math.max(.45, Math.min(1.45, down.tilt + dy / 300));
+  refresh();
+});
+addEventListener("pointercancel", () => down = null);
+cv.addEventListener("pointerup", e => {
+  if (down && !down.moved) {
+    const r = cv.getBoundingClientRect(), p = [e.clientX - r.left, e.clientY - r.top], h = [...hits].reverse().find(x => inside(p, x.pts));
+    picked = h ? h.c : null; document.getElementById("tap").hidden = !picked; lastText = ""; refresh();
+  }
+  down = null;
+});
+addEventListener("pointerup", () => down = null);
+document.getElementById("close").onclick = () => { picked = null; document.getElementById("tap").hidden = true; refresh(); };
+addEventListener("resize", refresh);
+if (location.hash === "#tap") { picked = cellAt(0, 3.5, H - 2); document.getElementById("tap").hidden = false; }
+refresh();
+let last = performance.now();
+setInterval(() => { const t = performance.now(), dt = Math.min(1, (t - last) / 1000); last = t; advance(dt * speed); refresh(); }, 200);
+</script>
+</body>
+</html>

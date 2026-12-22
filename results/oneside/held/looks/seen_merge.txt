@@ -1,0 +1,20 @@
+=== rule C bands, no merge
+  K,LEN 0.5,s0.1 shown 0.447 luck 0.008 false 0.276  F 0.552  reach 50/30: 5  empty 1  | misplaced under 35 cm 0.163 invented 0.113
+  K,LEN 1.0,s0.1 shown 0.440 luck 0.008 false 0.271  F 0.549  reach 50/30: 5  empty 1  | misplaced under 35 cm 0.163 invented 0.108
+  K,LEN 1.5,s0.2 shown 0.395 luck 0.005 false 0.239  F 0.520  reach 50/30: 3  empty 1  | misplaced under 35 cm 0.159 invented 0.080
+  K,LEN 2.0,s0.1 shown 0.383 luck 0.007 false 0.248  F 0.508  reach 50/30: 4  empty 2  | misplaced under 35 cm 0.142 invented 0.106
+=== BANDS=3 no merge
+  K,LEN 0.5,s0.1 shown 0.430 luck 0.003 false 0.245  F 0.548  reach 50/30: 5  empty 1  | misplaced under 35 cm 0.145 invented 0.100
+  K,LEN 1.0,s0.1 shown 0.424 luck 0.003 false 0.236  F 0.545  reach 50/30: 5  empty 1  | misplaced under 35 cm 0.144 invented 0.093
+  K,LEN 1.5,s0.2 shown 0.379 luck 0.002 false 0.215  F 0.511  reach 50/30: 3  empty 1  | misplaced under 35 cm 0.151 invented 0.064
+  K,LEN 2.0,s0.1 shown 0.366 luck 0.001 false 0.206  F 0.501  reach 50/30: 4  empty 2  | misplaced under 35 cm 0.121 invented 0.085
+=== BANDS=3 merge deep
+  K,LEN 0.5,s0.1 shown 0.400 luck 0.002 false 0.157  F 0.542  reach 50/30: 6  empty 1  | misplaced under 35 cm 0.036 invented 0.121
+  K,LEN 1.0,s0.1 shown 0.395 luck 0.002 false 0.149  F 0.539  reach 50/30: 7  empty 1  | misplaced under 35 cm 0.037 invented 0.112
+  K,LEN 1.5,s0.2 shown 0.357 luck 0.001 false 0.119  F 0.508  reach 50/30: 6  empty 1  | misplaced under 35 cm 0.040 invented 0.079
+  K,LEN 2.0,s0.1 shown 0.346 luck 0.001 false 0.134  F 0.494  reach 50/30: 6  empty 2  | misplaced under 35 cm 0.040 invented 0.093
+=== BANDS=3 merge support
+  K,LEN 0.5,s0.1 shown 0.382 luck 0.002 false 0.207  F 0.516  reach 50/30: 6  empty 1  | misplaced under 35 cm 0.093 invented 0.114
+  K,LEN 1.0,s0.1 shown 0.377 luck 0.002 false 0.202  F 0.512  reach 50/30: 6  empty 1  | misplaced under 35 cm 0.096 invented 0.106
+  K,LEN 1.5,s0.2 shown 0.334 luck 0.001 false 0.181  F 0.475  reach 50/30: 3  empty 1  | misplaced under 35 cm 0.109 invented 0.073
+  K,LEN 2.0,s0.1 shown 0.329 luck 0.001 false 0.186  F 0.468  reach 50/30: 4  empty 2  | misplaced under 35 cm 0.095 invented 0.091

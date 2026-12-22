@@ -1,0 +1,15 @@
+spots by walls in front of the best side: [41]
+walker, 1 s, radio +0 dB, heard 13 dB over noise from >=1 places: 0 walls 0.95 (n 41) | all 0.95
+walker, 1 s, radio +0 dB, heard 13 dB over noise from >=2 places: 0 walls 0.76 (n 41) | all 0.76
+walker, 1 s, radio +0 dB, heard 13 dB over noise from >=3 places: 0 walls 0.68 (n 41) | all 0.68
+walker, 1 s, radio +10 dB, heard 13 dB over noise from >=1 places: 0 walls 0.98 (n 41) | all 0.98
+walker, 1 s, radio +10 dB, heard 13 dB over noise from >=2 places: 0 walls 0.90 (n 41) | all 0.90
+walker, 1 s, radio +10 dB, heard 13 dB over noise from >=3 places: 0 walls 0.88 (n 41) | all 0.88
+walker, 1 s, radio +20 dB, heard 13 dB over noise from >=1 places: 0 walls 0.98 (n 41) | all 0.98
+walker, 1 s, radio +20 dB, heard 13 dB over noise from >=2 places: 0 walls 0.98 (n 41) | all 0.98
+walker, 1 s, radio +20 dB, heard 13 dB over noise from >=3 places: 0 walls 0.93 (n 41) | all 0.93
+breathing person, 60 s, nearest mark to the true spot (v4 detector, G501):
+  16 places, 0 walls: n 60, mark within 1 m 0.85, 1 to 3 m 0.05; error of the matched: median 0.29 m, 90th 0.50 m
+  32 places, 0 walls: n 60, mark within 1 m 0.88, 1 to 3 m 0.05; error of the matched: median 0.33 m, 90th 0.57 m
+walker, 1 s, radio +0 dB, one place to one spot, heard 13 dB over noise: 0 walls 0.34 (n 408, median 5 dB)  1 walls 0.00 (n 411, median -27 dB)  2 walls 0.00 (n 262, median -55 dB)  3 walls 0.00 (n 231, median -81 dB)
+walker, 1 s, radio +20 dB, one place to one spot, heard 13 dB over noise: 0 walls 0.72 (n 408, median 25 dB)  1 walls 0.06 (n 411, median -7 dB)  2 walls 0.01 (n 262, median -35 dB)  3 walls 0.00 (n 231, median -61 dB)

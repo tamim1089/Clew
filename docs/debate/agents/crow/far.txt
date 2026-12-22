@@ -1,0 +1,20 @@
+repeater: dB under the direct echo when only one of the two trips goes by the repeater (double it if both do), same distance to the house, cable loss 0
+  antennas  2 dBi: radar-repeater  2 m:  -42.1  radar-repeater  5 m:  -50.0  radar-repeater 10 m:  -56.0  radar-repeater 20 m:  -62.1
+  antennas  6 dBi: radar-repeater  2 m:  -34.1  radar-repeater  5 m:  -42.0  radar-repeater 10 m:  -48.0  radar-repeater 20 m:  -54.1
+  antennas  9 dBi: radar-repeater  2 m:  -28.1  radar-repeater  5 m:  -36.0  radar-repeater 10 m:  -42.0  radar-repeater 20 m:  -48.1
+  antennas 15 dBi: radar-repeater  2 m:  -16.1  radar-repeater  5 m:  -24.0  radar-repeater 10 m:  -30.0  radar-repeater 20 m:  -36.1
+depth cell (m) = c/2B
+  Wi-Fi 20 MHz                 7.50
+  Wi-Fi 80 MHz                 1.88
+  Wi-Fi 160 MHz                0.94
+  our sweep 1.6 to 4.8 GHz     0.05
+phone heard from outside: margin dB over noise (20 MHz, noise figure 7 dB, so -94 dBm), 2.4 GHz, 15 dB a wall (top of the 8.3 to 15 dB block range), 0 dBi both ends
+  sends  0 dBm, 1 walls: 10 m    19  20 m    13  40 m     7
+  sends  0 dBm, 2 walls: 10 m     4  20 m    -2  40 m    -8
+  sends  0 dBm, 4 walls: 10 m   -26  20 m   -32  40 m   -38
+  sends 10 dBm, 1 walls: 10 m    29  20 m    23  40 m    17
+  sends 10 dBm, 2 walls: 10 m    14  20 m     8  40 m     2
+  sends 10 dBm, 4 walls: 10 m   -16  20 m   -22  40 m   -28
+  sends 20 dBm, 1 walls: 10 m    39  20 m    33  40 m    27
+  sends 20 dBm, 2 walls: 10 m    24  20 m    18  40 m    12
+  sends 20 dBm, 4 walls: 10 m    -6  20 m   -12  40 m   -18

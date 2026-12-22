@@ -1,0 +1,4 @@
+# walls agent, handover: ends my own job errors east if it still runs (checked by full name), nothing else.
+date; tree() { local c; for c in $(pgrep -P $1); do tree $c; done; echo $1; }; n=0
+for p in $(pgrep -fx "bash /content/cpu_jobs/done/walls_shell_errors_east.sh"); do n=1; all=$(tree $p); ps -o pid=,etimes=,args= -p $(echo $all | tr ' ' ',') | cut -c1-110; echo "ending" $all; kill $p; for c in $all; do [ $c = $p ] || kill $c 2>/dev/null; done; done; [ $n = 0 ] && echo "east is not running any more"; sleep 4
+echo "mine still running:"; ps -eo pid,etimes,args | grep -E "walls_|bare_house" | grep -v -E "grep|walls_handover_stop2" | cut -c1-140; ls -la /content/walls_shell/data/oneside/small /content/walls_shell/data/oneside/*errors*.npz | cut -c20-; tail -4 /content/walls_shell/logs/errors_east.log; echo END

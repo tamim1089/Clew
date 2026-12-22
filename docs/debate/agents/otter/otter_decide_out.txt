@@ -1,0 +1,26 @@
+gates None
+A front, stand 1.57 m, garden wall 1.82 m
+  blank wall, gate behind us   -54.4 dB (35 places)
+  blank wall, block behind us  -69.2 dB (42)
+  coated window, block behind  -74.2 dB (26)
+A back, garden wall 3.54 m: blank (np.float32(-56.66897), 111), windows (np.float32(-54.661335), 26)
+A west neighbour at 5.65 m: in front of its windows (np.float32(-57.700768), 18), its blank wall (np.float32(-59.470768), 67)
+A east neighbour at 4.15 m: in front of its windows (np.float32(-53.03675), 17), its blank wall (np.float32(-63.610756), 77)
+B 20 cm smooth two-face slab, peaks against the front face; HB_EPS 3.5 optical thickness 0.37 m
+  extra loss 0 dB: echo1 -1 echo2 -22 echo3 -42 echo4 -63 dB
+  extra loss 6 dB: echo1 -13 echo2 -46 echo3 -78 echo4 -109 dB
+C long thin cylinder against a mirror at the same distance, sqrt(a/(a+r)); beam 12(angle/65)^2 dB
+  pipe 3 cm at wall foot, row 2.0 m: shows 1.24 m inside at -30 dB against the outer wall (wall reflection -10 dB)
+  pipe 3 cm at wall foot, row 2.3 m: shows 1.51 m inside at -33 dB against the outer wall (wall reflection -10 dB)
+  wet hose 2 cm, row 2.0 m: shows 1.24 m inside at -35 dB against the outer wall (wall reflection -10 dB)
+  wet hose 2 cm, row 2.3 m: shows 1.51 m inside at -38 dB against the outer wall (wall reflection -10 dB)
+D 4 elements 8.75 cm, main beam level, null 63 deg down, errors 1 dB and 10 deg per element (200 draws)
+  1.6 GHz: null median -21 dB, 90 % of draws under -16 dB; level loss on the wall -0.5 dB
+  3.2 GHz: null median -20 dB, 90 % of draws under -15 dB; level loss on the wall -1.7 dB
+  4.8 GHz: null median -20 dB, 90 % of draws under -16 dB; level loss on the wall -0.0 dB
+row [2. 2.] window minus blank -14.6 dB
+row [2.  2.3] window minus blank -14.0 dB
+row [2.3 2.3] window minus blank -4.0 dB
+row [2.9 2.9] window minus blank -0.8 dB
+row [2.9 3.2] window minus blank -2.9 dB
+row [3.2 3.2] window minus blank 5.1 dB

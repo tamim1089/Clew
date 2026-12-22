@@ -1,0 +1,92 @@
+{
+ "status": "modelled",
+ "loss_db_one_way": {
+  "outer": 13.7,
+  "inner": 8.3,
+  "itu_glass": 2.0,
+  "lowe": 30.0
+ },
+ "reference": "villa A (6, 5) corner at 14.3 dB, dual-pol walk",
+ "corners": {
+  "A corner (6, 5) side 0.4 m, panel straight": {
+   "predicted_db_over_noise": 14.3,
+   "positions": 126,
+   "best_position": [
+    1.7,
+    -72.7
+   ]
+  },
+  "A corner (6, 5) side 0.4 m, panel chevron 40": {
+   "predicted_db_over_noise": 21.0,
+   "positions": 126,
+   "best_position": [
+    -0.1,
+    -67.8
+   ]
+  },
+  "A corner (10, 5) side 2.6 m, panel straight": {
+   "predicted_db_over_noise": 22.2,
+   "positions": 126,
+   "best_position": [
+    5.7,
+    -52.5
+   ]
+  },
+  "A corner (10, 5) side 2.6 m, panel chevron 40": {
+   "predicted_db_over_noise": 26.9,
+   "positions": 126,
+   "best_position": [
+    5.7,
+    -48.7
+   ]
+  },
+  "A corner (10, 12) side 3.0 m, panel straight": {
+   "predicted_db_over_noise": 4.1,
+   "positions": 50,
+   "best_position": [
+    1.5,
+    -83.0
+   ]
+  },
+  "A corner (10, 12) side 3.0 m, panel chevron 40": {
+   "predicted_db_over_noise": 9.7,
+   "positions": 50,
+   "best_position": [
+    -0.6,
+    -77.9
+   ]
+  },
+  "B corner (8, 6.5) side 4.1 m, panel straight": {
+   "predicted_db_over_noise": 16.3,
+   "positions": 110,
+   "best_position": [
+    2.9,
+    -72.1
+   ]
+  },
+  "B corner (8, 6.5) side 4.1 m, panel chevron 40": {
+   "predicted_db_over_noise": 23.8,
+   "positions": 110,
+   "best_position": [
+    0.4,
+    -67.2
+   ]
+  },
+  "B corner (11.5, 12) side 2.5 m, panel straight": {
+   "predicted_db_over_noise": 2.7,
+   "positions": 65,
+   "best_position": [
+    2.1,
+    -85.3
+   ]
+  },
+  "B corner (11.5, 12) side 2.5 m, panel chevron 40": {
+   "predicted_db_over_noise": 9.8,
+   "positions": 65,
+   "best_position": [
+    -0.9,
+    -79.5
+   ]
+  }
+ }
+}

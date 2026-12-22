@@ -1,0 +1,7 @@
+villas 200 | area where a standing person cannot be: median 3.8 % (walls 2.6, tall furniture 1.2)
+habit: chance of an inner wall within 0.1 m of a given place: across the width mean 0.09 max 0.17; across the depth mean 0.06 max 0.17
+inner walls on the ground floor 5/50/95 %: [6.0, 9.0, 13.0] | door width m [0.7, 0.88, 1.61] min 0.65 max 1.99 | distance between parallel inner walls m [0.25, 1.61, 4.53]
+upper inner wall metres standing within 0.15 m of a ground floor inner wall: 9 %
+phase: at 1.6 GHz a wall placed 23 mm wrong turns the echo phase by 90 degrees (two way)
+phase: at 3.2 GHz a wall placed 12 mm wrong turns the echo phase by 90 degrees (two way)
+phase: at 4.8 GHz a wall placed 8 mm wrong turns the echo phase by 90 degrees (two way)

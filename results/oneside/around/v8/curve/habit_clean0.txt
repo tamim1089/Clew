@@ -1,0 +1,11 @@
+full rule                          aim 0.05: all together shown 0.232, wrong 0.050 (2.6 of 51 m) | single: shown middle 0.26, 0.00 to 0.32; wrong middle 0.00, 0.00 to 0.13 (1 of 4 drew nothing)
+full rule                          aim 0.01: all together shown 0.232, wrong 0.050 (2.6 of 51 m) | single: shown middle 0.26, 0.00 to 0.32; wrong middle 0.00, 0.00 to 0.13 (1 of 4 drew nothing)
+a no radar                         aim 0.05: all together shown 0.000, wrong 0.000 (0.0 of 0 m) | single: shown middle 0.00, 0.00 to 0.00; wrong - (4 of 4 drew nothing)
+a no radar                         aim 0.01: all together shown 0.000, wrong 0.000 (0.0 of 0 m) | single: shown middle 0.00, 0.00 to 0.00; wrong - (4 of 4 drew nothing)
+c no depth inputs                  aim 0.05: all together shown 0.357, wrong 0.181 (16.5 of 91 m) | single: shown middle 0.33, 0.32 to 0.42; wrong middle 0.07, 0.00 to 0.55 (0 of 4 drew nothing)
+c no depth inputs                  aim 0.01: all together shown 0.125, wrong 0.046 (1.2 of 27 m) | single: shown middle 0.06, 0.00 to 0.32; wrong middle 0.00, 0.00 to 0.06 (1 of 4 drew nothing)
+b moved echo, draw 0: drawn 31 m | TRUE walls shown 0.000, wrong 1.000 | MOVED walls shown 0.115, wrong 0.243
+b moved echo, draw 1: drawn 22 m | TRUE walls shown 0.000, wrong 1.000 | MOVED walls shown 0.104, wrong 0.000
+b moved echo, draw 2: drawn 63 m | TRUE walls shown 0.001, wrong 0.994 | MOVED walls shown 0.241, wrong 0.209
+b all three draws: TRUE walls shown 0.000, wrong 0.997 | MOVED walls shown 0.154, wrong 0.179 | full rule 0.232, half of it 0.116
+100 s

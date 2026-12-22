@@ -1,0 +1,19 @@
+places per side [9, 9, 7, 7] the units [2, 6, 11, 15, 19, 23, 26, 30]
+share called a person, strict to kind | 32 x 2 min | 8 x 8 min | 8 x 20 min | 8 x 60 min
+standing, breathing only: 0.68 | 0.53 | 0.59 to 0.66 | 0.67 to 0.8
+standing, keeps still on purpose (half the movement, assumed): 0.45 | 0.33 | 0.37 to 0.45 | 0.45 to 0.61
+sitting, with movements 9.6/h, 5 dB each: 0.12 | 0.1 | 0.14 to 0.18 | 0.2 to 0.32
+sitting, with movements 9.6/h, 10 dB each: 0.19 | 0.15 | 0.2 to 0.25 | 0.27 to 0.42
+sitting, with movements 9.6/h, 15 dB each: 0.29 | 0.23 | 0.31 to 0.37 | 0.4 to 0.56
+sitting, breathing only: 0.08 | 0.07 | 0.1 to 0.12 | 0.14 to 0.24
+sitting, keeps still on purpose (half the movement, assumed): 0.04 | 0.04 | 0.05 to 0.06 | 0.06 to 0.1
+sitting, with movements 62.4/h, 5 dB each: 0.3 | 0.22 | 0.28 to 0.34 | 0.36 to 0.52
+sitting, with movements 62.4/h, 10 dB each: 0.47 | 0.35 | 0.43 to 0.5 | 0.52 to 0.67
+sitting, with movements 62.4/h, 15 dB each: 0.66 | 0.51 | 0.59 to 0.65 | 0.67 to 0.76
+sitting, breathing only: 0.08 | 0.07 | 0.1 to 0.12 | 0.14 to 0.24
+sitting, keeps still on purpose (half the movement, assumed): 0.04 | 0.04 | 0.05 to 0.06 | 0.06 to 0.1
+lying, with movements 6.8/h, 5 dB each: 0.05 | 0.07 | 0.08 to 0.1 | 0.11 to 0.17
+lying, with movements 6.8/h, 10 dB each: 0.07 | 0.08 | 0.11 to 0.14 | 0.15 to 0.24
+lying, with movements 6.8/h, 15 dB each: 0.12 | 0.12 | 0.16 to 0.21 | 0.22 to 0.36
+lying, breathing only: 0.04 | 0.06 | 0.06 to 0.08 | 0.08 to 0.14
+lying, keeps still on purpose (half the movement, assumed): 0.02 | 0.04 | 0.04 | 0.05 to 0.07

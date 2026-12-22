@@ -1,0 +1,85 @@
+{
+ "2.55_2.8": {
+  "facing_shown": 0.333,
+  "inner_shown": 0.0,
+  "inner_found": 0,
+  "inner_total": 1,
+  "back_shown": 0.0,
+  "all_wall_shown": 0.16,
+  "ghost": 1.0,
+  "dots_inside": 665,
+  "false_walls": 3,
+  "err_m": 0.02,
+  "detail": {
+   "ground": {
+    "walls": [
+     {
+      "name": "facade",
+      "y": 0.0,
+      "steps": 298,
+      "shown": 298
+     },
+     {
+      "name": "back",
+      "y": 11.153,
+      "steps": 298,
+      "shown": 0
+     },
+     {
+      "name": "g_x0",
+      "y": 7.564,
+      "steps": 298,
+      "shown": 0
+     }
+    ],
+    "false_walls": [
+     [
+      0.9,
+      1.38,
+      2.48
+     ],
+     [
+      0.9,
+      2.98,
+      5.98
+     ],
+     [
+      1.0,
+      0.08,
+      14.93
+     ]
+    ]
+   }
+  }
+ },
+ "villa": "G2",
+ "info": {
+  "beam_m": 0.57,
+  "concrete_db": 39.237,
+  "glass_db": 32.479,
+  "door_db": 4.119,
+  "ceiling_m": 3.089,
+  "garden_wall_m": 2.576,
+  "block_db": 14.795,
+  "damp_db": 6.61,
+  "eps_factor": {
+   "bnd": 1.102,
+   "out": 1.127,
+   "in": 1.063
+  },
+  "gates": [
+   [
+    1.494,
+    2.494
+   ],
+   [
+    2.993,
+    8.74
+   ]
+  ],
+  "street_m": 9.448
+ },
+ "rows": "2.55,2.8",
+ "walk_y": -3.0,
+ "status": "simulated"
+}

@@ -1,0 +1,7 @@
+10 villas ['G111', 'G112', 'G113', 'G114', 'G115', 'G116', 'G117', 'G118', 'G119', 'G120']
+new        mean 0.803  bootstrap 95 % [0.676, 0.919]  t 95 % [0.655, 0.95]  per villa [1.0, 0.41, 1.0, 1.0, 0.72, 0.6, 0.87, 0.78, 1.0, 0.64]
+old        mean 0.485  bootstrap 95 % [0.277, 0.694]  t 95 % [0.231, 0.74]  per villa [0.65, 0.04, 0.9, 0.88, 0.51, 0.0, 0.46, 0.29, 0.95, 0.18]
+difference mean 0.317  bootstrap 95 % [0.206, 0.426]  t 95 % [0.183, 0.451]  per villa [0.35, 0.38, 0.1, 0.12, 0.21, 0.6, 0.41, 0.5, 0.05, 0.46]
+sign-flip p, two-sided 0.001953125  better in 10 worse in 0
+new: false marks pooled 0.105 [0.014, 0.201], metres shown pooled 0.766 [0.644, 0.892]; without the worst villa for false 0.053
+old: false marks pooled 0.064 [0.014, 0.118], metres shown pooled 0.414 [0.233, 0.636]; without the worst villa for false 0.034

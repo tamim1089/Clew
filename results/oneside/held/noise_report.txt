@@ -1,0 +1,8 @@
+all dots, after bands and merge
+  as built                     [0.465, 0.023, 0.565] at mark 0 empty 0
+  10 times the signal energy   [0.512, 0.04, 0.607] at mark 0 empty 0
+  100 times                    [0.524, 0.051, 0.634] at mark 0 empty 0
+rule D
+  as built                     [0.357, 0.001, 0.119] at mark 6 empty 1
+  10 times the signal energy   [0.371, 0.005, 0.181] at mark 3 empty 1
+  100 times                    [0.392, 0.008, 0.227] at mark 3 empty 1

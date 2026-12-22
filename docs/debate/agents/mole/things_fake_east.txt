@@ -1,0 +1,3 @@
+seen on east : ['cushions', 'cot', 'tv', 'sink', 'shower', 'plant', 'column_w', 'column_e', 'board', 'lift', 'pipes']
+not seen: ['armchair', 'metalchair', 'bunk', 'desk', 'bath', 'lamp']
+wrote /tmp/claude-1000/s/314614984985/scratchpad/fake/mole_things_east.json 16657 bytes, /tmp/claude-1000/s/314614984985/scratchpad/fake/mole_things_east.npz 864363 bytes

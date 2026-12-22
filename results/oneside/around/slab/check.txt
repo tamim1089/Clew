@@ -1,0 +1,4 @@
+wall_out_x_0.20 1.81 m | 2.0 GHz tracer 1.020 formula 1.022 phase off +0 deg ; 4.4 GHz tracer 0.962 formula 0.961 phase off +0 deg
+wall_bnd_x_0.20 0.28 m | 2.0 GHz tracer 1.035 formula 1.036 phase off -0 deg ; 4.4 GHz tracer 1.004 formula 1.005 phase off +0 deg
+ground 2.01 m | 2.0 GHz tracer 1.013 formula 1.003 phase off +2 deg ; 4.4 GHz tracer 0.992 formula 0.999 phase off -1 deg
+6 comparisons, largest error 0.028, median 0.0018

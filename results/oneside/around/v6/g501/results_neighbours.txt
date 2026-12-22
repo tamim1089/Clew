@@ -1,0 +1,40 @@
+
+front: antenna heights [0.35, 0.5, 0.65, 2.0, 2.15, 2.3, 2.55, 2.67, 2.8]
+  true wall  4.19 m,  4.6 m long: per height 1.00 0.98 1.00 1.00 1.00 1.00 1.00 0.96 1.00 | mean 0.99
+  true wall  5.00 m, 15.0 m long: per height 0.43 0.56 0.35 0.40 0.68 0.58 0.67 0.71 0.79 | mean 0.57
+  true wall  6.28 m,  7.6 m long: per height 0.64 0.57 0.64 0.58 0.45 0.42 0.70 0.80 0.59 | mean 0.60
+  empty depths 0.5 to 9 m, same window: per height 0.62 0.65 0.60 0.59 0.52 0.47 0.52 0.50 0.47 | mean 0.55; by depth band 0.5-2 0.79, 2-4 0.74, 4-6.5 0.60, 6.5-9 0.21
+  share of the empty marks within 0.1 m (share of depth it covers = chance): garden wall copies 0.21 (0.12); layers behind the outer wall 0.05 (0.04); layers behind the copies 0.37 (0.35); copy of an inner wall by the garden wall 0.06 (0.12); layers behind an inner wall 0.10 (0.21); double of an inner wall 0.00 (0.02); neighbour house 0.00 (0.00); layers behind the neighbour copies 0.00 (0.00); any of these 0.68 (0.67)
+  full empty depths: [(1.18, 0.91, 'explained'), (2.98, 0.93, 'explained'), (3.38, 0.69, 'NOT explained'), (4.28, 0.63, 'NOT explained'), (6.03, 0.74, 'NOT explained')]
+
+west: antenna heights [0.35, 0.5, 0.65, 1.5, 1.65, 1.8, 2.0, 2.15, 2.3, 2.55, 2.67, 2.8]
+  true wall  1.65 m,  7.1 m long: per height 1.00 1.00 1.00 0.68 0.61 0.58 0.97 0.94 1.00 1.00 1.00 1.00 | mean 0.90
+  true wall  4.12 m,  5.0 m long: per height 0.88 0.88 0.56 1.00 1.00 0.74 1.00 1.00 0.98 0.98 1.00 0.80 | mean 0.90
+  true wall  6.01 m,  5.0 m long: per height 0.08 0.82 0.06 0.74 0.80 0.18 0.84 0.72 0.06 0.32 0.26 0.00 | mean 0.41
+  true wall  7.37 m,  5.8 m long: per height 0.00 0.00 0.02 0.31 0.09 0.02 0.19 0.19 0.02 0.34 0.02 0.02 | mean 0.10
+  true wall 10.44 m,  5.0 m long: per height 0.00 0.04 0.02 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | mean 0.01
+  empty depths 0.5 to 9 m, same window: per height 0.32 0.35 0.31 0.35 0.38 0.37 0.42 0.42 0.40 0.33 0.34 0.33 | mean 0.36; by depth band 0.5-2 0.75, 2-4 0.63, 4-6.5 0.31, 6.5-9 0.02
+  share of the empty marks within 0.1 m (share of depth it covers = chance): garden wall copies 0.17 (0.06); layers behind the outer wall 0.09 (0.04); layers behind the copies 0.44 (0.22); copy of an inner wall by the garden wall 0.20 (0.16); layers behind an inner wall 0.26 (0.28); double of an inner wall 0.01 (0.05); neighbour house 0.00 (0.00); layers behind the neighbour copies 0.00 (0.00); any of these 0.82 (0.62)
+  full empty depths: [(1.88, 1.0, 'explained'), (3.88, 0.82, 'NOT explained')]
+
+east: antenna heights [0.35, 0.5, 0.65, 1.5, 1.65, 1.8, 2.0, 2.15, 2.3, 2.55, 2.67, 2.8]
+  true wall  4.56 m,  5.0 m long: per height 0.84 0.82 0.62 0.96 0.94 0.66 0.98 0.96 1.00 1.00 1.00 1.00 | mean 0.90
+  true wall  7.63 m,  5.8 m long: per height 0.45 0.45 0.21 0.79 0.67 0.48 0.64 0.93 0.69 0.55 0.95 0.97 | mean 0.65
+  true wall  8.99 m,  5.0 m long: per height 0.00 0.00 0.00 0.00 0.02 0.00 0.00 0.12 0.00 0.00 0.12 0.66 | mean 0.08
+  true wall 10.88 m,  5.0 m long: per height 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | mean 0.00
+  true wall 13.35 m,  7.1 m long: per height 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | mean 0.00
+  empty depths 0.5 to 9 m, same window: per height 0.45 0.46 0.42 0.48 0.53 0.52 0.52 0.50 0.42 0.42 0.49 0.49 | mean 0.47; by depth band 0.5-2 0.76, 2-4 0.71, 4-6.5 0.45, 6.5-9 0.13
+  share of the empty marks within 0.1 m (share of depth it covers = chance): garden wall copies 0.18 (0.09); layers behind the outer wall 0.08 (0.04); layers behind the copies 0.48 (0.27); copy of an inner wall by the garden wall 0.09 (0.07); layers behind an inner wall 0.09 (0.14); double of an inner wall 0.00 (0.00); neighbour house 0.15 (0.07); layers behind the neighbour copies 0.21 (0.21); any of these 0.70 (0.56)
+  full empty depths: [(1.23, 0.8, 'explained'), (2.08, 0.99, 'explained'), (2.12, 0.99, 'explained'), (2.53, 0.9, 'explained'), (3.03, 0.7, 'NOT explained'), (4.33, 0.85, 'explained'), (4.83, 0.7, 'explained')]
+  neighbour at 4.85 m: expected 4.68, strongest within 0.2 m at 4.83 with share 0.70, median of 0.6 m around 0.31; expected 2.92, strongest within 0.2 m at 3.03 with share 0.70, median of 0.6 m around 0.28; expected 1.16, strongest within 0.2 m at 1.23 with share 0.80, median of 0.6 m around 0.32
+
+back: antenna heights [0.35, 0.5, 0.65, 1.5, 1.65, 1.8, 2.0, 2.15, 2.3, 2.55, 2.67, 2.8]
+  true wall  5.87 m,  7.6 m long: per height 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 0.95 1.00 0.86 | mean 0.98
+  true wall  7.14 m, 15.0 m long: per height 0.06 0.21 0.13 0.31 0.55 0.55 0.47 0.49 0.41 0.35 0.49 0.51 | mean 0.38
+  true wall  7.95 m,  4.6 m long: per height 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 | mean 0.00
+  empty depths 0.5 to 9 m, same window: per height 0.53 0.56 0.54 0.54 0.57 0.53 0.58 0.55 0.53 0.54 0.55 0.59 | mean 0.55; by depth band 0.5-2 0.81, 2-4 0.65, 4-6.5 0.62, 6.5-9 0.13
+  share of the empty marks within 0.1 m (share of depth it covers = chance): garden wall copies 0.18 (0.12); layers behind the outer wall 0.05 (0.04); layers behind the copies 0.42 (0.35); copy of an inner wall by the garden wall 0.00 (0.08); layers behind an inner wall 0.09 (0.21); double of an inner wall 0.00 (0.00); neighbour house 0.08 (0.07); layers behind the neighbour copies 0.25 (0.21); any of these 0.79 (0.76)
+  full empty depths: [(1.07, 0.92, 'explained'), (2.93, 0.97, 'explained'), (4.17, 0.74, 'NOT explained'), (5.93, 0.89, 'NOT explained'), (6.33, 0.7, 'explained')]
+  neighbour at 6.34 m: expected 6.17, strongest within 0.2 m at 5.98 with share 0.89, median of 0.6 m around 0.14; expected 4.41, strongest within 0.2 m at 4.58 with share 0.57, median of 0.6 m around 0.25; expected 2.65, strongest within 0.2 m at 2.88 with share 0.97, median of 0.6 m around 0.25
+
+mean of four sides, share of empty marks (chance): garden wall copies 0.18 (0.10); layers behind the outer wall 0.07 (0.04); layers behind the copies 0.43 (0.30); copy of an inner wall by the garden wall 0.09 (0.11); layers behind an inner wall 0.14 (0.21); double of an inner wall 0.00 (0.02); neighbour house 0.06 (0.04); layers behind the neighbour copies 0.11 (0.11); any of these 0.75 (0.66)

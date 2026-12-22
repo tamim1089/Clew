@@ -1,0 +1,12 @@
+{"status": "simulated", "villa": "G42", "T": 60.0, "draw": 0, "people": [[5.97, 2.73]], "cat": [-9, -9], "shoe": [8.57, 11.19], "found": []}
+{"status": "simulated", "villa": "G42", "T": 60.0, "draw": 1, "people": [[9.83, 8.9]], "cat": [-9, -9], "shoe": [1.13, 1.02], "found": []}
+{"status": "simulated", "villa": "G42", "T": 60.0, "draw": 2, "people": [[8.57, 11.19]], "cat": [-9, -9], "shoe": [11.19, 11.37], "found": [[8.45, 11.15, 1.16, 33.9, 8.6]]}
+{"status": "simulated", "villa": "G42", "T": 60.0, "draw": 3, "people": [[2.95, 0.95]], "cat": [-9, -9], "shoe": [3.37, 4.94], "found": [[3.05, 0.8, 16.81, 35.5, 0.1]]}
+{"status": "simulated", "villa": "G42", "T": 60.0, "draw": 5, "people": [[5.74, 4.88]], "cat": [-9, -9], "shoe": [13.83, 1.62], "found": []}
+{"status": "simulated", "villa": "G42", "T": 60.0, "draw": 4, "people": [[7.01, 8.73]], "cat": [-9, -9], "shoe": [8.85, 7.34], "found": []}
+{"status": "simulated", "villa": "G42", "T": 60.0, "draw": 6, "people": [[11.66, 7.99]], "cat": [-9, -9], "shoe": [5.96, 7.03], "found": [[11.6, 7.85, 1.17, 34.6, 2.1]]}
+{"status": "simulated", "villa": "G42", "T": 60.0, "draw": 8, "people": [[13.83, 1.62]], "cat": [-9, -9], "shoe": [0.74, 5.16], "found": []}
+{"status": "simulated", "villa": "G42", "T": 60.0, "draw": 7, "people": [[7.32, 1.54]], "cat": [-9, -9], "shoe": [13.01, 9.76], "found": [[7.4, 1.4, 14.9, 31.5, 1.6]]}
+{"status": "simulated", "villa": "G42", "T": 60.0, "draw": 9, "people": [[2.95, 0.95]], "cat": [-9, -9], "shoe": [8.53, 3.53], "found": [[3.05, 0.8, 16.59, 33.2, 0.1]]}
+{"status": "simulated", "villa": "G42", "T": 60.0, "draw": 11, "people": [[1.67, 3.2]], "cat": [-9, -9], "shoe": [8.57, 11.19], "found": [[0.5, 2.75, 1.17, 34.4, -2.4]]}
+{"status": "simulated", "villa": "G42", "T": 60.0, "draw": 10, "people": [[0.74, 5.16]], "cat": [-9, -9], "shoe": [13.01, 9.76], "found": [[8.0, 3.8, 2.42, 34.5, -0.9]]}

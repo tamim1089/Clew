@@ -1,0 +1,8 @@
+"""Back of G501 from two walking distances and with a better antenna back: garden wall copies and empty floor. Simulated; made before the ray share fix, so nothing about inner walls."""
+import numpy as np, json
+m=json.loads(str(np.load("data/err/v6b/cache/G501.npz")["meta"])); D=m["DEPTH"]; g=3.04; nb=6.34; DY=.05
+for n,f,a in (("now, 1.76 m, back 20 dB","results/oneside/around/echo5/raw/soft/spray_G501_h_back_cf0.3_rep.bin",1.76),("st, 2.79 m, back 20 dB","results/oneside/around/stand/back_st_soft.bin",2.79),("fb, 1.76 m, back 35 dB","results/oneside/around/stand/back_fb_soft.bin",1.76)):
+    d=np.fromfile(f,np.float32).reshape(-1,5); d=d[(d[:,0]>0)&(d[:,0]<15)&(d[:,1]>.2)&(d[:,1]<D)]; z=np.round(d[:,2],2); hs=np.unique(z); hs=hs[hs>1.9]; A=np.zeros((len(hs),150,240),bool); k=z>1.9; A[np.searchsorted(hs,z[k]),(d[k,0]/.1).astype(int).clip(0,149),np.floor(d[k,1]/DY).astype(int).clip(0,239)]=True
+    M=np.array([A[:,:,max(j-1,0):j+2].any(2).mean() for j in range(240)]); y=(np.arange(240)+.5)*DY; e=g-a
+    at=lambda v:"%.2f m: %.2f"%(v,M[max(int((v-.1)/DY),0):int((v+.1)/DY)+1].max()) if v>.3 else "%.2f m: inside the outer wall"%v
+    print(f"{n}: marks {k.sum()}, heights {list(map(float,hs))}\n   copies: first {at(e-.17)} | at GAP {at(g-.17)} | sum {at(e+g-.17)} | neighbour {at(nb-.17)}, {at(nb-a-.17)}, {at(nb-2*a-.17)}\n   mean share by depth: "+", ".join("%g-%g m %.2f"%(p,q,M[(y>=p)&(y<q)].mean()) for p,q in ((.5,1),(1,2),(2,4),(4,5.5),(6.5,9)))+f" | peaks over 0.6: {[(round(float(y[j]),2),round(float(M[j]),2)) for j in range(10,200) if M[j]>=.6 and M[j]==M[max(j-4,0):j+5].max()]}")

@@ -1,0 +1,5 @@
+G501 error 0.6 m, 12 walks only with no inner wall between them and the front or back wall, 162 track points: rank of true plan 1 of 201, rivals as good 0, best rival minus true +2 
+G502 error 0.6 m, 12 walks only with no inner wall between them and the front or back wall, 191 track points: rank of true plan 1 of 201, rivals as good 0, best rival minus true +8 
+G503 error 0.6 m, 12 walks only with no inner wall between them and the front or back wall, 189 track points: rank of true plan 6 of 201, rivals as good 5, best rival minus true -6 
+G504 error 0.6 m, 12 walks only with no inner wall between them and the front or back wall, 117 track points: rank of true plan 3 of 201, rivals as good 4, best rival minus true -6 
+G505 error 0.6 m, 12 walks only with no inner wall between them and the front or back wall, 129 track points: rank of true plan 5 of 201, rivals as good 6, best rival minus true -7 

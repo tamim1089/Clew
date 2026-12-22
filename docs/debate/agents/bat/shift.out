@@ -1,0 +1,10 @@
+sitter, 10 shifts an hour    passes as shifting  92 %; shifted at all  92 %
+sleeper, 7 an hour           passes as shifting  84 %; shifted at all  86 %
+sleeper, 3 an hour           passes as shifting  51 %; shifted at all  56 %
+still person                 passes as shifting   0 %; shifted at all   0 %
+swing_fan                    passes as shifting   0 %
+ceiling_fan                  passes as shifting   1 %
+curtain                      passes as shifting   0 %
+plant                        passes as shifting   0 %
+dog_asleep                   passes as shifting   0 %
+dog_walk                     passes as shifting   0 %

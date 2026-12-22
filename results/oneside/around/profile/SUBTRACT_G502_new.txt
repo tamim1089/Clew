@@ -1,0 +1,21 @@
+Tue Dec 22 12:30:32 PM +04 2026
+
+G502 west: walk 2.24 m off, neighbour 5.65 m off, rays 8000000, share 1 gamma 0 pass 0.8, seams 1
+  copy d-a at 3.41 m, 40 wall-free places: before -33 (95 %: -32); version 1 -58 (95 %: -47); version 2 -65 (95 %: -48)
+  copy d at 5.65 m, 40 wall-free places: before -31 (95 %: -31); version 1 -58 (95 %: -45); version 2 -62 (95 %: -47)
+  copy 2d-a at 9.06 m, 22 wall-free places: before -59 (95 %: -59); version 1 -84 (95 %: -82); version 2 -87 (95 %: -85)
+    wall g_y_step read at 8.89 m (-17 cm), covers 28%, 10 places with, 22 without: low row -52 against -73 (95 %: -61) OUT; before -68 against -71 (95 %: -71); version 1 -67 against -82 (95 %: -81) OUT; version 2 -67 against -87 (95 %: -84) OUT
+
+G502 east: walk 1.83 m off, neighbour 4.15 m off, rays 8000000, share 1 gamma 0 pass 0.8, seams 1
+  copy d-a at 2.32 m, 44 wall-free places: before -32 (95 %: -32); version 1 -56 (95 %: -40); version 2 -56 (95 %: -40)
+  copy d at 4.15 m, 35 wall-free places: before -30 (95 %: -30); version 1 -57 (95 %: -52); version 2 -62 (95 %: -56)
+    wall g_y_back0 read at 3.80 m (-35 cm), covers 15%, 5 places with, 35 without: low row -45 against -50 (95 %: -44); before -46 against -46 (95 %: -46); version 1 -55 against -55 (95 %: -51); version 2 -63 against -65 (95 %: -51)
+  copy 2d-a at 6.47 m, 26 wall-free places: before -58 (95 %: -58); version 1 -80 (95 %: -77); version 2 -80 (95 %: -77)
+    wall g_y_step read at 6.39 m (-8 cm), covers 26%, 10 places with, 26 without: low row -59 against -58 (95 %: -50); before -58 against -58 (95 %: -57); version 1 -82 against -79 (95 %: -76); version 2 -82 against -79 (95 %: -75)
+
+G502 back: walk 3.29 m off, neighbour 5.85 m off, rays 8000000, share 1 gamma 0 pass 0.8, seams 1
+  copy d-a at 2.56 m, 52 wall-free places: before -30 (95 %: -30); version 1 -57 (95 %: -49); version 2 -59 (95 %: -49)
+  copy d at 5.85 m, 26 wall-free places: before -29 (95 %: -29); version 1 -48 (95 %: -43); version 2 -51 (95 %: -46)
+    wall g_x_cross1 read at 6.02 m (+17 cm), covers 44%, 22 places with, 26 without: low row -47 against -43 (95 %: -42); before -45 against -44 (95 %: -41); version 1 -55 against -55 (95 %: -48); version 2 -63 against -57 (95 %: -46)
+  copy 2d-a at 8.41 m, 52 wall-free places: before -55 (95 %: -55); version 1 -80 (95 %: -74); version 2 -82 (95 %: -75)
+front no neighbour

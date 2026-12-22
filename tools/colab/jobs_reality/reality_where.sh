@@ -1,0 +1,1 @@
+cd /content/clew; for s in west east; do n=data/oneside/walk_A_bnd_h_${s}_vG501; [ -s ${n}_full.npz ] && [ -s ${n}_again.npz ] && [ -s $n.npz ] && { echo "$s: normal against again, full"; python3 sim/lab/edge_where.py $n.npz ${n}_again.npz ${n}_full.npz; }; done

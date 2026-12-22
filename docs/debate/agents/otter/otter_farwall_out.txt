@@ -1,0 +1,100 @@
+A west: limit median 29.7 dB over side middle, 105 of 105 columns
+A east: limit median 30.1 dB over side middle, 90 of 105 columns
+B west: limit median 31.7 dB over side middle, 105 of 105 columns
+B east: limit median 34.9 dB over side middle, 90 of 105 columns
+A: far wall from the filtered map, east AND west
+  whole              shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  first half         shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  second half        shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  walls moved +1.0 m shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn
+  walls moved -1.0 m shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn
+  walls moved +2.5 m shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn
+  walls moved -2.5 m shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn
+A: west alone
+  whole              shown 0.52 wrong 0.56 (0.53 doorways forgiven), 13.2 m drawn FAIL
+  first half         shown 0.95 wrong 0.34 (0.34 doorways forgiven), 5.8 m drawn FAIL
+  second half        shown 0.28 wrong 0.73 (0.68 doorways forgiven), 7.4 m drawn FAIL
+A: east alone
+  whole              shown 0.17 wrong 0.69 (0.57 doorways forgiven), 6.1 m drawn FAIL
+  first half         shown 0.25 wrong 0.69 (0.69 doorways forgiven), 3.2 m drawn FAIL
+  second half        shown 0.12 wrong 0.69 (0.45 doorways forgiven), 2.9 m drawn FAIL
+B: far wall from the unfiltered map, east AND west
+  whole              shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  first half         shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  second half        shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  walls moved +1.0 m shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn
+  walls moved -1.0 m shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn
+  walls moved +2.5 m shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn
+  walls moved -2.5 m shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn
+B: west alone
+  whole              shown 0.46 wrong 0.48 (0.44 doorways forgiven), 9.9 m drawn FAIL
+  first half         shown 0.78 wrong 0.24 (0.24 doorways forgiven), 4.1 m drawn FAIL
+  second half        shown 0.28 wrong 0.66 (0.59 doorways forgiven), 5.8 m drawn FAIL
+B: east alone
+  whole              shown 0.00 wrong 1.00 (0.83 doorways forgiven), 4.0 m drawn FAIL
+  first half         shown 0.00 wrong 1.00 (1.00 doorways forgiven), 2.0 m drawn FAIL
+  second half        shown 0.00 wrong 1.00 (0.65 doorways forgiven), 2.0 m drawn FAIL
+A west: limit median 29.7 dB over side middle, 105 of 105 columns
+A east: limit median 30.1 dB over side middle, 90 of 105 columns
+B west: limit median 31.7 dB over side middle, 105 of 105 columns
+B east: limit median 34.9 dB over side middle, 90 of 105 columns
+CHECK, Crane's own case (no filter, yard removed, stronger side); should read 0.76 / 0.19
+  whole              shown 0.76 wrong 0.19 (0.15 doorways forgiven), 10.5 m drawn PASS
+  first half         shown 0.93 wrong 0.00 (0.00 doorways forgiven), 3.7 m drawn PASS
+  second half        shown 0.67 wrong 0.29 (0.24 doorways forgiven), 6.8 m drawn FAIL
+same, east AND west
+  whole              shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  first half         shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  second half        shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+Crane's case: no filter, yard removed, west: own limit picked with truth shows 0.76 at 0.20 wrong
+Crane's case: no filter, yard removed, east: own limit picked with truth shows 0.56 at 0.20 wrong
+  g_y_step      2.5 m long,  8.75 m from west /  6.25 from east: both 0.0, west only 2.2, east only 0.0, neither 0.3 m
+  g_y_street0   6.2 m long, 13.37 m from west /  1.63 from east: both 3.9, west only 0.0, east only 0.0, neither 2.3 m
+  g_y_back0     2.5 m long, 11.34 m from west /  3.66 from east: both 2.4, west only 0.0, east only 0.0, neither 0.1 m
+my map: side average removed, real yard, west: own limit picked with truth shows 0.00 at 0.20 wrong
+my map: side average removed, real yard, east: own limit picked with truth shows 0.00 at 0.20 wrong
+  g_y_step      2.5 m long,  8.75 m from west /  6.25 from east: both 0.0, west only 0.0, east only 0.0, neither 2.5 m
+  g_y_street0   6.2 m long, 13.37 m from west /  1.63 from east: both 0.0, west only 0.0, east only 0.0, neither 6.2 m
+  g_y_back0     2.5 m long, 11.34 m from west /  3.66 from east: both 0.0, west only 0.0, east only 0.0, neither 2.5 m
+side average removed, west LOW rows alone (no yard)
+  whole              shown 0.65 wrong 0.69 (0.69 doorways forgiven), 23.7 m drawn FAIL
+  first half         shown 0.93 wrong 0.68 (0.68 doorways forgiven), 11.6 m drawn FAIL
+  second half        shown 0.50 wrong 0.70 (0.70 doorways forgiven), 12.1 m drawn FAIL
+side average removed, west 2.0+2.3 m rows alone (no yard)
+  whole              shown 0.89 wrong 0.19 (0.16 doorways forgiven), 12.4 m drawn PASS
+  first half         shown 0.97 wrong 0.00 (0.00 doorways forgiven), 3.9 m drawn PASS
+  second half        shown 0.85 wrong 0.28 (0.24 doorways forgiven), 8.5 m drawn FAIL
+side average removed, west low AND east 2.3 (no yard)
+  whole              shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  first half         shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  second half        shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  walls moved +2.5 m shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn
+side average removed, west 2.3 AND east 2.3 (no yard)
+  whole              shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  first half         shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  second half        shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+no filter, west LOW rows alone (no yard)
+  whole              shown 0.67 wrong 0.21 (0.21 doorways forgiven), 9.5 m drawn FAIL
+  first half         shown 0.93 wrong 0.00 (0.00 doorways forgiven), 3.7 m drawn PASS
+  second half        shown 0.53 wrong 0.34 (0.34 doorways forgiven), 5.8 m drawn FAIL
+no filter, west 2.0+2.3 m rows alone (no yard)
+  whole              shown 0.78 wrong 0.19 (0.15 doorways forgiven), 10.7 m drawn PASS
+  first half         shown 0.97 wrong 0.00 (0.00 doorways forgiven), 3.9 m drawn PASS
+  second half        shown 0.67 wrong 0.29 (0.24 doorways forgiven), 6.8 m drawn FAIL
+no filter, west low AND east 2.3 (no yard)
+  whole              shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  first half         shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  second half        shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  walls moved +2.5 m shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn
+no filter, west 2.3 AND east 2.3 (no yard)
+  whole              shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  first half         shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+  second half        shown 0.00 wrong 0.00 (0.00 doorways forgiven), 0.0 m drawn FAIL
+Crane case agree, limit picked with truth: shown 0.56 {'g_y_step': '0.0 of 2.5 m', 'g_y_street0': '3.9 of 6.2 m', 'g_y_back0': '2.4 of 2.5 m'}
+  rule limit, g_y_step: west 2.3 m at +0.13 m, east 0.0 m at +nan m; both sides in the same column 0.0 m
+  rule limit, g_y_street0: west 3.9 m at +0.13 m, east 1.3 m at -0.11 m; both sides in the same column 1.3 m, marks 0.24 m apart
+  rule limit, g_y_back0: west 2.5 m at +0.12 m, east 1.4 m at -0.12 m; both sides in the same column 1.4 m, marks 0.22 m apart
+my map agree, limit picked with truth: shown 0.40 {'g_y_step': '0.0 of 2.5 m', 'g_y_street0': '2.8 of 6.2 m', 'g_y_back0': '1.7 of 2.5 m'}
+  rule limit, g_y_step: west 0.0 m at +nan m, east 0.0 m at +nan m; both sides in the same column 0.0 m
+  rule limit, g_y_street0: west 3.8 m at +0.13 m, east 1.0 m at -0.11 m; both sides in the same column 1.0 m, marks 0.24 m apart
+  rule limit, g_y_back0: west 2.0 m at +0.09 m, east 0.9 m at -0.12 m; both sides in the same column 0.9 m, marks 0.21 m apart

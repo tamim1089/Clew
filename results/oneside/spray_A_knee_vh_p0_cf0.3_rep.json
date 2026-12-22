@@ -1,0 +1,71 @@
+{
+ "status": "simulated",
+ "villa": "A",
+ "cf_min": 0.3,
+ "method": "Surface spray: put every radar echo on the surface it came from, as a LiDAR puts a dot where its beam hits.\n\nPhysics: at 1.6 to 4.8 GHz (wavelength 6 to 19 cm) walls are smooth, so they reflect like mirrors. A pair at heights\nz_t and z_r, both on the walk line, sees a street-facing surface only at its specular point: x halfway between the two\nelements and z = (z_t + z_r) / 2 (common-midpoint geometry, as in seismic reflection surveys, Mayne 1962). Each pass has\ntwo element rows 0.4 m apart, so one pass gives three midpoint heights (z, z + 0.2, z + 0.4); the chest and pole walks\ngive 12 heights from 1.1 to 5.0 m.\nMethod: split each pass by midpoint height, form the facing-surface map M(x, y) for that height with O.mirror_map\n(coherent per 5 cm specular bin and 2.5 m stretch), then pick surfaces along depth with O.detect (13 dB over the\ncolumn noise floor and 8 dB over its neighbours, rules fixed before this test). Every pick is one dot (x, y, z).",
+ "heights": {
+  "0.30": {
+   "walk": "A_bnd_knee_vh_diffr",
+   "dots": 741,
+   "hit": 0.346,
+   "ghost": 0.658,
+   "wall5_seen_where_true": 0.0,
+   "wall5_seen_in_gaps": 0.0,
+   "objects_with_dots": [
+    "P1_standing_majlis",
+    "living_sofa",
+    "maid_bed",
+    "maid_wardrobe",
+    "shoes_hall",
+    "washing_machine"
+   ],
+   "per_wall": {
+    "0.00": 1.0,
+    "5.00": 0.0,
+    "12.00": 0.003
+   }
+  },
+  "0.50": {
+   "walk": "A_bnd_knee_vh_diffr",
+   "dots": 414,
+   "hit": 0.346,
+   "ghost": 0.078,
+   "wall5_seen_where_true": 0.0,
+   "wall5_seen_in_gaps": 0.0,
+   "objects_with_dots": [
+    "P1_standing_majlis",
+    "maid_bed",
+    "maid_wardrobe",
+    "washing_machine"
+   ],
+   "per_wall": {
+    "0.00": 0.996,
+    "5.00": 0.0,
+    "12.00": 0.007
+   }
+  },
+  "0.70": {
+   "walk": "A_bnd_knee_vh_diffr",
+   "dots": 599,
+   "hit": 0.356,
+   "ghost": 0.543,
+   "wall5_seen_where_true": 0.0,
+   "wall5_seen_in_gaps": 0.0,
+   "objects_with_dots": [
+    "P1_standing_majlis",
+    "P3_lying_maid_bed",
+    "maid_bed",
+    "maid_wardrobe",
+    "majlis_sofa_side",
+    "washing_machine"
+   ],
+   "per_wall": {
+    "0.00": 1.0,
+    "5.00": 0.0,
+    "12.00": 0.03
+   }
+  }
+ },
+ "n_dots": 1754,
+ "runtime_s": 28
+}

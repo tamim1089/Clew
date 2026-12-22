@@ -1,0 +1,18 @@
+corrected plasterboard echo in dB of an endless mirror, along/across, at place x: -1.00: -30.1/-37.9  -0.50: -24.9/-28.4  -0.25: -20.2/-22.0  -0.10: -16.1/-17.1  +0.10: -9.9/-10.0  +0.25: -6.4/-6.1  +0.50: -7.9/-8.3  +1.00: -6.2/-6.0
+corrected wood         echo in dB of an endless mirror, along/across, at place x: -1.00: -36.1/-44.0  -0.50: -31.4/-36.6  -0.25: -27.1/-29.6  -0.10: -23.4/-24.3  +0.10: -17.5/-17.1  +0.25: -14.0/-13.2  +0.50: -15.0/-15.8  +1.00: -13.6/-13.3
+corrected brick        echo in dB of an endless mirror, along/across, at place x: -1.00: -32.8/-41.8  -0.50: -27.0/-30.9  -0.25: -22.2/-24.1  -0.10: -18.2/-19.0  +0.10: -12.0/-11.9  +0.25: -8.5/-8.0  +0.50: -9.8/-10.3  +1.00: -8.3/-8.0
+corrected concrete     echo in dB of an endless mirror, along/across, at place x: -1.00: -30.8/-39.4  -0.50: -25.7/-29.7  -0.25: -21.1/-23.2  -0.10: -17.1/-18.3  +0.10: -10.9/-11.2  +0.25: -7.4/-7.2  +0.50: -8.9/-9.4  +1.00: -7.3/-7.0
+corrected metal        echo in dB of an endless mirror, along/across, at place x: -1.00: -24.8/-27.6  -0.50: -18.7/-20.2  -0.25: -13.6/-14.4  -0.10: -9.3/-9.8  +0.10: -2.9/-3.0  +0.25: 0.8/0.9  +0.50: -0.9/-1.2  +1.00: 0.9/1.0
+corrected door edge 0.04 x 2.0: -15.4 dB, physical optics -19.4
+corrected board 0.2 x 0.2: -2.5 dB, physical optics -10.6
+corrected chair back 0.45: 3.1 dB, physical optics 2.2
+corrected washer 0.6 x 0.85: 2.3 dB, physical optics 2.6
+full      plasterboard echo in dB of an endless mirror, along/across, at place x: -1.00: -26.2/-36.2  -0.50: -22.7/-29.3  -0.25: -18.7/-22.8  -0.10: -15.1/-17.8  +0.10: -9.4/-10.5  +0.25: -6.3/-6.2  +0.50: -7.6/-8.4  +1.00: -6.5/-5.8
+full      wood         echo in dB of an endless mirror, along/across, at place x: -1.00: -27.6/-29.9  -0.50: -26.1/-29.7  -0.25: -24.3/-27.0  -0.10: -22.4/-22.8  +0.10: -18.6/-15.8  +0.25: -15.2/-12.3  +0.50: -14.3/-16.2  +1.00: -13.6/-13.2
+full      brick        echo in dB of an endless mirror, along/across, at place x: -1.00: -30.5/-43.5  -0.50: -25.5/-31.5  -0.25: -21.2/-24.5  -0.10: -17.5/-19.4  +0.10: -11.7/-12.2  +0.25: -8.4/-8.2  +0.50: -9.7/-10.3  +1.00: -8.5/-8.0
+full      concrete     echo in dB of an endless mirror, along/across, at place x: -1.00: -27.2/-45.8  -0.50: -23.8/-31.1  -0.25: -20.0/-23.7  -0.10: -16.4/-18.5  +0.10: -10.8/-11.2  +0.25: -7.6/-7.1  +0.50: -8.7/-9.5  +1.00: -7.5/-6.9
+full      metal        echo in dB of an endless mirror, along/across, at place x: -1.00: -21.9/-27.6  -0.50: -17.3/-20.2  -0.25: -12.8/-14.4  -0.10: -8.9/-9.8  +0.10: -2.8/-3.0  +0.25: 0.7/0.9  +0.50: -0.8/-1.2  +1.00: 0.8/1.0
+full      door edge 0.04 x 2.0: -15.3 dB, physical optics -19.4
+full      board 0.2 x 0.2: -3.1 dB, physical optics -10.6
+full      chair back 0.45: 2.8 dB, physical optics 2.2
+full      washer 0.6 x 0.85: 1.9 dB, physical optics 2.6

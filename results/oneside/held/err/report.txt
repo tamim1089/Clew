@@ -1,0 +1,12 @@
+pole  no filter    shown 0.295 luck 0.049 false 0.806  n 20
+pole  sd 0 m       shown 0.248 luck 0.032 false 0.739  n 20
+pole  sd 0.05 m    shown 0.252 luck 0.036 false 0.745  n 20
+pole  sd 0.1 m     shown 0.260 luck 0.034 false 0.718  n 20
+pole  sd 0.2 m     shown 0.256 luck 0.036 false 0.762  n 20
+pole  random bands shown 0.252 luck 0.044 false 0.814  n 20
+boom  no filter    shown 0.326 luck 0.029 false 0.690  n 20
+boom  sd 0 m       shown 0.275 luck 0.018 false 0.584  n 20
+boom  sd 0.05 m    shown 0.291 luck 0.019 false 0.587  n 20
+boom  sd 0.1 m     shown 0.282 luck 0.021 false 0.614  n 20
+boom  sd 0.2 m     shown 0.293 luck 0.022 false 0.627  n 20
+boom  random bands shown 0.292 luck 0.026 false 0.685  n 20

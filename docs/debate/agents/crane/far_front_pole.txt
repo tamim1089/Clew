@@ -1,0 +1,3 @@
+G502 front pole: face echo late by +0.01 m of depth, garden wall echo 3.07 m in front of it
+  front pole ground floor A: limit -32.2 dB | shown 0.51 of 14.5 m, wrong 0.43 of 12.9 m drawn | walls moved 1.0 m 0.00, 2.5 m 0.00 | no inner walls (cut): 19.9 m drawn
+  front pole ground floor B: limit -34.0 dB | shown 0.54 of 14.5 m, wrong 0.30 of 11.2 m drawn | walls moved 1.0 m 0.00, 2.5 m 0.01 | no inner walls (cut): 1.0 m drawn

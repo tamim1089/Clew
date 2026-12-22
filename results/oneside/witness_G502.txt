@@ -1,0 +1,5 @@
+G502 simulated, even slabs
+witness: true 0.57, opposite side moved 0.11 (28 m) | false 0.07, opposite side moved 0.07 (175 m)
+kept places: true 16.2 m, between 0.3 m, false 12.5 m, wrong share 0.43 | real wall confirmed 8.5 of 27.6 m = 0.31, on 5 of 6 walls
+  wall by wall (confirmed / length): 1.4/2.5 1.3/6.6 1.3/2.7 4.2/8.7 0.3/3.5 0.0/3.6
+  by side: {('west', 1): 4.0, ('west', -1): 3.3, ('west', 0): 0.1, ('east', 1): 3.4, ('east', -1): 4.0, ('back', 1): 4.4, ('back', -1): 2.5, ('back', 0): 0.1, ('front', 1): 4.4, ('front', -1): 2.7, ('front', 0): 0.1}

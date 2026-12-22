@@ -1,0 +1,5 @@
+G504: front +0.0 cm at -0.3 dB; code removes 15.5 cm
+  peak  12.0 cm behind front,  -18.8 dB | if this is the back face: offset -8.0 cm (delay 7.5)
+  peak  33.0 cm behind front,  -32.2 dB | if this is the back face: offset +13.0 cm (delay 28.5)
+  peak  56.5 cm behind front,  -40.6 dB | if this is the back face: offset +36.5 cm (delay 52.0)
+G504 FROZEN RULE: back face 33.0 cm behind front | A (no constant) offset +13.0 cm | B (A + 7.5 cm set on G502 and G503) +20.5 cm

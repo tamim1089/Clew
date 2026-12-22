@@ -1,0 +1,13 @@
+gaps: ant. Villas G501-G505, 3 draws each. Free floor seen / drawn cells that are not free; doorways found (of all) and false per house; luck = same number of random marks on walked floor (and anywhere inside); rooms found (luck: same cuts at random)
+ 5 walks 0.3 m: floor 17% seen, 5% of drawn wrong | doors 26% found (2.1 of 8.0), 25.5 false; luck 23% (13%) | rooms 0.0 of 8.2, luck 0.0
+ 5 walks 0.6 m: floor 18% seen, 10% of drawn wrong | doors 28% found (2.2 of 8.0), 23.9 false; luck 18% (12%) | rooms 0.0 of 8.2, luck 0.0
+ 5 walks 1.0 m: floor 20% seen, 12% of drawn wrong | doors 7% found (0.5 of 8.0), 7.7 false; luck 6% (4%) | rooms 0.0 of 8.2, luck 0.0
+12 walks 0.3 m: floor 32% seen, 6% of drawn wrong | doors 32% found (2.5 of 8.0), 13.3 false; luck 14% (8%) | rooms 0.1 of 8.2, luck 0.1
+12 walks 0.6 m: floor 34% seen, 10% of drawn wrong | doors 34% found (2.7 of 8.0), 27.9 false; luck 22% (14%) | rooms 0.0 of 8.2, luck 0.0
+12 walks 1.0 m: floor 37% seen, 13% of drawn wrong | doors 38% found (3.0 of 8.0), 54.1 false; luck 31% (24%) | rooms 0.0 of 8.2, luck 0.0
+25 walks 0.3 m: floor 49% seen, 6% of drawn wrong | doors 28% found (2.3 of 8.0), 9.2 false; luck 9% (6%) | rooms 0.1 of 8.2, luck 0.1
+25 walks 0.6 m: floor 53% seen, 11% of drawn wrong | doors 33% found (2.7 of 8.0), 21.5 false; luck 16% (11%) | rooms 0.0 of 8.2, luck 0.0
+25 walks 1.0 m: floor 58% seen, 13% of drawn wrong | doors 21% found (1.7 of 8.0), 21.2 false; luck 14% (11%) | rooms 0.0 of 8.2, luck 0.0
+50 walks 0.3 m: floor 64% seen, 8% of drawn wrong | doors 40% found (3.2 of 8.0), 11.4 false; luck 11% (7%) | rooms 0.3 of 8.2, luck 0.0
+50 walks 0.6 m: floor 69% seen, 12% of drawn wrong | doors 37% found (2.9 of 8.0), 25.9 false; luck 17% (13%) | rooms 0.0 of 8.2, luck 0.0
+50 walks 1.0 m: floor 74% seen, 14% of drawn wrong | doors 40% found (3.2 of 8.0), 40.9 false; luck 23% (19%) | rooms 0.0 of 8.2, luck 0.0

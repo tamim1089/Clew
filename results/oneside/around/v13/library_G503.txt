@@ -1,0 +1,1 @@
+G503 raw, four sides              true plan place 128 of 202 | fit 3.3 dB, best wrong plan 6.6 (693), all wrong ones 3.6 +- 0.9 | true stands -0.4 spreads over the middle

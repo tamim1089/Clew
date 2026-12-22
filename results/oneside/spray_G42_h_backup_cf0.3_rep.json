@@ -1,0 +1,94 @@
+{
+ "status": "simulated",
+ "villa": "G42",
+ "cf_min": 0.3,
+ "method": "Surface spray: put every radar echo on the surface it came from, as a LiDAR puts a dot where its beam hits.\n\nPhysics: at 1.6 to 4.8 GHz (wavelength 6 to 19 cm) walls are smooth, so they reflect like mirrors. A pair at heights\nz_t and z_r, both on the walk line, sees a street-facing surface only at its specular point: x halfway between the two\nelements and z = (z_t + z_r) / 2 (common-midpoint geometry, as in seismic reflection surveys, Mayne 1962). Each pass has\ntwo element rows 0.4 m apart, so one pass gives three midpoint heights (z, z + 0.2, z + 0.4); the chest and pole walks\ngive 12 heights from 1.1 to 5.0 m.\nMethod: split each pass by midpoint height, form the facing-surface map M(x, y) for that height with O.mirror_map\n(coherent per 5 cm specular bin and 2.5 m stretch), then pick surfaces along depth with O.detect (13 dB over the\ncolumn noise floor and 8 dB over its neighbours, rules fixed before this test). Every pick is one dot (x, y, z).",
+ "heights": {
+  "5.50": {
+   "walk": "A_bnd_h_backup_vG42_p5.5",
+   "dots": 2287,
+   "hit": 0.39,
+   "ghost": 0.907,
+   "wall5_seen_where_true": null,
+   "wall5_seen_in_gaps": 0.0,
+   "objects_with_dots": [],
+   "per_wall": {
+    "0.00": 1.0,
+    "5.81": NaN,
+    "12.20": NaN
+   }
+  },
+  "5.65": {
+   "walk": "A_bnd_h_backup_vG42_p5.5",
+   "dots": 1958,
+   "hit": 0.369,
+   "ghost": 0.9,
+   "wall5_seen_where_true": null,
+   "wall5_seen_in_gaps": 0.0,
+   "objects_with_dots": [],
+   "per_wall": {
+    "0.00": 1.0,
+    "5.81": NaN,
+    "12.20": NaN
+   }
+  },
+  "5.80": {
+   "walk": "A_bnd_h_backup_vG42_p5.5",
+   "dots": 2200,
+   "hit": 0.361,
+   "ghost": 0.924,
+   "wall5_seen_where_true": null,
+   "wall5_seen_in_gaps": 0.0,
+   "objects_with_dots": [],
+   "per_wall": {
+    "0.00": 1.0,
+    "5.81": NaN,
+    "12.20": NaN
+   }
+  },
+  "6.05": {
+   "walk": "A_bnd_h_backup_vG42_p6.1",
+   "dots": 2484,
+   "hit": 0.337,
+   "ghost": 0.993,
+   "wall5_seen_where_true": null,
+   "wall5_seen_in_gaps": 0.446,
+   "objects_with_dots": [],
+   "per_wall": {
+    "0.00": 1.0,
+    "5.81": NaN,
+    "12.20": NaN
+   }
+  },
+  "6.18": {
+   "walk": "A_bnd_h_backup_vG42_p6.1",
+   "dots": 2533,
+   "hit": 0.341,
+   "ghost": 0.973,
+   "wall5_seen_where_true": null,
+   "wall5_seen_in_gaps": 0.211,
+   "objects_with_dots": [],
+   "per_wall": {
+    "0.00": 1.0,
+    "5.81": NaN,
+    "12.20": NaN
+   }
+  },
+  "6.30": {
+   "walk": "A_bnd_h_backup_vG42_p6.1",
+   "dots": 2673,
+   "hit": 0.339,
+   "ghost": 0.989,
+   "wall5_seen_where_true": null,
+   "wall5_seen_in_gaps": 0.45,
+   "objects_with_dots": [],
+   "per_wall": {
+    "0.00": 1.0,
+    "5.81": NaN,
+    "12.20": NaN
+   }
+  }
+ },
+ "n_dots": 14135,
+ "runtime_s": 11
+}

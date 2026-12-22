@@ -1,0 +1,1 @@
+ps -o pid,etimes,args -p 105339 | cut -c1-200; tr '\0' '\n' < /proc/105339/environ | grep -E "^VILLA=|^SIDE="; head -c 200 /content/clew/data/oneside/progress_*G50[234].txt; tail -n 4 /content/logs/jobs.log; echo END

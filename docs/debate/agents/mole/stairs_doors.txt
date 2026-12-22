@@ -1,0 +1,30 @@
+STAIRS from the front, first riser 0.6 m behind the outer wall, width 1.6 m. dB against a whole block wall at the same range. Depth cell 4.7 cm.
+simulator rise 0.25 run 0.28
+  row 0.5: 1 corners; concrete dB -21; path steps cm 
+  row 0.8: 3 corners; concrete dB -15 -22 -39; path steps cm 22 26
+  row 1.2: 4 corners; concrete dB -11 -15 -20 -28; path steps cm 16 21 25
+  row 1.5: 5 corners; concrete dB -10 -13 -16 -20 -27; path steps cm 12 17 21 24
+UAE code rise 0.175 run 0.28
+  row 0.5: 2 corners; concrete dB -19 -28; path steps cm 26
+  row 0.8: 4 corners; concrete dB -14 -18 -24 -34; path steps cm 23 25 27
+  row 1.2: 6 corners; concrete dB -11 -14 -17 -20 -25 -33; path steps cm 18 21 23 25 27
+  row 1.5: 8 corners; concrete dB -11 -12 -14 -16 -19 -24 -29 -39; path steps cm 15 18 21 23 25 26 27
+  concrete: +0.0 dB against bare concrete
+  marble_on_concrete: +4.4 dB against bare concrete
+  steel: +16.2 dB against bare concrete
+
+SHUT LEAF against the block wall beside it. level = dB against the wall; shape = part of the leaf echo a scaled, shifted wall echo cannot copy
+  solid 4 cm wood   level  -7.2 dB, shape differs from wall by  -2.7 dB -> that part sits  -9.8 dB under the wall echo; differs from a plain mirror by  -7.9 dB
+  hollow wood leaf  level  -6.4 dB, shape differs from wall by  -3.8 dB -> that part sits -10.2 dB under the wall echo; differs from a plain mirror by  -8.1 dB
+  8 mm glass        level  +4.0 dB, shape differs from wall by  -6.2 dB -> that part sits  -2.2 dB under the wall echo; differs from a plain mirror by -28.1 dB
+  metal             level  +7.1 dB, shape differs from wall by  -6.3 dB -> that part sits  +0.8 dB under the wall echo; differs from a plain mirror by -274.5 dB
+  two faces of wood leaf 4 cm: 6 cm apart in path, 1.2 depth cells
+  two faces of block wall 10 cm, its web material: 20 cm apart in path, 4.3 depth cells
+
+SMALL PARTS of a shut door at 2 m depth, row 1.2 m: dB against the whole wall, and against a 0.9 x 2.1 m wood leaf
+  steel frame strip 5 cm x 2.1 m    -10.0  vs leaf   -3.4
+  handle plate 3 x 15 cm            -22.0  vs leaf  -15.4
+  hinge 3 x 10 cm                   -26.5  vs leaf  -19.9
+  lock box 9 x 9 cm                 -17.0  vs leaf  -10.4
+  floor gap 1 cm x 0.9 m            -22.8  vs leaf  -16.2
+  whole shut wood leaf               -6.6

@@ -1,0 +1,12 @@
+random postures runs 11 floors
+  none     standing 2/6, sitting 2/12, lying 0/4 | false 5 = 0.91 a house (within 1 m of fan or curtain 0) | pairs found 0, lost one 0
+  20 times standing 2/6, sitting 2/12, lying 0/4 | false 5 = 0.91 a house (within 1 m of fan or curtain 0) | pairs found 0, lost one 0
+  rhythm   standing 2/6, sitting 2/12, lying 0/4 | false 5 = 0.91 a house (within 1 m of fan or curtain 0) | pairs found 0, lost one 0
+both standing runs 6 floors
+  none     standing 8/12, sitting 0/0, lying 0/0 | false 4 = 1.33 a house (within 1 m of fan or curtain 4) | pairs found 2, lost one 0
+  20 times standing 8/12, sitting 0/0, lying 0/0 | false 2 = 0.67 a house (within 1 m of fan or curtain 2) | pairs found 2, lost one 0
+  rhythm   standing 8/12, sitting 0/0, lying 0/0 | false 4 = 1.33 a house (within 1 m of fan or curtain 4) | pairs found 2, lost one 0
+all runs 17 floors
+  none     standing 10/18, sitting 2/12, lying 0/4 | false 9 = 1.06 a house (within 1 m of fan or curtain 4) | pairs found 2, lost one 0
+  20 times standing 10/18, sitting 2/12, lying 0/4 | false 7 = 0.82 a house (within 1 m of fan or curtain 2) | pairs found 2, lost one 0
+  rhythm   standing 10/18, sitting 2/12, lying 0/4 | false 9 = 1.06 a house (within 1 m of fan or curtain 4) | pairs found 2, lost one 0

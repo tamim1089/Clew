@@ -1,0 +1,8 @@
+G501 {'standing': '22/44 called, any mark 22', 'sitting': '5/50 called, any mark 5', 'lying': '3/50 called, any mark 3'}
+G502 {'standing': '51/65 called, any mark 52', 'sitting': '7/57 called, any mark 7', 'lying': '0/58 called, any mark 0'}
+ghost 1 4223 partner mark [12.8, 2.45, 400153.91] person ([12.94, 2.7], 'standing') places [(5, 209), (4, 306), (3, 4205)] partner's places [(8, 151), (5, 10026), (7, 23376), (6, 391403)] all people [[9.07, 10.64], [12.94, 2.7], [13.42, 7.96]]
+person that would go: 0 11 [14.0, 8.0, 38.95] match (0.837, 0.784, 0, 29) of [13.7, 8.75, 177967.05] people [[12.94, 2.7], [13.42, 7.96], [9.07, 10.64]] ['sitting', 'standing', 'standing'] its echo per place, five strongest [23.1, 125.8, 200.0, 4452.8, 153625.1] mark own [(0.0, 30), (0.0, 31), (41.0, 16), (52.2, 29)]
+ghost 12 313 partner mark [12.8, 2.45, 43208.32] person ([12.94, 2.7], 'standing') places [(12, 40), (5, 52), (3, 419)] partner's places [(20, 35), (5, 1814), (7, 2336), (6, 41386)] all people [[9.07, 10.64], [8.6, 0.62], [12.94, 2.7]]
+ghost 13 1330 partner mark [12.8, 2.45, 361481.16] person ([12.94, 2.7], 'standing') places [(5, 62), (4, 120), (3, 1449)] partner's places [(8, 156), (5, 9767), (7, 23237), (6, 349873)] all people [[5.06, 5.55], [0.63, 1.04], [12.94, 2.7]]
+ghost 16 1528 partner mark [12.8, 2.45, 140475.23] person ([12.94, 2.7], 'standing') places [(4, 117), (5, 153), (3, 1600)] partner's places [(1, 42), (5, 5366), (7, 6972), (6, 136021)] all people [[13.42, 7.96], [0.67, 5.96], [12.94, 2.7]]
+ghost 23 5412 partner mark [12.8, 2.45, 545306.88] person ([12.94, 2.7], 'standing') places [(5, 83), (4, 415), (3, 5427)] partner's places [(8, 284), (5, 18923), (7, 40576), (6, 526845)] all people [[12.94, 2.7], [0.67, 5.96], [5.06, 5.55]]

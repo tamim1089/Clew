@@ -1,0 +1,10 @@
+G47: 7 boxes, right 0.71 (with stairs 0.71, with people and cat too 0.86; person-size boxes 1, a person 1, people boxed 1), pieces 5 of 11; width error 0.70 m (always the middle width: 0.35), depth error 0.20 m; seen from two sides 2: 0.49 by 0.55 m; height class right 4 of 5 = 0.80 (always the commoner one: 0.60); size kind right 0.60
+    doorways: 8 marks, 6 right, found 6 of 9
+G48: 9 boxes, right 0.67 (with stairs 0.67, with people and cat too 0.78; person-size boxes 2, a person 1, people boxed 1), pieces 6 of 10; width error 0.12 m (always the middle width: 0.57), depth error 0.17 m; seen from two sides 2: 0.07 by 0.13 m; height class right 5 of 6 = 0.83 (always the commoner one: 0.67); size kind right 0.67
+    doorways: 6 marks, 2 right, found 2 of 6
+G49: 7 boxes, right 0.86 (with stairs 0.86, with people and cat too 0.86; person-size boxes 0, a person 0, people boxed 0), pieces 4 of 8; width error 0.27 m (always the middle width: 0.23), depth error 1.05 m; seen from two sides 3: 0.30 by 0.20 m; height class right 6 of 6 = 1.00 (always the commoner one: 1.00); size kind right 0.83
+    doorways: 4 marks, 4 right, found 4 of 8
+G50: 8 boxes, right 0.62 (with stairs 0.75, with people and cat too 1.00; person-size boxes 3, a person 1, people boxed 1), pieces 4 of 8; width error 0.10 m (always the middle width: 0.20), depth error 0.20 m; seen from two sides 2: 0.10 by 0.10 m; height class right 4 of 5 = 0.80 (always the commoner one: 0.60); size kind right 0.60
+    doorways: 7 marks, 3 right, found 3 of 8
+ALL: 31 boxes, right 0.71 (with stairs 0.74, with people and cat too 0.87; person-size boxes 6, a person 3, people boxed 3), pieces 19 of 37; width error 0.22 m (always the middle width: 0.35), depth error 0.20 m; seen from two sides 9: 0.25 by 0.15 m; height class right 19 of 22 = 0.86 (always the commoner one: 0.73); size kind right 0.68
+ALL doorways: 25 marks, 0.60 right (luck 0.09), open 7 of 9, shut 8 of 22, open or shut told right 0.93, width error 0.14 m

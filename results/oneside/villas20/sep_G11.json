@@ -1,0 +1,73 @@
+{
+ "facing_shown": 0.724,
+ "inner_shown": 0.647,
+ "inner_found": 4,
+ "inner_total": 4,
+ "back_shown": 0.517,
+ "all_wall_shown": 0.386,
+ "ghost": 0.147,
+ "dots_inside": 2273,
+ "false_walls": 0,
+ "err_m": 0.02,
+ "detail": {
+  "ground": {
+   "walls": [
+    {
+     "name": "facade",
+     "y": 0.0,
+     "steps": 298,
+     "shown": 298
+    },
+    {
+     "name": "back",
+     "y": 11.412,
+     "steps": 298,
+     "shown": 144
+    },
+    {
+     "name": "g_x0",
+     "y": 4.122,
+     "steps": 94,
+     "shown": 86
+    },
+    {
+     "name": "g_x1",
+     "y": 8.019,
+     "steps": 204,
+     "shown": 105
+    }
+   ],
+   "false_walls": []
+  },
+  "first": {
+   "walls": [
+    {
+     "name": "facade",
+     "y": 0.0,
+     "steps": 298,
+     "shown": 298
+    },
+    {
+     "name": "back",
+     "y": 11.412,
+     "steps": 298,
+     "shown": 164
+    },
+    {
+     "name": "f_x0",
+     "y": 5.881,
+     "steps": 127,
+     "shown": 78
+    },
+    {
+     "name": "f_x1",
+     "y": 5.312,
+     "steps": 99,
+     "shown": 70
+    }
+   ],
+   "false_walls": []
+  }
+ },
+ "villa": "G11"
+}

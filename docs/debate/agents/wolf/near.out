@@ -1,0 +1,18 @@
+G501 sum | people found / false marks: {'near': [21, 4], 'merge': [21, 6], 'none': [21, 6]} | found marks: {'not recorded': (21, 354.4)}
+   two found people of this set put side by side: the 20x rule deletes the weaker one in 40 % of pairs
+G502 sum | people found / false marks: {'near': [48, 2], 'merge': [48, 2], 'none': [48, 2]} | found marks: {'not recorded': (48, 463.0)}
+   two found people of this set put side by side: the 20x rule deletes the weaker one in 5 % of pairs
+G501 echo (posture known) | people found / false marks: {'near': [30, 5], 'merge': [30, 8], 'none': [30, 11]} | found marks: {'standing': (22, 671.8), 'sitting': (5, 1214.3), 'lying': (3, 1011.4)}
+   two found people of this set put side by side: the 20x rule deletes the weaker one in 31 % of pairs
+body echo alone, standing: n 44, median 174.0 | standing body at least 20x stronger (so 'near' deletes it at 0.7, 1.5 and 2.5 m): 20 % of pairs | same, only bodies with echo over 1: 20 % (n 44)
+body echo alone, sitting : n 50, median 2.5 | standing body at least 20x stronger (so 'near' deletes it at 0.7, 1.5 and 2.5 m): 64 % of pairs | same, only bodies with echo over 1: 53 % (n 36)
+body echo alone, lying   : n 50, median 1.0 | standing body at least 20x stronger (so 'near' deletes it at 0.7, 1.5 and 2.5 m): 79 % of pairs | same, only bodies with echo over 1: 61 % (n 25)
+same breathing rate within one step (0.013 Hz): two real found people 7/41; a false mark and some found person on its floor 14/20
+same-rhythm rule, 1 place(s), weak mark echo  10: deletes a true copy 84 %, deletes a second person 2 %
+same-rhythm rule, 1 place(s), weak mark echo  25: deletes a true copy 99 %, deletes a second person 2 %
+same-rhythm rule, 1 place(s), weak mark echo  50: deletes a true copy 100 %, deletes a second person 2 %
+same-rhythm rule, 1 place(s), weak mark echo 100: deletes a true copy 100 %, deletes a second person 2 %
+same-rhythm rule, 4 place(s), weak mark echo  10: deletes a true copy 61 %, deletes a second person 1 %
+same-rhythm rule, 4 place(s), weak mark echo  25: deletes a true copy 93 %, deletes a second person 1 %
+same-rhythm rule, 4 place(s), weak mark echo  50: deletes a true copy 100 %, deletes a second person 1 %
+same-rhythm rule, 4 place(s), weak mark echo 100: deletes a true copy 100 %, deletes a second person 0 %

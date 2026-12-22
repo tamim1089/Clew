@@ -1,0 +1,102 @@
+18:31:01 traced G21_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G21 2_2.3 in 0.05 gh 0.858 | 2.55_2.8 in 0.117 gh 0.955 | 3_3.4 in 0.01 gh 0.994 | all in 0.171 gh 0.939
+18:32:22 traced G22_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G22 2_2.3 in 0.446 gh 0.68 | 2.55_2.8 in 0.047 gh 0.805 | 3_3.4 in 0.0 gh 1.0 | all in 0.47 gh 0.827
+18:33:41 traced G23_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G23 2_2.3 in 0.32 gh 0.596 | 2.55_2.8 in 0.559 gh 0.531 | 3_3.4 in 0.015 gh 0.592 | all in 0.609 gh 0.568
+18:35:05 traced G24_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G24 2_2.3 in 0.067 gh 0.853 | 2.55_2.8 in 0.178 gh 0.854 | 3_3.4 in 0.0 gh 0.995 | all in 0.238 gh 0.887
+18:36:21 traced G25_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G25 2_2.3 in 0.574 gh 0.616 | 2.55_2.8 in 0.648 gh 0.549 | 3_3.4 in 0.0 gh 0.733 | all in 0.782 gh 0.655
+18:37:32 traced G26_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G26 2_2.3 in 0.379 gh 0.561 | 2.55_2.8 in 0.399 gh 0.801 | 3_3.4 in 0.017 gh 0.887 | all in 0.621 gh 0.796
+18:38:39 traced G27_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G27 2_2.3 in 0.252 gh 0.693 | 2.55_2.8 in 0.473 gh 0.709 | 3_3.4 in 0.326 gh 0.866 | all in 0.634 gh 0.744
+18:39:57 traced G28_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G28 2_2.3 in 0.356 gh 0.597 | 2.55_2.8 in 0.728 gh 0.297 | 3_3.4 in 0.0 gh 0.587 | all in 0.802 gh 0.49
+18:41:11 traced G29_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G29 2_2.3 in 0.037 gh 0.875 | 2.55_2.8 in 0.151 gh 0.852 | 3_3.4 in 0.0 gh 0.915 | all in 0.174 gh 0.873
+18:42:18 traced G30_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G30 2_2.3 in 0.057 gh 0.749 | 2.55_2.8 in 0.013 gh 0.959 | 3_3.4 in 0.005 gh 0.602 | all in 0.076 gh 0.767
+18:43:28 traced G31_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G31 2_2.3 in 0.198 gh 0.806 | 2.55_2.8 in 0.352 gh 0.942 | 3_3.4 in 0.0 gh 1.0 | all in 0.406 gh 0.955
+18:44:40 traced G32_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G32 2_2.3 in 0.279 gh 0.595 | 2.55_2.8 in 0.614 gh 0.725 | 3_3.4 in 0.0 gh 0.729 | all in 0.685 gh 0.701
+18:45:51 traced G33_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G33 2_2.3 in 0.148 gh 0.65 | 2.55_2.8 in 0.121 gh 0.376 | 3_3.4 in 0.02 gh 0.717 | all in 0.211 gh 0.546
+18:47:00 traced G34_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G34 2_2.3 in 0.097 gh 0.818 | 2.55_2.8 in 0.198 gh 0.911 | 3_3.4 in 0.0 gh 0.732 | all in 0.213 gh 0.81
+18:48:12 traced G35_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G35 2_2.3 in 0.188 gh 0.574 | 2.55_2.8 in 0.721 gh 0.557 | 3_3.4 in 0.06 gh 0.919 | all in 0.758 gh 0.73
+18:49:39 traced G36_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G36 2_2.3 in 0.268 gh 0.581 | 2.55_2.8 in 0.074 gh 0.912 | 3_3.4 in 0.007 gh 0.994 | all in 0.305 gh 0.828
+19:21:22 traced G37_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G37 2_2.3 in 0.233 gh 0.546 | 2.55_2.8 in 0.723 gh 0.597 | 3_3.4 in 0.005 gh 0.986 | all in 0.727 gh 0.717
+19:22:28 traced G38_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G38 2_2.3 in 0.362 gh 0.636 | 2.55_2.8 in 0.49 gh 0.48 | 3_3.4 in 0.0 gh 0.985 | all in 0.544 gh 0.661
+19:23:33 traced G39_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G39 2_2.3 in 0.074 gh 0.689 | 2.55_2.8 in 0.503 gh 0.517 | 3_3.4 in 0.0 gh 0.35 | all in 0.534 gh 0.505
+19:24:47 traced G40_boom rows 2.0,2.3;2.55,2.8;3.0,3.4 y -1.8
+G40 2_2.3 in 0.258 gh 0.7 | 2.55_2.8 in 0.205 gh 0.77 | 3_3.4 in 0.0 gh 1.0 | all in 0.399 gh 0.846
+GAP DONE boom G21 G22 G23 G24 G25 G26 G27 G28 G29 G30 G31 G32 G33 G34 G35 G36 G37 G38 G39 G40
+H boom 3.0,3.4 {"status": "simulated", "villa": "G21", "tol": 0.12, "lines": 3, "before": [0.005, 0.008, 0.994, 650], "filtered": [0.005, 0.001, 0.991, 425], "random_filter": [0.005, 0.007, 0.994, 611.3]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G21", "tol": 0.12, "lines": 4, "before": [0.044, 0.004, 0.858, 776], "filtered": [0.044, 0.004, 0.804, 560], "random_filter": [0.043, 0.004, 0.847, 697.6]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G22", "tol": 0.12, "lines": 4, "before": [0.121, 0.012, 0.805, 1145], "filtered": [0.121, 0.002, 0.56, 495], "random_filter": [0.115, 0.012, 0.786, 1017.7]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G21", "tol": 0.12, "lines": 4, "before": [0.067, 0.051, 0.955, 1637], "filtered": [0.067, 0.012, 0.838, 458], "random_filter": [0.065, 0.046, 0.948, 1426.1]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G22", "tol": 0.12, "lines": 3, "before": [0.0, 0.056, 1.0, 1384], "filtered": [0.0, 0.056, 1.0, 1188], "random_filter": [0.0, 0.052, 1.0, 1288.9]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G22", "tol": 0.12, "lines": 4, "before": [0.24, 0.013, 0.68, 1458], "filtered": [0.24, 0.013, 0.602, 1136], "random_filter": [0.228, 0.012, 0.667, 1302.0]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G23", "tol": 0.12, "lines": 4, "before": [0.372, 0.0, 0.531, 1736], "filtered": [0.372, 0.0, 0.407, 1371], "random_filter": [0.322, 0.0, 0.546, 1523.8]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G23", "tol": 0.12, "lines": 3, "before": [0.01, 0.006, 0.592, 267], "filtered": [0.01, 0.006, 0.546, 240], "random_filter": [0.01, 0.006, 0.592, 267.0]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G23", "tol": 0.12, "lines": 4, "before": [0.214, 0.018, 0.596, 2053], "filtered": [0.214, 0.018, 0.565, 1845], "random_filter": [0.188, 0.016, 0.589, 1785.6]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G24", "tol": 0.12, "lines": 4, "before": [0.089, 0.006, 0.854, 1017], "filtered": [0.089, 0.006, 0.763, 621], "random_filter": [0.089, 0.006, 0.834, 907.2]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G24", "tol": 0.12, "lines": 4, "before": [0.034, 0.0, 0.853, 869], "filtered": [0.034, 0.0, 0.763, 532], "random_filter": [0.034, 0.0, 0.835, 776.4]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G24", "tol": 0.12, "lines": 3, "before": [0.0, 0.0, 0.995, 592], "filtered": [0.0, 0.0, 0.993, 416], "random_filter": [0.0, 0.0, 0.995, 574.6]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G25", "tol": 0.12, "lines": 5, "before": [0.406, 0.0, 0.549, 1469], "filtered": [0.324, 0.0, 0.367, 918], "random_filter": [0.333, 0.0, 0.555, 1232.2]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G25", "tol": 0.12, "lines": 5, "before": [0.43, 0.003, 0.616, 2098], "filtered": [0.287, 0.003, 0.627, 1710], "random_filter": [0.363, 0.003, 0.636, 1792.7]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G25", "tol": 0.12, "lines": 4, "before": [0.418, 0.043, 0.733, 3050], "filtered": [0.0, 0.042, 0.903, 2322], "random_filter": [0.358, 0.041, 0.757, 2768.1]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G26", "tol": 0.12, "lines": 5, "before": [0.388, 0.003, 0.561, 1839], "filtered": [0.19, 0.003, 0.632, 1239], "random_filter": [0.386, 0.003, 0.519, 1651.8]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G26", "tol": 0.12, "lines": 5, "before": [0.591, 0.076, 0.801, 3914], "filtered": [0.2, 0.032, 0.893, 2397], "random_filter": [0.556, 0.064, 0.794, 3519.9]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G27", "tol": 0.12, "lines": 4, "before": [0.334, 0.03, 0.709, 1623], "filtered": [0.334, 0.005, 0.439, 841], "random_filter": [0.327, 0.026, 0.674, 1429.5]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G27", "tol": 0.12, "lines": 4, "before": [0.181, 0.0, 0.694, 1093], "filtered": [0.181, 0.0, 0.64, 931], "random_filter": [0.172, 0.0, 0.671, 978.9]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G26", "tol": 0.12, "lines": 4, "before": [0.211, 0.09, 0.887, 4502], "filtered": [0.008, 0.068, 0.943, 3745], "random_filter": [0.211, 0.081, 0.881, 4171.8]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G27", "tol": 0.12, "lines": 3, "before": [0.163, 0.001, 0.866, 920], "filtered": [0.163, 0.0, 0.801, 618], "random_filter": [0.163, 0.001, 0.863, 900.2]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G28", "tol": 0.12, "lines": 4, "before": [0.728, 0.0, 0.297, 1725], "filtered": [0.728, 0.0, 0.198, 1512], "random_filter": [0.663, 0.0, 0.298, 1540.1]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G28", "tol": 0.12, "lines": 4, "before": [0.285, 0.006, 0.597, 1299], "filtered": [0.285, 0.006, 0.501, 1050], "random_filter": [0.246, 0.006, 0.591, 1136.0]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G29", "tol": 0.12, "lines": 4, "before": [0.094, 0.001, 0.852, 1021], "filtered": [0.076, 0.001, 0.693, 420], "random_filter": [0.086, 0.001, 0.833, 880.1]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G28", "tol": 0.12, "lines": 3, "before": [0.121, 0.018, 0.587, 1993], "filtered": [0.121, 0.006, 0.447, 1464], "random_filter": [0.109, 0.017, 0.585, 1949.9]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G29", "tol": 0.12, "lines": 4, "before": [0.018, 0.002, 0.875, 562], "filtered": [0.018, 0.002, 0.85, 433], "random_filter": [0.015, 0.002, 0.871, 487.7]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G29", "tol": 0.12, "lines": 3, "before": [0.032, 0.0, 0.915, 461], "filtered": [0.0, 0.0, 0.974, 231], "random_filter": [0.032, 0.0, 0.915, 461.0]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G30", "tol": 0.12, "lines": 4, "before": [0.038, 0.004, 0.749, 754], "filtered": [0.038, 0.004, 0.698, 563], "random_filter": [0.036, 0.004, 0.736, 663.6]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G30", "tol": 0.12, "lines": 4, "before": [0.04, 0.016, 0.959, 1849], "filtered": [0.04, 0.008, 0.938, 1199], "random_filter": [0.036, 0.014, 0.957, 1639.9]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G30", "tol": 0.12, "lines": 3, "before": [0.107, 0.014, 0.602, 2063], "filtered": [0.107, 0.014, 0.568, 1903], "random_filter": [0.097, 0.013, 0.649, 1822.0]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G31", "tol": 0.12, "lines": 5, "before": [0.099, 0.013, 0.806, 1301], "filtered": [0.099, 0.013, 0.739, 967], "random_filter": [0.088, 0.012, 0.804, 1147.4]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G31", "tol": 0.12, "lines": 5, "before": [0.181, 0.181, 0.942, 4829], "filtered": [0.181, 0.169, 0.932, 4171], "random_filter": [0.164, 0.171, 0.94, 4264.4]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G32", "tol": 0.12, "lines": 5, "before": [0.211, 0.008, 0.595, 1269], "filtered": [0.161, 0.007, 0.593, 791], "random_filter": [0.176, 0.007, 0.599, 1112.0]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G32", "tol": 0.12, "lines": 5, "before": [0.466, 0.026, 0.725, 3105], "filtered": [0.401, 0.021, 0.619, 1719], "random_filter": [0.384, 0.024, 0.737, 2713.1]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G32", "tol": 0.12, "lines": 4, "before": [0.174, 0.01, 0.729, 2143], "filtered": [0.174, 0.006, 0.677, 1800], "random_filter": [0.139, 0.009, 0.756, 2042.3]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G31", "tol": 0.12, "lines": 4, "before": [0.0, 0.241, 1.0, 5634], "filtered": [0.0, 0.241, 1.0, 5520], "random_filter": [0.0, 0.229, 1.0, 5157.5]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G33", "tol": 0.12, "lines": 4, "before": [0.56, 0.006, 0.376, 1499], "filtered": [0.121, 0.006, 0.651, 421], "random_filter": [0.454, 0.006, 0.441, 1242.9]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G33", "tol": 0.12, "lines": 4, "before": [0.079, 0.001, 0.65, 929], "filtered": [0.074, 0.001, 0.616, 701], "random_filter": [0.071, 0.001, 0.611, 809.2]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G33", "tol": 0.12, "lines": 3, "before": [0.134, 0.011, 0.717, 927], "filtered": [0.01, 0.011, 0.937, 511], "random_filter": [0.122, 0.01, 0.716, 840.3]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G34", "tol": 0.12, "lines": 5, "before": [0.065, 0.009, 0.818, 1196], "filtered": [0.065, 0.009, 0.787, 974], "random_filter": [0.058, 0.009, 0.821, 1094.4]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G35", "tol": 0.12, "lines": 5, "before": [0.374, 0.0, 0.553, 1441], "filtered": [0.369, 0.0, 0.376, 1010], "random_filter": [0.326, 0.0, 0.561, 1228.5]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G34", "tol": 0.12, "lines": 5, "before": [0.132, 0.098, 0.911, 3634], "filtered": [0.132, 0.071, 0.871, 2487], "random_filter": [0.119, 0.084, 0.903, 3143.9]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G35", "tol": 0.12, "lines": 5, "before": [0.258, 0.001, 0.574, 1096], "filtered": [0.252, 0.001, 0.526, 869], "random_filter": [0.222, 0.001, 0.572, 947.8]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G35", "tol": 0.12, "lines": 4, "before": [0.096, 0.007, 0.919, 2238], "filtered": [0.089, 0.007, 0.938, 1208], "random_filter": [0.083, 0.006, 0.929, 2131.3]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G34", "tol": 0.12, "lines": 4, "before": [0.329, 0.139, 0.732, 4793], "filtered": [0.329, 0.108, 0.757, 3815], "random_filter": [0.296, 0.128, 0.732, 4475.6]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G36", "tol": 0.12, "lines": 4, "before": [0.049, 0.001, 0.912, 1556], "filtered": [0.049, 0.001, 0.837, 827], "random_filter": [0.045, 0.001, 0.904, 1330.4]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G36", "tol": 0.12, "lines": 4, "before": [0.179, 0.009, 0.581, 1727], "filtered": [0.179, 0.009, 0.531, 1506], "random_filter": [0.175, 0.009, 0.58, 1561.1]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G36", "tol": 0.12, "lines": 3, "before": [0.004, 0.033, 0.994, 1767], "filtered": [0.004, 0.03, 0.992, 1426], "random_filter": [0.004, 0.032, 0.994, 1736.2]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G37", "tol": 0.12, "lines": 5, "before": [0.169, 0.002, 0.546, 1387], "filtered": [0.169, 0.001, 0.473, 1113], "random_filter": [0.155, 0.002, 0.53, 1199.9]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G37", "tol": 0.12, "lines": 5, "before": [0.616, 0.065, 0.597, 3619], "filtered": [0.616, 0.055, 0.52, 3027], "random_filter": [0.544, 0.059, 0.614, 3184.4]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G38", "tol": 0.12, "lines": 4, "before": [0.332, 0.005, 0.48, 884], "filtered": [0.332, 0.003, 0.383, 736], "random_filter": [0.303, 0.005, 0.471, 792.9]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G37", "tol": 0.12, "lines": 4, "before": [0.003, 0.072, 0.986, 2490], "filtered": [0.003, 0.047, 0.983, 1487], "random_filter": [0.003, 0.071, 0.987, 2444.9]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G38", "tol": 0.12, "lines": 3, "before": [0.0, 0.007, 0.985, 589], "filtered": [0.0, 0.007, 0.979, 432], "random_filter": [0.0, 0.006, 0.986, 579.7]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G38", "tol": 0.12, "lines": 4, "before": [0.253, 0.0, 0.636, 1199], "filtered": [0.253, 0.0, 0.54, 948], "random_filter": [0.236, 0.0, 0.62, 1058.2]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G39", "tol": 0.12, "lines": 4, "before": [0.742, 0.011, 0.517, 2445], "filtered": [0.742, 0.001, 0.244, 1563], "random_filter": [0.717, 0.01, 0.487, 2219.9]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G39", "tol": 0.12, "lines": 3, "before": [0.332, 0.009, 0.35, 1442], "filtered": [0.332, 0.009, 0.262, 1271], "random_filter": [0.332, 0.008, 0.344, 1426.4]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G39", "tol": 0.12, "lines": 4, "before": [0.126, 0.0, 0.689, 1077], "filtered": [0.126, 0.0, 0.611, 795], "random_filter": [0.111, 0.0, 0.686, 965.1]}
+H boom 2.55,2.8 {"status": "simulated", "villa": "G40", "tol": 0.12, "lines": 4, "before": [0.102, 0.0, 0.77, 916], "filtered": [0.102, 0.0, 0.507, 428], "random_filter": [0.098, 0.0, 0.719, 793.7]}
+H boom 2.0,2.3 {"status": "simulated", "villa": "G40", "tol": 0.12, "lines": 4, "before": [0.129, 0.0, 0.7, 1050], "filtered": [0.129, 0.0, 0.633, 858], "random_filter": [0.125, 0.0, 0.679, 975.6]}
+H boom 3.0,3.4 {"status": "simulated", "villa": "G40", "tol": 0.12, "lines": 3, "before": [0.0, 0.058, 1.0, 1447], "filtered": [0.0, 0.054, 1.0, 1214], "random_filter": [0.0, 0.053, 1.0, 1348.0]}
+HELD boom DONE

@@ -1,0 +1,1 @@
+cd /content/clew; export HARD=1 OMP_NUM_THREADS=3 PYTHONPATH=sim:sim/lab VILLA=G501 JOINT=1; O=/content/out/results/oneside/around/things5; date +%T; nice -n 10 python3 -W ignore sim/lab/doors6_wall.py data/oneside $O/solve_G501_true_weighted.json; date +%T; echo END

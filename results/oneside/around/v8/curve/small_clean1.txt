@@ -1,0 +1,17 @@
+small rule                         aim 0.05: all together shown 0.000, wrong 0.000 (0.0 of 0 m) | single: shown middle 0.00, 0.00 to 0.00; wrong - (4 of 4 drew nothing)
+small rule                         aim 0.01: all together shown 0.000, wrong 0.000 (0.0 of 0 m) | single: shown middle 0.00, 0.00 to 0.00; wrong - (4 of 4 drew nothing)
+    every limit, shown/wrong: 0.3: 0.32/0.494  0.5: 0.03/0.675  0.7: 0.00/0.000  0.8: 0.00/0.000  0.9: 0.00/0.000  0.95: 0.00/0.000  0.97: 0.00/0.000  0.98: 0.00/0.000  0.99: 0.00/0.000  0.995: 0.00/0.000
+   G502 middle of the six inputs, wall [-41.61, -1.06, 0.66, -30.71, -42.31, -41.78], empty [-48.18, -3.03, 0.7, -31.83, -70.97, -48.62]
+small rule, draw 0                 aim 0.05: all together shown 0.022, wrong 0.000 (0.0 of 5 m) | single: shown middle 0.00, 0.00 to 0.08; wrong middle 0.00, 0.00 to 0.00 (3 of 4 drew nothing)
+small rule, draw 0                 aim 0.01: all together shown 0.022, wrong 0.000 (0.0 of 5 m) | single: shown middle 0.00, 0.00 to 0.08; wrong middle 0.00, 0.00 to 0.00 (3 of 4 drew nothing)
+small rule, draw 1                 aim 0.05: all together shown 0.000, wrong 0.000 (0.0 of 0 m) | single: shown middle 0.00, 0.00 to 0.00; wrong - (4 of 4 drew nothing)
+small rule, draw 1                 aim 0.01: all together shown 0.000, wrong 0.000 (0.0 of 0 m) | single: shown middle 0.00, 0.00 to 0.00; wrong - (4 of 4 drew nothing)
+small rule, draw 2                 aim 0.05: all together shown 0.022, wrong 0.000 (0.0 of 5 m) | single: shown middle 0.00, 0.00 to 0.08; wrong middle 0.00, 0.00 to 0.00 (3 of 4 drew nothing)
+small rule, draw 2                 aim 0.01: all together shown 0.022, wrong 0.000 (0.0 of 5 m) | single: shown middle 0.00, 0.00 to 0.08; wrong middle 0.00, 0.00 to 0.00 (3 of 4 drew nothing)
+small rule, draw 3                 aim 0.05: all together shown 0.076, wrong 0.034 (0.6 of 16 m) | single: shown middle 0.04, 0.00 to 0.36; wrong middle 0.02, 0.00 to 0.05 (2 of 4 drew nothing)
+small rule, draw 3                 aim 0.01: all together shown 0.056, wrong 0.045 (0.6 of 12 m) | single: shown middle 0.00, 0.00 to 0.36; wrong middle 0.05, 0.05 to 0.05 (3 of 4 drew nothing)
+small rule, draw 4                 aim 0.05: all together shown 0.022, wrong 0.000 (0.0 of 5 m) | single: shown middle 0.00, 0.00 to 0.08; wrong middle 0.00, 0.00 to 0.00 (3 of 4 drew nothing)
+small rule, draw 4                 aim 0.01: all together shown 0.022, wrong 0.000 (0.0 of 5 m) | single: shown middle 0.00, 0.00 to 0.08; wrong middle 0.00, 0.00 to 0.00 (3 of 4 drew nothing)
+SCATTER small rule aim 0.05, 5 draws: shown mean 0.029, sd 0.028, 0.000 to 0.076 | wrong mean 0.007, sd 0.015, 0.000 to 0.034
+SCATTER small rule aim 0.01, 5 draws: shown mean 0.025, sd 0.020, 0.000 to 0.056 | wrong mean 0.009, sd 0.020, 0.000 to 0.045
+97 s

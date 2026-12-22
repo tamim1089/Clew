@@ -1,0 +1,16 @@
+eps the code assumes 3.12; drawn blocks: outer 20 cm eps 6.29 share 0.61, inner 10 cm eps 5.38 share 0.62
+outer wall, one passage: 21.4 cm longer than air; the code removes 15.3 cm; left over +6.1 cm of depth per side
+one inner wall crossed: +12.3 cm of depth (not removed by the code)
+inner block's own echo lands +0.7 cm behind its sheet; outer block's own echo +0.2 cm
+TOTAL calculated offset of a first inner wall, per side: +6.8 cm (+ 12.3 cm per inner wall in front)
+west: outer wall's own echo measured at -3 cm (calculated +0.2)
+  g_y_step     west: median offset +12 cm (quarters +12 to +12), 25 columns
+  g_y_street0  west: median offset +13 cm (quarters +12 to +19), 62 columns
+  g_y_back0    west: median offset +12 cm (quarters +10 to +12), 25 columns
+east: outer wall's own echo measured at -3 cm (calculated +0.2)
+  g_y_step     east: median offset +20 cm (quarters +20 to +21), 10 columns
+  g_y_street0  east: median offset +11 cm (quarters +11 to +12), 47 columns
+  g_y_back0    east: median offset +12 cm (quarters +12 to +12), 25 columns
+middle of the six wall-side medians: +12.0 cm; calculated +6.8 cm; outer-delay guess alone +6.1 cm
+whole chain, 0 inner wall(s) in front: echo lands +10.5 cm past its sheet
+whole chain, 1 inner wall(s) in front: echo lands +19.7 cm past its sheet

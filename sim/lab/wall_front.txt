@@ -1,0 +1,2 @@
+PREDICTION 13:43:20, front of G502 (boom, 2.0/2.3 m), before the run: g_x_cross1 (5.55 m deep) shows on 0.60 of its plain places at 7.7 dB over the usual level
+RESULT 13:43: 0.97 of 3.0 m (all 3.0 m of g_x_cross1 plus 0.6 m of g_x_cross2 at 1.00); level -0.2 dB against the formula, usual level 23.6 dB under it. All first walls on plain places: 0.92 at 1 % false with the 6 dB test, 0.42 at 0.3 %. 6.1 of 10.8 m are behind windows and not counted.

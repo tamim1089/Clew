@@ -28,7 +28,7 @@ RX_DZ = -0.15                                  # receiver row 15 cm below transm
 def write_ply(path, quads):
     verts, faces = [], []
     for q in quads:
-        b = len(verts); verts += list(q); faces += [(b, b + 1, b + 2), (b, b + 2, b + 3)]
+        b = len(verts); verts += list(q); faces += [(b, b + 1, b + 2)] if len(q) == 3 else [(b, b + 1, b + 2), (b, b + 2, b + 3)]
     v = np.asarray(verts, "<f4")
     fdt = np.dtype([("n", "u1"), ("i", "<i4", (3,))])
     fa = np.zeros(len(faces), fdt); fa["n"] = 3; fa["i"] = faces
@@ -128,8 +128,8 @@ def wall_delay(verts, inter, tx):
 
 
 def cfr_from_paths(paths, tx, freqs, fc, patch=True):
-    """H[rx, tx, f] = sum_paths a * exp(-j2 pi f tau) * exp(-j2 pi (f - fc) dtau). With patch=False
-    this equals Sionna's own cfr (checked in test())."""
+    """H[rx, tx, f] = sum_paths a * exp(-j2 pi (f - fc) (tau + dtau)), a from cir() (carrier phase included).
+    With patch=False this equals Sionna's own cfr evaluated at the baseband offsets f - fc (test())."""
     # cir() gives the baseband coefficients that Sionna's own cfr() sums (paths.a differs by a
     # per-path phase factor; checked 10 Dec 2026, own sum vs cfr rel. error 2e-6)
     a, tau = paths.cir(normalize_delays=False, out_type="numpy")
@@ -150,7 +150,9 @@ def cfr_from_paths(paths, tx, freqs, fc, patch=True):
     f = freqs[None, :]
     for s in range(0, len(am), 40000):
         sl = slice(s, s + 40000)
-        c = am[sl, None] * np.exp(-2j * np.pi * (f * tm[sl, None] + (f - fc) * dm[sl, None])).astype(np.complex64)
+        # cir()'s a already carries exp(-j2pi fc tau) (measured 12 Dec 2026: angle(a) = -2pi fc tau to 1e-3 rad), so only
+        # the offset from the carrier is applied here; the old (f * tau) form added the carrier phase a second time
+        c = am[sl, None] * np.exp(-2j * np.pi * (f - fc) * (tm[sl, None] + dm[sl, None])).astype(np.complex64)
         np.add.at(H, link[sl], c)
     return H.reshape(nrx, ntx, len(freqs)), (float(np.mean(dtau[m] > 0)) if patch else 0.0)
 
@@ -194,7 +196,7 @@ def simulate(xml, z, people_shift=None, empty=False, tx=None, rx=None, depth=3, 
                          diffraction=diffraction, edge_diffraction=edge_diffraction, synthetic_array=True)
     H, frac = cfr_from_paths(paths, np.asarray(tx, np.float32), freqs, scene.frequency, patch=patch)
     if check:
-        Hs = np.asarray(paths.cfr(frequencies=mi.Float(freqs), normalize_delays=False, out_type="numpy"))
+        Hs = np.asarray(paths.cfr(frequencies=mi.Float(freqs - float(np.asarray(scene.frequency).ravel()[0])), normalize_delays=False, out_type="numpy"))
         Hs = Hs.reshape(len(rx), len(tx), len(freqs))
         H0, _ = cfr_from_paths(paths, np.asarray(tx, np.float32), freqs, scene.frequency, patch=False)
         print(f"check: own sum vs Sionna cfr rel. error {np.linalg.norm(H0 - Hs) / np.linalg.norm(Hs):.2e}; "

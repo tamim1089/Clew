@@ -1,0 +1,25 @@
+--- a/sim/walk_hollow.py	2026-12-22 22:52:41.103881696 +0400
++++ b/sim/walk_hollow.py	2026-12-22 22:52:41.129406890 +0400
+@@ -20,9 +20,9 @@
+ 
+ ROOT = V.ROOT
+ DATA = os.path.join(ROOT, "data", "oneside")
+-F0, F1, NF = 1.6e9, 4.8e9, 401
++F0, F1, NF = float(os.environ.get("F0", 1.6e9)), float(os.environ.get("F1", 4.8e9)), 401      # another band: F0 and F1 in Hz
+ FREQS = np.linspace(F0, F1, NF)
+-FC = 3.2e9
++FC = float(os.environ.get("FC", (F0 + F1) / 2))      # band centre: strengths, edges and materials are solved there
+ C0 = 299792458.0
+ PASSES = {"chest": (1.1, 1.5), "raised": (1.8, 2.2)}
+ if os.environ.get("PASSES"):                      # e.g. PASSES="mast3:3.0,3.4;mast5:4.6,5.0" for a raised mount
+--- a/sim/hollow.py	2026-12-22 22:52:41.103941910 +0400
++++ b/sim/hollow.py	2026-12-22 22:52:41.129656647 +0400
+@@ -34,7 +34,7 @@
+     """kind -> (reflection, passage) ratio, each (tone, angle); W = the walk module"""
+     villa = os.environ["VILLA"].split("_")[0]; key = (villa, MODE)
+     if key in _T: return _T[key]
+-    f, fc = W.FREQS, W.FC; file = os.path.join(W.DATA, f"hollow_{villa}_{MODE}.npz"); same = repr((RANGE, V.HB_SIG, V.EPSF, V.HARD_INFO.get('damp_db'), len(f), len(ANG), W.BLOCK_SLOPE)); import json
++    f, fc = W.FREQS, W.FC; band = "" if (f[0], f[-1]) == (1.6e9, 4.8e9) else f"_{f[0] / 1e9:g}-{f[-1] / 1e9:g}GHz"; file = os.path.join(W.DATA, f"hollow_{villa}_{MODE}{band}.npz"); same = repr((RANGE, V.HB_SIG, V.EPSF, V.HARD_INFO.get('damp_db'), len(f), len(ANG), W.BLOCK_SLOPE)); import json
+     if os.path.exists(file):                                        # solved once per villa, 50 s
+         z = np.load(file)
+         if str(z["same"]) == same: _T[key] = {k: tuple(z[f"{k}{i}"] for i in range(6)) for k in KINDS}; _T["info"] = json.loads(str(z["info"])); return _T[key]

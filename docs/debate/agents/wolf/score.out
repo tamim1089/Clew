@@ -1,0 +1,24 @@
+G501 echo (tuning): 48 floors
+   none                     people found  30/144  false 11 = 0.46 per house  cat floors 1
+   merge 1 m                people found  30/144  false  8 = 0.33 per house  cat floors 1
+   near 2.5 m, 20x          people found  30/144  false  5 = 0.21 per house  cat floors 1
+   merge + near             people found  30/144  false  3 = 0.12 per house  cat floors 1
+   merge + near 4 m, 100x   people found  30/144  false  3 = 0.12 per house  cat floors 1
+G501 sum run: 24 floors
+   none                     people found  21/72  false  6 = 0.50 per house  cat floors 1
+   merge 1 m                people found  21/72  false  6 = 0.50 per house  cat floors 1
+   near 2.5 m, 20x          people found  21/72  false  4 = 0.33 per house  cat floors 1
+   merge + near             people found  21/72  false  4 = 0.33 per house  cat floors 1
+   merge + near 4 m, 100x   people found  21/72  false  6 = 0.50 per house  cat floors 1
+G502 sum run (not tuned on): 24 floors
+   none                     people found  48/72  false  2 = 0.17 per house  cat floors 0
+   merge 1 m                people found  48/72  false  2 = 0.17 per house  cat floors 0
+   near 2.5 m, 20x          people found  48/72  false  2 = 0.17 per house  cat floors 0
+   merge + near             people found  48/72  false  2 = 0.17 per house  cat floors 0
+   merge + near 4 m, 100x   people found  48/72  false  2 = 0.17 per house  cat floors 0
+G501 wall record keys: ['name', 'axis', 'at', 'a', 'b', 'z', 'doors', 'windows']
+G501 people 72, found within 1 m 21, within 0.5 m 19; median error of the found 0.15 m, 9 in 10 under 0.29 m
+G502 wall record keys: ['name', 'axis', 'at', 'a', 'b', 'z', 'doors', 'windows']
+G502 people 72, found within 1 m 48, within 0.5 m 42; median error of the found 0.17 m, 9 in 10 under 0.63 m
+G501 found 21, of them drawn across a wall from the person: 0; axis values ['x', 'y']
+G502 found 48, of them drawn across a wall from the person: 0; axis values ['x', 'y']

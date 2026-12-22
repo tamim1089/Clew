@@ -1,0 +1,2 @@
+G501: limit -34.1 dB, shown 0.52 wrong 0.09, 13.2 m drawn; walls moved 1.0 m 0.00, 2.5 m 0.00: ALIVE
+G505: limit -45.5 dB, shown 0.55 wrong 0.16, 17.7 m drawn; walls moved 1.0 m 0.10, 2.5 m 0.13: ALIVE

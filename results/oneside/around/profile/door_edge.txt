@@ -1,0 +1,15 @@
+VOID: compared with edges without edge_fix (bug in edge_mix.switch, 2026-12-22 10:28)
+objects with a door in the name: ['furn_door_facade_0', 'furn_door_g_x_hall1_1', 'furn_door_g_x_hall1_2', 'furn_door_g_x_hall1_3', 'furn_door_g_y_hallend_0', 'furn_door_g_y_street1_0', 'furn_door_g_y_back0_0', 'furn_door_f_x_hall1_2', 'furn_door_f_x_hall2_0', 'furn_door_f_y_hallend_0', 'furn_door_f_y_street0_0', 'furn_door_f_x_bath0b_0', 'furn_door_f_y_bath1a_0']
+('leaf', '0.5-7 m') 83 paths | metal form: middle +3.9 dB | thin slab: middle +7.1 dB, 10 to 90 % -0.9 to +21.7, power sum -0.2 [('door_wood', 83)]
+('leaf', 'else') 323 paths | metal form: middle +1.2 dB | thin slab: middle +3.6 dB, 10 to 90 % -2.0 to +12.8, power sum -0.1 [('door_wood', 323)]
+('other', '0.5-7 m') 1977 paths | metal form: middle +1.4 dB | thin slab: middle +1.8 dB, 10 to 90 % -7.2 to +15.3, power sum -2.6 [('coat', 556), ('rc', 481), ('itu_chipboard', 311), ('sofa', 234)]
+('other', 'else') 1331 paths | metal form: middle +0.6 dB | thin slab: middle +1.2 dB, 10 to 90 % -7.4 to +14.0, power sum +0.1 [('coat', 539), ('itu_chipboard', 338), ('rc', 288), ('itu_medium_dry_ground', 45)]
+('wall', '0.5-7 m') 1981 paths | metal form: middle +2.7 dB | thin slab: middle +2.8 dB, 10 to 90 % -6.1 to +25.3, power sum -2.6 [('hollow_block', 1981)]
+('wall', 'else') 2389 paths | metal form: middle +2.7 dB | thin slab: middle +2.4 dB, 10 to 90 % -8.2 to +23.5, power sum +6.1 [('hollow_block', 2389)]
+done
+leaf             0.5-7 m     83 paths | middle +7.1 dB | the 3 strongest with 90 % of the library power: middle -1.5 | the 3 with 90 % of the slab power: middle -1.5 | power sum -0.2
+leaf             else       323 paths | middle +3.6 dB | the 7 strongest with 90 % of the library power: middle -2.0 | the 6 with 90 % of the slab power: middle -2.0 | power sum -0.1
+jamb             0.5-7 m    118 paths | middle +1.2 dB | the 8 strongest with 90 % of the library power: middle +0.7 | the 8 with 90 % of the slab power: middle +0.7 | power sum +0.9
+jamb             else       413 paths | middle -0.6 dB | the 9 strongest with 90 % of the library power: middle -5.2 | the 11 with 90 % of the slab power: middle -5.2 | power sum -4.6
+other wall rims  0.5-7 m   1863 paths | middle +2.9 dB | the 2 strongest with 90 % of the library power: middle -3.0 | the 9 with 90 % of the slab power: middle -0.7 | power sum -2.6
+other wall rims  else      1976 paths | middle +2.8 dB | the 28 strongest with 90 % of the library power: middle +3.5 | the 34 with 90 % of the slab power: middle +12.0 | power sum +6.1

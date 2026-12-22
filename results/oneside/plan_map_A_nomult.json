@@ -1,0 +1,162 @@
+{
+ "ground from chest": {
+  "best_plan": {
+   "depth": 12.0,
+   "walls": [
+    [
+     5.0,
+     0.0,
+     11.5
+    ]
+   ]
+  },
+  "margin_to_next_different_layout": 44.9,
+  "next_layout": {
+   "depth": 12.0,
+   "walls": [
+    [
+     5.0,
+     0.0,
+     11.5
+    ],
+    [
+     2.0,
+     11.5,
+     15.0
+    ]
+   ]
+  },
+  "plan_error": {
+   "missed": 50,
+   "false": 74,
+   "true": 806,
+   "error": 0.154
+  },
+  "pixel_error": {
+   "missed": 344,
+   "false": 411,
+   "true": 806,
+   "error": 0.937
+  }
+ },
+ "ground from mast3": {
+  "best_plan": {
+   "depth": 12.0,
+   "walls": [
+    [
+     5.0,
+     0.0,
+     15.0
+    ]
+   ]
+  },
+  "margin_to_next_different_layout": 12.9,
+  "next_layout": {
+   "depth": 12.0,
+   "walls": [
+    [
+     4.0,
+     0.0,
+     15.0
+    ],
+    [
+     5.0,
+     0.0,
+     15.0
+    ]
+   ]
+  },
+  "plan_error": {
+   "missed": 0,
+   "false": 94,
+   "true": 806,
+   "error": 0.117
+  },
+  "pixel_error": {
+   "missed": 387,
+   "false": 1257,
+   "true": 806,
+   "error": 2.04
+  }
+ },
+ "ground from chest+mast3": {
+  "best_plan": {
+   "depth": 12.0,
+   "walls": [
+    [
+     5.0,
+     0.0,
+     15.0
+    ]
+   ]
+  },
+  "margin_to_next_different_layout": 88.3,
+  "next_layout": {
+   "depth": 12.0,
+   "walls": [
+    [
+     5.0,
+     0.0,
+     11.0
+    ],
+    [
+     5.25,
+     11.0,
+     15.0
+    ]
+   ]
+  },
+  "plan_error": {
+   "missed": 0,
+   "false": 94,
+   "true": 806,
+   "error": 0.117
+  },
+  "pixel_error": {
+   "missed": 344,
+   "false": 411,
+   "true": 806,
+   "error": 0.937
+  }
+ },
+ "first from mast46": {
+  "best_plan": {
+   "depth": 12.0,
+   "walls": [
+    [
+     6.0,
+     0.0,
+     15.0
+    ]
+   ]
+  },
+  "margin_to_next_different_layout": 60.1,
+  "next_layout": {
+   "depth": 12.0,
+   "walls": [
+    [
+     5.0,
+     0.0,
+     15.0
+    ],
+    [
+     6.0,
+     0.0,
+     15.0
+    ]
+   ]
+  },
+  "plan_error": {
+   "missed": 0,
+   "false": 60,
+   "true": 840,
+   "error": 0.071
+  },
+  "pixel_error": {
+   "missed": 221,
+   "false": 1060,
+   "true": 840,
+   "error": 1.525
+  }
+ }
+}

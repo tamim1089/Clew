@@ -1,0 +1,48 @@
+P6.1.1 | When you breathe, your chest and belly move a few millimetres, and that is what the radar looks for
+P6.1.3 | A standing person sways a few millimetres even when trying to stand still
+P6.1.12 | A heat camera cannot see a person through a block wall
+P6.4.11 | Radio cannot see into a closed metal lift
+P6.5.4 | When you lie on your back your belly goes up and down, and your sides barely move
+P6.5.8 | Standing 1 metre from the wall helps, but not enough on its own
+P6.5.10 | Listening from 32 spots around the house finds far more than from 10
+P6.5.12 | Listening with 8 receivers at once helps a lot and still looks everywhere, but it needs more hardware
+P6.5.19 | The radar has to stand completely still
+P6.5.20 | People are missed because their echo is weak, not because of the rule that decides
+P6.6.18 | A hovering drone shakes too much, and this kind of radio may not fly on one
+P6.7.12 | A shoe does not breathe, so it is not called a person
+P6.7.13 | A bag does not breathe, so it is not called a person
+P6.7.14 | A water bottle does not breathe, so it is not called a person
+P6.7.16 | A doll does not breathe, so it is not called a person
+P6.8.3 | You cannot tell a dog from a person by how fast they breathe
+P6.8.20 | When we are not sure it is a person, we say "person or animal" and never hide it
+P6.9.6 | The strange extra dot was an echo of a real person, not noise
+P6.9.7 | Averaging instead of picking the loudest spot stopped many noise dots
+P6.10.3 | A drone may not carry this kind of radar
+P6.11.9 | We may not touch the house
+P6.11.11 | Adding up all the listening spots before deciding works better
+P6.12.11 | To prove 99 in 100 we need about 300 tries with no mistake
+P6.12.12 | Our tests use only two houses, so they are not 300 separate tries
+P6.12.16 | A shaking radar can be fixed only if the shake is tiny
+P9.3.1 | We will not stick a microphone on the wall
+P9.3.2 | We will not stick many microphones on the wall
+P9.3.8 | We will not knock on the wall
+P9.3.9 | We will not knock on the house pipes
+P9.3.14 | We will not touch the wall with an ultrasound probe
+P9.3.16 | We will not tap the wall to measure it
+P9.3.18 | We will not bang the water pipes
+P9.4.6 | A closed window hides a warm person from a heat camera
+P9.4.9 | Window glass blocks heat rays
+P9.4.18 | Terahertz waves do not get through a block wall
+P9.5.1 | We will not use neutrons near people
+P9.5.2 | We will not use gamma rays near people
+P9.5.3 | We will not use X-rays near people
+P9.5.7 | A metal detector would have to touch the wall, so no
+P9.5.19 | Touch sensing needs the wall touched, so no
+P9.6.1 | We will not stick a tag on the wall
+P9.6.2 | We will not stick a tag on the window
+P9.6.10 | We will not put a sticker on the house
+P9.8.7 | We will not knock to make the radar see more
+P9.9.10 | The 2.4 GHz helper radio is allowed by the UAE rules
+P9.9.11 | The helper radio sends less power than a home router
+P9.9.12 | Radio works in the dark
+P9.9.16 | The helper radio has its own battery

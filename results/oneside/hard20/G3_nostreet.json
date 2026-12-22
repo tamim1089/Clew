@@ -1,0 +1,225 @@
+{
+ "pole_3.0_3.4": {
+  "facing_shown": 0.336,
+  "inner_shown": 0.0,
+  "inner_found": 0,
+  "inner_total": 1,
+  "back_shown": 0.007,
+  "all_wall_shown": 0.156,
+  "ghost": 0.744,
+  "dots_inside": 90,
+  "false_walls": 0,
+  "err_m": 0.0058,
+  "detail": {
+   "ground": {
+    "walls": [
+     {
+      "name": "facade",
+      "y": 0.0,
+      "steps": 298,
+      "shown": 298
+     },
+     {
+      "name": "back",
+      "y": 10.892,
+      "steps": 298,
+      "shown": 2
+     },
+     {
+      "name": "g_x0",
+      "y": 7.684,
+      "steps": 298,
+      "shown": 0
+     }
+    ],
+    "false_walls": []
+   }
+  }
+ },
+ "pole_2.6_2.85": {
+  "facing_shown": 0.487,
+  "inner_shown": 0.0,
+  "inner_found": 0,
+  "inner_total": 1,
+  "back_shown": 0.46,
+  "all_wall_shown": 0.227,
+  "ghost": 0.379,
+  "dots_inside": 449,
+  "false_walls": 0,
+  "err_m": 0.02,
+  "detail": {
+   "ground": {
+    "walls": [
+     {
+      "name": "facade",
+      "y": 0.0,
+      "steps": 298,
+      "shown": 298
+     },
+     {
+      "name": "back",
+      "y": 10.892,
+      "steps": 298,
+      "shown": 137
+     },
+     {
+      "name": "g_x0",
+      "y": 7.684,
+      "steps": 298,
+      "shown": 0
+     }
+    ],
+    "false_walls": []
+   }
+  }
+ },
+ "chest_1.1_1.5": {
+  "facing_shown": 0.19,
+  "inner_shown": 0.0,
+  "inner_found": 0,
+  "inner_total": 1,
+  "back_shown": 0.0,
+  "all_wall_shown": 0.094,
+  "ghost": 1.0,
+  "dots_inside": 51,
+  "false_walls": 0,
+  "err_m": 0.02,
+  "detail": {
+   "ground": {
+    "walls": [
+     {
+      "name": "facade",
+      "y": 0.0,
+      "steps": 274,
+      "shown": 156
+     },
+     {
+      "name": "back",
+      "y": 10.892,
+      "steps": 298,
+      "shown": 0
+     },
+     {
+      "name": "g_x0",
+      "y": 7.684,
+      "steps": 248,
+      "shown": 0
+     }
+    ],
+    "false_walls": []
+   }
+  }
+ },
+ "all_ground_rows": {
+  "facing_shown": 0.489,
+  "inner_shown": 0.0,
+  "inner_found": 0,
+  "inner_total": 1,
+  "back_shown": 0.466,
+  "all_wall_shown": 0.228,
+  "ghost": 0.488,
+  "dots_inside": 590,
+  "false_walls": 0,
+  "err_m": 0.02,
+  "detail": {
+   "ground": {
+    "walls": [
+     {
+      "name": "facade",
+      "y": 0.0,
+      "steps": 298,
+      "shown": 298
+     },
+     {
+      "name": "back",
+      "y": 10.892,
+      "steps": 298,
+      "shown": 139
+     },
+     {
+      "name": "g_x0",
+      "y": 7.684,
+      "steps": 298,
+      "shown": 0
+     }
+    ],
+    "false_walls": []
+   }
+  }
+ },
+ "first_floor_4.6_5.0": {
+  "facing_shown": 0.626,
+  "inner_shown": 0.582,
+  "inner_found": 2,
+  "inner_total": 2,
+  "back_shown": 0.282,
+  "all_wall_shown": 0.337,
+  "ghost": 0.268,
+  "dots_inside": 927,
+  "false_walls": 1,
+  "err_m": 0.0142,
+  "detail": {
+   "first": {
+    "walls": [
+     {
+      "name": "facade",
+      "y": 0.0,
+      "steps": 298,
+      "shown": 298
+     },
+     {
+      "name": "back",
+      "y": 10.892,
+      "steps": 298,
+      "shown": 84
+     },
+     {
+      "name": "f_x0",
+      "y": 4.479,
+      "steps": 110,
+      "shown": 68
+     },
+     {
+      "name": "f_x1",
+      "y": 6.412,
+      "steps": 86,
+      "shown": 46
+     }
+    ],
+    "false_walls": [
+     [
+      2.75,
+      11.78,
+      13.28
+     ]
+    ]
+   }
+  }
+ },
+ "villa": "G3",
+ "info": {
+  "beam_m": 0.526,
+  "concrete_db": 33.971,
+  "glass_db": 21.643,
+  "door_db": 6.39,
+  "ceiling_m": 2.708,
+  "garden_wall_m": 2.55,
+  "block_db": 11.063,
+  "damp_db": 2.75,
+  "eps_factor": {
+   "bnd": 1.05,
+   "out": 0.973,
+   "in": 0.989
+  },
+  "gates": [
+   [
+    4.437,
+    5.437
+   ],
+   [
+    10.391,
+    14.528
+   ]
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+mean over 1.6-4.8 GHz, straight on; 'back' = echo of one face; 'shadow' = loss of a wall behind, both ways
+gypsum wall (12.5 board, 75 air, 12.5 board)     back   -5.6 dB   shadow   4.1 dB
+wood door, solid 40 mm                           back  -13.0 dB   shadow   2.0 dB
+wood door, hollow (4 wood, 32 air, 4 wood)       back  -13.4 dB   shadow   0.8 dB
+glass pane 6 mm                                  back   -3.9 dB   shadow   4.7 dB
+double glazing (4 glass, 12 air, 4 glass)        back   -6.2 dB   shadow   2.4 dB
+steel door (metal)                               back    0.0 dB   shadow: all (nothing passes)
+for comparison, the G502 inner block wall: back -6.9 dB; shut wooden door leaf in the simulator: back -9.6 dB (things_physics.py)

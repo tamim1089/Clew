@@ -1,0 +1,34 @@
+G502 walls 6 | true fit 8.27 dB | best of 200 rivals 8.11 | margin +0.16 | rival sd 1.21 | rank 1 | 0.5 ms per plan
+G502 one wall moved 0.1 m: edited plan beats the true one in 42 %, median change 0.10 dB
+G502 one wall moved 0.3 m: edited plan beats the true one in 17 %, median change 0.48 dB
+G502 one wall moved 0.7 m: edited plan beats the true one in 8 %, median change 0.71 dB
+G502 one wall moved 1.5 m: edited plan beats the true one in 8 %, median change 0.75 dB
+G502 one wall removed: beats true 33 %, change 0.32 dB
+G502 one made-up wall added: beats true 12 %, change 0.65 dB
+G502 scale 0.95: change -3.38 dB
+G502 scale 1.05: change +0.39 dB
+G502 mirrored left-right: fit 3.76 (-4.52), rank among rivals 135
+G502 mirrored front-back: fit 8.44 (+0.16), rank among rivals 1
+G502 corr(number of walls, fit) over rivals -0.09
+G502 length-weighted rank 3
+G502 side west alone: rank 18 of 201
+G502 side east alone: rank 65 of 201
+G502 side back alone: rank 6 of 201
+G502 side front alone: rank 6 of 201
+G501 walls 8 | true fit 4.91 dB | best of 200 rivals 6.95 | margin -2.04 | rival sd 0.96 | rank 21 | 0.6 ms per plan
+G501 one wall moved 0.1 m: edited plan beats the true one in 56 %, median change 0.10 dB
+G501 one wall moved 0.3 m: edited plan beats the true one in 31 %, median change 0.17 dB
+G501 one wall moved 0.7 m: edited plan beats the true one in 38 %, median change 0.31 dB
+G501 one wall moved 1.5 m: edited plan beats the true one in 38 %, median change 0.27 dB
+G501 one wall removed: beats true 62 %, change 0.14 dB
+G501 one made-up wall added: beats true 43 %, change 0.16 dB
+G501 scale 0.95: change -0.58 dB
+G501 scale 1.05: change -0.91 dB
+G501 mirrored left-right: fit 4.32 (-0.59), rank among rivals 52
+G501 mirrored front-back: fit 4.49 (-0.42), rank among rivals 44
+G501 corr(number of walls, fit) over rivals -0.12
+G501 length-weighted rank 24
+G501 side west alone: rank 68 of 201
+G501 side east alone: rank 28 of 201
+G501 side back alone: rank 81 of 201
+G501 side front alone: rank 45 of 201

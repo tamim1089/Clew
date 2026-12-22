@@ -1,0 +1,5 @@
+CUT PATH LIST (1,000,000 per sender), short test over 3 m of walk, for no conclusion
+rays 4000000 1 gamma 0 pass 0.8 places 22 of 0.1 or 0.2 m
+wall, nothing in front         5 places | H  -53.2, H_hollow  -33.5 dB under the outer wall | hollow stronger by +21.4 dB (+20.2 to +22.0), against the outer wall +19.1 (+17.9 to +19.7)
+copy by the garden wall       22 places | H  -26.7, H_hollow  -21.0 dB under the outer wall | hollow stronger by  +8.0 dB (+8.0 to +8.0), against the outer wall  +5.7 (+5.7 to +5.7)
+outer wall                    22 places | H    0.0, H_hollow    0.0 dB under the outer wall | hollow stronger by  +2.3 dB (+2.3 to +2.3), against the outer wall  +0.0 (+0.0 to +0.0)

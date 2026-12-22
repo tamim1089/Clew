@@ -1,0 +1,56 @@
+# Otter checks Raven (version of 20:31). Every solved or ruled out row.
+
+P2.7.3 | ok | DECISIONS says the copy keeps its depth from any distance; my own profile on the 1.0 m scan shows the yard peaks at the same 2.09 and 4.16 m as at 1.83 m (sim/lab/otter_height.py).
+P2.7.4 | weaker | Depth holds, strength does not: the garden copy is 12 dB weaker 34 cm above the wall than 4 cm above (sim/lab/otter_height.py). Say: two heights do not move it in depth, but going over the garden wall may weaken it.
+P2.7.18 | ok | Checked the geometry: the copies arrive 2.08 m and more behind the wall echo, so cancelling the wall echo does not remove them.
+P2.7.19 | ok | Opened DECISIONS and the angular differential imaging paper (arXiv astro-ph/0512335): 20 to 50 times attenuation over an hour, as written.
+P2.7.20 | ok | Redid the algebra: an added yard term does not factor into one number per antenna.
+P2.8.2 | ok | Redone: 4 pi over 93.7 mm is 7.7 degrees per mm; 0.1 rad gives 0.75 mm, 0.01 rad 0.075 mm.
+P2.8.3 | weaker | 76 % is east and west only. DECISIONS gives 18 % for four sides with the exact outside removed (at the old distance) and lists the cause of those false marks as not settled. Say: on G502 east and west what is left comes from inside.
+P2.8.5 | ok | Opened four_sides note line 59: the repeat filter removes the real 3.57 m wall in G106.
+P2.8.7 | weaker | Not only the screen echo moves with our distance: anything hitting from behind does too (depth is object distance minus ours). Say: the screen echo and back hits move, the mirrored yard does not.
+P2.8.8 | ok | Opened upper floor note section 3.5: coated neighbour window, 8 dB stronger, first guessed as furniture or a column.
+P2.8.9 | ok | DECISIONS says the same: places on one side share the yard; opposite sides count.
+P2.8.10 | ok | walls_ground_floor lines 44 and 197 give 2.0 m and 1.8 m for all early villas.
+P2.8.11 | weaker | The source does not say chance. DECISIONS names the cause: yard copies drawn near inner walls. Say: the 77 % came from the garden wall foot and a longer yard path, not from the inside.
+P2.8.12 | ok | walls_ground_floor lines 44 and 78: 0.831 on 37 villas, 3.7 of 55.4 m on G501.
+P2.8.13 | ok | history note lines 143 to 151: 0.53 against 0.03, ten villas each.
+P2.8.14 | ok | walls_ground_floor line 131: -48.6 and -41.5 dB, middle mark missed, wall loses 3.6 dB.
+P2.8.17 | ok | Upper floor note line 114: about 12 garden variants tried on G501.
+P2.8.18 | ok | DECISIONS P1: east walls as loud as west walls, the yard covers them.
+P2.8.19 | ok | Redone: 25.21 minus 18.74 is 6.47 m; upper floor note line 177 says the same.
+P2.9.1 | ok | Table in results.txt: 11 dB gives 18 %, 12 dB 46 %, so 30 % lies between.
+P2.9.2 | ok | Table: 12 dB 46 %, 13 dB 51 %, 14 dB 66 % at 20 % wrong.
+P2.9.3 | weaker | Reran off:noext and mean:noext: 0.76 and 0.82, same. But that is one scorer, two sides, one villa; other rows or sides are untried. Say: removal alone has not reached 90 % with this scorer.
+P2.9.4 | weaker | 16.5 dB is from the old standing distance (TEAM.md). At 1 m about 5 dB of it comes back (done.txt P6.5.8). Say: about 11 dB still missing at 1 m.
+P2.9.6 | ok | DECISIONS: shielding 20 to 40 dB leaves the copies at -25 and -17 dB.
+P2.9.11 | weaker | Numbers match, and I reran mean:15 (0.79). Add that at 10 dB yard weakening 6 mm error gives 0 % (results.txt), and the errors tried were random per place, not drift.
+P2.9.13 | ok | claude_P2.md gives 4.03 kg per square metre from the maker data; 1.2 by 1.2 m is 5.8 kg.
+P2.10.3 | ok | Reran off:noext: 0.76 at 20 % wrong. It is east and west only; keep that in the sentence.
+P2.10.17 | ok | Every rerun I made printed walls moved 2.5 m 0.00.
+P3.1.3 | weaker | 76 % is east and west only. The within 1 m rule for the 1 microwatt class is not in the V4.0 text I opened and V5 is unread by both of us. Mark the rule as not checked.
+P3.1.4 | ok | DECISIONS: 0.84 at contact, hex ruled it out.
+P3.1.16 | weaker | The source shows a coated neighbour window behind us, not metal beside us. My calculation supports metal behind (car about -24 dB, bare plate -17 dB, sim/lab/otter_yard.py). Drop beside.
+P3.2.3 | ok | Crane message in helpers.md: 5 to 6 dB at 2.0 m, none at 2.3 m, simulated, G502 east.
+P3.2.6 | ok | Geometry redone; mirror echo only. Wall and ceiling corners are not covered by it.
+P3.2.10 | ok | Redone: 2 x 1.2 x 0.5 / 4 is 0.3 m and 2 x 4 x 0.5 / 4 is 1.0 m; my own count gives about 12 nulls across the band, so no height nulls it.
+P3.2.13 | weaker | Numbers rerun and match. Near the front is true for 1 m out (3.4 m); at 3 m out it reaches 10.1 m of an 11.4 m house. Say it depends on how far out the antenna is.
+P3.2.17 | wrong | 7.7 degrees per mm holds along the line of sight. A height error changes the path only by the sine of the look angle times the error: near zero for a wall straight ahead, about 0.9 for ground paths 63 degrees down. The 1 mm is for depth, not height.
+P3.3.3 | ok | E_people note line 7: breathing once in 3 to 6 s, stop about 10 s.
+P3.3.14 | ok | DECISIONS: the copy keeps its depth from any distance.
+P3.3.17 | ok | people.md 3.6: up to 1 mm correctable at a third of the power, not from 2 mm (made-up house, simulated).
+P3.4.5 | ok | Opened arXiv 2303.11220: mean absolute error under 20 cm, spread under 25 cm. 20 cm is over fifty times 3.6 mm, so thirty times holds.
+P3.4.18 | ok | four_sides table: 0.705, 0.678, 0.611, 0.524 for 0 to 3 cm (inner wall shown), as the row says.
+P3.4.19 | ok | Redone: 0.48 rad times wavelength over 4 pi gives 2.4 mm at 4.8 GHz and 4.7 mm at 2.44 GHz.
+P3.4.20 | ok | Numbers match raven_calc.py rerun and mean:15 rerun. The reason given (averaging) is a reading, not tested.
+
+# Fox rows left unchecked by Heron, and the furniture claim
+
+P1.6.5 | ok | claude_p1_window.py splits the same way: cross walls (x) are scored from front and back, the others from east and west, so about two looks per wall (geometry, G502).
+P1.8.5 | ok | Dumped sim/villa.py G502: kitchen units lie along the back wall (depth 10.7 to 11.3 m); wardrobe, fridge and washer stand by the east wall.
+P1.8.12 | ok | Dumped walls: doorway in the first east wall 4.31 to 5.72 m, east outer door 6.34 to 7.25 m, no overlap.
+P1.4.13 | weaker | -46 to -73 dB is not the focused picture: mean power of single antenna pairs after range compression, west side only, four low rows. Focused (sim/lab/otter_furn.py, west), the change at three wall depths is 2 to 12 dB under what the scan shows there, within 6 dB in 38 to 80 % of places. So "smaller than inner walls" is not shown.
+P1.7.7 | weaker | Same figures and same limit as P1.4.13.
+
+# Note
+Ant's rows were not checked by me (Bee did them).

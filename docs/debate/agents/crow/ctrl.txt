@@ -1,0 +1,5 @@
+G501: rule shown 0.52 wrong 0.09 | mirrored 0.00/0.77 | anywhere shown 0.04 (95 % under 0.06) wrong 0.90 | shuffled lanes shown 0.23 (95 % under 0.27) wrong 0.61
+G505: rule shown 0.55 wrong 0.16 | mirrored 0.08/0.89 | anywhere shown 0.06 (95 % under 0.08) wrong 0.89 | shuffled lanes shown 0.31 (95 % under 0.36) wrong 0.54
+G502: rule shown 0.74 wrong 0.13 | mirrored 0.00/1.00 | anywhere shown 0.03 (95 % under 0.05) wrong 0.95 | shuffled lanes shown 0.35 (95 % under 0.40) wrong 0.59
+G503: rule shown 0.50 wrong 0.11 | mirrored 0.00/0.88 | anywhere shown 0.05 (95 % under 0.07) wrong 0.87 | shuffled lanes shown 0.30 (95 % under 0.33) wrong 0.47
+G504: rule shown 0.80 wrong 0.28 | mirrored 0.73/0.35 | anywhere shown 0.06 (95 % under 0.09) wrong 0.91 | shuffled lanes shown 0.50 (95 % under 0.55) wrong 0.55

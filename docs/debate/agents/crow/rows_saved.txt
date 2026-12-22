@@ -1,0 +1,4 @@
+sum/cat_120_*.jsonl: 48 floors; cat left a mark on 5, called a person on 0; other 'person' marks 0; cat marks called person 0 of 5
+echo/own_*.jsonl: 108 floors; cat left a mark on 7, called a person on 1; other 'person' marks 21; cat marks called person 1 of 7; people marks called person 88 of 89
+  ground standing/sitting/lying found 40/58 10/62 3/60
+  upstairs standing/sitting/lying found 33/51 2/45 0/48

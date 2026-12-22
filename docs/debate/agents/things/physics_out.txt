@@ -1,0 +1,37 @@
+mean |R| over 1.6-4.8 GHz, dB: inner block -6.9, outer block -7.8, shut wood door -9.6, metal 0.0, chipboard -9.3, wood -13.3, sofa -16.1, mattress -9.9, marble -5.1, floor/ground -4.8
+through one face, both ways, dB: metal -480.0, chipboard -3.2, wood -1.6, sofa -1.5, mattress -117.2, door_wood -3.8
+outer wall, one way, -13.3 dB (damp 2.02 dB included)
+
+Front face of one piece at 2.0 m depth, seen straight on: echo against a whole block wall at the same depth (dB), per antenna row
+piece                 0.5    0.8    1.2    1.5   best   vs outer wall
+fridge                9.9    9.3    9.4   10.3   10.3     -26.4
+washer               12.2    6.8    5.6    4.0   12.2     -28.1
+metal chair          10.0    6.5    3.2    1.9   10.0     -30.1
+mirror 1.2 m         12.3    7.9    9.3    7.7   12.3     -28.1
+wardrobe              0.8   -0.2   -0.2   -0.5    0.8     -36.7
+bookshelf            -6.9  -10.1  -10.2  -11.0   -6.9     -46.6
+sofa, long side      -7.3  -14.9  -15.1  -15.9   -7.3     -47.7
+sofa, end            -7.3  -15.1  -14.8  -15.4   -7.3     -47.6
+bed, side            -6.8   -8.9   -9.2   -9.7   -6.8     -45.5
+bed, end             -7.1   -9.0   -9.0   -9.4   -7.1     -45.5
+table top edge      -24.4  -31.1  -32.0  -32.4  -24.4     -64.8
+low table edge      -20.6  -26.5  -28.9  -28.5  -20.6     -60.9
+kitchen units         1.3   -2.8   -5.7   -6.8    1.3     -39.0
+shoe cabinet          0.3    0.3   -6.2   -6.6    0.3     -36.3
+whole wall          -40.3  -36.5  -37.3  -36.7   (vs outer wall)
+
+Doorway: how much weaker the echo is at the doorway's middle than on whole wall (dB), per row; 'shut' = wooden leaf in the frame
+  east  g_y_street0  depth  1.63 m width 1.41 m | open  16.1  15.7  15.5  20.8 | shut   2.5   7.5   8.2   6.8 | rows (0.5, 0.8, 1.2, 1.5)
+  east  g_y_back0    depth  3.66 m width 0.70 m | open   8.2   8.4   9.5  12.0 | shut   3.3   3.8   4.2   4.7 | rows (0.5, 0.8, 1.2, 1.5)
+  west  g_y_street0  depth 13.37 m width 1.41 m | open   9.9   7.6   8.1   5.5 | shut   2.5   1.7  -0.1   1.4 | rows (0.5, 0.8, 1.2, 1.5)
+  west  g_y_back0    depth 11.34 m width 0.70 m | open   5.2   5.5   6.8   2.9 | shut   7.8   8.8   6.8   3.9 | rows (0.5, 0.8, 1.2, 1.5)
+
+Shadow on a wall behind the piece, two ways, straight through (dB): a box has a front and a back face
+  metal       -960.0  (metal: nothing gets through)
+  chipboard     -6.3
+  wood          -3.2
+  sofa          -3.1
+  mattress    -234.4
+  door_wood     -7.7
+  sofa: the wall behind also looks 5 cm deeper (two faces of 0.1 m, eps 1.6)
+  mattress: the wall behind also looks 23 cm deeper (two faces of 0.2 m, eps 2.5)

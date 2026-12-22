@@ -1,0 +1,9 @@
+ray error -60 dB under the outer wall per place, band part and height pair; echoes wrong by 5 mm. Numbers: found at 5 % false (right depth without limit)
+
+SECOND WALL at 2.5 m, clear of all
+  taken out of the record: nothing                              shell free, single 0.00 (0.00) | shell free, pair 1.00 (1.00) | shell tied, single 0.00 (0.00) | shell tied, pair 1.00 (1.00) | shell tied, bounce in model, single 0.00 (0.00) | shell tied, bounce in model, pair 0.00 (0.00) | 52 places
+  taken out of the record: ground of inner walls                shell tied, single 0.00 (0.00) | shell tied, pair 1.00 (1.00) | 52 places
+  taken out of the record: ground of outer wall                 shell tied, single 0.00 (0.00) | shell tied, pair 1.00 (1.00) | 52 places
+  taken out of the record: bounce between outer and inner wall  shell tied, single 0.00 (0.00) | shell tied, pair 1.00 (1.00) | 52 places
+  taken out of the record: garden wall and neighbour copies     shell tied, single 0.00 (0.00) | shell tied, pair 1.00 (1.00) | 52 places
+  taken out of the record: ALL FOUR                             shell tied, single 0.00 (0.00) | shell tied, pair 1.00 (1.00) | 52 places

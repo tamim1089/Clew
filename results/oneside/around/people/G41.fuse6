@@ -1,0 +1,1 @@
+{"status": "simulated", "villa": "G41", "T": 6.0, "spots": 35, "person": {"seen": 24, "right_place": 24, "called_person": 23, "heights": [0.6, 0.7, 0.7, 0.8, 0.8, 0.8, 0.9, 1.0, 1.1, 1.1, 1.1, 1.2, 1.2, 1.2, 1.2, 1.2, 1.2, 1.2, 1.2, 1.2, 1.3, 1.3, 1.3, 1.4]}, "cat": {"seen": 8, "right_place": 7, "called_person": 0, "heights": [0.1, 0.2, 0.2, 0.3, 0.3, 0.4, 0.5, 0.6]}}

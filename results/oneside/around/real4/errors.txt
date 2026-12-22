@@ -1,0 +1,14 @@
+clean street map kept | 8 villas: G111 G112 G113 G114 G115 G116 G117 G118
+  no error                     shown 0.785 (change +0.000, worst villa +0.00)  false marks 0.074  wrong  13.2 of 230.0 m, after tidy  10.9 m | per villa [1.0, 0.41, 0.96, 1.0, 0.72, 0.6, 0.87, 0.72]
+  1 cm rms                     shown 0.750 (change -0.035, worst villa -0.30)  false marks 0.069  wrong  10.8 of 212.2 m, after tidy  10.8 m | per villa [1.0, 0.42, 0.95, 1.0, 0.72, 0.6, 0.89, 0.42]
+  2 cm rms                     shown 0.772 (change -0.013, worst villa -0.07)  false marks 0.077  wrong  10.8 of 226.2 m, after tidy  10.8 m | per villa [1.0, 0.42, 0.95, 1.0, 0.65, 0.6, 0.87, 0.69]
+  3 cm rms                     shown 0.680 (change -0.105, worst villa -0.31)  false marks 0.051  wrong  12.7 of 179.3 m, after tidy  10.6 m | per villa [1.0, 0.2, 0.91, 1.0, 0.68, 0.6, 0.63, 0.41]
+  1 cm rms + 5 mm per m drift  shown 0.748 (change -0.037, worst villa -0.25)  false marks 0.100  wrong  38.6 of 228.2 m, after tidy  38.6 m | per villa [1.0, 0.42, 0.91, 1.0, 0.72, 0.6, 0.87, 0.47]
+  6 dB more noise              shown 0.785 (change +0.000, worst villa -0.00)  false marks 0.050  wrong  19.3 of 220.8 m, after tidy  19.3 m | per villa [1.0, 0.41, 0.95, 1.0, 0.72, 0.6, 0.87, 0.73]
+no street map at all | 8 villas: G111 G112 G113 G114 G115 G116 G117 G118
+  no error                     shown 0.775 (change +0.000, worst villa +0.00)  false marks 0.078  wrong  10.9 of 225.0 m, after tidy  10.9 m | per villa [1.0, 0.41, 0.96, 1.0, 0.64, 0.6, 0.87, 0.72]
+  1 cm rms                     shown 0.736 (change -0.038, worst villa -0.30)  false marks 0.083  wrong  10.8 of 209.2 m, after tidy  10.8 m | per villa [1.0, 0.42, 0.95, 1.0, 0.61, 0.6, 0.89, 0.42]
+  2 cm rms                     shown 0.759 (change -0.016, worst villa -0.09)  false marks 0.092  wrong  10.8 of 222.7 m, after tidy  10.8 m | per villa [1.0, 0.42, 0.95, 1.0, 0.55, 0.6, 0.87, 0.69]
+  3 cm rms                     shown 0.652 (change -0.123, worst villa -0.35)  false marks 0.054  wrong  10.6 of 169.9 m, after tidy  10.6 m | per villa [1.0, 0.2, 0.91, 1.0, 0.49, 0.6, 0.63, 0.37]
+  1 cm rms + 5 mm per m drift  shown 0.738 (change -0.036, worst villa -0.25)  false marks 0.115  wrong  38.6 of 225.6 m, after tidy  38.6 m | per villa [1.0, 0.42, 0.91, 1.0, 0.64, 0.6, 0.87, 0.47]
+  6 dB more noise              shown 0.775 (change -0.000, worst villa -0.00)  false marks 0.057  wrong  19.3 of 218.0 m, after tidy  19.3 m | per villa [1.0, 0.41, 0.95, 1.0, 0.63, 0.6, 0.87, 0.73]

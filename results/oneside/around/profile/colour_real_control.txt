@@ -1,0 +1,72 @@
+=== wall -65
+155 wall places, 563 loud copy places, 63 of them by the neighbour without the outer wall
+                                                          tilt: flat, squared; shape: flat, 
+levels, middle: walls -53.6 copies -40.0 dB; told apart by loudness alone: 0.71
+nothing added                                                  0.77  0.79  0.83  0.84   | ho
+ripple 2 dB on all walls                                       0.64  0.62  0.81  0.94   | ho
+ripple 5 dB on all walls                                       0.57  0.56  0.77  0.92   | ho
+ripple 1 dB on garden wall and neighbour only                  0.76  0.77  0.70  0.70   | ho
+ripple 2 dB on garden wall and neighbour only                  0.72  0.72  0.51  0.51   | ho
+ripple 3 dB on garden wall and neighbour only                  0.70  0.70  0.34  0.34   | ho
+antenna error 1 dB per part, the same at all places            0.77  0.75  0.83  0.80   | ho
+antenna error 0.5 dB per part, different at each place         0.76  0.77  0.83  0.83   | ho
+noise at -70 dB under the outer wall                           0.73  0.74  0.80  0.81   | ho
+the same, noise at -70 dB                                      0.70  0.70  0.96  0.96   | ho
+60 calculated hollow blocks: ripple (standard deviation of a band part) reflection 2.6 dB, o
+calculated hollow blocks, each wall its own                    0.64  0.62  0.73  0.91   | ho
+   each its own, garden wall and neighbour measured on site    0.59  0.57  0.71  0.97   | ho
+   that, with error 0.5 + 0.5 dB and noise at -70 dB           0.62  0.61  0.70  0.96   | ho
+=== wall -60
+120 wall places, 563 loud copy places, 63 of them by the neighbour without the outer wall
+                                                          tilt: flat, squared; shape: flat, 
+levels, middle: walls -52.1 copies -40.0 dB; told apart by loudness alone: 0.64
+nothing added                                                  0.74  0.75  0.80  0.81   | ho
+ripple 2 dB on all walls                                       0.63  0.61  0.78  0.93   | ho
+ripple 5 dB on all walls                                       0.58  0.56  0.77  0.93   | ho
+ripple 1 dB on garden wall and neighbour only                  0.72  0.73  0.64  0.65   | ho
+ripple 2 dB on garden wall and neighbour only                  0.68  0.68  0.42  0.43   | ho
+ripple 3 dB on garden wall and neighbour only                  0.64  0.65  0.26  0.26   | ho
+antenna error 1 dB per part, the same at all places            0.74  0.72  0.80  0.77   | ho
+antenna error 0.5 dB per part, different at each place         0.73  0.74  0.80  0.81   | ho
+noise at -70 dB under the outer wall                           0.71  0.72  0.76  0.77   | ho
+the same, noise at -70 dB                                      0.76  0.76  0.96  0.96   | ho
+60 calculated hollow blocks: ripple (standard deviation of a band part) reflection 2.3 dB, o
+calculated hollow blocks, each wall its own                    0.51  0.51  0.81  0.94   | ho
+   each its own, garden wall and neighbour measured on site    0.60  0.61  0.84  0.98   | ho
+   that, with error 0.5 + 0.5 dB and noise at -70 dB           0.53  0.52  0.81  0.97   | ho
+=== empty -90
+568 wall places, 563 loud copy places, 63 of them by the neighbour without the outer wall
+                                                          tilt: flat, squared; shape: flat, 
+levels, middle: walls -71.9 copies -40.0 dB; told apart by loudness alone: 0.95
+nothing added                                                  0.67  0.67  0.84  0.84   | ho
+ripple 2 dB on all walls                                       0.54  0.55  0.79  0.93   | ho
+ripple 5 dB on all walls                                       0.58  0.56  0.78  0.93   | ho
+ripple 1 dB on garden wall and neighbour only                  0.66  0.66  0.64  0.64   | ho
+ripple 2 dB on garden wall and neighbour only                  0.64  0.64  0.41  0.42   | ho
+ripple 3 dB on garden wall and neighbour only                  0.58  0.58  0.26  0.27   | ho
+antenna error 1 dB per part, the same at all places            0.67  0.64  0.84  0.76   | ho
+antenna error 0.5 dB per part, different at each place         0.66  0.66  0.81  0.81   | ho
+noise at -70 dB under the outer wall                           0.54  0.54  0.92  0.93   | ho
+the same, noise at -70 dB                                      0.54  0.54  0.97  0.97   | ho
+60 calculated hollow blocks: ripple (standard deviation of a band part) reflection 2.4 dB, o
+calculated hollow blocks, each wall its own                    0.49  0.48  0.81  0.94   | ho
+   each its own, garden wall and neighbour measured on site    0.52  0.49  0.79  0.98   | ho
+   that, with error 0.5 + 0.5 dB and noise at -70 dB           0.50  0.49  0.71  0.96   | ho
+=== empty -65
+177 wall places, 563 loud copy places, 63 of them by the neighbour without the outer wall
+                                                          tilt: flat, squared; shape: flat, 
+levels, middle: walls -57.0 copies -40.0 dB; told apart by loudness alone: 0.83
+nothing added                                                  0.58  0.57  0.79  0.79   | ho
+ripple 2 dB on all walls                                       0.54  0.53  0.77  0.92   | ho
+ripple 5 dB on all walls                                       0.51  0.51  0.76  0.92   | ho
+ripple 1 dB on garden wall and neighbour only                  0.56  0.56  0.49  0.50   | ho
+ripple 2 dB on garden wall and neighbour only                  0.56  0.56  0.30  0.30   | ho
+ripple 3 dB on garden wall and neighbour only                  0.56  0.56  0.18  0.18   | ho
+antenna error 1 dB per part, the same at all places            0.58  0.56  0.79  0.69   | ho
+antenna error 0.5 dB per part, different at each place         0.57  0.57  0.74  0.74   | ho
+noise at -70 dB under the outer wall                           0.57  0.57  0.83  0.83   | ho
+the same, noise at -70 dB                                      0.61  0.61  0.97  0.97   | ho
+60 calculated hollow blocks: ripple (standard deviation of a band part) reflection 2.4 dB, o
+calculated hollow blocks, each wall its own                    0.56  0.52  0.78  0.94   | ho
+   each its own, garden wall and neighbour measured on site    0.51  0.48  0.78  0.98   | ho
+   that, with error 0.5 + 0.5 dB and noise at -70 dB           0.57  0.54  0.78  0.97   | ho

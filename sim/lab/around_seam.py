@@ -1,0 +1,2 @@
+"""around.py with the seam filter (seams.py), for one check. Usage: OUTX=_seam VILLA=G501 HARD=1 python around_seam.py trace west"""
+import sys, os, runpy; HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [HERE, os.path.dirname(HERE)]; import seams_first as seams; seams.on(); sys.argv = [os.path.join(HERE, "around.py")] + sys.argv[1:]; runpy.run_path(sys.argv[0], run_name="__main__"); print("edge paths", seams.COUNT[0], "dropped as seams", seams.COUNT[1])

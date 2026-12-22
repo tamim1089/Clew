@@ -1,0 +1,116 @@
+{
+ "house": "G503",
+ "status": "simulated, yard removed, one scan per side, frozen rule fox_box.py run once: 7 right 4 wrong of 11. A box is a front edge (x, m from west wall) and a span along y (m). No name, no back edge.",
+ "boxes": [
+  {
+   "heard_from": "west",
+   "x_front": 3.45,
+   "y0": 9.12,
+   "y1": 9.76,
+   "size_class": "tall",
+   "scored_right": true,
+   "truth_nearest": "fridge",
+   "kept_in_v2": true
+  },
+  {
+   "heard_from": "west",
+   "x_front": 4.15,
+   "y0": 3.6,
+   "y1": 4.0,
+   "size_class": "low, narrower than 0.7 m",
+   "scored_right": true,
+   "truth_nearest": "chair_metal",
+   "kept_in_v2": true
+  },
+  {
+   "heard_from": "west",
+   "x_front": 0.95,
+   "y0": 7.92,
+   "y1": 9.84,
+   "size_class": "low, 0.7 m or wider",
+   "scored_right": true,
+   "truth_nearest": "bed_down",
+   "kept_in_v2": true
+  },
+  {
+   "heard_from": "west",
+   "x_front": 1.2,
+   "y0": 1.76,
+   "y1": 2.64,
+   "size_class": "low, 0.7 m or wider",
+   "scored_right": true,
+   "truth_nearest": "sofa_long",
+   "kept_in_v2": true
+  },
+  {
+   "heard_from": "west",
+   "x_front": 2.0,
+   "y0": 10.16,
+   "y1": 10.56,
+   "size_class": "low, narrower than 0.7 m",
+   "scored_right": true,
+   "truth_nearest": "tv_unit",
+   "kept_in_v2": true
+  },
+  {
+   "heard_from": "east",
+   "x_front": 13.5,
+   "y0": 8.16,
+   "y1": 8.48,
+   "size_class": "low, narrower than 0.7 m",
+   "scored_right": true,
+   "truth_nearest": "dining_table",
+   "kept_in_v2": true
+  },
+  {
+   "heard_from": "east",
+   "x_front": 13.5,
+   "y0": 7.28,
+   "y1": 7.76,
+   "size_class": "low, narrower than 0.7 m",
+   "scored_right": true,
+   "truth_nearest": "dining_table",
+   "kept_in_v2": true
+  },
+  {
+   "heard_from": "east",
+   "x_front": 13.0,
+   "y0": 7.28,
+   "y1": 7.84,
+   "size_class": "tall",
+   "scored_right": false,
+   "truth_nearest": "nothing",
+   "kept_in_v2": true
+  },
+  {
+   "heard_from": "east",
+   "x_front": 12.45,
+   "y0": 1.44,
+   "y1": 1.68,
+   "size_class": "tall",
+   "scored_right": false,
+   "truth_nearest": "nothing",
+   "kept_in_v2": true
+  },
+  {
+   "heard_from": "west",
+   "x_front": 1.9,
+   "y0": 0.0,
+   "y1": 0.0,
+   "size_class": null,
+   "scored_right": false,
+   "truth_nearest": "nothing",
+   "kept_in_v2": false
+  },
+  {
+   "heard_from": "east",
+   "x_front": 13.0,
+   "y0": 0.0,
+   "y1": 0.08,
+   "size_class": null,
+   "scored_right": false,
+   "truth_nearest": "nothing",
+   "kept_in_v2": false
+  }
+ ]
+}

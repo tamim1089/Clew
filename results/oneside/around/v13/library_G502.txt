@@ -1,0 +1,6 @@
+G502 raw, four sides              true plan place 1 of 202 | fit 8.3 dB, best wrong plan 8.1 (681), all wrong ones 4.3 +- 1.2 | true stands 3.3 spreads over the middle
+G502 fair_slab west+east+back     true plan place 1 of 202 | fit 12.5 dB, best wrong plan 12.3 (784), all wrong ones 7.7 +- 1.4 | true stands 3.4 spreads over the middle
+G502   fair_slab west alone       true plan place 1 of 202 | fit 20.0 dB, best wrong plan 18.0 (709), all wrong ones 9.2 +- 2.6 | true stands 4.1 spreads over the middle
+G502   fair_slab east alone       true plan place 152 of 202 | fit 6.4 dB, best wrong plan 17.1 (784), all wrong ones 7.8 +- 2.1 | true stands -0.7 spreads over the middle
+G502   fair_slab back alone       true plan place 4 of 202 | fit 10.1 dB, best wrong plan 13.2 (674), all wrong ones 5.5 +- 2.0 | true stands 2.4 spreads over the middle
+G502 errors_slab west             true plan place 1 of 202 | fit 21.0 dB, best wrong plan 18.0 (709), all wrong ones 10.8 +- 2.9 | true stands 3.5 spreads over the middle

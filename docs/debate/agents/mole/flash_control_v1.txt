@@ -1,0 +1,2 @@
+leaf at 30 deg: fake hinge places that beat the true one: 28 % (dead over 10 %); best at u = 6.7 m, true 4.31
+leaf at 60 deg: fake hinge places that beat the true one: 57 % (dead over 10 %); best at u = 5.3 m, true 4.31

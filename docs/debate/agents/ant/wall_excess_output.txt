@@ -1,0 +1,20 @@
+  score #1: shown 0.75, random lines of the same lengths 0.03, excess +0.72, 10.4 m
+G502 base                           shown 0.75 wrong 0.19,  10.4 m drawn
+  score #2: shown 0.79, random lines of the same lengths 0.03, excess +0.75, 11.4 m
+G502 run 0.4 m                      shown 0.79 wrong 0.23,  11.4 m drawn | change +0.04 +0.04
+  score #3: shown 0.75, random lines of the same lengths 0.03, excess +0.72, 9.6 m
+G502 run 1.2 m                      shown 0.75 wrong 0.12,   9.6 m drawn | change +0.00 -0.07
+  score #4: shown 0.64, random lines of the same lengths 0.03, excess +0.62, 8.6 m
+G502 far half -3 dB                 shown 0.64 wrong 0.16,   8.6 m drawn | change -0.11 -0.03
+  score #5: shown 0.75, random lines of the same lengths 0.03, excess +0.72, 9.9 m
+G502 depth +9.5 cm                  shown 0.75 wrong 0.15,   9.9 m drawn | change +0.00 -0.04
+  score #6: shown 0.16, random lines of the same lengths 0.03, excess +0.13, 10.4 m
+G502 control mirrored front-back    shown 0.16 wrong 0.83,  10.4 m drawn | control SCORES OVER 0.10
+  score #7: shown 0.00, random lines of the same lengths 0.03, excess -0.03, 10.4 m
+G502 control sides swapped          shown 0.00 wrong 1.00,  10.4 m drawn | control FAILS as it should
+  score #8: shown 0.00, random lines of the same lengths 0.01, excess -0.01, 10.4 m
+G502 control walls moved 2.5 m      shown 0.00 wrong 1.00,  10.4 m drawn | control FAILS as it should
+  score #9: shown 0.76, random lines of the same lengths 0.53, excess +0.23, 268.1 m
+G502 control tones shuffled         shown 0.76 wrong 0.97, 268.1 m drawn | control SCORES OVER 0.10
+G502 control random lines (mean 200) shown 0.03 wrong 0.95,  10.4 m drawn | control FAILS as it should
+G502 random lines: 95th percentile shown 0.13

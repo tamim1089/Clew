@@ -1,0 +1,11 @@
+06:25:55
+plain wall, peaks (m, dB): [(0.0, 0.0), (0.18, -5.7), (0.32, -26.2)]
+wall 4 m away, SNR 99: strength door -6.5 dB against wall | second echo against first: door -14.3, wall -5.7 dB, spread inside wall 0.2
+wall 4 m away, SNR 20: strength door -6.5 dB against wall | second echo against first: door -14.0, wall -5.7 dB, spread inside wall 0.3
+wall 4 m away, SNR 10: strength door -6.4 dB against wall | second echo against first: door -13.5, wall -5.6 dB, spread inside wall 0.5
+plain wall, peaks (m, dB): [(0.0, 0.0), (0.18, -4.9), (0.38, -24.0)]
+wall 7 m away, SNR 99: strength door -4.9 dB against wall | second echo against first: door -14.8, wall -4.9 dB, spread inside wall 0.1
+wall 7 m away, SNR 20: strength door -5.0 dB against wall | second echo against first: door -14.7, wall -4.9 dB, spread inside wall 0.1
+wall 7 m away, SNR 10: strength door -5.0 dB against wall | second echo against first: door -15.1, wall -4.9 dB, spread inside wall 0.3
+06:26:29
+[exited with code 0]

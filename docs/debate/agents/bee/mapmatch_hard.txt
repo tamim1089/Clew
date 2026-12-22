@@ -1,0 +1,15 @@
+G501 error 0.6 m, 3 walks, 50 track points: rank of true plan 2 of 201, rivals as good 4, best rival minus true -1 
+G501 error 1.0 m, 12 walks, 172 track points: rank of true plan 2 of 201, rivals as good 2, best rival minus true -1 
+G501 error 0.6 m, 12 walks only behind at most one wall, 172 track points: rank of true plan 1 of 201, rivals as good 0, best rival minus true +2 
+G502 error 0.6 m, 3 walks, 37 track points: rank of true plan 20 of 201, rivals as good 23, best rival minus true -2 
+G502 error 1.0 m, 12 walks, 194 track points: rank of true plan 1 of 201, rivals as good 0, best rival minus true +2 
+G502 error 0.6 m, 12 walks only behind at most one wall, 194 track points: rank of true plan 1 of 201, rivals as good 0, best rival minus true +8 
+G503 error 0.6 m, 3 walks, 42 track points: rank of true plan 6 of 201, rivals as good 10, best rival minus true -3 
+G503 error 1.0 m, 12 walks, 195 track points: rank of true plan 5 of 201, rivals as good 4, best rival minus true -6 
+G503 error 0.6 m, 12 walks only behind at most one wall, 195 track points: rank of true plan 3 of 201, rivals as good 2, best rival minus true -2 
+G504 error 0.6 m, 3 walks, 53 track points: rank of true plan 2 of 201, rivals as good 1, best rival minus true -1 
+G504 error 1.0 m, 12 walks, 173 track points: rank of true plan 2 of 201, rivals as good 2, best rival minus true -6 
+G504 error 0.6 m, 12 walks only behind at most one wall, 173 track points: rank of true plan 2 of 201, rivals as good 1, best rival minus true -4 
+G505 error 0.6 m, 3 walks, 58 track points: rank of true plan 4 of 201, rivals as good 4, best rival minus true -2 
+G505 error 1.0 m, 12 walks, 189 track points: rank of true plan 8 of 201, rivals as good 8, best rival minus true -5 
+G505 error 0.6 m, 12 walks only behind at most one wall, 189 track points: rank of true plan 1 of 201, rivals as good 0, best rival minus true +5 

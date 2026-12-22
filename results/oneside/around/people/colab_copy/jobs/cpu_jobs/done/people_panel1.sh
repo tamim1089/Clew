@@ -1,0 +1,5 @@
+# coverage of the four floors again with a 2 x 2 patch panel: at both ends, at the receivers only; and once with the single patch as a check of the code
+exec 9>/content/p4r/panel1.lock; flock -n 9 || { echo "a second copy, stopped"; exit 0; }
+X=/content/p4r/frozen_step2b; cd $X; cp /content/clew/sim/lab/people_v4.py /content/clew/sim/lab/people_panel.py /content/clew/sim/lab/people_v4_cover.py sim/lab/; export HARD=1 NOPEOPLE=1 T=60 FB_DB=20 PYTHONPATH=$X/sim:$X/sim/lab P4ROOT=/content/p4s3 OMP_NUM_THREADS=2; R=/content/out/results/oneside/around/people/v4/s3
+for m in one both rx; do for v in G501 G502; do for f in 0 1; do [ $m = one ] && [ $v$f != G5010 ] && continue; mkdir -p $R/panel_$m; PANEL=$m COVEROUT=$R/panel_$m VILLA=$v FLOOR=$f flock /content/gpu_test.lock nice -n 10 python3 -W ignore sim/lab/people_v4_cover.py 2>&1 | tail -1; done; done; done
+for m in both rx; do echo "== panel $m"; python3 sim/lab/people_v4_ceiling.py $R/panel_$m/cover_G50[12]_[01].npz | grep -E "120 s|60 s x 32"; done; echo END

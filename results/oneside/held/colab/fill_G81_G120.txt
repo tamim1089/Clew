@@ -1,0 +1,4 @@
+villas 40 (simulated)
+rule D  shown 0.189 false 0.083
+fill    shown 0.277 false 0.089  shown up in 25, down in 0
+filled cells on a real wall 4301/4820

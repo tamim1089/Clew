@@ -1,0 +1,10 @@
+G502 west: furniture echoes (v1 minus v2), dB against the outer wall
+  12 pieces: loudest -25.9, median -46.0, quietest -66.7
+  v4_people minus v1:
+    standing     depth  4.72 m:  -61.5 dB vs outer wall,  18.2 dB over noise, +15.8 dB over one-scan clutter, +10.9 dB over the loudest of 6 same-size empty spots
+    sitting      outside the picture (deeper than 6.5 m or off the wall)
+    lying        depth  0.37 m:  -54.5 dB vs outer wall,  21.4 dB over noise,  +2.2 dB over one-scan clutter, +12.9 dB over the loudest of 6 same-size empty spots
+  v5_cat_shoe minus v1:
+    cat          depth  6.30 m:  -70.8 dB vs outer wall,   8.6 dB over noise,  -0.7 dB over one-scan clutter,  +0.4 dB over the loudest of 6 same-size empty spots
+    cat west     depth  1.80 m:  -69.7 dB vs outer wall,   9.2 dB over noise,  +3.5 dB over one-scan clutter,  +1.7 dB over the loudest of 6 same-size empty spots
+    shoes        depth  1.90 m:  -64.1 dB vs outer wall,  14.9 dB over noise, +10.6 dB over one-scan clutter,  +8.0 dB over the loudest of 6 same-size empty spots

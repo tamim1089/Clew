@@ -1,0 +1,9 @@
+ROOMS=grow, INNER_WALL=20. all 200 villas: 0.236 m per m2, first 0.728, at most one 0.968
+set on  Jubail V5 Executive  230 m2 | real 0.216, generator 0.236 | first: real straight 0.735, steps in front 0.721, generator 0.822 | at most one: 0.936, 0.934, generator 0.993
+set on  Jubail V6 Select     337 m2 | real 0.198, generator 0.238 | first: real straight 0.693, steps in front 0.445, generator 0.738 | at most one: 0.950, 0.893, generator 0.961
+set on  Jubail V6 Elite      381 m2 | real 0.223, generator 0.242 | first: real straight 0.637, steps in front 0.428, generator 0.722 | at most one: 0.906, 0.827, generator 0.970
+set on  together 0.212 m per m2 | first 0.680 straight, 0.506 steps in front | at most one 0.928, 0.875
+CHECK   Nawayef Heights 01   491 m2 | real 0.233, generator 0.234 | first: real straight 0.600, steps in front 0.397, generator 0.679 | at most one: 0.892, 0.777, generator 0.963
+CHECK   Nawayef Heights 05   316 m2 | real 0.174, generator 0.238 | first: real straight 0.739, steps in front 0.564, generator 0.730 | at most one: 0.958, 0.891, generator 0.961
+CHECK   Al Naseem 4 bed      298 m2 | real 0.221, generator 0.235 | first: real straight 0.742, steps in front 0.417, generator 0.738 | at most one: 0.989, 0.865, generator 0.954
+CHECK   together 0.213 m per m2 | first 0.672 straight, 0.442 steps in front | at most one 0.935, 0.828

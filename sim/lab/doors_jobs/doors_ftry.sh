@@ -1,0 +1,2 @@
+cd /content/clew; export HARD=1 OMP_NUM_THREADS=3 PYTHONPATH=sim:sim/lab VILLA=G501 JOINT=1; date +%T; T=$(mktemp -d); for m in west westfoot westlow east eastfoot eastlow back backfoot backlow frontfoot; do ln -s /content/cut_list/walk_A_bnd_h_${m}_vG501.npz $T/; done
+nice -n 10 python3 -W ignore sim/lab/doors9_front.py score $T /content/out/results/oneside/around/things5/solve_G501_front_cut.json; date +%T; echo END

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clew, 6 o'clock</title>
+<!-- Fill each [[BLANK]] from tonight's results. For another house run sim/lab/heron_truth.py and change the picture names.
+     Numbers already written: walls claude_wall_split.txt and claude_wall_rule_G501_G505.txt; people agents/crow/two_round.txt ("today");
+     doors the channel, Mole 20:26; furniture agents/fox and the channel, Beaver 21:13. -->
+<style>
+  body { margin: 0; background: #fff; color: #111; font: 20px/1.4 "Times New Roman", "Liberation Serif", serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 26px; font-weight: 600; margin: 0 0 4px; }
+  h2 { font-size: 22px; font-weight: 600; margin: 28px 0 4px; }
+  p { margin: 0 0 8px; max-width: 38em; }
+  img { display: block; width: 100%; margin: 0 0 8px; }
+  mark { background: #fff; color: #111; border: 2px dashed #111; padding: 0 6px; }
+  a { color: #111; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Can we see inside the house yet? Only a little.</h1>
+<p>Everything here is a pretend house inside a computer. No real radar yet. This picture is only about walls.</p>
+<picture>
+  <source media="(min-width: 800px)" srcset="agents/heron/check_G503_1440.png">
+  <img src="agents/heron/check_G503_390.png" alt="Radar wall lines beside the true house: solid is right, crosses are wrong, hollow is missed">
+</picture>
+<p>A wall line can hide a door.</p>
+
+<h2>People</h2>
+<p><b>Works:</b> we find about 7 standing people out of 10, after listening for about an hour with one radar.</p>
+<p>With two radars working at once, each one metre from the wall, we would find about 7 standing people out of 10 in 16 minutes. This is worked out, not tried.</p>
+<p><b>Doesn't:</b> sitting people, 1 out of 10 or fewer. Lying people, about 3 in 100. In 10 houses we also invent about 4 people.</p>
+<p><b>Tonight:</b> <mark>[[PEOPLE: found, missed, invented, minutes]]</mark></p>
+
+<h2>Doors</h2>
+<p><b>Works:</b> a doorway looks a bit different from solid wall. Shown one of each, we pick the doorway 7 times out of 10. Guessing gets 5.</p>
+<p><b>Doesn't:</b> when we point and say "door", we are right 1 time out of 3.</p>
+<p><b>Tonight:</b> <mark>[[DOORS: found, missed, invented]]</mark></p>
+
+<h2>Furniture</h2>
+<p><b>Works:</b> a few big things show up, like a long sofa or a dining table.</p>
+<p><b>Doesn't:</b> we found 2 things out of 18, and drew many that aren't there. We can't say what a thing is.</p>
+<p><b>Tonight:</b> <mark>[[FURNITURE: found, missed, invented]]</mark></p>
+
+<h2>Upstairs</h2>
+<p><b>Works:</b> nothing yet.</p>
+<p><b>Doesn't:</b> we haven't looked upstairs, and we can't find the stairs.</p>
+<p><b>Tonight:</b> <mark>[[UPSTAIRS: walls found, walls invented]]</mark></p>
+
+<h2>Walls</h2>
+<p><b>Works:</b> walls going up and down in the picture. In two new houses we drew about half of them. Of every 10 metres we draw, 1 or 2 are wrong.</p>
+<p><b>Doesn't:</b> walls going left to right. The line runs straight across the doors.</p>
+<p>The computer helped us here: we took the garden away and told it how thick the outside wall is.</p>
+<p>A new house we set nothing on:</p>
+<picture>
+  <source media="(min-width: 800px)" srcset="agents/heron/check_G505_1440.png">
+  <img src="agents/heron/check_G505_390.png" alt="The same check on a new house: front and back were not listened from">
+</picture>
+<p><b>Tonight:</b> <mark>[[WALLS: both directions, found, wrong]]</mark></p>
+
+<h2>Your turn</h2>
+<p><a href="DECISIONS_FOR_HEX.md">Questions only you can answer</a></p>
+
+</main>
+</body>
+</html>

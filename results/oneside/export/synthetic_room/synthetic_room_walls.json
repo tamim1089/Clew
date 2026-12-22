@@ -1,0 +1,222 @@
+{
+ "status": "simulated",
+ "input": "results/oneside/export/synthetic_room/synthetic_room.bin",
+ "units": "metres",
+ "frame": "x along the street, y into the house, z up",
+ "n_dots": 5857,
+ "n_dots_by_kind": {
+  "0": 5817,
+  "1": 40
+ },
+ "n_dots_on_walls": 5758,
+ "n_dots_loose": 99,
+ "walk_line": {
+  "y": -3.0,
+  "x0": -0.031202448531985283,
+  "x1": 15.03763198852539
+ },
+ "rules": {
+  "band_m": 0.06,
+  "max_gap_m": 0.25,
+  "min_length_m": 1.0,
+  "min_dots": 10,
+  "max_mean_error_m": 0.025,
+  "floor_height_m": 3.5
+ },
+ "confidence_rule": "coverage of the line by dots, times (1 - mean error / 5 cm), times min(1, length / 2 m); a rule of thumb from the dots, not a probability",
+ "inferred": "none; nothing unseen is drawn",
+ "walls": [
+  {
+   "id": "W1",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    -0.03,
+    0.0125
+   ],
+   "end": [
+    15.031,
+    0.0125
+   ],
+   "length_m": 15.061,
+   "mean_error_m": 0.0079,
+   "n_dots": 906,
+   "confidence": 0.839,
+   "coverage": 0.997,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.647,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W2",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    -0.042,
+    5.1372
+   ],
+   "end": [
+    6.35,
+    5.1372
+   ],
+   "length_m": 6.392,
+   "mean_error_m": 0.0081,
+   "n_dots": 387,
+   "confidence": 0.838,
+   "coverage": 1.0,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.66,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W3",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    7.4,
+    5.1382
+   ],
+   "end": [
+    15.042,
+    5.1382
+   ],
+   "length_m": 7.642,
+   "mean_error_m": 0.0081,
+   "n_dots": 463,
+   "confidence": 0.837,
+   "coverage": 1.0,
+   "heights_seen": 4,
+   "z_min": 2.08,
+   "z_max": 3.4,
+   "strength_mean": 0.656,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W4",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    -0.027,
+    11.987
+   ],
+   "end": [
+    15.04,
+    11.987
+   ],
+   "length_m": 15.067,
+   "mean_error_m": 0.008,
+   "n_dots": 906,
+   "confidence": 0.836,
+   "coverage": 0.997,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.64,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W5",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "y",
+   "start": [
+    0.0001,
+    -0.031
+   ],
+   "end": [
+    0.0001,
+    12.025
+   ],
+   "length_m": 12.056,
+   "mean_error_m": 0.0084,
+   "n_dots": 729,
+   "confidence": 0.828,
+   "coverage": 0.996,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.658,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W6",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "y",
+   "start": [
+    14.9993,
+    -0.023
+   ],
+   "end": [
+    14.9993,
+    12.012
+   ],
+   "length_m": 12.035,
+   "mean_error_m": 0.0079,
+   "n_dots": 729,
+   "confidence": 0.841,
+   "coverage": 1.0,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.647,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W7",
+   "floor": "first",
+   "floor_index": 1,
+   "axis": "x",
+   "start": [
+    1.0,
+    6.0211
+   ],
+   "end": [
+    14.0,
+    6.0211
+   ],
+   "length_m": 13.0,
+   "mean_error_m": 0.0078,
+   "n_dots": 780,
+   "confidence": 0.844,
+   "coverage": 1.0,
+   "heights_seen": 3,
+   "z_min": 4.6,
+   "z_max": 5.0,
+   "strength_mean": 0.648,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W8",
+   "floor": "first",
+   "floor_index": 1,
+   "axis": "x",
+   "start": [
+    0.0,
+    12.3002
+   ],
+   "end": [
+    15.0,
+    12.3002
+   ],
+   "length_m": 15.0,
+   "mean_error_m": 0.0082,
+   "n_dots": 900,
+   "confidence": 0.836,
+   "coverage": 1.0,
+   "heights_seen": 3,
+   "z_min": 4.6,
+   "z_max": 5.0,
+   "strength_mean": 0.647,
+   "source": "seen by radar"
+  }
+ ]
+}

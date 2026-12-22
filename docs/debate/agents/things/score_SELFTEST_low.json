@@ -1,0 +1,376 @@
+{
+ "villa": "SELFTEST",
+ "sides": [
+  "east"
+ ],
+ "versions": [
+  "v1_base",
+  "v2_no_furn",
+  "v3_doors_open"
+ ],
+ "files": {
+  "east:v1_base": "/tmp/claude-1000/s/314614984985/scratchpad/selftest/raw_hollow_SELFTEST_east_low_v1_base.npz",
+  "east:v2_no_furn": "/tmp/claude-1000/s/314614984985/scratchpad/selftest/raw_hollow_SELFTEST_east_low_v2_no_furn.npz",
+  "east:v3_doors_open": "/tmp/claude-1000/s/314614984985/scratchpad/selftest/raw_hollow_SELFTEST_east_low_v3_doors_open.npz"
+ },
+ "doors": {
+  "v1_base": [
+   {
+    "side": "east",
+    "wall": "t_y1",
+    "door": 0,
+    "depth": 1.6,
+    "width": 1.2,
+    "state": "shut",
+    "contrast": 9.09222412109375,
+    "share": 1.0,
+    "solid": 35,
+    "moved": [
+     0.22857142857142856,
+     0.0
+    ],
+    "behind_opening": false,
+    "share_low": 1.0,
+    "share_high": 1.0
+   },
+   {
+    "side": "east",
+    "wall": "t_y2",
+    "door": 0,
+    "depth": 3.5,
+    "width": 0.8,
+    "state": "shut",
+    "contrast": 9.753143310546875,
+    "share": 1.0,
+    "solid": 4,
+    "moved": [
+     0.25
+    ],
+    "behind_opening": false,
+    "share_low": 1.0,
+    "share_high": 1.0
+   }
+  ],
+  "v3_doors_open": [
+   {
+    "side": "east",
+    "wall": "t_y1",
+    "door": 0,
+    "depth": 1.6,
+    "width": 1.2,
+    "state": "open",
+    "contrast": 21.995361328125,
+    "share": 1.0,
+    "solid": 35,
+    "moved": [
+     0.3142857142857143,
+     0.02857142857142857
+    ],
+    "behind_opening": false,
+    "share_low": 1.0,
+    "share_high": 1.0
+   },
+   {
+    "side": "east",
+    "wall": "t_y2",
+    "door": 0,
+    "depth": 3.5,
+    "width": 0.8,
+    "state": "open",
+    "contrast": 15.711471557617188,
+    "share": 1.0,
+    "solid": 4,
+    "moved": [
+     0.0
+    ],
+    "behind_opening": false,
+    "share_low": 1.0,
+    "share_high": 1.0
+   }
+  ],
+  "noise": [
+   {
+    "side": "east",
+    "wall": "t_y1",
+    "door": 0,
+    "depth": 1.6,
+    "width": 1.2,
+    "state": "shut",
+    "contrast": 0.0225677490234375,
+    "share": 0.45714285714285713,
+    "solid": 35,
+    "moved": [
+     0.2857142857142857,
+     0.4857142857142857
+    ],
+    "behind_opening": false,
+    "share_low": 1.0,
+    "share_high": 0.34285714285714286
+   },
+   {
+    "side": "east",
+    "wall": "t_y2",
+    "door": 0,
+    "depth": 3.5,
+    "width": 0.8,
+    "state": "shut",
+    "contrast": 0.7025909423828125,
+    "share": 0.75,
+    "solid": 4,
+    "moved": [
+     1.0
+    ],
+    "behind_opening": false,
+    "share_low": 1.0,
+    "share_high": 1.0
+   }
+  ]
+ },
+ "furniture": {
+  "v1_base": {
+   "mid": {
+    "found": 2,
+    "of": 2,
+    "marks": 2,
+    "wrong": 0,
+    "luck": 0.0,
+    "names": [
+     "washer",
+     "fridge"
+    ]
+   },
+   "foot": {
+    "found": 2,
+    "of": 2,
+    "marks": 2,
+    "wrong": 0,
+    "luck": 0.0,
+    "names": [
+     "washer",
+     "fridge"
+    ]
+   },
+   "over10": {
+    "marks": 41,
+    "found": 2
+   },
+   "over15": {
+    "marks": 35,
+    "found": 2
+   },
+   "top": [
+    {
+     "score": 33.3,
+     "side": "east",
+     "x": 13.95,
+     "y": 6.4,
+     "level": -15.9
+    },
+    {
+     "score": 30.8,
+     "side": "east",
+     "x": 14.2,
+     "y": 1.3,
+     "level": -11.2
+    }
+   ]
+  },
+  "v2_no_furn": {
+   "mid": {
+    "found": 0,
+    "of": 2,
+    "marks": 2,
+    "wrong": 2,
+    "luck": 0.0,
+    "names": []
+   },
+   "foot": {
+    "found": 0,
+    "of": 2,
+    "marks": 2,
+    "wrong": 2,
+    "luck": 0.0,
+    "names": []
+   },
+   "over10": {
+    "marks": 37,
+    "found": 0
+   },
+   "over15": {
+    "marks": 34,
+    "found": 0
+   },
+   "top": [
+    {
+     "score": 30.9,
+     "side": "east",
+     "x": 11.2,
+     "y": 11.15,
+     "level": -26.2
+    },
+    {
+     "score": 30.9,
+     "side": "east",
+     "x": 11.2,
+     "y": 8.2,
+     "level": -29.2
+    }
+   ]
+  },
+  "v3_doors_open": {
+   "mid": {
+    "found": 2,
+    "of": 2,
+    "marks": 2,
+    "wrong": 0,
+    "luck": 0.0,
+    "names": [
+     "washer",
+     "fridge"
+    ]
+   },
+   "foot": {
+    "found": 2,
+    "of": 2,
+    "marks": 2,
+    "wrong": 0,
+    "luck": 0.0,
+    "names": [
+     "washer",
+     "fridge"
+    ]
+   },
+   "over10": {
+    "marks": 42,
+    "found": 2
+   },
+   "over15": {
+    "marks": 36,
+    "found": 2
+   },
+   "top": [
+    {
+     "score": 32.7,
+     "side": "east",
+     "x": 13.95,
+     "y": 6.4,
+     "level": -15.9
+    },
+    {
+     "score": 30.7,
+     "side": "east",
+     "x": 14.2,
+     "y": 1.9,
+     "level": -11.5
+    }
+   ]
+  },
+  "noise": {
+   "mid": {
+    "found": 0,
+    "of": 2,
+    "marks": 2,
+    "wrong": 2,
+    "luck": 0.0,
+    "names": []
+   },
+   "foot": {
+    "found": 0,
+    "of": 2,
+    "marks": 2,
+    "wrong": 2,
+    "luck": 0.2,
+    "names": []
+   },
+   "over10": {
+    "marks": 0,
+    "found": 0
+   },
+   "over15": {
+    "marks": 0,
+    "found": 0
+   },
+   "top": [
+    {
+     "score": 6.4,
+     "side": "east",
+     "x": 13.75,
+     "y": 5.55,
+     "level": -58.5
+    },
+    {
+     "score": 6.2,
+     "side": "east",
+     "x": 12.45,
+     "y": 11.3,
+     "level": -59.5
+    }
+   ]
+  }
+ },
+ "open_vs_shut": {
+  "same_door": [
+   2,
+   2
+  ],
+  "any": 1.0
+ },
+ "doors_pooled": {
+  "v1_base|east|shut": [
+   1.0,
+   2
+  ],
+  "v1_base|all looks|shut": [
+   1.0,
+   2
+  ],
+  "v1_base|nearest side|shut": [
+   1.0,
+   2
+  ],
+  "v3_doors_open|east|open": [
+   1.0,
+   2
+  ],
+  "v3_doors_open|all looks|open": [
+   1.0,
+   2
+  ],
+  "v3_doors_open|nearest side|open": [
+   1.0,
+   2
+  ],
+  "noise|east|shut": [
+   0.6035714285714285,
+   2
+  ],
+  "noise|all looks|shut": [
+   0.6035714285714285,
+   2
+  ],
+  "noise|nearest side|shut": [
+   0.6035714285714285,
+   2
+  ]
+ },
+ "pieces": {
+  "fridge": {
+   "side": "east",
+   "depth": 0.55,
+   "echo_db": -11.0,
+   "over_noise": 52.9,
+   "over_clutter": 36.3
+  },
+  "washer": {
+   "side": "east",
+   "depth": 0.75,
+   "echo_db": -15.8,
+   "over_noise": 48.6,
+   "over_clutter": 36.5
+  }
+ },
+ "shadow": {
+  "east:fridge->t_y1": -0.1,
+  "east:washer->t_y1": 0.0
+ }
+}

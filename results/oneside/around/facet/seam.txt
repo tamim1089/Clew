@@ -1,0 +1,45 @@
+edge formula 0
+  one piece              x -0.5: 0 paths, sum -180, largest -180 dB  x -2.0: 0 paths, sum -180, largest -180 dB  x -4.0: 0 paths, sum -180, largest -180 dB
+  two pieces, one mesh   x -0.5: 1 paths, sum -20, largest -20 dB  x -2.0: 1 paths, sum -41, largest -41 dB  x -4.0: 1 paths, sum -37, largest -37 dB
+  two meshes             x -0.5: 1 paths, sum -20, largest -20 dB  x -2.0: 1 paths, sum -41, largest -41 dB  x -4.0: 1 paths, sum -37, largest -37 dB
+  block beside concrete  x -0.5: 1 paths, sum -19, largest -19 dB  x -2.0: 1 paths, sum -36, largest -36 dB  x -4.0: 1 paths, sum -37, largest -37 dB
+  free edge              x -0.5: 1 paths, sum -17, largest -17 dB  x -2.0: 1 paths, sum -32, largest -32 dB  x -4.0: 1 paths, sum -37, largest -37 dB
+edge formula 1
+  one piece              x -0.5: 0 paths, sum -180, largest -180 dB  x -2.0: 0 paths, sum -180, largest -180 dB  x -4.0: 0 paths, sum -180, largest -180 dB
+  two pieces, one mesh   x -0.5: 1 paths, sum -17, largest -17 dB  x -2.0: 1 paths, sum -32, largest -32 dB  x -4.0: 1 paths, sum -50, largest -50 dB
+  two meshes             x -0.5: 1 paths, sum -17, largest -17 dB  x -2.0: 1 paths, sum -32, largest -32 dB  x -4.0: 1 paths, sum -50, largest -50 dB
+  block beside concrete  x -0.5: 1 paths, sum -16, largest -16 dB  x -2.0: 1 paths, sum -28, largest -28 dB  x -4.0: 1 paths, sum -50, largest -50 dB
+  free edge              x -0.5: 1 paths, sum -20, largest -20 dB  x -2.0: 1 paths, sum -41, largest -41 dB  x -4.0: 1 paths, sum -50, largest -50 dB
+edge formula 2
+  one piece              x -0.5: 0 paths, sum -180, largest -180 dB  x -2.0: 0 paths, sum -180, largest -180 dB  x -4.0: 0 paths, sum -180, largest -180 dB
+  two pieces, one mesh   x -0.5: 1 paths, sum -15, largest -15 dB  x -2.0: 1 paths, sum -22, largest -22 dB  x -4.0: 1 paths, sum -35, largest -35 dB
+  two meshes             x -0.5: 1 paths, sum -15, largest -15 dB  x -2.0: 1 paths, sum -22, largest -22 dB  x -4.0: 1 paths, sum -35, largest -35 dB
+  block beside concrete  x -0.5: 1 paths, sum -15, largest -15 dB  x -2.0: 1 paths, sum -22, largest -22 dB  x -4.0: 1 paths, sum -35, largest -35 dB
+  free edge              x -0.5: 1 paths, sum -22, largest -22 dB  x -2.0: 1 paths, sum -26, largest -26 dB  x -4.0: 1 paths, sum -35, largest -35 dB
+edge formula 1
+  one piece                   x -0.5: 0 paths, sum -180, largest -180 dB  x -2.0: 0 paths, sum -180, largest -180 dB  x -4.0: 0 paths, sum -180, largest -180 dB
+  two pieces, one mesh        x -0.5: 1 paths, sum -17, largest -17 dB  x -2.0: 1 paths, sum -32, largest -32 dB  x -4.0: 1 paths, sum -50, largest -50 dB
+  two meshes                  x -0.5: 1 paths, sum -17, largest -17 dB  x -2.0: 1 paths, sum -32, largest -32 dB  x -4.0: 1 paths, sum -50, largest -50 dB
+  block beside concrete       x -0.5: 1 paths, sum -16, largest -16 dB  x -2.0: 1 paths, sum -28, largest -28 dB  x -4.0: 1 paths, sum -50, largest -50 dB
+  pieces that do not line up  x -0.5: 2 paths, sum -29, largest -17 dB  x -2.0: 2 paths, sum -29, largest -32 dB  x -4.0: 2 paths, sum -39, largest -37 dB
+  seam with a wall behind it  x -0.5: 1 paths, sum -17, largest -17 dB  x -2.0: 1 paths, sum -41, largest -41 dB  x -4.0: 1 paths, sum -50, largest -50 dB
+  wall behind, no seam        x -0.5: 0 paths, sum -180, largest -180 dB  x -2.0: 0 paths, sum -180, largest -180 dB  x -4.0: 0 paths, sum -180, largest -180 dB
+  free edge                   x -0.5: 1 paths, sum -20, largest -20 dB  x -2.0: 1 paths, sum -41, largest -41 dB  x -4.0: 1 paths, sum -50, largest -50 dB
+edge formula 3
+  one piece                   x -0.5: 0 paths, sum -180, largest -180 dB  x -2.0: 0 paths, sum -180, largest -180 dB  x -4.0: 0 paths, sum -180, largest -180 dB
+  two pieces, one mesh        x -0.5: 1 paths, sum -17, largest -17 dB  x -2.0: 1 paths, sum -32, largest -32 dB  x -4.0: 1 paths, sum -50, largest -50 dB
+  two meshes                  x -0.5: 1 paths, sum -17, largest -17 dB  x -2.0: 1 paths, sum -32, largest -32 dB  x -4.0: 1 paths, sum -50, largest -50 dB
+  block beside concrete       x -0.5: 1 paths, sum -16, largest -16 dB  x -2.0: 1 paths, sum -28, largest -28 dB  x -4.0: 1 paths, sum -50, largest -50 dB
+  pieces that do not line up  x -0.5: 2 paths, sum -29, largest -17 dB  x -2.0: 2 paths, sum -29, largest -32 dB  x -4.0: 2 paths, sum -39, largest -37 dB
+  seam with a wall behind it  x -0.5: 1 paths, sum -17, largest -17 dB  x -2.0: 1 paths, sum -32, largest -32 dB  x -4.0: 1 paths, sum -50, largest -50 dB
+  wall behind, no seam        x -0.5: 0 paths, sum -180, largest -180 dB  x -2.0: 0 paths, sum -180, largest -180 dB  x -4.0: 0 paths, sum -180, largest -180 dB
+  free edge                   x -0.5: 1 paths, sum -20, largest -20 dB  x -2.0: 1 paths, sum -41, largest -41 dB  x -4.0: 1 paths, sum -50, largest -50 dB
+edge formula 1
+  one piece                   x -0.5: 0 paths, sum -180, largest -180 dB  x -2.0: 0 paths, sum -180, largest -180 dB  x -4.0: 0 paths, sum -180, largest -180 dB
+  two pieces, one mesh        x -0.5: 0 paths, sum -180, largest -180 dB  x -2.0: 0 paths, sum -180, largest -180 dB  x -4.0: 0 paths, sum -180, largest -180 dB
+  two meshes                  x -0.5: 0 paths, sum -180, largest -180 dB  x -2.0: 0 paths, sum -180, largest -180 dB  x -4.0: 0 paths, sum -180, largest -180 dB
+  block beside concrete       x -0.5: 0 paths, sum -180, largest -180 dB  x -2.0: 0 paths, sum -180, largest -180 dB  x -4.0: 0 paths, sum -180, largest -180 dB
+  pieces that do not line up  x -0.5: 0 paths, sum -180, largest -180 dB  x -2.0: 0 paths, sum -180, largest -180 dB  x -4.0: 0 paths, sum -180, largest -180 dB
+  seam with a wall behind it  x -0.5: 0 paths, sum -180, largest -180 dB  x -2.0: 0 paths, sum -180, largest -180 dB  x -4.0: 0 paths, sum -180, largest -180 dB
+  wall behind, no seam        x -0.5: 0 paths, sum -180, largest -180 dB  x -2.0: 0 paths, sum -180, largest -180 dB  x -4.0: 0 paths, sum -180, largest -180 dB
+  free edge                   x -0.5: 1 paths, sum -20, largest -20 dB  x -2.0: 1 paths, sum -41, largest -41 dB  x -4.0: 1 paths, sum -50, largest -50 dB

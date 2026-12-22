@@ -1,0 +1,4 @@
+2026-12-22 22:48 written before the run. G502 (a practice house for the frozen rule), west+east, simulated, rule unchanged.
+No garden, no curtain: 0.74 shown / 0.13 wrong (known). Garden, no curtain: under 0.20 shown.
+Garden through the curtain (about 28 dB less), curtain echo not added: 0.70 shown, 0.15 wrong.
+Curtain echo added: the part at 1.2 m (-47 dB) is near the floor of the limit (-46 dB), small change. The part at 2.0 to 2.8 m (-35 dB) would draw false lines: 0.55 shown, 0.35 wrong, not passing.

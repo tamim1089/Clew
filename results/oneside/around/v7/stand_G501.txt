@@ -1,0 +1,50 @@
+
+new
+  nothing in front: a true place beats an empty one 0.92 (267 places); walls that stand out 7 of 9, by length 45.0 of 54.0 m
+  one wall in front: a true place beats an empty one 0.69 (168 places); walls that stand out 3 of 7, by length 15.0 of 36.0 m
+  two or more in front: a true place beats an empty one 0.50 (114 places); walls that stand out 0 of 4, by length 0.0 of 19.0 m
+    west   1.65 m, order 1,  7.0 m long: marks 0.99, empty lines near it 0.46, above 1.00 of them <- stands out
+    west   4.12 m, order 1,  5.0 m long: marks 0.78, empty lines near it 0.15, above 1.00 of them <- stands out
+    west   6.01 m, order 2,  5.0 m long: marks 0.33, empty lines near it 0.00, above 1.00 of them <- stands out
+    west   7.37 m, order 2,  5.5 m long: marks 0.39, empty lines near it 0.00, above 1.00 of them <- stands out
+    west  10.44 m, order 3,  5.0 m long: marks 0.00, empty lines near it 0.00, above 0.00 of them 
+    east   4.56 m, order 1,  5.0 m long: marks 0.83, empty lines near it 0.15, above 1.00 of them <- stands out
+    east   7.63 m, order 1,  5.5 m long: marks 0.79, empty lines near it 0.05, above 1.00 of them <- stands out
+    east   8.99 m, order 2,  5.0 m long: marks 0.00, empty lines near it 0.00, above 0.00 of them 
+    east  10.88 m, order 3,  5.0 m long: marks 0.00, empty lines near it 0.00, above 0.00 of them 
+    east  13.35 m, order 1,  1.5 m long: marks 0.00, empty lines near it 0.00, above 0.00 of them 
+    east  13.35 m, order 2,  5.5 m long: marks 0.00, empty lines near it 0.00, above 0.00 of them 
+    back   5.87 m, order 1,  7.5 m long: marks 0.74, empty lines near it 0.33, above 1.00 of them <- stands out
+    back   7.14 m, order 1,  7.5 m long: marks 0.69, empty lines near it 0.17, above 0.91 of them 
+    back   7.14 m, order 2,  7.5 m long: marks 0.28, empty lines near it 0.24, above 0.57 of them 
+    back   7.95 m, order 3,  4.5 m long: marks 0.24, empty lines near it 0.02, above 0.76 of them 
+    front  4.19 m, order 1,  4.5 m long: marks 0.96, empty lines near it 0.20, above 1.00 of them <- stands out
+    front  5.00 m, order 1, 10.5 m long: marks 0.90, empty lines near it 0.23, above 1.00 of them <- stands out
+    front  5.00 m, order 2,  4.5 m long: marks 0.70, empty lines near it 0.15, above 1.00 of them <- stands out
+    front  6.28 m, order 2,  3.0 m long: marks 0.22, empty lines near it 0.08, above 0.65 of them 
+    front  6.28 m, order 3,  4.5 m long: marks 0.11, empty lines near it 0.00, above 0.89 of them 
+
+few_rays
+  nothing in front: a true place beats an empty one 0.83 (267 places); walls that stand out 4 of 9, by length 23.0 of 54.0 m
+  one wall in front: a true place beats an empty one 0.71 (168 places); walls that stand out 2 of 7, by length 8.0 of 36.0 m
+  two or more in front: a true place beats an empty one 0.46 (114 places); walls that stand out 0 of 4, by length 0.0 of 19.0 m
+    west   1.65 m, order 1,  7.0 m long: marks 0.76, empty lines near it 0.71, above 0.51 of them 
+    west   4.12 m, order 1,  5.0 m long: marks 0.98, empty lines near it 0.35, above 1.00 of them <- stands out
+    west   6.01 m, order 2,  5.0 m long: marks 0.45, empty lines near it 0.03, above 1.00 of them <- stands out
+    west   7.37 m, order 2,  5.5 m long: marks 0.26, empty lines near it 0.03, above 0.79 of them 
+    west  10.44 m, order 3,  5.0 m long: marks 0.00, empty lines near it 0.03, above 0.00 of them 
+    east   4.56 m, order 1,  5.0 m long: marks 1.00, empty lines near it 0.27, above 1.00 of them <- stands out
+    east   7.63 m, order 1,  5.5 m long: marks 0.82, empty lines near it 0.08, above 1.00 of them <- stands out
+    east   8.99 m, order 2,  5.0 m long: marks 0.18, empty lines near it 0.00, above 0.74 of them 
+    east  10.88 m, order 3,  5.0 m long: marks 0.00, empty lines near it 0.00, above 0.00 of them 
+    east  13.35 m, order 1,  1.5 m long: marks 0.00, empty lines near it 0.00, above 0.00 of them 
+    east  13.35 m, order 2,  5.5 m long: marks 0.00, empty lines near it 0.00, above 0.00 of them 
+    back   5.87 m, order 1,  7.5 m long: marks 1.00, empty lines near it 0.40, above 1.00 of them <- stands out
+    back   7.14 m, order 1,  7.5 m long: marks 0.79, empty lines near it 0.16, above 0.72 of them 
+    back   7.14 m, order 2,  7.5 m long: marks 0.38, empty lines near it 0.37, above 0.61 of them 
+    back   7.95 m, order 3,  4.5 m long: marks 0.00, empty lines near it 0.07, above 0.00 of them 
+    front  4.19 m, order 1,  4.5 m long: marks 1.00, empty lines near it 0.74, above 0.79 of them 
+    front  5.00 m, order 1, 10.5 m long: marks 0.77, empty lines near it 0.53, above 0.86 of them 
+    front  5.00 m, order 2,  4.5 m long: marks 0.65, empty lines near it 0.50, above 0.57 of them 
+    front  6.28 m, order 2,  3.0 m long: marks 0.97, empty lines near it 0.33, above 1.00 of them <- stands out
+    front  6.28 m, order 3,  4.5 m long: marks 0.52, empty lines near it 0.26, above 0.86 of them 

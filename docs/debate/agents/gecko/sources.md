@@ -1,0 +1,21 @@
+# Gecko sources
+
+| source | how much read | the sentence that mattered | link |
+|---|---|---|---|
+| NIJ, Through-the-Wall Sensors: Best Practices 1.0 (NCJ 245746, 2014) | full text through pdftotext (pictures not viewed) | "Do not move the device while scanning." Results should take under a minute; a sleeping or prone person might not be detected. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf |
+| NIJ, TTWS Use Case Scenarios 1.3 (NCJ 246706, 2014) | part: main text and hostage scenario of the appendix | Hostage event rates speed, false positives, false negatives, location and number all High. | https://www.ojp.gov/pdffiles1/nij/grants/246706.pdf |
+| Kerber, residential fire dynamics, Fire Technology 2012 (UL) | part: contents change, flashover table, operational timeframe pages | Modern rooms flashed over in 3:20 to 4:45, old ones in 29:30 or more. | https://technicalpanels.fsri.org/docs/Analysis_of_Changing_Residential_Fire_Dynamics_and_Its_Implications_on_Firefighter_Operational_Timeframes.pdf |
+| US v. Banks, 540 US 31 (2003) | part: read through the fetch tool's answer | Officers waited 15 to 20 seconds; disposal of evidence decides. | https://www.law.cornell.edu/supct/html/02-473.ZO.html |
+| PBS NewsHour on Range-R (2015) | through the fetch tool's summary | More than 50 agencies used it; the warrant question went to a federal appeals court. | https://www.pbs.org/newshour/nation/without-warrant-police-use-radar-device-peer-inside-homes |
+| NASA JPL, FINDER | through the fetch tool's summary | Finds a heartbeat under 9 m of debris; says nothing on scan time. | https://www.jpl.nasa.gov/news/new-technology-can-detect-heartbeats-in-rubble/ |
+| Sionna itu.py (ITU-R P.2040 constants) | concrete, brick rows | concrete 5.24, 0.0462, 0.7822 | .venv/lib/python3.12/site-packages/sionna/rt/radio_materials/itu.py |
+| IEC 60079-0 RF ignition thresholds | search summary only, standard not opened | 2 W for gas group IIC | web search |
+| FM 3-06.11 Urban Operations, chapter 3 (US Army, 2002) | part: pages 3-8, 3-27, 3-30, 3-44 | The way a door opens and furniture decide where the first man goes; stairs are as exposed as doorways. | https://www.theblackvault.com/documents/fm/fm30611/ch3.pdf |
+| New Orleans Police, chapter 46.1, hostage, barricade and sniper (2017) | part: purpose and first responder pages 1 to 2 | Determine the probable location of the suspect and safe access routes. | https://nola.gov/nola/media/NOPD/Policies/Chapter-46-1-Hostage-Barricaded-Subject-and-Sniper-Incidents-EFFECTIVE-11-26-17.pdf |
+| Firefighter Rescue Survey, first 1,000 rescues (Fire Engineering) | through the fetch tool's answer | 46 % of victims in bedrooms, 59 % on the first floor, 30 % on the second. | https://www.fireengineering.com/firefighting/the-first-1000-and-change-rescues-just-the-numbers/ |
+| Fire Engineering, high target areas for the primary search | through the fetch tool's answer | More victims near the front door than anywhere else (author's claim, no percentage). | https://www.fireengineering.com/firefighting/high-target-areas-for-the-residential-primary-search/ |
+| Ralston, Charvat, Peabody, real-time through-wall MIMO radar (MIT LL) | part: abstract and results through pdftotext | Images a human behind a 10 cm solid concrete wall at video rate. | https://archive.ll.mit.edu/mission/space/Real-time%20Through-wall%20Imaging.pdf |
+| Project files (handover, DECISIONS, H_prior_systems, F_product, audits 04 and 19, colab scripts) | parts, as cited per item | see items.md | docs/ |
+| Kyllo v. United States, 533 U.S. 27 (2001) | part: holding and footnote 3, through the fetch tool | A search with a device not in general public use is presumptively unreasonable without a warrant; through-wall radar is named. | https://www.law.cornell.edu/supremecourt/text/533/27 |
+| Wikipedia, sequential probability ratio test | short page, through the fetch tool | Developed by Wald; the page gives no average sample saving, so none is claimed. | https://en.wikipedia.org/wiki/Sequential_probability_ratio_test |
+| Wikipedia, Range-R | stub, through the fetch tool | About 200 units sold to 50 US agencies by 2015. | https://en.wikipedia.org/wiki/Range-R |

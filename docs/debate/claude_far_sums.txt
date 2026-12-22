@@ -1,0 +1,18 @@
+depth m | wall: 1.0 m -> far, fall dB | person: fall dB | inner wall against outer wall: 1.0 m -> far (spread only)
+    2 |  18.1 |  36.2 |   -9.5 ->  -0.8
+    5 |  13.1 |  26.2 |  -15.6 ->  -1.8
+    8 |  10.5 |  21.0 |  -19.1 ->  -2.7
+   12 |   8.4 |  16.8 |  -22.3 ->  -3.8
+wall 5 m inside, 1 microwatt: -134 dBm a tone, noise -134 dBm in 1 kHz; 401 tones and the places in one Fresnel zone add 44 dB: 44 dB over noise; through the garden wall too: 19 dB
+person 5 m inside, wide radio, 1 microwatt: -168 dBm, noise in 120 s -185 dBm, 17 dB over noise at best; at 1.0 m it was 43
+person 5 m inside, 2.4 GHz, 25 mW: -122 dBm, noise in 120 s -185 dBm, 63 dB over noise at best; at 1.0 m it was 89
+person 5 m inside, licensed, 1 W: -108 dBm, noise in 120 s -185 dBm, 77 dB over noise at best; at 1.0 m it was 103
+line over the garden wall (2.0 m high, 2.1 m before the house), antenna height -> lowest straight line at the house face / 5 m inside
+  1.5 m -> 2.05 / 2.18 m   clear by -0.5 m at the wall, first Fresnel zone there 0.70 m
+  2.3 m -> 1.97 / 1.89 m   clear by +0.3 m at the wall, first Fresnel zone there 0.70 m
+  2.8 m -> 1.92 / 1.72 m   clear by +0.8 m at the wall, first Fresnel zone there 0.70 m
+  4.0 m -> 1.79 / 1.29 m   clear by +2.0 m at the wall, first Fresnel zone there 0.70 m
+  6.0 m -> 1.58 / 0.58 m   clear by +4.0 m at the wall, first Fresnel zone there 0.70 m
+  9.0 m -> 1.27 / -0.48 m   clear by +7.0 m at the wall, first Fresnel zone there 0.70 m
+tones every 8 MHz repeat at 18.74 m: garden wall 20.0 -> 1.26, house 3.36 to 18.36 m: garden and house stay apart; back garden wall 39.2 m folds to 1.73 m
+sharpness along the wall, 20 m walk: 1.5 GHz 14 cm 3.2 GHz 6 cm 4.8 GHz 4 cm

@@ -1,0 +1,6 @@
+"""Do the card's path files give the same one-way levels as a direct trace summed on the laptop? G501 ground, back 7.5 m, upper row, 8 spots x 2 heights, both with all repairs. Simulated. CPU only."""
+import numpy as np, people_v4 as Q
+Z = np.load("/content/clew/sim/lab/people_direct_g501_back75.npz"); f = Q.Field("G501", 0); st = min((k for k, q in enumerate(f.stops) if q[0] == "back"), key=lambda k: abs(f.stops[k][1] - 7.5)); print("place", f.stops[st]); print("spots alike", np.abs(f.P - Z["P"]).max().round(4), "antennas alike", np.abs(f.ant[st][:8] - Z["ant"]).max().round(4)); db = lambda x: 10 * np.log10(np.maximum((np.abs(x) ** 2).mean(-1), 1e-30))
+A = np.stack([f.g(st, b)[0, 0].cpu().numpy()[:8] for b in range(16)], 1); D = Z["G"]; a, d = db(A), db(D)
+for nm, k in (("traced antennas 1 and 5", [1, 5]), ("filled antennas", [0, 2, 3, 4, 6, 7])): x = (a - d)[k]; print(nm, "file minus direct, dB 5 50 95 %", np.quantile(x, [.05, .5, .95]).round(2), "| likeness, middle", np.median(np.abs((A[k].conj() * D[k]).sum(-1)) / np.linalg.norm(A[k], axis=-1) / np.linalg.norm(D[k], axis=-1)).round(3))
+fr = 20 * np.log10(299792458 / 3.2e9 / 4 / np.pi / np.linalg.norm(f.ant[st][:8][:, None] - f.body[None], axis=-1)); print("direct level against open air at the same distance, dB, per body point (chest then floor)", np.median(d - fr, 0).round(0).astype(int).tolist())

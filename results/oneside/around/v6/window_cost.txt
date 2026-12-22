@@ -1,0 +1,34 @@
+# Card time of one real scan window, G501 back, 8 million rays, 2 senders, card shared with other jobs. Simulated. 2026-12-22 10:07, sim/lab/window_cost.py and compile_time.py
+as the scan does: 52 receivers, 14.4 s wall, 7.8 s on the card, paths 4,680,715
+    JIT          5dec2ec25d    1 times   5.93 s, size 8,000,000, operations 18398
+    JIT          7308ed5245    1 times   1.51 s, size 8,000,000, operations 18398
+    JIT          17bf9063be    1 times   0.12 s, size 4,755,399, operations 55764
+    JIT          3003642580    1 times   0.09 s, size 4,680,715, operations 55764
+    JIT          3a3d9b5e71    2 times   0.03 s, size 4,755,399, operations 223
+    JIT          53acc3ff2c    1 times   0.03 s, size 4,680,715, operations 1048
+    JIT          f63351a233    1 times   0.03 s, size 4,755,399, operations 1048
+only used pairs: 36 receivers, 9.3 s wall, 7.1 s on the card, paths 3,248,605
+    JIT          81f12cc5ad    1 times   3.71 s, size 8,000,000, operations 18398
+    JIT          74a8137153    1 times   3.08 s, size 8,000,000, operations 18398
+    JIT          17bf9063be    1 times   0.11 s, size 3,301,935, operations 55764
+    JIT          3003642580    1 times   0.07 s, size 3,248,605, operations 55764
+    JIT          3a3d9b5e71    2 times   0.02 s, size 3,301,935, operations 223
+    JIT          f63351a233    1 times   0.02 s, size 3,301,935, operations 1048
+    JIT          53acc3ff2c    1 times   0.02 s, size 3,248,605, operations 1048
+as the scan does: 52 receivers, 10.9 s wall, 8.8 s on the card, paths 4,680,715
+    JIT          7308ed5245    1 times   4.40 s, size 8,000,000, operations 18398
+    JIT          5dec2ec25d    1 times   3.86 s, size 8,000,000, operations 18398
+    JIT          17bf9063be    1 times   0.18 s, size 4,755,399, operations 55764
+    JIT          3003642580    1 times   0.15 s, size 4,680,715, operations 55764
+    JIT          3a3d9b5e71    2 times   0.06 s, size 4,755,399, operations 223
+    JIT          f63351a233    1 times   0.04 s, size 4,755,399, operations 1048
+    JIT          53acc3ff2c    1 times   0.04 s, size 4,680,715, operations 1048
+only used pairs: 36 receivers, 4.7 s wall, 3.0 s on the card, paths 3,248,605
+    JIT          81f12cc5ad    1 times   1.79 s, size 8,000,000, operations 18398
+    JIT          74a8137153    1 times   1.14 s, size 8,000,000, operations 18398
+    JIT          17bf9063be    1 times   0.04 s, size 3,301,935, operations 55764
+    JIT          3003642580    1 times   0.03 s, size 3,248,605, operations 55764
+    JIT          3a3d9b5e71    2 times   0.01 s, size 3,301,935, operations 223
+    JIT          f63351a233    1 times   0.01 s, size 3,301,935, operations 1048
+    JIT          53acc3ff2c    1 times   0.01 s, size 3,248,605, operations 1048
+same pairs in both: 36, difference -68.7 dB of the whole signal

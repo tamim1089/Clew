@@ -1,0 +1,461 @@
+{
+ "status": "simulated",
+ "input": "app/data/spray_A_oldsim_m3_cf0.3_rep.bin",
+ "units": "metres",
+ "frame": "x along the street, y into the house, z up",
+ "n_dots": 4987,
+ "n_dots_by_kind": {
+  "0": 4987
+ },
+ "n_dots_on_walls": 4478,
+ "n_dots_loose": 509,
+ "walk_line": {
+  "y": -3.0,
+  "x0": -0.7250000238418579,
+  "x1": 15.324999809265137
+ },
+ "rules": {
+  "band_m": 0.06,
+  "max_gap_m": 0.25,
+  "min_length_m": 1.0,
+  "min_dots": 10,
+  "max_mean_error_m": 0.025,
+  "floor_height_m": 3.5
+ },
+ "confidence_rule": "coverage of the line by dots, times (1 - mean error / 5 cm), times min(1, length / 2 m); a rule of thumb from the dots, not a probability",
+ "inferred": "none; nothing unseen is drawn",
+ "walls": [
+  {
+   "id": "W1",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    0.35,
+    -0.26
+   ],
+   "end": [
+    2.75,
+    -0.26
+   ],
+   "length_m": 2.4,
+   "mean_error_m": 0.0158,
+   "n_dots": 177,
+   "confidence": 0.612,
+   "coverage": 0.896,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.08,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W2",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    3.35,
+    -0.26
+   ],
+   "end": [
+    4.6,
+    -0.26
+   ],
+   "length_m": 1.25,
+   "mean_error_m": 0.0184,
+   "n_dots": 63,
+   "confidence": 0.332,
+   "coverage": 0.84,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.098,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W3",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    5.35,
+    -0.26
+   ],
+   "end": [
+    6.7,
+    -0.26
+   ],
+   "length_m": 1.35,
+   "mean_error_m": 0.0184,
+   "n_dots": 141,
+   "confidence": 0.426,
+   "coverage": 1.0,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.076,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W4",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    7.2,
+    -0.26
+   ],
+   "end": [
+    9.6,
+    -0.26
+   ],
+   "length_m": 2.4,
+   "mean_error_m": 0.0168,
+   "n_dots": 202,
+   "confidence": 0.636,
+   "coverage": 0.959,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.078,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W5",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    10.35,
+    -0.26
+   ],
+   "end": [
+    14.6,
+    -0.26
+   ],
+   "length_m": 4.25,
+   "mean_error_m": 0.0154,
+   "n_dots": 272,
+   "confidence": 0.594,
+   "coverage": 0.859,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.088,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W6",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    0.65,
+    -0.16
+   ],
+   "end": [
+    4.15,
+    -0.16
+   ],
+   "length_m": 3.5,
+   "mean_error_m": 0.0244,
+   "n_dots": 491,
+   "confidence": 0.511,
+   "coverage": 1.0,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.324,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W7",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    5.75,
+    -0.16
+   ],
+   "end": [
+    9.15,
+    -0.16
+   ],
+   "length_m": 3.4,
+   "mean_error_m": 0.0246,
+   "n_dots": 508,
+   "confidence": 0.507,
+   "coverage": 1.0,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.321,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W8",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    10.7,
+    -0.16
+   ],
+   "end": [
+    14.15,
+    -0.16
+   ],
+   "length_m": 3.45,
+   "mean_error_m": 0.0247,
+   "n_dots": 506,
+   "confidence": 0.498,
+   "coverage": 0.986,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.322,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W9",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    -0.1,
+    -0.02
+   ],
+   "end": [
+    15.1,
+    -0.02
+   ],
+   "length_m": 15.2,
+   "mean_error_m": 0.0049,
+   "n_dots": 1031,
+   "confidence": 0.902,
+   "coverage": 1.0,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.916,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W10",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    0.0,
+    5.0
+   ],
+   "end": [
+    4.75,
+    5.0
+   ],
+   "length_m": 4.75,
+   "mean_error_m": 0.0073,
+   "n_dots": 262,
+   "confidence": 0.818,
+   "coverage": 0.958,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.37,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W11",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    5.15,
+    5.0
+   ],
+   "end": [
+    7.1,
+    5.0
+   ],
+   "length_m": 1.95,
+   "mean_error_m": 0.0129,
+   "n_dots": 90,
+   "confidence": 0.687,
+   "coverage": 0.949,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.365,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W12",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    10.0,
+    5.0
+   ],
+   "end": [
+    14.85,
+    5.0
+   ],
+   "length_m": 4.85,
+   "mean_error_m": 0.0073,
+   "n_dots": 278,
+   "confidence": 0.836,
+   "coverage": 0.979,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.362,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W13",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    0.15,
+    11.993
+   ],
+   "end": [
+    3.45,
+    11.993
+   ],
+   "length_m": 3.3,
+   "mean_error_m": 0.006,
+   "n_dots": 180,
+   "confidence": 0.88,
+   "coverage": 1.0,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.043,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W14",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    10.25,
+    11.993
+   ],
+   "end": [
+    11.4,
+    11.993
+   ],
+   "length_m": 1.15,
+   "mean_error_m": 0.0061,
+   "n_dots": 59,
+   "confidence": 0.484,
+   "coverage": 0.958,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.052,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W15",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    11.7,
+    11.993
+   ],
+   "end": [
+    12.85,
+    11.993
+   ],
+   "length_m": 1.15,
+   "mean_error_m": 0.0053,
+   "n_dots": 53,
+   "confidence": 0.493,
+   "coverage": 0.958,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.045,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W16",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    13.1,
+    11.993
+   ],
+   "end": [
+    14.6,
+    11.993
+   ],
+   "length_m": 1.5,
+   "mean_error_m": 0.0076,
+   "n_dots": 55,
+   "confidence": 0.635,
+   "coverage": 1.0,
+   "heights_seen": 2,
+   "z_min": 3.2,
+   "z_max": 3.4,
+   "strength_mean": 0.038,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W17",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    6.7,
+    12.08
+   ],
+   "end": [
+    8.35,
+    12.08
+   ],
+   "length_m": 1.65,
+   "mean_error_m": 0.0047,
+   "n_dots": 81,
+   "confidence": 0.726,
+   "coverage": 0.971,
+   "heights_seen": 3,
+   "z_min": 3.0,
+   "z_max": 3.4,
+   "strength_mean": 0.035,
+   "source": "seen by radar"
+  },
+  {
+   "id": "W18",
+   "floor": "ground",
+   "floor_index": 0,
+   "axis": "x",
+   "start": [
+    13.15,
+    12.08
+   ],
+   "end": [
+    14.6,
+    12.08
+   ],
+   "length_m": 1.45,
+   "mean_error_m": 0.0007,
+   "n_dots": 29,
+   "confidence": 0.715,
+   "coverage": 1.0,
+   "heights_seen": 1,
+   "z_min": 3.0,
+   "z_max": 3.0,
+   "strength_mean": 0.061,
+   "source": "seen by radar"
+  }
+ ]
+}

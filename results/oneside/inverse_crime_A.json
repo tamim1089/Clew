@@ -1,0 +1,123 @@
+{
+ "status": "simulated",
+ "test": "A10 inverse crime",
+ "case": "A_bnd",
+ "pass_rule": "each score within 10% relative of baseline",
+ "perturbation": "t +-0.03 m and eps x1.2, x0.8 on every wall the imager reads (boundary wall, facade)",
+ "runs": {
+  "baseline": {
+   "found_facing": 0.516,
+   "found": 0.283,
+   "ghost": 0.061,
+   "wall_err_m": 0.0,
+   "n_detections": 656,
+   "facing_len_m": 35.3,
+   "perp_len_m": 38.1,
+   "per_wall_found": {
+    "0.0": 1.0,
+    "5.0": 0.399,
+    "12.0": 0.157
+   },
+   "boundary_to_facade_m": 2.0000000000000018,
+   "n_walls_segments": 11,
+   "seconds": 8,
+   "rel_change_vs_baseline": {
+    "found_facing": 0.0,
+    "found": 0.0,
+    "ghost": 0.0
+   }
+  },
+  "t+3cm": {
+   "found_facing": 0.545,
+   "found": 0.299,
+   "ghost": 0.324,
+   "wall_err_m": 0.0,
+   "n_detections": 833,
+   "facing_len_m": 35.3,
+   "perp_len_m": 38.1,
+   "per_wall_found": {
+    "0.0": 1.0,
+    "5.0": 0.386,
+    "12.0": 0.243
+   },
+   "boundary_to_facade_m": 2.0000000000000018,
+   "n_walls_segments": 17,
+   "seconds": 8,
+   "map_rel_change": 0.3040842457888552,
+   "rel_change_vs_baseline": {
+    "found_facing": 0.056,
+    "found": 0.057,
+    "ghost": 4.311
+   }
+  },
+  "t-3cm": {
+   "found_facing": 0.474,
+   "found": 0.26,
+   "ghost": 0.071,
+   "wall_err_m": 0.0,
+   "n_detections": 463,
+   "facing_len_m": 35.3,
+   "perp_len_m": 38.1,
+   "per_wall_found": {
+    "0.0": 1.0,
+    "5.0": 0.342,
+    "12.0": 0.087
+   },
+   "boundary_to_facade_m": 2.040000000000002,
+   "n_walls_segments": 7,
+   "seconds": 7,
+   "map_rel_change": 0.30704683273031347,
+   "rel_change_vs_baseline": {
+    "found_facing": 0.081,
+    "found": 0.081,
+    "ghost": 0.164
+   }
+  },
+  "eps x1.2": {
+   "found_facing": 0.452,
+   "found": 0.248,
+   "ghost": 0.088,
+   "wall_err_m": 0.05,
+   "n_detections": 514,
+   "facing_len_m": 35.3,
+   "perp_len_m": 38.1,
+   "per_wall_found": {
+    "0.0": 1.0,
+    "5.0": 0.18,
+    "12.0": 0.15
+   },
+   "boundary_to_facade_m": 1.9800000000000018,
+   "n_walls_segments": 8,
+   "seconds": 7,
+   "map_rel_change": 0.3955239831719123,
+   "rel_change_vs_baseline": {
+    "found_facing": 0.124,
+    "found": 0.124,
+    "ghost": 0.443
+   }
+  },
+  "eps x0.8": {
+   "found_facing": 0.455,
+   "found": 0.25,
+   "ghost": 0.215,
+   "wall_err_m": 0.05,
+   "n_detections": 870,
+   "facing_len_m": 35.3,
+   "perp_len_m": 38.1,
+   "per_wall_found": {
+    "0.0": 0.996,
+    "5.0": 0.193,
+    "12.0": 0.153
+   },
+   "boundary_to_facade_m": 2.060000000000002,
+   "n_walls_segments": 19,
+   "seconds": 8,
+   "map_rel_change": 0.4357195966470103,
+   "rel_change_vs_baseline": {
+    "found_facing": 0.118,
+    "found": 0.117,
+    "ghost": 2.525
+   }
+  }
+ }
+}

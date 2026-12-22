@@ -1,0 +1,2 @@
+cd /content/clew; export HARD=1 OMP_NUM_THREADS=3 PYTHONPATH=sim:sim/lab VILLA=G501 JOINT=1; date +%T; find /content/cut_list /content/oldedge /content/fewrays -name "walk_A_bnd_h_*vG501*.npz" 2>/dev/null | xargs ls -la | awk '{print $5,$8,$9}'
+D=$(find /content/cut_list -name "walk_A_bnd_h_westlow_vG501.npz" | head -1 | xargs dirname); echo "folder $D"; [ -n "$D" ] && nice -n 10 python3 -W ignore sim/lab/doors9_front.py share $D; date +%T; echo END

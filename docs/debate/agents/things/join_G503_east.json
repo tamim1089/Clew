@@ -1,0 +1,134 @@
+{
+ "villa": "G503",
+ "side": "east",
+ "high": "/home/hex/Clew/results/neon/raw_hollow_G503_east_d100_noext_fb40.npz",
+ "high_pairs": 525,
+ "doors": [
+  {
+   "wall": "g_y_hallend",
+   "depth": 9.13,
+   "width": 1.2,
+   "state": "shut",
+   "low": {
+    "score": -1.0,
+    "share": 0.5,
+    "dprime": -0.06
+   },
+   "join": {
+    "score": -2.8,
+    "share": 0.0,
+    "dprime": -2.42
+   }
+  },
+  {
+   "wall": "g_y_street0",
+   "depth": 4.85,
+   "width": 0.88,
+   "state": "open",
+   "low": {
+    "score": 15.5,
+    "share": 1.0,
+    "dprime": 43.35
+   },
+   "join": {
+    "score": 15.1,
+    "share": 1.0,
+    "dprime": 3.24
+   }
+  },
+  {
+   "wall": "g_y_street2",
+   "depth": 9.72,
+   "width": 0.95,
+   "state": "open",
+   "low": {
+    "score": 0.1,
+    "share": 0.5833333333333334,
+    "dprime": 0.27
+   },
+   "join": {
+    "score": -1.7,
+    "share": 0.0,
+    "dprime": -1.32
+   }
+  },
+  {
+   "wall": "g_y_back0",
+   "depth": 4.91,
+   "width": 0.81,
+   "state": "shut",
+   "low": {
+    "score": -1.1,
+    "share": 0.21739130434782608,
+    "dprime": -0.62
+   },
+   "join": {
+    "score": -0.2,
+    "share": 0.4782608695652174,
+    "dprime": -0.28
+   }
+  }
+ ],
+ "walls": {
+  "g_y_hallend": {
+   "depth": 9.13,
+   "within6_join": 1.0,
+   "within6_low": 1.0
+  },
+  "g_y_street0": {
+   "depth": 4.85,
+   "within6_join": 0.7301587301587301,
+   "within6_low": 1.0
+  },
+  "g_y_street1": {
+   "depth": 7.85,
+   "within6_join": 0.34782608695652173,
+   "within6_low": 0.5108695652173914
+  },
+  "g_y_street2": {
+   "depth": 9.72,
+   "within6_join": 1.0,
+   "within6_low": 1.0
+  },
+  "g_y_back0": {
+   "depth": 4.91,
+   "within6_join": 0.9375,
+   "within6_low": 0.8625
+  },
+  "g_y_back1": {
+   "depth": 2.79,
+   "within6_join": 0.9814814814814815,
+   "within6_low": 0.9074074074074074
+  },
+  "g_y_back2": {
+   "depth": 10.91,
+   "within6_join": 0.974025974025974,
+   "within6_low": 1.0
+  },
+  "g_y_bath0a": {
+   "depth": 6.7,
+   "within6_join": 1.0,
+   "within6_low": 1.0
+  }
+ },
+ "furniture low rows": {
+  "marks": 20,
+  "found_mid": 2,
+  "found_foot": 3,
+  "near_wall": 7,
+  "names": [
+   "washer",
+   "chair_3"
+  ]
+ },
+ "furniture after the high-row rule": {
+  "marks": 20,
+  "found_mid": 2,
+  "found_foot": 4,
+  "near_wall": 11,
+  "names": [
+   "chair_3",
+   "oven"
+  ]
+ }
+}

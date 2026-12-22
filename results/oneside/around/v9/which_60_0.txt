@@ -1,0 +1,8 @@
+ray error -60 dB under the outer wall per place, band part and height pair; echoes wrong by 0 mm. Numbers: found at 5 % false (right depth without limit)
+
+SECOND WALL at 2.5 m, clear of all
+Traceback (most recent call last):
+  File "/home/hex/Clew/sim/lab/lines5_which.py", line 26, in <module>
+    r = found(D2, off, {"shell free": dict(), "shell tied": dict(shell_tied=True), "shell tied, bounce in model": dict(shell_tied=True, bounce=True)} if not off else {"shell tied": dict(shell_tied=True)}); print(f"  taken out of the record: {'nothing' if not off else 'ALL FOUR' if len(off) > 1 else off[0]:36s} " + " | ".join(f"{k} {v[0]:.2f} ({v[1]:.2f})" for k, v in r.items()) + f" | {v[2]} places", flush=True)
+                                                                                                                                                                                                                                                                                                                                                                                                     ^
+NameError: name 'v' is not defined

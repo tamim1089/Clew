@@ -1,0 +1,10 @@
+=== older villas G21 to G36, BANDS=3 merge deep
+  K,LEN 0.5,s0.1 shown 0.247 luck 0.000 false 0.249  F 0.371  reach 50/30: 1  empty 0  | misplaced under 35 cm 0.049 invented 0.201
+  K,LEN 1.0,s0.1 shown 0.242 luck 0.000 false 0.274  F 0.363  reach 50/30: 1  empty 0  | misplaced under 35 cm 0.050 invented 0.223
+  K,LEN 1.5,s0.2 shown 0.227 luck 0.000 false 0.048  F 0.366  reach 50/30: 1  empty 2  | misplaced under 35 cm 0.042 invented 0.006
+  K,LEN 2.0,s0.1 shown 0.219 luck 0.000 false 0.069  F 0.354  reach 50/30: 1  empty 2  | misplaced under 35 cm 0.042 invented 0.027
+=== older villas G21 to G36, BANDS=3 merge support
+  K,LEN 0.5,s0.1 shown 0.232 luck 0.000 false 0.285  F 0.350  reach 50/30: 1  empty 0  | misplaced under 35 cm 0.092 invented 0.193
+  K,LEN 1.0,s0.1 shown 0.225 luck 0.000 false 0.309  F 0.340  reach 50/30: 1  empty 0  | misplaced under 35 cm 0.096 invented 0.214
+  K,LEN 1.5,s0.2 shown 0.212 luck 0.000 false 0.085  F 0.345  reach 50/30: 1  empty 2  | misplaced under 35 cm 0.079 invented 0.006
+  K,LEN 2.0,s0.1 shown 0.205 luck 0.000 false 0.101  F 0.334  reach 50/30: 1  empty 2  | misplaced under 35 cm 0.077 invented 0.023

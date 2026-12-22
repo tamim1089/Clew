@@ -1,0 +1,2331 @@
+id,letter,reason
+P1.1.1,R,Level taken at near standoff
+P1.1.2,B,Strength and angle change at 20 metres
+P1.1.3,OK,Ticked; answer does not depend on 1 m
+P1.1.4,OK,Ticked; answer does not depend on 1 m
+P1.1.5,OK,Ticked; answer does not depend on 1 m
+P1.1.6,R,Level taken at near standoff
+P1.1.7,R,Level taken at near standoff
+P1.1.8,R,Level taken at near standoff
+P1.1.9,OK,Ticked; answer does not depend on 1 m
+P1.1.10,A,Echo mechanism still counts
+P1.1.11,OK,Ticked; answer does not depend on 1 m
+P1.1.12,OK,Ticked; answer does not depend on 1 m
+P1.1.13,A,Echo mechanism still counts
+P1.1.14,A,Echo mechanism still counts
+P1.1.15,B,Strength and angle change at 20 metres
+P1.1.16,R,Near garden scan copies
+P1.1.17,OK,Ticked; answer does not depend on 1 m
+P1.1.18,OK,Ticked; answer does not depend on 1 m
+P1.1.19,B,Strength and angle change at 20 metres
+P1.1.20,R,Level taken at near standoff
+P1.2.1,R,Yard margins from near standoff
+P1.2.2,B,Angle and strength change from 22 to 37 metres
+P1.2.3,OK,Ticked; answer does not depend on 1 m
+P1.2.4,OK,Ticked; answer does not depend on 1 m
+P1.2.5,A,Hidden-wall case still counts
+P1.2.6,B,Angle and strength change from 22 to 37 metres
+P1.2.7,R,Distance or row angle assumed close
+P1.2.8,OK,Ticked; answer does not depend on 1 m
+P1.2.9,B,Angle and strength change from 22 to 37 metres
+P1.2.10,OK,Ticked; answer does not depend on 1 m
+P1.2.11,OK,Ticked; answer does not depend on 1 m
+P1.2.12,R,Distance or row angle assumed close
+P1.2.13,OK,Ticked; answer does not depend on 1 m
+P1.2.14,A,Hidden-wall case still counts
+P1.2.15,A,Hidden-wall case still counts
+P1.2.16,R,"Far wall now up to 37 m, folds"
+P1.2.17,A,Hidden-wall case still counts
+P1.2.18,OK,Ticked; answer does not depend on 1 m
+P1.2.19,OK,Ticked; answer does not depend on 1 m
+P1.2.20,A,Hidden-wall case still counts
+P1.3.1,OK,Ticked; answer does not depend on 1 m
+P1.3.2,D,Damp block loss needs a real wall
+P1.3.3,A,Material loss independent of standoff
+P1.3.4,OK,Ticked; answer does not depend on 1 m
+P1.3.5,OK,Ticked; answer does not depend on 1 m
+P1.3.6,OK,Ticked; answer does not depend on 1 m
+P1.3.7,OK,Ticked; answer does not depend on 1 m
+P1.3.8,A,Material loss independent of standoff
+P1.3.9,A,Material loss independent of standoff
+P1.3.10,OK,Ticked; answer does not depend on 1 m
+P1.3.11,OK,Ticked; answer does not depend on 1 m
+P1.3.12,B,Ray angle into slab or wall changes
+P1.3.13,OK,Ticked; answer does not depend on 1 m
+P1.3.14,A,Material loss independent of standoff
+P1.3.15,A,Material loss independent of standoff
+P1.3.16,B,Ray angle into slab or wall changes
+P1.3.17,OK,Ticked; answer does not depend on 1 m
+P1.3.18,OK,Ticked; answer does not depend on 1 m
+P1.3.19,OK,Ticked; answer does not depend on 1 m
+P1.3.20,A,Material loss independent of standoff
+P1.4.1,R,Calculated for antenna 1 m from wall
+P1.4.2,R,Calculated for antenna 1 m from wall
+P1.4.3,OK,Ticked; answer does not depend on 1 m
+P1.4.4,B,Echo level or depth changes with distance
+P1.4.5,B,Echo level or depth changes with distance
+P1.4.6,R,Level or depth from near scans
+P1.4.7,R,Level or depth from near scans
+P1.4.8,R,Depths assume radar inside garden
+P1.4.9,B,Echo level or depth changes with distance
+P1.4.10,OK,Ticked; answer does not depend on 1 m
+P1.4.11,A,Source itself unchanged
+P1.4.12,R,Level or depth from near scans
+P1.4.13,A,Source itself unchanged
+P1.4.14,OK,Ticked; answer does not depend on 1 m
+P1.4.15,B,Echo level or depth changes with distance
+P1.4.16,R,Level or depth from near scans
+P1.4.17,B,Echo level or depth changes with distance
+P1.4.18,B,Echo level or depth changes with distance
+P1.4.19,B,Echo level or depth changes with distance
+P1.4.20,R,Level or depth from near scans
+P1.5.1,A,"Unknown of the house, not of standoff"
+P1.5.2,A,"Unknown of the house, not of standoff"
+P1.5.3,A,"Unknown of the house, not of standoff"
+P1.5.4,A,"Unknown of the house, not of standoff"
+P1.5.5,A,"Unknown of the house, not of standoff"
+P1.5.6,A,"Unknown of the house, not of standoff"
+P1.5.7,A,"Unknown of the house, not of standoff"
+P1.5.8,A,"Unknown of the house, not of standoff"
+P1.5.9,A,"Unknown of the house, not of standoff"
+P1.5.10,A,"Unknown of the house, not of standoff"
+P1.5.11,A,"Unknown of the house, not of standoff"
+P1.5.12,A,"Unknown of the house, not of standoff"
+P1.5.13,A,"Unknown of the house, not of standoff"
+P1.5.14,A,"Unknown of the house, not of standoff"
+P1.5.15,A,"Unknown of the house, not of standoff"
+P1.5.16,A,"Unknown of the house, not of standoff"
+P1.5.17,A,"Unknown of the house, not of standoff"
+P1.5.18,A,"Unknown of the house, not of standoff"
+P1.5.19,A,"Unknown of the house, not of standoff"
+P1.5.20,A,"Unknown of the house, not of standoff"
+P1.6.1,OK,Ticked; answer does not depend on 1 m
+P1.6.2,R,Walk and range geometry were close
+P1.6.3,R,Walk and range geometry were close
+P1.6.4,OK,Ticked; answer does not depend on 1 m
+P1.6.5,OK,Ticked; answer does not depend on 1 m
+P1.6.6,OK,Ticked; answer does not depend on 1 m
+P1.6.7,R,Walk and range geometry were close
+P1.6.8,R,Walk and range geometry were close
+P1.6.9,R,Signal and clutter from near standoff
+P1.6.10,B,Outside clutter and echo ratio differ
+P1.6.11,R,Signal and clutter from near standoff
+P1.6.12,B,Outside clutter and echo ratio differ
+P1.6.13,A,"Processing loss, counts as written"
+P1.6.14,OK,Ticked; answer does not depend on 1 m
+P1.6.15,A,"Processing loss, counts as written"
+P1.6.16,A,"Processing loss, counts as written"
+P1.6.17,R,Signal and clutter from near standoff
+P1.6.18,R,Signal and clutter from near standoff
+P1.6.19,R,Signal and clutter from near standoff
+P1.6.20,R,Signal and clutter from near standoff
+P1.7.1,OK,Ticked; answer does not depend on 1 m
+P1.7.2,R,Result from near scans
+P1.7.3,R,Result from near scans
+P1.7.4,A,Test design still valid
+P1.7.5,A,Test design still valid
+P1.7.6,A,Test design still valid
+P1.7.7,A,Test design still valid
+P1.7.8,R,Result from near scans
+P1.7.9,R,Result from near scans
+P1.7.10,A,Test design still valid
+P1.7.11,OK,Ticked; answer does not depend on 1 m
+P1.7.12,A,Test design still valid
+P1.7.13,R,Result from near scans
+P1.7.14,R,Result from near scans
+P1.7.15,A,Test design still valid
+P1.7.16,A,Test design still valid
+P1.7.17,A,Test design still valid
+P1.7.18,A,Test design still valid
+P1.7.19,A,Test design still valid
+P1.7.20,D,Needs a real wall in a yard
+P1.8.1,R,Riddle measured on near garden scans
+P1.8.2,OK,Ticked; answer does not depend on 1 m
+P1.8.3,OK,Ticked; answer does not depend on 1 m
+P1.8.4,OK,Ticked; answer does not depend on 1 m
+P1.8.5,OK,Ticked; answer does not depend on 1 m
+P1.8.6,R,Riddle measured on near garden scans
+P1.8.7,OK,Ticked; answer does not depend on 1 m
+P1.8.8,OK,Ticked; answer does not depend on 1 m
+P1.8.9,OK,Ticked; answer does not depend on 1 m
+P1.8.10,A,"Unclear: old garden riddle, kept"
+P1.8.11,R,Riddle measured on near garden scans
+P1.8.12,OK,Ticked; answer does not depend on 1 m
+P1.8.13,OK,Ticked; answer does not depend on 1 m
+P1.8.14,OK,Ticked; answer does not depend on 1 m
+P1.8.15,R,Riddle measured on near garden scans
+P1.8.16,B,Outer ringing and deaf side depend on geometry
+P1.8.17,R,Riddle measured on near garden scans
+P1.8.18,R,Riddle measured on near garden scans
+P1.8.19,A,"Unclear: old garden riddle, kept"
+P1.8.20,B,Outer ringing and deaf side depend on geometry
+P1.9.1,OK,Ticked; answer does not depend on 1 m
+P1.9.2,R,Calculated at 3 to 4 m
+P1.9.3,R,Calculated at 3 to 4 m
+P1.9.4,R,Standoff was limited to inside the garden
+P1.9.5,R,Calculated at 3 to 4 m
+P1.9.6,OK,Ticked; answer does not depend on 1 m
+P1.9.7,R,Which limit bites was judged close
+P1.9.8,A,Limit still applies as written
+P1.9.9,E,How long officers stay is owner's call
+P1.9.10,OK,Ticked; answer does not depend on 1 m
+P1.9.11,R,Calculated at 3 to 4 m
+P1.9.12,R,Which limit bites was judged close
+P1.9.13,A,Limit still applies as written
+P1.9.14,OK,Ticked; answer does not depend on 1 m
+P1.9.15,OK,Ticked; answer does not depend on 1 m
+P1.9.16,B,Bound must be computed for 20 metre places
+P1.9.17,B,Bound must be computed for 20 metre places
+P1.9.18,B,Bound must be computed for 20 metre places
+P1.9.19,A,Limit still applies as written
+P1.9.20,R,Which limit bites was judged close
+P1.10.1,R,Near scan walls and screen kill lines
+P1.10.2,R,Near scan walls and screen kill lines
+P1.10.3,B,Answer changes with places 20 metres out
+P1.10.4,B,Answer changes with places 20 metres out
+P1.10.5,A,Question independent of standoff
+P1.10.6,B,Answer changes with places 20 metres out
+P1.10.7,B,Answer changes with places 20 metres out
+P1.10.8,B,Answer changes with places 20 metres out
+P1.10.9,B,Answer changes with places 20 metres out
+P1.10.10,OK,Ticked; answer does not depend on 1 m
+P1.10.11,B,Answer changes with places 20 metres out
+P1.10.12,B,Answer changes with places 20 metres out
+P1.10.13,A,Question independent of standoff
+P1.10.14,A,Question independent of standoff
+P1.10.15,A,Question independent of standoff
+P1.10.16,B,Answer changes with places 20 metres out
+P1.10.17,B,Answer changes with places 20 metres out
+P1.10.18,B,Answer changes with places 20 metres out
+P1.10.19,R,Near scan walls and screen kill lines
+P1.10.20,R,Near scan walls and screen kill lines
+P2.1.1,B,Now between or behind a radar 20 m out
+P2.1.2,B,Now between or behind a radar 20 m out
+P2.1.3,B,Now between or behind a radar 20 m out
+P2.1.4,B,Now between or behind a radar 20 m out
+P2.1.5,R,Copies assume radar inside garden
+P2.1.6,B,Now between or behind a radar 20 m out
+P2.1.7,B,Now between or behind a radar 20 m out
+P2.1.8,B,Now between or behind a radar 20 m out
+P2.1.9,R,Copies assume radar inside garden
+P2.1.10,R,Copies assume radar inside garden
+P2.1.11,B,Now between or behind a radar 20 m out
+P2.1.12,A,Clutter source still counts
+P2.1.13,A,Clutter source still counts
+P2.1.14,A,Clutter source still counts
+P2.1.15,A,Clutter source still counts
+P2.1.16,B,Now between or behind a radar 20 m out
+P2.1.17,B,Now between or behind a radar 20 m out
+P2.1.18,B,Now between or behind a radar 20 m out
+P2.1.19,B,Now between or behind a radar 20 m out
+P2.1.20,B,Now between or behind a radar 20 m out
+P2.2.1,B,Now seen from outside the garden wall
+P2.2.2,OK,Ticked; answer does not depend on 1 m
+P2.2.3,B,Now seen from outside the garden wall
+P2.2.4,B,Now seen from outside the garden wall
+P2.2.5,R,Apparent depth computed for near rows
+P2.2.6,A,"Small object, counts as written"
+P2.2.7,B,Now seen from outside the garden wall
+P2.2.8,B,Now seen from outside the garden wall
+P2.2.9,B,Now seen from outside the garden wall
+P2.2.10,B,Now seen from outside the garden wall
+P2.2.11,B,Now seen from outside the garden wall
+P2.2.12,R,Apparent depth computed for near rows
+P2.2.13,A,"Small object, counts as written"
+P2.2.14,B,Now seen from outside the garden wall
+P2.2.15,B,Now seen from outside the garden wall
+P2.2.16,B,Now seen from outside the garden wall
+P2.2.17,B,Now seen from outside the garden wall
+P2.2.18,B,Now seen from outside the garden wall
+P2.2.19,B,Now seen from outside the garden wall
+P2.2.20,OK,Ticked; answer does not depend on 1 m
+P2.3.1,B,House echo strength and angle change
+P2.3.2,R,Seen in near garden scans
+P2.3.3,B,House echo strength and angle change
+P2.3.4,R,Seen in near garden scans
+P2.3.5,B,House echo strength and angle change
+P2.3.6,B,House echo strength and angle change
+P2.3.7,B,House echo strength and angle change
+P2.3.8,B,House echo strength and angle change
+P2.3.9,B,House echo strength and angle change
+P2.3.10,B,House echo strength and angle change
+P2.3.11,B,House echo strength and angle change
+P2.3.12,B,House echo strength and angle change
+P2.3.13,B,House echo strength and angle change
+P2.3.14,OK,Ticked; answer does not depend on 1 m
+P2.3.15,B,House echo strength and angle change
+P2.3.16,B,House echo strength and angle change
+P2.3.17,B,House echo strength and angle change
+P2.3.18,B,House echo strength and angle change
+P2.3.19,B,House echo strength and angle change
+P2.3.20,OK,Ticked; answer does not depend on 1 m
+P2.4.1,R,Garden copy geometry reverses at 20 m
+P2.4.2,B,False path depths change with new geometry
+P2.4.3,R,Garden copy geometry reverses at 20 m
+P2.4.4,B,False path depths change with new geometry
+P2.4.5,B,False path depths change with new geometry
+P2.4.6,B,False path depths change with new geometry
+P2.4.7,B,False path depths change with new geometry
+P2.4.8,R,Garden copy geometry reverses at 20 m
+P2.4.9,R,Farthest object no longer 17 m
+P2.4.10,B,False path depths change with new geometry
+P2.4.11,B,False path depths change with new geometry
+P2.4.12,B,False path depths change with new geometry
+P2.4.13,B,False path depths change with new geometry
+P2.4.14,B,False path depths change with new geometry
+P2.4.15,B,False path depths change with new geometry
+P2.4.16,B,False path depths change with new geometry
+P2.4.17,B,False path depths change with new geometry
+P2.4.18,OK,Ticked; answer does not depend on 1 m
+P2.4.19,B,False path depths change with new geometry
+P2.4.20,OK,Ticked; answer does not depend on 1 m
+P2.5.1,R,Yard copy behaviour assumed radar in garden
+P2.5.2,R,Yard copy behaviour assumed radar in garden
+P2.5.3,R,Yard copy behaviour assumed radar in garden
+P2.5.4,R,Yard copy behaviour assumed radar in garden
+P2.5.5,A,Telltale sign still testable
+P2.5.6,OK,Ticked; answer does not depend on 1 m
+P2.5.7,R,Yard copy behaviour assumed radar in garden
+P2.5.8,B,Angles or screen effect change at 20 metres
+P2.5.9,A,Telltale sign still testable
+P2.5.10,A,Telltale sign still testable
+P2.5.11,A,Telltale sign still testable
+P2.5.12,R,Yard copy behaviour assumed radar in garden
+P2.5.13,A,Telltale sign still testable
+P2.5.14,B,Angles or screen effect change at 20 metres
+P2.5.15,A,Telltale sign still testable
+P2.5.16,B,Angles or screen effect change at 20 metres
+P2.5.17,B,Angles or screen effect change at 20 metres
+P2.5.18,OK,Ticked; answer does not depend on 1 m
+P2.5.19,A,Telltale sign still testable
+P2.5.20,A,Telltale sign still testable
+P2.6.1,R,Yard false wall assumed garden wall behind
+P2.6.2,R,Yard false wall assumed garden wall behind
+P2.6.3,B,Shielding and height numbers need redoing
+P2.6.4,B,Shielding and height numbers need redoing
+P2.6.5,B,Shielding and height numbers need redoing
+P2.6.6,OK,Ticked; answer does not depend on 1 m
+P2.6.7,OK,Ticked; answer does not depend on 1 m
+P2.6.8,OK,Ticked; answer does not depend on 1 m
+P2.6.9,B,Shielding and height numbers need redoing
+P2.6.10,B,Shielding and height numbers need redoing
+P2.6.11,R,Ground angle assumed close
+P2.6.12,B,Shielding and height numbers need redoing
+P2.6.13,OK,Ticked; answer does not depend on 1 m
+P2.6.14,B,Shielding and height numbers need redoing
+P2.6.15,R,Ground angle assumed close
+P2.6.16,R,Yard false wall assumed garden wall behind
+P2.6.17,R,Yard false wall assumed garden wall behind
+P2.6.18,OK,Ticked; answer does not depend on 1 m
+P2.6.19,OK,Ticked; answer does not depend on 1 m
+P2.6.20,B,Shielding and height numbers need redoing
+P2.7.1,B,Method must handle garden wall in front
+P2.7.2,B,Method must handle garden wall in front
+P2.7.3,R,Yard conclusion from inside garden
+P2.7.4,B,Method must handle garden wall in front
+P2.7.5,B,Method must handle garden wall in front
+P2.7.6,R,Yard conclusion from inside garden
+P2.7.7,A,Processing idea unchanged
+P2.7.8,A,Processing idea unchanged
+P2.7.9,A,Processing idea unchanged
+P2.7.10,A,Processing idea unchanged
+P2.7.11,B,Method must handle garden wall in front
+P2.7.12,B,Method must handle garden wall in front
+P2.7.13,B,Method must handle garden wall in front
+P2.7.14,B,Method must handle garden wall in front
+P2.7.15,A,Processing idea unchanged
+P2.7.16,A,Processing idea unchanged
+P2.7.17,A,Processing idea unchanged
+P2.7.18,R,Yard conclusion from inside garden
+P2.7.19,R,Yard conclusion from inside garden
+P2.7.20,OK,Ticked; answer does not depend on 1 m
+P2.8.1,R,Based on near yard geometry
+P2.8.2,OK,Ticked; answer does not depend on 1 m
+P2.8.3,A,Lesson from earlier work still holds
+P2.8.4,A,Lesson from earlier work still holds
+P2.8.5,OK,Ticked; answer does not depend on 1 m
+P2.8.6,R,Based on near yard geometry
+P2.8.7,A,Lesson from earlier work still holds
+P2.8.8,OK,Ticked; answer does not depend on 1 m
+P2.8.9,R,Based on near yard geometry
+P2.8.10,OK,Ticked; answer does not depend on 1 m
+P2.8.11,A,Lesson from earlier work still holds
+P2.8.12,OK,Ticked; answer does not depend on 1 m
+P2.8.13,OK,Ticked; answer does not depend on 1 m
+P2.8.14,OK,Ticked; answer does not depend on 1 m
+P2.8.15,A,Lesson from earlier work still holds
+P2.8.16,A,Lesson from earlier work still holds
+P2.8.17,OK,Ticked; answer does not depend on 1 m
+P2.8.18,OK,Ticked; answer does not depend on 1 m
+P2.8.19,OK,Ticked; answer does not depend on 1 m
+P2.8.20,A,Lesson from earlier work still holds
+P2.9.1,B,Removal target must be recomputed
+P2.9.2,B,Removal target must be recomputed
+P2.9.3,B,Removal target must be recomputed
+P2.9.4,B,Removal target must be recomputed
+P2.9.5,B,Removal target must be recomputed
+P2.9.6,R,Main false walls change at 20 m
+P2.9.7,B,Removal target must be recomputed
+P2.9.8,B,Removal target must be recomputed
+P2.9.9,B,Removal target must be recomputed
+P2.9.10,B,Removal target must be recomputed
+P2.9.11,B,Removal target must be recomputed
+P2.9.12,B,Removal target must be recomputed
+P2.9.13,OK,Ticked; answer does not depend on 1 m
+P2.9.14,A,Price unaffected
+P2.9.15,A,Robustness question unchanged
+P2.9.16,A,Robustness question unchanged
+P2.9.17,B,Removal target must be recomputed
+P2.9.18,B,Removal target must be recomputed
+P2.9.19,B,Removal target must be recomputed
+P2.9.20,B,Removal target must be recomputed
+P2.10.1,A,Test still valid
+P2.10.2,A,Test still valid
+P2.10.3,A,Test still valid
+P2.10.4,B,Garden geometry is different now
+P2.10.5,A,Test still valid
+P2.10.6,A,Test still valid
+P2.10.7,A,Test still valid
+P2.10.8,A,Test still valid
+P2.10.9,B,Garden geometry is different now
+P2.10.10,A,Test still valid
+P2.10.11,A,Test still valid
+P2.10.12,A,Test still valid
+P2.10.13,D,Real yard measurement
+P2.10.14,R,Near standoff simulation
+P2.10.15,A,Test still valid
+P2.10.16,A,Test still valid
+P2.10.17,OK,Ticked; answer does not depend on 1 m
+P2.10.18,A,Test still valid
+P2.10.19,A,Test still valid
+P2.10.20,A,Test still valid
+P3.1.1,B,Standing places move to a 20 metre ring
+P3.1.2,B,Standing places move to a 20 metre ring
+P3.1.3,B,Standing places move to a 20 metre ring
+P3.1.4,OK,Ticked; answer does not depend on 1 m
+P3.1.5,B,Standing places move to a 20 metre ring
+P3.1.6,B,Standing places move to a 20 metre ring
+P3.1.7,B,Standing places move to a 20 metre ring
+P3.1.8,B,Standing places move to a 20 metre ring
+P3.1.9,B,Standing places move to a 20 metre ring
+P3.1.10,C,Owner fixed radar outside the garden
+P3.1.11,B,Standing places move to a 20 metre ring
+P3.1.12,C,"Place beside house or in garden, moot"
+P3.1.13,C,"Place beside house or in garden, moot"
+P3.1.14,B,Standing places move to a 20 metre ring
+P3.1.15,B,Standing places move to a 20 metre ring
+P3.1.16,B,Standing places move to a 20 metre ring
+P3.1.17,C,"Place beside house or in garden, moot"
+P3.1.18,B,Standing places move to a 20 metre ring
+P3.1.19,B,Standing places move to a 20 metre ring
+P3.1.20,B,Standing places move to a 20 metre ring
+P3.2.1,C,0.2 m row is blocked by garden wall
+P3.2.2,R,Row heights tested about 1 m out
+P3.2.3,R,Row heights tested about 1 m out
+P3.2.4,B,Height needed changes behind garden wall
+P3.2.5,B,Height needed changes behind garden wall
+P3.2.6,OK,Ticked; answer does not depend on 1 m
+P3.2.7,B,Height needed changes behind garden wall
+P3.2.8,C,Roof contact touches the house
+P3.2.9,B,Height needed changes behind garden wall
+P3.2.10,R,Row heights tested about 1 m out
+P3.2.11,R,Row heights tested about 1 m out
+P3.2.12,B,Height needed changes behind garden wall
+P3.2.13,B,Height needed changes behind garden wall
+P3.2.14,B,Height needed changes behind garden wall
+P3.2.15,B,Height needed changes behind garden wall
+P3.2.16,B,Height needed changes behind garden wall
+P3.2.17,B,Height needed changes behind garden wall
+P3.2.18,B,Height needed changes behind garden wall
+P3.2.19,C,Reaching over wall only at the wall
+P3.2.20,A,Power line limit unchanged
+P3.3.1,A,Movement question unchanged
+P3.3.2,A,Movement question unchanged
+P3.3.3,OK,Ticked; answer does not depend on 1 m
+P3.3.4,B,"Path, sway and time change at distance"
+P3.3.5,B,"Path, sway and time change at distance"
+P3.3.6,C,Only works at the wall
+P3.3.7,C,Only works at the wall
+P3.3.8,C,Only works at the wall
+P3.3.9,A,Movement question unchanged
+P3.3.10,C,Only works at the wall
+P3.3.11,B,"Path, sway and time change at distance"
+P3.3.12,A,Movement question unchanged
+P3.3.13,A,Movement question unchanged
+P3.3.14,R,Mirrored yard case no longer same
+P3.3.15,B,"Path, sway and time change at distance"
+P3.3.16,B,"Path, sway and time change at distance"
+P3.3.17,OK,Ticked; answer does not depend on 1 m
+P3.3.18,B,"Path, sway and time change at distance"
+P3.3.19,B,"Path, sway and time change at distance"
+P3.3.20,B,"Path, sway and time change at distance"
+P3.4.1,B,Position accuracy and line of sight change
+P3.4.2,B,Position accuracy and line of sight change
+P3.4.3,B,Position accuracy and line of sight change
+P3.4.4,B,Position accuracy and line of sight change
+P3.4.5,OK,Ticked; answer does not depend on 1 m
+P3.4.6,B,Position accuracy and line of sight change
+P3.4.7,B,Position accuracy and line of sight change
+P3.4.8,B,Position accuracy and line of sight change
+P3.4.9,C,Markers stuck on wall need touching
+P3.4.10,B,Position accuracy and line of sight change
+P3.4.11,A,Independent of standoff
+P3.4.12,A,Independent of standoff
+P3.4.13,B,Position accuracy and line of sight change
+P3.4.14,A,Independent of standoff
+P3.4.15,A,Independent of standoff
+P3.4.16,A,Independent of standoff
+P3.4.17,B,Position accuracy and line of sight change
+P3.4.18,OK,Ticked; answer does not depend on 1 m
+P3.4.19,OK,Ticked; answer does not depend on 1 m
+P3.4.20,OK,Ticked; answer does not depend on 1 m
+P3.5.1,B,Band choice depends on range and loss
+P3.5.2,B,Band choice depends on range and loss
+P3.5.3,OK,Ticked; answer does not depend on 1 m
+P3.5.4,B,Band choice depends on range and loss
+P3.5.5,B,Band choice depends on range and loss
+P3.5.6,R,Near scans or near echo levels
+P3.5.7,A,Waveform question unchanged
+P3.5.8,OK,Ticked; answer does not depend on 1 m
+P3.5.9,A,Waveform question unchanged
+P3.5.10,A,Waveform question unchanged
+P3.5.11,R,Near scans or near echo levels
+P3.5.12,R,Near scans or near echo levels
+P3.5.13,OK,Ticked; answer does not depend on 1 m
+P3.5.14,B,Band choice depends on range and loss
+P3.5.15,B,Band choice depends on range and loss
+P3.5.16,A,Waveform question unchanged
+P3.5.17,A,Waveform question unchanged
+P3.5.18,R,Near scans or near echo levels
+P3.5.19,A,Waveform question unchanged
+P3.5.20,B,Band choice depends on range and loss
+P3.6.1,B,Gain and beam needed at 22 metres
+P3.6.2,B,Gain and beam needed at 22 metres
+P3.6.3,B,Gain and beam needed at 22 metres
+P3.6.4,B,Gain and beam needed at 22 metres
+P3.6.5,B,Gain and beam needed at 22 metres
+P3.6.6,OK,Ticked; answer does not depend on 1 m
+P3.6.7,OK,Ticked; answer does not depend on 1 m
+P3.6.8,B,Gain and beam needed at 22 metres
+P3.6.9,R,Near G502 simulation
+P3.6.10,R,Near G502 simulation
+P3.6.11,OK,Ticked; answer does not depend on 1 m
+P3.6.12,A,Hardware property unchanged
+P3.6.13,R,Near G502 simulation
+P3.6.14,B,Gain and beam needed at 22 metres
+P3.6.15,C,Pattern when close to wall
+P3.6.16,B,Gain and beam needed at 22 metres
+P3.6.17,OK,Ticked; answer does not depend on 1 m
+P3.6.18,A,Hardware property unchanged
+P3.6.19,R,Near G502 simulation
+P3.6.20,A,Hardware property unchanged
+P3.7.1,B,Pair geometry and clock link change
+P3.7.2,R,Near-house positions simulated
+P3.7.3,R,Near-house positions simulated
+P3.7.4,R,Near-house positions simulated
+P3.7.5,B,Pair geometry and clock link change
+P3.7.6,C,Unit on wall or under door
+P3.7.7,OK,Ticked; answer does not depend on 1 m
+P3.7.8,C,Unit on wall or under door
+P3.7.9,A,Independent of standoff
+P3.7.10,B,Pair geometry and clock link change
+P3.7.11,B,Pair geometry and clock link change
+P3.7.12,B,Pair geometry and clock link change
+P3.7.13,B,Pair geometry and clock link change
+P3.7.14,B,Pair geometry and clock link change
+P3.7.15,A,Independent of standoff
+P3.7.16,B,Pair geometry and clock link change
+P3.7.17,OK,Ticked; answer does not depend on 1 m
+P3.7.18,R,Near-house positions simulated
+P3.7.19,B,Pair geometry and clock link change
+P3.7.20,B,Pair geometry and clock link change
+P3.8.1,OK,Ticked; answer does not depend on 1 m
+P3.8.2,OK,Ticked; answer does not depend on 1 m
+P3.8.3,B,Weak far echoes change the receiver demand
+P3.8.4,B,Weak far echoes change the receiver demand
+P3.8.5,B,Weak far echoes change the receiver demand
+P3.8.6,B,Weak far echoes change the receiver demand
+P3.8.7,R,Near G502 simulation
+P3.8.8,A,Field fault unchanged
+P3.8.9,B,Weak far echoes change the receiver demand
+P3.8.10,OK,Ticked; answer does not depend on 1 m
+P3.8.11,A,Field fault unchanged
+P3.8.12,A,Field fault unchanged
+P3.8.13,B,Weak far echoes change the receiver demand
+P3.8.14,B,Weak far echoes change the receiver demand
+P3.8.15,B,Weak far echoes change the receiver demand
+P3.8.16,A,Field fault unchanged
+P3.8.17,A,Field fault unchanged
+P3.8.18,A,Field fault unchanged
+P3.8.19,A,Field fault unchanged
+P3.8.20,B,Weak far echoes change the receiver demand
+P3.9.1,B,Power and time needed rise with range
+P3.9.2,OK,Ticked; answer does not depend on 1 m
+P3.9.3,OK,Ticked; answer does not depend on 1 m
+P3.9.4,E,Police licence is owner's call
+P3.9.5,OK,Ticked; answer does not depend on 1 m
+P3.9.6,B,Power and time needed rise with range
+P3.9.7,OK,Ticked; answer does not depend on 1 m
+P3.9.8,B,Power and time needed rise with range
+P3.9.9,B,Power and time needed rise with range
+P3.9.10,E,Entry time is owner's call
+P3.9.11,B,Power and time needed rise with range
+P3.9.12,A,Independent of standoff
+P3.9.13,A,Independent of standoff
+P3.9.14,R,People simulated at near places
+P3.9.15,B,Power and time needed rise with range
+P3.9.16,OK,Ticked; answer does not depend on 1 m
+P3.9.17,A,Independent of standoff
+P3.9.18,A,Independent of standoff
+P3.9.19,A,Independent of standoff
+P3.9.20,A,Independent of standoff
+P3.10.1,A,Planning rule still counts
+P3.10.2,A,Planning rule still counts
+P3.10.3,B,"Walking, danger and view change at 20 metres"
+P3.10.4,B,"Walking, danger and view change at 20 metres"
+P3.10.5,A,Planning rule still counts
+P3.10.6,A,Planning rule still counts
+P3.10.7,A,Planning rule still counts
+P3.10.8,A,Planning rule still counts
+P3.10.9,A,Planning rule still counts
+P3.10.10,R,Place budgets from near people runs
+P3.10.11,A,Planning rule still counts
+P3.10.12,A,Planning rule still counts
+P3.10.13,A,Planning rule still counts
+P3.10.14,A,Planning rule still counts
+P3.10.15,B,"Walking, danger and view change at 20 metres"
+P3.10.16,B,"Walking, danger and view change at 20 metres"
+P3.10.17,B,"Walking, danger and view change at 20 metres"
+P3.10.18,R,Place budgets from near people runs
+P3.10.19,R,Place budgets from near people runs
+P3.10.20,A,Planning rule still counts
+P4.1.1,R,Near scan levels
+P4.1.2,A,Definition of a wall unchanged
+P4.1.3,A,Definition of a wall unchanged
+P4.1.4,A,Definition of a wall unchanged
+P4.1.5,A,Definition of a wall unchanged
+P4.1.6,A,Definition of a wall unchanged
+P4.1.7,A,Definition of a wall unchanged
+P4.1.8,A,Definition of a wall unchanged
+P4.1.9,A,Definition of a wall unchanged
+P4.1.10,A,Definition of a wall unchanged
+P4.1.11,A,Definition of a wall unchanged
+P4.1.12,A,Definition of a wall unchanged
+P4.1.13,OK,Ticked; answer does not depend on 1 m
+P4.1.14,A,Definition of a wall unchanged
+P4.1.15,A,Definition of a wall unchanged
+P4.1.16,A,Definition of a wall unchanged
+P4.1.17,OK,Ticked; answer does not depend on 1 m
+P4.1.18,R,Garden wall is now in front
+P4.1.19,A,Definition of a wall unchanged
+P4.1.20,A,Definition of a wall unchanged
+P4.2.1,OK,Ticked; answer does not depend on 1 m
+P4.2.2,A,Error source still counts
+P4.2.3,OK,Ticked; answer does not depend on 1 m
+P4.2.4,A,Error source still counts
+P4.2.5,A,Error source still counts
+P4.2.6,OK,Ticked; answer does not depend on 1 m
+P4.2.7,B,Sharpness and position error change at 20 metres
+P4.2.8,R,Near G502 simulation
+P4.2.9,OK,Ticked; answer does not depend on 1 m
+P4.2.10,R,Near G502 simulation
+P4.2.11,B,Sharpness and position error change at 20 metres
+P4.2.12,R,Near G502 simulation
+P4.2.13,R,Near G502 simulation
+P4.2.14,B,Sharpness and position error change at 20 metres
+P4.2.15,OK,Ticked; answer does not depend on 1 m
+P4.2.16,OK,Ticked; answer does not depend on 1 m
+P4.2.17,A,Error source still counts
+P4.2.18,OK,Ticked; answer does not depend on 1 m
+P4.2.19,A,Error source still counts
+P4.2.20,B,Sharpness and position error change at 20 metres
+P4.3.1,A,Drawing fault still counts
+P4.3.2,A,Drawing fault still counts
+P4.3.3,A,Drawing fault still counts
+P4.3.4,A,Drawing fault still counts
+P4.3.5,B,Shadow angle changes with distance
+P4.3.6,OK,Ticked; answer does not depend on 1 m
+P4.3.7,A,Drawing fault still counts
+P4.3.8,A,Drawing fault still counts
+P4.3.9,A,Drawing fault still counts
+P4.3.10,R,Depth window assumes near antenna line
+P4.3.11,A,Drawing fault still counts
+P4.3.12,A,Drawing fault still counts
+P4.3.13,A,Drawing fault still counts
+P4.3.14,A,Drawing fault still counts
+P4.3.15,OK,Ticked; answer does not depend on 1 m
+P4.3.16,A,Drawing fault still counts
+P4.3.17,A,Drawing fault still counts
+P4.3.18,A,Drawing fault still counts
+P4.3.19,A,Drawing fault still counts
+P4.3.20,A,Drawing fault still counts
+P4.4.1,A,Method still counts
+P4.4.2,A,Method still counts
+P4.4.3,A,Method still counts
+P4.4.4,A,Method still counts
+P4.4.5,B,Track and coherence geometry change at distance
+P4.4.6,A,Method still counts
+P4.4.7,A,Method still counts
+P4.4.8,R,Tested on near rows
+P4.4.9,A,Method still counts
+P4.4.10,A,Method still counts
+P4.4.11,B,Track and coherence geometry change at distance
+P4.4.12,R,Tested on near rows
+P4.4.13,B,Track and coherence geometry change at distance
+P4.4.14,B,Track and coherence geometry change at distance
+P4.4.15,A,Method still counts
+P4.4.16,B,Track and coherence geometry change at distance
+P4.4.17,OK,Ticked; answer does not depend on 1 m
+P4.4.18,OK,Ticked; answer does not depend on 1 m
+P4.4.19,R,Tested on near rows
+P4.4.20,A,Method still counts
+P4.5.1,A,Joining rule still counts
+P4.5.2,A,Joining rule still counts
+P4.5.3,A,Joining rule still counts
+P4.5.4,R,Garden copy depths assume near standoff
+P4.5.5,B,Which sides are reachable from 20 metres
+P4.5.6,B,Which sides are reachable from 20 metres
+P4.5.7,A,Joining rule still counts
+P4.5.8,R,Garden copy depths assume near standoff
+P4.5.9,OK,Ticked; answer does not depend on 1 m
+P4.5.10,A,Joining rule still counts
+P4.5.11,A,Joining rule still counts
+P4.5.12,OK,Ticked; answer does not depend on 1 m
+P4.5.13,OK,Ticked; answer does not depend on 1 m
+P4.5.14,OK,Ticked; answer does not depend on 1 m
+P4.5.15,A,Joining rule still counts
+P4.5.16,A,Joining rule still counts
+P4.5.17,A,Joining rule still counts
+P4.5.18,B,Which sides are reachable from 20 metres
+P4.5.19,B,Which sides are reachable from 20 metres
+P4.5.20,OK,Ticked; answer does not depend on 1 m
+P4.6.1,R,Computed for 1 m out
+P4.6.2,A,House feature still counts
+P4.6.3,A,House feature still counts
+P4.6.4,A,House feature still counts
+P4.6.5,A,House feature still counts
+P4.6.6,A,House feature still counts
+P4.6.7,A,House feature still counts
+P4.6.8,A,House feature still counts
+P4.6.9,A,House feature still counts
+P4.6.10,A,House feature still counts
+P4.6.11,A,House feature still counts
+P4.6.12,A,House feature still counts
+P4.6.13,A,House feature still counts
+P4.6.14,A,House feature still counts
+P4.6.15,OK,Ticked; answer does not depend on 1 m
+P4.6.16,A,House feature still counts
+P4.6.17,A,House feature still counts
+P4.6.18,A,House feature still counts
+P4.6.19,A,House feature still counts
+P4.6.20,R,Computed for 1 m out
+P4.7.1,B,View is now a shallow slant
+P4.7.2,OK,Ticked; answer does not depend on 1 m
+P4.7.3,B,View is now a shallow slant
+P4.7.4,B,View is now a shallow slant
+P4.7.5,OK,Ticked; answer does not depend on 1 m
+P4.7.6,A,House feature still counts
+P4.7.7,A,House feature still counts
+P4.7.8,A,House feature still counts
+P4.7.9,A,House feature still counts
+P4.7.10,A,House feature still counts
+P4.7.11,A,House feature still counts
+P4.7.12,OK,Ticked; answer does not depend on 1 m
+P4.7.13,OK,Ticked; answer does not depend on 1 m
+P4.7.14,B,View is now a shallow slant
+P4.7.15,B,View is now a shallow slant
+P4.7.16,B,View is now a shallow slant
+P4.7.17,A,House feature still counts
+P4.7.18,R,Spreading calculated from 1.0 m
+P4.7.19,B,View is now a shallow slant
+P4.7.20,A,House feature still counts
+P4.8.1,R,Near scan picture and coverage
+P4.8.2,A,Plan drawing unchanged
+P4.8.3,A,Plan drawing unchanged
+P4.8.4,OK,Ticked; answer does not depend on 1 m
+P4.8.5,OK,Ticked; answer does not depend on 1 m
+P4.8.6,OK,Ticked; answer does not depend on 1 m
+P4.8.7,A,Plan drawing unchanged
+P4.8.8,A,Plan drawing unchanged
+P4.8.9,A,Plan drawing unchanged
+P4.8.10,A,Plan drawing unchanged
+P4.8.11,A,Plan drawing unchanged
+P4.8.12,A,Plan drawing unchanged
+P4.8.13,A,Plan drawing unchanged
+P4.8.14,A,Plan drawing unchanged
+P4.8.15,R,Near scan picture and coverage
+P4.8.16,OK,Ticked; answer does not depend on 1 m
+P4.8.17,A,Plan drawing unchanged
+P4.8.18,OK,Ticked; answer does not depend on 1 m
+P4.8.19,A,Plan drawing unchanged
+P4.8.20,A,Plan drawing unchanged
+P4.9.1,A,Learning rule unchanged
+P4.9.2,R,Scored on near scans
+P4.9.3,R,Scored on near scans
+P4.9.4,A,Learning rule unchanged
+P4.9.5,A,Learning rule unchanged
+P4.9.6,A,Learning rule unchanged
+P4.9.7,A,Learning rule unchanged
+P4.9.8,OK,Ticked; answer does not depend on 1 m
+P4.9.9,OK,Ticked; answer does not depend on 1 m
+P4.9.10,A,Learning rule unchanged
+P4.9.11,A,Learning rule unchanged
+P4.9.12,A,Learning rule unchanged
+P4.9.13,B,Needs scans from 20 metres
+P4.9.14,A,Learning rule unchanged
+P4.9.15,A,Learning rule unchanged
+P4.9.16,A,Learning rule unchanged
+P4.9.17,A,Learning rule unchanged
+P4.9.18,A,Learning rule unchanged
+P4.9.19,B,Needs scans from 20 metres
+P4.9.20,A,Learning rule unchanged
+P4.10.1,R,Control scores from near scans
+P4.10.2,R,Control scores from near scans
+P4.10.3,A,Honesty check unchanged
+P4.10.4,R,Control scores from near scans
+P4.10.5,R,Control scores from near scans
+P4.10.6,OK,Ticked; answer does not depend on 1 m
+P4.10.7,R,Control scores from near scans
+P4.10.8,A,Honesty check unchanged
+P4.10.9,A,Honesty check unchanged
+P4.10.10,A,Honesty check unchanged
+P4.10.11,A,Honesty check unchanged
+P4.10.12,A,Honesty check unchanged
+P4.10.13,B,Depth bins move to 22 to 37 m
+P4.10.14,A,Honesty check unchanged
+P4.10.15,A,Honesty check unchanged
+P4.10.16,R,Control scores from near scans
+P4.10.17,A,Honesty check unchanged
+P4.10.18,A,Honesty check unchanged
+P4.10.19,A,Honesty check unchanged
+P4.10.20,A,Honesty check unchanged
+P4.11.1,R,99 % above noise from near
+P4.11.2,B,Budget must be redone for 20 metres
+P4.11.3,B,Budget must be redone for 20 metres
+P4.11.4,OK,Ticked; answer does not depend on 1 m
+P4.11.5,A,Question unchanged
+P4.11.6,A,Question unchanged
+P4.11.7,A,Question unchanged
+P4.11.8,OK,Ticked; answer does not depend on 1 m
+P4.11.9,A,Question unchanged
+P4.11.10,A,Question unchanged
+P4.11.11,B,Budget must be redone for 20 metres
+P4.11.12,B,Budget must be redone for 20 metres
+P4.11.13,B,Budget must be redone for 20 metres
+P4.11.14,B,Budget must be redone for 20 metres
+P4.11.15,A,Question unchanged
+P4.11.16,A,Question unchanged
+P4.11.17,A,Question unchanged
+P4.11.18,A,Question unchanged
+P4.11.19,A,Question unchanged
+P4.11.20,E,Target per wall is owner's call
+P5.1.1,A,Doorway type still counts
+P5.1.2,A,Doorway type still counts
+P5.1.3,A,Doorway type still counts
+P5.1.4,A,Doorway type still counts
+P5.1.5,A,Doorway type still counts
+P5.1.6,A,Doorway type still counts
+P5.1.7,A,Doorway type still counts
+P5.1.8,A,Doorway type still counts
+P5.1.9,OK,Ticked; answer does not depend on 1 m
+P5.1.10,A,Doorway type still counts
+P5.1.11,A,Doorway type still counts
+P5.1.12,A,Doorway type still counts
+P5.1.13,A,Doorway type still counts
+P5.1.14,A,Doorway type still counts
+P5.1.15,R,Row dips computed close
+P5.1.16,OK,Ticked; answer does not depend on 1 m
+P5.1.17,A,Doorway type still counts
+P5.1.18,A,Doorway type still counts
+P5.1.19,A,Doorway type still counts
+P5.1.20,A,Doorway type still counts
+P5.2.1,A,Door state still counts
+P5.2.2,A,Door state still counts
+P5.2.3,A,Door state still counts
+P5.2.4,A,Door state still counts
+P5.2.5,A,Door state still counts
+P5.2.6,OK,Ticked; answer does not depend on 1 m
+P5.2.7,A,Door state still counts
+P5.2.8,A,Door state still counts
+P5.2.9,A,Door state still counts
+P5.2.10,A,Door state still counts
+P5.2.11,R,Doorway dips computed close
+P5.2.12,R,Doorway dips computed close
+P5.2.13,A,Door state still counts
+P5.2.14,A,Door state still counts
+P5.2.15,R,Doorway dips computed close
+P5.2.16,A,Door state still counts
+P5.2.17,A,Door state still counts
+P5.2.18,A,Door state still counts
+P5.2.19,OK,Ticked; answer does not depend on 1 m
+P5.2.20,A,Door state still counts
+P5.3.1,B,Door mark strength must be redone
+P5.3.2,B,Door mark strength must be redone
+P5.3.3,B,Door mark strength must be redone
+P5.3.4,OK,Ticked; answer does not depend on 1 m
+P5.3.5,OK,Ticked; answer does not depend on 1 m
+P5.3.6,B,Door mark strength must be redone
+P5.3.7,R,Row geometry computed close
+P5.3.8,OK,Ticked; answer does not depend on 1 m
+P5.3.9,B,Door mark strength must be redone
+P5.3.10,OK,Ticked; answer does not depend on 1 m
+P5.3.11,B,Door mark strength must be redone
+P5.3.12,OK,Ticked; answer does not depend on 1 m
+P5.3.13,B,Door mark strength must be redone
+P5.3.14,B,Door mark strength must be redone
+P5.3.15,R,Row geometry computed close
+P5.3.16,B,Door mark strength must be redone
+P5.3.17,OK,Ticked; answer does not depend on 1 m
+P5.3.18,B,Door mark strength must be redone
+P5.3.19,B,Door mark strength must be redone
+P5.3.20,B,Door mark strength must be redone
+P5.4.1,A,Imitator still counts
+P5.4.2,R,Near scan door marks
+P5.4.3,R,Mirror level computed by near antenna rows
+P5.4.4,A,Imitator still counts
+P5.4.5,A,Imitator still counts
+P5.4.6,A,Imitator still counts
+P5.4.7,A,Imitator still counts
+P5.4.8,OK,Ticked; answer does not depend on 1 m
+P5.4.9,A,Imitator still counts
+P5.4.10,R,Near scan door marks
+P5.4.11,OK,Ticked; answer does not depend on 1 m
+P5.4.12,R,Near scan door marks
+P5.4.13,B,Cell size and viewing angle change
+P5.4.14,A,Imitator still counts
+P5.4.15,A,Imitator still counts
+P5.4.16,A,Imitator still counts
+P5.4.17,A,Imitator still counts
+P5.4.18,B,Cell size and viewing angle change
+P5.4.19,A,Imitator still counts
+P5.4.20,B,Cell size and viewing angle change
+P5.5.1,A,Other clue still counts
+P5.5.2,A,Other clue still counts
+P5.5.3,B,Sensing from 20 metres is weaker
+P5.5.4,C,Pressure sensing needs contact with house
+P5.5.5,B,Sensing from 20 metres is weaker
+P5.5.6,OK,Ticked; answer does not depend on 1 m
+P5.5.7,A,Other clue still counts
+P5.5.8,OK,Ticked; answer does not depend on 1 m
+P5.5.9,OK,Ticked; answer does not depend on 1 m
+P5.5.10,A,Other clue still counts
+P5.5.11,A,Other clue still counts
+P5.5.12,A,Other clue still counts
+P5.5.13,A,Other clue still counts
+P5.5.14,OK,Ticked; answer does not depend on 1 m
+P5.5.15,A,Other clue still counts
+P5.5.16,A,Other clue still counts
+P5.5.17,A,Other clue still counts
+P5.5.18,B,Sensing from 20 metres is weaker
+P5.5.19,B,Sensing from 20 metres is weaker
+P5.5.20,A,Other clue still counts
+P5.6.1,A,Stair feature still counts
+P5.6.2,A,Stair feature still counts
+P5.6.3,A,Stair feature still counts
+P5.6.4,R,Step level computed by near antenna rows
+P5.6.5,A,Stair feature still counts
+P5.6.6,B,Echo strength must be redone
+P5.6.7,OK,Ticked; answer does not depend on 1 m
+P5.6.8,A,Stair feature still counts
+P5.6.9,A,Stair feature still counts
+P5.6.10,A,Stair feature still counts
+P5.6.11,A,Stair feature still counts
+P5.6.12,A,Stair feature still counts
+P5.6.13,A,Stair feature still counts
+P5.6.14,A,Stair feature still counts
+P5.6.15,B,Echo strength must be redone
+P5.6.16,A,Stair feature still counts
+P5.6.17,A,Stair feature still counts
+P5.6.18,A,Stair feature still counts
+P5.6.19,A,Stair feature still counts
+P5.6.20,A,Stair feature still counts
+P5.7.1,A,Furniture type unchanged
+P5.7.2,A,Furniture type unchanged
+P5.7.3,A,Furniture type unchanged
+P5.7.4,OK,Ticked; answer does not depend on 1 m
+P5.7.5,A,Furniture type unchanged
+P5.7.6,A,Furniture type unchanged
+P5.7.7,A,Furniture type unchanged
+P5.7.8,A,Furniture type unchanged
+P5.7.9,A,Furniture type unchanged
+P5.7.10,A,Furniture type unchanged
+P5.7.11,A,Furniture type unchanged
+P5.7.12,A,Furniture type unchanged
+P5.7.13,A,Furniture type unchanged
+P5.7.14,A,Furniture type unchanged
+P5.7.15,A,Furniture type unchanged
+P5.7.16,A,Furniture type unchanged
+P5.7.17,A,Furniture type unchanged
+P5.7.18,A,Furniture type unchanged
+P5.7.19,A,Furniture type unchanged
+P5.7.20,A,Furniture type unchanged
+P5.7.21,A,Furniture type unchanged
+P5.7.22,A,Furniture type unchanged
+P5.7.23,A,Furniture type unchanged
+P5.7.24,A,Furniture type unchanged
+P5.7.25,A,Furniture type unchanged
+P5.7.26,A,Furniture type unchanged
+P5.7.27,A,Furniture type unchanged
+P5.7.28,OK,Ticked; answer does not depend on 1 m
+P5.7.29,A,Furniture type unchanged
+P5.7.30,A,Furniture type unchanged
+P5.8.1,A,Property to report unchanged
+P5.8.2,A,Property to report unchanged
+P5.8.3,B,Size precision is coarser from 20 metres
+P5.8.4,B,Size precision is coarser from 20 metres
+P5.8.5,B,Size precision is coarser from 20 metres
+P5.8.6,A,Property to report unchanged
+P5.8.7,OK,Ticked; answer does not depend on 1 m
+P5.8.8,A,Property to report unchanged
+P5.8.9,A,Property to report unchanged
+P5.8.10,A,Property to report unchanged
+P5.8.11,A,Property to report unchanged
+P5.8.12,A,Property to report unchanged
+P5.8.13,OK,Ticked; answer does not depend on 1 m
+P5.8.14,OK,Ticked; answer does not depend on 1 m
+P5.8.15,A,Property to report unchanged
+P5.8.16,A,Property to report unchanged
+P5.8.17,A,Property to report unchanged
+P5.8.18,A,Property to report unchanged
+P5.8.19,A,Property to report unchanged
+P5.8.20,A,Property to report unchanged
+P5.9.1,OK,Ticked; answer does not depend on 1 m
+P5.9.2,B,Object echo level changes at 22 metres
+P5.9.3,OK,Ticked; answer does not depend on 1 m
+P5.9.4,OK,Ticked; answer does not depend on 1 m
+P5.9.5,B,Object echo level changes at 22 metres
+P5.9.6,B,Object echo level changes at 22 metres
+P5.9.7,OK,Ticked; answer does not depend on 1 m
+P5.9.8,OK,Ticked; answer does not depend on 1 m
+P5.9.9,OK,Ticked; answer does not depend on 1 m
+P5.9.10,OK,Ticked; answer does not depend on 1 m
+P5.9.11,B,Object echo level changes at 22 metres
+P5.9.12,B,Object echo level changes at 22 metres
+P5.9.13,B,Object echo level changes at 22 metres
+P5.9.14,B,Object echo level changes at 22 metres
+P5.9.15,R,Calculated at 2 m
+P5.9.16,B,Object echo level changes at 22 metres
+P5.9.17,B,Object echo level changes at 22 metres
+P5.9.18,OK,Ticked; answer does not depend on 1 m
+P5.9.19,OK,Ticked; answer does not depend on 1 m
+P5.9.20,OK,Ticked; answer does not depend on 1 m
+P5.10.1,A,Recognition idea still counts
+P5.10.2,A,Recognition idea still counts
+P5.10.3,B,Fewer angles and coarser height from far
+P5.10.4,B,Fewer angles and coarser height from far
+P5.10.5,B,Fewer angles and coarser height from far
+P5.10.6,A,Recognition idea still counts
+P5.10.7,B,Fewer angles and coarser height from far
+P5.10.8,A,Recognition idea still counts
+P5.10.9,A,Recognition idea still counts
+P5.10.10,A,Recognition idea still counts
+P5.10.11,A,Recognition idea still counts
+P5.10.12,A,Recognition idea still counts
+P5.10.13,A,Recognition idea still counts
+P5.10.14,A,Recognition idea still counts
+P5.10.15,A,Recognition idea still counts
+P5.10.16,A,Recognition idea still counts
+P5.10.17,A,Recognition idea still counts
+P5.10.18,A,Recognition idea still counts
+P5.10.19,A,Recognition idea still counts
+P5.10.20,A,Recognition idea still counts
+P5.11.1,B,0.4 m tolerance against far sharpness
+P5.11.2,A,Scoring rule unchanged
+P5.11.3,R,Door solver run on near rows
+P5.11.4,A,Scoring rule unchanged
+P5.11.5,A,Scoring rule unchanged
+P5.11.6,A,Scoring rule unchanged
+P5.11.7,A,Scoring rule unchanged
+P5.11.8,A,Scoring rule unchanged
+P5.11.9,A,Scoring rule unchanged
+P5.11.10,A,Scoring rule unchanged
+P5.11.11,A,Scoring rule unchanged
+P5.11.12,OK,Ticked; answer does not depend on 1 m
+P5.11.13,OK,Ticked; answer does not depend on 1 m
+P5.11.14,A,Scoring rule unchanged
+P5.11.15,OK,Ticked; answer does not depend on 1 m
+P5.11.16,OK,Ticked; answer does not depend on 1 m
+P5.11.17,D,"Needs a real door, sofa or yard"
+P5.11.18,D,"Needs a real door, sofa or yard"
+P5.11.19,D,"Needs a real door, sofa or yard"
+P5.11.20,A,Scoring rule unchanged
+P6.1.1,OK,Ticked; answer does not depend on 1 m
+P6.1.2,OK,Ticked; answer does not depend on 1 m
+P6.1.3,B,Signal level at 22 to 37 m
+P6.1.4,B,Signal level at 22 to 37 m
+P6.1.5,B,Signal level at 22 to 37 m
+P6.1.6,B,Signal level at 22 to 37 m
+P6.1.7,OK,Ticked; answer does not depend on 1 m
+P6.1.8,B,Signal level at 22 to 37 m
+P6.1.9,B,Signal level at 22 to 37 m
+P6.1.10,B,Signal level at 22 to 37 m
+P6.1.11,B,Signal level at 22 to 37 m
+P6.1.12,OK,Ticked; answer does not depend on 1 m
+P6.1.13,B,Signal level at 22 to 37 m
+P6.1.14,B,Signal level at 22 to 37 m
+P6.1.15,B,Signal level at 22 to 37 m
+P6.1.16,C,Smell and gas only near the house
+P6.1.17,B,Signal level at 22 to 37 m
+P6.1.18,OK,Ticked; answer does not depend on 1 m
+P6.1.19,B,Signal level at 22 to 37 m
+P6.1.20,B,Signal level at 22 to 37 m
+P6.2.1,B,Pose detection must be redone at range
+P6.2.2,B,Pose detection must be redone at range
+P6.2.3,B,Pose detection must be redone at range
+P6.2.4,OK,Ticked; answer does not depend on 1 m
+P6.2.5,B,Pose detection must be redone at range
+P6.2.6,B,Pose detection must be redone at range
+P6.2.7,B,Pose detection must be redone at range
+P6.2.8,B,Pose detection must be redone at range
+P6.2.9,B,Pose detection must be redone at range
+P6.2.10,B,Pose detection must be redone at range
+P6.2.11,B,Pose detection must be redone at range
+P6.2.12,B,Pose detection must be redone at range
+P6.2.13,B,Pose detection must be redone at range
+P6.2.14,B,Pose detection must be redone at range
+P6.2.15,B,Pose detection must be redone at range
+P6.2.16,B,Pose detection must be redone at range
+P6.2.17,B,Pose detection must be redone at range
+P6.2.18,B,Pose detection must be redone at range
+P6.2.19,B,Pose detection must be redone at range
+P6.2.20,R,Cleanup tested on near runs
+P6.3.1,OK,Ticked; answer does not depend on 1 m
+P6.3.2,B,Detection of this body at range
+P6.3.3,B,Detection of this body at range
+P6.3.4,B,Detection of this body at range
+P6.3.5,B,Detection of this body at range
+P6.3.6,B,Detection of this body at range
+P6.3.7,B,Detection of this body at range
+P6.3.8,B,Detection of this body at range
+P6.3.9,B,Detection of this body at range
+P6.3.10,OK,Ticked; answer does not depend on 1 m
+P6.3.11,B,Detection of this body at range
+P6.3.12,B,Detection of this body at range
+P6.3.13,B,Detection of this body at range
+P6.3.14,OK,Ticked; answer does not depend on 1 m
+P6.3.15,OK,Ticked; answer does not depend on 1 m
+P6.3.16,OK,Ticked; answer does not depend on 1 m
+P6.3.17,B,Detection of this body at range
+P6.3.18,B,Detection of this body at range
+P6.3.19,B,Detection of this body at range
+P6.3.20,A,Empty case unchanged
+P6.4.1,R,Stated for 1 m standoff
+P6.4.2,B,Detection here must be redone at range
+P6.4.3,B,Detection here must be redone at range
+P6.4.4,B,Detection here must be redone at range
+P6.4.5,B,Detection here must be redone at range
+P6.4.6,B,Detection here must be redone at range
+P6.4.7,B,Detection here must be redone at range
+P6.4.8,B,Detection here must be redone at range
+P6.4.9,B,Detection here must be redone at range
+P6.4.10,B,Detection here must be redone at range
+P6.4.11,OK,Ticked; answer does not depend on 1 m
+P6.4.12,B,Detection here must be redone at range
+P6.4.13,B,Detection here must be redone at range
+P6.4.14,B,Detection here must be redone at range
+P6.4.15,B,Detection here must be redone at range
+P6.4.16,B,Detection here must be redone at range
+P6.4.17,A,Neighbour case unchanged
+P6.4.18,B,Detection here must be redone at range
+P6.4.19,B,Detection here must be redone at range
+P6.4.20,B,Detection here must be redone at range
+P6.5.1,B,Budget term changes with 20 metres
+P6.5.2,B,Budget term changes with 20 metres
+P6.5.3,A,"Body, wall or receiver value unchanged"
+P6.5.4,A,"Body, wall or receiver value unchanged"
+P6.5.5,A,"Body, wall or receiver value unchanged"
+P6.5.6,A,"Body, wall or receiver value unchanged"
+P6.5.7,A,"Body, wall or receiver value unchanged"
+P6.5.8,R,Near standoff or old places
+P6.5.9,B,Budget term changes with 20 metres
+P6.5.10,R,Near standoff or old places
+P6.5.11,R,Near standoff or old places
+P6.5.12,OK,Ticked; answer does not depend on 1 m
+P6.5.13,B,Budget term changes with 20 metres
+P6.5.14,B,Budget term changes with 20 metres
+P6.5.15,B,Budget term changes with 20 metres
+P6.5.16,A,"Body, wall or receiver value unchanged"
+P6.5.17,B,Budget term changes with 20 metres
+P6.5.18,B,Budget term changes with 20 metres
+P6.5.19,B,Budget term changes with 20 metres
+P6.5.20,A,"Body, wall or receiver value unchanged"
+P6.6.1,A,False mover still counts
+P6.6.2,A,False mover still counts
+P6.6.3,A,False mover still counts
+P6.6.4,A,False mover still counts
+P6.6.5,A,False mover still counts
+P6.6.6,A,False mover still counts
+P6.6.7,A,False mover still counts
+P6.6.8,A,False mover still counts
+P6.6.9,A,False mover still counts
+P6.6.10,A,False mover still counts
+P6.6.11,A,False mover still counts
+P6.6.12,B,"Now between or behind radar, level changes"
+P6.6.13,B,"Now between or behind radar, level changes"
+P6.6.14,B,"Now between or behind radar, level changes"
+P6.6.15,B,"Now between or behind radar, level changes"
+P6.6.16,A,False mover still counts
+P6.6.17,B,"Now between or behind radar, level changes"
+P6.6.18,B,"Now between or behind radar, level changes"
+P6.6.19,A,False mover still counts
+P6.6.20,A,False mover still counts
+P6.7.1,B,Animal echo level changes at range
+P6.7.2,B,Animal echo level changes at range
+P6.7.3,B,Animal echo level changes at range
+P6.7.4,B,Animal echo level changes at range
+P6.7.5,B,Animal echo level changes at range
+P6.7.6,B,Animal echo level changes at range
+P6.7.7,B,Animal echo level changes at range
+P6.7.8,B,Animal echo level changes at range
+P6.7.9,B,Animal echo level changes at range
+P6.7.10,B,Animal echo level changes at range
+P6.7.11,B,Animal echo level changes at range
+P6.7.12,OK,Ticked; answer does not depend on 1 m
+P6.7.13,OK,Ticked; answer does not depend on 1 m
+P6.7.14,OK,Ticked; answer does not depend on 1 m
+P6.7.15,A,Confuser still counts
+P6.7.16,OK,Ticked; answer does not depend on 1 m
+P6.7.17,A,Confuser still counts
+P6.7.18,A,Confuser still counts
+P6.7.19,A,Confuser still counts
+P6.7.20,A,Confuser still counts
+P6.8.1,B,"Cue needs height, strength or sharpness from far"
+P6.8.2,B,"Cue needs height, strength or sharpness from far"
+P6.8.3,A,Cue independent of standoff
+P6.8.4,B,"Cue needs height, strength or sharpness from far"
+P6.8.5,B,"Cue needs height, strength or sharpness from far"
+P6.8.6,B,"Cue needs height, strength or sharpness from far"
+P6.8.7,B,"Cue needs height, strength or sharpness from far"
+P6.8.8,B,"Cue needs height, strength or sharpness from far"
+P6.8.9,B,"Cue needs height, strength or sharpness from far"
+P6.8.10,B,"Cue needs height, strength or sharpness from far"
+P6.8.11,A,Cue independent of standoff
+P6.8.12,B,"Cue needs height, strength or sharpness from far"
+P6.8.13,B,"Cue needs height, strength or sharpness from far"
+P6.8.14,A,Cue independent of standoff
+P6.8.15,B,"Cue needs height, strength or sharpness from far"
+P6.8.16,B,"Cue needs height, strength or sharpness from far"
+P6.8.17,B,"Cue needs height, strength or sharpness from far"
+P6.8.18,A,Cue independent of standoff
+P6.8.19,A,Cue independent of standoff
+P6.8.20,A,Cue independent of standoff
+P6.9.1,B,Copies and marks move with new geometry
+P6.9.2,B,Copies and marks move with new geometry
+P6.9.3,B,Copies and marks move with new geometry
+P6.9.4,B,Copies and marks move with new geometry
+P6.9.5,A,Pair test logic unchanged
+P6.9.6,A,Pair test logic unchanged
+P6.9.7,OK,Ticked; answer does not depend on 1 m
+P6.9.8,OK,Ticked; answer does not depend on 1 m
+P6.9.9,OK,Ticked; answer does not depend on 1 m
+P6.9.10,B,Copies and marks move with new geometry
+P6.9.11,B,Copies and marks move with new geometry
+P6.9.12,B,Copies and marks move with new geometry
+P6.9.13,B,Copies and marks move with new geometry
+P6.9.14,A,Pair test logic unchanged
+P6.9.15,A,Pair test logic unchanged
+P6.9.16,A,Pair test logic unchanged
+P6.9.17,B,Copies and marks move with new geometry
+P6.9.18,B,Copies and marks move with new geometry
+P6.9.19,B,Copies and marks move with new geometry
+P6.9.20,B,Copies and marks move with new geometry
+P6.10.1,B,Floor separation changes with slant view
+P6.10.2,B,Floor separation changes with slant view
+P6.10.3,B,Floor separation changes with slant view
+P6.10.4,B,Floor separation changes with slant view
+P6.10.5,B,Floor separation changes with slant view
+P6.10.6,B,Floor separation changes with slant view
+P6.10.7,A,Independent of standoff
+P6.10.8,B,Floor separation changes with slant view
+P6.10.9,B,Floor separation changes with slant view
+P6.10.10,B,Floor separation changes with slant view
+P6.10.11,B,Floor separation changes with slant view
+P6.10.12,B,Floor separation changes with slant view
+P6.10.13,A,Independent of standoff
+P6.10.14,B,Floor separation changes with slant view
+P6.10.15,B,Floor separation changes with slant view
+P6.10.16,A,Independent of standoff
+P6.10.17,A,Independent of standoff
+P6.10.18,A,Independent of standoff
+P6.10.19,OK,Ticked; answer does not depend on 1 m
+P6.10.20,A,Independent of standoff
+P6.11.1,B,Signal budget changes at 20 metres
+P6.11.2,B,Signal budget changes at 20 metres
+P6.11.3,OK,Ticked; answer does not depend on 1 m
+P6.11.4,B,Signal budget changes at 20 metres
+P6.11.5,C,Units on walls belong to wall setup
+P6.11.6,B,Signal budget changes at 20 metres
+P6.11.7,OK,Ticked; answer does not depend on 1 m
+P6.11.8,OK,Ticked; answer does not depend on 1 m
+P6.11.9,OK,Ticked; answer does not depend on 1 m
+P6.11.10,B,Signal budget changes at 20 metres
+P6.11.11,R,Tested on near runs
+P6.11.12,A,Route still open as written
+P6.11.13,A,Route still open as written
+P6.11.14,A,Route still open as written
+P6.11.15,A,Route still open as written
+P6.11.16,A,Route still open as written
+P6.11.17,B,Signal budget changes at 20 metres
+P6.11.18,OK,Ticked; answer does not depend on 1 m
+P6.11.19,C,Needs someone at the house
+P6.11.20,C,Needs someone at the house
+P6.12.1,R,People runs at old distances
+P6.12.2,R,People runs at old distances
+P6.12.3,A,Score definition unchanged
+P6.12.4,A,Score definition unchanged
+P6.12.5,A,Score definition unchanged
+P6.12.6,A,Score definition unchanged
+P6.12.7,A,Score definition unchanged
+P6.12.8,A,Score definition unchanged
+P6.12.9,A,Score definition unchanged
+P6.12.10,A,Score definition unchanged
+P6.12.11,OK,Ticked; answer does not depend on 1 m
+P6.12.12,R,People runs at old distances
+P6.12.13,A,Score definition unchanged
+P6.12.14,A,Score definition unchanged
+P6.12.15,A,Score definition unchanged
+P6.12.16,OK,Ticked; answer does not depend on 1 m
+P6.12.17,A,Score definition unchanged
+P6.12.18,A,Score definition unchanged
+P6.12.19,A,Score definition unchanged
+P6.12.20,A,Score definition unchanged
+P7.1.1,A,Building rule unchanged
+P7.1.2,A,Building rule unchanged
+P7.1.3,A,Building rule unchanged
+P7.1.4,A,Building rule unchanged
+P7.1.5,A,Building rule unchanged
+P7.1.6,A,Building rule unchanged
+P7.1.7,A,Building rule unchanged
+P7.1.8,A,Building rule unchanged
+P7.1.9,A,Building rule unchanged
+P7.1.10,OK,Ticked; answer does not depend on 1 m
+P7.1.11,OK,Ticked; answer does not depend on 1 m
+P7.1.12,A,Building rule unchanged
+P7.1.13,A,Building rule unchanged
+P7.1.14,A,Building rule unchanged
+P7.1.15,A,Building rule unchanged
+P7.1.16,A,Building rule unchanged
+P7.1.17,A,Building rule unchanged
+P7.1.18,A,Building rule unchanged
+P7.1.19,A,Building rule unchanged
+P7.1.20,A,Building rule unchanged
+P7.2.1,A,Layout habit unchanged
+P7.2.2,OK,Ticked; answer does not depend on 1 m
+P7.2.3,A,Layout habit unchanged
+P7.2.4,A,Layout habit unchanged
+P7.2.5,A,Layout habit unchanged
+P7.2.6,A,Layout habit unchanged
+P7.2.7,A,Layout habit unchanged
+P7.2.8,A,Layout habit unchanged
+P7.2.9,A,Layout habit unchanged
+P7.2.10,A,Layout habit unchanged
+P7.2.11,A,Layout habit unchanged
+P7.2.12,OK,Ticked; answer does not depend on 1 m
+P7.2.13,A,Layout habit unchanged
+P7.2.14,A,Layout habit unchanged
+P7.2.15,A,Layout habit unchanged
+P7.2.16,A,Layout habit unchanged
+P7.2.17,A,Layout habit unchanged
+P7.2.18,A,Layout habit unchanged
+P7.2.19,A,Layout habit unchanged
+P7.2.20,A,Layout habit unchanged
+P7.3.1,A,Outside clue still counts
+P7.3.2,A,Outside clue still counts
+P7.3.3,A,Outside clue still counts
+P7.3.4,A,Outside clue still counts
+P7.3.5,A,Outside clue still counts
+P7.3.6,A,Outside clue still counts
+P7.3.7,A,Outside clue still counts
+P7.3.8,A,Outside clue still counts
+P7.3.9,A,Outside clue still counts
+P7.3.10,A,Outside clue still counts
+P7.3.11,A,Outside clue still counts
+P7.3.12,A,Outside clue still counts
+P7.3.13,A,Outside clue still counts
+P7.3.14,A,Outside clue still counts
+P7.3.15,A,Outside clue still counts
+P7.3.16,B,Sensing quality drops from 20 metres
+P7.3.17,B,Sensing quality drops from 20 metres
+P7.3.18,B,Sensing quality drops from 20 metres
+P7.3.19,C,Door shoes hidden by garden wall
+P7.3.20,A,Outside clue still counts
+P7.4.1,A,Plan source unchanged
+P7.4.2,A,Plan source unchanged
+P7.4.3,A,Plan source unchanged
+P7.4.4,A,Plan source unchanged
+P7.4.5,A,Plan source unchanged
+P7.4.6,A,Plan source unchanged
+P7.4.7,A,Plan source unchanged
+P7.4.8,A,Plan source unchanged
+P7.4.9,A,Plan source unchanged
+P7.4.10,A,Plan source unchanged
+P7.4.11,A,Plan source unchanged
+P7.4.12,A,Plan source unchanged
+P7.4.13,A,Plan source unchanged
+P7.4.14,A,Plan source unchanged
+P7.4.15,A,Plan source unchanged
+P7.4.16,A,Plan source unchanged
+P7.4.17,A,Plan source unchanged
+P7.4.18,A,Plan source unchanged
+P7.4.19,A,Plan source unchanged
+P7.4.20,A,Plan source unchanged
+P7.5.1,R,Plan fit used near scans
+P7.5.2,R,Plan fit used near scans
+P7.5.3,R,Plan fit used near scans
+P7.5.4,A,Plan error type unchanged
+P7.5.5,R,Plan fit used near scans
+P7.5.6,R,Plan fit used near scans
+P7.5.7,A,Plan error type unchanged
+P7.5.8,R,Plan fit used near scans
+P7.5.9,A,Plan error type unchanged
+P7.5.10,A,Plan error type unchanged
+P7.5.11,A,Plan error type unchanged
+P7.5.12,R,Plan fit used near scans
+P7.5.13,R,Plan fit used near scans
+P7.5.14,A,Plan error type unchanged
+P7.5.15,A,Plan error type unchanged
+P7.5.16,R,Plan fit used near scans
+P7.5.17,A,Plan error type unchanged
+P7.5.18,A,Plan error type unchanged
+P7.5.19,R,Plan fit used near scans
+P7.5.20,R,Plan fit used near scans
+P7.6.1,R,Plan ranks from near scans
+P7.6.2,A,Matching step unchanged
+P7.6.3,A,Matching step unchanged
+P7.6.4,OK,Ticked; answer does not depend on 1 m
+P7.6.5,A,Matching step unchanged
+P7.6.6,A,Matching step unchanged
+P7.6.7,A,Matching step unchanged
+P7.6.8,R,Plan ranks from near scans
+P7.6.9,R,Plan ranks from near scans
+P7.6.10,R,Plan ranks from near scans
+P7.6.11,A,Matching step unchanged
+P7.6.12,A,Matching step unchanged
+P7.6.13,R,Plan ranks from near scans
+P7.6.14,A,Matching step unchanged
+P7.6.15,R,Plan ranks from near scans
+P7.6.16,R,Plan ranks from near scans
+P7.6.17,A,Matching step unchanged
+P7.6.18,R,Plan ranks from near scans
+P7.6.19,R,Plan ranks from near scans
+P7.6.20,A,Matching step unchanged
+P7.7.1,A,Plan generation unchanged
+P7.7.2,OK,Ticked; answer does not depend on 1 m
+P7.7.3,A,Plan generation unchanged
+P7.7.4,A,Plan generation unchanged
+P7.7.5,A,Plan generation unchanged
+P7.7.6,A,Plan generation unchanged
+P7.7.7,A,Plan generation unchanged
+P7.7.8,A,Plan generation unchanged
+P7.7.9,A,Plan generation unchanged
+P7.7.10,A,Plan generation unchanged
+P7.7.11,OK,Ticked; answer does not depend on 1 m
+P7.7.12,R,Match score from near scans
+P7.7.13,A,Plan generation unchanged
+P7.7.14,A,Plan generation unchanged
+P7.7.15,A,Plan generation unchanged
+P7.7.16,OK,Ticked; answer does not depend on 1 m
+P7.7.17,R,Match score from near scans
+P7.7.18,A,Plan generation unchanged
+P7.7.19,A,Plan generation unchanged
+P7.7.20,A,Plan generation unchanged
+P7.8.1,A,Joint solving unchanged
+P7.8.2,A,Joint solving unchanged
+P7.8.3,R,Walk or outline test from near radar layout
+P7.8.4,OK,Ticked; answer does not depend on 1 m
+P7.8.5,A,Joint solving unchanged
+P7.8.6,A,Joint solving unchanged
+P7.8.7,R,Walk or outline test from near radar layout
+P7.8.8,A,Joint solving unchanged
+P7.8.9,B,Noise level relative to echoes changes
+P7.8.10,A,Joint solving unchanged
+P7.8.11,A,Joint solving unchanged
+P7.8.12,A,Joint solving unchanged
+P7.8.13,A,Joint solving unchanged
+P7.8.14,A,Joint solving unchanged
+P7.8.15,A,Joint solving unchanged
+P7.8.16,A,Joint solving unchanged
+P7.8.17,A,Joint solving unchanged
+P7.8.18,A,Joint solving unchanged
+P7.8.19,A,Joint solving unchanged
+P7.8.20,A,Joint solving unchanged
+P7.9.1,A,Honesty rule unchanged
+P7.9.2,A,Honesty rule unchanged
+P7.9.3,R,Radar plan picks from near scans
+P7.9.4,R,Radar plan picks from near scans
+P7.9.5,R,Radar plan picks from near scans
+P7.9.6,A,Honesty rule unchanged
+P7.9.7,A,Honesty rule unchanged
+P7.9.8,A,Honesty rule unchanged
+P7.9.9,B,Scores need 20 metre scans
+P7.9.10,B,Scores need 20 metre scans
+P7.9.11,R,Radar plan picks from near scans
+P7.9.12,OK,Ticked; answer does not depend on 1 m
+P7.9.13,R,Radar plan picks from near scans
+P7.9.14,R,Radar plan picks from near scans
+P7.9.15,A,Honesty rule unchanged
+P7.9.16,E,Plan access and privacy need owner
+P7.9.17,A,Honesty rule unchanged
+P7.9.18,E,Plan access and privacy need owner
+P7.9.19,A,Honesty rule unchanged
+P7.9.20,E,Stated as an open owner decision
+P7.10.1,OK,Ticked; answer does not depend on 1 m
+P7.10.2,R,Plan match on near scans
+P7.10.3,R,Plan match on near scans
+P7.10.4,R,Plan match on near scans
+P7.10.5,R,Plan match on near scans
+P7.10.6,R,Plan match on near scans
+P7.10.7,R,Plan match on near scans
+P7.10.8,R,Plan match on near scans
+P7.10.9,R,Plan match on near scans
+P7.10.10,R,Plan match on near scans
+P7.10.11,R,Plan match on near scans
+P7.10.12,B,Villas need tracing from 20 metres
+P7.10.13,B,Villas need tracing from 20 metres
+P7.10.14,OK,Ticked; answer does not depend on 1 m
+P7.10.15,A,Test unchanged
+P7.10.16,R,Plan match on near scans
+P7.10.17,R,Plan match on near scans
+P7.10.18,R,Plan match on near scans
+P7.10.19,A,Test unchanged
+P7.10.20,R,Plan match on near scans
+P8.1.1,A,Simulator physics gap remains
+P8.1.2,A,Simulator physics gap remains
+P8.1.3,OK,Ticked; answer does not depend on 1 m
+P8.1.4,B,Garden wall edge now lies on path
+P8.1.5,B,Garden wall edge now lies on path
+P8.1.6,A,Simulator physics gap remains
+P8.1.7,OK,Ticked; answer does not depend on 1 m
+P8.1.8,OK,Ticked; answer does not depend on 1 m
+P8.1.9,A,Simulator physics gap remains
+P8.1.10,A,Simulator physics gap remains
+P8.1.11,A,Simulator physics gap remains
+P8.1.12,OK,Ticked; answer does not depend on 1 m
+P8.1.13,A,Simulator physics gap remains
+P8.1.14,A,Simulator physics gap remains
+P8.1.15,A,Simulator physics gap remains
+P8.1.16,A,Simulator physics gap remains
+P8.1.17,A,Simulator physics gap remains
+P8.1.18,OK,Ticked; answer does not depend on 1 m
+P8.1.19,A,Simulator physics gap remains
+P8.1.20,R,Air path now far longer than 20 m
+P8.2.1,A,Repair question unchanged
+P8.2.2,OK,Ticked; answer does not depend on 1 m
+P8.2.3,OK,Ticked; answer does not depend on 1 m
+P8.2.4,OK,Ticked; answer does not depend on 1 m
+P8.2.5,A,Repair question unchanged
+P8.2.6,OK,Ticked; answer does not depend on 1 m
+P8.2.7,OK,Ticked; answer does not depend on 1 m
+P8.2.8,OK,Ticked; answer does not depend on 1 m
+P8.2.9,OK,Ticked; answer does not depend on 1 m
+P8.2.10,OK,Ticked; answer does not depend on 1 m
+P8.2.11,OK,Ticked; answer does not depend on 1 m
+P8.2.12,OK,Ticked; answer does not depend on 1 m
+P8.2.13,OK,Ticked; answer does not depend on 1 m
+P8.2.14,OK,Ticked; answer does not depend on 1 m
+P8.2.15,OK,Ticked; answer does not depend on 1 m
+P8.2.16,OK,Ticked; answer does not depend on 1 m
+P8.2.17,OK,Ticked; answer does not depend on 1 m
+P8.2.18,OK,Ticked; answer does not depend on 1 m
+P8.2.19,A,Repair question unchanged
+P8.2.20,A,Repair question unchanged
+P8.3.1,A,Simulator fault remains
+P8.3.2,A,Simulator fault remains
+P8.3.3,A,Simulator fault remains
+P8.3.4,A,Simulator fault remains
+P8.3.5,A,Simulator fault remains
+P8.3.6,A,Simulator fault remains
+P8.3.7,R,Ground grazing angle shallower from far
+P8.3.8,A,Simulator fault remains
+P8.3.9,A,Simulator fault remains
+P8.3.10,A,Simulator fault remains
+P8.3.11,A,Simulator fault remains
+P8.3.12,A,Simulator fault remains
+P8.3.13,A,Simulator fault remains
+P8.3.14,A,Simulator fault remains
+P8.3.15,A,Simulator fault remains
+P8.3.16,D,Wall water content needs a real wall
+P8.3.17,B,Weak echoes and drone body matter more
+P8.3.18,C,Antenna pattern inside wall is contact only
+P8.3.19,A,Simulator fault remains
+P8.3.20,B,Weak echoes and drone body matter more
+P8.4.1,OK,Ticked; answer does not depend on 1 m
+P8.4.2,D,Damp block needs a real sample
+P8.4.3,OK,Ticked; answer does not depend on 1 m
+P8.4.4,OK,Ticked; answer does not depend on 1 m
+P8.4.5,A,Material still counts
+P8.4.6,OK,Ticked; answer does not depend on 1 m
+P8.4.7,A,Material still counts
+P8.4.8,A,Material still counts
+P8.4.9,OK,Ticked; answer does not depend on 1 m
+P8.4.10,OK,Ticked; answer does not depend on 1 m
+P8.4.11,A,Material still counts
+P8.4.12,A,Material still counts
+P8.4.13,OK,Ticked; answer does not depend on 1 m
+P8.4.14,A,Material still counts
+P8.4.15,OK,Ticked; answer does not depend on 1 m
+P8.4.16,OK,Ticked; answer does not depend on 1 m
+P8.4.17,A,Material still counts
+P8.4.18,OK,Ticked; answer does not depend on 1 m
+P8.4.19,OK,Ticked; answer does not depend on 1 m
+P8.4.20,OK,Ticked; answer does not depend on 1 m
+P8.4.21,OK,Ticked; answer does not depend on 1 m
+P8.4.22,OK,Ticked; answer does not depend on 1 m
+P8.4.23,A,Material still counts
+P8.4.24,A,Material still counts
+P8.4.25,OK,Ticked; answer does not depend on 1 m
+P8.4.26,OK,Ticked; answer does not depend on 1 m
+P8.4.27,OK,Ticked; answer does not depend on 1 m
+P8.4.28,A,Material still counts
+P8.4.29,OK,Ticked; answer does not depend on 1 m
+P8.4.30,A,Material still counts
+P8.5.1,D,Needs a real measurement
+P8.5.2,D,Needs a real measurement
+P8.5.3,D,Needs a real measurement
+P8.5.4,D,Needs a real measurement
+P8.5.5,D,Needs a real measurement
+P8.5.6,D,Needs a real measurement
+P8.5.7,D,Needs a real measurement
+P8.5.8,D,Needs a real measurement
+P8.5.9,D,Needs a real measurement
+P8.5.10,D,Needs a real measurement
+P8.5.11,D,Needs a real measurement
+P8.5.12,D,Needs a real measurement
+P8.5.13,D,Needs a real measurement
+P8.5.14,D,Needs a real measurement
+P8.5.15,D,Needs a real measurement
+P8.5.16,D,Needs a real measurement
+P8.5.17,D,Needs a real measurement
+P8.5.18,D,Needs a real measurement
+P8.5.19,D,Needs a real measurement
+P8.5.20,D,Needs a real measurement
+P8.6.1,A,Test set question unchanged
+P8.6.2,A,Test set question unchanged
+P8.6.3,A,Test set question unchanged
+P8.6.4,A,Test set question unchanged
+P8.6.5,A,Test set question unchanged
+P8.6.6,A,Test set question unchanged
+P8.6.7,A,Test set question unchanged
+P8.6.8,B,Now set the view from outside
+P8.6.9,B,Now set the view from outside
+P8.6.10,A,Test set question unchanged
+P8.6.11,A,Test set question unchanged
+P8.6.12,A,Test set question unchanged
+P8.6.13,A,Test set question unchanged
+P8.6.14,A,Test set question unchanged
+P8.6.15,A,Test set question unchanged
+P8.6.16,A,Test set question unchanged
+P8.6.17,A,Test set question unchanged
+P8.6.18,A,Test set question unchanged
+P8.6.19,OK,Ticked; answer does not depend on 1 m
+P8.6.20,A,Test set question unchanged
+P8.7.1,B,Interference or sway matters more on weak echoes
+P8.7.2,A,Field condition still counts
+P8.7.3,A,Field condition still counts
+P8.7.4,A,Field condition still counts
+P8.7.5,A,Field condition still counts
+P8.7.6,A,Field condition still counts
+P8.7.7,A,Field condition still counts
+P8.7.8,B,Interference or sway matters more on weak echoes
+P8.7.9,B,Interference or sway matters more on weak echoes
+P8.7.10,B,Interference or sway matters more on weak echoes
+P8.7.11,B,Interference or sway matters more on weak echoes
+P8.7.12,A,Field condition still counts
+P8.7.13,B,Interference or sway matters more on weak echoes
+P8.7.14,A,Field condition still counts
+P8.7.15,A,Field condition still counts
+P8.7.16,A,Field condition still counts
+P8.7.17,B,Interference or sway matters more on weak echoes
+P8.7.18,B,Interference or sway matters more on weak echoes
+P8.7.19,A,Field condition still counts
+P8.7.20,A,Field condition still counts
+P8.8.1,OK,Ticked; answer does not depend on 1 m
+P8.8.2,A,Simulator check still valid
+P8.8.3,A,Simulator check still valid
+P8.8.4,A,Simulator check still valid
+P8.8.5,A,Simulator check still valid
+P8.8.6,OK,Ticked; answer does not depend on 1 m
+P8.8.7,A,Simulator check still valid
+P8.8.8,A,Simulator check still valid
+P8.8.9,A,Simulator check still valid
+P8.8.10,A,Simulator check still valid
+P8.8.11,A,Simulator check still valid
+P8.8.12,A,Simulator check still valid
+P8.8.13,OK,Ticked; answer does not depend on 1 m
+P8.8.14,A,Simulator check still valid
+P8.8.15,A,Simulator check still valid
+P8.8.16,A,Simulator check still valid
+P8.8.17,OK,Ticked; answer does not depend on 1 m
+P8.8.18,D,Needs a real bench measurement
+P8.8.19,D,Needs a real bench measurement
+P8.8.20,A,Simulator check still valid
+P8.9.1,B,Far scans change run time and places
+P8.9.2,R,Ray and rank figures from near scans
+P8.9.3,B,Far scans change run time and places
+P8.9.4,OK,Ticked; answer does not depend on 1 m
+P8.9.5,A,Speed idea unchanged
+P8.9.6,A,Speed idea unchanged
+P8.9.7,A,Speed idea unchanged
+P8.9.8,A,Speed idea unchanged
+P8.9.9,A,Speed idea unchanged
+P8.9.10,A,Speed idea unchanged
+P8.9.11,A,Speed idea unchanged
+P8.9.12,A,Speed idea unchanged
+P8.9.13,A,Speed idea unchanged
+P8.9.14,R,Ray and rank figures from near scans
+P8.9.15,A,Speed idea unchanged
+P8.9.16,A,Speed idea unchanged
+P8.9.17,OK,Ticked; answer does not depend on 1 m
+P8.9.18,A,Speed idea unchanged
+P8.9.19,A,Speed idea unchanged
+P8.9.20,A,Speed idea unchanged
+P8.10.1,A,"Planning step, no wall needed"
+P8.10.2,D,Real test step
+P8.10.3,D,Real test step
+P8.10.4,D,Real test step
+P8.10.5,D,Real test step
+P8.10.6,D,Real test step
+P8.10.7,D,Real test step
+P8.10.8,D,Real test step
+P8.10.9,D,Real test step
+P8.10.10,D,Real test step
+P8.10.11,D,Real test step
+P8.10.12,D,Real test step
+P8.10.13,A,"Planning step, no wall needed"
+P8.10.14,A,"Planning step, no wall needed"
+P8.10.15,D,Real test step
+P8.10.16,A,"Planning step, no wall needed"
+P8.10.17,E,"Permit, consent and money need owner"
+P8.10.18,E,"Permit, consent and money need owner"
+P8.10.19,E,"Permit, consent and money need owner"
+P8.10.20,A,"Planning step, no wall needed"
+P9.1.1,B,Must be heard from 20 metres
+P9.1.2,B,Must be heard from 20 metres
+P9.1.3,B,Must be heard from 20 metres
+P9.1.4,B,Must be heard from 20 metres
+P9.1.5,B,Must be heard from 20 metres
+P9.1.6,B,Must be heard from 20 metres
+P9.1.7,B,Must be heard from 20 metres
+P9.1.8,B,Must be heard from 20 metres
+P9.1.9,B,Must be heard from 20 metres
+P9.1.10,B,Must be heard from 20 metres
+P9.1.11,B,Must be heard from 20 metres
+P9.1.12,B,Must be heard from 20 metres
+P9.1.13,B,Must be heard from 20 metres
+P9.1.14,B,Must be heard from 20 metres
+P9.1.15,B,Must be heard from 20 metres
+P9.1.16,B,Must be heard from 20 metres
+P9.1.17,B,Must be heard from 20 metres
+P9.1.18,B,Must be heard from 20 metres
+P9.1.19,B,Must be heard from 20 metres
+P9.1.20,B,Must be heard from 20 metres
+P9.2.1,B,Receiver positions and masking change
+P9.2.2,B,Receiver positions and masking change
+P9.2.3,B,Receiver positions and masking change
+P9.2.4,A,Source unaffected by standoff
+P9.2.5,A,Source unaffected by standoff
+P9.2.6,B,Receiver positions and masking change
+P9.2.7,B,Receiver positions and masking change
+P9.2.8,B,Receiver positions and masking change
+P9.2.9,A,Source unaffected by standoff
+P9.2.10,C,Mains field only near wiring
+P9.2.11,A,Source unaffected by standoff
+P9.2.12,OK,Ticked; answer does not depend on 1 m
+P9.2.13,B,Receiver positions and masking change
+P9.2.14,A,Source unaffected by standoff
+P9.2.15,A,Source unaffected by standoff
+P9.2.16,A,Source unaffected by standoff
+P9.2.17,B,Receiver positions and masking change
+P9.2.18,B,Receiver positions and masking change
+P9.2.19,B,Receiver positions and masking change
+P9.2.20,B,Receiver positions and masking change
+P9.3.1,OK,Ticked; answer does not depend on 1 m
+P9.3.2,OK,Ticked; answer does not depend on 1 m
+P9.3.3,OK,Ticked; answer does not depend on 1 m
+P9.3.4,B,Sound sensing from 20 metres is weaker
+P9.3.5,C,Needs contact or a gap close by
+P9.3.6,B,Sound sensing from 20 metres is weaker
+P9.3.7,B,Sound sensing from 20 metres is weaker
+P9.3.8,OK,Ticked; answer does not depend on 1 m
+P9.3.9,OK,Ticked; answer does not depend on 1 m
+P9.3.10,OK,Ticked; answer does not depend on 1 m
+P9.3.11,B,Sound sensing from 20 metres is weaker
+P9.3.12,B,Sound sensing from 20 metres is weaker
+P9.3.13,B,Sound sensing from 20 metres is weaker
+P9.3.14,OK,Ticked; answer does not depend on 1 m
+P9.3.15,C,Needs contact or a gap close by
+P9.3.16,OK,Ticked; answer does not depend on 1 m
+P9.3.17,B,Sound sensing from 20 metres is weaker
+P9.3.18,C,Needs contact or a gap close by
+P9.3.19,B,Sound sensing from 20 metres is weaker
+P9.3.20,B,Sound sensing from 20 metres is weaker
+P9.4.1,B,Garden wall hides and distance blurs
+P9.4.2,B,Garden wall hides and distance blurs
+P9.4.3,B,Garden wall hides and distance blurs
+P9.4.4,B,Garden wall hides and distance blurs
+P9.4.5,B,Garden wall hides and distance blurs
+P9.4.6,OK,Ticked; answer does not depend on 1 m
+P9.4.7,B,Garden wall hides and distance blurs
+P9.4.8,B,Garden wall hides and distance blurs
+P9.4.9,OK,Ticked; answer does not depend on 1 m
+P9.4.10,A,Surface property unchanged
+P9.4.11,A,Surface property unchanged
+P9.4.12,B,Garden wall hides and distance blurs
+P9.4.13,B,Garden wall hides and distance blurs
+P9.4.14,B,Garden wall hides and distance blurs
+P9.4.15,B,Garden wall hides and distance blurs
+P9.4.16,B,Garden wall hides and distance blurs
+P9.4.17,B,Garden wall hides and distance blurs
+P9.4.18,B,Garden wall hides and distance blurs
+P9.4.19,B,Garden wall hides and distance blurs
+P9.4.20,B,Garden wall hides and distance blurs
+P9.5.1,C,Needs sensor at the house or garden
+P9.5.2,C,Needs sensor at the house or garden
+P9.5.3,C,Needs sensor at the house or garden
+P9.5.4,B,Muon placement and time change
+P9.5.5,OK,Ticked; answer does not depend on 1 m
+P9.5.6,C,Needs sensor at the house or garden
+P9.5.7,OK,Ticked; answer does not depend on 1 m
+P9.5.8,C,Needs sensor at the house or garden
+P9.5.9,C,Needs sensor at the house or garden
+P9.5.10,C,Needs sensor at the house or garden
+P9.5.11,C,Needs sensor at the house or garden
+P9.5.12,C,Needs sensor at the house or garden
+P9.5.13,C,Needs sensor at the house or garden
+P9.5.14,C,Needs sensor at the house or garden
+P9.5.15,OK,Ticked; answer does not depend on 1 m
+P9.5.16,A,Meter reading unaffected
+P9.5.17,A,Meter reading unaffected
+P9.5.18,C,Needs sensor at the house or garden
+P9.5.19,OK,Ticked; answer does not depend on 1 m
+P9.5.20,A,Legal question still counts
+P9.6.1,OK,Ticked; answer does not depend on 1 m
+P9.6.2,OK,Ticked; answer does not depend on 1 m
+P9.6.3,C,Must be placed at house or in garden
+P9.6.4,C,Must be placed at house or in garden
+P9.6.5,C,Must be placed at house or in garden
+P9.6.6,C,Must be placed at house or in garden
+P9.6.7,A,Delivery does not depend on radar standoff
+P9.6.8,OK,Ticked; answer does not depend on 1 m
+P9.6.9,OK,Ticked; answer does not depend on 1 m
+P9.6.10,OK,Ticked; answer does not depend on 1 m
+P9.6.11,B,Placement must be rethought from 20 metres
+P9.6.12,B,Placement must be rethought from 20 metres
+P9.6.13,B,Placement must be rethought from 20 metres
+P9.6.14,C,Must be placed at house or in garden
+P9.6.15,A,Delivery does not depend on radar standoff
+P9.6.16,C,Must be placed at house or in garden
+P9.6.17,E,Deceptive delivery needs owner approval
+P9.6.18,A,Delivery does not depend on radar standoff
+P9.6.19,A,Delivery does not depend on radar standoff
+P9.6.20,C,Must be placed at house or in garden
+P9.7.1,A,Human source unchanged
+P9.7.2,A,Human source unchanged
+P9.7.3,A,Human source unchanged
+P9.7.4,A,Human source unchanged
+P9.7.5,A,Human source unchanged
+P9.7.6,A,Human source unchanged
+P9.7.7,A,Human source unchanged
+P9.7.8,C,Officer at window is wall setup
+P9.7.9,A,Human source unchanged
+P9.7.10,A,Human source unchanged
+P9.7.11,A,Human source unchanged
+P9.7.12,A,Human source unchanged
+P9.7.13,A,Human source unchanged
+P9.7.14,A,Human source unchanged
+P9.7.15,A,Human source unchanged
+P9.7.16,A,Human source unchanged
+P9.7.17,A,Human source unchanged
+P9.7.18,A,Human source unchanged
+P9.7.19,A,Human source unchanged
+P9.7.20,A,Human source unchanged
+P9.8.1,B,Pair must work from 20 metres
+P9.8.2,R,Yard copy argument assumed radar in garden
+P9.8.3,B,Pair must work from 20 metres
+P9.8.4,A,Pairing unchanged
+P9.8.5,A,Pairing unchanged
+P9.8.6,B,Pair must work from 20 metres
+P9.8.7,OK,Ticked; answer does not depend on 1 m
+P9.8.8,A,Pairing unchanged
+P9.8.9,B,Pair must work from 20 metres
+P9.8.10,C,Magnetic pipes need contact
+P9.8.11,B,Pair must work from 20 metres
+P9.8.12,B,Pair must work from 20 metres
+P9.8.13,B,Pair must work from 20 metres
+P9.8.14,OK,Ticked; answer does not depend on 1 m
+P9.8.15,B,Pair must work from 20 metres
+P9.8.16,B,Pair must work from 20 metres
+P9.8.17,B,Pair must work from 20 metres
+P9.8.18,B,Pair must work from 20 metres
+P9.8.19,A,Pairing unchanged
+P9.8.20,R,Yard copy argument assumed radar in garden
+P9.9.1,A,Standard question unchanged
+P9.9.2,A,Standard question unchanged
+P9.9.3,B,Signal and range change at 20 metres
+P9.9.4,B,Signal and range change at 20 metres
+P9.9.5,B,Signal and range change at 20 metres
+P9.9.6,OK,Ticked; answer does not depend on 1 m
+P9.9.7,A,Standard question unchanged
+P9.9.8,A,Standard question unchanged
+P9.9.9,A,Standard question unchanged
+P9.9.10,A,Standard question unchanged
+P9.9.11,A,Standard question unchanged
+P9.9.12,A,Standard question unchanged
+P9.9.13,A,Standard question unchanged
+P9.9.14,A,Standard question unchanged
+P9.9.15,A,Standard question unchanged
+P9.9.16,A,Standard question unchanged
+P9.9.17,A,Standard question unchanged
+P9.9.18,B,Signal and range change at 20 metres
+P9.9.19,A,Standard question unchanged
+P9.9.20,A,Standard question unchanged
+P9.10.1,A,Borrowed idea unchanged
+P9.10.2,A,Borrowed idea unchanged
+P9.10.3,A,Borrowed idea unchanged
+P9.10.4,A,Borrowed idea unchanged
+P9.10.5,OK,Ticked; answer does not depend on 1 m
+P9.10.6,R,People runs at near places
+P9.10.7,A,Borrowed idea unchanged
+P9.10.8,A,Borrowed idea unchanged
+P9.10.9,A,Borrowed idea unchanged
+P9.10.10,A,Borrowed idea unchanged
+P9.10.11,A,Borrowed idea unchanged
+P9.10.12,OK,Ticked; answer does not depend on 1 m
+P9.10.13,A,Borrowed idea unchanged
+P9.10.14,A,Borrowed idea unchanged
+P9.10.15,A,Borrowed idea unchanged
+P9.10.16,A,Borrowed idea unchanged
+P9.10.17,A,Borrowed idea unchanged
+P9.10.18,OK,Ticked; answer does not depend on 1 m
+P9.10.19,OK,Ticked; answer does not depend on 1 m
+P9.10.20,A,Borrowed idea unchanged
+P9.10.21,A,Borrowed idea unchanged
+P9.10.22,A,Borrowed idea unchanged
+P9.10.23,OK,Ticked; answer does not depend on 1 m
+P9.10.24,A,Borrowed idea unchanged
+P9.10.25,OK,Ticked; answer does not depend on 1 m
+P9.10.26,A,Borrowed idea unchanged
+P9.10.27,A,Borrowed idea unchanged
+P9.10.28,OK,Ticked; answer does not depend on 1 m
+P9.10.29,R,People runs at near places
+P9.10.30,A,Borrowed idea unchanged
+P10.1.1,A,Target definition unchanged
+P10.1.2,A,Target definition unchanged
+P10.1.3,A,Target definition unchanged
+P10.1.4,A,Target definition unchanged
+P10.1.5,A,Target definition unchanged
+P10.1.6,A,Target definition unchanged
+P10.1.7,A,Target definition unchanged
+P10.1.8,A,Target definition unchanged
+P10.1.9,A,Target definition unchanged
+P10.1.10,A,Target definition unchanged
+P10.1.11,OK,Ticked; answer does not depend on 1 m
+P10.1.12,A,Target definition unchanged
+P10.1.13,A,Target definition unchanged
+P10.1.14,A,Target definition unchanged
+P10.1.15,A,Target definition unchanged
+P10.1.16,A,Target definition unchanged
+P10.1.17,A,Target definition unchanged
+P10.1.18,A,Target definition unchanged
+P10.1.19,A,Target definition unchanged
+P10.1.20,B,Garden wall height now blocks view
+P10.2.1,OK,Ticked; answer does not depend on 1 m
+P10.2.2,OK,Ticked; answer does not depend on 1 m
+P10.2.3,OK,Ticked; answer does not depend on 1 m
+P10.2.4,OK,Ticked; answer does not depend on 1 m
+P10.2.5,A,Honesty risk unchanged
+P10.2.6,OK,Ticked; answer does not depend on 1 m
+P10.2.7,OK,Ticked; answer does not depend on 1 m
+P10.2.8,OK,Ticked; answer does not depend on 1 m
+P10.2.9,OK,Ticked; answer does not depend on 1 m
+P10.2.10,OK,Ticked; answer does not depend on 1 m
+P10.2.11,OK,Ticked; answer does not depend on 1 m
+P10.2.12,A,Honesty risk unchanged
+P10.2.13,A,Honesty risk unchanged
+P10.2.14,OK,Ticked; answer does not depend on 1 m
+P10.2.15,OK,Ticked; answer does not depend on 1 m
+P10.2.16,OK,Ticked; answer does not depend on 1 m
+P10.2.17,OK,Ticked; answer does not depend on 1 m
+P10.2.18,A,Honesty risk unchanged
+P10.2.19,OK,Ticked; answer does not depend on 1 m
+P10.2.20,OK,Ticked; answer does not depend on 1 m
+P10.3.1,OK,Ticked; answer does not depend on 1 m
+P10.3.2,A,Control unchanged
+P10.3.3,A,Control unchanged
+P10.3.4,A,Control unchanged
+P10.3.5,OK,Ticked; answer does not depend on 1 m
+P10.3.6,OK,Ticked; answer does not depend on 1 m
+P10.3.7,A,Control unchanged
+P10.3.8,A,Control unchanged
+P10.3.9,A,Control unchanged
+P10.3.10,B,Outside-only scene is different now
+P10.3.11,A,Control unchanged
+P10.3.12,A,Control unchanged
+P10.3.13,A,Control unchanged
+P10.3.14,A,Control unchanged
+P10.3.15,A,Control unchanged
+P10.3.16,A,Control unchanged
+P10.3.17,A,Control unchanged
+P10.3.18,A,Control unchanged
+P10.3.19,A,Control unchanged
+P10.3.20,A,Control unchanged
+P10.4.1,OK,Ticked; answer does not depend on 1 m
+P10.4.2,OK,Ticked; answer does not depend on 1 m
+P10.4.3,OK,Ticked; answer does not depend on 1 m
+P10.4.4,A,Statistics unchanged
+P10.4.5,A,Statistics unchanged
+P10.4.6,A,Statistics unchanged
+P10.4.7,A,Statistics unchanged
+P10.4.8,OK,Ticked; answer does not depend on 1 m
+P10.4.9,OK,Ticked; answer does not depend on 1 m
+P10.4.10,A,Statistics unchanged
+P10.4.11,OK,Ticked; answer does not depend on 1 m
+P10.4.12,A,Statistics unchanged
+P10.4.13,OK,Ticked; answer does not depend on 1 m
+P10.4.14,OK,Ticked; answer does not depend on 1 m
+P10.4.15,OK,Ticked; answer does not depend on 1 m
+P10.4.16,R,People counts from near runs
+P10.4.17,A,Statistics unchanged
+P10.4.18,A,Statistics unchanged
+P10.4.19,OK,Ticked; answer does not depend on 1 m
+P10.4.20,A,Statistics unchanged
+P10.5.1,A,Question unchanged
+P10.5.2,D,Needs a real wall measurement
+P10.5.3,OK,Ticked; answer does not depend on 1 m
+P10.5.4,A,Question unchanged
+P10.5.5,B,Answer depends on range and wall losses
+P10.5.6,B,Answer depends on range and wall losses
+P10.5.7,B,Answer depends on range and wall losses
+P10.5.8,D,Needs a real wall measurement
+P10.5.9,B,Answer depends on range and wall losses
+P10.5.10,OK,Ticked; answer does not depend on 1 m
+P10.5.11,OK,Ticked; answer does not depend on 1 m
+P10.5.12,R,Quoted results from near places
+P10.5.13,OK,Ticked; answer does not depend on 1 m
+P10.5.14,R,Quoted results from near places
+P10.5.15,OK,Ticked; answer does not depend on 1 m
+P10.5.16,OK,Ticked; answer does not depend on 1 m
+P10.5.17,R,Quoted results from near places
+P10.5.18,OK,Ticked; answer does not depend on 1 m
+P10.5.19,B,Answer depends on range and wall losses
+P10.5.20,R,Quoted results from near places
+P10.6.1,A,Write-up item unchanged
+P10.6.2,A,Write-up item unchanged
+P10.6.3,A,Write-up item unchanged
+P10.6.4,A,Write-up item unchanged
+P10.6.5,OK,Ticked; answer does not depend on 1 m
+P10.6.6,OK,Ticked; answer does not depend on 1 m
+P10.6.7,A,Write-up item unchanged
+P10.6.8,A,Write-up item unchanged
+P10.6.9,A,Write-up item unchanged
+P10.6.10,OK,Ticked; answer does not depend on 1 m
+P10.6.11,OK,Ticked; answer does not depend on 1 m
+P10.6.12,A,Write-up item unchanged
+P10.6.13,A,Write-up item unchanged
+P10.6.14,OK,Ticked; answer does not depend on 1 m
+P10.6.15,A,Write-up item unchanged
+P10.6.16,A,Write-up item unchanged
+P10.6.17,B,Hardware and law change at 20 metres
+P10.6.18,A,Write-up item unchanged
+P10.6.19,B,Hardware and law change at 20 metres
+P10.6.20,D,Next step is a real measurement
+P10.7.1,OK,Ticked; answer does not depend on 1 m
+P10.7.2,A,Compute habit unchanged
+P10.7.3,OK,Ticked; answer does not depend on 1 m
+P10.7.4,A,Compute habit unchanged
+P10.7.5,OK,Ticked; answer does not depend on 1 m
+P10.7.6,OK,Ticked; answer does not depend on 1 m
+P10.7.7,A,Compute habit unchanged
+P10.7.8,A,Compute habit unchanged
+P10.7.9,OK,Ticked; answer does not depend on 1 m
+P10.7.10,A,Compute habit unchanged
+P10.7.11,OK,Ticked; answer does not depend on 1 m
+P10.7.12,A,Compute habit unchanged
+P10.7.13,A,Compute habit unchanged
+P10.7.14,A,Compute habit unchanged
+P10.7.15,A,Compute habit unchanged
+P10.7.16,OK,Ticked; answer does not depend on 1 m
+P10.7.17,OK,Ticked; answer does not depend on 1 m
+P10.7.18,A,Compute habit unchanged
+P10.7.19,A,Compute habit unchanged
+P10.7.20,OK,Ticked; answer does not depend on 1 m
+P10.8.1,OK,Ticked; answer does not depend on 1 m
+P10.8.2,OK,Ticked; answer does not depend on 1 m
+P10.8.3,A,Laptop matter unchanged
+P10.8.4,A,Laptop matter unchanged
+P10.8.5,OK,Ticked; answer does not depend on 1 m
+P10.8.6,OK,Ticked; answer does not depend on 1 m
+P10.8.7,A,Laptop matter unchanged
+P10.8.8,A,Laptop matter unchanged
+P10.8.9,OK,Ticked; answer does not depend on 1 m
+P10.8.10,OK,Ticked; answer does not depend on 1 m
+P10.8.11,OK,Ticked; answer does not depend on 1 m
+P10.8.12,OK,Ticked; answer does not depend on 1 m
+P10.8.13,OK,Ticked; answer does not depend on 1 m
+P10.8.14,A,Laptop matter unchanged
+P10.8.15,OK,Ticked; answer does not depend on 1 m
+P10.8.16,A,Laptop matter unchanged
+P10.8.17,A,Laptop matter unchanged
+P10.8.18,A,Laptop matter unchanged
+P10.8.19,A,Laptop matter unchanged
+P10.8.20,A,Laptop matter unchanged
+P10.9.1,OK,Ticked; answer does not depend on 1 m
+P10.9.2,A,Working habit unchanged
+P10.9.3,OK,Ticked; answer does not depend on 1 m
+P10.9.4,OK,Ticked; answer does not depend on 1 m
+P10.9.5,OK,Ticked; answer does not depend on 1 m
+P10.9.6,OK,Ticked; answer does not depend on 1 m
+P10.9.7,OK,Ticked; answer does not depend on 1 m
+P10.9.8,OK,Ticked; answer does not depend on 1 m
+P10.9.9,OK,Ticked; answer does not depend on 1 m
+P10.9.10,OK,Ticked; answer does not depend on 1 m
+P10.9.11,A,Working habit unchanged
+P10.9.12,A,Working habit unchanged
+P10.9.13,A,Working habit unchanged
+P10.9.14,OK,Ticked; answer does not depend on 1 m
+P10.9.15,OK,Ticked; answer does not depend on 1 m
+P10.9.16,OK,Ticked; answer does not depend on 1 m
+P10.9.17,OK,Ticked; answer does not depend on 1 m
+P10.9.18,A,Working habit unchanged
+P10.9.19,A,Working habit unchanged
+P10.9.20,OK,Ticked; answer does not depend on 1 m
+P10.10.1,OK,Ticked; answer does not depend on 1 m
+P10.10.2,OK,Ticked; answer does not depend on 1 m
+P10.10.3,A,Working habit unchanged
+P10.10.4,A,Working habit unchanged
+P10.10.5,OK,Ticked; answer does not depend on 1 m
+P10.10.6,OK,Ticked; answer does not depend on 1 m
+P10.10.7,OK,Ticked; answer does not depend on 1 m
+P10.10.8,OK,Ticked; answer does not depend on 1 m
+P10.10.9,OK,Ticked; answer does not depend on 1 m
+P10.10.10,A,Working habit unchanged
+P10.10.11,A,Working habit unchanged
+P10.10.12,A,Working habit unchanged
+P10.10.13,A,Working habit unchanged
+P10.10.14,OK,Ticked; answer does not depend on 1 m
+P10.10.15,OK,Ticked; answer does not depend on 1 m
+P10.10.16,OK,Ticked; answer does not depend on 1 m
+P10.10.17,OK,Ticked; answer does not depend on 1 m
+P10.10.18,OK,Ticked; answer does not depend on 1 m
+P10.10.19,OK,Ticked; answer does not depend on 1 m
+P10.10.20,A,Working habit unchanged
+P11.1.1,A,User role unchanged
+P11.1.2,A,User role unchanged
+P11.1.3,A,User role unchanged
+P11.1.4,OK,Ticked; answer does not depend on 1 m
+P11.1.5,A,User role unchanged
+P11.1.6,OK,Ticked; answer does not depend on 1 m
+P11.1.7,A,User role unchanged
+P11.1.8,A,User role unchanged
+P11.1.9,A,User role unchanged
+P11.1.10,A,User role unchanged
+P11.1.11,OK,Ticked; answer does not depend on 1 m
+P11.1.12,A,User role unchanged
+P11.1.13,A,User role unchanged
+P11.1.14,A,User role unchanged
+P11.1.15,A,User role unchanged
+P11.1.16,A,User role unchanged
+P11.1.17,A,User role unchanged
+P11.1.18,A,User role unchanged
+P11.1.19,A,User role unchanged
+P11.1.20,A,User role unchanged
+P11.2.1,A,Situation unchanged
+P11.2.2,A,Situation unchanged
+P11.2.3,A,Situation unchanged
+P11.2.4,A,Situation unchanged
+P11.2.5,A,Situation unchanged
+P11.2.6,OK,Ticked; answer does not depend on 1 m
+P11.2.7,A,Situation unchanged
+P11.2.8,A,Situation unchanged
+P11.2.9,A,Situation unchanged
+P11.2.10,A,Situation unchanged
+P11.2.11,A,Situation unchanged
+P11.2.12,A,Situation unchanged
+P11.2.13,A,Situation unchanged
+P11.2.14,A,Situation unchanged
+P11.2.15,OK,Ticked; answer does not depend on 1 m
+P11.2.16,A,Situation unchanged
+P11.2.17,A,Situation unchanged
+P11.2.18,A,Situation unchanged
+P11.2.19,A,Situation unchanged
+P11.2.20,OK,Ticked; answer does not depend on 1 m
+P11.3.1,A,Timing item still counts
+P11.3.2,A,Timing item still counts
+P11.3.3,A,Timing item still counts
+P11.3.4,A,Timing item still counts
+P11.3.5,B,Scan time and link change at 20 metres
+P11.3.6,B,Scan time and link change at 20 metres
+P11.3.7,B,Scan time and link change at 20 metres
+P11.3.8,B,Scan time and link change at 20 metres
+P11.3.9,A,Timing item still counts
+P11.3.10,A,Timing item still counts
+P11.3.11,B,Scan time and link change at 20 metres
+P11.3.12,OK,Ticked; answer does not depend on 1 m
+P11.3.13,B,Scan time and link change at 20 metres
+P11.3.14,A,Timing item still counts
+P11.3.15,R,People simulated at near places
+P11.3.16,A,Timing item still counts
+P11.3.17,A,Timing item still counts
+P11.3.18,B,Scan time and link change at 20 metres
+P11.3.19,A,Timing item still counts
+P11.3.20,A,Timing item still counts
+P11.4.1,A,Screen item unchanged
+P11.4.2,A,Screen item unchanged
+P11.4.3,OK,Ticked; answer does not depend on 1 m
+P11.4.4,A,Screen item unchanged
+P11.4.5,A,Screen item unchanged
+P11.4.6,A,Screen item unchanged
+P11.4.7,A,Screen item unchanged
+P11.4.8,A,Screen item unchanged
+P11.4.9,A,Screen item unchanged
+P11.4.10,A,Screen item unchanged
+P11.4.11,A,Screen item unchanged
+P11.4.12,A,Screen item unchanged
+P11.4.13,A,Screen item unchanged
+P11.4.14,A,Screen item unchanged
+P11.4.15,A,Screen item unchanged
+P11.4.16,A,Screen item unchanged
+P11.4.17,A,Screen item unchanged
+P11.4.18,A,Screen item unchanged
+P11.4.19,A,Screen item unchanged
+P11.4.20,A,Screen item unchanged
+P11.5.1,OK,Ticked; answer does not depend on 1 m
+P11.5.2,OK,Ticked; answer does not depend on 1 m
+P11.5.3,OK,Ticked; answer does not depend on 1 m
+P11.5.4,A,Screen rule unchanged
+P11.5.5,A,Screen rule unchanged
+P11.5.6,A,Screen rule unchanged
+P11.5.7,A,Screen rule unchanged
+P11.5.8,A,Screen rule unchanged
+P11.5.9,OK,Ticked; answer does not depend on 1 m
+P11.5.10,A,Screen rule unchanged
+P11.5.11,A,Screen rule unchanged
+P11.5.12,A,Screen rule unchanged
+P11.5.13,A,Screen rule unchanged
+P11.5.14,A,Screen rule unchanged
+P11.5.15,A,Screen rule unchanged
+P11.5.16,OK,Ticked; answer does not depend on 1 m
+P11.5.17,OK,Ticked; answer does not depend on 1 m
+P11.5.18,OK,Ticked; answer does not depend on 1 m
+P11.5.19,A,Screen rule unchanged
+P11.5.20,A,Screen rule unchanged
+P11.6.1,A,Danger unchanged
+P11.6.2,A,Danger unchanged
+P11.6.3,R,Marks from near scans
+P11.6.4,A,Danger unchanged
+P11.6.5,A,Danger unchanged
+P11.6.6,A,Danger unchanged
+P11.6.7,A,Danger unchanged
+P11.6.8,A,Danger unchanged
+P11.6.9,A,Danger unchanged
+P11.6.10,A,Danger unchanged
+P11.6.11,R,Marks from near scans
+P11.6.12,A,Danger unchanged
+P11.6.13,A,Danger unchanged
+P11.6.14,OK,Ticked; answer does not depend on 1 m
+P11.6.15,A,Danger unchanged
+P11.6.16,A,Danger unchanged
+P11.6.17,A,Danger unchanged
+P11.6.18,A,Danger unchanged
+P11.6.19,A,Danger unchanged
+P11.6.20,A,Danger unchanged
+P11.7.1,B,Depth and sharpness differ from 20 metres
+P11.7.2,OK,Ticked; answer does not depend on 1 m
+P11.7.3,OK,Ticked; answer does not depend on 1 m
+P11.7.4,A,Design item unchanged
+P11.7.5,A,Design item unchanged
+P11.7.6,A,Design item unchanged
+P11.7.7,A,Design item unchanged
+P11.7.8,A,Design item unchanged
+P11.7.9,A,Design item unchanged
+P11.7.10,A,Design item unchanged
+P11.7.11,A,Design item unchanged
+P11.7.12,A,Design item unchanged
+P11.7.13,A,Design item unchanged
+P11.7.14,A,Design item unchanged
+P11.7.15,A,Design item unchanged
+P11.7.16,A,Design item unchanged
+P11.7.17,A,Design item unchanged
+P11.7.18,A,Design item unchanged
+P11.7.19,A,Design item unchanged
+P11.7.20,A,Design item unchanged
+P11.8.1,E,"Permit, warrant or data policy needs owner"
+P11.8.2,B,"Rule or exposure changes with distance, drones"
+P11.8.3,E,"Permit, warrant or data policy needs owner"
+P11.8.4,E,"Permit, warrant or data policy needs owner"
+P11.8.5,E,"Permit, warrant or data policy needs owner"
+P11.8.6,B,"Rule or exposure changes with distance, drones"
+P11.8.7,E,"Permit, warrant or data policy needs owner"
+P11.8.8,A,Law or ethics item unchanged
+P11.8.9,A,Law or ethics item unchanged
+P11.8.10,A,Law or ethics item unchanged
+P11.8.11,OK,Ticked; answer does not depend on 1 m
+P11.8.12,B,"Rule or exposure changes with distance, drones"
+P11.8.13,A,Law or ethics item unchanged
+P11.8.14,OK,Ticked; answer does not depend on 1 m
+P11.8.15,B,"Rule or exposure changes with distance, drones"
+P11.8.16,A,Law or ethics item unchanged
+P11.8.17,A,Law or ethics item unchanged
+P11.8.18,A,Law or ethics item unchanged
+P11.8.19,A,Law or ethics item unchanged
+P11.8.20,E,"Permit, warrant or data policy needs owner"
+P11.9.1,B,"Far range changes radio, poles, drones, price"
+P11.9.2,OK,Ticked; answer does not depend on 1 m
+P11.9.3,OK,Ticked; answer does not depend on 1 m
+P11.9.4,B,"Far range changes radio, poles, drones, price"
+P11.9.5,OK,Ticked; answer does not depend on 1 m
+P11.9.6,A,Kit item unchanged
+P11.9.7,B,"Far range changes radio, poles, drones, price"
+P11.9.8,B,"Far range changes radio, poles, drones, price"
+P11.9.9,OK,Ticked; answer does not depend on 1 m
+P11.9.10,A,Kit item unchanged
+P11.9.11,OK,Ticked; answer does not depend on 1 m
+P11.9.12,B,"Far range changes radio, poles, drones, price"
+P11.9.13,OK,Ticked; answer does not depend on 1 m
+P11.9.14,B,"Far range changes radio, poles, drones, price"
+P11.9.15,A,Kit item unchanged
+P11.9.16,A,Kit item unchanged
+P11.9.17,B,"Far range changes radio, poles, drones, price"
+P11.9.18,B,"Far range changes radio, poles, drones, price"
+P11.9.19,A,Kit item unchanged
+P11.9.20,A,Kit item unchanged
+P11.10.1,OK,Ticked; answer does not depend on 1 m
+P11.10.2,OK,Ticked; answer does not depend on 1 m
+P11.10.3,OK,Ticked; answer does not depend on 1 m
+P11.10.4,OK,Ticked; answer does not depend on 1 m
+P11.10.5,A,Market fact unchanged
+P11.10.6,OK,Ticked; answer does not depend on 1 m
+P11.10.7,A,Market fact unchanged
+P11.10.8,A,Market fact unchanged
+P11.10.9,OK,Ticked; answer does not depend on 1 m
+P11.10.10,A,Market fact unchanged
+P11.10.11,A,Market fact unchanged
+P11.10.12,OK,Ticked; answer does not depend on 1 m
+P11.10.13,OK,Ticked; answer does not depend on 1 m
+P11.10.14,OK,Ticked; answer does not depend on 1 m
+P11.10.15,OK,Ticked; answer does not depend on 1 m
+P11.10.16,OK,Ticked; answer does not depend on 1 m
+P11.10.17,OK,Ticked; answer does not depend on 1 m
+P11.10.18,OK,Ticked; answer does not depend on 1 m
+P11.10.19,OK,Ticked; answer does not depend on 1 m
+P11.10.20,A,Market fact unchanged
+P11.11.1,A,User test unchanged
+P11.11.2,A,User test unchanged
+P11.11.3,A,User test unchanged
+P11.11.4,A,User test unchanged
+P11.11.5,A,User test unchanged
+P11.11.6,A,User test unchanged
+P11.11.7,A,User test unchanged
+P11.11.8,A,User test unchanged
+P11.11.9,A,User test unchanged
+P11.11.10,A,User test unchanged
+P11.11.11,A,User test unchanged
+P11.11.12,A,User test unchanged
+P11.11.13,A,User test unchanged
+P11.11.14,A,User test unchanged
+P11.11.15,A,User test unchanged
+P11.11.16,A,User test unchanged
+P11.11.17,A,User test unchanged
+P11.11.18,A,User test unchanged
+P11.11.19,A,User test unchanged
+P11.11.20,A,User test unchanged

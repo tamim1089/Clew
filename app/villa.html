@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clew villa view</title>
+<style>
+  :root { --paper: #f6f2ea; --ink: #1d1b17; --accent: #b4481e; }
+  html, body { margin: 0; height: 100%; background: var(--paper); color: var(--ink); font: 16px/1.4 "Helvetica Neue", Arial, sans-serif; overflow: hidden; }
+  body { box-sizing: border-box; height: 100dvh; display: flex; flex-direction: column; gap: 10px; padding: calc(12px + env(safe-area-inset-top)) 16px calc(12px + env(safe-area-inset-bottom)); }
+  canvas { position: fixed; inset: 0; touch-action: none; }
+  header, footer { position: relative; pointer-events: none; }
+  header { display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; }
+  h1 { font-size: 20px; line-height: 1.3; font-weight: 600; margin: 0; max-width: 62ch; }
+  form { display: flex; gap: 8px; pointer-events: auto; margin: 0; }
+  select, button { font: inherit; min-height: 44px; padding: 0 12px; color: var(--ink); background: var(--paper); border: 1px solid var(--ink); border-radius: 0; }
+  #view, #angle { display: flex; }
+  #view button + button, #angle button + button { border-left: 0; }
+  #view button[aria-pressed="true"], #angle button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  #stage { flex: 1; min-height: 0; pointer-events: none; }
+  footer p { margin: 0 0 6px; max-width: 100ch; }
+  details { pointer-events: auto; }
+  summary { cursor: pointer; min-height: 44px; line-height: 44px; width: max-content; text-decoration: underline; }
+  @media (min-width: 601px) { summary { display: none; } }
+  .key { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+  .key i { display: inline-block; width: 16px; height: 16px; margin-right: 6px; vertical-align: -3px; border: 1px solid var(--ink); box-sizing: border-box; }
+  #labels { position: fixed; inset: 0; pointer-events: none; overflow: hidden; }
+  #labels span { position: absolute; left: 0; top: 0; white-space: nowrap; font-size: 14px; line-height: 1.2; text-align: center; }
+  #labels .who { background: var(--accent); color: #fff; font-weight: 600; padding: 3px 7px; z-index: 1; }
+  #labels .maybe, #labels .way { background: var(--paper); padding: 2px 6px; border: 1px solid var(--ink); }
+  #labels .maybe { border-color: var(--accent); }
+  #labels .room { font-size: 18px; font-weight: 600; }
+  #labels .storey { font-size: 16px; font-weight: 600; }
+  @media (max-width: 600px) { h1 { font-size: 18px; } body { gap: 6px; } header { gap: 6px; } footer { font-size: 14px; line-height: 1.3; } .key { gap: 2px 12px; } .key i { margin-right: 4px; } }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="labels"></div>
+<header>
+  <form onsubmit="return false"><select id="villa" aria-label="Villa"></select><div id="view" role="group" aria-label="What to show"><button type="button" data-v="radar">Radar</button><button type="button" data-v="real">Real</button><button type="button" data-v="both">Both</button></div><div id="angle" role="group" aria-label="Camera angle"><button type="button" data-a="3d" aria-pressed="true">3D</button><button type="button" data-a="top" aria-pressed="false">Top</button></div></form>
+  <h1 id="lead" role="status"></h1>
+</header>
+<div id="stage"></div>
+<footer><p id="say"></p><details id="more"><summary>Numbers and assumptions</summary><p id="counts"></p></details><div class="key" id="key"></div></footer>
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
+
+const CUT = 1.5, LOW = 0.35;      // walls are cut at 1.5 m so people stand out above them; the outer walls nearest the viewer are cut at 0.35 m
+const C = { wall: 0xfffaf0, cap: 0x2b2823, likely: 0xdfd3bc, likelyCap: 0x6f675b, shell: 0xe2d8c6, shellCap: 0x8d8270, floor: 0xf4e9d3, slab: 0xc9bda6, guess: 0xb9ad98, thing: 0xb89468, thingLikely: 0xd4b896, realThing: 0x9fb3a8, stairs: 0xcfc6b6, door: 0x8a5a3c, doorUncertain: 0xb59a84, person: 0xb4481e, maybe: 0xe0a88e, upright: 0x75685a, realPerson: 0x3d3a35 };
+const $ = id => document.getElementById(id), css = c => "#" + c.toString(16).padStart(6, "0");
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap; renderer.setClearColor(0xf6f2ea); document.body.prepend(renderer.domElement);
+const camera = new THREE.PerspectiveCamera(28, 1, 1, 200), controls = new OrbitControls(camera, renderer.domElement); controls.maxPolarAngle = 1.35; controls.enablePan = false;
+
+const hatch = (() => {      // floor the radar never saw: slanted lines, 0.5 m apart
+  const c = document.createElement("canvas"); c.width = c.height = 64; const g = c.getContext("2d"); g.fillStyle = "#e4d9c3"; g.fillRect(0, 0, 64, 64); g.strokeStyle = "#c0b397"; g.lineWidth = 5;
+  for (const k of [-64, 0, 64]) { g.beginPath(); g.moveTo(k - 8, 72); g.lineTo(k + 72, -8); g.stroke(); }
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+})();
+
+const tiles = (() => {      // floor finish is assumed: 0.6 m tiles, drawn faintly
+  const c = document.createElement("canvas"); c.width = c.height = 128; const g = c.getContext("2d"); g.fillStyle = "#f7eedc"; g.fillRect(0, 0, 128, 128); g.strokeStyle = "#e6d9bf"; g.lineWidth = 3; g.strokeRect(0, 0, 128, 128);
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+})();
+
+let D, view = "radar", angle = "3d", scenes = [], cells = [], dirty = true;
+const mesh = (g, geo, m, x, y, z) => { const o = new THREE.Mesh(geo, m); o.position.set(x, z, -y); o.castShadow = !m.transparent; o.receiveShadow = true; g.add(o); return o; };      // house frame: x along the street, y into the house, z up
+const mat = (color, more = {}) => new THREE.MeshLambertMaterial({ color, ...more });
+const see = o => o < 1 ? { transparent: true, opacity: o, depthWrite: false } : {};
+const box = (g, x0, x1, y0, y1, z0, z1, color, o = 1) => mesh(g, new THREE.BoxGeometry(x1 - x0, z1 - z0, y1 - y0), mat(color, see(o)), (x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2);
+const thing = (g, [x0, x1, y0, y1], z0, z1, color, o = 1) => { const s = [x1 - x0, z1 - z0, y1 - y0]; mesh(g, new RoundedBoxGeometry(...s, 2, Math.min(0.06, ...s.map(q => q / 3))), mat(color, see(o)), (x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2); };
+const shape = (g, name, b, z0, z1, color, o, F, truth) => {      // a known piece of furniture as a simple form, its back to the nearest wall; anything else stays a plain box
+  const [x0, x1, y0, y1] = b, kind = /bed|sofa|table|wardrobe|bookshelf|fridge|chair|kitchen|cabinet|tv|washer/.exec(name ?? "")?.[0], light = new THREE.Color(color).lerp(new THREE.Color(0xffffff), 0.45).getHex(), dark = new THREE.Color(color).multiplyScalar(0.72).getHex();
+  if (!kind) return thing(g, b, z0, z1, color, o);
+  const lines = truth ? F.truth.walls.map(w => [w.axis, w.at]) : [["x", 0], ["x", D.depth], ["y", 0], ["y", D.width], ...F.found.x.map(w => ["x", w[0]]), ...F.found.y.map(w => ["y", w[0]])], gap = (axis, at) => Math.min(...lines.filter(l => l[0] === axis).map(l => Math.abs(l[1] - at)));
+  const wide = x1 - x0 >= y1 - y0, alongX = kind === "bed" ? !wide : wide, back = alongX ? (gap("x", y0) <= gap("x", y1) ? "y0" : "y1") : (gap("y", x0) <= gap("y", x1) ? "x0" : "x1");      // a bed has its head on a short side, a sofa its back on a long one
+  const part = (u0, u1, v0, v1, a, c, col) => { const [p, q] = back === "y0" || back === "x0" ? [v0, v1] : [1 - v1, 1 - v0]; thing(g, alongX ? [x0 + u0 * (x1 - x0), x0 + u1 * (x1 - x0), y0 + p * (y1 - y0), y0 + q * (y1 - y0)] : [x0 + p * (x1 - x0), x0 + q * (x1 - x0), y0 + u0 * (y1 - y0), y0 + u1 * (y1 - y0)], a, c, col, o); };      // u along the back, v away from it, both 0 to 1
+  if (kind === "bed") { part(0, 1, 0, 0.05, 0, z1 + 0.45, dark); part(0, 1, 0.05, 1, 0, z1 * 0.6, dark); part(0.02, 0.98, 0.05, 0.99, z1 * 0.6, z1, light); part(0, 1, 0.4, 1, z1 * 0.55, z1 + 0.04, color); part(0.08, 0.46, 0.08, 0.28, z1, z1 + 0.12, 0xffffff); part(0.54, 0.92, 0.08, 0.28, z1, z1 + 0.12, 0xffffff); }
+  else if (kind === "sofa") { part(0, 1, 0, 1, 0, z1 * 0.5, color); part(0, 1, 0, 0.25, 0, z1, dark); part(0, 0.1, 0, 1, 0, z1 * 0.75, dark); part(0.9, 1, 0, 1, 0, z1 * 0.75, dark); part(0.11, 0.495, 0.26, 0.98, z1 * 0.5, z1 * 0.62, light); part(0.505, 0.89, 0.26, 0.98, z1 * 0.5, z1 * 0.62, light); }
+  else if (kind === "table") { part(0, 1, 0, 1, z1 - 0.05, z1, color); for (const [u, w] of [[0.03, 0.03], [0.9, 0.03], [0.03, 0.9], [0.9, 0.9]]) part(u, u + 0.07, w, w + 0.07, 0, z1 - 0.05, dark); }
+  else if (kind === "chair") { part(0, 1, 0, 1, z1 * 0.42, z1 * 0.52, color); part(0, 1, 0, 0.12, z1 * 0.42, z1, dark); for (const [u, w] of [[0, 0], [0.88, 0], [0, 0.88], [0.88, 0.88]]) part(u, u + 0.12, w, w + 0.12, 0, z1 * 0.42, dark); }
+  else if (kind === "bookshelf") { part(0, 1, 0, 1, 0, z1, dark); for (const k of [0.05, 0.29, 0.53, 0.77]) part(0.04, 0.96, 0.5, 1.03, z1 * k, z1 * (k + 0.17), light); }
+  else if (kind === "kitchen" || kind === "cabinet") { part(0, 1, 0, 1, 0, z1 * 0.92, dark); part(0, 1, 0, 1, z1 * 0.92, z1, light); }
+  else if (kind === "washer") { part(0, 1, 0, 1, 0, z1, light); part(0.2, 0.8, 0.92, 1.02, z1 * 0.22, z1 * 0.75, dark); }
+  else if (kind === "tv") { part(0, 1, 0, 1, 0, z1 * 0.55, dark); part(0.08, 0.92, 0.35, 0.55, z1 * 0.55, z1, 0x2b2823); }
+  else { part(0, 1, 0, 0.94, 0, z1, dark); part(0.01, kind === "fridge" ? 0.99 : 0.49, 0.94, 1, kind === "fridge" ? z1 * 0.36 : 0.05, z1 - 0.03, color); if (kind === "fridge") part(0.01, 0.99, 0.94, 1, 0.05, z1 * 0.34, color); else part(0.51, 0.99, 0.94, 1, 0.05, z1 - 0.03, color); }
+};
+const wall = (g, axis, at, a, b, z0, z1, t, color, cap, o = 1) => {      // a slab, darker near the floor, with the cut face on top in its own colour
+  const r = axis === "x" ? [a, b, at - t / 2, at + t / 2] : [at - t / 2, at + t / 2, a, b], m = box(g, ...r, z0, z1, color, o);
+  if (o === 1) { const p = m.geometry.attributes.position, c = new Float32Array(p.count * 3); for (let i = 0; i < p.count; i++) c.fill(p.getY(i) < 0 ? 0.86 : 1, i * 3, i * 3 + 3); m.geometry.setAttribute("color", new THREE.BufferAttribute(c, 3)); m.material.vertexColors = true; }
+  if (cap !== null) box(g, ...r, z1, z1 + 0.02, cap).castShadow = false;
+};
+const cut = (F, axis, at, a, b) => {      // a found wall without the doorways found in it
+  const gaps = (F.doors ?? []).filter(d => d[0] === axis && Math.abs(d[1] - at) < 0.2 && d[2] < b && d[3] > a).sort((p, q) => p[2] - q[2]), out = []; let from = a;
+  for (const [, , g0, g1] of gaps) { if (g0 > from) out.push([from, g0]); from = Math.max(from, g1); }
+  if (from < b) out.push([from, b]); return out;
+};
+const dashed = (g, axis, at, a, b) => {      // outline of a wall nobody saw
+  const p = [[a, 0], [b, 0], [b, CUT], [a, CUT], [a, 0]].map(([s, z]) => axis === "x" ? new THREE.Vector3(s, z, -at) : new THREE.Vector3(at, z, -s));
+  const l = new THREE.Line(new THREE.BufferGeometry().setFromPoints(p), new THREE.LineDashedMaterial({ color: C.cap, dashSize: 0.18, gapSize: 0.14 })); l.computeLineDistances(); g.add(l);
+};
+const person = (g, x, y, color) => {
+  const m = mat(color); mesh(g, new THREE.CapsuleGeometry(0.22, 0.95, 6, 16), m, x, y, 0.72); mesh(g, new THREE.SphereGeometry(0.15, 16, 12), m, x, y, 1.6);
+  const r = mesh(g, new THREE.RingGeometry(0.42, 0.56, 40), new THREE.MeshBasicMaterial({ color }), x, y, 0.03); r.rotation.x = -Math.PI / 2; r.castShadow = false;
+};
+const low = (g, x, y, h, color) => mesh(g, new THREE.CylinderGeometry(0.25, 0.25, h, 24), mat(color), x, y, h / 2);
+const patch = (g, x0, x1, y0, y1, map = hatch, per = 0.5, z = 0.012) => {
+  const geo = new THREE.PlaneGeometry(x1 - x0, y1 - y0), p = geo.attributes.position, uv = geo.attributes.uv;
+  for (let i = 0; i < p.count; i++) uv.setXY(i, (p.getX(i) + (x0 + x1) / 2) / per, (p.getY(i) + (y0 + y1) / 2) / per);
+  const m = mesh(g, geo, mat(0xffffff, { map }), (x0 + x1) / 2, (y0 + y1) / 2, z); m.rotation.x = -Math.PI / 2; m.castShadow = false;
+};
+
+function rooms(F, start) {      // floor closed off by the found and guessed walls; wall ends less than 0.5 m short of the next wall count as closed
+  const S = 0.1, W = Math.ceil(D.width / S), H = Math.ceil(D.depth / S), g = new Int16Array(W * H), out = [];
+  for (const axis of ["x", "y"]) for (const [at, a, b] of [...F.found[axis], ...F.filled[axis]]) for (let s = a - 0.5; s <= b + 0.5; s += S / 2) { const i = Math.floor((axis === "x" ? s : at) / S), j = Math.floor((axis === "x" ? at : s) / S); if (i >= 0 && j >= 0 && i < W && j < H) g[j * W + i] = -1; }
+  for (let k = 0; k < g.length; k++) if (!g[k]) {
+    const id = out.length + 1, q = [k]; g[k] = id;
+    for (let n = 0; n < q.length; n++) { const c = q[n], i = c % W; for (const t of [i && c - 1, i < W - 1 && c + 1, c - W, c + W]) if (t !== false && t >= 0 && t < g.length && !g[t] && (t !== 0 || c === 1 || c === W)) { g[t] = id; q.push(t); } }
+    out.push({ id, area: q.length * S * S, q });
+  }
+  const big = out.filter(r => r.area >= 2), busy = [...(F.people ?? []).flatMap(([x, y]) => [[x, y], [x, y + 1.6], [x, y + 2.8]]), ...(F.bodies ?? [])];      // the label of a person covers the floor behind them
+  big.forEach((r, n) => {      // the number goes where there is most free floor
+    r.n = start + n; let best = -99; r.free = 0; r.cx = r.cy = 0; for (const c of r.q) { r.cx += (c % W + 0.5) * S / r.q.length; r.cy += (Math.floor(c / W) + 0.5) * S / r.q.length; }
+    for (const c of r.q) { const x = (c % W + 0.5) * S, y = (Math.floor(c / W) + 0.5) * S; if ((c % W) % 3 || Math.floor(c / W) % 3) continue;
+      let d = Math.min(x, y, D.width - x, D.depth - y, 2.5);
+      for (const [at, a, b] of [...F.found.x, ...F.filled.x]) d = Math.min(d, Math.hypot(y - at, Math.max(a - x, 0, x - b)) * (y > at ? 0.5 : 1));      // the wall in front hides the floor just behind it
+     
+      for (const [at, a, b] of [...F.found.y, ...F.filled.y]) d = Math.min(d, Math.hypot(x - at, Math.max(a - y, 0, y - b)));
+      r.free = Math.max(r.free, d);
+      for (const [x0, x1, y0, y1] of F.boxes ?? []) d = Math.min(d, Math.hypot(Math.max(x0 - x, 0, x - x1), Math.max(y0 - y, 0, y - y1)) + 0.6);
+      for (const [px, py] of busy) d = Math.min(d, Math.hypot(x - px, y - py) * 0.6);
+      d -= 0.08 * Math.hypot(x - r.cx, y - r.cy); if (d > best) { best = d; r.x = x; r.y = y; } }
+  });
+  const at = (x, y) => { const id = g[Math.min(H - 1, Math.max(0, Math.floor(y / S))) * W + Math.min(W - 1, Math.max(0, Math.floor(x / S)))]; return big.find(r => r.id === id)?.n; };
+  return { list: big, at };
+}
+const shellOf = F => F.shell ?? F.truth.walls.filter(w => w.outer);
+const label = (s, cls, text, x, y, z, ax = 0.5, ay = 0.5) => { const e = document.createElement("span"); e.className = cls; e.textContent = text; $("labels").append(e); s.labels.push({ e, p: new THREE.Vector3(x, z, -y), ax, ay }); };
+
+function floorScene(F, up, R, count) {
+  const tiny = innerWidth < 600;      // on a phone long labels cover the rooms
+  const scene = new THREE.Scene(), g = new THREE.Group(); scene.add(g); scene.add(new THREE.HemisphereLight(0xffffff, 0xf0e4d0, 2.3));
+  const sun = new THREE.DirectionalLight(0xfff3dd, 1.7), mid = new THREE.Vector3(D.width / 2, 0, -D.depth / 2); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.03; Object.assign(sun.shadow.camera, { left: -12, right: 12, top: 12, bottom: -12, near: 1, far: 40 });
+  sun.target.position.copy(mid); sun.position.copy(mid).add(new THREE.Vector3(-8, 14, 6)); scene.add(sun, sun.target);
+  const real = view !== "radar", radar = view !== "real", s = { scene, labels: [], sides: [], F };
+  box(g, -0.1, D.width + 0.1, -0.1, D.depth + 0.1, -0.25, -0.005, C.slab); patch(g, 0, D.width, 0, D.depth, tiles, 0.6, 0.002);
+  for (const w of shellOf(F)) {      // the outer walls and their openings, as anyone sees them from the street
+    const hi = new THREE.Group(), lo = new THREE.Group(); g.add(hi, lo);
+    for (const [grp, top] of [[hi, CUT], [lo, LOW]]) for (const [a, b, z0, z1] of w.pieces) if (z0 < top) wall(grp, w.axis, w.at, a, b, z0, Math.min(z1, top), 0.2, C.shell, z1 >= top ? C.shellCap : null);
+    s.sides.push({ hi, lo, n: w.axis === "x" ? new THREE.Vector3(0, 0, w.at < 1 ? 1 : -1) : new THREE.Vector3(w.at < 1 ? -1 : 1, 0, 0), c: w.axis === "x" ? new THREE.Vector3(D.width / 2, 0, -w.at) : new THREE.Vector3(w.at, 0, -D.depth / 2) });
+  }
+  if (real) {
+    const o = view === "both" ? 0.4 : 1;
+    for (const w of F.truth.walls) if (!w.outer) for (const [a, b, z0, z1] of w.pieces) if (z0 < CUT) wall(g, w.axis, w.at, a, b, z0, Math.min(z1, CUT), 0.1, o === 1 ? C.wall : C.realThing, o === 1 && z1 >= CUT ? C.cap : null, o);
+    for (const { box: b, cls, name } of F.truth.things) if (cls === "door") thing(g, b, b[4], Math.min(b[5], CUT), C.door, o); else shape(g, name, b, b[4], b[5], C.realThing, o, F, true);
+    if (F.truth.stairs) { const [x0, x1, y0, y1] = F.truth.stairs, n = 7; for (let i = 0; i < n; i++) thing(g, [x0, x1, y0 + (y1 - y0) * i / n, y0 + (y1 - y0) * (i + 1) / n], 0, CUT * (i + 1) / n, C.stairs, o); }
+    for (const b of F.truth.still ?? []) thing(g, b, b[4], b[5], C.realPerson, o);
+    if (F.truth.people) { for (const [x, y] of F.truth.people) person(g, x, y, C.realPerson); if (F.truth.cat) low(g, ...F.truth.cat, 0.3, C.realPerson); }
+  }
+  if (radar) {
+    if (!F.unseen) patch(g, 0, D.width, 0, D.depth); else for (const r of F.unseen) patch(g, ...r);
+    for (const axis of ["x", "y"]) {
+      for (const [at, a, b] of F.found[axis]) for (const [p, q] of cut(F, axis, at, a, b)) wall(g, axis, at, p, q, 0, CUT, 0.14, C.wall, C.cap);
+      for (const [at, a, b] of (F.likely?.[axis] ?? [])) for (const [p, q] of cut(F, axis, at, a, b)) { wall(g, axis, at, p, q, 0, CUT * 0.82, 0.09, C.likely, C.likelyCap, 0.65); dashed(g, axis, at, p, q); }
+      for (const [at, a, b] of F.filled[axis]) for (const [p, q] of cut(F, axis, at, a, b)) { wall(g, axis, at, p, q, 0, CUT, 0.06, C.guess, null, 0.3); dashed(g, axis, at, p, q); }
+    }
+    for (const [axis, at, a, b, kind] of F.doors ?? []) {
+      if (kind === "shut") wall(g, axis, at, a, b, 0, CUT - 0.1, 0.06, C.door, null);
+      else if (kind === "uncertain") { wall(g, axis, at, a, b, 0, CUT - 0.2, 0.05, C.doorUncertain, null, 0.45); dashed(g, axis, at, a, b); }
+    }
+    for (const b of F.boxes ?? []) {
+      if (b[5] === "upright") thing(g, b, 0, b[4], C.upright);
+      else if (b[6] === "likely") thing(g, b, 0, b[4] ?? 0.7, C.thingLikely, 0.55);
+      else shape(g, b[6] === "name_sure" ? b[5] : null, b, 0, b[4] ?? 0.7, C.thing, 1, F);
+    }
+    for (const [x, y, grade] of F.people ?? []) { const sure = grade !== "possible"; person(g, x, y, sure ? C.person : C.maybe); label(s, sure ? "who" : "maybe", sure ? `${tiny ? "P" : "Person "}${++count.people}` : tiny ? "P?" : "Person?", x, y, 1.85, 0.5, 1); }
+    for (const [x, y] of F.bodies ?? []) { low(g, x, y, 0.8, C.maybe); if (!tiny) label(s, "maybe", "Moves", x, y, 0.95, 0.5, 1); }
+    for (const r of R.list) if (r.free > 0.3) label(s, "room", String(r.n), r.x, r.y, 0.02);
+  }
+  if (!up) for (const [x] of ways(F)) label(s, "way", "↑ Way in", x, -0.35, 0, 0.5, 0);
+  return s;
+}
+const ways = F => { const w = shellOf(F).find(w => w.axis === "x" && w.at < 1); if (!w) return []; const solid = w.pieces.filter(p => p[2] < 0.1).sort((a, b) => a[0] - b[0]), out = []; let x = 0; for (const [a, b] of solid) { if (a - x > 0.6) out.push([(x + a) / 2, a - x]); x = Math.max(x, b); } if (D.width - x > 0.6) out.push([(x + D.width) / 2, D.width - x]); return out; };      // openings in the front wall that reach the ground
+
+const many = (n, one, more) => `${n} ${n === 1 ? one : more}`, list = a => a.length > 1 ? a.slice(0, -1).join(", ") + " and " + a.at(-1) : a[0], sum = (k, i) => D.floors.reduce((t, F) => t + (F[k]?.[i] ?? 0), 0);
+const where = a => { const n = [...new Set(a.filter(Boolean))].sort((p, q) => p - q); return n.length ? `in room${n.length > 1 ? "s" : ""} ${list(n)}` : "in a doorway"; };
+function build() {
+  for (const s of scenes) s.scene.traverse(o => { o.geometry?.dispose(); o.material?.dispose(); o.shadow?.dispose?.(); }); $("labels").replaceChildren();
+  let next = 1; const R = D.floors.map(F => { const r = rooms(F, next); next += r.list.length; return r; }), count = { people: 0 };
+  scenes = D.floors.map((F, i) => floorScene(F, i, R[i], count)); if (scenes.length > 1) scenes.reverse();      // the upper floor is drawn above, or on the right
+  const spots = maybe => D.floors.flatMap((F, i) => (F.people ?? []).filter(p => (p[2] === "possible") === maybe).map(([x, y]) => R[i].at(x, y))), all = spots(false), perhaps = spots(true), listened = D.floors.some(F => F.people), door = ways(D.floors[0]).flatMap(([x, w]) => R[0].at(x, 0.4) ?? [R[0].at(x - w / 2, 0.4), R[0].at(x + w / 2, 0.4)]).filter(Boolean);
+  $("lead").textContent = view === "real" ? "The real villa, for comparison. The radar did not know any of this." : [!listened ? "No search for people in this villa yet." : all.length || perhaps.length ? [all.length ? `${many(all.length, "person", "people")} found, ${where(all)}.` : "", perhaps.length ? `${perhaps.length} possible, ${where(perhaps)}.` : ""].filter(Boolean).join(" ") : "No people found. The radar can miss people.", door.length ? `Way in: room ${[...new Set(door)].join(" or ")}.` : "", D.floors.length < 2 ? "Upper floor not scanned." : ""].filter(Boolean).join(" ");
+  const F = D.floors[0], d = F.door_score, t = D.floors.some(F => F.thing_score) && D.floors.reduce((a, F) => { for (const k in F.thing_score) a[k] = (a[k] ?? 0) + F.thing_score[k]; return a; }, {}), p = F.people_score, w = [0, 1, 2, 3].map(i => sum("wall_score", i));
+  const found = [`${Math.round(w[0])} of ${Math.round(w[1])} m of inner wall`, ...(d?.open ? [`${d.open_found} of ${many(d.open, "open doorway", "open doorways")}`] : []), ...(d?.shut ? [`${d.shut_found} of ${many(d.shut, "shut door", "shut doors")}`] : []), ...(t ? [`${t.found} of ${t.n_things} pieces of furniture`] : []), ...(p ? [`${p.found} of ${p.people} people`] : [])];
+  const wrong = [...(w[3] >= 0.5 ? [`${Math.round(w[3])} m of wall${D.floors.length < 2 ? "" : D.floors[0].wall_score[3] < 0.5 ? " upstairs" : D.floors[1].wall_score[3] < 0.5 ? " on the ground floor" : ""}`] : []), ...(d && d.marks > d.right ? [many(d.marks - d.right, "doorway", "doorways")] : []), ...(t && t.blobs > t.right + (t.other ?? 0) ? [many(t.blobs - t.right - (t.other ?? 0), "furniture block", "furniture blocks")] : []), ...(p?.wrong ? [many(p.wrong, "person", "people")] : [])];
+  $("say").textContent = `${D.valid_repaired ? "Simulated (repaired Sionna RT 2.2.1)" : "LEGACY PRE-REPAIR DEMO — DO NOT QUOTE"}${D.method ? `, ${D.method}` : ""}${D.set ? `, ${D.set} villa` : ""}. ${d?.shut_found === undefined ? "A shut door looks like wall to the radar." : "A shut door it missed looks like wall."}`;
+  $("counts").textContent = `Found: ${list(found)}. Drawn but not there: ${wrong.length ? list(wrong) : "nothing"}. Outer walls and the way in are seen by eye, from the street. Wall height and floor tiles are assumed.`;
+  const real = view !== "radar", radar = view !== "real", any = k => D.floors.some(F => F[k]?.length), hatchCss = "repeating-linear-gradient(135deg,#e4d9c3 0 3px,#a89a80 3px 5px)";
+  const key = [...(radar ? [[css(C.wall), "Wall sure"], ...(D.floors.some(F => (F.likely?.x?.length ?? 0) + (F.likely?.y?.length ?? 0)) ? [[css(C.likely), "Wall likely", "dashed"]] : []), ...(D.floors.some(F => F.filled.x.length + F.filled.y.length) ? [["#e3dac8", "Wall guessed", "dashed"]] : []), ...(D.floors.some(F => F.boxes?.some(b => b[5] !== "upright")) ? [[css(C.thing), "Furniture found"]] : []), ...(D.floors.some(F => F.boxes?.some(b => b[5] === "upright")) ? [[css(C.upright), "Tall, narrow: thing or person"]] : []), [hatchCss, "Unknown / not seen"], ...(D.floors.some(F => F.doors?.some(d => d[4] === "shut")) ? [[css(C.door), "Shut door sure"]] : []), ...(D.floors.some(F => F.doors?.some(d => d[4] === "uncertain")) ? [[css(C.doorUncertain), "Door uncertain", "dashed"]] : []), ...(any("bodies") ? [[css(C.maybe), "Moves, height unclear"]] : [])] : []), ...(real ? [[css(C.realThing), view === "both" ? "Real walls and furniture" : "Real furniture"], [css(C.door), "Real door"], ...(F.truth.stairs ? [[css(C.stairs), "Real stairs"]] : []), ...(F.truth.people || F.truth.still ? [[css(C.realPerson), F.truth.people ? "Real people and cat" : "Real people"]] : [])] : [])];
+  $("key").replaceChildren(...key.map(([c, t, b]) => { const s = document.createElement("span"), i = document.createElement("i"); i.style.background = c; if (b) i.style.borderStyle = b; s.append(i, t); return s; }));
+}
+function fit() {
+  const W = innerWidth, H = innerHeight, r = $("stage").getBoundingClientRect(), n = scenes.length, tall = r.height > r.width * 0.8; renderer.setSize(W, H);
+  const title = n > 1 ? 22 : 0; cells = scenes.map((_, i) => tall ? { x: 0, y: r.top + i * r.height / n, w: W, h: r.height / n } : { x: n > 1 ? (1 - i) * W / n : 0, y: r.top, w: W / n, h: r.height });
+  const { w, h } = cells[0], az = angle === "top" ? 0 : (tall ? -0.15 : -0.35), el = angle === "top" ? 1.52 : (tall ? n > 1 ? 0.88 : 1.12 : 0.98); camera.clearViewOffset(); camera.aspect = w / h; camera.updateProjectionMatrix(); controls.target.set(D.width / 2, 0.3, -D.depth / 2);
+  const ends = [0, 1, 2, 3, 4, 5, 6, 7].map(k => new THREE.Vector3(k & 1 ? D.width + 0.1 : -0.1, k & 2 ? 1.5 : -0.25, k & 4 ? -D.depth - 0.1 : 0.1)), room = [1 - (tall ? 14 : 48) / w, 1 - (title + 30) / h]; let lo = 5, hi = 120, b;
+  const look = d => { camera.position.set(d * Math.cos(el) * Math.sin(az), d * Math.sin(el), d * Math.cos(el) * Math.cos(az)).add(controls.target); camera.lookAt(controls.target); camera.updateMatrixWorld(); const q = ends.map(e => e.clone().project(camera)), X = q.map(e => e.x), Y = q.map(e => e.y); return [Math.min(...X), Math.max(...X), Math.min(...Y), Math.max(...Y)]; };
+  for (let k = 0; k < 30; k++) { const d = (lo + hi) / 2; b = look(d); if (b[1] - b[0] > 2 * room[0] || b[3] - b[2] > 2 * room[1]) lo = d; else hi = d; }
+  b = look(hi); camera.setViewOffset(w, h, (b[0] + b[1]) / 4 * w, -(b[2] + b[3]) / 4 * h - (title - 30 + 6) / 2, w, h); controls.update(); dirty = true;
+}
+const v = new THREE.Vector3();
+function draw() {
+  renderer.setScissorTest(false); renderer.setViewport(0, 0, innerWidth, innerHeight); renderer.clear(); renderer.setScissorTest(true);
+  scenes.forEach((s, i) => {
+    const c = cells[i], y = innerHeight - c.y - c.h; for (const q of s.sides) { const near = v.copy(camera.position).sub(q.c).dot(q.n) > 0; q.lo.visible = near; q.hi.visible = !near; }
+    renderer.setViewport(c.x, y, c.w, c.h); renderer.setScissor(c.x, y, c.w, c.h); renderer.render(s.scene, camera);
+    for (const l of s.labels) { v.copy(l.p).project(camera); l.e.style.transform = `translate(${c.x + (v.x + 1) / 2 * c.w}px, ${c.y + (1 - v.y) / 2 * c.h}px) translate(${-l.ax * 100}%, ${-l.ay * 100}%)`; }
+    if (scenes.length > 1) { s.title ??= Object.assign(document.createElement("span"), { className: "storey", textContent: s.F === D.floors[0] ? "Ground floor" : view === "real" || s.F.boxes ? "Upper floor" : "Upper floor, walls only" }); if (!s.title.isConnected) $("labels").append(s.title); s.title.style.transform = `translate(${c.x + 16}px, ${c.y}px)`; }
+  });
+}
+async function load(n) { D = await (await fetch(`villas/${n}.json`, { cache: "no-store" })).json(); build(); fit(); }
+const names = await (await fetch("villas/list.json", { cache: "no-store" })).json(), pick = $("villa"), q = new URLSearchParams(location.search);
+pick.append(...names.map(v => new Option("Villa " + v, v))); pick.value = names.includes(q.get("villa")) ? q.get("villa") : names[0]; pick.onchange = () => load(pick.value);
+const show = n => { view = n; for (const b of document.querySelectorAll("#view button")) b.setAttribute("aria-pressed", String(b.dataset.v === n)); if (D) { build(); fit(); } };
+for (const b of document.querySelectorAll("#view button")) b.onclick = () => show(b.dataset.v);
+const setAngle = a => { angle = a; for (const b of document.querySelectorAll("#angle button")) b.setAttribute("aria-pressed", String(b.dataset.a === a)); if (D) fit(); };
+for (const b of document.querySelectorAll("#angle button")) b.onclick = () => setAngle(b.dataset.a);
+show(["radar", "real", "both"].includes(q.get("view")) ? q.get("view") : "radar");
+if (q.get("angle") === "top") setAngle("top"); addEventListener("resize", () => D && fit()); $("more").open = innerWidth > 600; $("more").addEventListener("toggle", () => D && fit()); controls.addEventListener("change", () => { dirty = true; }); await load(pick.value); document.body.dataset.ready = "1";
+renderer.setAnimationLoop(() => { controls.update(); if (dirty) { dirty = false; draw(); } });
+</script>
+</body>
+</html>

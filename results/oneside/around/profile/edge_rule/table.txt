@@ -1,0 +1,51 @@
+back window     x 10.56 | echo [-43.7, -35.1, -51.9, -77.5] | seed [-83.0, -51.3, -59.8, -66.3] | slab [-52.4, -61.9, -77.0, -89.4] | 13 s
+back window     x  9.02 | echo [-45.8, -35.1, -51.2, -66.4] | seed [-77.6, -47.2, -62.0, -64.2] | slab [-54.3, -63.1, -78.3, -82.6] | 8 s
+back window     x  0.98 | echo [-46.3, -36.5, -55.3, -63.5] | seed [-58.5, -60.7, -68.9, -62.5] | slab [-62.6, -62.6, -75.8, -81.9] | 7 s
+back plain wall x  2.50 | echo [-37.0, -40.2, -51.4, -67.5] | seed [-61.9, -67.0, -58.7, -64.0] | slab [-49.3, -56.1, -66.1, -78.4] | 7 s
+back plain wall x  6.00 | echo [-36.8, -40.6, -56.7, -57.7] | seed [-85.3, -72.4, -67.4, -62.5] | slab [-50.2, -56.0, -66.0, -69.1] | 8 s
+back plain wall x 13.50 | echo [-36.9, -40.5, -59.8, -71.1] | seed [-68.2, -64.8, -65.6, -65.0] | slab [-49.3, -56.4, -71.7, -78.2] | 7 s
+front window     x  7.58 | echo [-41.6, -31.7, -48.9, -61.5] | seed [-54.4, -53.0, -59.3, -61.3] | slab [-50.1, -56.6, -68.5, -72.8] | 9 s
+front window     x  2.68 | echo [-45.1, -34.0, -49.3, -78.5] | seed [-57.3, -67.3, -56.9, -77.8] | slab [-59.7, -60.3, -75.1, -85.2] | 7 s
+over 5000 MiB, I stop myself
+west window     x  7.04 | echo [-41.8, -36.0, -54.1, -70.1] | seed [-86.3, -65.3, -61.2, -74.3] | slab [-61.0, -61.2, -76.5, -80.1] | 6 s
+west window     x 11.06 | echo [-42.5, -37.7, -53.4, -80.0] | seed [-67.5, -63.8, -61.4, -81.5] | slab [-58.6, -61.1, -77.3, -98.7] | 3 s
+west window     x  9.19 | echo [-41.7, -36.4, -55.1, -80.2] | seed [-62.5, -64.4, -60.8, -84.6] | slab [-54.8, -61.6, -75.4, -96.9] | 8 s
+west plain wall x  1.50 | echo [-45.5, -42.3, -64.1, -84.2] | seed [-74.9, -71.0, -77.3, -86.9] | slab [-55.1, -66.4, -70.8, -80.1] | 8 s
+west plain wall x  3.50 | echo [-45.6, -42.3, -60.2, -71.1] | seed [-79.0, -78.0, -69.3, -77.5] | slab [-58.3, -61.8, -69.7, -75.7] | 8 s
+west plain wall x  5.50 | echo [-43.3, -42.6, -65.8, -61.8] | seed [-73.5, -66.3, -73.6, -67.8] | slab [-46.2, -59.4, -68.6, -68.5] | 8 s
+east window     x 10.49 | echo [-51.9, -34.1, -50.5, -61.0] | seed [-94.3, -64.3, -63.3, -71.4] | slab [-63.2, -59.8, -76.5, -82.0] | 9 s
+east plain wall x  1.50 | echo [-44.6, -41.3, -48.6, -68.4] | seed [-97.5, -70.0, -65.0, -76.0] | slab [-54.7, -57.9, -58.7, -67.3] | 8 s
+east plain wall x  5.50 | echo [-45.0, -42.2, -66.1, -61.0] | seed [-79.4, -74.7, -78.6, -65.5] | slab [-61.5, -67.8, -72.9, -75.3] | 9 s
+east plain wall x  9.00 | echo [-43.5, -41.2, -58.8, -56.0] | seed [-94.0, -66.6, -66.4, -58.6] | slab [-43.5, -59.0, -68.3, -76.6] | 8 s
+window, 7 places, dB under the outer wall echo, 0.5-2, 2-4, 4-7, 7-10 m (power mean)
+  echo   -43.8  -35.7  -52.7  -66.4
+  seed   -65.1  -53.9  -61.8  -67.3
+  slab   -56.4  -61.5  -76.6  -83.7
+  slab minus seed, middle over places    23.3    2.7  -15.3  -17.2 | places where slab > seed [6, 4, 0, 0]
+  -> PASSES the rule for a restart
+plain wall, 9 places, dB under the outer wall echo, 0.5-2, 2-4, 4-7, 7-10 m (power mean)
+  echo   -40.4  -41.4  -55.2  -61.7
+  seed   -70.0  -68.5  -65.5  -64.6
+  slab   -49.1  -58.6  -65.7  -72.0
+  slab minus seed, middle over places    20.7    8.4    1.4   -6.6 | places where slab > seed [9, 9, 5, 3]
+  -> PASSES the rule for a restart
+back g_x_hall1_0    open  7.1 m deep, 0 inner walls before it | straight on {'lib': -122.6, 'seed': -123.3, 'slab': -121.8} | rim {'lib': -112.5, 'seed': -112.5, 'slab': -112.9} | 17 s
+back g_x_hall1_1    shut  7.1 m deep, 0 inner walls before it | straight on {'lib': -110.9, 'seed': -111.6, 'slab': -111.2} | rim {'lib': -107.9, 'seed': -111.1, 'slab': -107.8} | 14 s
+back g_x_hall1_2    shut  7.1 m deep, 0 inner walls before it | straight on {'lib': -122.9, 'seed': -120.2, 'slab': -122.8} | rim {'lib': -111.3, 'seed': -111.2, 'slab': -111.2} | 14 s
+back g_x_hall1_3    shut  7.1 m deep, 1 inner walls before it | straight on {'lib': -110.5, 'seed': -112.3, 'slab': -110.3} | rim {'lib': -130.2, 'seed': -130.3, 'slab': -128.7} | 14 s
+back g_x_hall2_0    open  5.9 m deep, 0 inner walls before it | straight on {'lib': -111.0, 'seed': -110.6, 'slab': -111.1} | rim {'lib': -89.1, 'seed': -88.0, 'slab': -89.1} | 14 s
+back f_x_hall1_0    open  6.9 m deep, 1 inner walls before it | straight on {'lib': -135.9, 'seed': -135.9, 'slab': -130.0} | rim {'lib': -126.9, 'seed': -121.4, 'slab': -125.6} | 12 s
+back f_x_hall1_1    open  6.9 m deep, 1 inner walls before it | straight on {'lib': -122.1, 'seed': -127.4, 'slab': -120.6} | rim {'lib': -116.9, 'seed': -116.9, 'slab': -116.6} | 12 s
+back f_x_hall1_2    shut  6.9 m deep, 2 inner walls before it | straight on {'lib': -118.3, 'seed': -117.5, 'slab': -118.3} | rim {'lib': -127.0, 'seed': -125.8, 'slab': -127.0} | 11 s
+back f_x_hall2_0    shut  5.5 m deep, 0 inner walls before it | straight on {'lib': -110.6, 'seed': -108.4, 'slab': -110.1} | rim {'lib': -116.8, 'seed': -117.6, 'slab': -117.4} | 12 s
+back f_x_closet2_0  open  1.0 m deep, 0 inner walls before it | straight on {'lib': -102.9, 'seed': -102.9, 'slab': -100.3} | rim {'lib': -100.7, 'seed': -100.6, 'slab': -100.9} | 12 s
+front g_x_hall1_0    open  5.0 m deep, 0 inner walls before it | straight on {'lib': -98.8, 'seed': -98.0, 'slab': -98.9} | rim {'lib': -107.2, 'seed': -108.0, 'slab': -105.2} | 15 s
+front g_x_hall1_1    shut  5.0 m deep, 0 inner walls before it | straight on {'lib': -107.6, 'seed': -108.2, 'slab': -106.3} | rim {'lib': -101.7, 'seed': -101.3, 'slab': -101.2} | 15 s
+front g_x_hall1_2    shut  5.0 m deep, 0 inner walls before it | straight on {'lib': -96.7, 'seed': -96.3, 'slab': -96.9} | rim {'lib': -108.1, 'seed': -102.2, 'slab': -108.2} | 14 s
+front g_x_hall1_3    shut  5.0 m deep, 1 inner walls before it | straight on {'lib': -115.6, 'seed': -115.2, 'slab': -115.6} | rim {'lib': -94.6, 'seed': -94.4, 'slab': -93.4} | 14 s
+front g_x_hall2_0    open  6.3 m deep, 2 inner walls before it | straight on {'lib': -119.7, 'seed': -118.6, 'slab': -119.4} | rim {'lib': -109.3, 'seed': -108.9, 'slab': -108.3} | 14 s
+front f_x_hall1_0    open  5.3 m deep, 0 inner walls before it | straight on {'lib': -115.5, 'seed': -115.9, 'slab': -116.6} | rim {'lib': -115.7, 'seed': -115.6, 'slab': -116.0} | 12 s
+front f_x_hall1_1    open  5.3 m deep, 0 inner walls before it | straight on {'lib': -116.1, 'seed': -116.7, 'slab': -116.2} | rim {'lib': -97.9, 'seed': -97.3, 'slab': -98.2} | 12 s
+west g_y_hallend_0  shut  7.4 m deep, 1 inner walls before it | straight on {'lib': -128.7, 'seed': -129.3, 'slab': -128.7} | rim {'lib': -116.7, 'seed': -116.6, 'slab': -117.2} | 14 s
+west g_y_back0_0    shut  1.6 m deep, 0 inner walls before it | straight on {'lib': -74.9, 'seed': -74.9, 'slab': -75.0} | rim {'lib': -90.0, 'seed': -90.0, 'slab': -90.1} | 14 s
+west f_y_hallend_0  shut  8.6 m deep, 1 inner walls before it | straight on {'lib': -135.6, 'seed': -135.2, 'slab': -137.0} | rim {'lib': -134.4, 'seed': -136.0, 'slab': -135.3} | 12 s

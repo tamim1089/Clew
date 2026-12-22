@@ -1,0 +1,69 @@
+
+G502 west, neighbour, a 2.24 m, g 2.49 m; middle / 90 % level, dB
+  N-a  3.41 m | all plain (85): raw  -36.6 / -29.7, now  -46.5 / -33.7, steady part out  -48.3 / -34.5 | nb plain face (44): raw  -36.6 / -35.8, now  -51.6 / -49.6, steady part out  -52.0 / -50.5 | nb window (24): raw  -30.4 / -28.8, now  -35.0 / -32.3, steady part out  -35.8 / -33.1 | nb end or none (17): raw  -52.2 / -48.9, now  -37.1 / -37.1, steady part out  -36.5 / -36.4
+    x          0.1  0.6  1.1  1.6  2.1  2.6  3.1  3.6  4.1  4.6  5.1  5.6  6.1  6.6  7.1  7.6  8.1  8.6  9.1  9.6 10.1 10.6 11.1
+    own echo    -1    0    3    0   -0   -0    3   -0   -0   -0    3    2   -0   -0    3   -0    6    6    3   -0   -0   -0    4
+    raw        -37  -37  -36  -37  -38  -37  -36  -37  -38  -32  -29  -28  -30  -36  -35  -39  -31  -31  -46  -51  -53  -53  -51
+    now        -48  -52  -50  -52  -52  -51  -50  -52  -50  -37  -32  -30  -34  -45  -50  -50  -31  -34  -35  -37  -37  -37  -37
+    free       -47  -52  -51  -52  -53  -52  -51  -52  -52  -37  -33  -31  -34  -44  -51  -48  -31  -34  -34  -37  -37  -37  -35
+    lies here                                                 w    w    w    w    w         o    o   oe   oe    e    e    e    e   o own window or door, w neighbour window, e his end or none, I inner wall at this depth
+  N    5.65 m | all plain (85): raw  -36.5 / -30.0, now  -46.8 / -34.4, steady part out  -49.9 / -35.3 | nb plain face (44): raw  -36.5 / -35.2, now  -58.9 / -50.3, steady part out  -61.0 / -54.8 | nb window (24): raw  -30.7 / -29.1, now  -35.9 / -32.9, steady part out  -36.8 / -33.8 | nb end or none (17): raw  -75.8 / -46.4, now  -36.9 / -36.8, steady part out  -36.2 / -36.1
+    x          0.1  0.6  1.1  1.6  2.1  2.6  3.1  3.6  4.1  4.6  5.1  5.6  6.1  6.6  7.1  7.6  8.1  8.6  9.1  9.6 10.1 10.6 11.1
+    own echo    -1    0    3    0   -0   -0    3   -0   -0   -0    3    2   -0   -0    3   -0    6    6    3   -0   -0   -0    4
+    raw        -33  -37  -36  -37  -37  -37  -35  -37  -38  -32  -29  -27  -31  -35  -35  -38  -22  -25  -51  -69  -75  -71  -68
+    now        -34  -49  -53  -60  -59  -60  -51  -59  -49  -38  -33  -30  -37  -46  -51  -46  -24  -27  -37  -37  -37  -37  -37
+    free       -34  -49  -60  -63  -62  -63  -62  -62  -50  -38  -34  -30  -37  -46  -56  -45  -26  -30  -35  -36  -37  -36  -35
+    lies here                                                 w    w    w    w    w         o    o   oe   oe    e    e    e    e   o own window or door, w neighbour window, e his end or none, I inner wall at this depth
+  2N-a 9.06 m | all plain (66): raw  -61.8 / -47.1, now  -71.3 / -48.7, steady part out  -69.9 / -48.7 | nb plain face (36): raw  -61.6 / -60.2, now  -80.1 / -73.7, steady part out  -80.6 / -73.4 | nb window (13): raw  -46.6 / -44.1, now  -48.2 / -45.2, steady part out  -48.2 / -45.3 | nb end or none (17): raw  -74.6 / -67.2, now  -62.2 / -60.2, steady part out  -62.3 / -60.3
+    x          0.1  0.6  1.1  1.6  2.1  2.6  3.1  3.6  4.1  4.6  5.1  5.6  6.1  6.6  7.1  7.6  8.1  8.6  9.1  9.6 10.1 10.6 11.1
+    own echo    -1    0    3    0   -0   -0    3   -0   -0   -0    3    2   -0   -0    3   -0    6    6    3   -0   -0   -0    4
+    raw        -64  -63  -62  -63  -63  -61  -60  -61  -63  -51  -44  -42  -46  -50  -48  -49  -47  -49  -71  -76  -73  -65  -56
+    now        -72  -78  -80  -79  -80  -80  -74  -78  -81  -53  -45  -43  -48  -50  -48  -49  -49  -51  -62  -63  -62  -60  -54
+    free       -74  -80  -82  -81  -81  -79  -79  -77  -82  -53  -45  -43  -48  -50  -48  -49  -51  -53  -61  -63  -63  -61  -54
+    lies here                                                 w    w   wI   wI   wI    I   oI    o   oe   oe    e    e    e    e   o own window or door, w neighbour window, e his end or none, I inner wall at this depth
+
+G502 east, neighbour, a 1.83 m, g 2.08 m; middle / 90 % level, dB
+  N-a  2.32 m | all plain (83): raw  -34.4 / -29.6, now  -44.7 / -35.2, steady part out  -43.7 / -35.1 | nb plain face (39): raw  -34.8 / -33.6, now  -52.2 / -48.6, steady part out  -52.5 / -48.5 | nb window (28): raw  -30.2 / -29.2, now  -36.8 / -34.9, steady part out  -36.4 / -34.6 | nb end or none (16): raw  -47.8 / -37.1, now  -37.0 / -35.1, steady part out  -37.1 / -35.1
+    x          0.1  0.6  1.1  1.6  2.1  2.6  3.1  3.6  4.1  4.6  5.1  5.6  6.1  6.6  7.1  7.6  8.1  8.6  9.1  9.6 10.1 10.6 11.1
+    own echo    -0    0    3   -0   -0    0    3   -0   -0    0    3    2    1    4    5   -0   -0   -0    3   -0   -0   -0    3
+    raw        -36  -35  -34  -35  -31  -28  -32  -35  -36  -35  -34  -33  -34  -34  -35  -36  -28  -28  -35  -37  -52  -56  -56
+    now        -50  -51  -51  -51  -39  -32  -42  -52  -51  -52  -52  -47  -47  -36  -36  -46  -33  -32  -46  -48  -34  -35  -35
+    free       -51  -52  -51  -53  -37  -32  -45  -53  -53  -53  -51  -52  -46  -35  -36  -47  -32  -32  -50  -46  -35  -35  -34
+    lies here                        w    w    w                             o    o    o    o    w    w         e    e    e    e   o own window or door, w neighbour window, e his end or none, I inner wall at this depth
+  N    4.15 m | all plain (55): raw  -34.1 / -30.5, now  -51.3 / -36.7, steady part out  -56.3 / -36.9 | nb plain face (37): raw  -35.0 / -33.6, now  -53.5 / -47.0, steady part out  -59.2 / -51.1 | nb window (18): raw  -31.3 / -29.9, now  -38.8 / -35.6, steady part out  -39.0 / -35.7
+    x          0.1  0.6  1.1  1.6  2.1  2.6  3.1  3.6  4.1  4.6  5.1  5.6  6.1  6.6  7.1  7.6  8.1  8.6  9.1  9.6 10.1 10.6 11.1
+    own echo    -0    0    3   -0   -0    0    3   -0   -0    0    3    2    1    4    5   -0   -0   -0    3   -0   -0   -0    3
+    raw        -36  -35  -34  -36  -32  -28  -32  -36  -36  -35  -34  -32  -32  -20  -26  -34  -30  -29  -34  -36  -52  -62  -55
+    now        -47  -49  -50  -51  -39  -32  -41  -55  -53  -55  -51  -41  -40  -20  -27  -36  -33  -33  -43  -51  -34  -35  -35
+    free       -46  -51  -59  -51  -38  -32  -44  -58  -60  -60  -53  -46  -40  -20  -26  -36  -33  -33  -43  -50  -35  -35  -33
+    lies here                        w    w    w                             o    o    o    o   wI   wI    I   eI   eI   eI   eI   o own window or door, w neighbour window, e his end or none, I inner wall at this depth
+  2N-a 6.47 m | all plain (77): raw  -60.4 / -49.9, now  -65.1 / -51.9, steady part out  -64.5 / -52.1 | nb plain face (36): raw  -61.4 / -57.5, now  -69.1 / -63.9, steady part out  -73.2 / -64.6 | nb window (25): raw  -50.6 / -49.0, now  -52.8 / -50.9, steady part out  -52.9 / -51.1 | nb end or none (16): raw  -74.8 / -62.1, now  -64.7 / -62.5, steady part out  -63.1 / -61.3
+    x          0.1  0.6  1.1  1.6  2.1  2.6  3.1  3.6  4.1  4.6  5.1  5.6  6.1  6.6  7.1  7.6  8.1  8.6  9.1  9.6 10.1 10.6 11.1
+    own echo    -0    0    3   -0   -0    0    3   -0   -0    0    3    2    1    4    5   -0   -0   -0    3   -0   -0   -0    3
+    raw        -63  -63  -62  -64  -51  -47  -56  -62  -63  -62  -60  -59  -58  -53  -54  -58  -46  -47  -59  -63  -83  -77  -76
+    now        -75  -69  -64  -66  -53  -49  -62  -75  -72  -66  -70  -68  -62  -51  -54  -60  -47  -49  -68  -74  -62  -62  -62
+    free       -75  -72  -67  -68  -53  -49  -63  -79  -77  -69  -72  -73  -62  -50  -52  -60  -47  -49  -69  -75  -62  -61  -60
+    lies here                        w    w    w                        I   oI   oI   oI   oI    w    w         e    e    e    e   o own window or door, w neighbour window, e his end or none, I inner wall at this depth
+
+G502 back, neighbour, a 3.29 m, g 3.54 m; middle / 90 % level, dB
+  N-a  2.56 m | all plain (91): raw  -33.8 / -27.8, now  -45.8 / -32.1, steady part out  -46.8 / -32.5 | nb plain face (49): raw  -34.2 / -32.6, now  -50.6 / -44.5, steady part out  -52.7 / -46.9 | nb window (29): raw  -28.5 / -27.7, now  -33.2 / -31.6, steady part out  -33.8 / -32.1 | nb end or none (13): raw  -47.8 / -36.2, now  -34.2 / -34.1, steady part out  -33.6 / -32.8
+    x          0.1  0.6  1.1  1.6  2.1  2.6  3.1  3.6  4.1  4.6  5.1  5.6  6.1  6.6  7.1  7.6  8.1  8.6  9.1  9.6 10.1 10.6 11.1 11.6 12.1 12.6 13.1 13.6 14.1 14.6
+    own echo    -2   -0    3   -2    7    8   10   -2   -0   -0    5   -0   -0   -0    3   -0   -0   -0    3   -0    2   -0    3    0    4    8   11    3   -0    0
+    raw        -50  -51  -50  -50  -34  -32  -32  -40  -35  -34  -23  -27  -33  -34  -33  -35  -35  -34  -33  -34  -33  -31  -25  -26  -31  -27  -25  -32  -35  -33
+    now        -34  -34  -34  -34  -33  -32  -31  -36  -49  -44  -25  -30  -41  -50  -49  -51  -52  -50  -48  -50  -49  -40  -28  -29  -38  -31  -29  -41  -53  -50
+    free       -35  -34  -32  -34  -28  -26  -26  -36  -52  -45  -26  -30  -41  -48  -51  -53  -54  -53  -53  -52  -50  -42  -29  -29  -41  -33  -31  -47  -54  -52
+    lies here    e    e    e   oe   oe   oe   oe   oe    e         w    w    w                                            w    w    w   ow    o    o    o             o own window or door, w neighbour window, e his end or none, I inner wall at this depth
+  N    5.85 m | all plain (33): raw  -33.0 / -29.1, now  -42.2 / -33.2, steady part out  -48.3 / -35.2 | nb plain face (20): raw  -34.1 / -32.8, now  -45.5 / -41.4, steady part out  -50.9 / -48.2 | nb window (13): raw  -29.7 / -28.8, now  -34.2 / -32.8, steady part out  -36.3 / -35.0
+    x          0.1  0.6  1.1  1.6  2.1  2.6  3.1  3.6  4.1  4.6  5.1  5.6  6.1  6.6  7.1  7.6  8.1  8.6  9.1  9.6 10.1 10.6 11.1 11.6 12.1 12.6 13.1 13.6 14.1 14.6
+    own echo    -2   -0    3   -2    7    8   10   -2   -0   -0    5   -0   -0   -0    3   -0   -0   -0    3   -0    2   -0    3    0    4    8   11    3   -0    0
+    raw        -56  -53  -53  -57  -56  -54  -56  -52  -36  -34  -24  -28  -31  -37  -34  -35  -36  -35  -34  -34  -33  -34  -27  -28  -26  -19  -18  -31  -36  -33
+    now        -36  -37  -36  -37  -36  -36  -36  -37  -52  -43  -26  -31  -35  -45  -43  -50  -52  -51  -45  -44  -41  -46  -30  -30  -29  -20  -19  -37  -46  -41
+    free       -36  -34  -33  -35  -28  -27  -26  -35  -50  -42  -28  -33  -36  -43  -44  -48  -49  -48  -49  -45  -45  -52  -32  -30  -31  -21  -22  -44  -45  -44
+    lies here   eI   eI   eI  oeI  oeI  oeI  oeI  oeI   eI    I   wI   wI   wI    I    I    I    I    I                   w    w    w   ow    o    o    o             o own window or door, w neighbour window, e his end or none, I inner wall at this depth
+  2N-a 8.41 m | all plain (91): raw  -57.5 / -43.5, now  -61.8 / -45.0, steady part out  -63.0 / -45.1 | nb plain face (49): raw  -58.6 / -53.3, now  -68.8 / -59.0, steady part out  -71.1 / -60.4 | nb window (29): raw  -44.5 / -43.1, now  -46.1 / -44.5, steady part out  -46.4 / -44.7 | nb end or none (13): raw  -89.9 / -61.0, now  -59.5 / -59.4, steady part out  -58.9 / -58.0
+    x          0.1  0.6  1.1  1.6  2.1  2.6  3.1  3.6  4.1  4.6  5.1  5.6  6.1  6.6  7.1  7.6  8.1  8.6  9.1  9.6 10.1 10.6 11.1 11.6 12.1 12.6 13.1 13.6 14.1 14.6
+    own echo    -2   -0    3   -2    7    8   10   -2   -0   -0    5   -0   -0   -0    3   -0   -0   -0    3   -0    2   -0    3    0    4    8   11    3   -0    0
+    raw        -84  -93  -81  -85  -79  -76  -78  -86  -60  -59  -38  -42  -57  -59  -58  -60  -60  -59  -58  -59  -56  -53  -40  -42  -55  -42  -40  -55  -60  -59
+    now        -59  -59  -59  -59  -59  -59  -59  -60  -75  -77  -39  -43  -65  -69  -67  -66  -66  -72  -72  -74  -66  -58  -41  -43  -62  -44  -41  -62  -75  -75
+    free       -60  -59  -58  -59  -53  -51  -51  -60  -75  -75  -39  -43  -65  -69  -68  -67  -67  -73  -73  -75  -70  -59  -42  -43  -76  -46  -43  -70  -75  -75
+    lies here    e    e    e   oe   oe   oe   oe   oe    e         w    w    w                                            w    w    w   ow    o    o    o             o own window or door, w neighbour window, e his end or none, I inner wall at this depth

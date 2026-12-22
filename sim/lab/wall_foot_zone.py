@@ -1,0 +1,24 @@
+"""Follow-up of wall_foot.py (looked at after its result, so a finding on G502, no test): are the strong false echoes of the foot row at known copy depths, and what is left when each side says 'cannot tell' there (0.25 m round every known depth, both for walls and for empty places)? Limits per row are set so that both rows bring the same false share, q / 2 each, in place of one limit for the larger value. Usage: VILLA=G502 python sim/lab/wall_foot_zone.py"""
+import os, sys, pickle, collections, numpy as np; sys.path[:0] = ["sim", "sim/lab"]; import villa as V; from second_distance_depths import depths
+P = "/tmp/claude-1000/s/314614984985/scratchpad/wcb_"; v = os.environ["VILLA"]; NOISE = float(os.environ.get("NOISE", -70)); D = {r: pickle.load(open(f"{P}{v}_0123{t}.pkl", "rb")) for r, t in (("2.0/2.3 m", "_r2"), ("foot", "_rf"), ("2.9/3.2 m", "_rh")) if r != "2.9/3.2 m" or os.environ.get("THREE")}
+place = dict(west=lambda q: q, east=lambda q: 15. - q, back=lambda q: V.OUT["depth"] - q, front=lambda q: q); at = {w["name"]: w["at"] for w in V.WALLS}; KN = {s: sum(depths(V.GAPS[s], V.DISTS[s], (V.OUT["neighbours"].get(s) or {}).get("d")), []) for s in place}
+g = lambda t: None if not t[5] else t[4] - t[5][0] if t[4] >= max(t[5][1], NOISE) else -999.
+def depth(t, wall): return place[t[0]](at[t[1]]) if wall else float(t[1])
+top = sorted(((g(t), t[0], float(t[1])) for t in D["foot"][1] if g(t) is not None), reverse=True)[:int(.01 * len(D["foot"][1]))]; c = collections.Counter((s, d) for _, s, d in top); print("strongest 1 % of the empty places, foot row: side, depth, places, nearest known copy depth"); [print(f"   {s:5s} {d:4.1f} m  {n:3d}   {min(KN[s], key=lambda q: abs(q - d)):.2f} m") for (s, d), n in c.most_common(12)]
+UN = {s: [] for s in place}
+for u in V.FURNITURE:
+    if u["cls"] == "unit": b = u["box"]; UN["front" if b[2] < 0 else "back" if b[3] > V.OUT["depth"] else "west" if b[0] < 0 else "east"].append((b[0], b[1]) if b[2] < 0 or b[3] > V.OUT["depth"] else (b[2], b[3]))
+LEN = dict(west=V.OUT["depth"], east=V.OUT["depth"], back=15., front=15.); X = {}
+for s in place: X[s] = np.load(f"results/oneside/around/profile/{v}_{s}foot.npz")["x"]
+def seen_block(r, t):      # foot row only: an outdoor AC unit (visible) in front, or within END m of a house corner
+    x = float(X[t[0]][t[6]]); return r == "foot" and (any(a - .3 < x < b + .3 for a, b in UN[t[0]]) or not END < x < LEN[t[0]] - END)
+END = float(os.environ.get("END", 0)); near = lambda t, wall: min(abs(depth(t, wall) - q) for q in KN[t[0]]) <= .25; key = lambda t: (t[0], t[1], t[6]); every = {key(t) for W, _ in D.values() for t in W}
+for name, use in (("all depths", lambda t, w: True), ("known copy depths = cannot tell", lambda t, w: not near(t, w)), ("foot row not used behind AC units and at corners", None), ("the same, and known copy depths = cannot tell", 0)):
+    ok = (lambda r, t, w: use(t, w)) if callable(use) else (lambda r, t, w: not seen_block(r, t) and (use is None or not near(t, w))); M = {r: {key(t): g(t) for t in W if ok(r, t, True)} for r, (W, _) in D.items()}; N = {r: {key(t): g(t) for t in C if ok(r, t, False)} for r, (_, C) in D.items()}; nn = {k for r in N for k, x in N[r].items() if x is not None}; print(name, f"| wall metres each side still judged: {len({k for r in M for k in M[r]}) / len(every):.2f}")
+    for q in (.03, .01, .003):
+        L = {r: max(np.quantile([x for x in N[r].values() if x is not None], 1 - q), 0) for r in D}; H = {r: max(np.quantile([x for x in N[r].values() if x is not None], 1 - q / len(D)), 0) for r in D}; hit = lambda A, T, k: any(A[r].get(k) is not None and A[r][k] > T[r] for r in D); print(f"   false {q:.1%}: " + ", ".join(f"{r} {sum(x is not None and x > L[r] for x in M[r].values()) / len(every):.2f}" for r in D) + f", either row {sum(hit(M, H, k) for k in every) / len(every):.2f} (false then {sum(hit(N, H, k) for k in nn) / len(nn):.1%})")
+# wall metres shown from at least one of the two sides, foot row not used behind AC units and near corners
+ok = lambda r, t: not seen_block(r, t); xy = lambda t: (t[1], round(float(X[t[0]][t[6]]), 1)); M = {r: [t for t in W if ok(r, t)] for r, (W, _) in D.items()}; N = {r: [t for t in C if ok(r, t)] for r, (_, C) in D.items()}; real = {xy(t) for W, _ in D.values() for t in W}
+print(f"WALL METRES FROM AT LEAST ONE SIDE, of {len(real) / 10:.1f} m asked")
+for q in (.03, .01, .003):
+    T = {r: max(np.quantile([g(t) for t in N[r] if g(t) is not None], 1 - q / len(D)), 0) for r in D}; one = {xy(t) for t in M["2.0/2.3 m"] if g(t) is not None and g(t) > max(np.quantile([g(u) for u in N["2.0/2.3 m"] if g(u) is not None], 1 - q), 0)}; two = {xy(t) for r in D for t in M[r] if g(t) is not None and g(t) > T[r]}; print(f"   false {q:.1%} per side and depth: 2.0/2.3 m alone {len(one) / len(real):.2f}, with the foot row {len(two) / len(real):.2f}")

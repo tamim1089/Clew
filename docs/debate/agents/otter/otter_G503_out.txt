@@ -1,0 +1,30 @@
+G503 plain              whole              shown 0.00 wrong 0.11, 16.6 m drawn
+G503 plain              first half         shown 0.00 wrong 0.22, 8.6 m drawn
+G503 plain              second half        shown 0.00 wrong 0.00, 8.0 m drawn
+G503 plain              walls moved 1.0 m  shown 0.00 wrong 1.00, 16.6 m drawn
+G503 plain              walls moved 2.5 m  shown 0.00 wrong 0.74, 16.6 m drawn
+G503 corrected 25.0 cm  whole              shown 0.49 wrong 0.11, 16.6 m drawn
+G503 corrected 25.0 cm  first half         shown 0.52 wrong 0.22, 8.6 m drawn
+G503 corrected 25.0 cm  second half        shown 0.47 wrong 0.00, 8.0 m drawn
+G503 corrected 25.0 cm  walls moved 1.0 m  shown 0.00 wrong 1.00, 16.6 m drawn
+G503 corrected 25.0 cm  walls moved 2.5 m  shown 0.00 wrong 1.00, 16.6 m drawn
+  g_y_hallend  west, behind another wall: median offset +55 cm, 25 spots
+  g_y_street0  west, behind another wall: median offset +53 cm, 36 spots
+  g_y_street1  west, clear: median offset +26 cm, 10 spots
+  g_y_street1  west, behind another wall: median offset +54 cm, 35 spots
+  g_y_street2  west, clear: median offset +27 cm, 35 spots
+  g_y_back0    west, behind another wall: median offset -31 cm, 44 spots
+  g_y_back1    west, behind another wall: median offset +8 cm, 53 spots
+  g_y_back2    west, clear: median offset +26 cm, 37 spots
+  g_y_bath0a   west, clear: median offset +27 cm, 16 spots
+  g_y_bath0a   west, behind another wall: median offset +21 cm, 8 spots
+  g_y_hallend  east, behind another wall: median offset +41 cm, 25 spots
+  g_y_street0  east, clear: median offset +25 cm, 36 spots
+  g_y_street1  east, clear: median offset -33 cm, 9 spots
+  g_y_street1  east, behind another wall: median offset +9 cm, 36 spots
+  g_y_street2  east, behind another wall: median offset +5 cm, 35 spots
+  g_y_back0    east, behind another wall: median offset +58 cm, 44 spots
+  g_y_back1    east, clear: median offset +25 cm, 53 spots
+  g_y_back2    east, behind another wall: median offset +5 cm, 37 spots
+  g_y_bath0a   east, behind another wall: median offset -24 cm, 24 spots
+G503: measured offset +26.0 cm (west and east, 7 wall-sides), calculated +25.0 cm, apart 1.0 cm: holds

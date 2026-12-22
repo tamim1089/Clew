@@ -1,0 +1,5 @@
+guard from 08:28:48, limit 3584, FAILED lines at the start 3
+peak 2048 MiB 08:28:51 pid 122717
+peak 2050 MiB 08:28:54 pid 122717
+peak 2370 MiB 08:29:10 pid 122717
+run over 08:42:42, highest 2370 MiB

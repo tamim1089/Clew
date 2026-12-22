@@ -1,0 +1,14 @@
+{
+ "loss_db_one_way": {
+  "2.0": 12.18,
+  "3.0": 13.61,
+  "5.0": 15.47
+ },
+ "nist_db": {
+  "2.0": 11.3,
+  "3.0": 15.0,
+  "5.0": 14.9
+ },
+ "model": "Sionna RT 2.2.1 thin slab, RadioMaterial eps 3.5, sigma 0.0543 f^0.268, t 0.20 m, normal incidence",
+ "status": "simulated"
+}

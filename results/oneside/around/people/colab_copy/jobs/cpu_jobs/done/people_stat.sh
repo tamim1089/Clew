@@ -1,0 +1,1 @@
+date; ps -eo pid,etimes,pcpu,rss,args | grep people_v | grep -v grep; nvidia-smi --query-gpu=memory.used,memory.total,utilization.gpu --format=csv,noheader; ls -la /content/p4; tail -3 /content/logs/jobs.log

@@ -1,0 +1,63 @@
+{
+ "status": "simulated",
+ "villa": "G18",
+ "pixels": [
+  256,
+  144
+ ],
+ "rooms": 8,
+ "views": 32,
+ "right_pixels": {
+  "empty house": 0.547,
+  "plan of villa A": 0.411,
+  "plan of villa B": 0.436
+ },
+ "right_where_model_says": {
+  "empty house": {
+   "measured wall": 0.601,
+   "inferred wall": null,
+   "assumed end wall": 0.711
+  },
+  "plan of villa A": {
+   "measured wall": 0.262,
+   "inferred wall": null,
+   "assumed end wall": 0.873
+  },
+  "plan of villa B": {
+   "measured wall": 0.298,
+   "inferred wall": null,
+   "assumed end wall": 0.838
+  }
+ },
+ "invented_wall_share": {
+  "empty house": 0.012,
+  "plan of villa A": 0.314,
+  "plan of villa B": 0.308
+ },
+ "right_by_kind": {
+  "empty house": {
+   "nothing": 0.0,
+   "wall": 0.549,
+   "floor": 0.997,
+   "ceiling": 0.995,
+   "furniture": 0.0,
+   "person": 0.0
+  },
+  "plan of villa A": {
+   "nothing": 0.0,
+   "wall": 0.456,
+   "floor": 0.491,
+   "ceiling": 0.406,
+   "furniture": 0.0,
+   "person": 0.0
+  },
+  "plan of villa B": {
+   "nothing": 0.0,
+   "wall": 0.471,
+   "floor": 0.556,
+   "ceiling": 0.588,
+   "furniture": 0.0,
+   "person": 0.0
+  }
+ }
+}

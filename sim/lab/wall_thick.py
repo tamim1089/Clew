@@ -1,0 +1,24 @@
+"""What an inner wall of 10, 15, 20 or 30 cm hollow block does to its own echo and to the wall behind it, against the 10 cm wall of the scans. CALCULATED, no measurement, straight on, one wall at a time (no echo back and forth between walls).
+Same solver, same ranges and same way of drawing a block as sim/hollow.py (block_shape.layers, RANGE), 24 blocks; one block has the same material, plaster and web distance at every thickness, so the differences come from the thickness (and from the concrete share where said).
+Shells: 10 and 20 cm from RANGE; 15 cm 25 to 34 mm (at least 25 mm in a US block table, otherwise between the two) and 30 cm 32 to 45 mm are ours. Share of concrete: "table" = 0.60 to 0.65 at every thickness as in hollow.py; "weight" = from the weights of a UAE maker, 14, 18, 22 kg for 40 x 20 cm blocks of 10, 15, 20 cm, at 2,100 to 2,300 kg/m3 of concrete; 30 cm as 20 cm, ours.
+Echo: as the map reads it, strongest value in depth, mean of the four band parts in dB (block_shape.peaks, but +-0.6 m so that the back of a thick wall counts); power: mean over the band.
+Usage: python wall_thick.py -> results/oneside/wall_thick.txt"""
+import os, sys, json; os.environ.update(VILLA="G501", HARD="1"); sys.path[:0] = ["sim", "sim/lab"]; import numpy as np, block_shape as B, hollow as Q
+B.F = np.linspace(1.6e9, 4.8e9, 161); SH = {.10: (.020, .028), .15: (.025, .034), .20: (.028, .042), .30: (.032, .045)}; KG = {.10: 1750, .15: 1500, .20: 1375, .30: 1375}; T4 = list(SH); db = lambda v: 20 * np.log10(abs(v))
+def block(r, t, mode, plaster=None):
+    s, a_, rho = r["s"], r["share"], r["rho"]; sh = SH[t][0] + s * (SH[t][1] - SH[t][0]); share = a_ if mode == "table" else KG[t] / rho; a = 2 * sh / t; web = max((share - a) / (1 - a), .05) * r["period"]
+    return B.hollow(sh, web, r["period"], r["plaster"] if plaster is None else plaster, B.eps(r["eps"], r["loss"]), B.eps(r["pe"], .03), t)
+def one(L, per):
+    v = np.array([B.layers([(t, [(w, e(f)) for w, e in c]) for t, c in L], f, per, N=6) for f in B.F]); r, q = v[:, 0], v[:, 1]; tot = sum(t for t, _ in L); ph = np.unwrap(np.angle(q * np.exp(-2j * np.pi * B.F * tot / B.C0))); late = np.polyfit(B.F, ph, 1)[0] / (2 * np.pi) * B.C0
+    return np.array([B.peaks(r, .6).mean(), 10 * np.log10((abs(r) ** 2).mean()), B.peaks(np.conj(np.conj(q) * np.exp(2j * np.pi * B.F * tot / B.C0)), .6).mean(), 10 * np.log10((abs(q) ** 2).mean()), 100 * late, *db(q)[[0, 40, 80, 120, 160]]])
+g = np.random.default_rng(5); U = lambda k: float(g.uniform(*Q.RANGE[k])); D = [dict(s=float(g.random()), share=U("share"), rho=float(g.uniform(2100, 2300)), eps=U("eps"), loss=U("loss"), pe=U("plaster_eps"), plaster=U("plaster"), period=U("period10")) for _ in range(24)]
+A = {(m, t): np.array([one(block(r, t, m), r["period"]) for r in D]) for m in ("table", "weight") for t in T4}; A["bare", .10] = np.array([one(block(r, .10, "table", 0), r["period"]) for r in D]); f = open("results/oneside/wall_thick.txt", "w")
+def say(*a): print(*a); print(*a, file=f)
+say("CALCULATED. 24 drawn blocks, straight on, 1.6 to 4.8 GHz. middle (5 % to 95 % of the blocks)"); q3 = lambda x: f"{np.median(x):6.1f} ({np.percentile(x, 5):.1f} to {np.percentile(x, 95):.1f})"
+say("solver check, energy: a slab without loss gives r2 + t2 =", round(float(sum(abs(np.array(B.layers([(.1, [(1., 4 + 0j)])], 3e9))) ** 2)), 6)); s = Q.slab(3.5, .0742, .10, B.F, 3.2e9, np.array([0.])); say("for comparison, the simulator's solid 10 cm slab at 3.2 GHz: echo", round(float(db(s[0][0, 0])), 1), "through", round(float(db(s[1][0, 0])), 1))
+for (m, t), a in A.items(): say(f"{m:6s} {100 * t:.0f} cm {chr(43) + " plaster" if m != "bare" else "no plaster"} | echo as read {q3(a[:, 0])} | echo power {q3(a[:, 1])} | through once, as read {q3(a[:, 2])} | power {q3(a[:, 3])} | reads later by {np.median(a[:, 4]):.0f} cm | through at 1.6 2.4 3.2 4.0 4.8 GHz {np.round(np.median(a[:, 5:], 0), 1)}")
+say("\nCHANGE against today's inner wall (table, 10 cm). first = its own echo; second = an equal wall behind it (own echo and twice through the first)")
+for (m, t), a in A.items():
+    z = A["table", .10]; d1, d2 = a[:, 0] - z[:, 0], a[:, 0] - z[:, 0] + 2 * (a[:, 2] - z[:, 2]); p1, p2 = a[:, 1] - z[:, 1], a[:, 1] - z[:, 1] + 2 * (a[:, 3] - z[:, 3]); say(f"{m:6s} {100 * t:.0f} cm | as read: first {q3(d1)}, second {q3(d2)} | power: first {q3(p1)}, second {q3(p2)}")
+e = lambda f: 3.5 + 1j * .0543 * (f / 1e9) ** .268 / (2 * np.pi * f * B.E0); z = one([(.10, [(1., e)])], .2); say("\nAgainst the even 10 cm slab of the ordinary scans (design values): echo as read", round(z[0], 1), "through once", round(z[2], 1))      # the scans multiply eps and loss by 0.85 to 1.15 per villa
+for (m, t), a in A.items(): say(f"{m:6s} {100 * t:.0f} cm | as read: first {q3(a[:, 0] - z[0])}, second {q3(a[:, 0] - z[0] + 2 * (a[:, 2] - z[2]))}")

@@ -1,0 +1,554 @@
+{
+  "5 GHz, idle 28.6 pps, 20 MHz": {
+    "rows": [
+      {
+        "eps": -20,
+        "can": -50,
+        "a": {
+          "lying": 0.01,
+          "standing": 0.558,
+          "cat": 0.062,
+          "sitting": 0.026
+        },
+        "still": {
+          "lying": 0.002,
+          "standing": 0.295,
+          "cat": 0.014,
+          "sitting": 0.005
+        },
+        "u8": {
+          "lying": 0.002,
+          "standing": 0.285,
+          "cat": 0.014,
+          "sitting": 0.006
+        },
+        "s_med": {
+          "lying": 0.7,
+          "standing": 101.3,
+          "cat": 1.6,
+          "sitting": 2.2
+        }
+      },
+      {
+        "eps": -25,
+        "can": -60,
+        "a": {
+          "lying": 0.104,
+          "standing": 0.905,
+          "cat": 0.253,
+          "sitting": 0.225
+        },
+        "still": {
+          "lying": 0.03,
+          "standing": 0.731,
+          "cat": 0.125,
+          "sitting": 0.066
+        },
+        "u8": {
+          "lying": 0.026,
+          "standing": 0.665,
+          "cat": 0.116,
+          "sitting": 0.056
+        },
+        "s_med": {
+          "lying": 6.8,
+          "standing": 1010.0,
+          "cat": 16.0,
+          "sitting": 22.5
+        }
+      },
+      {
+        "eps": -30,
+        "can": -70,
+        "a": {
+          "lying": 0.474,
+          "standing": 0.987,
+          "cat": 0.601,
+          "sitting": 0.671
+        },
+        "still": {
+          "lying": 0.215,
+          "standing": 0.953,
+          "cat": 0.378,
+          "sitting": 0.406
+        },
+        "u8": {
+          "lying": 0.203,
+          "standing": 0.923,
+          "cat": 0.362,
+          "sitting": 0.371
+        },
+        "s_med": {
+          "lying": 67.6,
+          "standing": 10037.2,
+          "cat": 158.9,
+          "sitting": 223.9
+        }
+      },
+      {
+        "eps": -30,
+        "can": -80,
+        "a": {
+          "lying": 0.83,
+          "standing": 1.0,
+          "cat": 0.856,
+          "sitting": 0.898
+        },
+        "still": {
+          "lying": 0.635,
+          "standing": 0.997,
+          "cat": 0.718,
+          "sitting": 0.782
+        },
+        "u8": {
+          "lying": 0.605,
+          "standing": 0.989,
+          "cat": 0.679,
+          "sitting": 0.737
+        },
+        "s_med": {
+          "lying": 623.2,
+          "standing": 94990.0,
+          "cat": 1416.1,
+          "sitting": 2082.8
+        }
+      }
+    ],
+    "ratio_db": {
+      "lying": [
+        -72.7,
+        -58.7,
+        -47.8
+      ],
+      "standing": [
+        -47.7,
+        -37.0,
+        -24.9
+      ],
+      "cat": [
+        -70.6,
+        -55.2,
+        -41.1
+      ],
+      "sitting": [
+        -67.4,
+        -53.9,
+        -44.5
+      ]
+    }
+  },
+  "5 GHz, beacons 9.8 pps, 20 MHz": {
+    "rows": [
+      {
+        "eps": -20,
+        "can": -50,
+        "a": {
+          "lying": 0.01,
+          "standing": 0.558,
+          "cat": 0.062,
+          "sitting": 0.026
+        },
+        "still": {
+          "lying": 0.002,
+          "standing": 0.295,
+          "cat": 0.014,
+          "sitting": 0.005
+        },
+        "u8": {
+          "lying": 0.002,
+          "standing": 0.285,
+          "cat": 0.014,
+          "sitting": 0.006
+        },
+        "s_med": {
+          "lying": 0.7,
+          "standing": 101.3,
+          "cat": 1.6,
+          "sitting": 2.2
+        }
+      },
+      {
+        "eps": -25,
+        "can": -60,
+        "a": {
+          "lying": 0.104,
+          "standing": 0.904,
+          "cat": 0.253,
+          "sitting": 0.225
+        },
+        "still": {
+          "lying": 0.03,
+          "standing": 0.731,
+          "cat": 0.125,
+          "sitting": 0.066
+        },
+        "u8": {
+          "lying": 0.026,
+          "standing": 0.665,
+          "cat": 0.116,
+          "sitting": 0.056
+        },
+        "s_med": {
+          "lying": 6.8,
+          "standing": 1007.9,
+          "cat": 15.9,
+          "sitting": 22.4
+        }
+      },
+      {
+        "eps": -30,
+        "can": -70,
+        "a": {
+          "lying": 0.472,
+          "standing": 0.987,
+          "cat": 0.6,
+          "sitting": 0.67
+        },
+        "still": {
+          "lying": 0.214,
+          "standing": 0.953,
+          "cat": 0.377,
+          "sitting": 0.404
+        },
+        "u8": {
+          "lying": 0.203,
+          "standing": 0.923,
+          "cat": 0.362,
+          "sitting": 0.371
+        },
+        "s_med": {
+          "lying": 67.1,
+          "standing": 9970.6,
+          "cat": 157.8,
+          "sitting": 222.4
+        }
+      },
+      {
+        "eps": -30,
+        "can": -80,
+        "a": {
+          "lying": 0.827,
+          "standing": 1.0,
+          "cat": 0.852,
+          "sitting": 0.895
+        },
+        "still": {
+          "lying": 0.624,
+          "standing": 0.997,
+          "cat": 0.707,
+          "sitting": 0.777
+        },
+        "u8": {
+          "lying": 0.603,
+          "standing": 0.989,
+          "cat": 0.679,
+          "sitting": 0.737
+        },
+        "s_med": {
+          "lying": 587.9,
+          "standing": 89320.6,
+          "cat": 1339.2,
+          "sitting": 1956.7
+        }
+      }
+    ],
+    "ratio_db": {
+      "lying": [
+        -72.7,
+        -58.7,
+        -47.8
+      ],
+      "standing": [
+        -47.7,
+        -37.0,
+        -24.9
+      ],
+      "cat": [
+        -70.6,
+        -55.2,
+        -41.1
+      ],
+      "sitting": [
+        -67.4,
+        -53.9,
+        -44.5
+      ]
+    }
+  },
+  "5 GHz, steady 257 pps, 80 MHz": {
+    "rows": [
+      {
+        "eps": -20,
+        "can": -50,
+        "a": {
+          "lying": 0.01,
+          "standing": 0.558,
+          "cat": 0.062,
+          "sitting": 0.026
+        },
+        "still": {
+          "lying": 0.002,
+          "standing": 0.295,
+          "cat": 0.014,
+          "sitting": 0.005
+        },
+        "u8": {
+          "lying": 0.002,
+          "standing": 0.285,
+          "cat": 0.014,
+          "sitting": 0.006
+        },
+        "s_med": {
+          "lying": 0.7,
+          "standing": 101.4,
+          "cat": 1.6,
+          "sitting": 2.2
+        }
+      },
+      {
+        "eps": -25,
+        "can": -60,
+        "a": {
+          "lying": 0.105,
+          "standing": 0.906,
+          "cat": 0.253,
+          "sitting": 0.226
+        },
+        "still": {
+          "lying": 0.03,
+          "standing": 0.731,
+          "cat": 0.125,
+          "sitting": 0.066
+        },
+        "u8": {
+          "lying": 0.026,
+          "standing": 0.665,
+          "cat": 0.116,
+          "sitting": 0.056
+        },
+        "s_med": {
+          "lying": 6.8,
+          "standing": 1013.5,
+          "cat": 16.0,
+          "sitting": 22.5
+        }
+      },
+      {
+        "eps": -30,
+        "can": -70,
+        "a": {
+          "lying": 0.475,
+          "standing": 0.987,
+          "cat": 0.602,
+          "sitting": 0.673
+        },
+        "still": {
+          "lying": 0.218,
+          "standing": 0.954,
+          "cat": 0.381,
+          "sitting": 0.409
+        },
+        "u8": {
+          "lying": 0.203,
+          "standing": 0.924,
+          "cat": 0.362,
+          "sitting": 0.371
+        },
+        "s_med": {
+          "lying": 68.4,
+          "standing": 10106.7,
+          "cat": 159.8,
+          "sitting": 224.8
+        }
+      },
+      {
+        "eps": -30,
+        "can": -80,
+        "a": {
+          "lying": 0.837,
+          "standing": 1.0,
+          "cat": 0.869,
+          "sitting": 0.906
+        },
+        "still": {
+          "lying": 0.652,
+          "standing": 0.997,
+          "cat": 0.729,
+          "sitting": 0.796
+        },
+        "u8": {
+          "lying": 0.607,
+          "standing": 0.99,
+          "cat": 0.685,
+          "sitting": 0.741
+        },
+        "s_med": {
+          "lying": 677.3,
+          "standing": 100631.0,
+          "cat": 1592.7,
+          "sitting": 2244.8
+        }
+      }
+    ],
+    "ratio_db": {
+      "lying": [
+        -72.7,
+        -58.7,
+        -47.8
+      ],
+      "standing": [
+        -47.7,
+        -37.0,
+        -24.9
+      ],
+      "cat": [
+        -70.6,
+        -55.2,
+        -41.1
+      ],
+      "sitting": [
+        -67.4,
+        -53.9,
+        -44.5
+      ]
+    }
+  },
+  "2.4 GHz, idle 28.6 pps, 20 MHz": {
+    "rows": [
+      {
+        "eps": -20,
+        "can": -50,
+        "a": {
+          "lying": 0.002,
+          "standing": 0.258,
+          "cat": 0.012,
+          "sitting": 0.002
+        },
+        "still": {
+          "lying": 0.0,
+          "standing": 0.105,
+          "cat": 0.002,
+          "sitting": 0.0
+        },
+        "u8": {
+          "lying": 0.001,
+          "standing": 0.11,
+          "cat": 0.002,
+          "sitting": 0.0
+        },
+        "s_med": {
+          "lying": 0.1,
+          "standing": 20.2,
+          "cat": 0.3,
+          "sitting": 0.4
+        }
+      },
+      {
+        "eps": -25,
+        "can": -60,
+        "a": {
+          "lying": 0.023,
+          "standing": 0.677,
+          "cat": 0.098,
+          "sitting": 0.047
+        },
+        "still": {
+          "lying": 0.004,
+          "standing": 0.42,
+          "cat": 0.029,
+          "sitting": 0.01
+        },
+        "u8": {
+          "lying": 0.005,
+          "standing": 0.387,
+          "cat": 0.03,
+          "sitting": 0.011
+        },
+        "s_med": {
+          "lying": 1.3,
+          "standing": 201.7,
+          "cat": 3.0,
+          "sitting": 4.2
+        }
+      },
+      {
+        "eps": -30,
+        "can": -70,
+        "a": {
+          "lying": 0.167,
+          "standing": 0.942,
+          "cat": 0.334,
+          "sitting": 0.349
+        },
+        "still": {
+          "lying": 0.054,
+          "standing": 0.823,
+          "cat": 0.169,
+          "sitting": 0.121
+        },
+        "u8": {
+          "lying": 0.053,
+          "standing": 0.759,
+          "cat": 0.165,
+          "sitting": 0.11
+        },
+        "s_med": {
+          "lying": 13.1,
+          "standing": 2011.3,
+          "cat": 29.3,
+          "sitting": 41.7
+        }
+      },
+      {
+        "eps": -30,
+        "can": -80,
+        "a": {
+          "lying": 0.572,
+          "standing": 0.994,
+          "cat": 0.678,
+          "sitting": 0.746
+        },
+        "still": {
+          "lying": 0.299,
+          "standing": 0.969,
+          "cat": 0.465,
+          "sitting": 0.525
+        },
+        "u8": {
+          "lying": 0.303,
+          "standing": 0.949,
+          "cat": 0.449,
+          "sitting": 0.492
+        },
+        "s_med": {
+          "lying": 122.0,
+          "standing": 18871.4,
+          "cat": 252.8,
+          "sitting": 394.2
+        }
+      }
+    ],
+    "ratio_db": {
+      "lying": [
+        -80.2,
+        -66.1,
+        -55.5
+      ],
+      "standing": [
+        -55.3,
+        -44.2,
+        -32.1
+      ],
+      "cat": [
+        -77.6,
+        -62.5,
+        -48.6
+      ],
+      "sitting": [
+        -75.0,
+        -61.2,
+        -51.8
+      ]
+    }
+  }
+}

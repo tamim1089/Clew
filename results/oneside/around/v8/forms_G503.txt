@@ -1,0 +1,45 @@
+
+=== back: look 1 = all simulator repairs since 10:36 together, look 2 = before them
+G503 back, two seeds. Error of ONE look = half the power of the difference, against the echo itself
+  low row, -0.2 to 0.2 m deep: error -42.8 dB
+  low row, 1 to 4 m deep: error -13.2 dB
+  low row, 4 to 10 m deep: error -11.9 dB
+  high row, -0.2 to 0.2 m deep: error -39.6 dB
+  high row, 1 to 4 m deep: error -7.4 dB
+  high row, 4 to 10 m deep: error 0.3 dB
+cleaned | without band features | learned on ['G502']
+  under 4 m: 18 true places, found by look 1 0.56, look 2 0.67, both 0.56, neither 0.33 | of the 8 missed by look 1, look 2 finds 0.25 | level differs by 2.0 dB low row, 3.1 dB high row
+     only in look 1 0.00, only in look 2 0.11 | places along/deep in m, only 1: none | only 2: 8.8/3.4
+  4 m and deeper: 60 true places, found by look 1 0.97, look 2 0.98, both 0.97, neither 0.02 | of the 2 missed by look 1, look 2 finds 0.50 | level differs by 1.1 dB low row, 5.2 dB high row
+     only in look 1 0.00, only in look 2 0.02 | places along/deep in m, only 1: none | only 2: 5.8/4.2
+  all: 78 true places, found by look 1 0.85, look 2 0.82, both 0.79, neither 0.13 | of the 12 missed by look 1, look 2 finds 0.17 | level differs by 1.3 dB low row, 4.8 dB high row
+
+=== west: look 1 = all simulator repairs since 10:36 together, look 2 = before them
+G503 west, two seeds. Error of ONE look = half the power of the difference, against the echo itself
+  low row, -0.2 to 0.2 m deep: error -40.1 dB
+  low row, 1 to 4 m deep: error -13.4 dB
+  low row, 4 to 10 m deep: error -12.1 dB
+  high row, -0.2 to 0.2 m deep: error -37.8 dB
+  high row, 1 to 4 m deep: error -8.4 dB
+  high row, 4 to 10 m deep: error -0.9 dB
+cleaned | without band features | learned on ['G502']
+  under 4 m: 9 true places, found by look 1 0.00, look 2 0.00, both 0.00, neither 1.00 | of the 9 missed by look 1, look 2 finds 0.00 | level differs by 1.0 dB low row, 6.2 dB high row
+     only in look 1 0.00, only in look 2 0.00 | places along/deep in m, only 1: none | only 2: none
+  4 m and deeper: 191 true places, found by look 1 0.74, look 2 0.74, both 0.72, neither 0.24 | of the 50 missed by look 1, look 2 finds 0.10 | level differs by 1.0 dB low row, 3.9 dB high row
+     only in look 1 0.02, only in look 2 0.03 | places along/deep in m, only 1: 6.8/4.1, 7.2/4.1 | only 2: 9.2/4.1, 9.8/4.0
+  all: 200 true places, found by look 1 0.45, look 2 0.46, both 0.43, neither 0.53 | of the 111 missed by look 1, look 2 finds 0.05 | level differs by 1.0 dB low row, 4.1 dB high row
+
+=== east: look 1 = all simulator repairs since 10:36 together, look 2 = before them
+G503 east, two seeds. Error of ONE look = half the power of the difference, against the echo itself
+  low row, -0.2 to 0.2 m deep: error -38.2 dB
+  low row, 1 to 4 m deep: error -13.4 dB
+  low row, 4 to 10 m deep: error -5.7 dB
+  high row, -0.2 to 0.2 m deep: error -37.3 dB
+  high row, 1 to 4 m deep: error -8.9 dB
+  high row, 4 to 10 m deep: error -3.3 dB
+cleaned | without band features | learned on ['G502']
+  under 4 m: 60 true places, found by look 1 0.02, look 2 0.02, both 0.02, neither 0.98 | of the 59 missed by look 1, look 2 finds 0.00 | level differs by 0.6 dB low row, 2.7 dB high row
+     only in look 1 0.00, only in look 2 0.00 | places along/deep in m, only 1: none | only 2: none
+  4 m and deeper: 150 true places, found by look 1 0.36, look 2 0.35, both 0.33, neither 0.61 | of the 96 missed by look 1, look 2 finds 0.04 | level differs by 2.2 dB low row, 1.5 dB high row
+     only in look 1 0.03, only in look 2 0.03 | places along/deep in m, only 1: 5.2/6.7, 6.8/5.8, 7.2/6.7 | only 2: 6.8/6.8, 8.8/5.0, 10.2/4.9, 10.8/4.9
+  all: 210 true places, found by look 1 0.20, look 2 0.20, both 0.19, neither 0.78 | of the 167 missed by look 1, look 2 finds 0.02 | level differs by 1.9 dB low row, 1.9 dB high row

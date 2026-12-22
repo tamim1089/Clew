@@ -1,0 +1,9 @@
+G501 front to back: shown 0.52 of 22.9 m; drawn 13.2 m = 12.0 on a wall, 1.2 across a doorway, 0.0 where nothing stands (0.00); 0.41 of 2.9 m doorway covered
+G502 front to back: shown 0.74 of 11.2 m; drawn 9.5 m = 8.3 on a wall, 1.2 across a doorway, 0.0 where nothing stands (0.00); 0.67 of 1.8 m doorway covered
+G503 front to back: shown 0.50 of 29.9 m; drawn 16.9 m = 15.0 on a wall, 1.9 across a doorway, 0.0 where nothing stands (0.00); 0.47 of 4.0 m doorway covered
+G503 left to right: shown 0.81 of 14.4 m; drawn 19.8 m = 12.0 on a wall, 7.8 across a doorway, 0.0 where nothing stands (0.00); 0.96 of 6.7 m doorway covered
+G503 BOTH: shown 0.60 of 44.3 m; drawn 36.7 m: across doorways 0.26, nothing there 0.00
+G504 front to back: shown 0.80 of 20.8 m; drawn 23.1 m = 16.6 on a wall, 3.4 across a doorway, 3.1 where nothing stands (0.13); 0.83 of 4.1 m doorway covered
+G504 left to right: shown 0.35 of 24.5 m; drawn 14.3 m = 8.5 on a wall, 3.4 across a doorway, 2.4 where nothing stands (0.17); 0.63 of 5.4 m doorway covered
+G504 BOTH: shown 0.55 of 45.3 m; drawn 37.4 m: across doorways 0.18, nothing there 0.15
+G505 front to back: shown 0.55 of 23.9 m; drawn 17.7 m = 14.9 on a wall, 1.8 across a doorway, 1.0 where nothing stands (0.06); 0.49 of 3.7 m doorway covered

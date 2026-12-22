@@ -1,0 +1,4 @@
+# order on the card: stop my west side edge test (97645) if it still runs, step 2 first, the count over the image peaks after it
+date +%T; p=97645; if ps -o args= -p $p | grep -q "people_v4_tones.py /content/p4r/tones/west.npz"; then kill $p; echo "stopped my west side test $p"; else echo "west side test $p is not running any more"; fi
+for q in $(pgrep -f "cpu_jobs/.*people_sill\.sh"); do for c in $(pgrep -P $q); do ps -o args= -p $c | grep -q "people_v4_sill.py" && { kill $c; echo "stopped my waiting count $c"; }; done; kill $q 2>/dev/null && echo "stopped its script $q"; done
+sleep 8; nvidia-smi --query-compute-apps=pid,used_memory --format=csv,noheader; for q in $(pgrep -f "people_v4|flock /content/gpu_test.lock"); do echo "$q $(ps -o etimes=,args= -p $q | cut -c1-110)"; done; ls -la /content/p4s2 | tail -4; echo END

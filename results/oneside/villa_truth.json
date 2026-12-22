@@ -1,0 +1,722 @@
+{
+ "walls": [
+  {
+   "name": "facade",
+   "axis": "x",
+   "at": 0.0,
+   "a": 0.0,
+   "b": 15.0,
+   "z": [
+    0,
+    7
+   ],
+   "t": 0.2,
+   "mat": "hollow_block",
+   "doors": [
+    [
+     7.2,
+     8.3
+    ]
+   ],
+   "windows": [
+    [
+     1.5,
+     4.5,
+     1.0,
+     2.2,
+     "itu_glass"
+    ],
+    [
+     11.5,
+     13.5,
+     1.0,
+     2.2,
+     "lowe"
+    ],
+    [
+     2.0,
+     4.0,
+     4.5,
+     5.7,
+     "itu_glass"
+    ],
+    [
+     10.5,
+     12.5,
+     4.5,
+     5.7,
+     "lowe"
+    ]
+   ]
+  },
+  {
+   "name": "back",
+   "axis": "x",
+   "at": 12.0,
+   "a": 0.0,
+   "b": 15.0,
+   "z": [
+    0,
+    7
+   ],
+   "t": 0.2,
+   "mat": "hollow_block",
+   "doors": [],
+   "windows": []
+  },
+  {
+   "name": "west",
+   "axis": "y",
+   "at": 0.0,
+   "a": 0.0,
+   "b": 12.0,
+   "z": [
+    0,
+    7
+   ],
+   "t": 0.2,
+   "mat": "hollow_block",
+   "doors": [],
+   "windows": []
+  },
+  {
+   "name": "east",
+   "axis": "y",
+   "at": 15.0,
+   "a": 0.0,
+   "b": 12.0,
+   "z": [
+    0,
+    7
+   ],
+   "t": 0.2,
+   "mat": "hollow_block",
+   "doors": [],
+   "windows": []
+  },
+  {
+   "name": "g_y5",
+   "axis": "x",
+   "at": 5.0,
+   "a": 0.0,
+   "b": 15.0,
+   "z": [
+    0,
+    3.5
+   ],
+   "t": 0.1,
+   "mat": "hollow_block",
+   "doors": [
+    [
+     2.0,
+     3.0
+    ],
+    [
+     7.0,
+     8.6
+    ],
+    [
+     12.0,
+     13.0
+    ]
+   ],
+   "windows": []
+  },
+  {
+   "name": "g_x6",
+   "axis": "y",
+   "at": 6.0,
+   "a": 0.0,
+   "b": 5.0,
+   "z": [
+    0,
+    3.5
+   ],
+   "t": 0.1,
+   "mat": "hollow_block",
+   "doors": [
+    [
+     3.6,
+     4.6
+    ]
+   ],
+   "windows": []
+  },
+  {
+   "name": "g_x10",
+   "axis": "y",
+   "at": 10.0,
+   "a": 0.0,
+   "b": 5.0,
+   "z": [
+    0,
+    3.5
+   ],
+   "t": 0.1,
+   "mat": "hollow_block",
+   "doors": [
+    [
+     1.5,
+     2.4
+    ]
+   ],
+   "windows": []
+  },
+  {
+   "name": "g_x10b",
+   "axis": "y",
+   "at": 10.0,
+   "a": 5.0,
+   "b": 12.0,
+   "z": [
+    0,
+    3.5
+   ],
+   "t": 0.1,
+   "mat": "hollow_block",
+   "doors": [
+    [
+     8.0,
+     9.0
+    ]
+   ],
+   "windows": []
+  },
+  {
+   "name": "f_y6",
+   "axis": "x",
+   "at": 6.0,
+   "a": 0.0,
+   "b": 15.0,
+   "z": [
+    3.5,
+    7.0
+   ],
+   "t": 0.1,
+   "mat": "hollow_block",
+   "doors": [
+    [
+     3.0,
+     4.0
+    ],
+    [
+     8.0,
+     9.0
+    ],
+    [
+     12.5,
+     13.5
+    ]
+   ],
+   "windows": []
+  },
+  {
+   "name": "f_x5",
+   "axis": "y",
+   "at": 5.0,
+   "a": 0.0,
+   "b": 6.0,
+   "z": [
+    3.5,
+    7.0
+   ],
+   "t": 0.1,
+   "mat": "hollow_block",
+   "doors": [],
+   "windows": []
+  },
+  {
+   "name": "f_x10",
+   "axis": "y",
+   "at": 10.0,
+   "a": 0.0,
+   "b": 6.0,
+   "z": [
+    3.5,
+    7.0
+   ],
+   "t": 0.1,
+   "mat": "hollow_block",
+   "doors": [],
+   "windows": []
+  },
+  {
+   "name": "f_x7.5",
+   "axis": "y",
+   "at": 7.5,
+   "a": 6.0,
+   "b": 12.0,
+   "z": [
+    3.5,
+    7.0
+   ],
+   "t": 0.1,
+   "mat": "hollow_block",
+   "doors": [],
+   "windows": []
+  }
+ ],
+ "boundary": {
+  "name": "boundary",
+  "axis": "x",
+  "at": -2.0,
+  "a": -4.0,
+  "b": 19.0,
+  "z": [
+   0,
+   2.5
+  ],
+  "t": 0.2,
+  "mat": "hollow_block",
+  "doors": [],
+  "windows": []
+ },
+ "slabs": [
+  {
+   "name": "slab1",
+   "z": 3.5,
+   "rects": [
+    [
+     0,
+     15,
+     0,
+     12
+    ]
+   ],
+   "hole": [
+    8.4,
+    10.0,
+    0.4,
+    4.6
+   ]
+  },
+  {
+   "name": "roof",
+   "z": 7.0,
+   "rects": [
+    [
+     0,
+     15,
+     0,
+     12
+    ]
+   ],
+   "hole": null
+  }
+ ],
+ "columns": [
+  [
+   0.0,
+   0.0
+  ],
+  [
+   5.0,
+   0.0
+  ],
+  [
+   10.0,
+   0.0
+  ],
+  [
+   15.0,
+   0.0
+  ],
+  [
+   0.0,
+   12.0
+  ],
+  [
+   5.0,
+   12.0
+  ],
+  [
+   10.0,
+   12.0
+  ],
+  [
+   15.0,
+   12.0
+  ]
+ ],
+ "stairs": {
+  "x": [
+   8.4,
+   10.0
+  ],
+  "y0": 0.6,
+  "n": 14,
+  "run": 0.28,
+  "rise": 0.25
+ },
+ "furniture": [
+  {
+   "name": "majlis_sofa_long",
+   "box": [
+    0.4,
+    5.6,
+    4.0,
+    4.8,
+    0.0,
+    0.8
+   ],
+   "mat": "sofa",
+   "cls": "sofa"
+  },
+  {
+   "name": "majlis_sofa_side",
+   "box": [
+    0.3,
+    1.1,
+    0.6,
+    3.9,
+    0.0,
+    0.8
+   ],
+   "mat": "sofa",
+   "cls": "sofa"
+  },
+  {
+   "name": "majlis_table",
+   "box": [
+    2.2,
+    3.8,
+    2.2,
+    3.0,
+    0.4,
+    0.45
+   ],
+   "mat": "itu_wood",
+   "cls": "table"
+  },
+  {
+   "name": "majlis_tv",
+   "box": [
+    5.8,
+    5.86,
+    1.5,
+    3.0,
+    1.0,
+    1.8
+   ],
+   "mat": "itu_metal",
+   "cls": "metal"
+  },
+  {
+   "name": "maid_bed",
+   "box": [
+    11.0,
+    13.0,
+    3.0,
+    4.9,
+    0.0,
+    0.5
+   ],
+   "mat": "mattress",
+   "cls": "bed"
+  },
+  {
+   "name": "maid_wardrobe",
+   "box": [
+    13.4,
+    14.8,
+    0.3,
+    1.9,
+    0.0,
+    2.2
+   ],
+   "mat": "itu_chipboard",
+   "cls": "wardrobe"
+  },
+  {
+   "name": "washing_machine",
+   "box": [
+    10.3,
+    10.9,
+    0.3,
+    0.9,
+    0.0,
+    0.85
+   ],
+   "mat": "itu_metal",
+   "cls": "metal"
+  },
+  {
+   "name": "dining_table",
+   "box": [
+    2.0,
+    4.5,
+    8.0,
+    9.5,
+    0.72,
+    0.76
+   ],
+   "mat": "itu_wood",
+   "cls": "table"
+  },
+  {
+   "name": "chair_metal_1",
+   "box": [
+    2.3,
+    2.75,
+    7.4,
+    7.85,
+    0.0,
+    0.9
+   ],
+   "mat": "itu_metal",
+   "cls": "metal"
+  },
+  {
+   "name": "chair_metal_2",
+   "box": [
+    3.6,
+    4.05,
+    9.65,
+    10.1,
+    0.0,
+    0.9
+   ],
+   "mat": "itu_metal",
+   "cls": "metal"
+  },
+  {
+   "name": "living_sofa",
+   "box": [
+    6.0,
+    9.0,
+    10.8,
+    11.7,
+    0.0,
+    0.8
+   ],
+   "mat": "sofa",
+   "cls": "sofa"
+  },
+  {
+   "name": "bookshelf",
+   "box": [
+    0.3,
+    0.7,
+    6.0,
+    8.5,
+    0.0,
+    2.0
+   ],
+   "mat": "itu_wood",
+   "cls": "wardrobe"
+  },
+  {
+   "name": "fridge",
+   "box": [
+    14.0,
+    14.8,
+    10.8,
+    11.6,
+    0.0,
+    1.8
+   ],
+   "mat": "itu_metal",
+   "cls": "metal"
+  },
+  {
+   "name": "oven",
+   "box": [
+    12.0,
+    12.6,
+    11.3,
+    11.9,
+    0.0,
+    0.9
+   ],
+   "mat": "itu_metal",
+   "cls": "metal"
+  },
+  {
+   "name": "kitchen_island",
+   "box": [
+    11.5,
+    13.5,
+    7.5,
+    8.5,
+    0.0,
+    0.9
+   ],
+   "mat": "itu_marble",
+   "cls": "table"
+  },
+  {
+   "name": "bed_up_1",
+   "box": [
+    1.0,
+    3.0,
+    3.6,
+    5.6,
+    3.5,
+    4.0
+   ],
+   "mat": "mattress",
+   "cls": "bed"
+  },
+  {
+   "name": "wardrobe_up_1",
+   "box": [
+    3.4,
+    4.8,
+    0.3,
+    0.9,
+    3.5,
+    5.7
+   ],
+   "mat": "itu_chipboard",
+   "cls": "wardrobe"
+  },
+  {
+   "name": "bed_up_2",
+   "box": [
+    11.5,
+    13.5,
+    3.6,
+    5.6,
+    3.5,
+    4.0
+   ],
+   "mat": "mattress",
+   "cls": "bed"
+  }
+ ],
+ "people": [
+  {
+   "name": "P1_standing_majlis",
+   "box": [
+    2.8,
+    3.2,
+    1.1,
+    1.35,
+    0.0,
+    1.75
+   ],
+   "cls": "human",
+   "move": [
+    0,
+    0.005,
+    0
+   ]
+  },
+  {
+   "name": "P2_walking_living",
+   "box": [
+    6.3,
+    6.7,
+    7.4,
+    7.65,
+    0.0,
+    1.7
+   ],
+   "cls": "human",
+   "move": [
+    0.05,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "P3_lying_maid_bed",
+   "box": [
+    11.2,
+    12.9,
+    3.6,
+    3.95,
+    0.5,
+    0.75
+   ],
+   "cls": "human",
+   "move": [
+    0,
+    0,
+    0.005
+   ]
+  },
+  {
+   "name": "P4_standing_up",
+   "box": [
+    7.0,
+    7.4,
+    2.5,
+    2.75,
+    3.5,
+    5.2
+   ],
+   "cls": "human",
+   "move": [
+    0,
+    0.005,
+    0
+   ]
+  },
+  {
+   "name": "cat_living",
+   "box": [
+    2.8,
+    3.25,
+    6.0,
+    6.15,
+    0.0,
+    0.25
+   ],
+   "cls": "animal",
+   "move": [
+    0,
+    0.03,
+    0
+   ]
+  }
+ ],
+ "shoes": [
+  {
+   "name": "shoes_hall",
+   "box": [
+    7.3,
+    7.6,
+    0.5,
+    0.8,
+    0.0,
+    0.12
+   ],
+   "mat": "leather",
+   "cls": "object"
+  }
+ ],
+ "walk_y": -3.0,
+ "hollow_block": {
+  "eps": 3.5,
+  "sigma_c": 0.0543,
+  "sigma_d": 0.268
+ },
+ "custom_materials": {
+  "human": [
+   50.0,
+   1.5,
+   0.25
+  ],
+  "sofa": [
+   1.6,
+   0.005,
+   0.1
+  ],
+  "mattress": [
+   2.5,
+   0.3,
+   0.2
+  ],
+  "leather": [
+   3.0,
+   0.01,
+   0.01
+  ],
+  "lowe": [
+   6.0,
+   2000.0,
+   1e-05
+  ]
+ }
+}

@@ -1,0 +1,87 @@
+bodies 324, spots 32, floors 108, half found at summed echo 82; counted found {'standing': 73, 'sitting': 12, 'lying': 3}
+
+=== p = 1.0 (breathing stays in step) ===
+today: 32 places x 120 s                     standing 0.70 [0.57,0.82] sitting 0.07 [0.02,0.17] lying 0.03 [0.00,0.10] | recorded false marks kept 0.39/house
+   two rounds, 50 % first, 1 suspects, 0 false hints standing 0.81 [0.72,0.88] sitting 0.16 [0.07,0.27] lying 0.05 [0.01,0.12] | recorded false marks kept 0.35/house
+   two rounds, 50 % first, 3 suspects, 0 false hints standing 0.79 [0.70,0.87] sitting 0.14 [0.06,0.25] lying 0.04 [0.00,0.11] | recorded false marks kept 0.36/house
+   two rounds, 50 % first, 3 suspects, 6 false hints standing 0.73 [0.61,0.83] sitting 0.09 [0.03,0.18] lying 0.03 [0.00,0.10] | recorded false marks kept 0.37/house
+   two rounds, 25 % first, 3 suspects, 0 false hints standing 0.79 [0.69,0.86] sitting 0.15 [0.06,0.26] lying 0.05 [0.00,0.12] | recorded false marks kept 0.31/house
+1.0 m: 32 places x 120 s                     standing 0.83 [0.73,0.91] sitting 0.22 [0.12,0.34] lying 0.04 [0.00,0.11] | recorded false marks kept 0.39/house
+   two rounds, 50 % first, 1 suspects, 0 false hints standing 0.89 [0.83,0.94] sitting 0.34 [0.22,0.46] lying 0.09 [0.03,0.18] | recorded false marks kept 0.35/house
+   two rounds, 50 % first, 3 suspects, 0 false hints standing 0.88 [0.81,0.93] sitting 0.37 [0.24,0.50] lying 0.08 [0.02,0.16] | recorded false marks kept 0.36/house
+   two rounds, 50 % first, 3 suspects, 6 false hints standing 0.84 [0.74,0.91] sitting 0.24 [0.14,0.36] lying 0.04 [0.00,0.11] | recorded false marks kept 0.37/house
+   two rounds, 25 % first, 3 suspects, 0 false hints standing 0.88 [0.82,0.94] sitting 0.40 [0.26,0.54] lying 0.08 [0.02,0.15] | recorded false marks kept 0.32/house
+8 receivers (+9 dB): 32 places x 120 s       standing 0.95 [0.92,0.98] sitting 0.35 [0.24,0.48] lying 0.15 [0.06,0.25] | recorded false marks kept 0.39/house
+   two rounds, 50 % first, 1 suspects, 0 false hints standing 0.97 [0.95,0.99] sitting 0.50 [0.39,0.62] lying 0.30 [0.18,0.43] | recorded false marks kept 0.35/house
+   two rounds, 50 % first, 3 suspects, 0 false hints standing 0.97 [0.96,0.99] sitting 0.53 [0.42,0.66] lying 0.31 [0.19,0.45] | recorded false marks kept 0.35/house
+   two rounds, 50 % first, 3 suspects, 6 false hints standing 0.96 [0.93,0.98] sitting 0.39 [0.27,0.52] lying 0.18 [0.09,0.30] | recorded false marks kept 0.36/house
+   two rounds, 25 % first, 3 suspects, 0 false hints standing 0.97 [0.95,0.98] sitting 0.54 [0.42,0.67] lying 0.32 [0.19,0.47] | recorded false marks kept 0.29/house
+1.0 m + 8 receivers: 32 places x 120 s       standing 0.99 [0.98,1.00] sitting 0.61 [0.48,0.74] lying 0.25 [0.14,0.36] | recorded false marks kept 0.39/house
+   two rounds, 50 % first, 1 suspects, 0 false hints standing 0.98 [0.97,0.99] sitting 0.71 [0.60,0.81] lying 0.43 [0.30,0.55] | recorded false marks kept 0.35/house
+   two rounds, 50 % first, 3 suspects, 0 false hints standing 0.99 [0.98,0.99] sitting 0.73 [0.62,0.84] lying 0.46 [0.32,0.59] | recorded false marks kept 0.35/house
+   two rounds, 50 % first, 3 suspects, 6 false hints standing 0.99 [0.98,0.99] sitting 0.63 [0.50,0.76] lying 0.29 [0.18,0.41] | recorded false marks kept 0.36/house
+   two rounds, 25 % first, 3 suspects, 0 false hints standing 0.98 [0.97,0.99] sitting 0.73 [0.62,0.84] lying 0.47 [0.32,0.61] | recorded false marks kept 0.31/house
+
+=== p = 0.5 (energy detector) ===
+today: 32 places x 120 s                     standing 0.70 [0.57,0.82] sitting 0.07 [0.02,0.17] lying 0.03 [0.00,0.10] | recorded false marks kept 0.39/house
+   two rounds, 50 % first, 1 suspects, 0 false hints standing 0.75 [0.64,0.84] sitting 0.12 [0.04,0.22] lying 0.04 [0.00,0.11] | recorded false marks kept 0.37/house
+   two rounds, 50 % first, 3 suspects, 0 false hints standing 0.74 [0.62,0.83] sitting 0.10 [0.03,0.20] lying 0.04 [0.00,0.10] | recorded false marks kept 0.38/house
+   two rounds, 50 % first, 3 suspects, 6 false hints standing 0.71 [0.59,0.82] sitting 0.08 [0.02,0.18] lying 0.03 [0.00,0.10] | recorded false marks kept 0.38/house
+   two rounds, 25 % first, 3 suspects, 0 false hints standing 0.75 [0.63,0.84] sitting 0.11 [0.04,0.21] lying 0.04 [0.00,0.10] | recorded false marks kept 0.36/house
+1.0 m: 32 places x 120 s                     standing 0.83 [0.73,0.91] sitting 0.22 [0.12,0.34] lying 0.04 [0.00,0.11] | recorded false marks kept 0.39/house
+   two rounds, 50 % first, 1 suspects, 0 false hints standing 0.86 [0.78,0.92] sitting 0.28 [0.17,0.41] lying 0.05 [0.01,0.12] | recorded false marks kept 0.37/house
+   two rounds, 50 % first, 3 suspects, 0 false hints standing 0.85 [0.76,0.92] sitting 0.28 [0.17,0.41] lying 0.05 [0.01,0.12] | recorded false marks kept 0.37/house
+   two rounds, 50 % first, 3 suspects, 6 false hints standing 0.83 [0.73,0.91] sitting 0.23 [0.13,0.35] lying 0.04 [0.00,0.11] | recorded false marks kept 0.38/house
+   two rounds, 25 % first, 3 suspects, 0 false hints standing 0.84 [0.76,0.91] sitting 0.30 [0.19,0.43] lying 0.05 [0.01,0.12] | recorded false marks kept 0.36/house
+8 receivers (+9 dB): 32 places x 120 s       standing 0.95 [0.92,0.98] sitting 0.35 [0.24,0.48] lying 0.15 [0.06,0.25] | recorded false marks kept 0.39/house
+   two rounds, 50 % first, 1 suspects, 0 false hints standing 0.96 [0.94,0.98] sitting 0.43 [0.31,0.56] lying 0.23 [0.12,0.34] | recorded false marks kept 0.37/house
+   two rounds, 50 % first, 3 suspects, 0 false hints standing 0.96 [0.94,0.98] sitting 0.43 [0.31,0.56] lying 0.22 [0.11,0.33] | recorded false marks kept 0.37/house
+   two rounds, 50 % first, 3 suspects, 6 false hints standing 0.96 [0.93,0.98] sitting 0.37 [0.26,0.50] lying 0.16 [0.07,0.27] | recorded false marks kept 0.38/house
+   two rounds, 25 % first, 3 suspects, 0 false hints standing 0.96 [0.94,0.98] sitting 0.45 [0.33,0.58] lying 0.24 [0.13,0.37] | recorded false marks kept 0.35/house
+1.0 m + 8 receivers: 32 places x 120 s       standing 0.99 [0.98,1.00] sitting 0.61 [0.48,0.74] lying 0.25 [0.14,0.36] | recorded false marks kept 0.39/house
+   two rounds, 50 % first, 1 suspects, 0 false hints standing 0.99 [0.98,1.00] sitting 0.67 [0.55,0.78] lying 0.35 [0.22,0.47] | recorded false marks kept 0.38/house
+   two rounds, 50 % first, 3 suspects, 0 false hints standing 0.99 [0.98,1.00] sitting 0.67 [0.55,0.79] lying 0.34 [0.22,0.47] | recorded false marks kept 0.38/house
+   two rounds, 50 % first, 3 suspects, 6 false hints standing 0.99 [0.98,1.00] sitting 0.62 [0.49,0.75] lying 0.28 [0.16,0.39] | recorded false marks kept 0.38/house
+   two rounds, 25 % first, 3 suspects, 0 false hints standing 0.98 [0.97,0.99] sitting 0.68 [0.56,0.80] lying 0.37 [0.24,0.50] | recorded false marks kept 0.35/house
+
+
+=== the officer's wait, joined rule (crow_wait.py, calculated): share found standing/sitting/lying; sitting still awake, 9.6 shifts an hour, steady radar, same threshold ===
+today
+   4 min, round 1, 4 places heard              0.16/0.02/0.00   without the shift 0.15/0.00/0.00
+   8 min, round 1, 8 places heard              0.22/0.04/0.00   without the shift 0.20/0.00/0.00
+  16 min, round 1, 16 places heard             0.32/0.05/0.02   without the shift 0.30/0.01/0.00
+  24 min, round 1, 24 places heard             0.51/0.10/0.04   without the shift 0.48/0.05/0.03
+  32 min, round 1, 32 places heard             0.62/0.12/0.05   without the shift 0.60/0.05/0.03
+  40 min, round 2, 1 of 4 places stayed at     0.76/0.23/0.12   without the shift 0.74/0.12/0.04
+  48 min, round 2, 2 of 4 places stayed at     0.79/0.27/0.14   without the shift 0.78/0.14/0.04
+  56 min, round 2, 3 of 4 places stayed at     0.81/0.29/0.16   without the shift 0.79/0.14/0.04
+  64 min, round 2, 4 of 4 places stayed at     0.84/0.36/0.20   without the shift 0.82/0.17/0.05
+1.0 m + 8 receivers
+   4 min, round 1, 4 places heard              0.36/0.20/0.04   without the shift 0.35/0.18/0.01
+   8 min, round 1, 8 places heard              0.50/0.24/0.08   without the shift 0.49/0.20/0.02
+  16 min, round 1, 16 places heard             0.68/0.37/0.17   without the shift 0.67/0.30/0.06
+  24 min, round 1, 24 places heard             0.92/0.54/0.24   without the shift 0.91/0.42/0.10
+  32 min, round 1, 32 places heard             0.97/0.63/0.30   without the shift 0.96/0.48/0.12
+  40 min, round 2, 1 of 4 places stayed at     0.98/0.78/0.55   without the shift 0.97/0.65/0.35
+  48 min, round 2, 2 of 4 places stayed at     0.98/0.81/0.60   without the shift 0.97/0.67/0.39
+  56 min, round 2, 3 of 4 places stayed at     0.98/0.83/0.62   without the shift 0.97/0.68/0.40
+  64 min, round 2, 4 of 4 places stayed at     0.98/0.87/0.71   without the shift 0.98/0.74/0.47
+How to read it: one radar, one receiver place at a time. Round 1 is 60 s at each of 32 places. Round 2 is 480 s at each of the 4 places that sounded most like someone. 64 minutes in all, the same as today's 32 places of 120 s. Stopping early gives the row you are on.
+Steps where the officer gains most: the last quarter of round 1 (16 to 32 minutes) and the first place stayed at in round 2 (40 minutes).
+Not said by these numbers: a drifting radar loses most of the shift gain; shift rate is from typing adults; calculated from simulated echoes, not measured.
+
+Correction 22:55: the table above weighs a posture shift as 1. Owl (22:47) calculated the detector's weight as 0.43. Read the two tables below instead for any column with a shift.
+
+=== three kits, joined rule (crow_three.py, calculated, simulated echoes): share found standing/sitting/lying; shift weight 0.43; sitting still awake, 9.6 shifts an hour; steady radar ===
+  1.0 m from the wall | 1 radar                    | 16 min total (15 s at 32 places, then 120 s at 4) | 0.76/0.24/0.05 | without the shift 0.76/0.19/0.03
+  1.0 m from the wall | 1 radar                    | 32 min total (30 s at 32 places, then 240 s at 4) | 0.84/0.39/0.10 | without the shift 0.83/0.29/0.04
+  1.0 m from the wall | 2 radars                   | 16 min total (30 s at 32 places, then 240 s at 4) | 0.84/0.38/0.10 | without the shift 0.83/0.29/0.04
+  1.0 m from the wall | 2 radars                   | 32 min total (60 s at 32 places, then 480 s at 4) | 0.90/0.53/0.23 | without the shift 0.89/0.39/0.09
+  1.0 m from the wall | 2 radars, 8 receivers each | 16 min total (30 s at 32 places, then 240 s at 4) | 0.97/0.71/0.46 | without the shift 0.97/0.63/0.34
+  1.0 m from the wall | 2 radars, 8 receivers each | 32 min total (60 s at 32 places, then 480 s at 4) | 0.98/0.83/0.65 | without the shift 0.98/0.74/0.47
+check of the weight, 2 radars 32 min, one receiver: old weight 1.0 gives 0.91/0.59/0.30
+Read with care: rows under 120 s a place assume the score grows in step with time, which was not checked on the detector at 15 or 30 s. Walking and set-up time between places is not counted, so 32 places in 8 minutes with one radar is not something a person can carry out.
+
+The 64 minute table again with the shift weight at 0.43 (same script, one radar at today's distance, or one radar at 1.0 m with 8 receivers):
+today: 16 min 0.31/0.03/0.01, 32 min 0.61/0.08/0.04, 40 min 0.75/0.19/0.08, 64 min 0.83/0.29/0.14
+1.0 m + 8 receivers: 16 min 0.68/0.34/0.13, 32 min 0.96/0.58/0.24, 40 min 0.97/0.74/0.49, 64 min 0.98/0.84/0.65

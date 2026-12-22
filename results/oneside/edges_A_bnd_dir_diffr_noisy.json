@@ -1,0 +1,14 @@
+{
+ "status": "simulated",
+ "case": "A_bnd_dir_diffr",
+ "rounds": [],
+ "edges": [],
+ "edges_near_true_edge_0p3m": NaN,
+ "settings": {
+  "ROUNDS": 0,
+  "PER_ROUND": 40,
+  "GAIN": 0.7,
+  "CF_EDGE": 0.002
+ },
+ "runtime_s": 0
+}

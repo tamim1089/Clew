@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clew: inside view</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #14130f; color: #f2efe6; font: 16px/1.35 -apple-system, "Helvetica Neue", Arial, sans-serif; overflow: hidden; }
+  #view { position: fixed; inset: 0; }
+  #hud { position: fixed; left: 16px; top: calc(12px + env(safe-area-inset-top)); right: 16px; pointer-events: none; }
+  #next { font-size: clamp(20px, 5.2vw, 26px); font-weight: 600; letter-spacing: -0.01em; }
+  #status { font-size: 17px; margin-top: 4px; }
+  #foot { position: fixed; left: 16px; right: 16px; bottom: calc(10px + env(safe-area-inset-bottom)); display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; font-size: 13px; pointer-events: none; }
+  .scale { font-size: 12px; color: #f2efe6; }
+  #hud, #foot, .scale { text-shadow: 0 0 3px #14130f, 0 0 3px #14130f, 0 0 2px #14130f; }
+  .tag { font-size: 15px; font-weight: 600; color: #f2efe6; background: #14130f; padding: 1px 6px; border: 1px solid #e8542f; border-radius: 4px; white-space: nowrap; }
+  .tag.animal { border-color: #f2b33d; }
+  #key { text-align: right; }
+  #key b { font-weight: 600; }
+  #floors { position: fixed; right: 16px; top: calc(12px + env(safe-area-inset-top)); display: none; }
+  #floors button { font: 600 16px/1 -apple-system, "Helvetica Neue", Arial, sans-serif; min-height: 44px; padding: 0 16px; color: #f2efe6; background: #14130f; border: 1px solid #f2efe6; }
+  #floors button[aria-pressed="true"] { background: #f2efe6; color: #14130f; }
+  #floors button + button { border-left: 0; }
+  @media (max-width: 600px) { #floors { right: auto; left: 16px; top: calc(96px + env(safe-area-inset-top)); } #foot { flex-direction: column-reverse; align-items: flex-start; gap: 8px; } #key { text-align: left; } }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="view"></div>
+<div id="hud"><div id="next">Waiting for the radar</div><div id="status"></div></div>
+<div id="foot"><div id="note"></div><div id="key"></div></div>
+<div id="floors" role="group" aria-label="Floor"><button data-f="0" aria-pressed="true">Ground floor</button><button data-f="1" aria-pressed="false">First floor</button></div>
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { CSS2DRenderer, CSS2DObject } from "three/addons/renderers/CSS2DRenderer.js";
+
+const CUT = 1.1;   // walls drawn waist-high (cut-away), so people inside stand out above them
+const PERSON = 0xe8542f, ANIMAL = 0xf2b33d, WALL = 0xd9d3c3, GLASS = 0x6fa8dc, GROUND = 0x24221c;
+const host = document.getElementById("view");
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); host.appendChild(renderer.domElement);
+const labels = new CSS2DRenderer(); labels.domElement.style.position = "fixed"; labels.domElement.style.inset = "0";
+labels.domElement.style.pointerEvents = "none"; host.appendChild(labels.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x14130f);
+const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 200);
+const controls = new OrbitControls(camera, renderer.domElement);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x444033, 2.2));
+const sun = new THREE.DirectionalLight(0xffffff, 1.4); sun.position.set(-10, 20, 12); scene.add(sun);
+
+// radar frame (x along the street, y into the house, z up) -> three.js (x, z up, -y)
+const P = (x, y, z = 0) => new THREE.Vector3(x, z, -y);
+let dynamic = new THREE.Group(); scene.add(dynamic);
+
+function box(x0, y0, x1, y1, z0, z1, t, color, opts = {}) {
+  const len = Math.hypot(x1 - x0, y1 - y0); if (len < 0.05) return null;
+  const g = new THREE.BoxGeometry(len, z1 - z0, t);
+  const m = new THREE.MeshLambertMaterial({ color, transparent: !!opts.alpha, opacity: opts.alpha ?? 1 });
+  const mesh = new THREE.Mesh(g, m);
+  mesh.position.copy(P((x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2));
+  mesh.rotation.y = Math.atan2(y1 - y0, x1 - x0);
+  if (opts.edges) mesh.add(new THREE.LineSegments(new THREE.EdgesGeometry(g), new THREE.LineBasicMaterial({ color: opts.edges })));
+  return mesh;
+}
+
+function tag(text, cls, pos) {
+  const d = document.createElement("div"); d.className = "tag " + cls; d.textContent = text;
+  const o = new CSS2DObject(d); o.position.copy(pos); return o;
+}
+
+// radar dots: every image cell at its true position; colour by what it is, brightness and size by strength
+const q0 = new URLSearchParams(location.search);
+const DOT_RGB = [[0.95, 0.94, 0.90], [1.0, 0.36, 0.18], [0.44, 0.70, 0.95]];   // wall echo, motion, corner
+const dotMat = new THREE.ShaderMaterial({
+  uniforms: { scale: { value: 1 }, zlo: { value: -1 }, zhi: { value: 3.5 } },
+  vertexShader: `attribute float lvl; attribute vec3 rgb; varying vec3 c; uniform float scale, zlo, zhi;
+    void main() { vec4 mv = modelViewMatrix * vec4(position, 1.0); gl_Position = projectionMatrix * mv;
+      if (position.y < zlo || position.y >= zhi) gl_Position = vec4(2.0, 2.0, 2.0, 1.0);   // other floor: off screen
+      c = rgb * (0.22 + 0.78 * lvl); gl_PointSize = max(1.5, scale * (0.025 + 0.035 * lvl) / -mv.z); }`,
+  fragmentShader: `varying vec3 c; void main() { vec2 d = gl_PointCoord - 0.5; if (dot(d, d) > 0.25) discard; gl_FragColor = vec4(c, 1.0); }`,
+});
+const dotCache = {};
+async function dots(file) {
+  if (!dotCache[file]) {
+    const a = new Float32Array(await (await fetch(`data/${file}`, { cache: "no-store" })).arrayBuffer()), n = a.length / 5;
+    const pos = new Float32Array(3 * n), lvl = new Float32Array(n), rgb = new Float32Array(3 * n);
+    for (let i = 0; i < n; i++) {
+      const x = a[5 * i], y = a[5 * i + 1], z = a[5 * i + 2], k = a[5 * i + 4] | 0;
+      pos[3 * i] = x; pos[3 * i + 1] = z; pos[3 * i + 2] = -y; lvl[i] = a[5 * i + 3];
+      rgb.set(DOT_RGB[k], 3 * i);
+    }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute("position", new THREE.BufferAttribute(pos, 3)); g.setAttribute("lvl", new THREE.BufferAttribute(lvl, 1));
+    g.setAttribute("rgb", new THREE.BufferAttribute(rgb, 3));
+    dotCache[file] = new THREE.Points(g, dotMat);
+  }
+  return dotCache[file];
+}
+
+async function draw(s) {
+  if (s.dots) return drawDots(s);
+  scene.remove(dynamic); dynamic.traverse(o => { if (o.element) o.element.remove(); }); dynamic = new THREE.Group(); scene.add(dynamic);
+  const H = s.floor_h, depth = Math.max(...s.walls.filter(w => w.kind === "back").map(w => w.y0), 12), seen = s.scanned_to_x;
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(15, depth), new THREE.MeshLambertMaterial({ color: GROUND }));
+  ground.rotation.x = -Math.PI / 2; ground.position.copy(P(7.5, depth / 2, -0.01)); dynamic.add(ground);
+  // walls: the scanned part solid, the part ahead of the officer as a faint outline
+  const opens = s.facade_openings.slice().sort((a, b) => a.x0 - b.x0);
+  for (const w of s.walls) {
+    const t = (w.kind === "facing" || w.kind === "side") ? 0.12 : 0.2;
+    if (w.kind === "facade") {                       // facade in pieces: block, glass (blue), open (a gap)
+      let x = 0;
+      for (const o of opens.concat([{ x0: 15, x1: 15, state: "end" }])) {
+        if (o.x0 > x) dynamic.add(box(x, 0, Math.min(o.x0, 15), 0, 0, CUT, t, WALL, { edges: 0x8c8676 }));
+        if (o.state === "glass") dynamic.add(box(o.x0, 0, o.x1, 0, 0, CUT, t, GLASS, {}));
+        x = Math.max(x, o.x1);
+      }
+      continue;
+    }
+    const along = w.y0 === w.y1;                     // runs along x, faces the street
+    const cut = along ? Math.min(Math.max(seen, w.x0), w.x1) : (w.x0 <= seen ? w.x1 : w.x0);
+    if (along) {
+      if (cut > w.x0) dynamic.add(box(w.x0, w.y0, cut, w.y1, 0, CUT, t, WALL, { edges: 0x8c8676 }));
+      if (cut < w.x1) dynamic.add(box(cut, w.y0, w.x1, w.y1, 0, CUT, t, WALL, { alpha: 0.12 }));
+    } else {
+      dynamic.add(box(w.x0, w.y0, w.x1, w.y1, 0, CUT, t, WALL, w.x0 <= seen ? { edges: 0x8c8676 } : { alpha: 0.12 }));
+    }
+  }
+  let nP = 0, nA = 0;
+  for (const p of s.people) {
+    const human = p.cls === "human", z0 = p.floor ? H : 0;
+    const g = human ? new THREE.CapsuleGeometry(0.22, 1.2, 4, 12) : new THREE.SphereGeometry(0.25, 16, 12);
+    const m = new THREE.Mesh(g, new THREE.MeshLambertMaterial({ color: human ? PERSON : ANIMAL, emissive: human ? 0x5a1a0c : 0x4a3208 }));
+    m.position.copy(P(p.x, p.y, z0 + (human ? 0.85 : 0.25))); dynamic.add(m);
+    dynamic.add(tag((human ? "Person" : "Animal") + (p.floor ? ", upstairs" : ""), human ? "" : "animal", P(p.x, p.y, z0 + (human ? 2.0 : 0.8))));
+    human ? nP++ : nA++;
+  }
+  // the officer on the street, and the path walked so far
+  const off = new THREE.Mesh(new THREE.ConeGeometry(0.3, 0.8, 16), new THREE.MeshLambertMaterial({ color: 0xf2efe6 }));
+  off.position.copy(P(s.walker.x, s.walker.y, 0.4)); dynamic.add(off);
+  dynamic.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([P(-3, s.walker.y, 0.02), P(s.walker.x, s.walker.y, 0.02)]),
+                             new THREE.LineBasicMaterial({ color: 0xf2efe6 })));
+  const stop = s.next_stop_x;
+  document.getElementById("next").textContent = s.done ? "Scan complete" :
+      (stop != null && Math.abs(s.walker.x - stop) < 0.6 ? "Stop here and hold still for 10\u00a0s" : "Keep walking slowly");
+  const who = [nP ? `${nP} ${nP > 1 ? "people" : "person"}` : "No people yet", nA ? `${nA} animal${nA > 1 ? "s" : ""}` : ""].filter(Boolean).join(", ");
+  document.getElementById("status").textContent = `${who}. Scanned ${seen.toFixed(1)} of 15 m.`;
+  document.getElementById("note").textContent = s.status;
+}
+
+async function drawDots(s) {
+  scene.remove(dynamic); dynamic.traverse(o => { if (o.element) o.element.remove(); }); dynamic = new THREE.Group(); scene.add(dynamic);
+  dynamic.add(await dots(s.dots.file)); dynamic.add(grid); document.getElementById("floors").style.display = "flex";
+  const line = (pts, color) => dynamic.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color })));
+  line([P(-3, s.walker.y, 0.02), P(s.walker.x, s.walker.y, 0.02)], 0xf2efe6);           // the path the officer walked
+  const off = new THREE.Mesh(new THREE.ConeGeometry(0.3, 0.8, 16), new THREE.MeshLambertMaterial({ color: 0xf2efe6 }));
+  off.position.copy(P(s.walker.x, s.walker.y, 0.4)); dynamic.add(off);
+  document.getElementById("next").textContent = s.done ? "Scan complete" : "Keep walking slowly";
+  document.getElementById("status").textContent = `${s.dots.n.toLocaleString("en")} radar readings. Scanned ${s.scanned_to_x.toFixed(1)} of 15 m.`;
+  document.getElementById("note").textContent = s.status;
+  document.getElementById("key").innerHTML = "<b>White</b>: wall echo, 8 to 40 dB over noise<br><b>Red</b>: movement over the alarm level, 0 to 20 dB<br><b>Blue</b>: corner echo, 0 to 15 dB over noise<br>Brighter and larger means stronger";
+}
+
+let lift = 0;                                      // height of the floor in view: 0 ground, 3.5 first floor
+function resize() {                                // fit the house (15 m wide, about 12 m deep) at any screen shape
+  const w = innerWidth, h = innerHeight; renderer.setSize(w, h); labels.setSize(w, h);
+  camera.aspect = w / h; camera.updateProjectionMatrix(); dotMat.uniforms.scale.value = h * renderer.getPixelRatio() / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2));
+  const v = THREE.MathUtils.degToRad(camera.fov) / 2, hz = Math.atan(Math.tan(v) * camera.aspect);
+  const d = Math.max(9.8 / Math.tan(hz), 9.6 / Math.tan(v)), el = THREE.MathUtils.degToRad(62);
+  controls.target.copy(P(7.5, 4.5, lift));
+  camera.position.copy(controls.target).add(new THREE.Vector3(0, d * Math.sin(el), d * Math.cos(el))); controls.update();
+}
+addEventListener("resize", resize); resize();
+const FLOORS = [[-1, 3.5], [3.5, 9]];                 // ground floor below the slab at 3.5 m, first floor above
+// floor grid every metre (brighter every 5 m) with distances, so the officer can read how far along and how deep
+const grid = new THREE.Group();
+for (let x = 0; x <= 15; x++) grid.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([P(x, -2, 0), P(x, 12, 0)]), new THREE.LineBasicMaterial({ color: x % 5 ? 0x2a2822 : 0x4d493e })));
+for (let y = -2; y <= 12; y++) grid.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([P(0, y, 0), P(15, y, 0)]), new THREE.LineBasicMaterial({ color: y % 5 ? 0x2a2822 : 0x4d493e })));
+const lab = (t, pos) => { const d = document.createElement("div"); d.className = "scale"; d.textContent = t; const o = new CSS2DObject(d); o.position.copy(pos); grid.add(o); };
+for (const x of [0, 5, 10, 15]) lab(`${x} m`, P(x, -2.6, 0));
+for (const y of [5, 10]) lab(`${y} m in`, P(-0.9, y, 0));
+for (const b of document.querySelectorAll("#floors button")) b.onclick = () => {
+  for (const o of document.querySelectorAll("#floors button")) o.setAttribute("aria-pressed", String(o === b));
+  [dotMat.uniforms.zlo.value, dotMat.uniforms.zhi.value] = FLOORS[+b.dataset.f]; grid.position.y = lift = +b.dataset.f ? 3.5 : 0; resize();
+};
+if (q0.get("floor") === "1") document.querySelector('#floors button[data-f="1"]').click();
+(function loop() { renderer.render(scene, camera); labels.render(scene, camera); requestAnimationFrame(loop); })();
+
+// live: poll the scene server; replay: step through saved frames at walking pace
+const q = q0; let last = null;
+async function get(url) { const r = await fetch(url, { cache: "no-store" }); return r.ok ? r.json() : null; }
+if (q.has("frame")) { const s = await get(`data/frames/${q.get("frame").padStart(3, "0")}.json`); if (s) draw(s); }
+else if (q.has("replay")) {
+  for (let n = 0; ; n++) { const s = await get(`data/frames/${String(n).padStart(3, "0")}.json`); if (!s) break; draw(s); await new Promise(r => setTimeout(r, 2083)); }
+} else setInterval(async () => { const s = await get("data/scene.json").catch(() => null); if (s && s.t_s !== last) { last = s.t_s; draw(s); } }, 500);
+</script>
+</body>
+</html>

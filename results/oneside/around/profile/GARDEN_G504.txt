@@ -1,0 +1,39 @@
+Tue Dec 22 01:10:46 PM +04 2026
+== order 0 (0 = the rule, 1 = control)
+G504 back: heights [2.0, 2.3], plain 69 places, window 43 places
+  GAP    at 2.03 m: plain -26 -> -45 (95 %: -23 -> -39); window -16 -> -31 (95 %: -6 -> -20);
+  2GAP-a at 2.28 m: plain -32 -> -49 (95 %: -29 -> -38); window -22 -> -30 (95 %: -12 -> -20);
+  2GAP   at 4.06 m: plain: under 3 places; window: under 3 places;
+      wall g_x_hall1 read at 4.22 m (+16 cm), 47 places with, 0 without: before -66 (nothing to compare with); after -67 (nothing to compare with);
+G504 east: heights [2.0, 2.3], plain 108 places, window 0 places
+  GAP    at 3.02 m: plain -26 -> -45 (95 %: -23 -> -40); window: under 3 places;
+  2GAP-a at 3.27 m: plain -32 -> -51 (95 %: -29 -> -39); window: under 3 places;
+  2GAP   at 6.04 m: plain -51 -> -69 (95 %: -46 -> -56); window: under 3 places;
+G504 west: heights [2.0, 2.3], plain 108 places, window 0 places
+  GAP    at 1.95 m: plain -26 -> -45 (95 %: -23 -> -40); window: under 3 places;
+  2GAP-a at 2.20 m: plain -32 -> -48 (95 %: -29 -> -39); window: under 3 places;
+  2GAP   at 3.90 m: plain -50 -> -66 (95 %: -46 -> -55); window: under 3 places;
+ALL GAP plain: 855 values, -26 -> -45 dB, falls 19; 95 % line -23 -> -40
+ALL GAP window: 129 values, -16 -> -31 dB, falls 15; 95 % line -6 -> -20
+ALL 2GAP-a plain: 855 values, -32 -> -49 dB, falls 18; 95 % line -29 -> -39
+ALL 2GAP-a window: 129 values, -22 -> -30 dB, falls 8; 95 % line -12 -> -20
+ALL 2GAP plain: 648 values, -50 -> -67 dB, falls 16; 95 % line -46 -> -55
+== order 1 (0 = the rule, 1 = control)
+G504 back: heights [2.0, 2.3], plain 69 places, window 43 places
+  GAP    at 2.03 m: plain -26 -> -45 (95 %: -23 -> -39); window -16 -> -27 (95 %: -6 -> -9);
+  2GAP-a at 2.28 m: plain -32 -> -50 (95 %: -29 -> -42); window -22 -> -31 (95 %: -12 -> -14);
+  2GAP   at 4.06 m: plain: under 3 places; window: under 3 places;
+      wall g_x_hall1 read at 4.22 m (+16 cm), 47 places with, 0 without: before -66 (nothing to compare with); after -67 (nothing to compare with);
+G504 east: heights [2.0, 2.3], plain 108 places, window 0 places
+  GAP    at 3.02 m: plain -26 -> -45 (95 %: -23 -> -39); window: under 3 places;
+  2GAP-a at 3.27 m: plain -32 -> -51 (95 %: -29 -> -43); window: under 3 places;
+  2GAP   at 6.04 m: plain -51 -> -69 (95 %: -46 -> -56); window: under 3 places;
+G504 west: heights [2.0, 2.3], plain 108 places, window 0 places
+  GAP    at 1.95 m: plain -26 -> -45 (95 %: -23 -> -40); window: under 3 places;
+  2GAP-a at 2.20 m: plain -32 -> -48 (95 %: -29 -> -43); window: under 3 places;
+  2GAP   at 3.90 m: plain -50 -> -66 (95 %: -46 -> -57); window: under 3 places;
+ALL GAP plain: 855 values, -26 -> -45 dB, falls 19; 95 % line -23 -> -39
+ALL GAP window: 129 values, -16 -> -27 dB, falls 11; 95 % line -6 -> -9
+ALL 2GAP-a plain: 855 values, -32 -> -50 dB, falls 18; 95 % line -29 -> -42
+ALL 2GAP-a window: 129 values, -22 -> -31 dB, falls 9; 95 % line -12 -> -14
+ALL 2GAP plain: 648 values, -50 -> -67 dB, falls 17; 95 % line -46 -> -56

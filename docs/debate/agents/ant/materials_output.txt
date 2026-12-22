@@ -1,0 +1,32 @@
+solid concrete 200 mm                    loss once   12.6   16.1   19.3   22.4 | echo   -8.1   -8.0   -8.1   -8.1
+red brick 100 mm (solid)                 loss once    3.2    3.3    3.4    3.5 | echo   -8.7   -8.7   -8.6   -8.6
+gypsum board 12.5 mm                     loss once    0.9    1.2    1.4    1.3 | echo   -8.9   -7.4   -7.0   -7.4
+ceramic tile 10 mm (as brick)            loss once    1.4    1.9    2.1    2.0 | echo   -6.7   -5.3   -4.8   -4.9
+marble 30 mm                             loss once    1.0    3.4    1.2    3.0 | echo   -8.3   -3.0   -8.0   -3.8
+single glass 6 mm                        loss once    1.5    2.3    2.9    3.2 | echo   -5.6   -4.1   -3.3   -2.9
+double glass 6-12-6                      loss once    0.6    1.1    5.0    8.6 | echo   -9.5   -7.9   -1.9   -0.8
+coated double glass, 6 ohm/sq sheet      loss once   25.0   27.4   29.6   30.3 | echo   -0.4   -0.6   -1.0   -1.8
+wood leaf 40 mm                          loss once    0.7    0.7    1.2    1.4 | echo  -12.8  -19.8  -11.5  -11.7
+steel sheet 1 mm                         loss once  300.0  300.0  300.0  300.0 | echo   -0.0   -0.0   -0.0   -0.0
+aluminium foil 0.02 mm                   loss once  115.6  123.2  130.0  136.1 | echo   -0.0   -0.0   -0.0   -0.0
+metallised paint / film 10 ohm/sq        loss once   25.9   25.9   25.9   25.9 | echo   -0.4   -0.4   -0.4   -0.4
+sofa as simulated, 100 mm eps1.6         loss once    0.8    0.8    0.7    0.8 | echo  -15.7  -15.3  -18.3  -15.9
+mattress as simulated, 200 mm lossy      loss once   56.2   58.8   60.1   60.8 | echo   -8.4   -9.7  -10.6  -11.2
+plain foam 200 mm eps1.1                 loss once    0.2    0.2    0.2    0.2 | echo  -29.5  -29.2  -29.2  -29.3
+thick half spaces (echo only)
+dry sand (very dry ground)               echo  -11.4  -11.4  -11.4  -11.4
+medium ground / paving                   echo   -4.7   -4.8   -4.9   -4.9
+wet ground                               echo   -3.7   -3.9   -4.1   -4.2
+muscle (Gabriel)                         echo   -2.3   -2.4   -2.4   -2.4
+skin dry (Gabriel)                       echo   -2.7   -2.8   -2.8   -2.8
+fat (Gabriel)                            echo   -8.0   -8.0   -8.1   -8.2
+sim body eps50 1.5 S/m                   echo   -2.4   -2.4   -2.5   -2.5
+muscle 1.6 GHz: eps 53.8, sigma 1.24 S/m, field falls to 1/e in 3.2 cm
+skin 1.6 GHz: eps 39.2, sigma 1.11 S/m, field falls to 1/e in 3.0 cm
+fat 1.6 GHz: eps 5.4, sigma 0.07 S/m, field falls to 1/e in 17.3 cm
+muscle 3.2 GHz: eps 51.8, sigma 2.30 S/m, field falls to 1/e in 1.7 cm
+skin 3.2 GHz: eps 37.3, sigma 1.85 S/m, field falls to 1/e in 1.8 cm
+fat 3.2 GHz: eps 5.2, sigma 0.14 S/m, field falls to 1/e in 8.7 cm
+muscle 4.8 GHz: eps 49.8, sigma 3.83 S/m, field falls to 1/e in 1.0 cm
+skin 4.8 GHz: eps 35.9, sigma 2.91 S/m, field falls to 1/e in 1.1 cm
+fat 4.8 GHz: eps 5.0, sigma 0.23 S/m, field falls to 1/e in 5.2 cm

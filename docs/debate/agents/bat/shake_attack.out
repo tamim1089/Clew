@@ -1,0 +1,12 @@
+as first run                       man   25 mW basis 100 % | basis+ 100 %
+as first run                       man   1 W   basis 100 % | basis+ 100 %
+as first run                       drone 25 mW basis 100 % | basis+ 100 %
+as first run                       drone 1 W   basis 100 % | basis+ 100 %
+still things 40 dB over him        man   25 mW basis 100 % | basis+ 100 %
+still things 40 dB over him        man   1 W   basis 100 % | basis+ 100 %
+still things 40 dB over him        drone 25 mW basis 100 % | basis+ 100 %
+half bounce paths                  man   25 mW basis  90 % | basis+ 100 %
+half bounce paths                  man   1 W   basis  90 % | basis+ 100 %
+platform also moves up and down    man   25 mW basis  52 % | basis+  52 %
+platform also moves up and down    man   1 W   basis  55 % | basis+  48 %
+platform also moves up and down    drone 25 mW basis   2 % | basis+   0 %

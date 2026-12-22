@@ -1,0 +1,83 @@
+{
+ "status": "simulated",
+ "villa": "A",
+ "plan": [
+  [
+   0.0,
+   0.0,
+   15.0
+  ],
+  [
+   5.0,
+   0.0,
+   15.0
+  ],
+  [
+   12.0,
+   0.0,
+   15.0
+  ]
+ ],
+ "corners": [
+  [
+   6.0,
+   5.0,
+   14.3
+  ],
+  [
+   7.75,
+   12.0,
+   6.2
+  ]
+ ],
+ "threshold_db_over_floor": 4.2,
+ "side_walls": [
+  [
+   6.0,
+   0.0,
+   5.0
+  ],
+  [
+   7.75,
+   5.0,
+   12.0
+  ]
+ ],
+ "truth": [
+  [
+   6.0,
+   0.0,
+   3.6
+  ],
+  [
+   6.0,
+   4.6,
+   5.0
+  ],
+  [
+   10.0,
+   0.0,
+   1.5
+  ],
+  [
+   10.0,
+   2.4,
+   5.0
+  ],
+  [
+   10.0,
+   5.0,
+   8.0
+  ],
+  [
+   10.0,
+   9.0,
+   12.0
+  ]
+ ],
+ "found": 0.284,
+ "ghost": 0.667,
+ "truth_m": 14.1,
+ "drawn_m": 12.0,
+ "rule": "corner: local max of |HH-VV|^2 within +-1.0 m on a plan wall, over the noise floor by more than any noise-only peak on the same walls plus 1 dB (CFAR), >= 1.0 m from the end walls; side wall from the facing wall in front to the corner"
+}

@@ -1,0 +1,10 @@
+AXIS G501 front-to-back walls (west+east): 25.2 m, square on 0.84
+AXIS G501 left-to-right walls (front+back): 21.3 m, square on 0.86
+AXIS G502 front-to-back walls (west+east): 11.8 m, square on 1.00
+AXIS G502 left-to-right walls (front+back): 16.0 m, square on 1.00
+AXIS G503 front-to-back walls (west+east): 33.9 m, square on 0.64
+AXIS G503 left-to-right walls (front+back): 16.2 m, square on 1.00
+AXIS G504 front-to-back walls (west+east): 23.5 m, square on 0.84
+AXIS G504 left-to-right walls (front+back): 27.1 m, square on 0.90
+AXIS G505 front-to-back walls (west+east): 26.9 m, square on 0.70
+AXIS G505 left-to-right walls (front+back): 19.9 m, square on 1.00

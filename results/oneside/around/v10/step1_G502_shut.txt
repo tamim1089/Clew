@@ -1,0 +1,54 @@
+Tue Dec 22 01:13:07 PM +04 2026
+
+HOUSE WITHOUT INNER WALLS: 177 lines, 135 of them through a column, window or outside door
+  clear of these, no inner door on the line (MAIN)
+    1 walls:  32 lines | level   -5.1 dB, spread  4.4 | delay  12.4 cm, spread 12.6 (5 mm error 12.5, 3 cm 13.0)
+    3 walls:   3 lines | level  -12.5 dB, spread  2.5 | delay  11.2 cm, spread 26.4 (5 mm error 26.2, 3 cm 22.1)
+  same and no wall end or door edge within 0.3 m
+    1 walls:  32 lines | level   -5.1 dB, spread  4.4 | delay  12.4 cm, spread 12.6 (5 mm error 12.5, 3 cm 13.2)
+  one inner door on the line
+    2 walls:   3 lines | level   -5.8 dB, spread  1.5 | delay  34.0 cm, spread 24.4 (5 mm error 24.3, 3 cm 25.8)
+    3 walls:   1 lines | level   -5.4 dB, spread  0.0 | delay   4.0 cm, spread  0.0 (5 mm error 0.0, 3 cm 0.0)
+    4 walls:   1 lines | level   -6.3 dB, spread  0.0 | delay  42.0 cm, spread  0.0 (5 mm error 0.0, 3 cm 0.0)
+  through column, window or outside door
+    0 walls:  22 lines | level  -11.9 dB, spread  4.8 | delay  23.8 cm, spread 42.3 (5 mm error 42.3, 3 cm 41.9)
+    1 walls:  85 lines | level  -10.1 dB, spread  3.5 | delay  34.4 cm, spread 35.7 (5 mm error 35.8, 3 cm 36.1)
+    2 walls:  22 lines | level  -11.7 dB, spread  3.8 | delay  43.2 cm, spread 38.2 (5 mm error 38.2, 3 cm 38.1)
+    3 walls:   6 lines | level  -10.2 dB, spread  2.7 | delay  65.2 cm, spread 25.0 (5 mm error 25.0, 3 cm 25.4)
+
+DOORS SHUT: 475 lines, 215 of them through a column, window or outside door
+  clear of these, no inner door on the line (MAIN)
+    1 walls: 137 lines | level   -9.4 dB, spread  6.3 | delay  29.3 cm, spread 20.9 (5 mm error 20.9, 3 cm 21.4)
+    2 walls:  50 lines | level  -18.6 dB, spread  4.3 | delay  42.0 cm, spread 16.9 (5 mm error 16.9, 3 cm 18.1)
+    3 walls:  17 lines | level  -24.1 dB, spread  6.5 | delay  55.7 cm, spread 26.3 (5 mm error 26.4, 3 cm 26.7)
+    4 walls:   3 lines | level  -27.4 dB, spread  7.0 | delay  69.3 cm, spread 21.4 (5 mm error 20.9, 3 cm 19.2)
+      1 against 2: level 1.5 spreads apart, delay 0.6, with 5 mm 0.6, with 3 cm 0.6 (pass: over 2)
+      2 against 3: level 0.8 spreads apart, delay 0.5, with 5 mm 0.5, with 3 cm 0.5 (pass: over 2)
+  same and no wall end or door edge within 0.3 m
+    1 walls: 124 lines | level   -9.1 dB, spread  6.4 | delay  29.5 cm, spread 21.2 (5 mm error 21.2, 3 cm 21.8)
+    2 walls:  33 lines | level  -18.9 dB, spread  3.5 | delay  39.8 cm, spread 12.8 (5 mm error 12.9, 3 cm 12.7)
+    3 walls:   5 lines | level  -30.7 dB, spread  5.1 | delay  65.7 cm, spread 23.4 (5 mm error 23.3, 3 cm 23.7)
+      1 against 2: level 1.5 spreads apart, delay 0.5, with 5 mm 0.5, with 3 cm 0.5 (pass: over 2)
+  one inner door on the line
+    0 walls:  15 lines | level   -5.8 dB, spread  5.7 | delay  17.3 cm, spread 18.7 (5 mm error 18.3, 3 cm 19.8)
+    1 walls:  20 lines | level  -10.7 dB, spread 11.3 | delay  40.7 cm, spread 26.7 (5 mm error 26.6, 3 cm 26.6)
+    2 walls:   5 lines | level  -19.3 dB, spread  1.9 | delay  33.6 cm, spread 16.7 (5 mm error 17.0, 3 cm 16.9)
+    3 walls:  10 lines | level  -26.0 dB, spread  3.4 | delay  62.9 cm, spread 19.6 (5 mm error 19.2, 3 cm 19.2)
+    4 walls:   1 lines | level  -24.5 dB, spread  0.0 | delay  52.5 cm, spread  0.0 (5 mm error 0.0, 3 cm 0.0)
+      0 against 1: level 0.4 spreads apart, delay 0.9, with 5 mm 0.9, with 3 cm 0.9 (pass: over 2)
+  through column, window or outside door
+    0 walls:  35 lines | level  -12.8 dB, spread  4.5 | delay  21.2 cm, spread 27.5 (5 mm error 27.8, 3 cm 28.3)
+    1 walls: 129 lines | level  -18.6 dB, spread  4.0 | delay  33.8 cm, spread 33.0 (5 mm error 33.1, 3 cm 34.0)
+    2 walls:  33 lines | level  -24.5 dB, spread  5.4 | delay  49.3 cm, spread 28.8 (5 mm error 28.6, 3 cm 28.8)
+    3 walls:  18 lines | level  -23.7 dB, spread  5.3 | delay  45.6 cm, spread 29.6 (5 mm error 29.9, 3 cm 27.8)
+      0 against 1: level 1.3 spreads apart, delay 0.4, with 5 mm 0.4, with 3 cm 0.4 (pass: over 2)
+      1 against 2: level 1.1 spreads apart, delay 0.5, with 5 mm 0.5, with 3 cm 0.5 (pass: over 2)
+      2 against 3: level 0.2 spreads apart, delay 0.1, with 5 mm 0.1, with 3 cm 0.1 (pass: over 2)
+
+ERRORS OF NEIGHBOURING LINES (receiver moved, sender fixed; lines clear of outside things and inner doors): correlation by shift, over how many metres it stays above 0.5
+  none  level: under 0.5 from 0.75 m | 0.25m:0.77 0.50m:0.52 0.75m:0.31 1.00m:0.17 1.25m:0.06 1.50m:-0.06 1.75m:0.16 2.00m:0.13 2.25m:0.13 2.50m:0.21 2.75m:0.16 3.00m:0.08
+  none  delay: under 0.5 from 0.25 m | 0.25m:-0.45 0.50m:0.33 0.75m:-0.19 1.00m:-0.19 1.25m:-0.06 1.50m:-0.37 1.75m:-0.18 2.00m:0.05 2.25m:-0.11 2.50m:0.05 2.75m:0.12 3.00m:0.15
+  shut  level: under 0.5 from 0.5 m | 0.25m:0.66 0.50m:0.42 0.75m:0.30 1.00m:0.32 1.25m:0.18 1.50m:0.16 1.75m:0.26 2.00m:0.17 2.25m:0.16 2.50m:0.06 2.75m:0.11 3.00m:0.07
+  shut  delay: under 0.5 from 0.25 m | 0.25m:0.47 0.50m:0.26 0.75m:0.18 1.00m:0.21 1.25m:0.10 1.50m:0.11 1.75m:-0.01 2.00m:0.02 2.25m:0.03 2.50m:0.01 2.75m:0.07 3.00m:0.09
+
+[exited with code 0]

@@ -1,0 +1,30 @@
+== .
+60 s x 10 places = 10 min: sum 60+ 0.344 (ground 0.438, upper 0.250) | two places 25+ 0.188 (ground 0.250, upper 0.125) | G501_0 0.12/0.12 G501_1 0.00/0.00 G502_0 0.75/0.38 G502_1 0.50/0.25
+60 s x 16 places = 16 min: sum 60+ 0.656 (ground 0.625, upper 0.688) | two places 25+ 0.250 (ground 0.250, upper 0.250) | G501_0 0.50/0.12 G501_1 0.50/0.00 G502_0 0.75/0.38 G502_1 0.88/0.50
+60 s x 24 places = 24 min: sum 60+ 0.719 (ground 0.688, upper 0.750) | two places 25+ 0.500 (ground 0.438, upper 0.562) | G501_0 0.62/0.25 G501_1 0.62/0.38 G502_0 0.75/0.62 G502_1 0.88/0.75
+60 s x 32 places = 32 min: sum 60+ 0.750 (ground 0.688, upper 0.812) | two places 25+ 0.656 (ground 0.625, upper 0.688) | G501_0 0.62/0.50 G501_1 0.75/0.50 G502_0 0.75/0.75 G502_1 0.88/0.88
+120 s x 10 places = 20 min: sum 60+ 0.562 (ground 0.562, upper 0.562) | two places 25+ 0.188 (ground 0.250, upper 0.125) | G501_0 0.38/0.12 G501_1 0.38/0.00 G502_0 0.75/0.38 G502_1 0.75/0.25
+120 s x 16 places = 32 min: sum 60+ 0.781 (ground 0.750, upper 0.812) | two places 25+ 0.312 (ground 0.375, upper 0.250) | G501_0 0.75/0.25 G501_1 0.75/0.00 G502_0 0.75/0.50 G502_1 0.88/0.50
+120 s x 24 places = 48 min: sum 60+ 0.812 (ground 0.812, upper 0.812) | two places 25+ 0.625 (ground 0.625, upper 0.625) | G501_0 0.75/0.50 G501_1 0.75/0.50 G502_0 0.88/0.75 G502_1 0.88/0.75
+120 s x 32 places = 64 min: sum 60+ 0.844 (ground 0.875, upper 0.812) | two places 25+ 0.719 (ground 0.625, upper 0.812) | G501_0 0.75/0.50 G501_1 0.75/0.75 G502_0 1.00/0.75 G502_1 0.88/0.88
+spots: {'G501_0': 8, 'G501_1': 8, 'G502_0': 8, 'G502_1': 8}
+== panel_rx
+60 s x 10 places = 10 min: sum 60+ 0.406 (ground 0.438, upper 0.375) | two places 25+ 0.094 (ground 0.125, upper 0.062) | G501_0 0.38/0.12 G501_1 0.12/0.00 G502_0 0.50/0.12 G502_1 0.62/0.12
+60 s x 16 places = 16 min: sum 60+ 0.812 (ground 0.812, upper 0.812) | two places 25+ 0.250 (ground 0.250, upper 0.250) | G501_0 0.62/0.12 G501_1 0.75/0.00 G502_0 1.00/0.38 G502_1 0.88/0.50
+60 s x 24 places = 24 min: sum 60+ 0.812 (ground 0.812, upper 0.812) | two places 25+ 0.500 (ground 0.438, upper 0.562) | G501_0 0.62/0.25 G501_1 0.75/0.38 G502_0 1.00/0.62 G502_1 0.88/0.75
+60 s x 32 places = 32 min: sum 60+ 0.844 (ground 0.812, upper 0.875) | two places 25+ 0.688 (ground 0.625, upper 0.750) | G501_0 0.62/0.50 G501_1 0.75/0.62 G502_0 1.00/0.75 G502_1 1.00/0.88
+120 s x 10 places = 20 min: sum 60+ 0.594 (ground 0.625, upper 0.562) | two places 25+ 0.219 (ground 0.312, upper 0.125) | G501_0 0.38/0.25 G501_1 0.38/0.00 G502_0 0.88/0.38 G502_1 0.75/0.25
+120 s x 16 places = 32 min: sum 60+ 0.875 (ground 0.812, upper 0.938) | two places 25+ 0.406 (ground 0.438, upper 0.375) | G501_0 0.62/0.25 G501_1 0.88/0.00 G502_0 1.00/0.62 G502_1 1.00/0.75
+120 s x 24 places = 48 min: sum 60+ 0.906 (ground 0.875, upper 0.938) | two places 25+ 0.688 (ground 0.625, upper 0.750) | G501_0 0.75/0.38 G501_1 0.88/0.62 G502_0 1.00/0.88 G502_1 1.00/0.88
+120 s x 32 places = 64 min: sum 60+ 0.938 (ground 0.938, upper 0.938) | two places 25+ 0.812 (ground 0.812, upper 0.812) | G501_0 0.88/0.62 G501_1 0.88/0.75 G502_0 1.00/1.00 G502_1 1.00/0.88
+spots: {'G501_0': 8, 'G501_1': 8, 'G502_0': 8, 'G502_1': 8}
+== panel_both
+60 s x 10 places = 10 min: sum 60+ 0.438 (ground 0.500, upper 0.375) | two places 25+ 0.188 (ground 0.250, upper 0.125) | G501_0 0.38/0.25 G501_1 0.12/0.00 G502_0 0.62/0.25 G502_1 0.62/0.25
+60 s x 16 places = 16 min: sum 60+ 0.906 (ground 0.875, upper 0.938) | two places 25+ 0.406 (ground 0.438, upper 0.375) | G501_0 0.75/0.25 G501_1 0.88/0.00 G502_0 1.00/0.62 G502_1 1.00/0.75
+60 s x 24 places = 24 min: sum 60+ 0.938 (ground 0.938, upper 0.938) | two places 25+ 0.656 (ground 0.625, upper 0.688) | G501_0 0.88/0.38 G501_1 0.88/0.50 G502_0 1.00/0.88 G502_1 1.00/0.88
+60 s x 32 places = 32 min: sum 60+ 0.938 (ground 0.938, upper 0.938) | two places 25+ 0.812 (ground 0.812, upper 0.812) | G501_0 0.88/0.62 G501_1 0.88/0.75 G502_0 1.00/1.00 G502_1 1.00/0.88
+120 s x 10 places = 20 min: sum 60+ 0.594 (ground 0.625, upper 0.562) | two places 25+ 0.312 (ground 0.438, upper 0.188) | G501_0 0.38/0.38 G501_1 0.38/0.00 G502_0 0.88/0.50 G502_1 0.75/0.38
+120 s x 16 places = 32 min: sum 60+ 0.938 (ground 0.938, upper 0.938) | two places 25+ 0.500 (ground 0.625, upper 0.375) | G501_0 0.88/0.50 G501_1 0.88/0.00 G502_0 1.00/0.75 G502_1 1.00/0.75
+120 s x 24 places = 48 min: sum 60+ 0.969 (ground 1.000, upper 0.938) | two places 25+ 0.781 (ground 0.812, upper 0.750) | G501_0 1.00/0.62 G501_1 0.88/0.62 G502_0 1.00/1.00 G502_1 1.00/0.88
+120 s x 32 places = 64 min: sum 60+ 0.969 (ground 1.000, upper 0.938) | two places 25+ 0.875 (ground 0.875, upper 0.875) | G501_0 1.00/0.75 G501_1 0.88/0.88 G502_0 1.00/1.00 G502_1 1.00/0.88
+spots: {'G501_0': 8, 'G501_1': 8, 'G502_0': 8, 'G502_1': 8}

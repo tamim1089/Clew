@@ -1,0 +1,326 @@
+{
+ "status": "TEST DATA",
+ "scanned_at": "00:00 (made up)",
+ "house": {
+  "width": 15,
+  "depth": 12
+ },
+ "officer": [
+  3,
+  -3
+ ],
+ "stands": [
+  [
+   1.5,
+   -1
+  ],
+  [
+   4.5,
+   -1
+  ],
+  [
+   7.5,
+   -1
+  ],
+  [
+   10.5,
+   -1
+  ],
+  [
+   13.5,
+   -1
+  ],
+  [
+   -1,
+   2
+  ],
+  [
+   -1,
+   6
+  ],
+  [
+   -1,
+   10
+  ],
+  [
+   16,
+   2
+  ],
+  [
+   16,
+   6
+  ],
+  [
+   16,
+   10
+  ],
+  [
+   3,
+   13
+  ],
+  [
+   9,
+   13
+  ],
+  [
+   13,
+   13
+  ]
+ ],
+ "wall_rate": "made-up rate 0 of 0",
+ "floors": {
+  "ground": {
+   "walls": [
+    {
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      6,
+      4
+     ],
+     "sure": "sure"
+    },
+    {
+     "from": [
+      7,
+      4
+     ],
+     "to": [
+      15,
+      4
+     ],
+     "sure": "maybe"
+    },
+    {
+     "from": [
+      7,
+      4
+     ],
+     "to": [
+      7,
+      12
+     ],
+     "sure": "maybe"
+    }
+   ],
+   "doors": [
+    {
+     "from": [
+      6,
+      4
+     ],
+     "to": [
+      7,
+      4
+     ],
+     "sure": "sure",
+     "state": "unknown"
+    },
+    {
+     "from": [
+      15,
+      8
+     ],
+     "to": [
+      15,
+      9
+     ],
+     "sure": "maybe",
+     "state": "unknown"
+    },
+    {
+     "from": [
+      7,
+      9
+     ],
+     "to": [
+      7,
+      10
+     ],
+     "sure": "maybe",
+     "state": "unknown"
+    }
+   ],
+   "boxes": [
+    {
+     "x": 9,
+     "y": 1,
+     "w": 2.2,
+     "d": 1.2,
+     "sure": "sure"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "w": 1.4,
+     "d": 1.8,
+     "sure": "maybe"
+    }
+   ],
+   "people": [
+    {
+     "at": [
+      3,
+      2.2
+     ],
+     "sure": "heard",
+     "r": 1.0
+    },
+    {
+     "at": [
+      11,
+      7.5
+     ],
+     "sure": "maybe",
+     "r": 1.0
+    }
+   ],
+   "not_searched": [
+    {
+     "x": 0,
+     "y": 11.5,
+     "w": 15,
+     "d": 0.5
+    },
+    {
+     "x": 0,
+     "y": 9,
+     "w": 6,
+     "d": 2.5
+    }
+   ]
+  },
+  "upstairs": {
+   "searched": false
+  }
+ },
+ "truth": {
+  "ground": {
+   "walls": [
+    {
+     "from": [
+      0,
+      4
+     ],
+     "to": [
+      6,
+      4
+     ],
+     "sure": "sure"
+    },
+    {
+     "from": [
+      7,
+      4
+     ],
+     "to": [
+      15,
+      4
+     ],
+     "sure": "sure"
+    },
+    {
+     "from": [
+      7,
+      4
+     ],
+     "to": [
+      7,
+      12
+     ],
+     "sure": "sure"
+    }
+   ],
+   "doors": [
+    {
+     "from": [
+      6,
+      4
+     ],
+     "to": [
+      7,
+      4
+     ],
+     "state": "shut"
+    }
+   ],
+   "boxes": [
+    {
+     "x": 9,
+     "y": 1,
+     "w": 2.4,
+     "d": 1.2,
+     "name": "sofa"
+    },
+    {
+     "x": 1,
+     "y": 6,
+     "w": 1.4,
+     "d": 2,
+     "name": "bed"
+    }
+   ],
+   "people": [
+    {
+     "at": [
+      3.3,
+      2
+     ],
+     "name": "sitting"
+    },
+    {
+     "at": [
+      13,
+      10
+     ],
+     "name": "lying"
+    }
+   ]
+  },
+  "upstairs": {
+   "walls": [
+    {
+     "from": [
+      8,
+      0
+     ],
+     "to": [
+      8,
+      12
+     ],
+     "sure": "sure"
+    }
+   ],
+   "doors": [
+    {
+     "from": [
+      8,
+      5
+     ],
+     "to": [
+      8,
+      6
+     ],
+     "state": "open"
+    }
+   ],
+   "people": [
+    {
+     "at": [
+      11,
+      3
+     ],
+     "name": "standing"
+    }
+   ]
+  }
+ },
+ "not_looked": [
+  "people upstairs (made-up line)"
+ ],
+ "score": [
+  "Score: none, this is made-up test data."
+ ]
+}

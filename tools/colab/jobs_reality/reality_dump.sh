@@ -1,0 +1,2 @@
+cd /content/clew; export OMP_NUM_THREADS=2; O=/content/out/results/oneside/around/echo5/dump; mkdir -p $O
+for q in back_vG501 west_vG501 westreal_vG102 backreal_vG102 backreal_vG101 back_vG502 west_vG113_gap2.5; do f=data/oneside/walk_A_bnd_h_$q.npz; [ -s $f ] && [ ! -s $O/$q.npz ] && python3 -W ignore sim/lab/echo5_dump.py $f $O/tmp_$q.npz && mv $O/tmp_$q.npz $O/$q.npz && echo "$(date +%T) $q"; done; ls -la $O

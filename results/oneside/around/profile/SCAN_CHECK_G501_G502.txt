@@ -1,0 +1,63 @@
+G501 back       2 m  FAULTY       rays 2M 1 gamma 0            outer wall 0 dB: off by -0, missing 0.00 of 270; garden copy -27 dB: off by -5, missing 0.42 of 270
+G501 back       3 m  OK           rays 2M 1 gamma 0            outer wall 0 dB: off by -0, missing 0.00 of 270; neighbour copy -32 dB: off by +1, missing 0.00 of 234
+G501 backfoot   low  OK           rays 2M 1 gamma 0            outer wall 0 dB: off by -0, missing 0.00 of 270; garden copy -27 dB: off by -1, missing 0.00 of 270
+G501 backlow    mid  OK           rays 2M 1 gamma 0            outer wall 0 dB: off by +0, missing 0.00 of 270; garden copy -27 dB: off by -1, missing 0.00 of 270
+G501 boom       2 m  FAULTY       rays 2M 1 gamma 0            outer wall 0 dB: off by -0, missing 0.00 of 126; garden copy -27 dB: off by -2, missing 0.37 of 90
+G501 boom       3 m  NOT TESTABLE rays 2M 1 gamma 0            outer wall 0 dB: off by -0, missing 0.00 of 126
+G501 east       2 m  FAULTY       rays 2M 1 gamma 0            outer wall 0 dB: off by -0, missing 0.00 of 261; garden copy -27 dB: off by -51, missing 0.99 of 261
+G501 east       3 m  OK           rays 2M 1 gamma 0            outer wall 0 dB: off by -0, missing 0.00 of 261; neighbour copy -32 dB: off by +2, missing 0.00 of 261
+G501 eastfoot   low  OK           rays 2M 1 gamma 0            outer wall 0 dB: off by -0, missing 0.00 of 261; garden copy -27 dB: off by -1, missing 0.00 of 261
+G501 eastlow    mid  FAULTY       rays 2M 1 gamma 0            outer wall 0 dB: off by -0, missing 0.00 of 261; garden copy -27 dB: off by -1, missing 0.12 of 261
+G501 frontfoot  low  OK           rays 2M 1 gamma 0            outer wall 0 dB: off by -0, missing 0.00 of 87; garden copy -27 dB: off by -1, missing 0.00 of 69
+G501 pole       3 m  NOT TESTABLE rays 2M 1 gamma 0            outer wall 0 dB: off by -0, missing 0.00 of 126
+G501 west       2 m  FAULTY       rays 2M 1 gamma 0            outer wall 0 dB: off by +0, missing 0.00 of 168; garden copy -27 dB: off by -34, missing 0.70 of 168
+G501 west       3 m  NOT TESTABLE rays 2M 1 gamma 0            outer wall 0 dB: off by -0, missing 0.00 of 168
+G501 westfoot   low  OK           rays 2M 1 gamma 0            outer wall 0 dB: off by +0, missing 0.00 of 168; garden copy -27 dB: off by +0, missing 0.00 of 168
+G501 westlow    mid  OK           rays 2M 1 gamma 0            outer wall 0 dB: off by -0, missing 0.00 of 168; garden copy -27 dB: off by +0, missing 0.00 of 168
+G502 back       2 m  OK           rays 4M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 273; neighbour copy -31 dB: off by +2, missing 0.00 of 73
+G502 back       3 m  OK           rays 4M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 273; neighbour copy -31 dB: off by +2, missing 0.00 of 219
+G502 backfoot   low  OK           rays 4M 1 gamma 0 pass 0.8   outer wall 0 dB: off by +0, missing 0.00 of 216; garden copy -28 dB: off by +0, missing 0.00 of 216
+G502 backlow    mid  FAULTY       rays 4M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 273; garden copy -28 dB: off by -27, missing 0.85 of 91
+G502 boom       2 m  NOT TESTABLE rays 4M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 141
+G502 boom       3 m  NOT TESTABLE rays 4M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 141
+G502 east       2 m  NOT TESTABLE rays 4M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 249; neighbour copy: other echo on top
+G502 east       3 m  NOT TESTABLE rays 4M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 249; neighbour copy: other echo on top
+G502 eastfoot   low  OK           rays 4M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 249; garden copy -28 dB: off by -0, missing 0.00 of 249
+G502 frontfoot  low  OK           rays 4M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 123; garden copy -28 dB: off by -0, missing 0.00 of 69
+G502 pole       3 m  NOT TESTABLE rays 4M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 141
+G502 west       2 m  OK           rays 4M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 255; neighbour copy -33 dB: off by -1, missing 0.00 of 68
+G502 west       3 m  OK           rays 4M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 255; neighbour copy -33 dB: off by +2, missing 0.00 of 204
+G502 westfoot   low  OK           rays 4M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 255; garden copy -28 dB: off by +0, missing 0.00 of 255
+G502 westlow    mid  OK           rays 4M 1 gamma 0 pass 0.8   outer wall 0 dB: off by -0, missing 0.00 of 255; garden copy -28 dB: off by +1, missing 0.00 of 85
+Inside:
+G501 back       2 m  INSIDE FAULTY missing 0.32 of 22, off by -9; under a copy 39; g_x_hall1 at 7.14 m (-57 dB): -9, 0.32 of 22
+G501 back       3 m  NOT TESTABLE  missing 0.55 of 11, off by -10; under a copy 23; g_x_hall1 at 7.14 m (-57 dB): -10, 0.55 of 11
+G501 backfoot   low  NOT TESTABLE  under a copy 0; 
+G501 backlow    mid  INSIDE FAULTY missing 0.52 of 21, off by -11; under a copy 39; g_x_hall1 at 7.14 m (-57 dB): -11, 0.52 of 21
+G501 boom       2 m  INSIDE FAULTY missing 0.16 of 70, off by -3; under a copy 0; g_x_hall1 at 5.0 m (-54 dB): -2, 0.21 of 34; g_x_closet0 at 4.19 m (-54 dB): -3, 0.11 of 36
+G501 boom       3 m  INSIDE FAULTY missing 0.12 of 34, off by +2; under a copy 0; g_x_hall1 at 5.0 m (-54 dB): +1, 0.18 of 22; g_x_closet0 at 4.19 m (-54 dB): +2, 0.00 of 12
+G501 east       2 m  NOT TESTABLE  missing 1.00 of 9, off by -21; under a copy 139; g_y_back0 at 13.35 m (-63 dB): -21, 1.00 of 9
+G501 east       3 m  NOT TESTABLE  missing 1.00 of 3, off by -35; under a copy 54; g_y_back0 at 13.35 m (-63 dB): -35, 1.00 of 3
+G501 eastfoot   low  NOT TESTABLE  under a copy 76; 
+G501 eastlow    mid  NOT TESTABLE  missing 1.00 of 9, off by -29; under a copy 117; g_y_back0 at 13.35 m (-63 dB): -29, 1.00 of 9
+G501 frontfoot  low  INSIDE FAULTY missing 0.37 of 30, off by -9; under a copy 0; g_x_hall1 at 5.0 m (-54 dB): -26, 0.83 of 6; g_x_closet0 at 4.19 m (-54 dB): -9, 0.25 of 24
+G501 pole       3 m  INSIDE OK     missing 0.00 of 86, off by +4; under a copy 0; g_x_hall1 at 5.0 m (-53 dB): +4, 0.00 of 50; g_x_closet0 at 4.19 m (-52 dB): +4, 0.00 of 36
+G501 west       2 m  NOT TESTABLE  under a copy 135; 
+G501 west       3 m  NOT TESTABLE  under a copy 58; 
+G501 westfoot   low  NOT TESTABLE  under a copy 49; 
+G501 westlow    mid  NOT TESTABLE  under a copy 78; 
+G502 back       2 m  NOT TESTABLE  missing 0.00 of 12, off by +4; under a copy 60; g_x_closet0 at 0.97 m (-40 dB): +4, 0.00 of 12
+G502 back       3 m  INSIDE OK     missing 0.00 of 15, off by +6; under a copy 49; g_x_closet0 at 0.97 m (-40 dB): +6, 0.00 of 15
+G502 backfoot   low  NOT TESTABLE  missing 0.00 of 11, off by +8; under a copy 12; g_x_closet0 at 0.97 m (-40 dB): +8, 0.00 of 11
+G502 backlow    mid  NOT TESTABLE  missing 0.00 of 12, off by +6; under a copy 60; g_x_closet0 at 0.97 m (-40 dB): +6, 0.00 of 12
+G502 boom       2 m  INSIDE OK     missing 0.00 of 58, off by -1; under a copy 0; g_x_cross1 at 5.55 m (-51 dB): -1, 0.00 of 58
+G502 boom       3 m  INSIDE FAULTY missing 0.18 of 51, off by -1; under a copy 0; g_x_cross1 at 5.55 m (-51 dB): -1, 0.22 of 36; g_x_cross2 at 8.03 m (-54 dB): -1, 0.07 of 15
+G502 east       2 m  INSIDE FAULTY missing 0.18 of 57, off by -3; under a copy 39; g_y_back0 at 3.66 m (-48 dB): -3, 0.18 of 57
+G502 east       3 m  NOT TESTABLE  missing 0.00 of 10, off by -7; under a copy 34; g_y_back0 at 3.66 m (-48 dB): -7, 0.00 of 10
+G502 eastfoot   low  INSIDE OK     missing 0.00 of 57, off by +1; under a copy 39; g_y_back0 at 3.66 m (-48 dB): +1, 0.00 of 57
+G502 frontfoot  low  NOT TESTABLE  missing 0.67 of 9, off by -11; under a copy 0; g_x_cross1 at 5.55 m (-51 dB): -11, 0.67 of 9
+G502 pole       3 m  INSIDE OK     missing 0.09 of 91, off by -2; under a copy 0; g_x_cross1 at 5.55 m (-48 dB): -3, 0.11 of 76; g_x_cross2 at 8.03 m (-50 dB): +10, 0.00 of 15
+G502 west       2 m  INSIDE OK     missing 0.06 of 135, off by +1; under a copy 13; g_y_street0 at 13.37 m (-55 dB): +1, 0.08 of 102; g_y_back0 at 11.34 m (-54 dB): +1, 0.00 of 33
+G502 west       3 m  INSIDE OK     missing 0.06 of 47, off by +0; under a copy 13; g_y_street0 at 13.37 m (-55 dB): +1, 0.09 of 34; g_y_back0 at 11.34 m (-54 dB): +0, 0.00 of 13
+G502 westfoot   low  INSIDE OK     missing 0.00 of 16, off by +2; under a copy 0; g_y_street0 at 13.37 m (-55 dB): +2, 0.00 of 16
+G502 westlow    mid  INSIDE OK     missing 0.05 of 135, off by +0; under a copy 0; g_y_street0 at 13.37 m (-55 dB): +0, 0.05 of 102; g_y_back0 at 11.34 m (-54 dB): +1, 0.06 of 33

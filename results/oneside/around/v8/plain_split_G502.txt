@@ -1,0 +1,7 @@
+false 3.0%: A 0.74 (limits 12.6, 13.5 dB) | B 0.74 (limits 14.5, 13.5 dB) | C 0.74 (limits 17.0, 16.6 dB) | D 0.32 (limits 22.7, 31.3 dB)
+  A: 140 false places at 1 %, at known copy depths 0.29; most at [(('main', 'front', 4.5), 7), (('main', 'front', 3.6), 6), (('foot', 'back', 2.4), 6), (('foot', 'back', 5.4), 6), (('main', 'west', 8.1), 5), (('main', 'west', 9.9), 5)]
+  B: 140 false places at 1 %, at known copy depths 0.26; most at [(('main', 'back', 4.2), 7), (('main', 'front', 3.6), 6), (('main', 'front', 3.9), 6), (('main', 'front', 4.2), 6), (('main', 'front', 4.5), 6), (('main', 'front', 4.8), 6)]
+  C: 140 false places at 1 %, at known copy depths 0.19; most at [(('main', 'front', 4.5), 23), (('main', 'front', 4.8), 15), (('main', 'front', 3.6), 14), (('main', 'front', 3.9), 11), (('main', 'front', 4.2), 11), (('foot', 'west', 10.8), 8)]
+  D: 140 false places at 1 %, at known copy depths 0.19; most at [(('foot', 'back', 1.2), 19), (('main', 'front', 4.5), 18), (('main', 'front', 3.6), 14), (('foot', 'back', 0.9), 14), (('main', 'west', 0.9), 13), (('main', 'front', 3.9), 11)]
+false 1.0%: A 0.65 (limits 16.8, 21.6 dB) | B 0.69 (limits 18.0, 21.6 dB) | C 0.60 (limits 22.2, 22.6 dB) | D 0.13 (limits 24.5, 31.9 dB)
+false 0.3%: A 0.55 (limits 18.8, 29.7 dB) | B 0.46 (limits 24.3, 29.7 dB) | C 0.41 (limits 25.1, 29.7 dB) | D 0.08 (limits 26.9, 33.4 dB)

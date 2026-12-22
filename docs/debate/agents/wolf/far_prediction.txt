@@ -1,0 +1,14 @@
+FROZEN SCORING, far people run (card started 23:05; no result of it opened or seen as numbers). Written 2026-12-22 23:09.
+Table (sim/lab/wolf_people_far.py score, then table; G501 and G503, 12 draws each, 3 people and 1 cat):
+rows = power (1 microwatt, 25 mW, 1 W) x minutes per unit (2, 8) x antenna height (2.8 m, 6 m, both) x units (one, mean of the four sides; two opposite; two neighbouring)
+columns = found share standing, sitting, lying (mark within 1.5 m), cat marked, false marks a run with people, share of empty runs with any mark
+Threshold: 99 in 100 of noise-only calibration runs stay silent; false alarm counted on other noise draws. Time: echo of 120 s, noise scaled to 3 places sharing the unit's minutes.
+PREDICTED found standing/sitting/lying, height 6 m:
+  1 microwatt : every cell 0.05 or less (two opposite, 8 min, standing 0.10 or less)
+  25 mW : one 2 min .45/.10/.05 | one 8 min .60/.20/.10 | opposite 2 min .70/.20/.10 | opposite 8 min .85/.35/.20
+  1 W   : one 2 min .70/.35/.20 | one 8 min .75/.45/.30 | opposite 2 min .90/.55/.35 | opposite 8 min .95/.65/.45
+height 2.8 m (through the garden wall): 25 mW opposite 8 min .25/.05/.03 ; 1 W opposite 8 min .65/.25/.15
+empty house: 0.01 of runs with a mark (noise only, by the threshold; says nothing about clutter or shake)
+false marks in runs with people: 25 mW and 1 W about 1 to 3 a run (copies and ghosts of strong people in a wide range cell); I expect this to be the weak point.
+Kill: standing under 0.3 (25 mW, 6 m, opposite, 8 min) = not shown with this radio. Over 1.5 false marks a run = marks cannot be shown as people.
+An officer is told "someone here" or "not known". "moves" against "sits still" is not tested by this run.

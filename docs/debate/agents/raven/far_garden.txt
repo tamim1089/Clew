@@ -1,0 +1,26 @@
+Garden from 20 m, 2026-12-22 22:59, calculated (sim/lab/raven_far.py); no far file opened.
+echo against the house face at about 22 m (dB), object 21 m away, no garden wall in the line:
+  person standing 0.5 m2                         -24
+  dog 0.1 m2                                     -31
+  parked car side, 1 to 100 m2, taken 10         -11
+  tree trunk 0.2 m thick 1.5 m, wet wood         -16
+  plastic water tank full, radius 0.6 m, 1.2 m   -5
+  AC unit face 0.9 x 0.8 m, square on            +7
+  metal gate or shed face 2 x 2 m, square on: +10 (a mirror, like a wall with 10 dB more reflection); off square nearly nothing but edges
+knife edge over a 1.96 m garden wall 20.0 m away, house face at 22.490000000000002 m, two way loss dB (0 = free); 'through' the wall assumed 25 dB:
+  antenna 1.2 m (target 3 m inside the face) | target 0.5 m: over 44.3, used 25.0 | target 1.0 m: over 38.4, used 25.0 | target 1.5 m: over 29.9, used 25.0 | target 2.5 m: over  2.8, used  2.8
+  antenna 1.5 m (target 3 m inside the face) | target 0.5 m: over 43.5, used 25.0 | target 1.0 m: over 37.2, used 25.0 | target 1.5 m: over 28.2, used 25.0 | target 2.5 m: over  0.8, used  0.8
+  antenna 2.3 m (target 3 m inside the face) | target 0.5 m: over 41.0, used 25.0 | target 1.0 m: over 33.7, used 25.0 | target 1.5 m: over 22.8, used 22.8 | target 2.5 m: over  0.0, used  0.0
+  antenna 2.8 m (target 3 m inside the face) | target 0.5 m: over 39.2, used 25.0 | target 1.0 m: over 31.2, used 25.0 | target 1.5 m: over 18.9, used 18.9 | target 2.5 m: over  0.0, used  0.0
+  antenna 4.5 m (target 3 m inside the face) | target 0.5 m: over 31.8, used 25.0 | target 1.0 m: over 19.9, used 19.9 | target 1.5 m: over  5.2, used  5.2 | target 2.5 m: over  0.0, used  0.0
+fold: tones every 8 MHz repeat at 18.74 m of range; with 4 MHz at 37.47 m
+  house face       22.49 m is read as  3.75 (8 MHz), 22.49 (4 MHz)
+  far face         37.49 m is read as  0.02 (8 MHz),  0.02 (4 MHz)
+  far garden wall  39.57 m is read as  2.10 (8 MHz),  2.10 (4 MHz)
+false wall expected seen from front: depth 1.82 m (copy by the garden wall), weak second 3.64 m; true walls at [5.55, 8.03, 10.46]; nearest true wall 3.73 m away
+false wall expected seen from west: depth 2.49 m (copy by the garden wall), weak second 4.98 m; true walls at [8.75, 11.34, 13.37]; nearest true wall 6.26 m away
+false wall expected seen from east: depth 2.08 m (copy by the garden wall), weak second 4.16 m; true walls at [1.63, 3.66, 6.25]; nearest true wall 0.45 m away
+false wall expected seen from back: depth 3.54 m (copy by the garden wall), weak second 7.08 m; true walls at [0.97, 3.4, 5.88]; nearest true wall 0.14 m away
+specular wall echo (ray stays at antenna height): antenna 2.3 or 2.8 m passes over 1.96 m, loss about 0; 1.2 or 1.5 m must go through, about 25 dB (assumed). So a pole should read about 25 dB stronger on walls and has no garden-wall-to-house copy (that copy needs a level ray below the wall top).
+what each hides: metal (gate, car, shed, AC unit, full tank) shadows its own width; an object w wide hides at most w/(0.9 s) of a 20 m walk for a target s m behind it (1 m object, 6 m away: under 0.2).
+ground bounce adds h1*h2/D of range, about 0.1 to 0.2 m: fading, not a new wall. side wall plus house corner returns change range with walk position: smeared, not computed.

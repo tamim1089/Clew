@@ -1,0 +1,8 @@
+results/oneside/around/up4/background_up4.npz
+results/oneside/around/v3/background_foot.npz
+results/oneside/around/v3/background.npz
+results/oneside/around/v3/background_up.npz
+results/oneside/around/v3/things.json
+results/oneside/damp/listen_score.sh
+results/oneside/damp/listen.sh
+results/oneside/damp/raw_level.py

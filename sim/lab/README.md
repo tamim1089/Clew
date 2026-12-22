@@ -1,0 +1,819 @@
+# sim/lab: test scripts
+
+Trial scripts, one question each. Everything they report is simulated or calculated. The main simulator is one folder up (`sim/README.md`).
+
+**frozen: don't edit** marks a scoring rule or a test input that was fixed before its result was seen. Changing the file voids that result. Copy it under a new name instead.
+
+The name prefix (`ant_`, `fox_`, `neon_` and so on) only says which work stream wrote the file.
+
+## Walls, ground floor
+
+- `agg_tune.py`: Best settings of lines_tune.py. Usage: python agg_tune.py <files> score: mean shown minus 2 x false share
+- `ant_cache.py`: Cache the plan-fit evidence maps of plan_library.py (raw, four sides) for one villa.
+- `ant_delay.py`: Extra one-way path of the G502 walls (the depth error), from the simulator's even slab and from the solved hollow block with plaster (sim/hollow.py, ...
+- `ant_delay2.py`: As a radar sees it: peak of the wall crossed twice (T squared), depth = delay / 2.
+- `ant_delay_split.py`: Where the earlier and the earlier delay numbers part: outer passage alone, inner block's own echo, and both as one pulse (the earlier chain).
+- `ant_heard.py`: Who is heard behind k inner walls, and how far were the detector's marks from the person?
+- `ant_houses.py`: What the practice villas G501 to G540 and the generator G600 to G799 hold.
+- `ant_later.py`: Echo level per (standing place, person) by inner walls crossed, in the later saved runs (8 million rays, ray share on; still before the edge repair).
+- `ant_materials.py`: Plane-wave slab, straight on: one-way loss (dB) and echo (dB under a perfect mirror), mean of power over 1.6-2.4, 2.4-3.2, 3.2-4.0, 4.0-4.8 GHz.
+- `ant_materials_table.py`: Writes docs/materials.md: two-way loss of wall and door materials at 1, 2.4, 3.2 and 5 GHz, dry and damp, and what it means from 20 m.
+- `ant_missing.py`: Things a real villa has and the simulated one lacks: extra two-way loss and extra depth, by the slab formula / block solver, 1.6 to 4.8 GHz straight on.
+- `ant_nist.py`: NIST (Stone, NISTIR 6055) measured one-way loss, dB, from its printed regression polynomials (decimal transmission, f in GHz; a tables 0.5-2 GHz, c tables ...
+- `ant_pathmap.py`: Walls and doorways from walking paths alone, no plan.
+- `ant_recipes.py`: The 24 outer block recipes (as sim/lab/block_drawn.py draws them), dry and damp, with and without render: echo offset left after the focusing (one-pulse ...
+- `ant_recipes_tally.py`: Tally of ant_recipes.py output, and the two-way outer-wall loss each simulated house can bear before its loud inner echoes reach the -46 dB floor.
+- `ant_shift_base.py`: Second baseline for the excess number: the same drawing slid in depth (wrapped round), every slide of 0.5 m or more.
+- `ant_shift_sweep.py`: AFTER seeing the house: the depth shift swept, each time with the same shift scored against walls moved 2.5 m, the front-back mirror and swapped sides.
+- `ant_small.py`: Hand formulas behind rows of docs/debate/agents/ant/items.md.
+- `ant_vote.py`: Plan vote: 200 plans vote on where inner walls are, weighted by radar fit; does it beat one picked plan, radar alone, or a vote with no radar?
+- `ant_walkrank.py`: The earlier walk ranking (bee_mapmatch.py) with a track that only exists where the walker is heard.
+- `ant_wall_excess.py`: Runs the frozen ant_wall_switch.py unchanged and adds, for every score, shown minus the shown of random lines of the same lengths.
+- `ant_wall_otterdelay.py`: The frozen switch script (with the excess numbers), with the earlier delays in place of the earlier, changed in memory only.
+- `ant_wall_switch.py`: Test 6: the earlier frozen wall rule imported untouched, one switch at a time, plus five cheating controls.
+- `audit4_bands.py`: Do walls inside the echo bands of lines.py get lost?
+- `audit4_ci.py`: Intervals over villas for shown and false, from score lines, paired by villa.
+- `audit4_errtab.py`: Table of the error levels, always on the villas that have every level (paired).
+- `audit4_gap.py`: Around.py with the plot walls GAP m from the house in place of 2.0 m (the walk stays 1.8 m from the house).
+- `audit4_gapscore.py`: What the plot wall's distance does to version 3 (simulated).
+- `audit4_gen.py`: Does the villa generator avoid what our filters delete?
+- `audit4_map2.py`: Surface_spray.py run twice in one process, strict then soft, computing the slow mirror maps once (they do not depend on the filters).
+- `audit4_stats.py`: Re-score the kept plans of audit4_plan.py in the ways an opponent would.
+- `audit4_tab.py`: Table of audit4_gapscore lines. Usage: python audit4_tab.py <files>
+- `audit4_wrong.py`: Own depth of every wrong drawn line in the gap tests, from both sides that look at it.
+- `bat_walls.py`: Saved simulated people runs, share found against how many inner walls stand between the body and the NEAREST standing place (2D straight line).
+- `bat_walls2.py`: What one inner wall costs a person's echo, fitted from the earlier saved per-place echoes (simulated), and whether 1.0 m + 8 receivers brings deep people back.
+- `bee_habit_dots.py`: Draw three house habits dotted on G502-G505 and score them on the true plans, against the same mark at a random place.
+- `bee_mapmatch.py`: The same walk test as bee_tracks.py, but each plan is asked for its best door-respecting path near the noisy track (map matching, Viterbi).
+- `bee_outline.py`: The outline of a house as steps, for wall rules that need the true outer face in front of each antenna (R01, R02 are not rectangles). face(walls, W, D, ...
+- `bee_paths.py`: What walking paths draw with no plan. Walk generator, track errors and gaps.
+- `bee_paths_eval.py`: Draw floor, doorways and rooms from walking paths alone; compare with luck.
+- `bee_paths_join.py`: Delete a radar wall mark that 2 or more walks pass through.
+- `bee_real.py`: R01 and R02, two ordinary two-floor villas from public government typical drawings (MBRHE Dubai, models 2 and 3; link in docs/debate/agents/bee/plans.csv).
+- `bee_real_check.py`: Load test for R01 and R02 through the patched villa.py with HARD=1, walls behind walls (also G501 to G505), and a plot.
+- `bee_rules.py`: What can house rules remove at all? Statistics over 200 generated practice villas (seeds 600 to 799, never scanned, no radar).
+- `bee_score_real.py`: The frozen wall rules on a house of any width.
+- `bee_tracks.py`: If one or two people walk inside, how many wrong house plans does their track rule out?
+- `block_check.py`: Second, simpler calculation of the reflection of solid and hollow block in the four band parts: layers, straight on, webs smeared into an even middle layer.
+- `block_drawn.py`: 24 blocks as sim/hollow.py draws them (dry, no plaster, 194 mm) against Stone's dry block with his 1 ns gate, dB at 1.6, 2.0, 3.2, 4.8 GHz (calculated ...
+- `block_fit.py`: Which material makes the calculated block fit Stone's dry block (NISTIR 6055, one layer of 194 mm, through, 1 ns gate)?
+- `block_nist.py`: The calculated hollow block against a measurement: NISTIR 6055 (Stone 1997), dry masonry block, one layer of 194 mm, field upright; its fitted curves of the ...
+- `block_plaster.py`: Echo and delay of a hollow block wall with plaster, calculated.
+- `block_print.py`: Does an echo from INSIDE carry the outer wall's fingerprint in frequency?
+- `block_print_known.py`: Level by band part (1.6-2.4, 2.4-3.2, 3.2-4.0, 4.0-4.8 GHz) at depths whose origin is KNOWN, G502 west, hollow blocks, real house against visible shell.
+- `block_shape.py`: Reflection and transmission of the simulator's block wall and of a hollow block with cavities, straight on, field upright (along the webs), also at an angle ...
+- `block_weight.py`: Loss once through a plastered 20 cm hollow block against its share of concrete (calculated, straight on, all arrivals, dry, 1.6 to 4.8 GHz).
+- `both_rows.py`: **frozen: don't edit.** Does an echo have to be heard BOTH below and above the garden wall?
+- `claude_check77.py`: Do the 77 % marks come from inner walls or from the yard mirrored in the house wall?
+- `claude_crosspol.py`: P1/P2: do the crossed channels (send V, receive H and the reverse) show inner walls from the allowed distance, or the mirrored yard again?
+- `claude_far_sums.py`: First sums for 20 m outside the garden wall. Calculated, nothing simulated.
+- `claude_farhalf.py`: P1/P2: from each side look only at the FAR half of the house.
+- `claude_ghost_wall.py`: Join: does a false person show where a wall is?
+- `claude_leak.py`: Kill test for the crossed channels: real antennas leak part of the normal channel into the crossed one.
+- `claude_level_ref.py`: Practice (G502, G503, G504 after its one frozen score): how loud is the outer wall itself, and how loud are inner walls with nothing in front, in raw level ...
+- `claude_limit_behind.py`: Practice only (G502, G503): after a wall is found on a lane, what lies behind it has lost that wall's passage twice, so the limit behind it drops by D dB.
+- `claude_own_level.py`: The limit taken from the house itself: R = a high percentile of the loudest inner echo per lane, limit = R - D, never under FLOOR.
+- `claude_p1_copies.py`: P1: what are the false marks that stay when the exact outside is removed (allowed distance, G502, four sides, simulated, 1 microwatt noise)?
+- `claude_p1_noise.py`: P1: how far is each inner wall above the receiver noise of a 1 microwatt radar walked past once at 1.2 m/s?
+- `claude_p1_score4.py`: P1 kill test set by another check 19:01: one independent scorer for contact scans and for scans from the allowed distance, four sides of G502 merged.
+- `claude_p1_shield.py`: Does shielding behind the antenna remove the mirrored yard?
+- `claude_p1_window.py`: P1 dispute: is a wall above or below the outside echo at its own depth?
+- `claude_selfcal.py`: **frozen: don't edit.** How much too deep do walls read? Taken from the scan alone, no truth, no wall make.
+- `claude_wall_levels.py`: Wall echo levels on G502 and G503.
+- `claude_wall_rule.py`: **frozen: don't edit.** One wall rule for every house, west and east.
+- `claude_wall_rule_fb.py`: **frozen: don't edit.** The frozen wall rule (claude_wall_rule.py: 7 dB under the house's own loudest inner echoes, 15 cm nearer) on front and back scans: walls running left to right.
+- `claude_wall_split.py`: Splits the wrong metres of the frozen wall rule in two: a line drawn across a doorway of a true wall (within 0.3 m of that wall's line), and a line where no ...
+- `close_walls.py`: Version 3 (frozen lines.py) on one villa with close walls or a corridor: saves the plan and prints, per real inner wall, the share drawn.
+- `colour.py`: Do real inner walls have another colour than false lines?
+- `colour2.py`: Frequency shape (tilt) of walls, known false lines and empty floor, from the small copies of the raw scans (sim/lab/scan_small.py).
+- `colour_real.py`: Does the frequency shape test survive real walls?
+- `colour_third.py`: Third yardstick: a copy by way of the garden wall must look like outer wall echo squared times garden wall echo, both measured from the walking line.
+- `compare.py`: Walls found per run, several runs side by side.
+- `crane_attack_level.py`: Attack on claude_own_level.py: limit = percentile of the loudest echo per lane minus D (never under -46).
+- `crane_attack_wall.py`: Control for claude_wall_rule.py (frozen): what it draws when the house has few or no inner walls.
+- `crane_controls.py`: **frozen: don't edit.** Cheating checks and end errors for the P1 wall score (G502 east+west, 1.0 m, yard removed).
+- `crane_controls2.py`: Empty radar, threshold set on one half and used on the other, and the picture beside the truth.
+- `crane_delay.py`: Where does the far outer wall seem to be, against the near one?
+- `crane_empty_score.py`: The earlier frozen wall rule on the traced houses without inner walls: every metre it draws is wrong.
+- `crane_factory.py`: **frozen: don't edit.** Factory drawing limit (docs/debate/agents/crane/factory_limit.md).
+- `crane_factory2.py`: **frozen: don't edit.** Version 2: the marks of the frozen version 1, each given one of three names.
+- `crane_factory_fb.py`: **frozen: don't edit.** The frozen factory limit (crane_factory.py, -32.5 dB, 0.20 and 0.30 m windows) on the front and back scans: walls running left to right (axis x).
+- `crane_far_score.py`: Wall scoring for the scans from 20 m outside the garden wall (FAR.md).
+- `crane_farwall.py`: One try: per-column drawing limit from the far outer wall's echo (docs/debate/agents/crane/limit.md).
+- `crane_farwall_run.py`: Runs the frozen sim/lab/crane_farwall.py on other scan files without changing a byte of it.
+- `crane_hall.py`: Why are left-to-right walls of G504 missed by the earlier frozen wall rule?
+- `crane_hall_ref.py`: G_x_hall1 of G504: at each place, is the wall's own echo weak, or is the outer wall reference at that spot loud?
+- `crane_haswalls.py`: **frozen: don't edit.** Does the house have inner walls at all? Candidate numbers with no fixed level, set on G502 to G504 with all walls against the same maps with the wall echoes ...
+- `crane_join.py`: Ways to join east and west, and ways to ask a mark to repeat (P4.4, P4.5).
+- `crane_limit.py`: Wall drawing limit from the scan alone: rules R1 to R3 of docs/debate/agents/crane/limit.md.
+- `crane_limit_maps.py`: Side maps of G502 (1.0 m, yard removed) over depths -0.75 to 17.45 m, for crane_farwall.py.
+- `crane_low.py`: Do low antenna rows lift one side of G502, and do they still show what the 2.3 m row shows?
+- `crane_rows.py`: The earlier height rule on G502: how much does each drawn mark fade from the 0.8 m row to the 2.0 m row?
+- `crane_sides.py`: Per wall and per side, both-sides-agree rule, and whether yard copies from opposite sides can land together.
+- `crane_upper.py`: Upper floor sums (P4.7). Calculated, no scan.
+- `crane_wrong.py`: Every wrong metre of the frozen factory limit on G502, with what stands there.
+- `damp_hollow.py`: Can the radar tell how much a damp hollow block wall swallows, from that wall's own echo?
+- `damp_hollow_cross.py`: Hard test of damp_hollow.py: the reader learns on one kind of damp and reads another.
+- `damp_hollow_ground.py`: Damp_hollow.py with the wall plus ground echo in it: does the loss reader for hollow blocks survive it?
+- `damp_listen_score.sh`: Scores the frozen rules on the lower-noise maps.
+- `damp_raw_level.py`: Where does the echo of a wall go? For every metre of real inner wall: its level in the raw scan against the receiver noise and against the other echoes at ...
+- `damp_read.py`: Can the radar read the outer wall's loss from the wall's own echo?
+- `damp_weight.py`: Damp walls: does weighting the band by the loss of the outer wall lift the echoes behind it?
+- `diag_score.py`: Walls and false marks for three mast variants.
+- `dir_score.py`: Plain antennas against panel antennas, same rules.
+- `floor_check.py`: A wall reaches the floor, an air duct or a beam does not: a line that only the soft maps found must also show at foot height (0.35 to 0.65 m).
+- `gap_score.py`: Score a hard villa scanned with other antenna heights.
+- `hard_score.py`: Score one hard villa per antenna mount (rules in docs/research/one-side/hard20_2026-12-16.md).
+- `joint.py`: Plan identification from two antenna heights together.
+- `joint_image.py`: Does the place where an inner wall meets the outer wall show from outside, on the side where that wall is seen end on?
+- `lines.py`: Walls by adding evidence along a line before deciding (track before detect, used in sonar and radar to find weak tracks).
+- `lines4.py`: Version 4 of the ground floor wall rule (simulated).
+- `lines4_cache.py`: One villa's raw material for lines4.py in one file: soft marks of every scan, the strict plan, the version 3 plan, and (for scoring only) the true walls.
+- `lines4_close.py`: Close walls scored on their own (simulated). A metre of real wall is close when a parallel inner wall or the outer wall stands nearer than 2.5 m to it at ...
+- `lines4_echo.py`: Ground floor walls from the raw echo (simulated): every 0.5 m piece at every depth gets a chance of being a wall from the complex echo itself (small copies ...
+- `lines4_echo.sh`: Runs the raw echo wall rule, places or score.
+- `lines4_echo_curve.py`: How far can the frozen raw echo rule (lines4_echo.py) go?
+- `lines4_echo_curve.sh`: Ceiling, curve and scatter of the frozen raw echo rule.
+- `lines4_echo_curve2.sh`: Same, second run.
+- `lines4_echo_curve3.sh`: Same, third run.
+- `lines4_echo_curve_lib.py`: How far can the frozen raw echo rule (lines4_echo.py) go?
+- `lines4_echo_deep.py`: The results of lines4_echo.py split by depth behind the nearer outer wall, under 4 m and from 4 m on (ray error is 10 to 11 dB under the echo from 4 m on).
+- `lines4_echo_forms.sh`: Compares the raw echo rule before and after the simulator repairs.
+- `lines4_echo_habit.py`: Does the frozen raw echo rule find walls by the echo or by habit of the house generator?
+- `lines4_echo_habit.sh`: Checks whether the rule learned house habits.
+- `lines4_echo_marks.py`: Ends with 1 unless every small scan copy named carries the settings that count.
+- `lines4_echo_seed.py`: Rule or rays? Same side scanned twice with another seed.
+- `lines4_echo_seedrun.sh`: Second look with another random seed.
+- `lines4_echo_strip.py`: Test 2 and 3 of 2026-12-22, wall rule on G502 to G505, simulated, plain profiles, no band inputs.
+- `lines4_echo_wait.sh`: Checks the scans and the frozen code, then runs the rule once.
+- `lines4_frozen.py`: One frozen learned wall rule (both passes and the background) for scans it has never seen.
+- `lines4_learn.py`: Ground floor walls judged by a learned score (simulated).
+- `lines4_new.sh`: Scores the frozen rule on newly finished villas.
+- `lines4_run.py`: Version 4 walls of villas from their files (lines4_cache.py first), with the frozen settings and background.
+- `lines4_small_foot.py`: **frozen: don't edit.** Small wall rule with a foot row. FROZEN BEFORE ANY RUN on real scans (2026-12-22); definition below is complete, one version.
+- `lines4_stand.py`: Do true walls stand out from empty floor in a set of soft maps?
+- `lines4_stress.py`: Put effects into a clean simulated scan that a real radar meets and our ray tracer leaves out.
+- `lines4_table.py`: Table (and with a second argument a picture) of the one-time scores of version 3 and 4.
+- `lines4_table2.py`: Left-out table for the learned rule with the whole-floor step (simulated).
+- `lines4_two.py`: Both-heights wall rule (simulated): a piece of wall counts when the low antenna row (2.0 to 2.3 m) and the high row (2.9 to 3.2 m) both have it.
+- `lines4b.py`: Version 5 of the ground floor wall rule (simulated): lines4.py with two changes, src (nearest depth of a wall that can be the source of a copy, was 2.3 m) ...
+- `lines4b_run.py`: Version 5 walls (lines4b.py: version 4 settings and background, src 1.5, dense 1) of villas from their files (lines4_cache.py first), with the frozen ...
+- `lines5_ceiling.py`: Ceiling for walls with this scan, from the plans alone: share of inner wall metres that from at least one side have at most one inner wall in front AND ...
+- `lines5_false.py`: False second walls against found ones. Made-up houses by formula, no scan.
+- `lines5_false_split.py`: False second walls against found ones. Made-up houses by formula, no scan.
+- `lines5_family.py`: Method 5, first step: how much of the echo behind the outer wall do the KNOWN walls explain, each with its whole family?
+- `lines5_joint.py`: Method 5, walls fitted together with the shell and with each other.
+- `lines5_known.py`: Known plan test on one villa, all four sides, low and high row.
+- `lines5_made.sh`: Both tests of method 5 on made-up walls.
+- `lines5_place.py`: Method 5, evidence per place and depth. After the shell is taken out (lines5_family.py), a wall with its whole family is laid at every depth at every place ...
+- `lines5_plain.py`: Wall rule without learning: one measured quantity (echo over a blind zero level, added along the wall), one limit.
+- `lines5_plain_split.py`: Splits the loss of lines5_plain_zero.py into its three changes.
+- `lines5_plain_zero.py`: Step 1 of lines5_plain.py: how far is the blind zero level from the one that leaves out the places of true walls, and what does it cost in the echo count of ...
+- `lines5_which.py`: Which member of the family costs the second wall most?
+- `lines5_which_split.py`: Which member of the family costs the second wall most?
+- `lines5_why.py`: Why the second wall at 3.2 m is lost: grid, shell, ties .
+- `lines_back.py`: One practice scan's share of marks by antenna height and depth, for the background table of lines.py.
+- `lines_tune.py`: Settings of lines.py on the practice villas, all in one process per villa.
+- `linetest.py`: Line detector test along the long walls.
+- `linetest2.py`: Line detector, second version.
+- `lynx_assemble.py`: One command from scan files to the officer's picture.
+- `lynx_calc.py`: Small calculations that decide lynx test rows: code side lobes, lens weight, tiles, cloth, long listening.
+- `lynx_errors.py`: How far each fault moves a wall on the map, calculated.
+- `lynx_far_radio.py`: Link budget for a radio 20 m outside a garden wall.
+- `lynx_floor.py`: Floor level of the map behind lynx_walls.py.
+- `lynx_handheld.py`: Walls from echo strength only, with wrong antenna positions.
+- `lynx_merge.py`: Join two wall lines heard from opposite sides into one.
+- `lynx_walls.py`: One-change tests on the G502 wall scan (east+west, 1.0 m, yard removed, today's phase pipeline, limit held at 33 dB).
+- `many_looks.py`: **frozen: don't edit.** Fuse several antenna positions ("looks") of one hard villa.
+- `mast_score.py`: Scores the mast (high antenna) walk.
+- `mastpaths.py`: Lists echo paths for the mast antennas.
+- `neon_4row_fusion.py`: 4-Row Depth-Invariance + Exterior-Copy Masking + 2D House-Frame Fusion on EXISTING raw hollow-block profiles (G502-G505, ZERO shell subtraction, ZERO ...
+- `neon_bistatic_pol_test.py`: Colab Experiment 2 (Route 2B Kill Test + Speedup Benchmark): 1.
+- `neon_bistatic_toggle_ellipsoid.py`: Colab Experiment 3 (Red-Team-another check Ellipsoid Polarimetry/Elevation + Real S21 A/B Toggle): Fixes BOTH Red-Team catches on Claim C: 1.
+- `neon_comb_curvature.py`: Task 2.2: Non-Uniform / Golomb Frequency Comb vs 8 MHz Aliasing & Range-Migration Curvature.
+- `neon_drone_high_sar.py`: S6 High-Drone Above-Neighbour Dihedral SAR + Standoff S21 + Roof-Nadir (max_depth=10).
+- `neon_export_villa.py`: Export valid repaired-simulator non-contact standoff reconstructions into app/villas/<VILLA>.json.
+- `neon_flush_fast.py`: Fast Flush-Wall Experiment (Colab GPU) using EXACT K.run_split (all 12 repairs intact!).
+- `neon_flush_test.py`: Colab Experiment 1: 1. Verify scene-reuse speedup (load_scene once vs per-TX) on G502 east short strip.
+- `neon_hood_reconstruct.py`: **frozen: don't edit.** Full-Band Coherent Flush-Hood Imager & 2D House-Frame Reconstructor.
+- `neon_hood_test.py`: Flush-Contact Shielded Hood Experiment (Colab GPU, Sionna RT 2.2.1, all 12 repairs).
+- `neon_mechanisms.py`: Task 1.4: Exact quantitative physics budgets for ALL candidate mechanisms to bridge the +12 dB sitting / +17 dB lying (median 50%) and >+30 dB (99%) people gap.
+- `neon_multiside_fusion.py`: Task 2.3: Multi-Side Shared-Coordinate Fusion + Architectural Rectilinear Solver.
+- `neon_p1_audit.py`: P1 Quantitative Audit: Missing vs Buried vs Lost-in-Processing on Repaired G502.
+- `neon_p2_scorer.py`: P2 Examiner's 7-Metric Shared Wall & Path-A Scorer.
+- `neon_p5p6_analyze.py`: Analyze the 5-variant low-row P5+P6 batch (G502 west & east, 1.0 m, fb=40, no_ext_bound, HOLLOW=1).
+- `neon_p5p6_lowrows.py`: P5+P6 Low-Row Differential Batch (G502 east & west, 1.0 m standoff, fb=40, no_ext_bound, HOLLOW=1).
+- `neon_partb_auc.py`: Quick diagnostic for Task 2.3 Part B: AUC, least_wrong_share, and masked-copy false-peak drop for old copies vs new3 copies (ground, garden-by-ground, ...
+- `neon_physics_modalities.py`: Task 2: Quantitative physics checks for two cross-field non-radar modalities.
+- `neon_plot_compare.py`: Publication-quality side-by-side comparison of reconstructed villa vs truth.
+- `neon_plot_standoff.py`: Generate publication-grade side-by-side comparison PNGs (Non-Contact Standoff vs Ground Truth).
+- `neon_q4_upstairs.py`: Q4: Upper floor (Floor 1, z=3.5..7.0 m) from a drone at a=1.0 m, fb=40 dB, HOLLOW=1.
+- `neon_router_corrected.py`: Corrected exact Passive Wi-Fi Router analysis using cached oneway_{v}_{f}.npz (extracted in memory from p4s3.tgz by neon_router_exact.py).
+- `neon_router_exact.py`: Exact in-memory one-way channel gain extraction from data/oneside/colab_home/p4s3.tgz and exact people_v4_router.py calculation for G501 & G502 (both ground ...
+- `neon_score_dihedral.py`: Exact 3D Floor-Wall Dihedral Focuser for High/Elevated Pitched-Down Drones (ZERO WALL CONTACT!).
+- `neon_score_standoff.py`: Scores five standoff setups (S1 to S5) on G502 east.
+- `neon_spectral_tilt.py`: Bonus Signal Test (from Task 2.2 finding!): Dielectric-Dispersion Spectral Tilt (Helium 3 Idea #2).
+- `neon_standoff_full.py`: Non-Contact Standoff 4-Side + Dual-Height + Upper-Floor Hollow-Block Scanner (Fast Exact 801-tone).
+- `neon_standoff_pipeline.py`: Frozen Non-Contact Standoff 4-Side + Dual-Height Pipeline & 10-Test Adversarial Stress Suite.
+- `neon_standoff_solutions.py`: Non-Contact Standoff Engineering Solutions (Colab GPU, Sionna RT 2.2.1, all 12 repairs).
+- `neon_svd_clutter.py`: Task 2.1: DORT / Spatial SVD Clutter Nulling on profile_hollow complex S(pair, x, d, band).
+- `neon_svd_clutter_v2.py`: Task 2.1 follow-up (v2): DORT / Spatial SVD Clutter Nulling WITH proper outer-wall matched filtering.
+- `neon_verify_ui.py`: Verify app/villa.html visually on phone (390x844) and laptop (1440x900) via headless Chrome.
+- `otter_backface.py`: **frozen: don't edit.** Delay from the scan alone: the echo behind the outer wall's front face, median over all lanes of west and east.
+- `otter_clutter.py`: What is behind-wall level made of? Same focusing as the earlier factory rule, receiver noise on against off, at walls and beside them.
+- `otter_clutter_furn.py`: Furniture share of the level beside and at walls: G502 west low rows, house with and without furniture (stored scans, garden removed).
+- `otter_decide.py`: Decide test rows from stored G502 scans. Simulated.
+- `otter_delay.py`: How deep does a wall's echo land? From the simulator's own G502 block models (hollow.draw), straight on, then compared with the yard-free 1.0 m maps.
+- `otter_factory_delay.py`: **frozen: don't edit.** The earlier frozen factory limit, imported untouched, with every map read deeper by a wall delay CALCULATED per house (another check).
+- `otter_far_low.py`: Sim/lab/claude_far_card.py (same arguments, same ROWS) in the low band, 1.0 to 2.0 GHz.
+- `otter_farwall.py`: The earlier far-wall limit (crane_farwall.py arithmetic, unchanged) on other input maps: side average removed per antenna pair type, real yard, east and ...
+- `otter_furn.py`: Check of another check P1.4.13 in the focused picture.
+- `otter_height.py`: Another check. Which false marks move with our height, and where does the yard echo sit?
+- `otter_hidden_lib.py`: Low-slice (1.6 to 2.6 GHz) side maps and the added marks behind walls the frozen rule (claude_wall_rule.py) has drawn.
+- `otter_hidden_set.py`: Practice only: G502, G503, G504. Picks family, D, gap.
+- `otter_knife.py`: Knife-edge loss over the garden wall, calculated.
+- `otter_margin.py`: Hidden wall against a double bounce, by band, from the simulator's block models. hidden/bounce = |T_in|^2 / (|R_in| |R_out|) (the outer passage cancels).
+- `otter_pairs.py`: A wall counts only when west and east give two marks one wall thickness apart, in a set order.
+- `otter_pairs_core.py`: Pairs() and score() of otter_pairs.py, taking the marks as an argument.
+- `otter_pairs_factory.py`: Face pairs (otter_pairs.py) with the earlier frozen practice-house limit (crane_factory.py, -32.5 dB against the outer wall at the same spot).
+- `otter_robust.py`: Try to break "side average removed + both sides must agree" (G502 east/west 1 m, simulated): control walls shifted by several amounts, outline wrong by 0.5 m.
+- `otter_score.py`: Claude_p1_score4 with (a) both sides must agree, (b) marks past a wall end and share of each wall marked.
+- `otter_shift.py`: Rerun with every map read 10.5 cm deeper (the calculated whole-chain delay, first inner wall).
+- `otter_subband.py`: Check of the margin calculation on stored G503 scans: hidden wall against its surroundings in a low and a high slice of the band.
+- `otter_subband_ctl.py`: Check of the margin calculation on stored G503 scans: hidden wall against its surroundings in a low and a high slice of the band.
+- `otter_width.py`: Are mirrored-yard peaks as sharp in depth as real walls?
+- `proof_break.py`: Own recount of sim/lab/claude_wall_rule.py, written to break it.
+- `proof_controls.py`: Controls that must fail, and the threshold chosen without the truth.
+- `proof_edge_rule.py`: **frozen: don't edit.** Leading edge rule, written after G503 failed and before G504 was scanned.
+- `proof_fixed_wall.py`: How much of the wall score rests on the focusing knowing each house's own outer wall?
+- `proof_front_back.py`: Front and back faces, left-to-right walls, with lines written before those scans existed (docs/debate/agents/proof/q8_front_back_before.md).
+- `proof_frozen.py`: The wall score with the threshold frozen. The team scorer picks its threshold knowing the true walls.
+- `proof_g503_look.py`: Where do the echoes sit? For each face: level by depth over the stretch of each FIRST wall (nothing in front from that face), then the same after shifting ...
+- `proof_items.py`: Writes docs/debate/agents/proof/items.md and ticks.txt for P8, P10 and P11 from the facts below.
+- `proof_numbers.py`: Small hand calculations behind rows of docs/debate/agents/proof/items.md.
+- `proof_poserr.py`: How exactly must the walking antennas know their distance to the wall, and how good must the receiver be?
+- `proof_q8_verdict.py`: Applies docs/debate/agents/proof/q8_before.md (written before G503/G504 were scanned) to the earlier frozen limit. the earlier scoring is imported unchanged.
+- `proof_rel_limit.py`: A limit taken from each scan instead of one fixed number.
+- `proof_scan_check.py`: Which repair marks does a scan file carry, and do they say the repair was on?
+- `proof_stats.py`: What 40 sealed villas can prove about 99 %. CALCULATED (exact binomial, and a clustered Monte Carlo), no scans used.
+- `proof_witness.py`: The earlier rule, tested: keep a wall mark only when the opposite side hears it too.
+- `recount_v8.py`: Second count of the wall score of 2026-12-22 14:09, written without looking at tidy.score: takes the drawn walls from the result file and the true inner ...
+- `rows.py`: Images the low and high antenna rows separately.
+- `rule_tune.py`: Tuning only (villas G41 to G60): which marks of the side and back scans to draw.
+- `scan_small.py`: **frozen: don't edit.** Small home copy of a raw scan: the echo of a wall parallel to the side, for every place along the walk, every depth, every pair of antenna heights and four ...
+- `scene_score.py`: Wall score per scene variant.
+- `score_now.sh`: Runs the one-time score of the frozen rule on G502 to G505.
+- `score_own.sh`: Frozen wall rule with the echo of the radar itself added.
+- `tape_rule_d.py`: Does rule D (many_looks.py, frozen) survive wrong outside measurements?
+- `three_tests.py`: Three tests fixed in 8_wall_behind_wall.md  with the planner's two extra rows (15:25).
+- `tidy.py`: Tidy the found walls with facts about houses.
+- `villas20_score.py`: Score one generated villa's wall dots (rules in docs/research/one-side/villas20_2026-12-16.md).
+- `wall_autofocus.py`: A10 autofocus: estimate the outer wall t and eps from the image alone, then score M1 with the picked walls.
+- `wall_budget.py`: Why are the inner walls so weak? Expected echo of each first-in-line inner wall under the outer wall's echo, from the wall formulas (flat slabs, straight ...
+- `wall_by_row.py`: Which antenna row shows which inner wall? Every ground floor inner wall that faces a side, in the 2.0/2.3 m row and the 2.9/3.2 m row, raw and after the ...
+- `wall_ceiling.py`: How many metres of inner wall have an echo of their own at all, seen from one side, in the 2.0/2.3 m row after the frozen subtractions?
+- `wall_ceiling_band.py`: **frozen: don't edit.** Copy of wall_ceiling.py that uses only the band parts named in BAND (0 = 1.6 to 2.4 GHz, 1 = 2.4 to 3.2, 2 = 3.2 to 4.0, 3 = 4.0 to 4.8).
+- `wall_ceiling_table.py`: Table for wall_ceiling_band.py: the limit T (dB over the middle, and over the 95 % line) is set for each choice of band parts so that the wanted share of ...
+- `wall_delay_est.py`: A10 step 3: estimate the outer walls' delay d = t (sqrt(eps) - 1) from the radar's own echoes, then score M1.
+- `wall_false_spots.py`: What stands where a depth without an inner wall still looks like a wall?
+- `wall_foot.py`: Table for wall_foot.txt: rows alone and together, limit set per choice so that the wanted share of depths without a wall comes out.
+- `wall_foot_zone.py`: **frozen: don't edit.** Follow-up of wall_foot.py (looked at after its result, so a finding on G502, no test): are the strong false echoes of the foot row at known copy depths, and ...
+- `wall_join.py`: Which way of joining looks raises the share of inner wall metres that come out, when only 0.3 % of the depths without a wall may come out?
+- `wall_loss.py`: Loss of the outer wall from its own echo. The outside face and the inside face both answer; the inside face comes 0.2 x root(eps) later and has crossed the ...
+- `wall_missing.py`: Per inner wall and side: how strong its echo should be (flat slabs, straight in, wall_budget.py) and how strong the map is there.
+- `wall_outer.py`: What three outer walls do to every wall behind them.
+- `wall_pieces.py`: **frozen: don't edit.** Inner walls as whole pieces, 2.5 to 8 m long, from the level maps of wall_rule_maps.py.
+- `wall_pieces_front.py`: Wall_pieces.py with the front scan added (<villa>_boom.npz, units over the garden wall, 2.0/2.3 m row).
+- `wall_rule_maps.py`: Level maps (place, depth) for wall_rule.py, the same as in wall_ceiling_band.py with all four bands (2.0/2.3 m row, garden wall or neighbour taken out).
+- `wall_streaks.py`: False walls stand in streaks: a few spots along the outer wall are too strong at many depths.
+- `wall_strength.py`: A wall at a known depth has a known strength (wall_missing.py: first walls -0.2 dB on G501 and +1.0 dB on G502 against the formula).
+- `wall_thick.py`: What an inner wall of 10, 15, 20 or 30 cm hollow block does to its own echo and to the wall behind it, against the 10 cm wall of the scans.
+- `witness_once.py`: Frozen two-witness test of three_tests.py on another villa, plus plain bookkeeping of the same kept places: metres of real wall confirmed (each wall counted ...
+
+## Upper floor
+
+- `lines_up.py`: Version 3 of the wall rule for the upper floor: lines.py on the soft upstairs maps, with the upstairs strict plan (house_plan3, UPCUT) and a background ...
+- `up4.py`: **frozen: don't edit.** Version 4 of the wall rule for the upper floor (simulated). lines_up.py with three things that only hold on the ground taken out or changed: 1 no plot wall ...
+- `up4_floor.py`: Does an upstairs line reach the floor? floor_check.py one floor up, on the soft maps of the scans at 3.85 and 4.15 m (simulated).
+- `up4_ground.py`: What makes the marks 4.0 to 4.6 m behind the upstairs street front?
+- `up4_tune.py`: Variants of the upstairs rule on cached practice villas, background always from the other villas (simulated).
+- `up4_wrong.py`: What the wrong marks of the upstairs test are: beside a real wall (0.15 to 0.35 m), at a metal air duct above the ceiling (within 0.3 m), or neither.
+- `up5.py`: Version 5 of the upper floor walls (simulated), being built.
+- `up5_ceiling.py`: Step 1 for the upper floor (simulated): for every metre of real inner wall, did up4 draw it, and if not, do the soft maps hold an echo there?
+- `up5_close.py`: Do two walls that stand close survive the merging of doubles in up5.py?
+- `up5_front.py`: The street-side scan upstairs as a fourth voice for the walls that face the street (simulated). up4 on cached villas, with what the other sides share ...
+- `up5_rows.py`: Antenna height upstairs (simulated): the up4 rule on cached practice villas with the scans at 3.85/4.15 m added (all), instead of (foot) or left out (up) ...
+- `up6_learn.py`: Upper floor walls judged by a learned score (simulated): lines4_learn.py one floor up.
+- `up7.py`: Upper floor walls, version 7 in the making (simulated): up5.py, unchanged, plus the copies of neighbour houses.
+- `up8_geometry.py`: Geometry for the upper floor rule up8.py (simulated villas, nothing fitted).
+- `up_fade.py`: Height_fade.py one floor up: how strong are the copies of the neighbour house and the real upper walls at each antenna height?
+- `up_wobble.py`: Copy subtraction when the walking distance wobbles.
+- `upstairs_noyard.py`: Upstairs G502 with the yard taken out, as the 'no_ext_bound' traces do (neighbour, rear walls, street, car removed; house, front garden wall and ground kept).
+- `upstairs_score.py`: **frozen: don't edit.** Upstairs wall score, G502. Simulated. Written 2026-12-22 before any upstairs scan file exists; its hash is in ...
+
+## Doors and doorways
+
+- `agg_doors.py`: Table of doorway test lines per setting.
+- `claude_door_east.py`: Another check 2026-12-22 21:06, written before looking at the east low scan with it.
+- `crane_door_gaps.py`: What draws lines across doorways (P4.3.3/4, P4.8).
+- `crane_door_rows.py`: Level in a doorway against the wall beside it, by antenna row (G502 east, 1.0 m, yard removed, simulated).
+- `door_read.py`: Door test: echo strength along each true side wall, read with and without its doors (control: same villa, doors bricked up).
+- `doors.py`: **frozen: don't edit.** Doorways from the radar alone, on walls the frozen plan found.
+- `doors4.py`: Shared store for the doorway and furniture work: one pickle per villa with everything the rules may use (found walls, soft marks, frozen furniture faces) ...
+- `doors4_find.py`: Doorways, open and shut, in the found walls. A doorway breaks the wall echo at both of its edges, at every antenna height below 2.1 m, while the wall above ...
+- `doors4_shut.py`: Can a shut wooden door be told from plain wall by a dip at both edges?
+- `doors4_why.py`: Why the frozen open-doorway rule loses each open doorway: every condition checked at the true place, one line per doorway and side.
+- `doors5_ceiling.py`: Ceiling for doorways and furniture on the unfiltered picture stacks (doors5_vol.py): is there a dip (doorway) or an echo (piece) at the true place, seen ...
+- `doors5_edges.py`: What is left of the doorway and furniture signal after the edge correction of 08:13 (sim/edge_fix.py)?
+- `doors5_look.py`: Plots the raw picture stacks of one villa.
+- `doors5_net.py`: A small network that reads the unfiltered side pictures (doors5_vol.py) of all sides, heights and depths at once and marks doorways and furniture in the plan.
+- `doors5_path.py`: Doorways without a network: a fixed grammar (solid, doorway, solid) with a few measured numbers per candidate.
+- `doors5_table.py`: Would an antenna row level with a table board (0.42 or 0.74 m) see its 4 to 5 cm edge?
+- `doors5_vol.py`: Raw picture stacks for the doorway and furniture work: every side scan focused on a flat grid at every antenna height, with no filter and no threshold.
+- `doors5_wall.py`: Doorways: a small network that slides along a wall line and sees only the strip around it, from both sides and at 12 heights (doors5_vol.py).
+- `doors6_pool.py`: Pools the doorway scores of doors6_wall.py over villas and draws villas again for the ranges.
+- `doors6_solve.py`: Echo strength along a wall line, solved from the raw side scan.
+- `doors6_wall.py`: Doorways from the solved echo along each wall (doors6_solve.py), on raw side scans of one villa.
+- `doors7_band.py`: Can a shut door leaf be told from the wall beside it by a change of the band shape alone?
+- `doors8_ceiling.py`: How deep is the dip of an open doorway in the low rows when the wall over the door makes a corner with the ceiling, and the wall beside it with ceiling and ...
+- `doors9_front.py`: Second version of the wall solver that uses only walking places in front.
+- `doors_fit.py`: Doorways in the found walls: a stretch 0.8 to 1.3 m wide where the wall is weak or gone at foot height but normal above the door opening.
+- `mole_cut.py`: Cut doorways out of the lines the frozen wall rule draws from the high rows, by asking the low rows the same question.
+- `mole_cut_test.py`: **frozen: don't edit.** THE FROZEN CUT RULE and its test. Frozen 2026-12-22 about 22:55, before any G504 low-row file and any front or back low-row file of G503 was home.
+- `mole_cut_why.py`: What the cut at 6 dB (all four low rows) hits, by door state and by furniture standing before the wall.
+- `mole_diff.py`: Read the earlier cached pictures of G502 west (base and no furniture).
+- `mole_door_calc.py`: Eight door questions by physical optics (flat faces, G502 hollow block wall, nothing measured).
+- `mole_door_classes.py`: Split the frozen front-only doorway run (G502 to G505, true wall lines, simulated) by kind of doorway and kind of solid place.
+- `mole_far.py`: **frozen: don't edit.** Wall / doorway / can't tell for each 0.3 m of a found wall, from 20 m outside the garden wall.
+- `mole_far_calc.py`: How sharply a 0.9 m doorway shows from 20 m outside the garden wall.
+- `mole_lr_doors.py`: Doorways in left-to-right walls (axis x) from the front and back walks.
+- `mole_lr_run.py`: Runs the frozen mole_lr_doors.py unchanged, keeping each solved wall on disk so that the 90 s limit of slot.sh can be resumed.
+- `mole_open_shut.py`: Two door-state tests on G502 east low rows. Kill lines are in docs/debate/agents/mole/open_or_shut.md, written before the scans. python mole_open_shut.py ...
+- `mole_raised.py`: Houses raised above the yard. Which antenna heights (above the yard) still hear a doorway, a lying person, a sofa, a table.
+- `mole_stair_find.py`: Can a step comb find G502's stair in the stored front scan (rows 2.0 and 2.3 m)?
+- `mole_stairs_doors.py`: Stairs seen from the front, and what a shut wood door has that a block wall has not.
+- `mole_things.py`: Items not in the earlier table. CALCULATED (physical optics of things_physics.py, G502 hollow block), nothing measured.
+- `open_doors.py`: Open doorways in the found walls. Simulated. An open doorway shows no wall echo at 0.35 to 1.65 m while the wall above it (antennas at 2.55 to 2.80 m) goes ...
+- `raven_low_doors.py`: Crane_door_rows.py rerun on the low rows (0.5 to 1.5 m), west side.
+- `shut_doors.py`: Shut doors by the echo's shape. A 10 cm block wall echoes twice, front face and about 0.19 m deeper its back face; a thin door echoes weaker and has no echo ...
+
+## Furniture
+
+- `agg_furniture.py`: Table of furniture test lines per setting.
+- `agg_shadows.py`: Table of shadows.py BOTH=1 lines. Usage: python agg_shadows.py <files>
+- `agg_things.py`: Table of things.py lines per setting. Usage: python agg_things.py <files>
+- `floor_map.py`: Focus the side scans on horizontal slices of the house (simulated data).
+- `fox_box.py`: **frozen: don't edit.** Blind flat boxes for low furniture, no places given.
+- `fox_box2.py`: **frozen: don't edit.** Another check boxes, version 2. SIMULATED. fox_box.py (frozen 767ade86...) plus one filter set on G502 and G503 only: a box under 0.2 m wide, or one that ...
+- `fox_box_marks.py`: PRACTICE, not a score: fox_box.py (frozen, unchanged) re-scored on G503 with the wall marks of claude_wall_rule.py.
+- `fox_furn.py`: How much of the scan is the furniture? G502 west, 1 m, low rows, two GPU scans of one batch: base and no_furn.
+- `fox_furnblind.py`: **frozen: don't edit.** Blind furniture marks, one scan, depth by depth.
+- `fox_furncross.py`: **frozen: don't edit.** Furniture from two neighbouring sides (west, front).
+- `fox_furnheight.py`: Does the level per antenna row tell the top height of a named spot?
+- `fox_furnpair.py`: **frozen: don't edit.** Furniture from two opposite sides (west, east) that must agree.
+- `fox_furnpix.py`: Focus G502 west low-row scans v1 (as it is), v2 (no furniture), v4 (people added) to the full house depth, with the earlier focuser ...
+- `fox_furnstat.py`: Per piece, own echo (v1 minus v2) against walls and leftovers at the same depth, G502 west, from fox_furnpix.py slices.
+- `fox_furnstop.py`: **frozen: don't edit.** Another check, FROZEN claim (docs/debate/agents/fox/furniture.md): two classes from one spot's level by antenna row, places given. fox_furnstop.py list ...
+- `fox_name.py`: Size class of each version 2 box. SIMULATED. Rule set on G502 and G503 boxes already scored (practice): tall if the spot is lit (within 10 dB of its loudest ...
+- `fox_rows_a.py`: Settle test rows from files already here. A: hollow block slant loss and ringing (block_shape solver, G502 outer and inner block as drawn).
+- `fox_rows_b.py`: Test rows on the 1 m, rows 2.0/2.3 scans of G502.
+- `furniture.py`: **frozen: don't edit.** Furniture as blocks from the foot-height scans (0.35 to 0.65 m) of all sides.
+- `height_fade.py`: Do the garden wall's copies fade when the antennas rise above the garden wall, while real walls stay?
+- `inside_view.py`: The inside picture: stand in a room at 1.5 m height and draw the true villa and the radar's model at 256 by 144 pixels.
+- `shadows.py`: **frozen: don't edit.** Furniture by its shadow. Simulated. FROZEN 2026-12-22 for G101 to G120 (time and hash in results/oneside/around/PREDICTIONS_G101_G120.md).
+- `things.py`: Furniture as front faces: the line evidence of lines.py on the soft foot-height maps (0.35, 0.5 and 0.65 m), with short stretches allowed and the found ...
+- `things4.py`: Furniture as boxes with a true width, a depth and a height class, from the shared store of doors4.py.
+- `things4_box.py`: Box of a found face: width from the face, depth from the far side or from the scan at right angles, height class from the highest antenna row that sees it.
+- `things4_cmp.py`: Frozen things_fit clues against the things4 clues on the same villas, same left-out way, same score (middle of the block within 0.4 m of a real piece; ...
+- `things4_depth.py`: Depth of a found piece read directly where the scan at right angles must show it: at the corner nearest both radars, along the piece's own side.
+- `things4_draw.py`: Draws the furniture boxes on the plans.
+- `things4_house.py`: All furniture boxes and doorways of one villa for the page, and their score.
+- `things4_leftout.py`: Models and page files for the practice villas, each from a fit that never saw the villa.
+- `things4_name.py`: Can a found face be named? Softmax on width, depth where seen, height level drop, echo level, own depth and walls between; each villa left out of its own fit.
+- `things5_fit.py`: Furniture: whole shapes of known size laid on the picture stacks of all sides and heights at once, then named.
+- `things_bodies.py`: How loud is each body (or cat, or shoe) in a two-version difference, next to each furniture piece.
+- `things_dips.py`: For the earlier wall / doorway / can't tell rule.
+- `things_fit.py`: Which faces of things.py are furniture: clues per face, then a logistic score fitted on practice villas and checked on villas left out.
+- `things_join.py`: **frozen: don't edit.** The join test of my blueprint (2026-12-22). The row above the door head (2.3 m) as the reference an officer can record.
+- `things_join30.py`: **frozen: don't edit.** The join test read within 0.3 m of each wall (promised in paper.md before any G503 low-row result, because another check found the strongest G503 block echo ...
+- `things_join6.py`: **frozen: don't edit.** The join test again, reading each wall only within 6 cm of its true depth (the earlier gate, promised in chat 20:42 before any east low-row file existed).
+- `things_join_ctrl.py`: **frozen: don't edit.** Control for the join (2026-12-22, written before its first run).
+- `things_layers.py`: How loud are other doors and walls than G502's block wall.
+- `things_mole_rows.py`: Calculations for the earlier door rows P5.3.9, P5.2.14, P5.2.2.
+- `things_physics.py`: **frozen: don't edit.** How big is the echo of a doorway, a shut leaf and each furniture type.
+- `things_plinth.py`: The low-row batch (neon_p5p6_lowrows.py) again with the villa floor h metres above the yard.
+- `things_score.py`: **frozen: don't edit.** Scorer for doorways and furniture in raw low-row scans.
+- `things_stairs.py`: **frozen: don't edit.** Do the stairs show from the street? (2026-12-22, written before the front low files).
+- `up4_things.py`: Furniture on the upper floor: things.py one floor up, on the soft maps of the scans at 3.85 and 4.15 m (kind upfoot).
+
+## People, cats and movement
+
+- `agg_house.py`: Tables for people_fuse.py house lines: 3 people, a cat and a shoe at once.
+- `agg_people.py`: Tables from people_around.py score lines and people_house.py lines.
+- `agg_w.py`: Flat against weighted people detector. Usage: python agg_w.py <files .w10 or .w31> [height cut, dB]
+- `bat_bands.py`: Which legal band hears a sitting person behind the outer wall and one inner wall?
+- `bat_batch1.py`: Ten open test rows answered by calculation, each control swept.
+- `bat_batch2.py`: Furniture rows answered from the generator's own house files (G41 to G46, G101 to G110, G501 to G505; no sealed villa), and roof / two-visit sums.
+- `bat_call.py`: Call-and-listen. Energy of the changing echo (mean removed) for quiet breathing over 120 s against a time-locked startle movement in a 5 s window.
+- `bat_fan433.py`: Fan, curtain, fridge and officer against a breathing chest at 433.9 MHz.
+- `bat_machine.py`: At 433 MHz, can period steadiness, overtones and line shape tell a sitting person from a swinging fan or a draught curtain?
+- `bat_movers_score.py`: One command for the movers run. Usage: python bat_movers_score.py <folder with marks.jsonl and slow.npz> Without the shift rule: the card's own table.
+- `bat_moves.py`: A sitter's shifts heard beside a swinging fan.
+- `bat_rhythm.py`: 433 MHz as a helper that learns a breathing rhythm for the fine radio.
+- `bat_second.py`: What brings back a sitting person behind one inner wall. dB still missing (fit of the earlier runs) and what a 25 mW radio at 2400 to 2483.5 MHz adds once ...
+- `bat_shake.py`: Radar on a shaking platform 20 m outside the garden wall.
+- `bat_states.py`: Share of people found when a person's echo is d dB weaker or stronger (child, side view, blanket...).
+- `claude_p6_power.py`: P6: what limits us if people are heard with 25 mW at 2400 to 2483.5 MHz in place of 1 microwatt from 1.6 to 4.8 GHz?
+- `claude_people_ism.py`: People heard with a second, strong and narrow radio: 2400 to 2480 MHz (11 tones, 8 MHz apart), 25 mW radiated, in place of 1 microwatt from 1.6 to 4.8 GHz.
+- `claude_people_near.py`: **frozen: don't edit.** People, heard from nearer. Same tracer as people_v4_paths.py (frozen, untouched), but all 32 places stand NEAR metres from the house wall in place of 0.25 m ...
+- `claude_rhythm_key.py`: Join: the loud 2.4 GHz radio learns a person's movement over time; the fine wide-band radio then looks for exactly that movement.
+- `crow_boot.py`: A 95 % range over houses (draw whole houses again), and a check of it on made-up tables with a known true share.
+- `crow_ct.py`: Walls from the loss on many lines between two units on opposite sides, 22 m out.
+- `crow_ctrl.py`: Controls for the frozen wall rule (claude_wall_rule.py, not changed, no limit picked).
+- `crow_far.py`: Two hand budgets for far-field rows, each control swept.
+- `crow_near_moving.py`: Houses with no person but a swinging curtain and an oscillating fan (both at 1.2 m).
+- `crow_near_score.py`: **frozen: don't edit.** Scorer for the people_near scan (simulated). Sealed plan: docs/debate/agents/crow/near_test.md.
+- `crow_rows.py`: 'how often' rows answered from saved detector records (G501, G502, old distances, simulated).
+- `crow_search.py`: Two-round search on the project's budget (people_owl_budget: found = logistic of the summed echo, fitted on the detector's own runs).
+- `crow_shift_add.py`: Do waiting for a posture shift and the two-round search add up?
+- `crow_stats.py`: What the people and false-mark counts can support.
+- `crow_three.py`: Three kits side by side under the joined rule, 16 and 32 minutes.
+- `crow_two_sides.py`: Two sides must agree on the distance before a mark is called a person.
+- `crow_twopass.py`: Does 'short look everywhere, then stay at the best places' (bat feeding buzz / sequential test) hear more people than equal time everywhere?
+- `crow_wait.py`: What the officer has after each step of the joined rule (two rounds, a posture shift counted).
+- `gecko_decide.py`: Decide test rows from the saved echoes (G501, G502, 32 places, simulated, before the edge repair).
+- `gecko_time.py`: How many people are found if each place listens T seconds in place of 120?
+- `gecko_wet.py`: Wet outer wall as an extra loss on every saved echo (two-way dB), 120 s a place.
+- `heron_deaf.py`: Where could the radar have heard a person? Simulated inputs, calculated map.
+- `heron_live_build.py`: Puts one house's found marks into app/live.html (the DATA block), so the page is a single file with no downloads. python sim/lab/heron_live_build.py [G503] ...
+- `heron_room.py`: Of the marks within 1 m of a person, how many have a radar-drawn wall between mark and person (G501 ground floor, saved runs, simulated).
+- `heron_screen.py`: Two checks for the screen. 1) what a silent room is worth.
+- `heron_side.py`: 6 dB on one side against a second radar on the opposite side.
+- `heron_truth.py`: Radar lines beside the truth: right, wrong and missed walls, told apart by shape as well as colour.
+- `lynx_forward.py`: Breathing seen across the house or from one side, calculated.
+- `lynx_pairs.py`: Sender at one place, receiver at another, for moving people.
+- `lynx_places.py`: Choosing the next standing place against a fixed route.
+- `lynx_ruler.py`: Can the wall echo remove the radio flicker? Calculated.
+- `neon_people_standoff_toggle.py`: Non-Contact Standoff People / Cat / Shoe Discrimination Experiment (G502, BODIES=ellipsoid, HOLLOW=1).
+- `own_body.py`: Copy of the outer wall by the radar's own plate: antenna, wall, plate, wall, antenna.
+- `own_body_fit.py`: Take the copy of the outer wall by the radar's own plate out of a profile with ONE filter for the whole walk.
+- `own_body_four.py`: One plate filter for all sides of a house together (the plate is the same everywhere).
+- `own_body_rows.py`: The two extra score rows for the radar's own echo: finished profiles of a villa in, profiles in the same format out.
+- `own_body_size.py`: Size of the plate's copy of the outer wall in finished profiles of G501 and G502, before and after the mean along the walk is taken off, and the true wall ...
+- `own_body_tilt.py`: Panel tilted up: how far does the copy of the outer wall drop, and what does it cost?
+- `people_around.py`: Can people standing still be found from all four sides, and told from a cat or a shoe?
+- `people_fast.py`: M4 people test with the same physics, data and rule as oneside.m4, restructured for speed (simulated). oneside.m4 recomputes every path length through every ...
+- `people_fuse.py`: People from all ten standing places together.
+- `people_house.py`: Several bodies in one house at the same time: 3 people, 1 cat and 1 shoe at places drawn once by the villa's number (never by the result).
+- `people_owl_budget.py`: Signal budget and lever sums from the saved detector runs.
+- `people_owl_ghost.py`: Two geometric rules against false people, on saved marks.
+- `people_owl_ledge.py`: A check on another helper's corner look. A balcony on the neighbour's house and the neighbour's wall make a right angle.
+- `people_owl_moves.py`: People found if the radar counts posture shifts, not only breathing.
+- `people_owl_still.py`: Found of 100 for people who sit or lie still, every way we have, one scoring code.
+- `people_pairs.py`: People: does one person sending and the other listening at another place help?
+- `people_panel.py`: A panel of 2 x 2 patches in place of each single patch: factor on the field of a path, by its direction at the antenna and by tone.
+- `people_points.py`: Can a standing radar find a standing person in a hard villa?
+- `people_sep.py`: Several people at once, told apart by their own timing.
+- `people_v3.py`: **frozen: don't edit.** People detector, version 3, on the GPU (torch).
+- `people_v3_decide.py`: **frozen: don't edit.** Second half of the people detector: height of every mark, person or low (cat, or a bounce near the floor), and the grade sure or possible.
+- `people_v3_kind.py`: **frozen: don't edit.** Person or cat: features of a mark and a logistic rule.
+- `people_v3_old.py`: People detector, version 3, on the GPU (torch).
+- `people_v3_paths.py`: What the radar hears of the still house from the ten standing places, kept path by path, so the echo can be recomputed when the radar itself moves by ...
+- `people_v3_score.py`: Count people, false people, cats. Simulated. Usage: python people_v3_score.py <files .jsonl> [HK=h_sum|h_coh|old] [CUT=1] (env) prints one line per kind ...
+- `people_v3_shake.py`: The frozen detector (people_v3.py, unchanged) with a radar that moves a little: only House.still is replaced by a faster single-precision one.
+- `people_v3_table.py`: Counts from decided files, with intervals over villas (whole villas drawn again 4000 times).
+- `people_v4.py`: People, version 4, common part. Simulated. Works from the stored one-way paths of people_v4_paths.py, so any two of the places can be sender and receiver, a ...
+- `people_v4_bodies.py`: May many placements share one trace of the empty house?
+- `people_v4_ceiling.py`: Ceiling and number of places, from cover_<villa>_<floor>.npz (person -7 dBsm at the traced spots, every spot counts once).
+- `people_v4_cover.py`: How strong is the echo of a body that moves 2.5 mm rms in any level direction, from each place, and with sender and receiver at two places?
+- `people_v4_echo.py`: Does a false mark move in step with a stronger mark?
+- `people_v4_echoscore.py`: Pair test, scoring. Simulated. Marks over 6.0 called a person are sorted by the truth: person (within 1 m, one to one), cat, false.
+- `people_v4_focus.py`: Do worked-out antennas make a body too easy to place?
+- `people_v4_level.py`: Do the card's path files give the same one-way levels as a direct trace summed on the laptop?
+- `people_v4_movetest.py`: Test of the measured body movement model.
+- `people_v4_oneway.py`: One-way power gain from every outside place to every body spot (heights 1.2 and 0.2 m), mean over tones near 4.7 GHz (and over all tones) and over the 8 ...
+- `people_v4_paths.py`: One-way paths from many standing places to body spots on both floors, kept path by path, so body size, body movement, radar movement and one body shading ...
+- `people_v4_places.py`: How many bodies can be seen, against the number of places?
+- `people_v4_rays.py`: How many rays does a link from an antenna to a body need?
+- `people_v4_router.py`: Calculation, not a detector run: the house's router sends, the radar's places only listen.
+- `people_v4_run.py`: **frozen: don't edit.** Version 3 detector on the harder bodies of version 4, from any choice of the 32 places, either floor.
+- `people_v4_same.py`: Same seeds, same answer? Compares two files of people_v4_sum.py draw by draw.
+- `people_v4_score.py`: Count people_v4_run.py results. Simulated. One mark per person: marks and people are paired one to one within 1.0 m, nearest pair first; every other mark is ...
+- `people_v4_shift.py`: Can the paths of one traced antenna give those of its neighbours in the same row?
+- `people_v4_short.py`: Does walk.short_bounces(True) (paths with a piece under 1 cm between two bounces are kept) change one-way links to bodies and the image peak of a body?
+- `people_v4_sill.py`: How many image peaks of a body have a window sill edge among their strongest paths, and how much does the edge factor of the sill alone move them?
+- `people_v4_stay.py`: Calculation, not a detector run: one radar at 32 places x 2 min against 8 units that stay 20 or 60 min.
+- `people_v4_sum.py`: **frozen: don't edit.** Detector with all places added up before the decision, on any path files.
+- `people_v4_sumscore.py`: Score people_v4_sum.py: limit on the total evidence from the empty houses only (highest of all empty floors + 0.5), then the same limit on the occupied floors.
+- `people_v4_tones.py`: How much does the edge factor per tone (sim/hollow_rims.py, edge_tones) change one-way links to bodies and the image peak of a body?
+- `people_v4_worst.py`: Why does the edge factor per tone change some links by 3 to 7 dB?
+- `people_walk_count.py`: One officer walking one side of the furnished villa (milestone M1 data), Sionna RT 2.2.1 on CPU.
+- `people_wsep.py`: People_sep.py with weighted slow patterns: sway and breathing put most of a body's movement in few patterns, so each pattern counts by E p / (1 + E p), p ...
+- `seal_senses.py`: The earlier sums for P8.7 to P9.5 (calculated, not measured): radio rule average power, person heat, inner-wall stripe on the outer face, CO2 rise, sound ...
+- `sway_test.py`: How long must a standing pair listen to see a person sway behind two block walls?
+- `wolf_base.py`: The people detector (people_v4_run.SimM, unchanged search and decision) on one laptop core.
+- `wolf_budget.py`: Five sums for P6.5 to P6.12. Calculated; per-body echo `own` from the saved G501 detector runs (tuning villa, simulated).
+- `wolf_false19.py`: What are the 'person' marks where nothing stands?
+- `wolf_fan.py`: Where fan blade speeds show up, calculated.
+- `wolf_fanjitter.py`: A breathing person (0.23 Hz) and a fan in the same cell, 120 s at 4 looks a second.
+- `wolf_fanreal.py`: Fans, AC louvre and curtain with the real scan timing.
+- `wolf_far.py`: People and cats found from about 20 m outside the garden wall.
+- `wolf_low.py`: What the height cut hides. Saved marks, simulated.
+- `wolf_near.py`: The rule 'drop a mark within D m of one 20 times stronger' (and the 1 m merge) on a case the test houses never had: a sitting or lying person near a ...
+- `wolf_score.py`: Another check P6.12: the saved marks of the `sum` runs (G501 tuning, G502 not tuned on; simulated, old distances) scored three ways: within 1 m, within 0.5 ...
+- `wolf_t0.py`: Memory and time check of the people detector.
+- `wolf_t1.py`: Memory check, second step.
+- `wolf_t2.py`: Time check of the two-person run.
+- `wolf_two.py`: Two people in one room (0.7, 1.5, 2.5 m), a ceiling fan and a curtain, rebuilt from the saved ray paths of the people runs (G501) and counted by the ...
+- `wolf_two_all.py`: Verdict on the two-person runs up to number 209.
+- `wolf_two_score.py`: Count the two-person houses under three rules.
+
+## Garden wall, neighbour and other echoes from outside
+
+- `around.py`: Walk along the west, east and back of the house as well as the street.
+- `around_full.py`: Around.py with sim/lab/edge_full.py in place of sim/edge_fix.py, for one check; nothing else changes.
+- `around_hollow.py`: Walk along the west, east and back of the house as well as the street.
+- `around_seam.py`: Around.py with the seam filter (seams.py), for one check.
+- `around_turned.py`: TURNED COPY of around_hollow.py  (2026-12-22): the same walk with the antennas turned by 180 degrees, towards the garden wall and the neighbour.
+- `bare_house.py`: **frozen: don't edit.** The visible shell of a villa: the same walk and antennas as a scan, traced past a house without anything that cannot be seen from outside.
+- `bare_house_heard.py`: **frozen: don't edit.** After the judgement. 1. HEARD METRES: true wall with a peak within 0.20 m that is at least 10 dB over the best-case shell (exact, hollow), per side and the ...
+- `bare_house_score.py`: **frozen: don't edit.** Is the real echo louder than the visible shell explains?
+- `bare_house_walls.py`: **frozen: don't edit.** Extra rows for bare_house_score.py (frozen, not changed), version 'mean' only: one limit for all sides; limit chosen on the other sides; metres and separate ...
+- `duplex_map.py`: Draw side walls from pairs of separated units (data from left_behind.py line).
+- `echo5.py`: Remove from a raw scan what the garden wall and the neighbour's house send back into our house (simulated data).
+- `echo5_cause.py`: False metres of a scored plan split by what could have made them (simulated).
+- `echo5_ceiling.py`: Ceiling by geometry (simulated villas, no scan): how many metres of ground floor inner wall stand where an outside echo is heard, if those depths were ...
+- `echo5_copies.py`: After the mask: drop drawn pieces that a nearer drawn wall explains as its own later copy (simulated).
+- `echo5_dump.py`: Everything echo5.clean needs, small enough to take home: per antenna height pair the summed echo per 0.1 m of walk and 0.04 m of way (complex).
+- `echo5_level.py`: Every drawn line that stands at a copy depth of a nearer drawn wall: its level against the level a copy should have (dB, simulated).
+- `echo5_mask.py`: The simple rival of echo5.py: throw away every mark at a depth where an outside echo of the outer wall is due (simulated).
+- `echo5_plan.py`: Floor plan by evidence along lines (lines.py, same numbers) from the soft maps alone, with the outside distances of each side.
+- `echo5_roc.py`: How well can walls be told from the rest in one set of soft maps, for any limit?
+- `echo5_score.sh`: Scores sets of maps with the frozen version 3.
+- `echo5_two_scans.py`: Compares the echo removal on two scans with different ray counts.
+- `echo5b.py`: Echo5.py, second version of the prediction, on the small files of echo5_dump.py or inside a full scan (simulated).
+- `echo5c.py`: Echo5c.py = echo5b.py with the copy predicted from the CLEANED echo times the measured one, P = D - A P D, in ROUNDS passes (Dragoset et al.
+- `echo5c_band.py`: How far do the outside echoes fall? python echo5c_band.py <dump of echo5_dump.py> <side>, with VILLA, HARD=1, SIDE.
+- `echo5c_check.py`: Made-up walk with a known answer, for echo5b (ROUNDS=1) against echo5c.
+- `echo5c_left.py`: What is left after the echo removal on G501 back.
+- `fake_paths.py`: Where do the false wall echoes come from, part 2: trace the picked places again with the settings of the villa scans and add up every path in the depth cell .
+- `fake_spots.py`: Where do the false wall echoes come from, part 1: the fixed pick of the places .
+- `fake_spots2.py`: Where do the false wall echoes come from, part 1b: the same pick with all known copy depths of garden wall, neighbour and radar left out (within 0.2 m, list ...
+- `fake_spots3.py`: Where do the false wall echoes come from, part 3a: the fixed pick of places where the real scan is louder than the visible shell (bare_house.py, fair) ...
+- `fake_table.py`: Where do the false wall echoes come from, part 3: classes and table from the path groups of fake_paths.py .
+- `fill_paths.py`: Which surfaces make the echoes that fill the empty floor?
+- `fill_sum.py`: Sum of the paths written by fill_paths.py per depth and per kind of chain, in dB below the outer wall's echo.
+- `fitsub.py`: Fits and subtracts a street-side echo model, pair by pair.
+- `garden_score.py`: **frozen: don't edit.** Score of garden_sub.py on one villa: what is left on the garden wall's copy lines over plain wall and over windows, and every real ground floor wall within ...
+- `garden_sub.py`: **frozen: don't edit.** Take the garden wall's copies out of the small scan copies, fine form (a place every 0.1 m).
+- `ghost_who.py`: Name the source of every false dot. Each source predicts the depth where its copy would appear; a source counts only if it explains more false dots than ...
+- `level_edges.py`: Are the long false echoes level edges of the house (ground 0 m, slab 3.5 m, roof 7 m) met at a slant?
+- `mask_score.py`: Drops false marks that also show in a street-only simulation.
+- `neighbour_metres.py`: Metres of false wall near the neighbour's copies, before and after the frozen subtraction (up_subtract.py, version 1), with the frozen ground floor rule ...
+- `neighbour_windows.py`: Coated windows in the neighbour's wall make its copies stronger over the width of the window.
+- `otter_garden_control.py`: My 0.49 (side average removed, both sides agree, real yard, G502) again with the two walls that sit on garden-copy depths taken out of the count, with plain ...
+- `otter_yard.py`: Another check. Back-of-envelope levels for things outside the house, and a few limits.
+- `outside_filter.py`: Drop dots at depths that can be worked out from outside the house: street fronts (distance behind the officer) and upstairs window, slab and parapet edges ...
+- `pert2_score.py`: Same, second version.
+- `pert_score.py`: Street model with small errors: subtract and score.
+- `proof_yard_ghost.py`: Two looks made after proof_break.py's results, so neither is a test.
+- `raven_calc.py`: Desk numbers (calculated, no scan, nothing measured).
+- `raven_curtain.py`: The frozen wall rule (claude_wall_rule.py) on G502 with the garden left in and the full-wave curtain (results/neon/fd_garden_wide.npz) put in.
+- `raven_far.py`: The garden from 20 m outside the garden wall.
+- `raven_far_check.py`: Does the pole beat the low antennas on the house face from 20 m?
+- `raven_fitted.py`: A wrong outside model (shift and strength per standing place) fitted back from the scan alone.
+- `raven_geom.py`: A garden model built only from the tape measure distances (garden wall g, neighbour n), not from the traced echo.
+- `raven_geom_check.py`: Sanity check for raven_geom.py. Replace the traced garden by one made of the model's own parts (random strengths).
+- `raven_hood.py`: Facade-mean removal on the earlier screen-5-cm-from-the-wall scans (front and back, G502, simulated).
+- `raven_hood2.py`: Facade average removal on the screen-5-cm scans, east and west.
+- `raven_lowrank.py`: Take out what stays the same along the facade (mean per antenna pair type), or the k strongest patterns, then score.
+- `raven_score2.py`: The same wall score, printed twice: all walls, and only g_y_back0 (11.34 m), the wall no garden copy falls on (another check).
+- `raven_sight.py`: From the true ground floor plan, which metres of inner wall can ever send an echo straight back (or to a second unit) past no other inner wall?
+- `raven_tests.py`: Quick decisions on stored G502 scans, 1 m, east and west, simulated.
+- `raven_yard_fit.py`: Can the yard echo be predicted from the outer wall's own echo and taken off, at 1 m?
+- `residual.py`: Subtracts the street-side model and images what is left.
+- `screen_behind.py`: How much does a screen right behind the antennas take off the copies of the neighbour's house?
+- `seal_corners.py`: Echoes by way of the garden's end walls, G502, west and east walk 1.0 m from the house.
+- `seal_yard_score.py`: Score the yard card (docs/debate/agents/seal/yard_card.md).
+- `second_distance.py`: Desk count, no scan (calculated 2026-12-22): how many true ground floor wall metres lie at the depth of a false echo, seen from the two sides a wall is ...
+- `second_distance_depths.py`: **frozen: don't edit.** Known depths of false echoes for a side: garden wall at g behind the antennas' line, standing distance a, neighbour at n. -> (fixed, moving with a).
+- `surface_spray.py`: Surface spray: put every radar echo on the surface it came from, as a LiDAR puts a dot where its beam hits.
+- `turned.py`: **frozen: don't edit.** Take the neighbour's copies out with a second walk whose antennas look at the neighbour (around_turned.py).
+- `two_mounts.py`: Use pole and boom together to settle the depths where the outside filter cannot tell a wall from an echo.
+- `two_walks.py`: Two walks at different distances from the house (y = -3.0 and -3.4 m).
+- `up_subtract.py`: **frozen: don't edit.** Take the neighbour's copies out of the small scan copies (scan_small.py).
+- `up_subtract_real.py`: Echo copy removal checked on G501.
+- `up_subtract_score.py`: **frozen: don't edit.** Score both copy subtractions on one villa: what is left on each neighbour copy where no wall is, and every real ground floor wall within 40 cm of a copy.
+- `up_subtract_test.py`: **frozen: don't edit.** Does a wall come out after up_subtract.py took the neighbour's copy away?
+- `whole_side_metres.py`: How many true wall metres face a side, stand where a copy stands (garden wall or neighbour, within 0.15 m in depth) and run along at least SHARE of that side?
+
+## Side walls and corners
+
+- `box_corners.py`: Closed box: corners shared by its faces (each edge one 90 degree wedge) against separate corners as walk.write_ply writes them (each edge two free rims).
+- `corner2.py`: Look count for corners, rule fixed before any result.
+- `corner_rule.py`: **frozen: don't edit.** Corner rule: keep a corner echo only if it is a tall wall corner on the first facing wall (simulated images).
+- `few_spots.py`: Side walls from only a few standing spots, read from the evidence that duplex_map.py saved for every spot (no new trace).
+- `left_behind.py`: Left-behind transmitter: one transmitter stands still at each end of the house, the officer walks on with the receivers.
+- `left_false.py`: What is still false after the confirmed-line rule?
+- `pauli.py`: Side walls from two polarisations.
+- `pauli_sum.py`: Add corner images from several antenna angles: pauli_sum.py <out tag> <tag> <tag> ...
+- `radar_rows.py`: Facing walls for the side-wall step, taken from the radar's own dots and not from the villa file (gate L8).
+- `seal_tones.py`: Take tones out of the saved G502 west and east scans, then score with the earlier frozen rule (imported untouched).
+- `through.py`: Through the house like a CT scan. Simulated. One unit stands on one side, the other walks along the opposite side; both antennas at Z m (over the 2.1 m door ...
+
+## House plan search
+
+- `agg_plan.py`: Table from house_plan.py lines. Usage: python agg_plan.py <file>
+- `ant_plan.py`: Tests of the house plan match of plan_library.py on cached evidence maps (ant_cache.py).
+- `audit4_plan.py`: Audit of version 3 (simulated): run the frozen rules once and keep the drawn marks, runs and the truth, so that every later question is a cheap re-score.
+- `bee_plan.py`: How well can stored echo profiles tell a right plan from a nearly right one?
+- `big_plans.py`: Three large real villas copied as plans of the ground floor, for one question: is the generator villa_wide.py too dense?
+- `claude_plant.py`: P1: is an inner wall missing, buried or thrown away?
+- `firstline.py`: How many metres of inner wall are the first wall in line from at least one of the four sides, and how many stand behind one or two other inner walls?
+- `guess_things.py`: What does a guess WITHOUT radar reach for inner doors, furniture and people?
+- `guess_walls.py`: What does a guess WITHOUT radar reach for the inner walls?
+- `house_plan.py`: **frozen: don't edit.** One floor plan from radar walks along all four sides of a villa.
+- `house_plan3.py`: **frozen: don't edit.** One floor plan from radar walks along all four sides of a villa.
+- `lines4_plan.py`: The whole floor at once (simulated): from the chances of lines4_learn.py to the set of 0.5 m wall pieces with the best total.
+- `neon_plan_track.py`: Separate Track: Known Plan-Library Matching (G501-G505 ONLY; G401-G440 NEVER opened).
+- `plan4.py`: **frozen: don't edit.** One floor plan from the scans of all four sides (simulated), scored on inner walls only (outer walls are visible from outside).
+- `plan4_tune.py`: Tuning only, on villas already seen (G41 to G60): scores every setting, and lists where false lines sit relative to real walls.
+- `plan_dp.py`: Plan search with walls of any depth.
+- `plan_habit.py`: Does the wall rule find walls by the echo or by habit of the house generator?
+- `plan_library.py`: CHANGE OF QUESTION. Not "draw the walls from echoes" but "which of N house plans fits this scan".
+- `plan_map.py`: Floor plan search over a small set of wall layouts.
+- `plan_spread.py`: How different are the made-up villas from each other?
+- `planid.py`: Ranks the true floor plan among made-up ones.
+- `planinfer.py`: Whole-wall decisions without a plan library.
+- `through_plan.py`: Walls from straight-through lines (through.py).
+- `vB_score.py`: Scores the held-out villa B.
+- `wide_check.py`: H villas (sim/villa_wide.py) beside G villas and the 13 real plans: spread, and what share of the inner wall on the ground floor is first in line from some ...
+
+## Card runs (run on a graphics card, usually a rented one)
+
+- `ant_wet_scan.py`: Neon_hood_test.py unchanged, with every hollow block and its render made damp: permittivity x DAMP_K (default 1.5), loss tangent + DAMP_TAN (default 0.05).
+- `bat_movers_card.py`: **frozen: don't edit.** Things that move but are not people, and people in other poses, heard by the frozen people rule.
+- `bat_movers_card.sh`: GPU run of moving people and poses.
+- `call_profile.py`: Where does the time of one scan window go? Python profile of run_split for a real window (72 receivers, 4 senders).
+- `claude_far_card.py`: Scan of a villa from 20 m outside its garden wall (order of the owner, 2026-12-22 22:52).
+- `claude_people_near.sh`: GPU run: people, radar 1 m from the house.
+- `compile_time.py`: How much of a scan window is compiling and how much is tracing on the card?
+- `crane_empty_card.py`: The same scan as neon_hood_test.py, on the same villa with its inner walls (grp "in", all floors) and their door leaves taken out.
+- `crow_fair_card.py`: **frozen: don't edit.** The fair people test (test 10) on houses nobody has scanned.
+- `crow_near_extra.sh`: Extra runs for the two-round people test.
+- `crow_picture_card.py`: People marks in G503 and G504 for one picture.
+- `damp_listen.sh`: Maps with longer listening time, so less noise.
+- `lines4_clutter.sh`: GPU run: maps with real-world effects added to the raw scans.
+- `mole_raised_scan.py`: Two extra low-row scans, built on neon_p5p6_lowrows.py WITHOUT editing it (its source is read, a few lines are swapped in memory). raised09 G502 with ...
+- `mole_swing_scan.py`: The G502 east v1_base low-row scan with the leaf of inner door g_y_street0 SWUNG open by --deg toward the walk (hinge at y = 4.31 m). neon_p5p6_lowrows.py ...
+- `mole_things_card.py`: G502 with 16 missing pieces, one trace per side, and each piece's own echo kept apart by the object the path touched. "rest" = the full scan minus the paths ...
+- `people_card.sh`: Queue helper for the GPU.
+- `seal_yard_card.py`: G502 east walk at 1.0 m with the full yard and the things no scene had, each echo labelled by what its path touched (ten_tests.md, run 2).
+- `window_cost.py`: Card time of one scan window: which programs take it, and what do receivers cost that no pair uses?
+- `wolf_cats_card.py`: **frozen: don't edit.** A cat on a bed or a sofa, heard by the frozen people rule.
+- `wolf_cats_card.sh`: **frozen: don't edit.** GPU run: cats on beds and sofas.
+- `wolf_drive.sh`: Runs people houses one after another.
+
+## Simulator checks and repairs
+
+- `copy_by_row.py`: Garden wall copy by antenna row: level at depth GAP (and at GAP + 0.6 m and GAP - 0.6 m as a comparison without a copy), dB under the outer wall, from the ...
+- `copy_face.py`: Take the neighbour's copies out with a simple picture of his face: plain wall, windows, nothing beyond his ends.
+- `copy_missing.py`: Are the garden wall's copies in a scan at all?
+- `copy_rest.py`: What is left of the copies of neighbour and garden wall after the removal used today, along the walk.
+- `copy_swap.py`: Take the neighbour's copy at one depth out with the help of his copy at the other depth.
+- `copy_trace.py`: Where does the garden wall's copy go? Traces single places and lists every path with three reflections and nothing else, house - garden wall - house.
+- `corner_check.py`: Corners of a metal box as our scenes write them (every face its own four points) and with shared points, against the textbook wedge (Kouyoumjian and Pathak ...
+- `corner_geom.py`: Which corners can a walker see with the HH/VV flip, and would turning the panel help?
+- `corner_loss.py`: Measure the outer wall's loss with two units: one sends on one side, the other receives round the corner on the next side.
+- `corner_rays.py`: Does the strength of a box corner depend on the number of rays?
+- `corner_rims.py`: Corners of a metal box as our scenes write them (every face its own four points) and with shared points, against the textbook wedge (Kouyoumjian and Pathak ...
+- `corner_size.py`: Size of the corner faults in a real window: box corner and L (hollow_rims.CORNERS), T (inner walls end 1.5 cm before the wall they meet, so that their end ...
+- `corner_table.py`: Corner table from field_cases.py: full field against the tracer with rim_pairs, without, and with the corner term (WEDGE).
+- `cross6.py`: Method 6, step 1: send on one side of the villa, receive on the opposite side.
+- `depth_need.py`: Wall echoes by depth, dB under the outer wall echo: largest touch number 8, 9 (9-touch paths dropped), 12, second seed, edge distance as in the library ...
+- `door_edge.py`: Edge echoes of doors in one real side, library form (0) against thin slab (2) and metal (1), path by path on the same surfaces and points; medians over ...
+- `door_table.py`: Free door leaf at angles outside the table: full field against the tracer, now and with the door switch (TAG).
+- `doorway_recount.py`: Recount of the doorway test from the raw files, written without looking at doorway_table.py.
+- `doorway_table.py`: Doorway cases of field_cases.py: level of the doorway echo in the full field and in the tracer, shut, open and with the leaf standing open.
+- `edge_all.py`: One complete smoothness test of all edges, through walk_hollow.run_window with every repair on, H and H_hollow together.
+- `edge_back.py`: Echo back to the radar near an edge: corrected edges (sim/edge_fix.py) against full weights (edge_full.py).
+- `edge_clean.py`: Edge-echo removal before surface imaging (CLEAN, Hogbom 1974; greedy matching pursuit, Mallat and Zhang 1993).
+- `edge_count.py`: Do the false lines of G502/G503 stop at window edges?
+- `edge_ends.py`: How strong are the edge paths whose touch point lies within 2 cm of the end of its edge?
+- `edge_exact.py`: Does Sionna RT's edge echo (with or without sim/edge_fix.py) agree with the EXACT answer for a perfectly conducting half plane?
+- `edge_flat.py`: TEST VARIANT: sim/edge_fix.py plus: no echo from an edge whose two faces lie flat in one plane (a seam inside a wall).
+- `edge_full.py`: TEST VARIANT, not used by the scans: edge echo with the weights of each part as they should be for a sheet. straight-through parts d1, d2: T - 1 (what the ...
+- `edge_len_check.py`: One rim of a metal plate against the textbook half-plane formula (Kouyoumjian and Pathak 1974, wedge n = 2, field along the edge), behind 0, 1 or 2 empty ...
+- `edge_marks.py`: How many marks change between two sets of maps of one villa, at doorways, furniture faces, walls and elsewhere?
+- `edge_raw.py`: Difference of scans of the same places, in dB of the first one: whole signal, and inside the house only (0.5 to 11 m behind the outer wall).
+- `edge_rule.py`: Does the thin slab edge form (EDGE_MIX=2) change what the radar receives by more than another seed does?
+- `edge_rule_sum.py`: Table and verdict from edge_rule.py files. Usage: python edge_rule_sum.py <folder>
+- `edge_seam.py`: Do seams between flat pieces of one wall echo?
+- `edge_sign_check.py`: Rim of a metal plate, no sheets: the textbook half plane, field along the rim (soft) and across it (hard), against the simulator, for several receiver angles.
+- `edge_smooth.py`: Total field (direct or through the sheet + mirror + edge) round the rim of a half plane: does it pass smoothly through the shadow edge and the mirror edge?
+- `edge_table.py`: Echo of the free end of one sheet from the full field solver, as a table for the edge repair (2026-12-22, simulated).
+- `edge_table_check.py`: Solver strength of a free sheet end (edge_table.py) against the tracer's edge formula, tone by tone, and the table test at the check angles.
+- `edge_terms.py`: Which mix of the four textbook edge terms (d1, d2: shadow side; d3, d4: mirror side) does the simulator use?
+- `edge_walls.py`: Does the weight of the straight-through part matter for our walls?
+- `edge_where.py`: Where along the depth do two scans of the same places differ?
+- `facet_edges.py`: Does Sionna RT give a small flat face the echo of an endless mirror when edge diffraction is on, as in our scans?
+- `facet_sheet.py`: Edge diffraction at single sheets, as our walls are built: does the total stay continuous when the mirror point (or the straight line) moves past the edge?
+- `facet_sign.py`: Is the edge diffraction joined to the mirror echo without a jump?
+- `fdtd2.c`: 2D full-wave solver used by field_cases.py.
+- `field_cases.py`: Separate solver: a two-dimensional full field calculation (fdtd2.c, 3 mm cells) against our tracer with all repairs, both without their direct wave.
+- `filter_error.py`: Does the outside filter still work when the officer's tape and photo are off?
+- `hollow_check.py`: Checks of sim/hollow.py. table: energy and levels of this villa's blocks. place: a few places at G501 back; H with and without HOLLOW must be the same bits, ...
+- `hollow_edge.py`: How wrong is the hollow field at rims of block walls?
+- `hollow_gain.py`: How much stronger are echoes from inside with hollow blocks? python hollow_gain.py <scan with H and H_hollow> <side>.
+- `hollow_rims_check.py`: Checks of sim/hollow_rims.py. form: own S, M, R, T against Sionna's strength for edge paths with one touch (iso, G501 back). solid: table solid, others off ...
+- `hollow_rims_size.py`: Size of two repairs in a real window: H_hollow at rims (hollow_rims.py) and H at rims with the slab delay per tone (hollow_rims.py, DELAY). dB under the ...
+- `hollow_rims_smooth.py`: Does H_hollow pass smoothly the shadow edge and the mirror edge of an opening (free rim), a pane and a shut door in a hollow wall?
+- `inverse_crime.py`: A10 inverse-crime test: does the M1 wall imager need the exact wall thickness and permittivity?
+- `jiggle.py`: Jiggle test: move senders and receivers by 3 or 15 mm, together or against each other (half each), along the wall, towards it and up; the level per height ...
+- `jiggle_path.py`: Which path makes a level jump in the jiggle test?
+- `joint_case.py`: How large is the edge echo that the tracer does not find?
+- `joint_check.py`: Two different thin sheets in one plane, field along the joint: which edge form is right?
+- `joint_more.py`: 1 wooden and metal box corner through our own chain, smoothness, old and new.
+- `joint_smooth.py`: Smoothness through our own chain (walk.run_window: seam_rays, s_fix, edge_mix, seams, keep_first, fast_sum): a pane or shut door in a wall, old (seams.py ...
+- `joints_numpy.py`: Where two different sheets meet in one plane (pane or shut door in a wall): one rim path with (T_b - T_a)(d1 + d2) + (R_a - R_b)(d3 + d4), inside the ...
+- `last_touch.py`: Paths that end at the largest depth: D against D+2, one by one, library against sim/s_fix.py; and the distances s, s' the library uses against those from ...
+- `list_paths.py`: List every path of one antenna pair: apparent depth y, strength, and the surfaces it touched (same solver settings as walk.py).
+- `make_hollow.py`: Writes sim/walk_hollow.py and sim/lab/around_hollow.py from the present sim/walk.py and sim/lab/around.py plus the few lines for H_hollow.
+- `near_planes.py`: Which faces of a villa meet the tracer's thresholds?
+- `pass_share.py`: How many echo paths does a scan find for a given number of rays and a given share of rays that go through a wall?
+- `path_cap.py`: Does the library's limit of paths per transmitter eat strong echoes?
+- `path_cap_cmp.py`: Did the limit of paths per transmitter change a scan?
+- `path_split.py`: One real scan window with four antenna heights: time, memory and result with 1, 2 or 4 senders per trace.
+- `pol.py`: One walk with two polarisations.
+- `pol_regress.py`: Checks that the two-polarisation run matches the stored one.
+- `pol_tr.py`: Two-polarisation walk, second setup.
+- `ray_seeds.py`: How many rays make the inside echoes stable? Same scan windows traced with two seeds each; what differs between seeds is what the rays missed.
+- `rim_calc.py`: Calculates the correct edge factor between two sheets.
+- `rim_pairs_size.py`: Size of the box corner repair in real windows: rim_pairs on against off, same seed, beside the change by a second seed.
+- `rim_rule.py`: COPY of edge_rule.py: 'lib' = as scanned since 10:36, against joints.py, rim_pairs.py and both.
+- `rim_who.py`: Which kind of object makes the change of the THIN edge at 2 to 4 m: THIN on for one group at a time (needs HR_FILE with ONLY).
+- `s_check.py`: Edge echoes: the library's distance from the edge to the target against the repaired one (sim/s_fix.py), and what it does to a scan.
+- `scan_check.py`: Is a finished scan sound? Looks for echoes whose strength follows from geometry and says OK, FAULTY or NOT TESTABLE per file and antenna row.
+- `seam_check.py`: Check of sim/seams.py on endless sheets (simulated, 3.2 GHz, V, sender and receiver 0.05 m apart, 3 m in front of the wall).
+- `seams_first.py`: Edge echoes from places that are not edges (simulated).
+- `second_table.py`: Second test of the door switch and of the wall table: doorways of other width, distance and place (cases 'second doorway' of field_cases.py).
+- `slab_check.py`: Check of walk_slab.slab_factor against the ray tracer itself: one spot traced at 2.0, 3.2 and 4.4 GHz; for paths with one reflection and no wall crossed, ...
+- `spec_cmp.py`: Does the size of the duplicate-path table change a scan window?
+- `split_check.py`: Does H of the ORIGINAL sim/walk.py depend on how many senders are traced together?
+- `spot_west.py`: Is the bright spot of G502 west at 5.5 m real or a fault of the ray tracer?
+- `test_many_looks.py`: Self-check of many_looks.py on made-up dots: a wall seen by two looks stays whole, an echo that moves goes, a short piece goes.
+- `things_slab_check.py`: Second reading of three of the earlier slab numbers.
+- `threshold_size.py`: Size of each threshold of the tracer in a real window: the same window and seed with one threshold changed.
+- `wall_table_peaks.py`: Is the change by the wall table (EDGE_TAB, second table) sharp, near a first inner wall in strength, and does it keep its depth along the wall?
+- `wall_table_ten.py`: The ten window values of the wall table that lie above the seed difference, next to three levels at the same place and depth: seed difference, level in the ...
+
+## Full-wave checks (slow solver used as a second opinion)
+
+- `claude_fdtd.c`: 2D full-wave solver, compiled by claude_p2_fdtd.py.
+- `claude_p2_blend.py`: P2: how good must the screen be? Simulated scans at 1.0 m with the yard (none) and without it (noext), blended: H = noext + drop * (none - noext). drop is ...
+- `claude_p2_clean.py`: P2: the standoff profiles were focused in four bands, each with its own taper.
+- `claude_p2_fd2d.py`: P2: where does the leftover echo at 2.6 m come from?
+- `claude_p2_fdtd.py`: P2 check, independent of the ray tracer: a full wave solver in two dimensions (vertical field, everything endless in height).
+- `claude_p2_fdtd3d.py`: P2: what does an absorbing screen behind the antennas leave of the mirrored yard?
+- `claude_p2_score.py`: P2: score of the four-side map against how many dB the yard echo is lowered.
+- `claude_p2_screen.py`: P2 idea, calculated only: an absorbing screen carried behind the antennas, no contact with the house.
+- `claude_p2_sides.py`: P2: what a square absorbing screen behind the antennas leaves of the mirrored yard, for all four sides of G502, antennas 1.0 m and 0.5 m from the house.
+- `cross_ceiling.py`: Best case for sending through the house: how much of the wall plan can come out when every straight line's loss is known?
+- `cross_judge.py`: Echoes propose, lines through the house decide: can the loss of straight lines tell a true wall from a false one?
+- `cross_judge_after.sh`: Judging step of cross_judge_run.sh only.
+- `cross_judge_field.py`: Method 6 as a judge of proposed wall pieces, on full-field levels (cross6.py runs).
+- `cross_judge_run.sh`: Runs the full-wave judge for 18 sender places.
+- `cross_senders.py`: How many sender places does the judge of cross_judge.py need?
+- `cross_tune.py`: Tuning only: walls confirmed from opposite sides. own = the side's own rule (two height pairs, 1.0 m, bounce rule). cross = marks both sides show at one ...
+- `upstairs_elev.py`: Can an up-and-down stack of antennas hear a wall by its ceiling corner, at an angle no outside object can fake?
+- `upstairs_fdtd2d.py`: Full wave 2D check of the ceiling corner idea.
+- `upstairs_fdtd2d_image.py`: Focus the 13 x 13 traces of upstairs_fdtd2d.py on corner points (two bounces) and on level wall planes.
+- `upstairs_image.py`: Specular (mirror and corner) echoes of villa G502 by the image method, for the upper floor.
+- `upstairs_predict.py`: What should a scan of G502's upper floor hear?
+
+## Small sums and other one-off checks
+
+- `bat_shift.py`: Frozen rule "breathes AND shifts in 16 minutes" (docs/debate/agents/bat/shift_rule.md).
+- `bat_slabs.py`: Straight-on loss and echo of flat layers over 1.6-4.8 GHz (and 2.4 GHz).
+- `bat_small.py`: Closed-form physical-optics echoes of small things against a person (-4 dBsm, measured by others), steel skin depth, clothes box, and the floor-corner term.
+- `blind_baseline.py`: Score of a blind guess: the same scorer as the radar maps (villas20_score.py), but the dots come from a guessed plan, no radar (simulated villas).
+- `effect_sizes.py`: Size of the main real-world effects, from formulas (modelled).
+- `fill_rule.py`: Pilot: what a wall-shape prior adds on top of rule D marks.
+- `fox_counts.py`: Unknowns in villa G502, antenna places in the stored scans, windows per side.
+- `fox_dof.py`: How many independent numbers can a walk hold about a 1.2 x 1.2 m patch?
+- `fox_echoes.py`: Echo of small and odd reflectors against an endless mirror at the same distance, straight back, 1.6-4.8 GHz.
+- `fox_far.py`: The frozen box rule (fox_box.py) moved to 20 m outside the garden wall.
+- `fox_farsums.py`: Furniture echo from 20 m outside the garden wall, by hand (radar equation).
+- `fox_materials.py`: One-way loss and echo of building materials, 1.6-4.8 GHz.
+- `fox_sums.py`: Small sums behind items.md (range repeat, cells, angles, heights, position error, shift, far wall).
+- `gecko_lines.py`: Control check for ticks P4.10.6 and P4.10.7: lines with no radar, scored by the P1 wall scorer.
+- `low_band.py`: Around.py in a lower band with everything else the same (simulated): F0 to F1 GHz, the wall loss taken at the middle of the band.
+- `mirror_test.py`: Are the false lines left after the confirmed-line rule mirror images?
+- `need_db.py`: How far must everything that is not an inner wall fall, G502, simulated?
+- `one_tone_error.py`: How wrong is it that sim/walk.py takes the reflection of every wall at 3.2 GHz only (sc.frequency = FC)?
+- `own_echo_false.py`: Where do the wrong walls of the score with the radar's own echo stand?
+- `point_bodies.py`: People and the cat as point scatterers coupled to the radar through Sionna one-way channels (simulated).
+- `seal_sums.py`: Hand sums that close open rows (second round, 2026-12-22).
+- `split_rows.py`: Split a walk file into one file per pass, so each antenna height gets its own facade window check (O.facade_statics averages over all pairs in a file; ...
+
+Other files here: hash files (`*.sha256`), notes of fixed rules (`wall_foot.txt`, `wall_front.txt`), job lists in `doors_jobs/` and packed inputs (`*.npz`, `*.tgz`, `*.so`).

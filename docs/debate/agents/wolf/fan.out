@@ -1,0 +1,15 @@
+95 rpm: blade rate 4.8 Hz shows at 0.75 Hz = 45 a minute; shaft 1.58 Hz shows at 1.58 Hz
+200 rpm: blade rate 10.0 Hz shows at 2.00 Hz = 120 a minute; shaft 3.33 Hz shows at 0.67 Hz
+250 rpm: blade rate 12.5 Hz shows at 0.50 Hz = 30 a minute; shaft 4.17 Hz shows at 0.17 Hz
+290 rpm: blade rate 14.5 Hz shows at 1.50 Hz = 90 a minute; shaft 4.83 Hz shows at 0.83 Hz
+350 rpm: blade rate 17.5 Hz shows at 1.50 Hz = 90 a minute; shaft 5.83 Hz shows at 1.83 Hz
+400 rpm: blade rate 20.0 Hz shows at 0.00 Hz = 0 a minute; shaft 6.67 Hz shows at 1.33 Hz
+850 rpm: blade rate 42.5 Hz shows at 1.50 Hz = 90 a minute; shaft 14.17 Hz shows at 1.83 Hz
+900 rpm: blade rate 45.0 Hz shows at 1.00 Hz = 60 a minute; shaft 15.00 Hz shows at 1.00 Hz
+1350 rpm: blade rate 67.5 Hz shows at 0.50 Hz = 30 a minute; shaft 22.50 Hz shows at 1.50 Hz
+front-to-back 10 dB: officer 2 m behind is +13 dB against a person 3 m ahead behind the wall
+front-to-back 20 dB: officer 2 m behind is -7 dB against a person 3 m ahead behind the wall
+front-to-back 30 dB: officer 2 m behind is -27 dB against a person 3 m ahead behind the wall
+chance 0.0938143842450717
+router in the receiver -55 dBm, 40 dB over its noise; 10 % air time, not blanked: 30 dB; blanked during bursts: lose 0.5 dB
+wall gain 6.6 dB, area of same-gain antenna +9.3 dB, chest phase -9.3 dB

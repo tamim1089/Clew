@@ -1,0 +1,24 @@
+moved 0
+G503 west 1.6-4.8 GHz | 1 in front (9.1 m): wall -55.0, beside -50.3, margin -4.7 dB | 2 in front (13.5 m): wall -61.1, beside -48.5, margin -12.6 dB
+G503 west 1.6-2.6 GHz | 1 in front (9.1 m): wall -29.5, beside -34.4, margin +4.9 dB | 2 in front (13.5 m): wall -47.3, beside -40.0, margin -7.3 dB
+G503 west 2.6-4.8 GHz | 1 in front (9.1 m): wall -56.5, beside -64.4, margin +7.9 dB | 2 in front (13.5 m): wall -63.0, beside -55.7, margin -7.3 dB
+moved 1.0
+G503 west 1.6-4.8 GHz | 1 in front (9.1 m): wall -64.0, beside -51.4, margin -12.7 dB | 2 in front (13.5 m): wall -61.2, beside -59.4, margin -1.7 dB
+G503 west 1.6-2.6 GHz | 1 in front (9.1 m): wall -49.2, beside -28.6, margin -20.6 dB | 2 in front (13.5 m): wall -50.2, beside -39.7, margin -10.5 dB
+G503 west 2.6-4.8 GHz | 1 in front (9.1 m): wall -66.0, beside -55.6, margin -10.5 dB | 2 in front (13.5 m): wall -63.8, beside -60.6, margin -3.2 dB
+moved -1.0
+G503 west 1.6-4.8 GHz | 1 in front (9.1 m): wall -53.0, beside -27.9, margin -25.1 dB | 2 in front (13.5 m): wall -55.5, beside -54.1, margin -1.4 dB
+G503 west 1.6-2.6 GHz | 1 in front (9.1 m): wall -36.0, beside -13.6, margin -22.4 dB | 2 in front (13.5 m): wall -46.9, beside -38.6, margin -8.3 dB
+G503 west 2.6-4.8 GHz | 1 in front (9.1 m): wall -66.8, beside -34.8, margin -32.0 dB | 2 in front (13.5 m): wall -59.5, beside -56.3, margin -3.1 dB
+moved 0
+G503 east 1.6-4.8 GHz | 1 in front (9.4 m): wall -56.0, beside -49.5, margin -6.5 dB | 2 in front (13.1 m): wall -60.9, beside -52.6, margin -8.4 dB
+G503 east 1.6-2.6 GHz | 1 in front (9.4 m): wall -31.4, beside -34.2, margin +2.7 dB | 2 in front (13.1 m): wall -46.2, beside -39.3, margin -7.0 dB
+G503 east 2.6-4.8 GHz | 1 in front (9.4 m): wall -57.7, beside -52.6, margin -5.0 dB | 2 in front (13.1 m): wall -61.0, beside -60.5, margin -0.6 dB
+moved 1.0
+G503 east 1.6-4.8 GHz | 1 in front (9.4 m): wall -65.0, beside -39.7, margin -25.3 dB | 2 in front (13.1 m): wall -60.1, beside -50.6, margin -9.5 dB
+G503 east 1.6-2.6 GHz | 1 in front (9.4 m): wall -48.5, beside -28.3, margin -20.2 dB | 2 in front (13.1 m): wall -46.9, beside -39.2, margin -7.7 dB
+G503 east 2.6-4.8 GHz | 1 in front (9.4 m): wall -68.8, beside -49.7, margin -19.2 dB | 2 in front (13.1 m): wall -65.5, beside -56.1, margin -9.5 dB
+moved -1.0
+G503 east 1.6-4.8 GHz | 1 in front (9.4 m): wall -62.1, beside -49.2, margin -12.9 dB | 2 in front (13.1 m): wall -62.3, beside -58.4, margin -4.0 dB
+G503 east 1.6-2.6 GHz | 1 in front (9.4 m): wall -48.0, beside -31.1, margin -16.9 dB | 2 in front (13.1 m): wall -51.0, beside -39.8, margin -11.2 dB
+G503 east 2.6-4.8 GHz | 1 in front (9.4 m): wall -64.7, beside -49.1, margin -15.6 dB | 2 in front (13.1 m): wall -64.4, beside -61.0, margin -3.4 dB
