@@ -192,3 +192,44 @@ P2.9.4 | ok | recheck: 20 m, with the garden wall 16 and 63 dB become -8 and +38
 P3.1.3 | ok | recheck: 20 m, same numbers as P2.9.4
 P3.1.16 | ok | recheck: 20 m, -24/-15/-15 dB match the [BOTH] lines of otter_far_rows.py
 P2.9.11 | ok | recheck: 20 m, the 0.20-wrong condition and the 0.52 figure are now stated
+
+## Crane's 20 m rows (03:50)
+P4.3.5 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.3.10 | weaker | recheck: 20 m, the 4 MHz file it asks for exists (G502_west_far20_pole_fine) and was not read for the -3.69 m line
+P4.4.5 | weaker | recheck: 20 m, no 20 m result of its own, only 'not run'; honest as a test, not solved
+P4.4.8 | weaker | recheck: 20 m, no 20 m result of its own, only 'not run'; honest as a test, not solved
+P4.4.11 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.4.12 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.4.13 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.4.14 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.4.16 | weaker | recheck: 20 m, no 20 m result of its own, only 'not run'; honest as a test, not solved
+P4.4.19 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.5.4 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.5.5 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.5.6 | weaker | recheck: 20 m, ruled out by access (my finding), not by a test; a corner or open plot does have two sides
+P4.5.8 | weaker | recheck: 20 m, 0.00 only says G502 has no true wall at those depths; a wall there on another house is lost in the dropped strip
+P4.5.18 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.5.19 | weaker | recheck: 20 m, no 20 m result of its own, only 'not run'; honest as a test, not solved
+P4.6.1 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.6.20 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.7.1 | weaker | recheck: 20 m, west numbers reproduce; the front face gives 0.2 m of upstairs lines and none on a wall, not said
+P4.7.3 | weaker | recheck: 20 m, the aimed one-height rows show 0.25 to 0.36, not 0.19 to 0.35
+P4.7.4 | wrong | recheck: 20 m, the row says only pole and 8 to 10 m files exist; results/neon has raw_hollow_G502_west_far20_drone.npz (4.5 and 6.0 m), so the test it asks for can be run now
+P4.7.14 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.7.15 | ok | recheck: 20 m, a question for hex; the law text was not reread by me either
+P4.7.16 | ok | recheck: 20 m, a question for hex; the law text was not reread by me either
+P4.7.18 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.7.19 | weaker | recheck: 20 m, upstairs lines were scored from the pole files (P4.7.1) and a 4.5/6.0 m west file exists
+P4.8.1 | weaker | recheck: 20 m, 27.5 m and 0.21 reproduce, but it is a limit chosen on G502 that failed on the unseen face; not solved as a way to draw walls
+P4.8.15 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.9.2 | weaker | recheck: 20 m, no 20 m result of its own, only 'not run'; honest as a test, not solved
+P4.9.3 | weaker | recheck: 20 m, no 20 m result of its own, only 'not run'; honest as a test, not solved
+P4.9.13 | weaker | recheck: 20 m, no 20 m result of its own, only 'not run'; honest as a test, not solved
+P4.9.19 | weaker | recheck: 20 m, no 20 m number; ruled out because the old inputs do not exist far out
+P4.10.1 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.10.2 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.10.4 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.10.5 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+P4.10.7 | weaker | recheck: 20 m, circular: no true G502 wall lies at those depths, so 0.00 says nothing about copies on another house
+P4.10.13 | weaker | recheck: 20 m, no 20 m result of its own, only 'not run'; honest as a test, not solved
+P4.10.16 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files

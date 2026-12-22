@@ -1,0 +1,10 @@
+west  g_y_step      8.75 m in, 2.5 m | wall       median -27 dB, over -32 dB in 84%
+west  g_y_step      8.75 m in, 2.5 m | 1 m deeper median -55 dB, over -32 dB in 0%
+west  g_y_street0  13.37 m in, 6.2 m | wall       median -28 dB, over -32 dB in 56%
+west  g_y_back0    11.34 m in, 2.5 m | wall       median -27 dB, over -32 dB in 92%
+west  g_y_back0    11.34 m in, 2.5 m | 1 m deeper median -54 dB, over -32 dB in 0%
+front g_x_cross1    5.55 m in, 8.3 m | wall       median -31 dB, over -32 dB in 51%
+front g_x_cross1    5.55 m in, 8.3 m | 1 m deeper median -50 dB, over -32 dB in 0%
+front g_x_cross2    8.03 m in, 3.1 m | wall       median -29 dB, over -32 dB in 100%
+front g_x_cross2    8.03 m in, 3.1 m | 1 m deeper median -58 dB, over -32 dB in 0%
+front g_x_closet0  10.46 m in, 3.1 m | wall       median -49 dB, over -32 dB in 0%

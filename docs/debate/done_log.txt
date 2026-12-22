@@ -675,3 +675,4 @@
 2026-12-23 03:44:39 P9.10.26 | ruled out by Crow, confirmed at 20 m by a second helper: 20 m: mine clearing confirms a hit with a second physics; from 22 m none reaches a still person or a shoe (thermal stops at glass and block, lasers see outside or sound only, geophone needs footsteps)
 2026-12-23 03:44:39 P10.5.7 | solved by Gecko, confirmed at 20 m by a second helper: 20 m: noise alone still doesn't cap walls: an inner wall 5 m inside stands about 44 dB over noise at 1 microwatt, 19 dB through the garden wall (calculated). Clutter is untested.
 2026-12-23 03:44:39 P11.3.5 | solved by Gecko, confirmed at 20 m by a second helper: 20 m: with 25 mW, at 15 and 120 s a place: seen over the garden wall, sitting 0.46 and 0.86; through it, 0.01 and 0.04; standing through it 0.19 and 0.53. Calculated, noise only, simulated bodies.
+2026-12-23 03:49:10 -P7.8.7 | redone for 20 m by Bee: now a test, waits for the scans of G501 and G504

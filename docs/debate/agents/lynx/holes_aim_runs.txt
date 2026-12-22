@@ -3,3 +3,11 @@ west  | 1.6-4.4 | tones 351 | shown 0.35 wrong 0.21 of 18.4 m drawn | walls move
 west  | 2.0-4.4 | tones 301 | shown 0.36 wrong 0.21 of 18.4 m drawn | walls moved 1 m 0.00 | walls cut 7.1 m
 west  | mobile out, zeros | tones 194 | shown 0.62 wrong 0.73 of 86.0 m drawn | walls moved 1 m 0.24 | walls cut 75.6 m
 west  | mobile out, filled .02 | tones 194 | shown 0.31 wrong 0.20 of 15.0 m drawn | walls moved 1 m 0.00 | walls cut 5.2 m
+front | full 1.6-4.8 | tones 401 | shown 0.30 wrong 0.23 of 9.1 m drawn | walls moved 1 m 0.00 | walls cut 0.0 m
+front | 1.6-4.4 | tones 351 | shown 0.30 wrong 0.23 of 9.1 m drawn | walls moved 1 m 0.00 | walls cut 0.0 m
+front | 2.0-4.4 | tones 301 | shown 0.30 wrong 0.23 of 9.1 m drawn | walls moved 1 m 0.00 | walls cut 0.0 m
+front | mobile out, zeros | tones 194 | shown 0.35 wrong 0.80 of 69.6 m drawn | walls moved 1 m 0.00 | walls cut 59.0 m
+front | mobile out, filled .02 | tones 194 | shown 0.30 wrong 0.22 of 9.0 m drawn | walls moved 1 m 0.00 | walls cut 0.0 m
+west  | mobile out, filled .003 | tones 194 | shown 0.32 wrong 0.27 of 18.4 m drawn | walls moved 1 m 0.00 | walls cut 11.8 m
+west  | mobile+aircraft out, zeros | tones 142 | shown 0.79 wrong 0.85 of 308.8 m drawn | walls moved 1 m 0.67 | walls cut 260.4 m
+west  | mobile+aircraft out, filled .02 | tones 142 | shown 0.27 wrong 0.23 of 15.0 m drawn | walls moved 1 m 0.00 | walls cut 8.1 m

@@ -439,7 +439,6 @@ P7.7.16 | General rule, not this house: the cheap depth score costs 0.5 to 0.8 m
 P7.7.17 | General rule, not this house: add, remove and slide moves cannot be steered by today's score, which often prefers the wrong edit (simulated).
 P7.8.3 | General and plan: walking paths do not judge the plan in a rescue: with 8 radars and 3 walks the true plan is in the first 10 in 0 of 5 villas (1 of 5 with 100 times the power); a night gives 0 to 1 walks in 20 minutes (estimate). With 32 radars it passes (simulated).
 P7.8.4 | General rule, not this house: forbidding walls and tall furniture cannot filter false people: it covers a median 3.8 % of floor (simulated, 200 villas).
-P7.8.7 | General rule, not this house: taking the outside out with echoes predicted from the facade did not work as tried: the yard part fell under 1 dB in the fits and no wall was shown (simulated, G502).
 P7.9.3 | A wall taken from a picked plan is often wrong: with the true plan in a list of 202, the radar picked it in 1 of 5 villas, and the other picks had 0 to 8 m right against 22 to 44 m wrong (simulated).
 P7.9.4 | Ruled out: 'Plan wall confirmed by radar' does not work today. At a limit that passes 5 % of wrong walls, only 5 % of the 43 true walls pass; ranking score 0.65 where 0.5 is a coin (simulated, raw scans, 5 villas).
 P7.9.5 | Ruled out: 'Plan wall contradicted by radar' does not work either: 26 % of true walls give a weaker echo than the middle wrong wall, so a weak echo is no proof the wall is missing (simulated).

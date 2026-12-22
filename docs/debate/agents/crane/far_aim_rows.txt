@@ -1,0 +1,22 @@
+== west: C shown 0.35 wrong 0.21; garden 2.49 m
+  same lines against the walls of G503: shown 0.00 wrong 0.74
+  same lines against the walls of G504: shown 0.03 wrong 0.95
+  same lines against the walls of G505: shown 0.06 wrong 0.77
+  places along the walk shuffled (20 times): shown 0.26 wrong 0.44
+  full lines at the ping-pong depths 2.49 and 4.98 m: shown 0.00
+  lowhalf: shown 0.13 wrong 0.61, 17.4 m drawn
+  highhalf: shown 0.04 wrong 0.24, 2.5 m drawn
+  row23: shown 0.25 wrong 0.52, 28.6 m drawn
+  row28: shown 0.27 wrong 0.26, 15.5 m drawn
+  walk blinded by outer doors: 0.0 m; spreading to 3, 7.5, 11.4 m deep from 22.5 m: [1.1, 2.5, 3.6]
+== front: C shown 0.30 wrong 0.23; garden 1.82 m
+  same lines against the walls of G503: shown 0.00 wrong 0.36
+  same lines against the walls of G504: shown 0.11 wrong 0.55
+  same lines against the walls of G505: shown 0.03 wrong 0.89
+  places along the walk shuffled (20 times): shown 0.15 wrong 0.57
+  full lines at the ping-pong depths 1.82 and 3.64 m: shown 0.00
+  lowhalf: shown 0.05 wrong 0.78, 4.9 m drawn
+  highhalf: shown 0.00 wrong 0.00, 0.0 m drawn
+  row23: shown 0.30 wrong 0.40, 19.2 m drawn
+  row28: shown 0.36 wrong 0.25, 11.4 m drawn
+  walk blinded by outer doors: 1.7 m; spreading to 3, 7.5, 11.4 m deep from 21.8 m: [1.1, 2.6, 3.7]

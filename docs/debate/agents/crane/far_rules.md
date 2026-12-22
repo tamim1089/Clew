@@ -87,3 +87,9 @@ Raven's case (line just outside the unseen strip, true wall just inside it): NOT
 Predictions, front faces, before the new scans land:
 - G503: reads -32 (face weak), shown 0.20 or less, wrong 0.6 or more. Fails.
 - G501, G504, G505: each reads hollow or falls back to -32. Shown 0.25 to 0.40, wrong 0.15 to 0.50. At most 1 of the 3 meets 0.30 shown, 0.30 wrong, 5 m walls cut.
+
+## The aimed G502 scans, 03:46 (simulated, practice house; these replace the first G502 far figures above)
+Rule C, limit -32 dB, same from v3 and v4. West 0.35 shown, 0.21 wrong, 18.4 m drawn, 7.1 m with walls cut (first scan 0.37 / 0.12 / 4.5). Front 0.30 / 0.23 / 9.1 m / 0.0 m (first 0.38 / 0.18). Both in one plan 0.33 of 60.6 m, 0.21 wrong.
+West now misses the 5 m walls-cut line. Controls (far_aim_rows.txt): places shuffled 0.26 and 0.15; walls of G503 to G505 at most 0.11; garden-depth lines 0.00; low half band 0.13 / 0.05, high half 0.04 / 0.00.
+Predictions against my own: I had 0.38 shown, 0.18 wrong, 6 m cut for the aimed pair; shown and wrong came out worse (0.33, 0.21).
+The unseen houses G501, G504, G505 were not scanned (the Colab machine is gone). v4 stays frozen (f8cbd74f) and its predictions stand for them.

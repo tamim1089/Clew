@@ -356,7 +356,7 @@ SHORT = [False]
 
 def rim_marks():
     """What was switched on, read from the module itself, for the scan file"""
-    X = sys.modules.get("hollow_rims"); return dict(edge_tones=int(bool(X and X.H_ON[0])), hollow_rims=int(bool(X and X.ON[0])), short_bounces=int(SHORT[0]), short_edges=int(bool("short_edges" in sys.modules and sys.modules["short_edges"].ON and sys.modules["short_edges"].COUNT["edge"])))
+    X = sys.modules.get("hollow_rims"); return dict(edge_tones=int(bool(X and X.H_ON[0])), hollow_rims=int(bool(X and X.ON[0])), short_bounces=int(SHORT[0]), small_faces=int(bool("small_faces" in sys.modules and sys.modules["small_faces"].ON and sys.modules["small_faces"].COUNT["small"])), short_edges=int(bool("short_edges" in sys.modules and sys.modules["short_edges"].ON and sys.modules["short_edges"].COUNT["edge"])))
 
 
 def run_split(scene_xml, objs, txw, rxw, depth, rays):
@@ -435,6 +435,8 @@ def run_window(scene_xml, objs, txw, rxw, depth, rays, edge_diffraction=True):
     a = seams.apply(a, inter, verts, objects, tau, valid, scene_xml, sc, list(objs))
     import short_edges                                      # edges shorter than the zone they need are weaker than endless ones, since 2026-12-23 00:20; SHORT_EDGES=0 = the library's way
     a = short_edges.apply(a, inter, verts, valid, np.asarray([q[:3] for q in txw], float), np.asarray([q[:3] for q in rxw], float), scene_xml, list(objs), float(np.asarray(sc.frequency).ravel()[0]))
+    import small_faces                                      # a mirror bounce on a face smaller than the zone is weaker than on a wall, SMALL_FACES=0 = the library's way
+    a = small_faces.apply(a, inter, verts, valid, np.asarray([q[:3] for q in txw], float), np.asarray([q[:3] for q in rxw], float), scene_xml, list(objs), float(np.asarray(sc.frequency).ravel()[0]))
     dtau = slab_delay(objects, inter, verts, np.asarray([p[:3] for p in txw], np.float32), idmap) / C0
     if HARD:                                       # metres of block crossed, as an imaginary delay
         blk = np.zeros(max(o.object_id for o in sc.objects.values()) + 2)
