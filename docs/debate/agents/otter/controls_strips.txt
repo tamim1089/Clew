@@ -1,0 +1,3 @@
+G502_west: wall metres 36.9, inside the not-looked-at strips 0.0 m (0%)
+G502_front: wall metres 23.7, inside the not-looked-at strips 0.0 m (0%)
+G503_front: wall metres 34.6, inside the not-looked-at strips 9.3 m (27%)

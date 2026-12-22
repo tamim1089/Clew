@@ -52,3 +52,15 @@
 [ADD] ledge up to 8 m high reads at most 0.67 m behind the face from 2.5 m
 [ADD] second round, wall 4 m in: spread against the first at 1 m -5.1 dB, at 20 m -1.2 dB
 [ADD] rain 0.005 dB per 30 m (ITU-R P.838-3, source in P2.2.19) over 67 m: 0.011 dB
+[BOTH] block wall / shed 3 m  copy -24 dB (front to back 20), -44 dB (40)
+[BOTH] house 15 m             copy -27 dB (front to back 20), -47 dB (40)
+[BOTH] car 3 m                copy -15 dB (front to back 20), -35 dB (40)
+[BOTH] car 12 m               copy -18 dB (front to back 20), -38 dB (40)
+[BOTH] post 3 m               copy -34 dB (front to back 20), -54 dB (40)
+[BOTH] tank 2 m               copy -23 dB (front to back 20), -43 dB (40)
+[BOTH] mate 2 m               copy -28 dB (front to back 20), -48 dB (40)
+[BOTH] mate 4 m               copy -32 dB (front to back 20), -52 dB (40)
+[BOTH] own body               copy -21 dB (front to back 20), -41 dB (40)
+[BOTH] panel 2 m              copy -15 dB (front to back 20), -35 dB (40)
+[SLAB] back face and repeats against the front face: -0.8, -21.6, -42.3, -63.0 dB
+[THROUGH] straight ray to a 1 m target 5 m in is at 1.34 / 1.47 m at the garden wall, under 1.96: a person there pays it; 17 - 25 = -8 dB (25 dB as claude_far_sums.py), Lynx -10

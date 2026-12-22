@@ -1,0 +1,17 @@
+G502_west_far20_drone up walls (30.4 m): limit -32.1 dB, shown 0.27 wrong 0.10, 9.1 m drawn; walls moved 1.0 m 0.00, 2.5 m 0.00: DEAD
+    ground control: 0.00 of 4.3 m ground-only wall drawn (chance 0.10): PASS; 0.00 of drawn metres sit on a ground wall and no upper wall
+    wrong metres by distance from the west wall: 12.5 m: 0.9
+    shown 8.2 of 30.4 m; per wall: f_y_street0 4.9/5.4, f_y_street1 0.0/4.5, f_y_street2 0.0/5.4, f_y_back0 3.3/3.5, f_y_back1 0.0/4.2, f_y_back2 0.0/5.1, f_y_bath0a 0.0/2.3
+G502_west_far20_drone up walls (30.4 m) [doors blanked]: limit -32.1 dB, shown 0.27 wrong 0.10, 9.1 m drawn; walls moved 1.0 m 0.00, 2.5 m 0.00: DEAD
+    ground control: 0.00 of 4.3 m ground-only wall drawn (chance 0.10): PASS; 0.00 of drawn metres sit on a ground wall and no upper wall
+    wrong metres by distance from the west wall: 12.5 m: 0.9
+    shown 8.2 of 30.4 m; per wall: f_y_street0 4.9/5.4, f_y_street1 0.0/4.5, f_y_street2 0.0/5.4, f_y_back0 3.3/3.5, f_y_back1 0.0/4.2, f_y_back2 0.0/5.1, f_y_bath0a 0.0/2.3
+  ground g_y_step     at   8.75 m: no line in the window (3 own lanes)
+  ground g_y_street0  at  13.37 m:   5 lanes | depth 4.5 m  14.14, 6.0 m  13.98, lower minus upper +0.167 (quarter to three quarters +0.167 to +0.167) | level -27 / -46 dB
+  up     f_y_street0  at   6.26 m:  54 lanes | depth 4.5 m   6.40, 6.0 m   6.42, lower minus upper -0.005 (quarter to three quarters -0.077 to +0.026) | level -21 / -30 dB
+  up     f_y_street1  at  12.02 m:   4 lanes | depth 4.5 m  12.42, 6.0 m  12.48, lower minus upper -0.061 (quarter to three quarters -0.107 to -0.061) | level -34 / -41 dB
+  up     f_y_street2  at   9.42 m: no line in the window (54 own lanes)
+  up     f_y_back0    at   5.97 m:  35 lanes | depth 4.5 m   6.08, 6.0 m   6.14, lower minus upper -0.060 (quarter to three quarters -0.102 to -0.019) | level -24 / -28 dB
+  up     f_y_back1    at   8.78 m:  12 lanes | depth 4.5 m   8.91, 6.0 m   9.00, lower minus upper -0.094 (quarter to three quarters -0.118 to -0.092) | level -34 / -41 dB
+  up     f_y_back2    at  11.35 m: no line in the window (22 own lanes)
+  up     f_y_bath0a   at  12.93 m: no line in the window (1 own lanes)

@@ -1,5 +1,5 @@
 # Badger (agent proof): P8, P10, P11. Simulated unless a line says otherwise.
-630 items: 110 solved, 9 ruled out, 32 test, 72 open, 4 hex, 403 not looked at.
+630 items: 111 solved, 9 ruled out, 45 test, 85 open, 4 hex, 2 hardware, 374 not looked at.
 
 Seven skills, on paper (TEAM.md):
 - step-back, three weakest claims, worst first: (1) a real plan gives 0.35 to 0.51 of walls (G503, after the fact: no hidden wall seen, 75 % of the others); (2) Q8's lines hold for one trace set up at 2,000,000 rays; (3) the sway result is one villa.
@@ -33,20 +33,20 @@ P10.4.13 | solved | 40 sealed villas cannot certify 99 %: all passing means at l
 P10.3.1 | solved | Walls moved 2.5 m: 0.00 shown (simulated, G502). | sim/lab/proof_controls.py
 P8.10.2 | test | One block wall, antennas 1 m off each face at 1.2 m height: predict 14 to 18 dB once through with plaster; under 11 or over 20 dB says the model is wrong. | docs/debate/agents/proof/answer.md
 P11.8.1 | solved | UAE: short range and ultra wideband devices fall under a class authorisation on a no interference basis (TDRA V5.0, art 3.2); other sending needs a spectrum authorisation. | https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/UWB-and-SRD-Regulations-50.ashx
-P11.8.2 | solved | Wall radar imaging must follow EN 302 066: mean at most -51.3 dBm/MHz (1.6 to 3.4 GHz), -41.3 (3.4 to 5), peak -30, used in contact with or within 1 m of the wall. | https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/UWB-and-SRD-Regulations-50.ashx
+P11.8.2 | solved | 20 m: wall radar may be used only in contact with or within 1 m of the wall (EN 302 066 V2.2.1 and the TDRA rules, quoted in our audit) and not from aircraft, so it does not cover 20 m. | docs/research/audit/04_link-budget-regulation.md, docs/hardware.md
 P11.8.14 | solved | 25 mW at 0.3 m is 0.022 W per m2, 450 times under ICNIRP's public limit of 10 W per m2 above 2 GHz; 1 microwatt is far under (calculated). | https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf
 P11.10.3 | open | Xaver 1000 (maker sheet): 3D view, sitting, standing or lying, static objects, room layout with dimensions, 42 m, 16.5 kg. So 'room layout' is not ours alone. | https://camero-tech.com/wp-content/uploads/2022/06/Camero-Xave-1000.pdf
 P11.6.8 | open | At the frozen limit 19 % of drawn wall metres are wrong on the house it was set on (simulated). | sim/lab/proof_q8_verdict.py
 P11.6.9 | open | A quarter of inner wall metres are missing on G502 at that limit, and more on houses with walls behind walls (simulated, guess). | sim/lab/proof_q8_verdict.py
 P8.1.3 | ruled out | Nothing touches the house (hex's rule), so no antenna sits in a wall's near field. | docs/debate/agents/BRIEF.md
-P8.1.5 | test | The tracer does one diffraction per path only (its own comment, line 429), so paths bent at two edges are missing. Size not known; compare two half planes against theory. | .venv/lib/python3.12/site-packages/sionna/rt/path_solvers/sb_candidate_generator.py
+P8.1.5 | test | 20 m: over the garden wall the face below 1.9 to 2.6 m (2.8 m pole, G501 to G504) is reached only through the wall or by bending at two edges. The tracer bends a path once, so those routes are missing; size not known. | sim/lab/proof_numbers.py
 P8.1.7 | solved | Roughness takes 0.2 dB (1 mm), 1.6 dB (3 mm) and 4.4 dB (5 mm) off a wall's mirror echo straight on at 4.8 GHz, 0.4 dB at a slant of cos 0.3 (calculated). | sim/lab/proof_numbers.py
 P8.1.8 | test | NIST measured a 19 mm bar grid at 3.2 GHz: 2.8 dB once through at 140 mm spacing, 5.3 dB at 70 mm (read in part). Our slabs have no grid; add it and recount upstairs. | https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6055.pdf
 P8.1.12 | solved | Going from 8 to 12 touches changes only parts 22 dB or more under the echo, at every depth (simulated, G501 back, 2 places, team table, not rerun). | docs/handover/parts/simulator_and_realism.md
 P8.1.13 | test | I found no energy balance check in sim or the research notes. Test: reflected plus passed power of one wall must not exceed the sent power at any tone. | sim/lab
 P8.1.17 | ruled out | The analyser listens only at the tone it is sending, so harmonics from a rusty joint fall outside its filter (by design, not tested). | docs/research/one-side/G_buy_list.md
 P8.1.18 | solved | Walls stand movement during a sweep: 5 cm of sway at 1.5 Hz with sweeps of 4, 40 or 400 ms still shows 0.76, 0.78, 0.74 of walls at 20 % wrong (simulated, G502). Breathing needs millimetres. | sim/lab/proof_poserr.py
-P8.1.20 | ruled out | Hot or humid air does not matter: 30 to 45 C changes a 20 m path by 1.6 mm, 20 to 80 % humidity by 2.6 mm, at most 10 degrees of phase at 3.2 GHz (calculated). | sim/lab/proof_numbers.py
+P8.1.20 | ruled out | 20 m: a 50 m out-and-back path changes by 3.9 mm (30 to 45 C) and 6.6 mm (20 to 80 % humidity), at most 25 degrees at 3.2 GHz and only over hours (calculated). | sim/lab/proof_numbers.py
 P8.2.1 | open | Repaired for bodies only; flat faces and strips under 0.2 m are still 4 to 17 dB off, worst 35 dB (simulated, team figure). | docs/handover/parts/simulator_and_realism.md
 P8.2.2 | solved | Exact half plane: mean field error 0.110 and 0.126 with the library edges, 0.039 and 0.004 after the repair (simulated, team run of edge_exact.py, not rerun). | docs/handover/parts/simulator_and_realism.md
 P8.2.3 | open | Seams: within 1 dB up to 0.3 m from the seam, still up to 10 dB off at 3 m (simulated). The tick 'Repaired' says more than that. | docs/debate/agents/proof/paper.md
@@ -68,14 +68,14 @@ P8.3.1 | open | Still at 3.2 GHz only for doors, glass and furniture: a door lea
 P8.3.3 | open | Wooden box corners are 6 to 16 dB too strong, and a path that touches an edge and then bounces several times is not found (simulated). | docs/handover/parts/simulator_and_realism.md
 P8.3.4 | open | Free ends of thin sheets are 0.5 to 7.5 dB too strong; a table that fixed 14 of 14 new angles is held in reserve and used in no scan. | docs/handover/parts/simulator_and_realism.md
 P8.3.5 | test | Layered block against NIST, once through at 1.6, 2, 3.2, 4.8 GHz: ours 10.2, 12.4, 18.3, 16.0 dB median of 24 drawn blocks, NIST 10.9, 11.3, 14.9, 14.8 (calculated). Face echo and webs untested. | sim/lab/block_drawn.py
-P8.3.7 | ruled out | A 5 mm rough ground loses 0.4 dB of the bounce at our low slant (calculated); 2 cm gravel would lose about 6 dB, so only rough yards matter. | sim/lab/proof_numbers.py
+P8.3.7 | ruled out | 20 m: the ground is seen at about 9 degrees, so 5 mm of roughness loses 0.1 dB and 2 cm gravel 1.7 dB of that bounce at 4.8 GHz (calculated). | sim/lab/proof_numbers.py
 P8.3.8 | open | Pipes in walls are not in the simulator (team list); size not known. | docs/handover/parts/simulator_and_realism.md
 P8.3.10 | test | No bar mesh in slabs. NIST's 140 mm grid costs 2.8 dB once through, so people upstairs would be about 5.6 dB weaker there and back. | https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6055.pdf
 P8.3.11 | open | Metal mesh in plaster is not simulated (team list). NIJ warns that chicken wire gives confusing results. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
 P8.3.12 | open | Lamps and other wall fittings are not in the scene (team list); they would add clutter that our wrong share does not count. | docs/handover/parts/simulator_and_realism.md
 P8.3.13 | open | Furniture is drawn as plain boxes of one material each (generator list read), so furniture shapes in our scans are not real shapes. | sim/villa_gen.py
 P8.3.15 | open | Bodies are a few smooth scatterers put in because flat mesh faces echoed like mirrors; no clothes and no limbs that move. | docs/handover/parts/simulator_and_realism.md
-P8.3.18 | open | The simulator has no measured antenna pattern and spaces antennas 5 cm apart, which 18 cm wide antennas cannot do (team note). | docs/handover/parts/simulator_and_realism.md
+P8.3.18 | open | 20 m: the antenna pattern has not been measured. The tracer uses its own model, and what a wall close to the antenna does to the pattern is unknown. | sim/lab/neon_hood_test.py
 P8.4.2 | open | The villas add 1, 3 or 8 dB for damp block; that is an estimate and I opened no source for it. | sim/hard_numbers.json
 P8.4.6 | open | NIST's one brick thick wall (about 90 mm) reads 15 dB at 3.2 GHz; the ITU brick our sum uses gives about 3 dB for 76 mm (calculated). Rare in UAE villas is my guess. | https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6055.pdf
 P8.4.7 | solved | NIST plain concrete: 23, 46 and 73 dB for 102, 203 and 305 mm at 3.2 GHz. Our HARD villas draw 18 to 52.8 dB per 200 mm; the plain ITU value is 18 (calculated). | https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6055.pdf
@@ -96,7 +96,7 @@ P8.6.3 | open | Practice villas are one width, 15 m; the wider H set runs 11 to 
 P8.6.13 | solved | The generator does put metal in kitchens and laundries: fridge, washer and chairs are metal boxes (list read). | sim/villa_gen.py
 P8.6.14 | open | Two floors are built (slab at 3.5 m, roof at 7 m) but no upper floor score is valid yet. | sim/villa_gen.py
 P8.6.18 | open | The team's own list counts 104 differences from a real villa: 12 in the simulator, 36 partly, 56 not (list not updated since). | docs/realism-master-list.md
-P8.7.1 | solved | Wind moving a pole by up to 5 cm does not hurt walls (0.64 to 0.78 shown at 20 % wrong, simulated). It would swamp breathing, which needs millimetres. | sim/lab/proof_poserr.py
+P8.7.1 | test | 20 m: the 1 m result does not carry over. From 20 m the walls need each antenna's place to 6 to 12 mm along the line of sight (calculated), and taking the sway out with a 320 MHz band is only simulated. | docs/debate/agents/lynx/radio.md, docs/debate/agents/bat/radio_demand.md
 P8.7.3 | open | 45 C air changes the radio path by only millimetres; how the analyser and antennas drift in 45 C sun is not known. | sim/lab/proof_numbers.py
 P8.7.6 | open | Water on walls adds loss (NIST wet wood 2 to 5 dB); wet block not measured. | https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6055.pdf
 P8.7.7 | ruled out | Darkness does not matter: the radar makes its own signal and uses no light. | docs/debate/agents/BRIEF.md
@@ -116,8 +116,8 @@ P8.8.17 | solved | Block through loss against NIST's measurement: within 1.5 dB 
 P8.8.18 | open | No bench of our own exists and nothing has ever been measured by us. | docs/debate/problems/p08.txt
 P8.8.19 | test | Before the first wall, trace that exact set up and write through loss and face echo down with their kill lines. | docs/debate/agents/proof/answer.md
 P8.8.20 | open | No error bar per echo; the team's figure is 10 to 11 dB in the worst window from 4 m deep (simulated). | docs/handover/parts/simulator_and_realism.md
-P8.9.1 | solved | About 37 card hours for 40 villas, so about 55 minutes a villa (team measure on the L4). | docs/debate/problems/p10.txt
-P8.9.2 | solved | 8 million rays per sender are needed behind walls: 200,000 lose 4.9 dB behind two inner walls, 2 million 2.3 dB, 8 million 0.5 dB. | docs/handover/parts/simulator_and_realism.md
+P8.9.1 | solved | 20 m: one side at two antenna heights takes 3 to 5 minutes of card per pass of rays (177 s and 294 s in the log); with the 4 passes under test, about 12 to 20 minutes a side. | tools/colab/claude_queue/seen.txt
+P8.9.2 | open | 20 m: 8 million rays a sender are not enough: two random seeds differ by -5 dB under the loudest inner echo behind 6 m (simulated). Aiming alone did not fix it; joined passes are under test. | results/neon/badger_far_check.txt, aim_check.txt, union_check.txt
 P8.9.9 | ruled out | An empty house traced in another batch cannot be subtracted: batches find other paths, up to 100 % change on single antennas. | docs/handover/parts/simulator_and_realism.md
 P8.9.17 | solved | Card memory: front scan 12.5 GB, side scan 5.2 GB, people test 2.6 GB; an OptiX launch error usually means full (team). | docs/handover/parts/simulator_and_realism.md
 P8.10.1 | test | Buy a LibreVNA, two antennas and one 20 dB amplifier, about USD 1,500 to 1,700 (team lists). Without the amplifier the simulator says walls vanish. | docs/research/one-side/G_buy_list.md
@@ -145,7 +145,7 @@ P10.3.6 | solved | Receiver noise only draws 0.00 of walls (simulated). | sim/la
 P10.3.7 | solved | Shuffled antenna places: 0.00 (simulated). | sim/lab/proof_controls.py
 P10.3.8 | solved | Shuffled tones: 0.00 (simulated). | sim/lab/proof_controls.py
 P10.3.9 | solved | West and east scans swapped: 0.00 (simulated). | sim/lab/proof_controls.py
-P10.3.10 | test | Trace G502 with every inner wall removed; the picture must draw under 1 m of inner wall. | sim/lab/proof_controls.py
+P10.3.10 | test | 20 m: with inner walls cut out, rule C draws nothing on the G502 front, 4.5 m on G502 west (all at the edge of the cut) and 10.7 m on the untouched G503 (simulated). The control fails on an unseen house. | docs/debate/agents/things/street_rules.md, sim/lab/crane_far_c.py
 P10.3.11 | test | Random lines of the same total length, 1000 draws; our 0.75 must beat the 99th draw by a wide margin. | sim/lab/proof_controls.py
 P10.3.12 | test | Lines at the most common wall depths across all villas, no radar; it must stay far under 0.75. | sim/lab/proof_controls.py
 P10.3.19 | test | Score the same limit on a scene with the inner walls made of gypsum board; a big change says the number depends on the material. | sim/lab/proof_q8_verdict.py
@@ -155,24 +155,24 @@ P10.4.4 | solved | With 40 villas a 95 % range passes a system whose real wall s
 P10.4.5 | solved | Drawing villas again is too narrow with 40: even a 99 % range passes such a system 11 % of the time; 160 villas still 6 % (simulated). | sim/lab/proof_stats.py
 P10.4.7 | solved | Claiming walls, doors, furniture and people together needs 437 clean cases for each claim, not 299 (calculated). | sim/lab/proof_numbers.py
 P10.4.9 | solved | Q8's dead lines and guesses were written at 20:57 to 21:00, before any G503 or G504 scan was on the laptop. | docs/debate/agents/proof/q8_before.md
-P10.4.12 | test | G503 and G504 are the check houses for the wall limit: score each once at -32.5 dB with the verdict script. | sim/lab/proof_q8_verdict.py
-P10.4.16 | open | Walls have one house so far. G502 passes any limit from -33.5 to -23.0 dB; whether others share that range is what Q8 asks. | sim/lab/proof_q8_verdict.py
+P10.4.12 | open | 20 m: G503 and G504 have been used as check houses and are used up; a new set (G531 to G540) is only proposed, none opened. | docs/debate/agents/finch/audit.md
+P10.4.16 | open | 20 m: rule C passes G502 and fails the unseen G503 front (0.18 shown, 0.73 wrong), so one limit does not carry across houses (simulated). | Crane, chat 23:42; docs/debate/agents/crane/far_rules.md
 P10.4.18 | solved | G502 has 11.3 m of inner wall, so 1 m of wall is 9 points of the score. | sim/lab/proof_q8_verdict.py
 P10.5.1 | open | Only the block loss has been held against a measurement (NIST, within 3.4 dB). Everything else is simulator against simulator. | https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6055.pdf
 P10.5.2 | open | There is none. The first one is the block wall test, about USD 1,500 and one afternoon. | docs/debate/agents/proof/answer.md
 P10.5.3 | open | Karanam and Mostofi (2017) imaged small brick areas with two drones and Wi-Fi strength from all four sides (read in part). | https://web.ece.ucsb.edu/~ymostofi/papers/IPSN17_KaranamMostofi.pdf
-P10.5.5 | solved | 1.6 to 4.8 GHz: block still passes (11 to 18 dB) and the depth cell is 4.7 cm. It is a reasoned choice, not compared against other bands. | https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6055.pdf
-P10.5.6 | solved | 1 microwatt is what the team reads as the legal peak for this wide band; a narrow 2.4 GHz radar may send 25 mW under TDRA V5.0. | https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/UWB-and-SRD-Regulations-50.ashx
+P10.5.5 | test | 20 m: simulated, G502 west and front, rule C: 1.6 to 4.4 GHz draws as much as the full 1.6 to 4.8, 1.6 to 4.0 about three quarters, 1.6 to 3.2 almost nothing; the unseen G503 fails at every band. The only level found without a permit at 20 m, 25 mW at 2.4 GHz, is 80 MHz wide and draws nothing useful. | docs/debate/agents/lynx/band.md, docs/hardware.md
+P10.5.6 | open | 20 m: the 1 microwatt figure was read from the table for unwanted emissions, not the in-band limit (audit B004, not re-checked by me), so it justifies nothing. At 20 m the only level found is 25 mW at 2.4 GHz. | docs/research/audit/20_end-to-end.md, docs/hardware.md
 P10.5.10 | solved | 299 clean houses for 99 % of houses; 40 sealed villas cannot reach it. | sim/lab/proof_stats.py
 P10.5.11 | solved | Honest answer: we did, with the true plan (-32.5 dB was set on G502's truth). G503 and G504 are the first test of a limit chosen beforehand. | docs/debate/agents/crane/factory_limit.md
-P10.5.12 | solved | Worst case: with the garden echo left in, 0 % of walls at every wrong level (simulated, G502). | sim/lab/proof_witness.py
+P10.5.12 | test | 20 m: seen from 20 m outside, the garden wall stands between the antenna and the house. Rule C blanks 0.25 m each side of its depth; without that blank its copy draws 1.1 m on the west side (simulated). | Ibis, chat 23:48; sim/lab/crane_far_c.py
 P10.5.13 | solved | A failure to show: asking both sides to see a wall cuts 0.76 to 0.56 and marks seen by both were more often wrong (0.21 against 0.02). | sim/lab/proof_witness.py
 P10.5.14 | solved | Without removing the yard echo: nothing. Without the stronger of two sides: under 0.60 (simulated, G502). | sim/lab/proof_witness.py
 P10.5.15 | open | Not by a stranger: one commit in git, many files untracked, raw scans only here and on a rented card. | docs/handover/parts/history_before_2026-12-22.md
 P10.5.16 | solved | The plan is not guessed: noise, shuffled and moved wall controls all score 0.00 (simulated). | sim/lab/proof_controls.py
 P10.5.18 | solved | First bench about USD 1,500; a field unit has no price yet. | docs/research/one-side/G_buy_list.md
-P10.5.19 | hex | Ask TDRA: we found no police exemption, and wall radars must work within 1 m of the wall. | https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/UWB-and-SRD-Regulations-50.ashx
-P10.5.20 | ruled out | Not as the only reason for entry: NIJ says so of through wall sensors, and shallow breathers may be missed. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
+P10.5.19 | hex | 20 m: the wall radar class needs the unit within 1 m of the wall, so ask TDRA for a police or rescue permit to send 1.6 to 4.8 GHz from 20 m. | docs/hardware.md
+P10.5.20 | ruled out | 20 m: still so. From 20 m rooms are not shown reliably (simulated), so an empty picture is not proof of an empty house. | docs/debate/agents/crane/far_rules.md
 P10.6.3 | open | Closest opened: Karanam and Mostofi 2017, small brick areas, drones on four sides; a UAE villa from two sides is not covered there. | https://web.ece.ucsb.edu/~ymostofi/papers/IPSN17_KaranamMostofi.pdf
 P10.6.6 | solved | The fault table with sizes, how each was noticed and its repair mark is written (team, section 3.1). | docs/handover/parts/simulator_and_realism.md
 P10.6.7 | solved | Controls table ready: moved walls, other villas' walls, noise only, shuffled tones and places, swapped sides, all 0.00 (simulated). | sim/lab/proof_controls.py
@@ -181,8 +181,8 @@ P10.6.10 | solved | Failures to print: yard left in gives 0.00; loss through the
 P10.6.11 | open | Limits to state: simulated only, one scored house, inner walls 10 cm though real ones may be 20, walls behind walls mostly unseen. | sim/lab/proof_q8_verdict.py
 P10.6.14 | solved | Every number of mine says simulated, calculated or source; the measured column is empty. | docs/debate/agents/proof/paper.md
 P10.6.15 | open | The 17 December frozen street test cannot be repeated exactly: many_looks.py was changed and never committed. | docs/handover/parts/history_before_2026-12-22.md
-P10.6.17 | solved | Bench hardware list exists with prices (LibreVNA, antennas, amplifier, cables, plate). | docs/research/one-side/G_buy_list.md
-P10.6.19 | solved | Law section draft: class authorisation under TDRA V5.0; unpermitted wireless sending breaks Art 50 of the 2003 telecom law (up to 1 year and AED 50,000 to 200,000; WIPO copy, later changes not checked). | https://www.wipo.int/wipolex/en/text/499576
+P10.6.17 | solved | 20 m: the list exists: two bladeRF first, about USD 1,645, and antennas and poles only if the desk tests pass. | docs/hardware.md
+P10.6.19 | open | 20 m: not settled. A search found only 25 mW at 2.4 GHz without a permit; customs was not checked, and the 320 MHz sway ruler does not fit in that band. | docs/hardware.md
 P10.6.20 | test | Next measurement: the one block wall, with its predictions written first. | docs/debate/agents/proof/answer.md
 P10.7.13 | solved | Keep the card for traces: the Q8 verdict, the controls and the statistics all run on the laptop in under a minute each. | sim/lab/proof_q8_verdict.py
 P10.7.14 | solved | A one place trace shows the marks and the ray count before a long run; the 1 m files would have failed that check. | sim/lab/proof_scan_check.py
@@ -198,7 +198,7 @@ P10.9.10 | solved | Seen here: 76 % was quoted without saying the house has ever
 P10.9.20 | solved | Seen here: 'every scan file says which repairs it has' was ticked while 13 files carry no mark. | sim/lab/proof_scan_check.py
 P10.10.1 | solved | Done in the combination round: my blueprint was written and sealed before I read any other. | docs/debate/blueprints/Badger.md
 P10.10.2 | solved | Seal by sha256 posted before reading others (0dbb5191). | docs/debate/blueprints/Badger.md
-P10.10.4 | solved | Attack files open with the other side's idea at its strongest, then the one assumption. | docs/debate/blueprints/attack_Badger_on_Owl.md
+P10.10.4 | open | Attack files open with the other side's idea at its strongest, then the one assumption; no author has confirmed that the wording is theirs. | docs/debate/agents/finch/audit.md
 P10.10.5 | solved | Attacking Owl's assumption that a true wall is heard by both sides paid off: it is not. | sim/lab/proof_witness.py
 P10.10.7 | solved | The deciding test was a 45 second laptop run, not a card run. | sim/lab/proof_witness.py
 P10.10.8 | solved | Owl withdrew the two witness rule after the run. | /home/hex/ai-bridge/helpers.md
@@ -209,21 +209,21 @@ P11.1.11 | solved | NIJ: every operator needs practice with the device before us
 P11.2.1 | open | NIJ names a hostage or standoff as a case where US police use such radar without a warrant; UAE practice not checked. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
 P11.2.15 | open | In the US most states need a warrant for such radar unless there is an active emergency (NIJ); UAE rule not found. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
 P11.2.20 | ruled out | Cannot certify an empty house: NIJ says sleeping, lying or shallow breathers may not be detected. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
-P11.3.11 | solved | NIJ: a unit must not move while it scans and a scan takes under a minute, so live update during entry is not promised. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
+P11.3.11 | open | 20 m: no live picture during entry: walls need a walk of about 15 m with the unit first, and hearing people needs the units still for minutes (a plan; no walk time measured or simulated). | docs/debate/agents/people/far.md
 P11.4.1 | solved | The page already draws the house with the roof off, in 3D or from above (code and controls read). | app/villa.html
 P11.4.5 | open | The page shows no north or street marker (searched the code for 'north'). | app/villa.html
 P11.4.8 | solved | Unknown areas must be shown: metal blocks these radars, and NIJ tells users to treat such readings as unreliable. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
 P11.4.17 | open | Xaver 1000 claims adult, child or animal; we have nothing that can say it. | https://camero-tech.com/wp-content/uploads/2022/06/Camero-Xave-1000.pdf
 P11.5.2 | solved | No 'dB' appears as screen text in the page (searched). | app/villa.html
 P11.6.1 | open | The likeliest deadly error: in our simulation lying people are found 3 times in 108 (team figure), and NIJ warns of the same. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
-P11.6.11 | open | Door state from the side cannot be trusted: the simulator has a shut door 11 dB too strong there. | docs/handover/parts/simulator_and_realism.md
+P11.6.11 | open | 20 m: not redone. From 20 m the far door rule failed its own test, so no door state is claimed (simulated). | Heron, chat 23:26; docs/debate/agents/mole/far_doors.md
 P11.6.17 | solved | Metal and foil hide whole rooms; the screen must show 'not searched' there, never empty. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
 P11.6.20 | solved | NIJ: it should not be the only reason for entry; the screen says so once, at the start. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
 P11.8.3 | open | No police exemption or higher police limit found in TDRA V5.0 (searched the text). | https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/UWB-and-SRD-Regulations-50.ashx
 P11.8.4 | hex | What does UAE law require before police scan a home with radar? I did not find or read it. | docs/debate/agents/proof/answer.md
 P11.8.10 | open | The US Range-R is export controlled (search summary only, a lead); our own kit's export rules were not checked. | https://en.wikipedia.org/wiki/Range-R
 P11.9.2 | solved | Analyser for first tests: LibreVNA, about USD 650 (team buy list, not rechecked). | docs/research/one-side/G_buy_list.md
-P11.9.18 | open | No price per field set exists; the bench kit is about USD 1,500. | docs/research/one-side/G_buy_list.md
+P11.9.18 | solved | 20 m: step A about USD 1,645. Step B about USD 916 plus AED 805, plus a second computer not yet priced. The second unit about USD 816 plus one pole at AED 402. The analyser (EUR 1,050 and USD 65) only if the wall tests are unclear. Shipping and duties not all included. | docs/hardware.md
 P11.9.19 | open | No Xaver 1000 price in the maker's brochure or the NIJ survey. | https://camero-tech.com/wp-content/uploads/2022/06/Camero-Xave-1000.pdf
 P11.10.1 | solved | Xaver 100: about USD 9,000 in the 2012 NIJ survey. | https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf
 P11.10.2 | solved | Xaver 400: about USD 47,500 in the 2012 NIJ survey. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
@@ -252,7 +252,7 @@ P8.3.9 | open | not looked at | -
 P8.3.14 | open | not looked at | -
 P8.3.16 | open | not looked at | -
 P8.3.19 | open | not looked at | -
-P8.3.20 | open | not looked at | -
+P8.3.20 | hardware | 20 m: a drone's body and blades near its antennas are not in the simulator and untested. Drones are left off the hardware list. | docs/hardware.md
 P8.4.3 | open | not looked at | -
 P8.4.4 | open | not looked at | -
 P8.4.5 | open | not looked at | -
@@ -291,8 +291,8 @@ P8.6.4 | open | not looked at | -
 P8.6.5 | open | not looked at | -
 P8.6.6 | open | not looked at | -
 P8.6.7 | open | not looked at | -
-P8.6.8 | open | not looked at | -
-P8.6.9 | open | not looked at | -
+P8.6.8 | solved | 20 m: garden walls in G501 to G504 are 1.96 to 2.64 m; from a 2.8 m pole they hide the house face below 1.9 to 2.6 m, so ground floor rooms are seen through the garden wall (calculated). | sim/lab/proof_numbers.py
+P8.6.9 | solved | 20 m: in G501, G502 and G504 a neighbour stands 3.6 to 6.3 m beside or behind (G503 none), and in all four a house across the street 17 to 23 m from the face, so a 20 m spot is often inside another plot (simulated layouts). | sim/villa_hard.py
 P8.6.10 | open | not looked at | -
 P8.6.11 | open | not looked at | -
 P8.6.12 | open | not looked at | -
@@ -303,12 +303,12 @@ P8.6.20 | open | not looked at | -
 P8.7.2 | open | not looked at | -
 P8.7.4 | open | not looked at | -
 P8.7.5 | open | not looked at | -
-P8.7.8 | open | not looked at | -
+P8.7.8 | test | 20 m: calculated on the old trace. A person walking 4 to 12 m IN FRONT of the radar fills the picture (6 marks every run). A walker behind the radar needs the antenna's back side, which was not modelled. | docs/debate/agents/ant/movers.md (copied, not re-checked by me)
 P8.7.9 | open | not looked at | -
-P8.7.10 | open | not looked at | -
+P8.7.10 | test | 20 m: the phone and satellite bands in stress.py leave two gaps wide enough for the 320 MHz sway ruler, 2.69 to 3.3 and 3.8 to 4.8 GHz (calculated; the band list is assumed). Radar users there and real mast strength are not checked. | results/oneside/around/reality/stress.py
 P8.7.12 | open | not looked at | -
 P8.7.13 | open | not looked at | -
-P8.7.14 | open | not looked at | -
+P8.7.14 | test | 20 m: calculated on the old trace. A dog is marked 5 times in 16 and 4 of those 5 pass the rhythm test, so rhythm does not reject it. The height and size gate the row asks about was not tried. | docs/debate/agents/ant/movers.md (copied, not re-checked by me)
 P8.7.15 | open | not looked at | -
 P8.7.16 | open | not looked at | -
 P8.7.17 | open | not looked at | -
@@ -320,7 +320,7 @@ P8.8.5 | open | not looked at | -
 P8.8.7 | open | not looked at | -
 P8.8.11 | open | not looked at | -
 P8.8.15 | open | not looked at | -
-P8.9.3 | open | not looked at | -
+P8.9.3 | test | 20 m: at least two places. Geometry allows at most 21 to 46 % of inside wall length from the street and 43 to 81 % with one side added (calculated). Rule C draws less: on the unseen G503 front nothing true once the not-looked-at strips are left out (0.00 of 34.6 m, simulated). | docs/hardware.md, docs/debate/agents/crane/far_rules.md
 P8.9.4 | open | not looked at | -
 P8.9.5 | open | not looked at | -
 P8.9.6 | open | not looked at | -
@@ -351,13 +351,13 @@ P10.1.5 | open | not looked at | -
 P10.1.6 | open | not looked at | -
 P10.1.7 | open | not looked at | -
 P10.1.8 | open | not looked at | -
-P10.1.10 | open | not looked at | -
+P10.1.10 | open | 20 m: not settled by the movers run: the run does not test what this row asks. | docs/debate/agents/ant/movers.md (copied, not re-checked by me)
 P10.1.12 | open | not looked at | -
 P10.1.13 | open | not looked at | -
 P10.1.15 | open | not looked at | -
 P10.1.17 | open | not looked at | -
 P10.1.18 | open | not looked at | -
-P10.1.20 | open | not looked at | -
+P10.1.20 | solved | 20 m: a 4 m garden wall hides everything below 4.1 m from a 2.8 m pole; seeing 1 m up the face over it needs about 28 m of height, so ground rooms are reached only through the wall (calculated). | sim/lab/proof_numbers.py
 P10.2.2 | open | not looked at | -
 P10.2.3 | open | not looked at | -
 P10.2.4 | open | not looked at | -
@@ -370,9 +370,9 @@ P10.2.14 | open | not looked at | -
 P10.2.16 | open | not looked at | -
 P10.3.4 | open | not looked at | -
 P10.3.5 | open | not looked at | -
-P10.3.13 | open | not looked at | -
-P10.3.14 | open | not looked at | -
-P10.3.15 | open | not looked at | -
+P10.3.13 | open | 20 m: not settled by the movers run: the run does not test what this row asks. | docs/debate/agents/ant/movers.md (copied, not re-checked by me)
+P10.3.14 | open | 20 m: not settled by the movers run: the run does not test what this row asks. | docs/debate/agents/ant/movers.md (copied, not re-checked by me)
+P10.3.15 | open | 20 m: not settled by the movers run: the run does not test what this row asks. | docs/debate/agents/ant/movers.md (copied, not re-checked by me)
 P10.3.16 | open | not looked at | -
 P10.3.17 | open | not looked at | -
 P10.3.18 | open | not looked at | -
@@ -386,10 +386,10 @@ P10.4.17 | open | not looked at | -
 P10.4.19 | open | not looked at | -
 P10.4.20 | open | not looked at | -
 P10.5.4 | open | not looked at | -
-P10.5.7 | open | not looked at | -
+P10.5.7 | solved | 20 m: theory allows about 4.7 cm in depth (3.2 GHz of band) and 8.4 cm sideways at 27 m after a 15 m walk (calculated: c over twice the band, and wavelength times range over twice the walk). | sim/lab/proof_numbers.py
 P10.5.8 | open | not looked at | -
 P10.5.9 | open | not looked at | -
-P10.5.17 | open | not looked at | -
+P10.5.17 | test | 20 m: walls: about 15 s of walking a side. People: the simulated runs assume 8 minutes with two units; the found rate is being corrected for antenna gain and rays are not converged. | docs/debate/agents/people/far.md
 P10.6.1 | open | not looked at | -
 P10.6.2 | open | not looked at | -
 P10.6.4 | open | not looked at | -
@@ -464,7 +464,7 @@ P11.1.2 | open | not looked at | -
 P11.1.3 | open | not looked at | -
 P11.1.4 | open | not looked at | -
 P11.1.5 | open | not looked at | -
-P11.1.7 | open | not looked at | -
+P11.1.7 | open | 20 m: not settled by the movers run: needs a 30 minute tracking run. | docs/debate/agents/ant/movers.md (copied, not re-checked by me)
 P11.1.8 | open | not looked at | -
 P11.1.9 | open | not looked at | -
 P11.1.10 | open | not looked at | -
@@ -477,7 +477,7 @@ P11.1.17 | open | not looked at | -
 P11.1.18 | open | not looked at | -
 P11.1.19 | open | not looked at | -
 P11.1.20 | open | not looked at | -
-P11.2.2 | open | not looked at | -
+P11.2.2 | open | 20 m: not settled by the movers run: needs a 10 s answer; this run uses 120 s. | docs/debate/agents/ant/movers.md (copied, not re-checked by me)
 P11.2.3 | open | not looked at | -
 P11.2.4 | open | not looked at | -
 P11.2.5 | open | not looked at | -
@@ -498,16 +498,16 @@ P11.3.1 | open | not looked at | -
 P11.3.2 | open | not looked at | -
 P11.3.3 | open | not looked at | -
 P11.3.4 | open | not looked at | -
-P11.3.5 | open | not looked at | -
+P11.3.5 | test | 20 m: the first walk is the street side, about 15 m, 15 s at walking pace. A line 20 m outside the garden wall falls behind the house across the street in G501 to G504 (simulated layouts). | sim/villa_hard.py
 P11.3.6 | open | not looked at | -
 P11.3.7 | open | not looked at | -
-P11.3.8 | open | not looked at | -
+P11.3.8 | open | 20 m: no. On G503 front rule C shows 0.18 of the walls and 0.73 of its lines are wrong, so no picture is good enough yet to act on (simulated). | docs/debate/agents/crane/far_rules.md
 P11.3.9 | open | not looked at | -
 P11.3.10 | open | not looked at | -
 P11.3.12 | open | not looked at | -
 P11.3.13 | open | not looked at | -
 P11.3.14 | open | not looked at | -
-P11.3.15 | open | not looked at | -
+P11.3.15 | test | 20 m: if one unit dies, what is left is untested: the street unit alone can see at most 21 to 46 % of inside wall length (calculated); the side unit alone has no figure. People then rest on one box, which needs the 112 dB leak test, not yet passed. | docs/hardware.md, docs/debate/agents/lynx/leak.md
 P11.3.16 | open | not looked at | -
 P11.3.17 | open | not looked at | -
 P11.3.18 | open | not looked at | -
@@ -525,7 +525,7 @@ P11.4.12 | open | not looked at | -
 P11.4.13 | open | not looked at | -
 P11.4.14 | open | not looked at | -
 P11.4.15 | open | not looked at | -
-P11.4.16 | open | not looked at | -
+P11.4.16 | open | 20 m: not settled by the movers run: the run does not test what this row asks. | docs/debate/agents/ant/movers.md (copied, not re-checked by me)
 P11.4.18 | open | not looked at | -
 P11.4.19 | open | not looked at | -
 P11.4.20 | open | not looked at | -
@@ -549,7 +549,7 @@ P11.5.18 | open | not looked at | -
 P11.5.19 | open | not looked at | -
 P11.5.20 | open | not looked at | -
 P11.6.2 | open | not looked at | -
-P11.6.3 | open | not looked at | -
+P11.6.3 | solved | 20 m: the wave is slower in block. Uncorrected, a thing behind the outer wall is drawn about 22 cm too deep, behind one inner wall 36 cm, behind two 50 cm. The drawing takes off 15 cm, leaving 7, 21 and 35 cm (calculated). That can put a person in the next room. | docs/debate/agents/ant/wall_delay.md
 P11.6.4 | open | not looked at | -
 P11.6.5 | open | not looked at | -
 P11.6.6 | open | not looked at | -
@@ -583,35 +583,35 @@ P11.7.18 | open | not looked at | -
 P11.7.19 | open | not looked at | -
 P11.7.20 | open | not looked at | -
 P11.8.5 | open | not looked at | -
-P11.8.6 | open | not looked at | -
+P11.8.6 | test | 20 m: the antenna beam, about 35 degrees, is 14 m wide at 22 m, so it lights neighbours 4 to 6 m beside the house; the picture must blank everything outside the plot (calculated). | sim/lab/proof_numbers.py
 P11.8.7 | open | not looked at | -
 P11.8.8 | open | not looked at | -
 P11.8.9 | open | not looked at | -
 P11.8.11 | open | not looked at | -
 P11.8.12 | open | not looked at | -
 P11.8.13 | open | not looked at | -
-P11.8.15 | open | not looked at | -
+P11.8.15 | solved | 20 m: 25 mW gives 0.04 V/m at 20 m and a 100 mW permit level 0.09 V/m, over 30 times under the 3 V/m medical devices are tested to (IEC 60601-1-2; calculated). | sim/lab/proof_numbers.py, https://www.tuvsud.com/en-gb/resource-centre/blogs/uk/testing-and-certification-blog/radiated-rf-immunity-testing-for-medical-devices
 P11.8.16 | open | not looked at | -
 P11.8.17 | open | not looked at | -
 P11.8.18 | open | not looked at | -
 P11.8.19 | open | not looked at | -
 P11.8.20 | open | not looked at | -
-P11.9.1 | open | not looked at | -
+P11.9.1 | solved | 20 m: no radar chip was chosen: two software radios (bladeRF) at 1.6 to 4.8 GHz. That 24 to 77 GHz kits do not pass block is our reading, with no number or source. | docs/hardware.md, docs/debate/agents/lynx/radio.md
 P11.9.3 | open | not looked at | -
-P11.9.4 | open | not looked at | -
+P11.9.4 | test | 20 m: no cable between the two units; each radio takes the sender's direct signal as its time and phase reference (calculated, untested). | docs/debate/agents/lynx/split.md
 P11.9.5 | open | not looked at | -
 P11.9.6 | open | not looked at | -
-P11.9.7 | open | not looked at | -
-P11.9.8 | open | not looked at | -
+P11.9.7 | hardware | 20 m: the pole must hold under 0.5 to 1 mm of sideways sway or be measured in two directions (made-up data); the listed light stand is untested in wind. | docs/debate/agents/bat/radio_demand.md
+P11.9.8 | test | 20 m: drones only for walls, later. Correcting drone shake from the echoes alone fails from 2 mm (older method, simulated). Bat's three-ruler method found breathing with 4 cm of shake, on made-up data only and 16 runs. | docs/handover/parts/people.md, docs/debate/agents/bat/shake_method.md
 P11.9.9 | open | not looked at | -
 P11.9.10 | open | not looked at | -
 P11.9.11 | open | not looked at | -
 P11.9.12 | open | not looked at | -
 P11.9.13 | open | not looked at | -
-P11.9.14 | open | not looked at | -
+P11.9.14 | test | 20 m: no clock cable: the direct path between the two boxes is the reference and must be above -81 dBm for 30 s. Calculated: -66 to -78 dBm at 5 to 20 m apart passes; the corner plot layout reads -82 dBm, 1 dB short (noise figure 8 dB). | docs/debate/agents/lynx/split.md
 P11.9.15 | open | not looked at | -
 P11.9.16 | open | not looked at | -
-P11.9.17 | open | not looked at | -
+P11.9.17 | solved | 20 m: per unit: radio 0.36 kg, three antennas 0.6 kg, position parts 0.18 kg, pole 2.15 kg, so about 3.3 kg plus laptop, cables and pads (makers' figures; laptop not weighed). | docs/hardware.md
 P11.9.20 | open | not looked at | -
 P11.10.5 | open | not looked at | -
 P11.10.6 | open | not looked at | -

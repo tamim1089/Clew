@@ -54,3 +54,74 @@ P1.7.7 | weaker | Same figures and same limit as P1.4.13.
 
 # Note
 Ant's rows were not checked by me (Bee did them).
+
+## Seal's 20 m rows, checked for Bat (23:21; outputs seal_far20_rerun.txt, seal_senses_rerun.txt, seal_recheck_out.txt)
+
+P8.7.1 | weaker | recheck: 20 m, reran seal_far20.py: sway leftovers -37/-40 and -17/-20 dB hold; the person at -88 dB is a number typed into the script, not computed there
+P8.7.8 | wrong | recheck: 20 m, my far sums: with 8 MHz tones a walker 3.3 to 14.8 m behind lands inside the house, so range sorting does not separate him; needs 4 MHz tones or finer (otter_far_rows.py, FOLD)
+P8.7.9 | ok | recheck: 20 m, question or test with no new sum; nothing in it contradicts the 20 m setup
+P8.7.11 | ok | recheck: 20 m, question or test with no new sum; nothing in it contradicts the 20 m setup
+P8.7.13 | ok | recheck: 20 m, reran seal_far20.py: -37 to -40 dB at 0.1 mm
+P8.7.17 | weaker | recheck: 20 m, FAR.md: the 20 m is outside the garden wall (street side), not 'the 20 m garden'; the garden is 1.8 to 3.5 m. The car test stands for the street and the garden
+P8.7.18 | weaker | recheck: 20 m, reran seal_senses.py part 6: 2.3 dB one way holds. But there is no '20 m garden' (the 20 m is the street), and the street ground bounce has to cross the garden wall, about 22 dB (otter_far_rows.py)
+P8.9.1 | ok | recheck: 20 m, opened the npz: 2232 places, 401 tones; reran: 238 s, 8 million rays
+P8.9.2 | ok | recheck: 20 m, reran seal_far20.py: 40.2 % against 1.6 % of rays; 8 million x 1.6/40 = 320 thousand
+P8.9.3 | ok | recheck: 20 m, reran seal_far20.py: -14 dB; 3 and 15 patterns, 128 lines
+P8.9.14 | ok | recheck: 20 m, reran seal_far20.py: -14 dB; 3 and 15 patterns, 128 lines
+P9.1.1 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
+P9.1.2 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss; I did not check the 80.6 % source
+P9.1.3 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
+P9.1.4 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
+P9.1.5 | weaker | recheck: 20 m, opened arXiv 1810.10109 table III: idle phone is at least 0.5 packets a second, a floor and not 'about'; the 69 % at 1 a second is one camera heard within 2 m of the building. 'Under 1 a second' for phones is not shown; make it test
+P9.1.6 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
+P9.1.7 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
+P9.1.8 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
+P9.1.9 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
+P9.1.10 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
+P9.1.11 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
+P9.1.12 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
+P9.1.13 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
+P9.1.14 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
+P9.1.15 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
+P9.1.16 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
+P9.1.17 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
+P9.1.18 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
+P9.1.19 | ok | recheck: 20 m, question or test with no new sum; nothing in it contradicts the 20 m setup
+P9.1.20 | ok | recheck: 20 m, reran seal_far20.py: at least 16 dB
+P9.2.1 | ok | recheck: 20 m, reran seal_sums.py: cells 7, 19 and 98 m
+P9.2.2 | ok | recheck: 20 m, reran seal_sums.py: cells 7, 19 and 98 m
+P9.2.3 | ok | recheck: 20 m, reran seal_sums.py: cells 7, 19 and 98 m
+P9.2.6 | ok | recheck: 20 m, by hand: one look every 4 to 12 s cannot follow breathing with a 3 to 5 s period; the script cited has no line for it
+P9.2.7 | ok | recheck: 20 m, reran seal_senses.py part 10: 25 kHz gives 6 km
+P9.2.8 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
+P9.2.13 | wrong | recheck: 20 m, same fold: with 8 MHz tones a vehicle 3.3 to 14.8 m from the radar lands inside the house, range sorting cannot drop it; true only with 4 MHz tones (otter_far_rows.py, FOLD)
+P9.2.17 | ok | recheck: 20 m, read: stays a test; the row has no computed number of its own, so it cannot be counted as solved
+P9.2.18 | ok | recheck: 20 m, read: stays a test; the row has no computed number of its own, so it cannot be counted as solved
+P9.2.19 | ok | recheck: 20 m, read: stays a test; the row has no computed number of its own, so it cannot be counted as solved
+P9.2.20 | ok | recheck: 20 m, question or test with no new sum; nothing in it contradicts the 20 m setup
+P9.3.4 | ok | recheck: 20 m, reran seal_far20.py: hidden below 1.8 to 2.0 m for eyes 1.7 to 3.66 m; matches my own sight line sum
+P9.3.6 | ok | recheck: 20 m, question or test with no new sum; nothing in it contradicts the 20 m setup
+P9.3.7 | ok | recheck: 20 m, reran seal_sums.py and seal_far20.py: 17 dB at 125 Hz, 21 dB less at 22 m, 86 dB; breathing level is seal_senses part 5, levels assumed
+P9.3.11 | ok | recheck: 20 m, reran seal_far20.py: hidden below 1.8 to 2.0 m for eyes 1.7 to 3.66 m; matches my own sight line sum
+P9.3.12 | ok | recheck: 20 m, question or test with no new sum; nothing in it contradicts the 20 m setup
+P9.3.13 | ok | recheck: 20 m, reran seal_sums.py and seal_far20.py: 17 dB at 125 Hz, 21 dB less at 22 m, 86 dB; breathing level is seal_senses part 5, levels assumed
+P9.3.17 | ok | recheck: 20 m, sight line rerun (about 1.9 m on the face); laser paper not opened
+P9.3.19 | ok | recheck: 20 m, reran seal_sums.py and seal_far20.py: 17 dB at 125 Hz, 21 dB less at 22 m, 86 dB; breathing level is seal_senses part 5, levels assumed
+P9.3.20 | ok | recheck: 20 m, reran seal_sums.py and seal_far20.py: 17 dB at 125 Hz, 21 dB less at 22 m, 86 dB; breathing level is seal_senses part 5, levels assumed
+P9.4.1 | ok | recheck: 20 m, reran seal_far20.py: 13.7, 6.9 and 1.5 cm a pixel at 22.1 m
+P9.4.2 | ok | recheck: 20 m, reran seal_senses.py: stripe 0.06 to 1.46 K over parts 9 and 12 (0.001 to 0.005 K in part 3, another model); 2 to 5 pixels at 6.9 cm
+P9.4.3 | ok | recheck: 20 m, reran seal_far20.py: 13.7, 6.9 and 1.5 cm a pixel at 22.1 m
+P9.4.4 | ok | recheck: 20 m, reran seal_far20.py: 13.7, 6.9 and 1.5 cm a pixel at 22.1 m
+P9.4.5 | ok | recheck: 20 m, reran seal_senses.py part 9: 1.36 K step between rooms
+P9.4.7 | ok | recheck: 20 m, sight line rerun (about 1.9 m on the face); laser paper not opened
+P9.4.8 | ok | recheck: 20 m, reran seal_far20.py: 13.7, 6.9 and 1.5 cm a pixel at 22.1 m
+P9.4.12 | ok | recheck: 20 m, sight line rerun (about 1.9 m on the face); laser paper not opened
+P9.4.13 | ok | recheck: 20 m, sight line rerun (about 1.9 m on the face); laser paper not opened
+P9.4.14 | ok | recheck: 20 m, sight line rerun (about 1.9 m on the face); laser paper not opened
+P9.4.15 | weaker | recheck: 20 m, opened ijg article 5078: 4.6 cm needs nadir, oblique and hand taken facade pictures on a two storey building; the abstract gives no shooting distance, so 'our 20 m does not change it' is not shown
+P9.4.16 | ok | recheck: 20 m, read: a shut house shows no lit inner surface; paper not reopened
+P9.4.17 | ok | recheck: 20 m, sight line rerun (about 1.9 m on the face); laser paper not opened
+P9.4.18 | ok | recheck: 20 m, reran seal_senses.py part 10: 82 and 356 dB
+P9.4.19 | ok | recheck: 20 m, sight line rerun (about 1.9 m on the face); laser paper not opened
+P9.4.20 | ok | recheck: 20 m, question or test with no new sum; nothing in it contradicts the 20 m setup
+P9.5.4 | ok | recheck: 20 m, reran seal_far20.py: (22/3)^2 = 54, 3.2 h becomes 172 h

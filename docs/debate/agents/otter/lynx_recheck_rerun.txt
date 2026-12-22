@@ -1,0 +1,18 @@
+row 2.3: 0.34 m over the wall, v 0.45, edge loss 9.8 dB, copy -27 dB (Otter: 15, -32)
+row 2.8: 0.84 m over the wall, v 1.12, edge loss 14.6 dB, copy -32 dB (Otter: 22, -39)
+two equal paths add by 6 dB (one antenna for send and listen)
+blur 27 m, walk 12/20/40 m, cm: [11, 7, 4] | patch 22/33 m: [2.0, 2.5]
+ground extra path cm from 2.5/6 m: [18, 43] | lowest height over wall h 2.3/2.8/6: [1.92, 1.87, 1.54]
+straight ray to a 1 m target at the garden wall (20 m out), from 2.3/2.8/6 m: [1.34, 1.47, 2.3] against wall 1.96
+flat wall 5 m in: against 1 m 13.1 | person 26.1 | inner against outer, spread 13.8
+tone repeat 8/4 MHz m: 18.74 37.47 | folds in house from 3.3 to 14.8 | car 12 m folds to 8.7 | mate 4 m 0.66
+  behind block 3 m : one path -30, both paths -24 dB
+  behind post      : one path -40, both paths -34 dB
+  behind car 3 m   : one path -21, both paths -15 dB
+  behind tank      : one path -29, both paths -23 dB
+  behind mate 4 m  : one path -38, both paths -32 dB
+  behind body .3   : one path -27, both paths -21 dB
+  behind house 15 m: one path -33, both paths -27 dB
+shadow copies open: 1 m2 -14 metal -20 kitchen -11 gas -30 porch -38 post -35 cat -33 pipe 3 cm direct -24 hose direct -28 bush -16 cat direct -17
+reads from face, m: pipe foot 0.14 balcony -0.48 roof edge 0.67 14 deg | spout -0.02 | dish -0.25 | roof tank 5.4
+second round spread 1 m / 20 m: -5.1 -1.2 | down angle 1 m target / ground from 2.5 m: 3.9 9.0 | drone 6 m: 10

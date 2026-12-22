@@ -1,0 +1,33 @@
+PASS LINES (written before any run):
+ - seed 43, table 2^28 and 16e6 rays against base: in every metre of depth from 0.6 to 14.45 m the profile difference is
+   22 dB or more under that window's loudest inner echo: pass. Any metre less than 13 dB under: WRONG SCAN. Between:
+   marginal. (22 dB is 15 dB under the drawing limit, which sits 7 dB under the loudest inner echo.) 4e6 rays is shown,
+   not judged.
+ - one plain wall alone in the scene (west wall without windows or concrete, no ground, no garden walls), straight ahead:
+   the traced echo within 1 dB of the mirror formula (image path, the block's own reflection, free space at 3.2 GHz as the
+   tracer does it). Changed after the dry check: the real facade at 22 m gives -3.5 dB, swinging with frequency, because
+   the 2 m Fresnel zone takes in the concrete beam and the beam to the face passes 0.34 m over the garden wall. The real
+   facade is shown, not judged. The same comparison on the 1 m scan of this wall gives -0.25 dB.
+ - paths: no sender's list full at the first try; the 2^27 table keeps 99 % or more of the paths the 2^28 table keeps.
+Profiles are averaged per pair in power, without focusing, so a difference is if anything overstated. Depth is read with
+wrap-around, because the range profile repeats every c/df = 37.47 m and the house is 45 to 74 m of path away.
+
+
+  base: shares [0.8, 0.5], ray_share 0.8, turns 2
+  traced pole base: 62,337 paths kept, most wanted by one sender 2,382,260, lists full at first try 0, 84.4 s
+  mix 43: shares [0.8, 0.5], ray_share 0.8, turns 2
+  traced pole mix 43: 62,900 paths kept, most wanted by one sender 2,385,514, lists full at first try 0, 49.2 s
+  p80 42: shares [], ray_share 0.8, turns 2
+  traced pole p80 42: 62,336 paths kept, most wanted by one sender 2,382,260, lists full at first try 0, 130.1 s
+  p80 43: shares [], ray_share 0.8, turns 2
+  traced pole p80 43: 62,900 paths kept, most wanted by one sender 2,385,514, lists full at first try 0, 42.6 s
+
+pole: 72 pairs, loudest inner echo -22.9 dB under the face echo, at 6.81 m depth
+  difference from base, dB under the loudest inner echo, per metre of depth
+               face  0.6-1    1-2    2-3    3-4    4-5    5-6    6-7    7-8    8-9   9-10  10-11  11-12  12-13  13-14    14+
+  mix 43        -41    -54    -31    -46    -30    -34    -39    -15    -28    -16    -15    -44    -18    -21    -17    -24   worst -15 -> marginal
+  p80 42       -124   -109    -68    -95   -125   -102   -123    -98   -115   -125   -109   -123   -120   -120   -119   -107   worst -68 -> PASS
+  p80 43        -41    -54    -31    -46    -30    -34    -39    -15    -28    -16    -15    -44    -18    -21    -17    -24   worst -15 -> marginal
+  paths: base 62,337; mix 43 62,900; p80 42 62,336; p80 43 62,900; lists full at first try: 0
+
+whole job 310 s; windows traced: ['pole']

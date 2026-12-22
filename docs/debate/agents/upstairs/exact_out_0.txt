@@ -1,0 +1,89 @@
+exact list, sender 0 (z = 2.3 m), 36 receivers: 4,572 paths, 2,680 need more than 8 interactions (0.0% of all listed power)
+
+42: 6,216 traced paths of this sender; 1,039 are of the listed class, 1,039 of them in the list (100.00% by count, 100.00% by power). Strength traced/listed: median -0.00 dB, 5-95 % -0.12 to +0.00; path length difference median -0.0 mm, 95 % 0.0 mm
+
+43: 6,400 traced paths of this sender; 1,053 are of the listed class, 1,053 of them in the list (100.00% by count, 100.00% by power). Strength traced/listed: median -0.00 dB, 5-95 % -0.09 to +0.00; path length difference median -0.0 mm, 95 % 0.0 mm
+
+42 x2rays: 8,218 traced paths of this sender; 1,254 are of the listed class, 1,254 of them in the list (100.00% by count, 100.00% by power). Strength traced/listed: median -0.00 dB, 5-95 % -0.12 to +0.00; path length difference median -0.0 mm, 95 % 0.0 mm
+
+aim 42: 24,303 traced paths of this sender; 1,628 are of the listed class, 1,627 of them in the list (99.94% by count, 100.00% by power). Strength traced/listed: median -0.00 dB, 5-95 % -0.12 to +0.00; path length difference median -0.0 mm, 95 % 0.0 mm
+  traced paths of the class that the list lacks: 1, strongest -121 dB, e.g.
+    rx 10 T:wall_out_y_0.20 T:stairs R:stairs R:stairs R:stairs T:stairs T:wall_out_y_0.20  points [[8.279999732971191, 2.8399999141693115, 2.0], [8.369999885559082, 2.8499999046325684, 2.0], [8.579999923706055, 2.880000114440918, 2.0]]  -121 dB
+
+aim 43: 24,583 traced paths of this sender; 1,613 are of the listed class, 1,613 of them in the list (100.00% by count, 100.00% by power). Strength traced/listed: median -0.00 dB, 5-95 % -0.16 to +0.00; path length difference median -0.0 mm, 95 % 0.0 mm
+
+share of the listed echo power, per cent, per metre of depth (sum of |a|^2), missed by the runs 'aim 42' and 'aim 43'
+  depth m                            face  .6-1   1-2   2-3   3-4   4-5   5-6   6-7   7-8   8-9  9-10 10-11 11-12 12-13 13-14   14+
+  listed power, dB under best metre    39   -43   -53   -72   -28  -300   -54    -0    -8     0   -16   -25    -3   -38   -14    -5
+  missed by aim 42                      0     0   100   100     0     0   100     1     0     1    12     2     3   100    14     0
+  missed by aim 43                      0     0   100   100     0     0   100     6     0     1    16     2     3   100     7     0
+  missed by both                        0     0   100   100     0     0   100     0     0     1     4     2     3   100     7     0
+    of which over 8 interactions        0     0   100   100     0     0   100     0     0     0     3     2     0   100     0     0
+    of which 8 or fewer (ray luck)      0     0     0     0     0     0     0     0     0     1     1     0     3     0     6     0
+
+coherent range profile, dB under the loudest listed inner echo (at 6.38 m); the drawing limit is -7
+  depth m                            face  .6-1   1-2   2-3   3-4   4-5   5-6   6-7   7-8   8-9  9-10 10-11 11-12 12-13 13-14   14+
+  all listed paths                     41   -41   -48   -69   -27   -83   -49     0    -8    -1    -9   -25    -5   -28   -15    -7
+  missed by both                     -115  -138   -48   -70   -74  -138   -50   -32  -131   -17   -18   -44   -16   -39   -25   -81
+  missed by both, 8 or fewer         -138  -139  -139  -140  -139  -138  -135   -32  -131   -17   -18  -135   -16  -102   -25  -118
+
+share of the listed echo power, per cent, per metre of depth (sum of |a|^2), missed by the runs '42' and '43'
+  depth m                            face  .6-1   1-2   2-3   3-4   4-5   5-6   6-7   7-8   8-9  9-10 10-11 11-12 12-13 13-14   14+
+  listed power, dB under best metre    39   -43   -53   -72   -28  -300   -54    -0    -8     0   -16   -25    -3   -38   -14    -5
+  missed by 42                          0    28   100   100     0     0   100    14     6    35    49   100    31   100    62    30
+  missed by 43                          0     0   100   100     9     0   100    40    30     7    36   100    22   100    27    32
+  missed by both                        0     0   100   100     0     0   100    14     6     6    35   100    16   100    27    30
+    of which over 8 interactions        0     0   100   100     0     0   100     0     0     0     3     2     0   100     0     0
+    of which 8 or fewer (ray luck)      0     0     0     0     0     0     0    14     6     6    32    98    16     0    27    30
+
+coherent range profile, dB under the loudest listed inner echo (at 6.38 m); the drawing limit is -7
+  depth m                            face  .6-1   1-2   2-3   3-4   4-5   5-6   6-7   7-8   8-9  9-10 10-11 11-12 12-13 13-14   14+
+  all listed paths                     41   -41   -48   -69   -27   -83   -49     0    -8    -1    -9   -25    -5   -28   -15    -7
+  missed by both                     -115  -131   -48   -70   -74  -128   -50    -9   -19   -11   -13   -25   -10   -34   -21    -9
+  missed by both, 8 or fewer         -131  -132  -132  -131  -129  -128  -105    -9   -19   -11   -13   -25   -10   -36   -21    -9
+
+chains missed by both 'aim 42' and 'aim 43', by share of the missed power
+  0.6-4 m: 108 paths, 2 chain kinds; the strongest:
+      99 %  wall_in_y_0.10 > wall_in_y_0.10 > wall_out_y_0.20                       6 faces passed,  72 paths, best -165 dB
+       1 %  wall_out_y_0.20 > wall_in_y_0.10 > wall_out_y_0.20                      8 faces passed,  36 paths, best -181 dB
+  6-10 m: 326 paths, 57 chain kinds; the strongest:
+      90 %  wall_in_x_0.10 > ceilings > wall_in_y_0.10                              2 faces passed,   9 paths, best -122 dB
+       3 %  furn_duct_main_1 > slabs > wall_in_y_0.10                               4 faces passed,   1 paths, best -128 dB
+       2 %  furn_door_f_x_cross_0 > ceilings > wall_in_y_0.10                       4 faces passed,   1 paths, best -129 dB
+       1 %  slabs > wall_in_y_0.10 > wall_in_x_0.10                                 6 faces passed,  18 paths, best -144 dB
+       1 %  ceilings > wall_in_y_0.10 > furn_door_f_x_cross_0                       6 faces passed,   2 paths, best -133 dB
+       1 %  wall_in_x_0.10 > slabs > wall_in_y_0.10                                 6 faces passed,  14 paths, best -144 dB
+       1 %  slabs > wall_in_y_0.10 > wall_in_x_0.10                                 4 faces passed,   2 paths, best -138 dB
+       0 %  rc_out_x > wall_in_y_0.10 > slabs                                       6 faces passed,  18 paths, best -146 dB
+  10-14.45 m: 1,209 paths, 188 chain kinds; the strongest:
+      84 %  wall_in_y_0.10 > ceilings > wall_out_x_0.20                             2 faces passed,   2 paths, best -115 dB
+      12 %  wall_in_x_0.10 > ceilings > wall_in_y_0.10                              4 faces passed,  10 paths, best -128 dB
+       1 %  ceilings > wall_in_y_0.10 > wall_in_x_0.10                              6 faces passed,  15 paths, best -144 dB
+       0 %  furn_wardrobe_up > furn_wardrobe_up                                     8 faces passed,  12 paths, best -145 dB
+       0 %  wall_in_x_0.10 > ceilings > wall_in_y_0.10                              6 faces passed,  12 paths, best -144 dB
+       0 %  wall_in_y_0.10 > ceilings > wall_out_x_0.20                             6 faces passed,  16 paths, best -146 dB
+       0 %  ceilings > wall_in_y_0.10 > wall_out_x_0.20                             6 faces passed,  16 paths, best -146 dB
+       0 %  ceilings > wall_in_y_0.10 > wall_in_x_0.10                              4 faces passed,   2 paths, best -138 dB
+
+the same, only paths with 8 interactions or fewer (ray luck)
+  6-10 m: 86 paths, 13 chain kinds; the strongest:
+      94 %  wall_in_x_0.10 > ceilings > wall_in_y_0.10                              2 faces passed,   9 paths, best -122 dB
+       3 %  furn_duct_main_1 > slabs > wall_in_y_0.10                               4 faces passed,   1 paths, best -128 dB
+       2 %  furn_door_f_x_cross_0 > ceilings > wall_in_y_0.10                       4 faces passed,   1 paths, best -129 dB
+       1 %  slabs > wall_in_y_0.10 > wall_in_x_0.10                                 4 faces passed,   2 paths, best -138 dB
+       0 %  wall_in_x_0.10 > slabs > wall_in_y_0.10                                 4 faces passed,   1 paths, best -138 dB
+       0 %  furn_bed_up_1 > wall_in_y_0.10 > wall_in_x_0.10                         5 faces passed,   1 paths, best -281 dB
+       0 %  furn_bed_up_1 > wall_in_y_0.10                                          6 faces passed,  13 paths, best -300 dB
+       0 %  furn_duct_main_1 > wall_in_y_0.10                                       6 faces passed,   3 paths, best -300 dB
+
+known case, the upstairs corner near 6.84 m (inner wall, ceiling, outer wall): 36 listed paths
+  6.6-7.1 m: 36 paths, 6 chain kinds; the strongest:
+      37 %  ceilings > wall_in_y_0.10 > wall_out_x_0.20                             2 faces passed,  14 paths, best -116 dB
+      20 %  ceilings > wall_out_x_0.20 > wall_in_y_0.10                             2 faces passed,   7 paths, best -116 dB
+      19 %  wall_in_y_0.10 > ceilings > wall_out_x_0.20                             2 faces passed,   7 paths, best -116 dB
+      12 %  ceilings > wall_in_y_0.10 > rc_out_x                                    2 faces passed,   4 paths, best -115 dB
+    depth 6.72 to 6.82 m, strength -116 dB per path at the median (-116 to -115); found by '42' for 36, '43' for 18, '42 x2rays' for 27, 'aim 42' for 36, 'aim 43' for 27
+
+left out of the list, share of the traced power of 'aim 42' (edges, scatter, 4 and more bounces, triples on small furniture), per cent per metre
+   face  .6-1   1-2   2-3   3-4   4-5   5-6   6-7   7-8   8-9  9-10 10-11 11-12 12-13 13-14   14+
+     15   100   100   100    95   100   100    99    49    50    22    58     4   100    40    11

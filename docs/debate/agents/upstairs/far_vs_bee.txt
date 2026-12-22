@@ -1,0 +1,4 @@
+street only                | ground 28% (23% to 43%) | upstairs 26% (18% to 36%) | both floors 26% (23% to 29%)
+street + one side (west)   | ground 50% (40% to 75%) | upstairs 47% (36% to 61%) | both floors 46% (39% to 51%)
+all four sides             | ground 79% (69% to 93%) | upstairs 68% (57% to 78%) | both floors 73% (65% to 79%)
+street + best side         | ground 50% (40% to 75%) | upstairs 47% (38% to 61%) | both floors 47% (39% to 52%)

@@ -1,0 +1,4 @@
+Written before the trace with EVEN=1 and 2 turns (seed 42 against 43). Measured before: 1 turn aimed 1.48 dB middle, 5.62 dB for 9 in 10.
+PREDICTED sitting: 0.6 dB (0.3 to 1.1) middle, 2.5 dB (1.5 to 4.0) for 9 in 10; passes about 1 in 2.
+PREDICTED standing: 0.5 dB middle, 2.3 dB for 9 in 10.
+The gate is the frozen one on the sitting echo. Fail = job stops, no number is quoted.

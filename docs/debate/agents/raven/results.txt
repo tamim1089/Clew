@@ -190,3 +190,6 @@ st20 | 10 | /content/clew | FB=20 ROWS="2.3,2.8" NEON_RAYS=8000000 python3 -u si
 ct20 | 10 | /content/clew | STREET=0 FB=20 ROWS="2.3,2.8" NEON_RAYS=8000000 python3 -u sim/lab/raven_behind_card.py G502 front 20 far20_nostreet_fb20
 st10 | 10 | /content/clew | FB=10 ROWS="2.3,2.8" NEON_RAYS=8000000 python3 -u sim/lab/raven_behind_card.py G502 front 20 far20_street_fb10
 st10b | 10 | /content/clew | FB=10 ROWS="2.3,2.8" NEON_RAYS=8000000 python3 -u sim/lab/raven_behind_card.py G502 front 20.5 far205_street_fb10
+
+== added 2026-12-22 23:22, before any street file exists; the frozen street scorer is unchanged ==
+I missed a path: antenna - our face - street house - rear lobe (one front to back, not two). Street house: range 46.1 m, reads 5.6 m behind the face at 8 MHz (near the true wall at 5.55), about -28 dB at FB 20 (-34 to -28), -18 at FB 10. It moves only 0.5 m, not 1.0, between 20 and 20.5 m. So expect a second false line near 5.6 m that my frozen window does not score.

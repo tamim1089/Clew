@@ -1,0 +1,56 @@
+PASS LINES (written before any run):
+ - seed 43, table 2^28 and 16e6 rays against base: in every metre of depth from 0.6 to 14.45 m the profile difference is
+   22 dB or more under that window's loudest inner echo: pass. Any metre less than 13 dB under: WRONG SCAN. Between:
+   marginal. (22 dB is 15 dB under the drawing limit, which sits 7 dB under the loudest inner echo.) 4e6 rays is shown,
+   not judged.
+ - one plain wall alone in the scene (west wall without windows or concrete, no ground, no garden walls), straight ahead:
+   the traced echo within 1 dB of the mirror formula (image path, the block's own reflection, free space at 3.2 GHz as the
+   tracer does it). Changed after the dry check: the real facade at 22 m gives -3.5 dB, swinging with frequency, because
+   the 2 m Fresnel zone takes in the concrete beam and the beam to the face passes 0.34 m over the garden wall. The real
+   facade is shown, not judged. The same comparison on the 1 m scan of this wall gives -0.25 dB.
+ - paths: no sender's list full at the first try; the 2^27 table keeps 99 % or more of the paths the 2^28 table keeps.
+Profiles are averaged per pair in power, without focusing, so a difference is if anything overstated. Depth is read with
+wrap-around, because the range profile repeats every c/df = 37.47 m and the house is 45 to 74 m of path away.
+
+
+  traced plain base: 360 paths kept, most wanted by one sender 216, lists full at first try 0, 12.1 s
+  block reflection: the tracer's table against this script's own, largest gap 0.0000
+one plain wall alone, straight ahead:
+  18 pairs: face reflection seen 0.416, block formula 0.420, difference per tone -0.02 dB (10 to 90 % -1.0 to +1.1) -> PASS
+  traced facade base: 12,031 paths kept, most wanted by one sender 313,874, lists full at first try 0, 19.6 s
+  block reflection: the tracer's table against this script's own, largest gap 0.0000
+the real facade, straight ahead:
+  18 pairs: face reflection seen 0.242, block formula 0.420, difference per tone -3.54 dB (10 to 90 % -10.0 to -1.1) (shown, not judged)
+  traced pole base: 12,804 paths kept, most wanted by one sender 314,944, lists full at first try 0, 4.7 s
+  traced pole seed 43: 12,732 paths kept, most wanted by one sender 309,781, lists full at first try 0, 4.7 s
+  traced pole 4e6 rays: 9,377 paths kept, most wanted by one sender 197,730, lists full at first try 0, 18.0 s
+  traced pole table 2^28: 12,802 paths kept, most wanted by one sender 315,119, lists full at first try 0, 9.1 s
+  traced pole 16e6 rays: 17,352 paths kept, most wanted by one sender 496,501, lists full at first try 0, 21.9 s
+
+pole: 72 pairs, loudest inner echo -27.8 dB under the face echo, at 9.01 m depth
+  difference from base, dB under the loudest inner echo, per metre of depth
+               face  0.6-1    1-2    2-3    3-4    4-5    5-6    6-7    7-8    8-9   9-10  10-11  11-12  12-13  13-14    14+
+  seed 43       -34    -38    -38    -44    -37    -24    -29    -12    -19     -6     -5    -42    -12    -14    -23    -20   worst -5 -> WRONG SCAN
+  4e6 rays      -37    -37    -45     -7    -23    -27    -34    -11    -17     -7     -7    -42    -21    -22    -28    -20   worst -7 -> shown
+  table 2^28   -123   -125   -124   -124   -124   -124   -125   -124    -98   -116   -124   -124   -125   -124   -125   -125   worst -98 -> PASS
+  16e6 rays     -38    -41    -17    -22    -26    -24    -26    -10    -20     -6     -6    -39    -11    -13    -28    -14   worst -6 -> WRONG SCAN
+  paths: base 12,804; seed 43 12,732; 4e6 rays 9,377; table 2^28 12,802; 16e6 rays 17,352; lists full at first try: 0
+  lost to the 2^27 table: -0.02 % of the paths -> PASS
+
+  traced drone base: 2,824 paths kept, most wanted by one sender 211,775, lists full at first try 0, 2.5 s
+  traced drone seed 43: 2,427 paths kept, most wanted by one sender 214,237, lists full at first try 0, 2.4 s
+  traced drone 4e6 rays: 2,040 paths kept, most wanted by one sender 134,787, lists full at first try 0, 6.2 s
+  traced drone table 2^28: 2,824 paths kept, most wanted by one sender 211,835, lists full at first try 0, 6.0 s
+  traced drone 16e6 rays: 3,341 paths kept, most wanted by one sender 340,264, lists full at first try 0, 8.3 s
+
+drone: 18 pairs, loudest inner echo -8.9 dB under the face echo, at 0.81 m depth
+  difference from base, dB under the loudest inner echo, per metre of depth
+               face  0.6-1    1-2    2-3    3-4    4-5    5-6    6-7    7-8    8-9   9-10  10-11  11-12  12-13  13-14    14+
+  seed 43       -71    -16    -26    -49    -40    -30    -44    -14    -16    -34    -28    -26    -52    -41    -47    -67   worst -14 -> marginal
+  4e6 rays      -73    -83    -40    -46    -29    -30    -45    -16    -18    -33    -36    -47    -52    -50    -47    -67   worst -16 -> shown
+  table 2^28   -128   -124   -135   -135   -136   -136   -136   -135   -134   -135   -134   -136   -135   -134   -137   -134   worst -124 -> PASS
+  16e6 rays     -75    -16    -26    -54    -38    -39    -47    -24    -21    -35    -31    -26    -45    -55    -47    -67   worst -16 -> marginal
+  paths: base 2,824; seed 43 2,427; 4e6 rays 2,040; table 2^28 2,824; 16e6 rays 3,341; lists full at first try: 0
+  lost to the 2^27 table: 0.00 % of the paths -> PASS
+
+whole job 127 s; windows traced: ['plain', 'facade', 'pole', 'drone']

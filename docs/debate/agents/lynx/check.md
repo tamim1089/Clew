@@ -63,3 +63,96 @@ P4.10.16 | ok | ran neon_p2_scorer.py pair myself: it runs and uses its own imag
 P4.10.17 | weaker | the two scorers agree on this scan; the second was not written by a person and may share the method
 P4.10.19 | ok | reran crane_controls.py seeds: 0.18 to 0.19 and 0.76
 P4.10.20 | weaker | opened the picture: both doorways are drawn across in part, not one; about 2 m of the long wall is missing
+
+## Otter's 91 far rows (23:22, Lynx). Calculated rows redone in sim/lab/lynx_recheck_otter.py; 'read' means read against the geometry, no new sum. All '21.8 dB garden wall' figures are our drawn block; measured hollow block is 6.7 dB one way at 2.3 GHz (seal/block_2g4.md).
+P1.9.2 | ok | recheck: redid blur 11/7/4 cm
+P1.9.3 | ok | recheck: redid patch 2.0/2.5 m
+P1.9.4 | ok | recheck: 20 m + 2.08 m garden; 'to 23.5' not redone
+P1.9.5 | weaker | recheck: true for walls seen over the garden wall only: the straight ray to a 1 m target is at 1.34 m (2.3 m row) and 1.47 m (2.8 m) at the garden wall, under 1.96, so it pays the wall like the ground path does
+P1.9.7 | weaker | recheck: the person figures (17 dB, 63 dB) come from claude_far_sums.py, whose person line has no garden wall; through it about -10 and 36 dB
+P1.9.11 | ok | recheck: redid patch
+P1.9.12 | ok | recheck: redid 14 dB spread
+P1.9.16 | ok | recheck: redid heights 1.92/1.87/1.54 m; 21.8 dB is our drawn block, Seal measured 6.7 one way at 2.3 GHz
+P1.9.17 | weaker | recheck: the person figures (17 dB, 63 dB) come from claude_far_sums.py, whose person line has no garden wall; through it about -10 and 36 dB
+P1.9.18 | ok | recheck: redid angle
+P1.9.20 | weaker | recheck: garden-wall edge loss put in with the wrong distance: redone (truncated mirror, lynx_recheck_otter.py) 10 dB at row 2.3 and 15 at 2.8, not 15 and 22; copy -27/-32 dB, not -32/-39 (gate -19/-24)
+P1.10.7 | weaker | recheck: the person figures (17 dB, 63 dB) come from claude_far_sums.py, whose person line has no garden wall; through it about -10 and 36 dB
+P1.10.9 | weaker | recheck: garden-wall edge loss put in with the wrong distance: redone (truncated mirror, lynx_recheck_otter.py) 10 dB at row 2.3 and 15 at 2.8, not 15 and 22; copy -27/-32 dB, not -32/-39 (gate -19/-24)
+P1.10.11 | ok | recheck: geometry
+P1.10.18 | weaker | recheck: the person figures (17 dB, 63 dB) come from claude_far_sums.py, whose person line has no garden wall; through it about -10 and 36 dB
+P1.10.20 | ok | recheck: GATES_FAR.md is there
+P2.1.1 | weaker | recheck: garden-wall edge loss put in with the wrong distance: redone (truncated mirror, lynx_recheck_otter.py) 10 dB at row 2.3 and 15 at 2.8, not 15 and 22; copy -27/-32 dB, not -32/-39 (gate -19/-24)
+P2.1.2 | weaker | recheck: garden-wall edge loss put in with the wrong distance: redone (truncated mirror, lynx_recheck_otter.py) 10 dB at row 2.3 and 15 at 2.8, not 15 and 22; copy -27/-32 dB, not -32/-39 (gate -19/-24)
+P2.1.3 | ok | recheck: geometry
+P2.1.5 | weaker | recheck: garden-wall edge loss put in with the wrong distance: redone (truncated mirror, lynx_recheck_otter.py) 10 dB at row 2.3 and 15 at 2.8, not 15 and 22; copy -27/-32 dB, not -32/-39 (gate -19/-24)
+P2.1.6 | weaker | recheck: copy from behind counted once; out by back lobe plus home by front, and the reverse, have the same length, so up to 6 dB stronger (one antenna; 3 to 6 with two)
+P2.1.7 | weaker | recheck: copy from behind counted once; out by back lobe plus home by front, and the reverse, have the same length, so up to 6 dB stronger (one antenna; 3 to 6 with two)
+P2.1.10 | weaker | recheck: level -27 to -47 dB, not -33 to -53 (two paths of the same length); the conclusion, deeper than the house so the outline drops it, holds
+P2.1.11 | weaker | recheck: copy from behind counted once; out by back lobe plus home by front, and the reverse, have the same length, so up to 6 dB stronger (one antenna; 3 to 6 with two)
+P2.1.16 | weaker | recheck: copy from behind counted once; out by back lobe plus home by front, and the reverse, have the same length, so up to 6 dB stronger (one antenna; 3 to 6 with two)
+P2.1.17 | weaker | recheck: copy from behind counted once; out by back lobe plus home by front, and the reverse, have the same length, so up to 6 dB stronger (one antenna; 3 to 6 with two)
+P2.1.18 | weaker | recheck: copy from behind counted once; out by back lobe plus home by front, and the reverse, have the same length, so up to 6 dB stronger (one antenna; 3 to 6 with two)
+P2.1.19 | weaker | recheck: parking warning holds; the copy is -18 dB, not -24 (two paths of the same length)
+P2.1.20 | ok | recheck: redid folds 3.3 to 14.8 m
+P2.2.1 | weaker | recheck: true for walls seen over the garden wall only: the straight ray to a 1 m target is at 1.34 m (2.3 m row) and 1.47 m (2.8 m) at the garden wall, under 1.96, so it pays the wall like the ground path does
+P2.2.3 | ok | recheck: redid the level or depth in lynx_recheck_otter.py
+P2.2.4 | ok | recheck: redid the level or depth in lynx_recheck_otter.py
+P2.2.5 | ok | recheck: redid -24 dB and 0.14 m
+P2.2.7 | ok | recheck: redid the level or depth in lynx_recheck_otter.py
+P2.2.8 | ok | recheck: redid the level or depth in lynx_recheck_otter.py
+P2.2.9 | ok | recheck: redid the level or depth in lynx_recheck_otter.py
+P2.2.10 | ok | recheck: redid the level or depth in lynx_recheck_otter.py
+P2.2.11 | ok | recheck: redid the level or depth in lynx_recheck_otter.py
+P2.2.12 | ok | recheck: redid -28 dB; through the wall -49, not -50
+P2.2.14 | ok | recheck: redid the level or depth in lynx_recheck_otter.py
+P2.2.15 | ok | recheck: redid -11 dB (row says -10)
+P2.2.16 | ok | recheck: redid the level or depth in lynx_recheck_otter.py
+P2.2.17 | ok | recheck: redid the level or depth in lynx_recheck_otter.py
+P2.2.18 | ok | recheck: redid the level or depth in lynx_recheck_otter.py
+P2.2.19 | ok | recheck: arithmetic only; ITU table not opened
+P2.3.3 | weaker | recheck: the -22 / -20 dB figure is in no script or source named in the row
+P2.3.5 | ok | recheck: read against the geometry, no new sum
+P2.3.8 | ok | recheck: redid -0.48 m
+P2.3.9 | ok | recheck: redid the level or depth in lynx_recheck_otter.py
+P2.3.10 | ok | recheck: redid 0.67 m, 14 deg
+P2.3.11 | ok | recheck: redid -0.02 m
+P2.3.12 | ok | recheck: redid the level or depth in lynx_recheck_otter.py
+P2.3.13 | ok | recheck: read against the geometry, no new sum
+P2.3.15 | ok | recheck: redid the level or depth in lynx_recheck_otter.py
+P2.3.16 | ok | recheck: redid -0.25 m
+P2.3.17 | ok | recheck: redid 5.4 m
+P2.3.19 | ok | recheck: redid the level or depth in lynx_recheck_otter.py
+P2.4.1 | weaker | recheck: copy from behind counted once; out by back lobe plus home by front, and the reverse, have the same length, so up to 6 dB stronger (one antenna; 3 to 6 with two)
+P2.4.2 | ok | recheck: read against the geometry, no new sum
+P2.4.3 | weaker | recheck: garden-wall edge loss put in with the wrong distance: redone (truncated mirror, lynx_recheck_otter.py) 10 dB at row 2.3 and 15 at 2.8, not 15 and 22; copy -27/-32 dB, not -32/-39 (gate -19/-24)
+P2.4.4 | ok | recheck: read against the geometry, no new sum
+P2.4.5 | ok | recheck: read against the geometry, no new sum
+P2.4.6 | ok | recheck: read against the geometry, no new sum
+P2.4.9 | ok | recheck: redid repeats 18.74/37.47 m; the agreed 3.7 MHz step gives 40.5 m
+P2.4.10 | weaker | recheck: copy from behind counted once; out by back lobe plus home by front, and the reverse, have the same length, so up to 6 dB stronger (one antenna; 3 to 6 with two)
+P2.4.11 | weaker | recheck: copy from behind counted once; out by back lobe plus home by front, and the reverse, have the same length, so up to 6 dB stronger (one antenna; 3 to 6 with two)
+P2.4.13 | weaker | recheck: the -22 / -20 dB figure is in no script or source named in the row
+P2.4.14 | ok | recheck: redid -5.1 and -1.2 dB
+P2.4.15 | ok | recheck: read against the geometry, no new sum
+P2.4.17 | ok | recheck: read against the geometry, no new sum
+P2.5.1 | ok | recheck: read against the geometry, no new sum
+P2.5.2 | ok | recheck: read against the geometry, no new sum
+P2.5.3 | weaker | recheck: garden-wall edge loss put in with the wrong distance: redone (truncated mirror, lynx_recheck_otter.py) 10 dB at row 2.3 and 15 at 2.8, not 15 and 22; copy -27/-32 dB, not -32/-39 (gate -19/-24)
+P2.5.4 | ok | recheck: read against the geometry, no new sum
+P2.5.7 | ok | recheck: read against the geometry, no new sum
+P2.5.8 | ok | recheck: read against the geometry, no new sum
+P2.5.14 | ok | recheck: read against the geometry, no new sum
+P2.5.17 | ok | recheck: read against the geometry, no new sum
+P2.6.1 | weaker | recheck: copy from behind counted once; out by back lobe plus home by front, and the reverse, have the same length, so up to 6 dB stronger (one antenna; 3 to 6 with two)
+P2.6.2 | weaker | recheck: copy from behind counted once; out by back lobe plus home by front, and the reverse, have the same length, so up to 6 dB stronger (one antenna; 3 to 6 with two)
+P2.6.3 | ok | recheck: read against the geometry, no new sum
+P2.6.4 | ok | recheck: read against the geometry, no new sum
+P2.6.5 | weaker | recheck: copy from behind counted once; out by back lobe plus home by front, and the reverse, have the same length, so up to 6 dB stronger (one antenna; 3 to 6 with two)
+P2.6.9 | weaker | recheck: garden-wall edge loss put in with the wrong distance: redone (truncated mirror, lynx_recheck_otter.py) 10 dB at row 2.3 and 15 at 2.8, not 15 and 22; copy -27/-32 dB, not -32/-39 (gate -19/-24)
+P2.6.10 | ok | recheck: read against the geometry, no new sum
+P2.6.11 | ok | recheck: redid 3.9 and 9.0 deg
+P2.6.12 | ok | recheck: redid angle: about 10 to 13 deg
+P2.6.15 | ok | recheck: read against the geometry, no new sum
+P2.6.16 | ok | recheck: read against the geometry, no new sum
+P2.6.17 | ok | recheck: read against the geometry, no new sum
+P2.6.20 | ok | recheck: read against the geometry, no new sum

@@ -19,3 +19,5 @@ things_join30.py (0.3 m gate plus 2.3 m row alone), written before the first G50
 3b7989cc8a785177d4596f4dc2c4b5f6bd571d63316cc522acc9839eac66938f  sim/lab/things_join30.py
 beaver_join.py (rules frozen from damaged TRUE walls only, before any far piece was joined; Crane's G502 west wall score was read after the last code change), 2026-12-22 23:07:38:
 fc0e780b520bf42f0d62a9dca61d8a31e706abba58df69aa794fda9554e27bde  sim/lab/beaver_join.py
+4fc27235b07d104c984beb473d0b06c6a00779dfda1fe123c2a43791d895b2b1  docs/debate/agents/things/far_join_pred.md
+dd9170c5cf8ec8fc15fe3247e219a54aa015217a281e7c78a726e0df2c4f766b  docs/debate/agents/things/far_join_pred.md  (23:23:44, wording only: which files were on disk; guesses unchanged)

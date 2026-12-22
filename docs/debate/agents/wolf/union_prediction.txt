@@ -1,0 +1,5 @@
+Written before the union trace (seed 42 against 43, sitting echo, 8 million rays aimed). 1 turn measured: 1.48 dB middle, 5.62 dB for 9 in 10.
+PREDICTED 2 turns: 0.8 dB (0.5 to 1.2) middle, 3.5 dB (2.5 to 4.5) for 9 in 10 -> fails the 3 dB line.
+PREDICTED 4 turns: 0.4 dB (0.2 to 0.8) middle, 2.0 dB (1.2 to 3.5) for 9 in 10 -> passes, about 3 in 4.
+If 4 turns fails, the cause is not missing chains alone; no number is quoted.
+Main case, both units toward one end (one place each), 25 mW, 8 min, 6 m, predicted found standing .60, sitting .20, lying .10; false marks 2 to 4 a house (two places make a poor picture).

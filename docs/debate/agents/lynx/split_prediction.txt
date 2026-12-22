@@ -1,0 +1,5 @@
+Written 2026-12-22 23:20:55 before opening any level in Wolf's far paths (lynx).
+Test on slim_G501/G503 (not converged, rays differ by 2 dB): one-way power from each unit place to the 8 chest points, row 2.8 m.
+1. Corner pair (one unit front, one unit side) against one front unit alone: person echo within 3 dB in the middle of all pairs and spots; single spots spread by 10 dB or more.
+2. Front pair with halfway point past the house end: Wolf's places cannot give it (front places at x -0.5, 7.5, 15.5).
+3. Wall echo: cannot be tested, the file holds only paths to bodies.

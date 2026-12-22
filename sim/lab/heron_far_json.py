@@ -1,12 +1,14 @@
 """Scans from 20 m (raw_hollow_<house>_<side>_far20_<tag>.npz) to the view JSON that app/live.html is built from. Simulated.
 One command, any house the villa model knows:
     python3 sim/lab/heron_far_json.py results/neon/raw_hollow_G502_*_far20_*.npz --page app/live.html
+Beside the true plan: sim/lab/heron_truth_page.py (takes the same files).
 Writes docs/debate/agents/heron/far/view_<house>_far20.json (and the page, with --page). Each step runs through slot.sh
 (one core, 90 s) and is kept, so a second run only does what is new.
 
-Walls: Claude's frozen rule (rule A) on Crane's far maps (crane_far_score.one), opposite sides joined by Lynx's rule.
-Furniture: Fox's frozen fox_far.side_boxes, west and east files only (that is what it was written for).
-Doors: Mole's frozen mole_far.py, the runs of cells it calls doorway.
+Walls: Crane's frozen rule C (crane_far_c.py) on his far maps; floor "not known" unless a low or drone file says
+(his floor rule is not judged here yet). Pieces on one line less than 1 m apart are one wall; the gap is kept as "gaps".
+Furniture: Fox's frozen fox_far_w.side_boxes (his rule with the range repeat wrapped), west and east files only (that is what it was written for).
+Doors: none. Mole's frozen far rule died on its own kill line (mole/far_score_west.txt), so it is not run.
 People: only from a 20 m people file, {docs/debate/agents/wolf or crow, results/neon}/people_marks_<house>_far20.json.
 The true plan is never read into the JSON; only the house's size and garden depths are."""
 import sys, os, re, json, glob, time, argparse, subprocess
@@ -15,7 +17,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 SCR = "/tmp/claude-1000/s/314614984985/scratchpad"                    # crane_far_score and mole_far keep files here
 OUT = "docs/debate/agents/heron/far"
 NAME = re.compile(r"raw_hollow_(\w+?)_(west|east|front|back)_far20_(\w+)\.npz$")
-FLOOR_OF = {"pole": "ground", "low": "ground", "drone": "upstairs"}   # a flat wall mirrors back only at the antenna's height
 
 
 def house_of(villa):
@@ -25,69 +26,80 @@ def house_of(villa):
     return 15.0, round(float(V.OUT["depth"]), 2), {k: round(float(v), 2) for k, v in V.GAPS.items()}
 
 
+NEAR = 1.2                                                            # the outer wall's own echo: nothing is read closer behind it
+
+
 # ---------------------------------------------------------------- steps, each its own process under slot.sh
 def step_walls(path, to):
-    villa, side, _ = NAME.search(path).groups(); os.environ.update(HARD="1"); sys.path[:0] = ["sim", "sim/lab"]
-    import numpy as np, crane_far_score as F
-    u, dv, deep, flip, A0, _, z0, g = F.one(path, villa, side)
-    np.savez_compressed(to, u=u, v=dv, A=A0, flip=flip, late=z0)
+    """Rule C's marks. Built from crane_far_score.one and crane_far_c.lines; their load() is not used because it reads the plan."""
+    villa, side, tag = NAME.search(path).groups(); os.environ.update(HARD="1"); sys.path[:0] = ["sim", "sim/lab"]
+    his = f"docs/debate/agents/crane/far_marks_{villa}_{side}_{tag}.json"
+    if os.path.exists(his) and os.path.getmtime(his) > os.path.getmtime(path):      # Crane's own marks, if newer than the scan
+        deep = house_of(villa)[1] if side == "back" else 15.0
+        json.dump([[round(deep - m["depth"], 2) if side in ("east", "back") else m["depth"], m["u0"], m["u1"]] for m in json.load(open(his))], open(to, "w"))
+        return
+    import numpy as np, hashlib, crane_far_score as F, crane_far_c as R
+    assert hashlib.sha256(open("sim/lab/crane_far_c.py", "rb").read()).hexdigest()[:16] == "09fa4ab3cf182ec5", "rule C has changed since it was frozen"
+    u, v, deep, flip, A0, Az, z0, g = F.one(path, villa, side)
+    q = dict(u=u, v=v, deep=deep, flip=flip, A0=A0, Az=Az, g=g, gap=float(np.load(path)["dist"]) - R.STAND)
+    runs = []
+    for k, p in sorted((int(k), float(p)) for k, p in R.lines(q, "C")):      # p: metres from the west or front face
+        r = next((r for r in runs if 0 < k - r[-1][0] <= 2 and abs(p - r[-1][1]) <= .1), None)
+        if r:
+            r.append((k, p))
+        else:
+            runs.append([(k, p)])
+    json.dump([[round(float(np.median([p for _, p in r])), 2), round(float(u[r[0][0]] - .05), 2), round(float(u[r[-1][0]] + .05), 2)] for r in runs], open(to, "w"))
 
 
 def step_boxes(path, to):
-    """fox_far.py run up to its own scoring part, for one side."""
+    """fox_far_w.py run up to its own scoring part, for one side."""
     villa, side, tag = NAME.search(path).groups(); os.environ.update(HARD="1", VILLA=villa); sys.path[:0] = ["sim", "sim/lab"]
-    code = open("sim/lab/fox_far.py").read().split("\ndef hits(")[0]
+    code = open("sim/lab/fox_far_w.py").read().split("\ndef hits(")[0]
     sys.argv = ["fox_far.py", villa, "far20_" + tag]
-    ns = {"__file__": os.path.abspath("sim/lab/fox_far.py"), "__name__": "fox_far"}; exec(compile(code, "fox_far", "exec"), ns)
+    ns = {"__file__": os.path.abspath("sim/lab/fox_far_w.py"), "__name__": "fox_far_w"}; exec(compile(code, "fox_far_w", "exec"), ns)
     json.dump(ns["side_boxes"](side), open(to, "w"))
-
-
-def step_doors(path, to):
-    villa, side, _ = NAME.search(path).groups()
-    calls = f"{SCR}/molefar/{villa}_{side}_calls.json"
-    for f in glob.glob(f"{SCR}/molefar/{villa}_{side}_far20_*.npz"):   # his image cache does not look at dates
-        os.remove(f)
-    subprocess.run([sys.executable, "sim/lab/mole_far.py", "run", villa, side], env=dict(os.environ, HARD="1"), check=True)
-    open(to, "w").write(open(calls).read())
 
 
 def step_merge(villa, work, out, note, files):
     W, D, gaps = house_of(villa)
-    import numpy as np, claude_wall_rule as R, crane_controls as C, lynx_merge as J
+    import numpy as np
     floors = {n: dict(walls=[], boxes=[], doors=[], people=[], axes=set()) for n in ("ground", "upstairs")}
-    groups = {}
+    marks = []                                        # [across, depth, from, to, tag, side]; across: the wall runs left to right
     for f in files:
         _, side, tag = NAME.search(f).groups()
-        groups.setdefault((FLOOR_OF.get(tag, "floor not known"), tag, side in ("front", "back")), {})[side] = f
-    lines = {}
-    for (floor, tag, across), sides in sorted(groups.items()):        # across: walls that run left to right, seen from front and back
-        near, far = ("front", "back") if across else ("west", "east")
-        q = {s: np.load(f"{work}/walls_{os.path.basename(f)}") for s, f in sides.items()}
-        one = next(iter(q.values())); none = np.full(one["A"].shape, -999.)
-        A, B = (q[near]["A"] if near in q else none), (q[far]["A"] if far in q else none)
-        _, M = R.draw(one["u"], one["v"], A, B)
-        i, j = np.nonzero(C.on_at(np.maximum(A, B), R.draw(one["u"], one["v"], A, B)[0]))
-        u = one["u"]
-        for n, side in enumerate((near, far)):
-            runs = []
-            for k, p in sorted((int(k), float(p)) for (k, p), a, b in zip(M, i, j) if int(A[a, b] < B[a, b]) == n):
-                for r in runs:
-                    if 0 < k - r[-1][0] <= 2 and abs(p - r[-1][1]) <= .1:
-                        r.append((k, p)); break
-                else:
-                    runs.append([(k, p)])
-            lines.setdefault((floor, across), []).extend(
-                (side, round(float(np.median([p for _, p in r])), 2), round(float(u[r[0][0]] - .05), 2), round(float(u[r[-1][0]] + .05), 2)) for r in runs)
-    for (floor, across), got in lines.items():
-        dst = floors["upstairs" if floor == "upstairs" else "ground"]
-        dst["axes"].add(across)
-        for _, at, a, b in J.join(got):
-            ends = ([a, at], [b, at]) if across else ([at, a], [at, b])
-            dst["walls"].append({"from": ends[0], "to": ends[1], "sure": "maybe", "floor": floor})
-    for (floor, tag, across) in groups:                                # a group that drew nothing was still looked at
-        floors["upstairs" if floor == "upstairs" else "ground"]["axes"].add(across)
+        across = side in ("front", "back")
+        end = D if across else W                      # Crane: nothing nearer than 1.2 m behind the face that was looked at
+        marks += [[across, d, a, b, tag, side] for d, a, b in json.load(open(f"{work}/wallsC_{os.path.basename(f)}.json"))
+                  if (end - d if side in ("east", "back") else d) >= NEAR]
+        floors["ground"]["axes"].add(across)
+    def floor_of(m):                                  # Crane: low rows only say ground, drone rows only say upstairs
+        seen = {t.split("_")[0] for x, d, a, b, t, sd in marks if sd == m[5] and abs(d - m[1]) <= .2 and min(b, m[3]) - max(a, m[2]) > 0}
+        return "ground" if "low" in seen and "drone" not in seen else "upstairs" if "drone" in seen and "low" not in seen else "floor not known"
+    joined = []                                       # pieces on one line, less than 1 m apart, are one wall; the gap is kept
+    for m in sorted(marks, key=lambda m: (m[0], floor_of(m) == "upstairs", m[1], m[2])):
+        fl = floor_of(m)
+        for w in joined:
+            if w["across"] == m[0] and w["floor"] == fl and abs(w["depth"] - m[1]) <= .2 and m[2] - w["b"] < 1.0 and w["a"] - m[3] < 1.0:
+                if m[2] > w["b"]:
+                    w["gaps"].append((w["b"], m[2]))
+                if m[3] < w["a"]:
+                    w["gaps"].append((m[3], w["a"]))
+                w["two"] = w["two"] or (m[4] not in w["tags"] and min(w["b"], m[3]) > max(w["a"], m[2]))
+                w["a"], w["b"] = min(w["a"], m[2]), max(w["b"], m[3]); w["tags"].add(m[4])
+                break
+        else:
+            joined.append(dict(across=m[0], depth=m[1], a=m[2], b=m[3], floor=fl, tags={m[4]}, two=False, gaps=[]))
+    def ends(across, d, a, b):
+        return ([a, d], [b, d]) if across else ([d, a], [d, b])
+    for w in joined:
+        x, y = ends(w["across"], w["depth"], w["a"], w["b"])
+        dst = floors["upstairs" if w["floor"] == "upstairs" else "ground"]
+        dst["axes"].add(w["across"])
+        dst["walls"].append({"from": x, "to": y, "sure": "maybe", "floor": w["floor"], "two": w["two"],
+                             "gaps": [list(ends(w["across"], w["depth"], round(a, 2), round(b, 2))) for a, b in w["gaps"]]})
 
-    ran = dict(furniture=False, doors=False, people=False)
+    ran = dict(furniture=False, people=False)
     ground = floors["ground"]
     for f in files:
         _, side, tag = NAME.search(f).groups()
@@ -99,21 +111,6 @@ def step_merge(villa, work, out, note, files):
             for q in json.load(open(b)):
                 x = q["d"] if side == "west" else W - q["d"] - .5
                 ground["boxes"].append(dict(x=round(x, 2), y=round(q["a"], 2), w=.5, d=round(max(q["b"] - q["a"], .25), 2), sure="maybe"))
-        c = f"{work}/doors_{os.path.basename(f)}.json"
-        if os.path.exists(c):
-            ran["doors"] = True
-            runs = []
-            for depth, along, call in json.load(open(c)):
-                if call != "door":
-                    continue
-                if runs and runs[-1][0] == depth and along - runs[-1][2] <= .31:
-                    runs[-1][2] = along
-                else:
-                    runs.append([depth, along, along])
-            for depth, a, b in runs:
-                at = depth if side in ("west", "front") else (W - depth if side == "east" else D - depth)
-                ends = ([a - .15, at], [b + .15, at]) if side in ("front", "back") else ([at, a - .15], [at, b + .15])
-                ground["doors"].append({"from": [round(v, 2) for v in ends[0]], "to": [round(v, 2) for v in ends[1]], "sure": "maybe"})
     people_file = next((p for d in ("docs/debate/agents/wolf", "docs/debate/agents/crow", "results/neon")
                         for p in [f"{d}/people_marks_{villa}_far20.json"] if os.path.exists(p)), None)
     if people_file:
@@ -128,10 +125,31 @@ def step_merge(villa, work, out, note, files):
     counts = [len(json.load(open(p))) for f in files for p in [f"{work}/boxes_{os.path.basename(f)}.json"] if os.path.exists(p)]
     if counts and max(counts) > 40:
         noisy, ground["boxes"], ran["furniture"] = sum(counts), [], False
-        note += f" Furniture: not found at 20 m (the rule fired {noisy} times, so nothing is drawn)."
-    # no door outside the house (size only)
-    inside = [q for q in ground["doors"] if all(0 <= x <= W and 0 <= y <= D for x, y in (q["from"], q["to"]))]
-    outside, ground["doors"] = len(ground["doors"]) - len(inside), inside
+    # where each unit walked, from the antenna positions in the scans (lowest rows first)
+    walks = {}
+    for f in sorted(files, key=lambda f: not NAME.search(f).group(3).startswith("pole")):
+        side = NAME.search(f).group(2)
+        if side not in walks:
+            q = np.load(f); walks[side] = dict(side=side, **{"from": round(float(q["tx"][:, 0].min()), 2), "to": round(float(q["tx"][:, 0].max()), 2), "dist": round(float(q["dist"]), 2)})
+    # rule C drops every echo within 0.25 m of one and two garden depths behind the face, so a wall of that direction there is never drawn.
+    # Lines are drawn 0.15 m nearer than the echo, so the lost wall positions run from 0.40 m short of a copy to 0.25 m past it.
+    lost = {}
+    for side, w in walks.items():
+        g = w["dist"] - 20.0
+        iv = [(0.0, NEAR)] + [(k * g - .40, k * g + .25) for k in (1, 2)]
+        if side in ("east", "back"):
+            end = W if side == "east" else D
+            iv = [(end - b, end - a) for a, b in iv]
+        lost.setdefault(side in ("front", "back"), []).append(iv)
+    blind = []
+    for across, per_side in lost.items():
+        both = per_side[0]                      # lost only where every side that looked in this direction lost it
+        for other in per_side[1:]:
+            both = [(max(a, c), min(b, d)) for a, b in both for c, d in other if min(b, d) > max(a, c)]
+        for a, b in both:
+            a, b = round(max(a, 0), 2), round(min(b, D if across else W), 2)
+            if b > a:
+                blind.append(dict(x=0, y=a, w=W, d=round(b - a, 2), across=True) if across else dict(x=a, y=0, w=round(b - a, 2), d=D, across=False))
     out_floors, not_found = {}, []
     for name, f in floors.items():
         on = bool(f["axes"]) or f.get("people_searched", False)
@@ -140,11 +158,13 @@ def step_merge(villa, work, out, note, files):
         axes = f["axes"]
         sx, sy = (.5 if True in axes else .6), (.5 if False in axes else .6)        # no rule reads the outer strip
         out_floors[name] = dict(searched=True, walls_searched=bool(axes), walls=f["walls"], boxes=f["boxes"], doors=f["doors"], people=f["people"],
-                                boxes_searched=name == "ground" and ran["furniture"], doors_searched=name == "ground" and ran["doors"],
+                                boxes_searched=name == "ground" and ran["furniture"], doors_searched=False,
                                 people_searched=f.get("people_searched", False),
                                 not_searched=[dict(x=0, y=0, w=W, d=sy), dict(x=0, y=round(D - sy, 2), w=W, d=sy),
                                               dict(x=0, y=0, w=sx, d=D), dict(x=W - sx, y=0, w=sx, d=D)])
     g = out_floors["ground"]
+    if g.get("searched"):
+        g["blind"] = blind
     if g.get("searched"):
         not_found = [k for k, flag, item in (("walls", "walls_searched", "walls"), ("furniture", "boxes_searched", "boxes"),
                                              ("doors", "doors_searched", "doors"), ("people", "people_searched", "people")) if g[flag] and not g[item]]
@@ -152,13 +172,13 @@ def step_merge(villa, work, out, note, files):
     tag = "PRACTICE house" if villa in ("G502", "G503", "G504") else "no setting was tuned on this house"
     one_way = [] if len({s in ("front", "back") for s in sides}) == 2 else ["walls in one direction only"]
     view = dict(status="simulated", dist=20, scanned_at=time.strftime("%H:%M", time.localtime(max(os.path.getmtime(f) for f in files))) + f" ({villa}: {tag})",
-                house=dict(width=W, depth=D), gaps=gaps, floors=out_floors, garden=dict(searched=False, items=[]),
-                sides=sides, not_looked=one_way, not_found={k: "not found at 20 m" for k in not_found + (["furniture"] if noisy else [])},
-                dropped=dict(furniture_marks=noisy, doors_outside_house=outside), note=note)
+                house=dict(width=W, depth=D), gaps=gaps, floors=out_floors, garden=dict(searched=False, items=[]), walks=list(walks.values()),
+                sides=sides, not_looked=one_way, redo=any(not f.endswith("_aim.npz") for f in files), not_found={k: "not found at 20 m" for k in not_found + ["doors"] + (["furniture"] if noisy else [])},
+                dropped=dict(furniture_marks=noisy), note=note + " Doors: not found at 20 m (the door rule failed its test).")
     json.dump(view, open(out, "w"), indent=1)
     for name, f in out_floors.items():
         print(name, {k: len(f[k]) for k in ("walls", "boxes", "doors", "people")} | {k: f[k] for k in ("walls_searched", "boxes_searched", "doors_searched", "people_searched")} if f["searched"] else "not searched")
-    print("not drawn: furniture marks", noisy, "| doors outside the house", outside)
+    print("not drawn: furniture marks", noisy, "| doors: rule failed its test")
     print("not found at 20 m:", not_found or "-", "| people file:", people_file or "none, so people are 'not looked for'", "->", out)
 
 
@@ -174,17 +194,21 @@ def slot(*args, log):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("files", nargs="+"); ap.add_argument("--page", help="also build app/live.html's copy here")
-    ap.add_argument("--note", default="From 20 m no wall or door rule has passed its test yet, so a line or a door may be false.")
+    ap.add_argument("--note", default="From 20 m some lines may be false.")
     a = ap.parse_args()
     os.chdir(ROOT)
     houses = {}
     for f in a.files:
         m = NAME.search(f)
-        if m and os.path.exists(f):
+        if m and os.path.exists(f) and re.fullmatch(r"(pole|low|drone|high)(_aim)?|pole_fine", m.group(3)):      # test files (pole_even and the like) are not used
             houses.setdefault(m.group(1), []).append(f)
         else:
-            print("skipped, not a far20 scan:", f)
+            print("skipped (not a far20 scan of a known kind):", f)
     assert houses, "no far20 files given"
+    for villa, files in houses.items():          # aimed-ray files replace every older file of their side; else 4 MHz (pole_fine) replaces pole
+        aimed = {NAME.search(f).group(2) for f in files if f.endswith("_aim.npz")}
+        houses[villa] = [f for f in files if (f.endswith("_aim.npz") or NAME.search(f).group(2) not in aimed)
+                         and not (f.endswith("_far20_pole.npz") and f.replace("_pole.npz", "_pole_fine.npz") in files)]
     assert not any(re.fullmatch(r"G4(0\d|[1-3]\d|40)", h) for h in houses), "G401 to G440 are the final exam and are not opened here"
     assert a.page is None or len(houses) == 1, "--page takes one house at a time"
     for villa, files in houses.items():
@@ -192,9 +216,7 @@ def main():
         with open(f"{work}/log.txt", "w") as log:
             for f in sorted(files):
                 _, side, tag = NAME.search(f).groups()
-                steps = [("walls", f"{work}/walls_{os.path.basename(f)}")]
-                if tag == "pole":
-                    steps.append(("doors", f"{work}/doors_{os.path.basename(f)}.json"))
+                steps = [("walls", f"{work}/wallsC_{os.path.basename(f)}.json")]
                 if tag != "drone":
                     if side in ("west", "east"):
                         steps.append(("boxes", f"{work}/boxes_{os.path.basename(f)}.json"))
@@ -222,6 +244,6 @@ if __name__ == "__main__":
         if kind == "merge":
             step_merge(rest[0], rest[1], rest[2], rest[3], rest[4:])
         else:
-            dict(walls=step_walls, boxes=step_boxes, doors=step_doors)[kind](*rest)
+            dict(walls=step_walls, boxes=step_boxes)[kind](*rest)
     else:
         main()

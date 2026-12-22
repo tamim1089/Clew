@@ -3,10 +3,13 @@ Selftest on made-up paths: python sim/fast_sum.py"""
 import numpy as np
 
 
+LAGS = 5 * int(__import__("os").environ.get("UNION", "1")) + 1      # neighbours in delay to compare with; the same path comes once per turn (UNION in walk_hollow.py)
+
+
 def keep_first(pair, tau, inter, objects, verts, c0=299792458.0):
     """drop_copies for all pairs together. pair, tau (path,), inter and objects (depth, path), verts (depth, path, 3); pair is sorted. Returns the kept path numbers, in order."""
     o = np.lexsort((np.arange(len(tau)), tau, pair)); p, t = pair[o], tau[o]; keep = np.ones(len(o), bool)
-    for lag in range(1, 6):
+    for lag in range(1, LAGS):
         if len(o) <= lag: break
         q = np.flatnonzero((p[lag:] == p[:-lag]) & (np.abs(t[lag:] - t[:-lag]) * c0 < 1e-4))       # only these few need the slow comparison
         if not len(q): continue
@@ -14,6 +17,24 @@ def keep_first(pair, tau, inter, objects, verts, c0=299792458.0):
         same = (ia == inter[:, b]).all(0) & ((objects[:, a] == objects[:, b]) | off).all(0) & ((np.abs(verts[:, a] - verts[:, b]).max(-1) < 5e-3) | off).all(0)
         keep[q[same] + lag] = False
     return np.sort(o[keep])
+
+
+def drop_repeats(tau, valid, inter, verts, objects, prims, c0=299792458.0):
+    """The same window traced several times and joined: switches off every path that was there before. tau, valid (rx, tx, path); inter, objects, prims (depth, rx, tx, path); verts (..., 3).
+    Same path: same pair, kinds and surfaces in order (at an edge, inter 8, also the same face: two rims of a box corner are two paths), length within 0.1 mm, every point within 5 mm."""
+    i, j, k = np.nonzero(valid); at = (i, j, k)
+    if not len(i): return valid
+    h = (i * valid.shape[1] + j).astype(np.uint64); M = np.uint64(0x9E3779B97F4A7C15)
+    for d in range(len(inter)):
+        n = inter[d][at].astype(np.int64); on = n != 0; c = np.where(on, n + 16 * (objects[d][at].astype(np.int64) + 2) + (1 << 24) * np.where(n == 8, prims[d][at].astype(np.int64) // 2 + 1, 0), 0)
+        h = (h ^ (h >> np.uint64(29))) * M + c.astype(np.uint64)
+    L = tau[at].astype(float) * c0; o = np.lexsort((L, h)); h, L = h[o], L[o]; i, j, k = i[o], j[o], k[o]; drop = np.zeros(len(o), bool)
+    for lag in range(1, len(o)):
+        q = np.flatnonzero((h[lag:] == h[:-lag]) & (L[lag:] - L[:-lag] < 1e-4))
+        if not len(q): break
+        x, y = q, q + lag; off = inter[:, i[x], j[x], k[x]] == 0
+        drop[y[((np.abs(verts[:, i[x], j[x], k[x]] - verts[:, i[y], j[y], k[y]]).max(-1) < 5e-3) | off).all(0)]] = True
+    valid = valid.copy(); valid[i[drop], j[drop], k[drop]] = False; return valid
 
 
 def tone_sums(pair, a, t, freqs, fc, block=20):

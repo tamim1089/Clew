@@ -1,0 +1,4 @@
+G503 front pole A: shown 0.19 of 34.6 m, wrong 0.79 of 31.3 m | walls moved 1.0 m 0.05, 2.5 m 0.00 | walls cut: 24.0 m drawn
+G503 front pole B: shown 0.21 of 34.6 m, wrong 0.80 of 35.5 m | walls moved 1.0 m 0.05, 2.5 m 0.00 | walls cut: 19.0 m drawn
+G503 front pole C: shown 0.18 of 34.6 m, wrong 0.73 of 24.0 m | walls moved 1.0 m 0.05, 2.5 m 0.00 | walls cut: 10.4 m drawn
+10 marks -> docs/debate/agents/crane/far_marks_G503_front_pole.json

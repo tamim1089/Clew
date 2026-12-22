@@ -21,3 +21,6 @@ With the true plan taken out, the winner will have at most 3 m more street-facin
 ## Second unit, or 8 to 10 m up (calculated)
 - Height does not help side walls: from square 54 degrees at least at 2.3 m, 55 at 8 m, 56 at 10 m.
 - A second unit on the street line adds no single mirror echo off a side wall: that bounce keeps the ray going into the house, so it never returns to the street without a second bounce (a corner or a back wall). A unit on a side (neighbour's ground, corner plot) is what adds side walls.
+
+## Two boxes on a row of villas: prediction, written before the sum (23:20)
+The neighbour's front wall mirrors as hard as ours, so "halfway point past the house end" dies on a row (within 3 dB). Halfway point opposite the gap between two houses: front echo 10 to 20 dB down. A tilt: no gain.

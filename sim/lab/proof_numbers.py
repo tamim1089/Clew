@@ -27,3 +27,17 @@ for p, d in ((1e-6, .3), (25e-3, .3), (25e-3, 1.0)):
 
 # Walls on a real floor plan, if walls behind walls stay unseen: G502 share seen (first walls) times first-in-line share
 print("real plan estimate of wall share shown:", [round(.75 * f, 2) for f in (.47, .68)])
+
+print("\n--- 20 m stand-off (rows that start '20 m:' in proof/items.md) ---")
+# air: out and back to a room about 50 m
+for a, b, name in (((30, .5), (45, .5), "30 to 45 C"), ((35, .2), (35, .8), "20 to 80 % humidity")):
+    d = abs(path_mm(*b, metres=50) - path_mm(*a, metres=50)); print(f"air, 50 m path, {name}: {d:.1f} mm = {360 * d / (C / 3.2e9 * 1000):.0f} degrees at 3.2 GHz")
+g = math.atan((2.8 + 1.0) / 24.0); print(f"ground seen at {math.degrees(g):.0f} degrees; 5 mm loses {ament(.005, 4.8e9, math.sin(g)):.1f} dB, 2 cm loses {ament(.02, 4.8e9, math.sin(g)):.1f} dB")
+# garden wall of height H, 20 m in front of the antenna (height h); the house face gap metres behind it is hidden below z
+for name, H, gap in (("G501", 2.567, 3.11), ("G502", 1.959, 1.82), ("G503", 2.275, 2.39), ("G504", 2.644, 3.70), ("4 m wall", 4.0, 2.5)):
+    print(f"{name}: face hidden below {H + (H - 2.8) * gap / 20:.2f} m from a 2.8 m pole")
+print(f"height to see 1 m up the face over a 4 m wall, gap 2.5 m: {4 + (4 - 1) * 20 / 2.5:.0f} m")
+print(f"35 degree beam at 22 m: {2 * 22 * math.tan(math.radians(17.5)):.0f} m wide")
+for p in (25e-3, 100e-3):
+    print(f"{p * 1000:g} mW e.i.r.p. at 20 m: {math.sqrt(30 * p) / 20:.3f} V/m, {3 / (math.sqrt(30 * p) / 20):.0f} times under 3 V/m")
+print(f"depth cell {C / (2 * 3.2e9) * 100:.1f} cm; sideways {C / 3.2e9 * 27 / (2 * 15) * 100:.1f} cm at 27 m after a 15 m walk")

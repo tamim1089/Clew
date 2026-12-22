@@ -1,0 +1,15 @@
+  ground g_y_step     at   8.75 m: no line in the window (3 own lanes)
+  ground g_y_street0  at  13.37 m:  39 lanes | depth 2.3 m  13.49, 2.8 m  13.49, lower minus upper -0.002 (quarter to three quarters -0.033 to +0.026) | level -28 / -35 dB
+  up     f_y_street0  at   6.26 m:  54 lanes | depth 2.3 m   6.65, 2.8 m   6.57, lower minus upper +0.069 (quarter to three quarters +0.063 to +0.081) | level -28 / -34 dB
+  up     f_y_street1  at  12.02 m: no line in the window (45 own lanes)
+  up     f_y_street2  at   9.42 m: no line in the window (54 own lanes)
+  up     f_y_back0    at   5.97 m:  35 lanes | depth 2.3 m   6.35, 2.8 m   6.29, lower minus upper +0.070 (quarter to three quarters +0.063 to +0.073) | level -28 / -33 dB
+  up     f_y_back1    at   8.78 m:   9 lanes | depth 2.3 m   8.97, 2.8 m   8.88, lower minus upper -0.020 (quarter to three quarters -0.034 to +0.089) | level -36 / -42 dB
+  up     f_y_back2    at  11.35 m:  11 lanes | depth 2.3 m  11.76, 2.8 m  11.79, lower minus upper -0.032 (quarter to three quarters -0.405 to -0.000) | level -40 / -46 dB
+  up     f_y_bath0a   at  12.93 m: no line in the window (1 own lanes)
+  ground g_x_cross2   at   8.03 m:  15 lanes | depth 2.3 m   8.14, 2.8 m   8.16, lower minus upper -0.008 (quarter to three quarters -0.013 to +0.001) | level -29 / -34 dB
+  ground g_x_closet0  at  10.46 m: no line in the window (31 own lanes)
+  up     f_x_cross    at   5.81 m:  40 lanes | depth 2.3 m   6.21, 2.8 m   6.14, lower minus upper +0.068 (quarter to three quarters +0.054 to +0.076) | level -31 / -35 dB
+  ground g_x_cross2   at   8.03 m:  15 lanes | depth 8.0 m   8.16, 10.0 m   8.20, lower minus upper +0.001 (quarter to three quarters -0.014 to +0.013) | level -40 / -29 dB
+  ground g_x_closet0  at  10.46 m:  23 lanes | depth 8.0 m  10.37, 10.0 m  10.36, lower minus upper +0.002 (quarter to three quarters -0.000 to +0.005) | level -41 / -25 dB
+  up     f_x_cross    at   5.81 m:  36 lanes | depth 8.0 m   6.27, 10.0 m   6.11, lower minus upper +0.152 (quarter to three quarters +0.147 to +0.156) | level -17 / -4 dB

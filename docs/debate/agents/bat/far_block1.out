@@ -1,0 +1,12 @@
+tone step 8 MHz: repeats every 18.74 m; things 3.4 to 18.4 m from the antennas land inside the house (22.1 to 37.1 m)
+tone step 4 MHz: repeats every 37.47 m; things -15.4 to -0.4 m from the antennas land inside the house (22.1 to 37.1 m)
+a walker 8.3 m in front of the antennas is drawn 5 m inside; he is 21 dB stronger by distance and has no outer wall (25 dB): 46 dB over our person. Behind the antennas, back lobe 13 to 28 dB each antenna: -10 to 20 dB
+roof 7 m, antenna 2.8 m, house face 22.1 m away: a point 0.2 m over the roof is in sight up to 1.1 m in from the edge
+roof 7 m, antenna 2.8 m, house face 22.1 m away: a point 1.7 m over the roof is in sight up to 8.9 m in from the edge
+roof 7 m, antenna 6.0 m, house face 22.1 m away: a point 0.2 m over the roof is in sight up to 4.4 m in from the edge
+roof 7 m, antenna 6.0 m, house face 22.1 m away: a point 1.7 m over the roof is in sight up to 37.6 m in from the edge
+noise budget, breathing line, 25 mW, 120 s, 5 m inside behind the outer wall: 63 dB (claude_far_sums) - 15 dB for the line = 48 dB over noise; sitting -12 = 36
+  sitting behind one inner wall, 17 to 20 dB: 16 dB left
+  sitting behind wet tiled wall, 8 dB each way: 20 dB left
+  sitting behind chipboard front, 3 dB: 33 dB left
+two bodies 0.3 m apart side by side at 27 m: sideways cell of a standing unit (0.85 m of antennas) 1.5 m

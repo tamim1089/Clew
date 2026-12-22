@@ -345,3 +345,136 @@ P7.7.7 | weaker | recheck: no sampler was run; "would pick" is still an inferenc
 P7.7.9 | weaker | recheck: ant/vote_output.txt range: pooled 61 % wrong at 50 m, per villa 40 to 80 %; row says 61 to 80 %
 P7.7.13 | weaker | recheck: same range as P7.7.9
 P7.8.15 | weaker | recheck: no search was run
+
+## 20 m rows: Crane (39) and Mole (top 14), Gecko 2026-12-22 about 23:35
+
+P4.3.5 | weaker | recheck: 20 m, waits for the aimed scans: reran crane_far_c.py and crane_far_rows.py, numbers match, the 0.37/0.38 rest mostly on depth beyond 6 m
+P4.3.10 | ok | recheck: 20 m, reran crane_far_c.py; the -3.69 m fold is geometry (15 m wall, 18.74 m repeat: -3.74)
+P4.4.5 | ok | recheck: 20 m, read crane_far_c.py: fixed limit and run length, no jamb fit exists
+P4.4.8 | ok | recheck: 20 m, test not run, kill line stated
+P4.4.11 | weaker | recheck: 20 m, waits for the aimed scans: reran crane_far_c.py and crane_far_rows.py, numbers match, one place alone not run
+P4.4.12 | weaker | recheck: 20 m, waits for the aimed scans: reran crane_far_c.py and crane_far_rows.py, numbers match, half bands 0.06/0.00 and 0.00 also use the full band limit, never tuned per band
+P4.4.13 | weaker | recheck: 20 m, waits for the aimed scans: reran crane_far_c.py and crane_far_rows.py, numbers match, rows 0.19 to 0.35, wrong 0.09 to 0.45
+P4.4.14 | weaker | recheck: 20 m, waits for the aimed scans: reran crane_far_c.py and crane_far_rows.py, numbers match, summing length not varied
+P4.4.16 | ok | recheck: 20 m, test not run, kill line stated
+P4.4.19 | weaker | recheck: 20 m, mole_far_rows.py rerun: row 2.3 m still dips 7.4 dB in an open door seen from 27 m, so 'no drop expected' is too strong. Holds: 2.3 m dips about 7 dB, 2.8 m none
+P4.5.4 | weaker | recheck: 20 m, waits for the aimed scans: gecko split: on west nearly all drawn lines sit beyond 6 m, so 'near walls' does not hold there
+P4.5.5 | ok | recheck: 20 m, listed results/neon: no east far file
+P4.5.6 | weaker | recheck: 20 m, not run; bee/far_plots.md allows two sides or more on corner and open plots, so holds only for plots in a row
+P4.5.8 | ok | recheck: 20 m, reran crane_far_rows.py: full lines at 2.49/4.98 and 1.82/3.64 show 0.00
+P4.5.18 | weaker | recheck: 20 m, waits for the aimed scans: reran crane_far_c.py and crane_far_rows.py, numbers match, 0.37 and 0.38
+P4.5.19 | ok | recheck: 20 m, claude_far_card.py removes neighbours; test not run
+P4.6.1 | ok | recheck: 20 m, hand sum: 2.3 to 2.8 m minus 22.5 m plus 18.74 m = 1.5 to 1.0 m in front
+P4.6.20 | ok | recheck: 20 m, reran crane_far_rows.py: 1.7 m front, 0.0 m west
+P4.7.1 | weaker | recheck: 20 m, waits for the aimed scans: reran crane_far_up.py, 4.2 of 7.6 m matches, but the two walls stand 6.0 and 6.3 m deep
+P4.7.3 | weaker | recheck: 20 m, waits for the aimed scans: row numbers 0.19 to 0.35 match; comparison not run
+P4.7.4 | weaker | recheck: 20 m, a west drone file and a front high file are now in results/neon, so 'only pole and 8 to 10 m files' is out of date; not scored by me
+P4.7.14 | ok | recheck: 20 m, hand sum: 6 m antenna against 3.5 m slab at 26 m is 5 degrees; test not run
+P4.7.15 | ok | recheck: 20 m, a question for hex; TDRA wording as in FAR.md, not reread
+P4.7.16 | ok | recheck: 20 m, a question for hex
+P4.7.18 | ok | recheck: 20 m, 20 log(d/22.5) = 1.1, 2.5, 3.6 dB, rerun matches; margins match claude_far_sums.py
+P4.7.19 | ok | recheck: 20 m, claude_far_sums.txt: 44 and 19 dB at 5 m; upstairs scan not scored
+P4.8.1 | weaker | recheck: 20 m, waits for the aimed scans: reran crane_far_c.py and crane_far_rows.py, numbers match, 16.5 and 11.7 m drawn; west lines are beyond 6 m
+P4.8.15 | weaker | recheck: 20 m, waits for the aimed scans: reran crane_far_c.py and crane_far_rows.py, numbers match, 0.37 and 0.38
+P4.9.2 | ok | recheck: 20 m, test not run
+P4.9.3 | ok | recheck: 20 m, test not run
+P4.9.13 | ok | recheck: 20 m, test not run
+P4.9.19 | ok | recheck: 20 m, moot: nothing far uses that rule
+P4.10.1 | weaker | recheck: 20 m, waits for the aimed scans: reran crane_far_c.py and crane_far_rows.py, numbers match, moved walls 0.00 to 0.05
+P4.10.2 | weaker | recheck: 20 m, waits for the aimed scans: reran crane_far_c.py and crane_far_rows.py, numbers match, other villas 0.00 to 0.13
+P4.10.4 | weaker | recheck: 20 m, waits for the aimed scans: reran crane_far_c.py and crane_far_rows.py, numbers match, shuffled 0.25 and 0.19
+P4.10.5 | ok | recheck: 20 m, test not run, kill line stated
+P4.10.7 | ok | recheck: 20 m, reran: 0.00 at both garden depths; this control does not depend on the echoes
+P4.10.13 | ok | recheck: 20 m, test not run
+P4.10.16 | ok | recheck: 20 m, no second program claimed; test stated
+P4.11.1 | ok | recheck: 20 m, reran claude_far_sums.py: 44 and 19 dB at 5 m (spread and noise only, one depth)
+P4.11.2 | weaker | recheck: 20 m, waits for the aimed scans: 0.37 and 0.38 match but count both floors, not ground walls
+P4.11.3 | weaker | recheck: 20 m, read the west pole map: at 2.49 m median -39 dB against the face, at 4.98 m -55, not -32 to -39; other false lines exist too (upstairs walls, folds in otter/far_ghosts.md)
+P4.11.11 | weaker | recheck: 20 m, waits for the aimed scans: reran crane_far_c.py: 0.37/0.38 at 0.12/0.18
+P4.11.12 | weaker | recheck: 20 m, waits for the aimed scans: rerun: B shows 0.41 and 0.33 at 0.30 wrong, both floors
+P4.11.13 | weaker | recheck: 20 m, waits for the aimed scans: rerun: best 0.41
+P5.1.15 | ok | recheck: 20 m, reran mole_far_rows.py: hatch 5.0 and 7.6 dB, none high, open door 29.9 and 21.3
+P5.2.11 | weaker | recheck: 20 m, rerun matches (30/21, 5/12 dB; width 11 cm mid walk, 21 cm at walk end). Calculated with no noise and no garden wall, so 'now shows' is unproven
+P5.2.12 | ok | recheck: 20 m, rerun: glass 10.8 and 9.2 dB louder, air 30 and 21 weaker
+P5.2.15 | ok | recheck: 20 m, rerun: worst 25.5 against 29.9 dB
+P5.3.1 | ok | recheck: 20 m, rerun: 21.3, 12.1, -15.9 dB; rows 2.3 and 2.8 give 7.4 and -1.5
+P5.3.2 | ok | recheck: 20 m, reran mole_far_calc.py: edge 28 and 30 cm
+P5.3.3 | ok | recheck: 20 m, rerun: steel strip -12.7 dB, 11 cm width; the 1 m figure not checked
+P5.3.6 | ok | recheck: 20 m, rerun: 7.4 dB at 2.3 m, none at 2.8, Fresnel radius 1.13 m
+
+## 20 m rows: Fox (47), Gecko 2026-12-22 about 23:45
+
+All Fox rows here are calculations; none rests on the unaimed far scans.
+
+P1.1.1 | weaker | recheck: 20 m, reran fox_highsums.py: the V and H numbers are for a smooth bare tile floor at 10 m height only; '6 to 23 dB under' is tile; carpet gives 11 to 31
+P1.1.2 | wrong | recheck: 20 m, hand sum: optical depth is t x sqrt(eps - sin^2), so a 20 degree look shortens it 1 to 2 percent, it does not stretch it 6 percent. The 20 to 46 cm holds (fox_echoes.py)
+P1.1.6 | ok | recheck: 20 m, reran fox_echoes.py: -12.7 dB at 4 m, minus 10 log(27/4) = -21
+P1.1.7 | ok | recheck: 20 m, reran fox_echoes.py and scaled by hand: frame -27, lintel -21
+P1.1.8 | ok | recheck: 20 m, reran fox_echoes.py: -25.9 at 4 m, -34 at 27 m
+P1.1.15 | ok | recheck: 20 m, reran fox_far_rows.py: 35, 15, -5 dB; assumes the line clears the garden wall
+P1.1.16 | ok | recheck: 20 m, geometry: reflection losses of a repeat do not change; only the spread part shrinks from far
+P1.1.19 | ok | recheck: 20 m, geometry: both antennas on one line, mirror point falls on that line
+P1.1.20 | ok | recheck: 20 m, geometry
+P1.2.1 | weaker | recheck: 20 m, 'invisible' is too strong: no mirror echo, but their ends still scatter at -18 to -23 dB (P1.1.6)
+P1.2.2 | ok | recheck: 20 m, reran fox_far_rows.py: 15/-5/-25 and 59/39/19; no garden wall in the line, through it take about 25 dB off
+P1.2.6 | weaker | recheck: 20 m, reran fox_highsums.py: the V and H numbers are for a smooth bare tile floor at 10 m height only; H minus V is 22 dB there, 14 at 8 m, 8 and 6 on carpet. H also raises the facade corner 31 dB, so against that clutter H is 9 dB worse, not better
+P1.2.7 | ok | recheck: 20 m, hand sum: zone 2.25 m, 0.8 m gives -9 dB
+P1.2.9 | ok | recheck: 20 m, atan(10/27)=20 and atan(20/27)=37 degrees
+P1.2.12 | ok | recheck: 20 m, geometry: a level mirror echo needs antenna height within 0.9 m
+P1.2.16 | ok | recheck: 20 m, 22.1 to 37.1 m is under one 18.74 m period apart
+P1.3.12 | ok | recheck: 20 m, reran fox_far_rows.py (12 m); materials.md concrete figures agree with '50 and more' above 3.2 GHz
+P1.3.16 | wrong | recheck: 20 m, ran the block solver at 20 degrees: 15.3 dB one way, not 13.5 (13.5 was never computed). The solver angle is sideways, not a drone's look down, and only covers upright waves
+P1.4.1 | ok | recheck: 20 m, 18.74 and 37.48 m; 37.48 - 37.1 = 0.4 m
+P1.4.2 | ok | recheck: 20 m, -49 - 20 log 22.1 = -76
+P1.4.4 | ok | recheck: 20 m, reran fox_rows_a.py block part: -12, -30, -34, -47 dB
+P1.4.5 | ok | recheck: 20 m, reran fox_far_rows.py: 0.28 and 1.11 m late
+P1.4.6 | weaker | recheck: 20 m, garden depth on G502 is 2.49 m west and 1.82 m front, not 2.1; and the level has been read: median -39 dB against the face on the west pole file
+P1.4.7 | weaker | recheck: 20 m, removing the neighbours in the simulator does not make them moot; bee/far_plots.md puts a neighbour's house 0 to 5 m behind the shared wall
+P1.4.8 | ok | recheck: 20 m, 41 - 18.74 = 22.3, 56 - 18.74 = 37.3
+P1.4.9 | ok | recheck: 20 m, reran fox_far_rows.py: parapet 22.2 to 22.7 m, corner 27.2 to 28.9 m
+P1.4.12 | weaker | recheck: 20 m, reran fox_highsums.py: the V and H numbers are for a smooth bare tile floor at 10 m height only; H gain is 22 dB only there, 6 to 8 on carpet, and the facade corner gains more
+P1.4.15 | ok | recheck: 20 m, reran fox_far_rows.py: -56, -62, -66
+P1.4.16 | ok | recheck: 20 m, hand sum: -103 minus -186 = 83 dB
+P1.4.17 | ok | recheck: 20 m, -30 minus -165 = 135 dB; a real receiver must say
+P1.4.18 | ok | recheck: 20 m, 20 log(2 pi f tau): 1 ps gives -34 to -30 dB, 0.1 ps -54 to -50
+P1.4.20 | ok | recheck: 20 m, reran fox_far_rows.py
+P1.6.2 | ok | recheck: 20 m, 4 x 15 x sin 20 / 0.094 = 218
+P1.6.3 | ok | recheck: 20 m, lambda R/(2H) = 63 and 23 cm
+P1.6.7 | weaker | recheck: 20 m, fox_dof.py's formula grows with the angle itself, so 20 of 56 degrees gives about 460 modes, not 530
+P1.6.8 | ok | recheck: 20 m, 0.4 of 4 x 1.03 thousand is about 1700; assumes four free sides, which a plot in a row lacks
+P1.6.9 | weaker | recheck: 20 m, reran fox_highsums.py: the V and H numbers are for a smooth bare tile floor at 10 m height only; 29 and 12 dB are tile; carpet 40 and 20
+P1.6.11 | ok | recheck: 20 m, an upper bound; the angle ratio gives less
+P1.6.19 | ok | recheck: 20 m, lambda R/(2 x walk) = 6.3 cm
+P1.7.2 | ok | recheck: 20 m, range bound by hand: 4.6 mm at 12 dB, 0.65 mm at 29
+P1.7.9 | weaker | recheck: 20 m, reran fox_highsums.py: the V and H numbers are for a smooth bare tile floor at 10 m height only; 12 and -8 dB are tile; on carpet the second wall has 20
+P1.8.1 | ok | recheck: 20 m, moot: that east/west case was the 1 m yard
+P1.8.6 | weaker | recheck: 20 m, reran fox_highsums.py: the V and H numbers are for a smooth bare tile floor at 10 m height only; 29 against 12 is 17 dB, tile floor only
+P1.8.11 | ok | recheck: 20 m, moot: the named 6 to 9 m belonged to the 1 m scan; 20 m has its own copies
+P1.8.16 | ok | recheck: 20 m, reran fox_rows_a.py: -30 at 0.5 m, -47 at 1 m
+P1.8.17 | ok | recheck: 20 m, receiver noise does not depend on the garden; a garden wall in the line still costs signal
+P1.8.18 | ok | recheck: 20 m, moot: a 1 m number
+
+Brewster and H waves (gecko_brew.py in scratchpad, fox_highsums.py rerun): floor Brewster 23 deg for tile and concrete, 37 for carpet; a drone at 8 or 10 m looks down 16 or 20 deg. V is weak, not dead (29 dB over noise on tile). From a 2.5 m pole (5 deg) the effect is small. Outer wall: a solid 20 cm slab costs H 0.3 dB more a pass at 20 deg; H through a hollow block with webs was never computed.
+
+## Correction to my Mole rows (Finch: mole_far_rows.py puts power ratios into 20 log, so its door and hatch dB are doubled; confirmed, things_physics.db is 20 log10)
+P5.1.15 | wrong | recheck: 20 m, hatch 2.5 and 4 dB, open door 15 and 11 dB
+P5.2.11 | wrong | recheck: 20 m, open half 15 and 11 dB, wood 2.6 and 6
+P5.2.12 | wrong | recheck: 20 m, glass 5.4 and 4.6 dB louder, air 15 and 11 weaker
+P5.2.15 | wrong | recheck: 20 m, door dip 13 to 15 dB, change under 2.5
+P5.3.1 | wrong | recheck: 20 m, open 11 dB, wood 6, steel 8 louder; rows 2.3 and 2.8 show 3.7 and 0.8
+P5.3.6 | wrong | recheck: 20 m, row 2.3 loses 3.7 dB, not 7
+P4.4.19 | weaker | recheck: 20 m, my 7.4 dB there is also doubled: row 2.3 m dips 3.7 dB
+
+## Second verdict: Fox's 12 corrected rows (9 ok, 3 weaker)
+P1.1.1 | ok | recheck: 20 m, reran fox_highsums.py: 6 to 23 tile, 11 to 31 carpet hold; they are upright waves (V), H gives 14 to 36
+P1.1.2 | ok | recheck: 20 m, sqrt(eps - sin^2) by hand at 20 deg: 1 to 2 percent shorter for eps 4 to 5
+P1.2.1 | ok | recheck: 20 m, levels match P1.1.6
+P1.2.6 | weaker | recheck: 20 m, "8 and 6 on carpet at 8 m" mixes heights: inner wall gain on carpet is 8 at 10 m and 6 at 8 m
+P1.3.16 | ok | recheck: 20 m, reproduced 12.2 and 15.3 dB with sim/lab/gecko_block20.py (name it as source; fox_rows_a.py does not compute 20 deg)
+P1.4.6 | ok | recheck: 20 m, gaps 2.49 and 1.82 in the view file; reran crane_far_score.one on the west pole file: median -39 dB at 2.34 to 2.49 m
+P1.4.7 | weaker | recheck: 20 m, bee/far_plots.md: neighbour 0 to 3 m behind the shared side walls; behind the house also a 2.5 to 5 m lane; not "0 to 5 m"
+P1.4.12 | ok | recheck: 20 m, reran fox_highsums.py: 29, 12, 40, 20 and the H gains hold (second wall on tile gains 18, not 22)
+P1.6.7 | ok | recheck: 20 m, 1288 x 20/56 = 460
+P1.6.9 | weaker | recheck: 20 m, the dB over noise still lack "from 10 m, V, 1 microwatt"; at 25 mW they are 44 dB higher
+P1.7.9 | ok | recheck: 20 m, reran fox_highsums.py: 12, 20 and +44 dB hold (from 10 m, V)
+P1.8.6 | ok | recheck: 20 m, 29 against 12 on tile, reran

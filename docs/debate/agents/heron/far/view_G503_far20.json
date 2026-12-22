@@ -1,0 +1,180 @@
+{
+ "status": "simulated",
+ "dist": 20,
+ "scanned_at": "23:26 (G503: PRACTICE house)",
+ "house": {
+  "width": 15.0,
+  "depth": 10.8
+ },
+ "gaps": {
+  "front": 2.39,
+  "west": 2.26,
+  "east": 2.62,
+  "back": 2.42
+ },
+ "floors": {
+  "ground": {
+   "searched": true,
+   "walls_searched": true,
+   "walls": [
+    {
+     "from": [
+      11.25,
+      3.33
+     ],
+     "to": [
+      12.45,
+      3.33
+     ],
+     "sure": "maybe",
+     "floor": "floor not known",
+     "two": false,
+     "gaps": []
+    },
+    {
+     "from": [
+      2.05,
+      5.1
+     ],
+     "to": [
+      14.45,
+      5.1
+     ],
+     "sure": "maybe",
+     "floor": "floor not known",
+     "two": false,
+     "gaps": [
+      [
+       [
+        4.65,
+        5.1
+       ],
+       [
+        5.15,
+        5.1
+       ]
+      ],
+      [
+       [
+        9.65,
+        5.1
+       ],
+       [
+        10.25,
+        5.1
+       ]
+      ],
+      [
+       [
+        11.95,
+        5.1
+       ],
+       [
+        12.55,
+        5.1
+       ]
+      ]
+     ]
+    },
+    {
+     "from": [
+      5.55,
+      6.12
+     ],
+     "to": [
+      9.35,
+      6.12
+     ],
+     "sure": "maybe",
+     "floor": "floor not known",
+     "two": false,
+     "gaps": []
+    }
+   ],
+   "boxes": [],
+   "doors": [],
+   "people": [],
+   "boxes_searched": false,
+   "doors_searched": false,
+   "people_searched": false,
+   "not_searched": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 15.0,
+     "d": 0.6
+    },
+    {
+     "x": 0,
+     "y": 10.2,
+     "w": 15.0,
+     "d": 0.6
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "w": 0.5,
+     "d": 10.8
+    },
+    {
+     "x": 14.5,
+     "y": 0,
+     "w": 0.5,
+     "d": 10.8
+    }
+   ],
+   "blind": [
+    {
+     "x": 0,
+     "y": 0.0,
+     "w": 15.0,
+     "d": 1.2,
+     "across": true
+    },
+    {
+     "x": 0,
+     "y": 1.99,
+     "w": 15.0,
+     "d": 0.65,
+     "across": true
+    },
+    {
+     "x": 0,
+     "y": 4.38,
+     "w": 15.0,
+     "d": 0.65,
+     "across": true
+    }
+   ]
+  },
+  "upstairs": {
+   "searched": false
+  }
+ },
+ "garden": {
+  "searched": false,
+  "items": []
+ },
+ "walks": [
+  {
+   "side": "front",
+   "from": -0.5,
+   "to": 15.1,
+   "dist": 22.39
+  }
+ ],
+ "sides": [
+  "front"
+ ],
+ "not_looked": [
+  "walls in one direction only"
+ ],
+ "redo": true,
+ "not_found": {
+  "doors": "not found at 20 m"
+ },
+ "dropped": {
+  "furniture_marks": 0
+ },
+ "note": "From 20 m some lines may be false. Doors: not found at 20 m (the door rule failed its test)."
+}

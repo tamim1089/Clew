@@ -9,7 +9,9 @@ from sim/hollow.py. Not in it: floor, ceiling, height, garden wall (poles pass o
   python sim/lab/crow_wave2d.py score scene.npz outdir   laptop: frozen fit and score of crow_ct.py, then Rytov once"""
 import sys, os, time, json, numpy as np
 C0 = 299792458.0; E0 = 8.8541878128e-12; M0 = 4e-7 * np.pi; F = 2.4e9; W = 2 * np.pi * F; K = W / C0
-H = 0.01; S = 0.35; DT = S * H / C0; OFF = 22.0; SPONGE = 60
+H = float(os.environ.get("CELL", "0.01")); NPER = int(os.environ.get("NPER", "36")); DT = 1 / (F * NPER); S = C0 * DT / H     # a period is a whole number of steps
+STEP = int(os.environ.get("STEP", "1")); PAIRS = os.environ.get("PAIRS", "fb,we").split(","); TRAVEL = float(os.environ.get("TRAVEL", "40"))     # the cut run: every STEP-th sender, these pairs
+OFF = 22.0; SPONGE = 60; AMP = 4.0
 try:
     import torch; DEV = "cuda" if torch.cuda.is_available() else "cpu"
 except ImportError:
@@ -23,15 +25,19 @@ def green(r):
     x = K * r; return -0.25j * np.sqrt(2 / (np.pi * x)) * np.exp(-1j * (x - np.pi / 4)) * (1 + 0.125j / x)
 
 # ---------------- solver ----------------
+def speed_fix():
+    """one frequency only, so the grid's own speed error can be taken out: stretch both curls until the grid wavelength is the true one (mean over directions)"""
+    t = np.linspace(0, np.pi / 2, 91); kt = lambda k: 2 / H * (9 / 8 * np.sin(k * H / 2) - 1 / 24 * np.sin(3 * k * H / 2))
+    return float(2 / (C0 * DT) * np.sin(W * DT / 2) / np.mean(np.hypot(kt(K * np.cos(t)), kt(K * np.sin(t)))))
 def fields(epsc, X, Y, srcs, travel, periodic=False, inc=None, probe=None, say=False):
     """epsc [nx,ny] complex (imag <= 0). srcs [B,2] line source places (or inc(x, y) -> [B, n] phasor of the incoming wave).
     Returns cells (flat indices of material), total field there [B, n] and, if probe (flat indices) is given, the scattered field there."""
     nx, ny = epsc.shape; er = epsc.real.astype(np.float32); sig = (-epsc.imag * W * E0).astype(np.float32)
-    d = np.zeros((nx, ny), np.float32); r = (np.arange(SPONGE, 0, -1) / SPONGE) ** 3 * 4.0 * E0 * C0 / (H * 12); r = r.astype(np.float32)
+    d = np.zeros((nx, ny), np.float32); r = (np.arange(SPONGE, 0, -1) / SPONGE) ** 3 * AMP * E0 * C0 / (H * 12); r = r.astype(np.float32)
     q = np.zeros(ny, np.float32); q[:SPONGE] = r; q[-SPONGE:] = r[::-1]; d[:] = q[None]
     if not periodic: q = np.zeros(nx, np.float32); q[:SPONGE] = r; q[-SPONGE:] = r[::-1]; d = np.maximum(d, q[:, None])
-    L = sig * DT / (2 * er * E0) + d * DT / (2 * E0); ca = arr(((1 - L) / (1 + L)).astype(np.float32)); cb = arr((DT / (E0 * er * H) / (1 + L)).astype(np.float32))
-    ml = d * DT / (2 * E0); da = arr(((1 - ml) / (1 + ml)).astype(np.float32)); db = arr((DT / (M0 * H) / (1 + ml)).astype(np.float32))
+    L = sig * DT / (2 * er * E0) + d * DT / (2 * E0); ca = arr(((1 - L) / (1 + L)).astype(np.float32)); cb = arr((speed_fix() * DT / (E0 * er * H) / (1 + L)).astype(np.float32))
+    ml = d * DT / (2 * E0); da = arr(((1 - ml) / (1 + ml)).astype(np.float32)); db = arr((speed_fix() * DT / (M0 * H) / (1 + ml)).astype(np.float32))
     cells = np.flatnonzero(np.abs(epsc - 1).ravel() > 1e-6); ix, iy = np.unravel_index(cells, (nx, ny)); cx, cy = X[ix], Y[iy]
     if inc is None:
         Ei = np.stack([green(np.hypot(cx - sx, cy - sy)).astype(np.complex64) for sx, sy in srcs])
@@ -42,7 +48,7 @@ def fields(epsc, X, Y, srcs, travel, periodic=False, inc=None, probe=None, say=F
     Sr, Si = arr((Ei * coef).real.astype(np.float32)), arr((Ei * coef).imag.astype(np.float32)); ci = arr(cells)
     zeros = (lambda *s: torch.zeros(s, device=DEV, dtype=torch.float32)) if torch else (lambda *s: np.zeros(s, np.float32))
     E = zeros(B, nx, ny); Hx = zeros(B, nx, ny); Hy = zeros(B, nx, ny)
-    per = 1 / F / DT; win = int(round(10 * per)); every = 5; a, b = 9 / 8, -1 / 24
+    per = NPER; win = 10 * NPER; every = 4; a, b = 9 / 8, -1 / 24
     pr = arr(probe) if probe is not None else None
     Pr = zeros(B, len(cells)); Pi = zeros(B, len(cells)); Qr = zeros(B, len(probe)) if probe is not None else None; Qi = zeros(B, len(probe)) if probe is not None else None
     n_min = int(travel / C0 / DT); n_max = 4 * n_min; last = None; acc = 0; t0 = time.time(); ramp_n = 30 * per
@@ -91,7 +97,7 @@ def far(cells, Et, epsc, X, Y, rx):
 def test():
     # 1: a 20 cm slab, plane wave straight on, sideways periodic
     for eps in (3.5 - 0.40j, 5.0 - 0.25j):
-        nx, ny = 6, 900; X = np.arange(nx) * H; Y = (np.arange(ny) - 150) * H; e = np.ones((nx, ny), complex); e[:, (Y >= 0) & (Y < 0.20 - 1e-9)] = eps
+        nx, ny = 6, 900; X = np.arange(nx) * H; Y = (np.arange(ny) - 150) * H; e = np.ones((nx, ny), complex); fill = np.clip((np.minimum(Y + H / 2, 0.20) - np.maximum(Y - H / 2, 0.0)) / H, 0, 1); e[:, :] = 1 + (eps - 1) * fill[None]      # faces area-averaged, as the house is drawn
         probe = np.flatnonzero(np.isin(np.arange(nx * ny) % ny, [np.argmin(abs(Y - y)) for y in (1.0, 5.0)]) & (np.arange(nx * ny) // ny == 2))
         cells, Et, Es = fields(e, X, Y, None, travel=30, periodic=True, inc=lambda x, y: np.exp(-1j * K * y)[None], probe=probe)
         n = np.sqrt(eps); r = (1 - n) / (1 + n); q = np.exp(-1j * K * n * 0.20); T = (1 - r * r) * q / (1 - r * r * q * q) * np.exp(1j * K * 0.20)
@@ -121,7 +127,7 @@ def senders(D):
         half = (other / 2 + OFF) * 1.0 + L / 2 + 2; s = np.arange(np.floor(L / 2 - half), L / 2 + half + .5, 1.0); r = np.arange(np.floor(L / 2 - half), L / 2 + half + .05, 0.1)
         sx = np.c_[s, np.full(len(s), -OFF)]; rx = np.c_[r, np.full(len(r), other + OFF)]
         if name == "we": sx, rx = sx[:, ::-1], rx[:, ::-1]
-        out.append((name, sx, rx))
+        if name in PAIRS: out.append((name, sx[::STEP], rx))
     return out
 def scene(path, villa="G503"):
     sys.path[:0] = ["sim", "sim/lab"]
@@ -130,7 +136,7 @@ def scene(path, villa="G503"):
     walls = [w for w in V.WALLS if w["z"][0] <= 1.3 <= w["z"][1]]; inner = [w for w in walls if w.get("grp") == "in"]
     rng = np.random.default_rng([7, int(villa[1:]), 0]); rw = [(float(rng.uniform(8, 14)), rng.random(6) < .5) for _ in inner]   # same shut and open doors as crow_ct.py
     wood = 1.99 - 1j * 0.0047 * 2.4 ** 1.0718 / (W * E0)
-    glass = {k: complex(v[0], -v[1] / (W * E0)) for k, v in V.CUSTOM.items()}; print("sheet materials", {k: V.CUSTOM[k][:2] for k in V.CUSTOM})
+    glass = {k: complex(v[0], -min(v[1], 10.0) / (W * E0)) for k, v in V.CUSTOM.items()}   # coated glass capped at 10 S/m (about 30 dB for the drawn 12 mm); print("sheet materials", {k: V.CUSTOM[k][:2] for k in V.CUSTOM})
     layers = {k: HB.draw(k, villa, 0.0) for k in ("out", "in")}; sub = (np.arange(4) + .5) / 4 - .5
     def put(e, w, kind, shut):
         L, p = layers[kind]; tt = sum(t for t, _ in L); per = p["period"]; along = 1 if w["axis"] == "y" else 0   # axis y: wall at x = const, runs along y
@@ -171,22 +177,22 @@ def scene(path, villa="G503"):
     for k, e in (("full", full), ("shell", shell), ("cabinets", cab)): print(k, e.shape, "material cells", int((np.abs(e - 1) > 1e-6).sum()))
     print(path, os.path.getsize(path), "bytes")
 
-def run(path, outdir, batch=24, scenes=("full", "shell", "cabinets"), limit=None):
-    z = np.load(path); X, Y, D = z["X"], z["Y"], float(z["D"]); os.makedirs(outdir, exist_ok=True)
+def run(path, outdir, batch=24, scenes=("shell", "full", "cabinets"), limit=None):
+    z = np.load(path); X, Y, D = z["X"], z["Y"], float(z["D"]); os.makedirs(outdir, exist_ok=True); print("device", DEV, flush=True)
     for name in scenes:
         e = z[name].astype(complex)
         for pair, sx, rx in senders(D):
             out = f"{outdir}/{name}_{pair}.npz"; have = list(np.load(out)["Es"]) if os.path.exists(out) else []
             while len(have) < len(sx):
                 t = time.time(); part = sx[len(have):len(have) + batch]
-                cells, Et, _ = fields(e, X, Y, part, travel=60, say=len(have) == 0)
+                cells, Et, _ = fields(e, X, Y, part, travel=TRAVEL, say=len(have) == 0)
                 have += list(far(cells, Et, e, X, Y, rx)); np.savez(out, Es=np.array(have, np.complex64), sx=sx, rx=rx)
                 print(f"{name} {pair} {len(have)}/{len(sx)} senders, batch {time.time() - t:.0f} s", flush=True)
                 if limit: return
 
 # ---------------- score ----------------
-def pick(D, pair, sx, rx, ang=np.arange(-45, 46, 5)):
-    """sender and receiver numbers of the lines the frozen fit gets: the receiver nearest each 5 degree step"""
+def pick(D, pair, sx, rx, ang=np.arange(-45, 45.1, 0.5)):
+    """sender and receiver numbers of the lines the frozen fit gets: the receiver nearest each half degree step"""
     i, j, P, Q = [], [], [], []; along = 0 if pair == "fb" else 1; L, other = (15.0, D) if pair == "fb" else (D, 15.0)
     for a, s in enumerate(sx):
         for th in np.radians(ang):
@@ -205,7 +211,7 @@ def raycheck():
     for pair, sx, rx in senders(D): _, _, P, Q = pick(D, pair, sx, rx); PP.append(P); QQ.append(Q)
     P, Q = np.concatenate(PP), np.concatenate(QQ); print(len(P), "lines,", {p: len(s) for p, s, _ in senders(D)}, "senders")
     fit_and_score("G503 straight rays, this line set", D, P, Q, T.truth_loss(P, Q, walls, [], rw))
-def rytov(data, D, walls_json):
+def rytov(data, D, walls_json, selfcheck=False):
     """first Rytov: log(total / shell) = sum over wall pieces of k^2 (eps-1) t G(piece-rx) G(tx-piece) / G(tx-rx) * share. Unknown share 0..1 per 0.1 x 0.25 m wall piece."""
     sys.path[:0] = ["sim", "sim/lab"]; import crow_ct as T
     contrast = (3.6 - 0.2j - 1) * 0.10                                    # a 10 cm inner block, air and concrete averaged, times its thickness
@@ -214,16 +220,31 @@ def rytov(data, D, walls_json):
         nc, na = int(round(across / 0.1)), int(np.ceil(along / 0.25)); c = (np.arange(nc) + .5) * .1; a = (np.arange(na) + .5) * .25
         C, A = np.meshgrid(c, a, indexing="ij"); pieces.append(np.stack([C, A] if i == 0 else [A, C], -1).reshape(-1, 2)); shapes.append((nc, na))
         along_axis = 1 - i; pieces[-1] = (pieces[-1], along_axis)
-    n = sum(len(p) for p, _ in pieces); M = np.concatenate([d["psi"] for d in data]); A = np.empty((len(M), n), np.complex64); row = 0; sub = (np.arange(8) + .5) / 8 * .25 - .125
+    n = sum(len(p) for p, _ in pieces); data = [dict(P=d["P"][::2], Q=d["Q"][::2], psi=d["psi"][::2]) for d in data]     # every second line, to fit in memory
+    M = np.concatenate([d["psi"] for d in data]); A = np.empty((len(M), n), np.complex64); row = 0; sub = (np.arange(5) + .5) / 5 * .25 - .125; cache = {}
+    def to(pt):
+        key = (round(float(pt[0]), 3), round(float(pt[1]), 3))
+        if key not in cache:
+            out = []
+            for p, ax in pieces:
+                q = np.repeat(p[None], len(sub), 0); q[:, :, ax] += sub[:, None]; out.append(green(np.hypot(q[:, :, 0] - pt[0], q[:, :, 1] - pt[1])).astype(np.complex64))
+            cache[key] = np.concatenate(out, axis=1)
+        return cache[key]
     for d in data:
         for s, r in zip(d["P"], d["Q"]):
-            col = 0; inc = green(np.hypot(*(r - s)))
-            for p, ax in pieces:
-                v = 0
-                for o in sub:
-                    q = p.copy(); q[:, ax] += o; v = v + green(np.hypot(q[:, 0] - s[0], q[:, 1] - s[1])) * green(np.hypot(q[:, 0] - r[0], q[:, 1] - r[1]))
-                A[row, col:col + len(p)] = K * K * contrast * (.25 / len(sub)) * v / inc; col += len(p)
-            row += 1
+            A[row] = K * K * contrast * (.25 / len(sub)) * (to(s) * to(r)).sum(0) / green(np.hypot(*(r - s))); row += 1
+    cache.clear()
+    if selfcheck:                                                          # code check only: data made by the fit's own model from the true walls
+        _, wl = T.plan("G503", 0); truth = []
+        for p_, ax in pieces:
+            i = 1 - ax; hit = np.zeros(len(p_))
+            for w in wl:
+                if (0 if w["axis"] == "y" else 1) == i:
+                    on = (np.abs(p_[:, i] - w["at"]) < .051) & (p_[:, ax] >= w["a"]) & (p_[:, ax] <= w["b"])
+                    for d0, d1 in w["doors"]: on &= ~((p_[:, ax] >= d0) & (p_[:, ax] <= d1))
+                    hit[on] = np.minimum(1, hit[on] + .5)
+            truth.append(hit)
+        M = A @ np.concatenate(truth).astype(np.complex64)
     R = np.vstack([A.real, A.imag]); del A; y = np.r_[M.real, M.imag].astype(np.float32)
     m = np.zeros(n, np.float32); z = m.copy(); t = 1.0; v = np.random.default_rng(0).random(n).astype(np.float32)
     for _ in range(12): v = R.T @ (R @ v); nv = np.linalg.norm(v); v /= nv
@@ -232,14 +253,16 @@ def rytov(data, D, walls_json):
         g = R.T @ (R @ z - y); new = np.clip(z - (g + lam) / nv, 0, 2); t2 = (1 + np.sqrt(1 + 4 * t * t)) / 2; z = new + (t - 1) / t2 * (new - m); m, t = new.astype(np.float32), t2; z = z.astype(np.float32)
     _, walls = T.plan("G503", 0)
     for lim in (0.2, 0.35, 0.5):                                          # three limits printed, none picked
-        T.show(f"G503 Rytov, limit share {lim}", 0, lim, T.rate("G503", 0, D, walls, m.astype(float), shapes, lim))
+        for axis, q in T.rate("G503", 0, D, walls, m.astype(float), shapes, lim).items():
+            print(f"  G503 Rytov, share limit {lim}, {'front-back' if axis == 'y' else 'side-side'} walls: shown {q[0]:.2f} wrong {q[1]:.2f} ({q[2]:.0f} m drawn) moved {q[3]:.2f}/{q[4]:.2f} {'ALIVE' if T.alive(q) else 'dead'}", flush=True)
 def score(path, outdir):
     z = np.load(path); D = float(z["D"])
     for scene_name in ("full", "cabinets"):
-        if not os.path.exists(f"{outdir}/{scene_name}_we.npz"): print(scene_name, "not there"); continue
+        if not any(os.path.exists(f"{outdir}/{scene_name}_{p}.npz") for p in ("fb", "we")): print(scene_name, "not there"); continue
         PP, QQ, dd, ry = [], [], [], []
-        for pair, sx, rx in senders(D):
-            f, s = np.load(f"{outdir}/{scene_name}_{pair}.npz"), np.load(f"{outdir}/shell_{pair}.npz")
+        for pair in ("fb", "we"):
+            if not os.path.exists(f"{outdir}/{scene_name}_{pair}.npz"): continue
+            f, s = np.load(f"{outdir}/{scene_name}_{pair}.npz"), np.load(f"{outdir}/shell_{pair}.npz"); n = min(len(f["Es"]), len(s["Es"])); sx, rx = f["sx"][:n], f["rx"]; f, s = dict(Es=f["Es"][:n]), dict(Es=s["Es"][:n])
             inc = green(np.hypot(rx[None, :, 0] - sx[:, None, 0], rx[None, :, 1] - sx[:, None, 1])); ratio = (inc + f["Es"]) / (inc + s["Es"])
             psi = np.log(np.abs(ratio)) + 1j * np.unwrap(np.angle(ratio), axis=1)
             psi = psi - 2j * np.pi * np.round(psi.imag[:, :1] / (2 * np.pi))
@@ -254,6 +277,6 @@ if __name__ == "__main__":
     if mode == "test": test()
     elif mode == "scene": scene(sys.argv[2])
     elif mode == "raycheck": raycheck()
-    elif mode == "run": run(sys.argv[2], sys.argv[3], batch=int(os.environ.get("BATCH", "24")), scenes=tuple(os.environ.get("SCENES", "full,shell,cabinets").split(",")))
+    elif mode == "run": run(sys.argv[2], sys.argv[3], batch=int(os.environ.get("BATCH", "24")), scenes=tuple(os.environ.get("SCENES", "shell,full,cabinets").split(",")))
     elif mode == "bench": run(sys.argv[2], sys.argv[3], batch=int(os.environ.get("BATCH", "24")), scenes=("full",), limit=True)
     elif mode == "score": score(sys.argv[2], sys.argv[3])

@@ -273,6 +273,8 @@ SPEC_TABLE = int(float(os.environ.get("SPEC_TABLE", "134217728")))      # 64e6 u
 MAX_PATHS = int(float(os.environ.get("MAX_PATHS", "0")))      # 0 = rays + 1e6: 4 million rays wanted 4.6 million paths, 8 million 7.0 million (G501, 72 receivers)
 PATH_COUNT = []
 WINDOW = float(os.environ.get("WINDOW", "0.2"))
+UNION = int(os.environ.get("UNION", "1"))                  # turns per window with other random numbers, see run_window; needs AIM
+JOIN = UNION > 1 or os.environ.get("EVEN") == "1"            # EVEN=1: bounce and pass equally likely when a ray looks for paths (aim_rays.py)
 SEED = int(os.environ.get("SEED", "42"))                   # Sionna's own default
 POL = os.environ.get("POL", "V")                         # "VH" saves H as (pair, [VV, HH], freq)
 
@@ -354,7 +356,7 @@ SHORT = [False]
 
 def rim_marks():
     """What was switched on, read from the module itself, for the scan file"""
-    X = sys.modules.get("hollow_rims"); return dict(edge_tones=int(bool(X and X.H_ON[0])), hollow_rims=int(bool(X and X.ON[0])), short_bounces=int(SHORT[0]))
+    X = sys.modules.get("hollow_rims"); return dict(edge_tones=int(bool(X and X.H_ON[0])), hollow_rims=int(bool(X and X.ON[0])), short_bounces=int(SHORT[0]), short_edges=int(bool("short_edges" in sys.modules and sys.modules["short_edges"].ON and sys.modules["short_edges"].COUNT["edge"])))
 
 
 def run_split(scene_xml, objs, txw, rxw, depth, rays):
@@ -376,6 +378,7 @@ def run_window(scene_xml, objs, txw, rxw, depth, rays, edge_diffraction=True):
     from sionna.rt import load_scene, PlanarArray, Transmitter, Receiver, PathSolver
     import ray_share                                         # as many rays through a wall as back from it, since 2026-12-22 08:39; RAY_SHARE=0 = the library's own choice
     import seam_rays                                         # no edge echo from seams inside a flat wall or where an edge touches a surface, since 2026-12-22 08:50; SEAM_RAYS=0 = the library's way
+    if os.environ.get("AIM"): import aim_rays                # most rays at the house, for scans from 20 m, since 2026-12-22 23:26; not set = the library's way
     import s_fix                                             # right distance from an edge to the target when something is touched after the edge, since 2026-12-22 10:12; S_FIX=0 = the library's own way
     import edge_fix                                          # right sign for the mirror part of edge echoes, since 2026-12-22 08:15; EDGE_FIX=0 = the library's own formula
     os.environ.setdefault("EDGE_MIX", "2"); import edge_mix   # edges of sheets that let waves through, thin slab form, on since 2026-12-22 10:36; EDGE_MIX=0 = the library's form with edge_fix's sign
@@ -406,27 +409,32 @@ def run_window(scene_xml, objs, txw, rxw, depth, rays, edge_diffraction=True):
              for n, o in objs.items() if o["eps"] is not None and o["axis"] is not None}
     # los=False: the panel's own Tx-to-Rx leakage is a fixed hardware term, measured once in open air and
     # subtracted; a residual of COUPLING_RESIDUAL_DB of the free-space leakage is added back below (assumed)
-    room = MAX_PATHS or int(rays) + 1000000
-    while True:
-        paths = PathSolver()(sc, max_depth=depth, samples_per_src=rays, los=False, specular_reflection=True,
-                             refraction=True, diffuse_reflection=False, diffraction=DIFFRACTION, edge_diffraction=edge_diffraction and DIFFRACTION,
-                             synthetic_array=True, seed=SEED, max_num_paths_per_src=room)
-        want = int(np.max(np.array(SBCandidateGenerator._counted)))
-        if want < room or os.environ.get("PATH_RETRY", "1") == "0": break
-        print(f"path list full: a transmitter wants {want:,} paths, room for {room:,}; traced again", flush=True); del paths; room = int(want * 1.1) + 1000
-    PATH_COUNT.append((want, room))
-    a, tau = paths.cir(normalize_delays=False, out_type="numpy")
-    a = np.asarray(a); nrx, ntx = len(rxw), len(txw)
-    npol = 2 if POL == "VH" else 1                         # POL=VH: element 0 is V, element 1 is H, same rays for both
-    a = a.reshape(nrx, npol, ntx, npol, -1)
-    a = np.stack([a[:, q, :, q] for q in range(npol)], -2)  # co-pol only: (nrx, ntx, pol, path) = VV, HH
-    tau = np.asarray(tau).reshape(nrx, ntx, -1)
-    valid = np.asarray(paths.valid.numpy()).reshape(nrx, ntx, -1).astype(bool)
-    inter = np.asarray(paths.interactions.numpy()).reshape(-1, nrx, ntx, tau.shape[-1])
-    verts = np.asarray(paths.vertices.numpy()).reshape(-1, nrx, ntx, tau.shape[-1], 3)
-    objects = np.asarray(paths.objects.numpy()).reshape(-1, nrx, ntx, tau.shape[-1])
+    room = MAX_PATHS or int(rays) + 1000000; nrx, ntx = len(rxw), len(txw); npol = 2 if POL == "VH" else 1      # POL=VH: element 0 is V, element 1 is H, same rays for both
+    many = []
+    for turn in range(UNION):                                # UNION=1 as before. More: the same window with other random numbers, all paths found by any turn count once (keep_first below drops the repeats)
+        if UNION > 1: import aim_rays; aim_rays.turn(turn, SEED)
+        while True:
+            paths = PathSolver()(sc, max_depth=depth, samples_per_src=rays, los=False, specular_reflection=True,
+                                 refraction=True, diffuse_reflection=False, diffraction=DIFFRACTION, edge_diffraction=edge_diffraction and DIFFRACTION,
+                                 synthetic_array=True, seed=SEED + 1000 * turn, max_num_paths_per_src=room)
+            want = int(np.max(np.array(SBCandidateGenerator._counted)))
+            if want < room or os.environ.get("PATH_RETRY", "1") == "0": break
+            print(f"path list full: a transmitter wants {want:,} paths, room for {room:,}; traced again", flush=True); del paths; room = int(want * 1.1) + 1000
+        PATH_COUNT.append((want, room))
+        a, tau = paths.cir(normalize_delays=False, out_type="numpy")
+        a = np.asarray(a).reshape(nrx, npol, ntx, npol, -1)
+        a = np.stack([a[:, q, :, q] for q in range(npol)], -2)  # co-pol only: (nrx, ntx, pol, path) = VV, HH
+        tau = np.asarray(tau).reshape(nrx, ntx, -1)
+        many.append((a, tau, np.asarray(paths.valid.numpy()).reshape(nrx, ntx, -1).astype(bool), np.asarray(paths.interactions.numpy()).reshape(-1, nrx, ntx, tau.shape[-1]),
+                     np.asarray(paths.vertices.numpy()).reshape(-1, nrx, ntx, tau.shape[-1], 3), np.asarray(paths.objects.numpy()).reshape(-1, nrx, ntx, tau.shape[-1]),
+                     np.asarray(paths.primitives.numpy()).reshape(-1, nrx, ntx, tau.shape[-1]) if JOIN else None))
+    a, tau, valid, inter, verts, objects = many[0][:6] if not JOIN else (np.concatenate([m[k] for m in many], -2 if k == 4 else -1) for k in range(6))
+    if JOIN: prims = rim_pairs._S["prims"] = np.concatenate([m[6] for m in many], -1); valid = fast_sum.drop_repeats(tau, valid, inter, verts, objects, prims)      # before seams and rims: they add up neighbours and must see each edge once
+    del many
     import seams                                            # seams inside a flat wall are not edges, since 2026-12-22 08:50; SEAMS=0 = as before
     a = seams.apply(a, inter, verts, objects, tau, valid, scene_xml, sc, list(objs))
+    import short_edges                                      # edges shorter than the zone they need are weaker than endless ones, since 2026-12-23 00:20; SHORT_EDGES=0 = the library's way
+    a = short_edges.apply(a, inter, verts, valid, np.asarray([q[:3] for q in txw], float), np.asarray([q[:3] for q in rxw], float), scene_xml, list(objs), float(np.asarray(sc.frequency).ravel()[0]))
     dtau = slab_delay(objects, inter, verts, np.asarray([p[:3] for p in txw], np.float32), idmap) / C0
     if HARD:                                       # metres of block crossed, as an imaginary delay
         blk = np.zeros(max(o.object_id for o in sc.objects.values()) + 2)

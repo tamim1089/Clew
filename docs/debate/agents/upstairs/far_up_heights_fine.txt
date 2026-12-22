@@ -1,0 +1,9 @@
+  ground g_y_step     at   8.75 m:   3 lanes | depth 2.3 m   8.84, 2.8 m   8.84, lower minus upper +0.005 (quarter to three quarters -0.000 to +0.009) | level -36 / -39 dB
+  ground g_y_street0  at  13.37 m:  39 lanes | depth 2.3 m  13.49, 2.8 m  13.49, lower minus upper -0.002 (quarter to three quarters -0.029 to +0.024) | level -28 / -35 dB
+  up     f_y_street0  at   6.26 m:  54 lanes | depth 2.3 m   6.64, 2.8 m   6.57, lower minus upper +0.070 (quarter to three quarters +0.061 to +0.078) | level -28 / -34 dB
+  up     f_y_street1  at  12.02 m: no line in the window (45 own lanes)
+  up     f_y_street2  at   9.42 m: no line in the window (54 own lanes)
+  up     f_y_back0    at   5.97 m:  35 lanes | depth 2.3 m   6.35, 2.8 m   6.28, lower minus upper +0.068 (quarter to three quarters +0.065 to +0.075) | level -28 / -33 dB
+  up     f_y_back1    at   8.78 m:  11 lanes | depth 2.3 m   8.97, 2.8 m   8.90, lower minus upper -0.000 (quarter to three quarters -0.035 to +0.069) | level -36 / -43 dB
+  up     f_y_back2    at  11.35 m:   9 lanes | depth 2.3 m  11.72, 2.8 m  11.71, lower minus upper +0.004 (quarter to three quarters -0.016 to +0.017) | level -40 / -46 dB
+  up     f_y_bath0a   at  12.93 m: no line in the window (1 own lanes)

@@ -1,0 +1,24 @@
+G502_west_far20_pole up walls (30.4 m): limit -33.1 dB, shown 0.26 wrong 0.42, 15.1 m drawn; walls moved 1.0 m 0.00, 2.5 m 0.05: DEAD
+    ground control: 0.79 of 4.3 m ground-only wall drawn (chance 0.00): FAIL; 0.23 of drawn metres sit on a ground wall and no upper wall
+    wrong metres by distance from the west wall: 13.5 m: 4.5, 2 m: 1.1, 6 m: 0.8
+    shown 8.0 of 30.4 m; per wall: f_y_street0 2.2/5.4, f_y_street1 0.0/4.5, f_y_street2 0.0/5.4, f_y_back0 1.2/3.5, f_y_back1 2.1/4.2, f_y_back2 2.5/5.1, f_y_bath0a 0.0/2.3
+G502_west_far20_pole up walls (30.4 m) [doors blanked]: limit -33.1 dB, shown 0.26 wrong 0.42, 15.1 m drawn; walls moved 1.0 m 0.00, 2.5 m 0.05: DEAD
+    ground control: 0.79 of 4.3 m ground-only wall drawn (chance 0.00): FAIL; 0.23 of drawn metres sit on a ground wall and no upper wall
+    wrong metres by distance from the west wall: 13.5 m: 4.5, 2 m: 1.1, 6 m: 0.8
+    shown 8.0 of 30.4 m; per wall: f_y_street0 2.2/5.4, f_y_street1 0.0/4.5, f_y_street2 0.0/5.4, f_y_back0 1.2/3.5, f_y_back1 2.1/4.2, f_y_back2 2.5/5.1, f_y_bath0a 0.0/2.3
+G502_front_far20_pole up walls (10.1 m): limit -33.6 dB, shown 0.29 wrong 0.47, 14.8 m drawn; walls moved 1.0 m 0.00, 2.5 m 0.00: DEAD
+    ground control: 0.33 of 4.6 m ground-only wall drawn (chance 0.00): FAIL; 0.13 of drawn metres sit on a ground wall and no upper wall
+    wrong metres by distance from the west wall: 8 m: 4.3, 5.5 m: 1.8, 6 m: 0.9
+    shown 2.9 of 10.1 m; per wall: f_x_cross 2.3/9.2, f_x_bath0b 0.6/0.9
+G502_front_far20_pole up walls (10.1 m) [doors blanked]: limit -34.1 dB, shown 0.33 wrong 0.39, 13.5 m drawn; walls moved 1.0 m 0.00, 2.5 m 0.00: DEAD
+    ground control: 0.33 of 4.6 m ground-only wall drawn (chance 0.00): FAIL; 0.12 of drawn metres sit on a ground wall and no upper wall
+    wrong metres by distance from the west wall: 8 m: 4.3, 3.5 m: 0.8, 5.5 m: 0.2
+    shown 3.3 of 10.1 m; per wall: f_x_cross 2.7/9.2, f_x_bath0b 0.6/0.9
+G502_front_far20_high up walls (10.1 m): limit -10.7 dB, shown 0.00 wrong 1.00, 31.5 m drawn; walls moved 1.0 m 0.00, 2.5 m 0.00: DEAD
+    ground control: 0.00 of 4.6 m ground-only wall drawn (chance 0.00): FAIL; 0.00 of drawn metres sit on a ground wall and no upper wall
+    wrong metres by distance from the west wall: 1 m: 14.4, 0.5 m: 9.1, 2 m: 5.6, 1.5 m: 2.4
+    shown 0.0 of 10.1 m; per wall: f_x_cross 0.0/9.2, f_x_bath0b 0.0/0.9
+G502_front_far20_high up walls (10.1 m) [doors blanked]: limit -10.1 dB, shown 0.00 wrong 1.00, 20.0 m drawn; walls moved 1.0 m 0.00, 2.5 m 0.00: DEAD
+    ground control: 0.00 of 4.6 m ground-only wall drawn (chance 0.00): FAIL; 0.00 of drawn metres sit on a ground wall and no upper wall
+    wrong metres by distance from the west wall: 1 m: 9.6, 0.5 m: 7.4, 1.5 m: 1.8, 2 m: 1.2
+    shown 0.0 of 10.1 m; per wall: f_x_cross 0.0/9.2, f_x_bath0b 0.0/0.9

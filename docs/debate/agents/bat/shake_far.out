@@ -1,0 +1,134 @@
+# sway seed 1
+sway 0 mm rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+sway 1 mm rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.39 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+sway 2 mm rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+sway 4 mm rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.39 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+sway 6 mm rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.35 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+sway 10 mm rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.34 0.34 | wrong m 0.8 | wrong mean 0.500 | drawn 0.8 + 4.2 m
+sway 16 mm rms per place | shown west 0.00 front 0.26 mean 0.131 | all depths 0.35 0.37 | wrong m 0.9 | wrong mean 0.500 | drawn 0.9 + 4.6 m
+# tilt seed 1
+tilt 0 deg rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+tilt 0.02 deg rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.39 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+tilt 0.05 deg rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+tilt 0.1 deg rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.36 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+tilt 0.2 deg rms per place | shown west 0.00 front 0.26 mean 0.129 | all depths 0.34 0.37 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.5 m
+tilt 0.4 deg rms per place | shown west 0.00 front 0.26 mean 0.129 | all depths 0.35 0.36 | wrong m 0.9 | wrong mean 0.500 | drawn 0.9 + 4.5 m
+tilt 0.8 deg rms per place | shown west 0.00 front 0.22 mean 0.109 | all depths 0.31 0.35 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 3.8 m
+# phase seed 1
+phase 0 deg rms per tone and reading | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+phase 5 deg rms per tone and reading | shown west 0.00 front 0.30 mean 0.149 | all depths 0.33 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 5.2 m
+phase 10 deg rms per tone and reading | shown west 0.00 front 0.33 mean 0.166 | all depths 0.30 0.46 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 5.8 m
+phase 15 deg rms per tone and reading | shown west 0.00 front 0.38 mean 0.189 | all depths 0.35 0.49 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 6.6 m
+phase 20 deg rms per tone and reading | shown west 0.00 front 0.42 mean 0.211 | all depths 0.50 0.51 | wrong m 4.7 | wrong mean 0.464 | drawn 4.7 + 8.2 m
+phase 30 deg rms per tone and reading | shown west 0.29 front 0.47 mean 0.380 | all depths 0.57 0.50 | wrong m 67.1 | wrong mean 0.854 | drawn 41.3 + 36.8 m
+phase 60 deg rms per tone and reading | shown west 0.63 front 0.30 mean 0.463 | all depths 0.40 0.41 | wrong m 80.1 | wrong mean 0.904 | drawn 39.6 + 49.4 m
+phase 90 deg rms per tone and reading | shown west 0.51 front 0.30 mean 0.409 | all depths 0.40 0.43 | wrong m 86.1 | wrong mean 0.923 | drawn 43.7 + 49.8 m
+phase 130 deg rms per tone and reading | shown west 0.26 front 0.50 mean 0.377 | all depths 0.41 0.43 | wrong m 84.4 | wrong mean 0.886 | drawn 47.0 + 48.4 m
+# drift seed 1
+drift 0 mm from start to end of walk | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+drift 5 mm from start to end of walk | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+drift 10 mm from start to end of walk | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+drift 25 mm from start to end of walk | shown west 0.00 front 0.24 mean 0.120 | all depths 0.35 0.33 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+drift 50 mm from start to end of walk | shown west 0.00 front 0.24 mean 0.120 | all depths 0.35 0.35 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+drift 100 mm from start to end of walk | shown west 0.00 front 0.25 mean 0.123 | all depths 0.33 0.31 | wrong m 4.1 | wrong mean 0.653 | drawn 2.2 + 6.2 m
+drift 200 mm from start to end of walk | shown west 0.00 front 0.25 mean 0.126 | all depths 0.31 0.35 | wrong m 8.4 | wrong mean 0.711 | drawn 5.2 + 7.6 m
+# sway seed 2
+sway 0 mm rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+sway 1 mm rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+sway 2 mm rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.39 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+sway 4 mm rms per place | shown west 0.00 front 0.25 mean 0.123 | all depths 0.36 0.36 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.3 m
+sway 6 mm rms per place | shown west 0.00 front 0.25 mean 0.123 | all depths 0.36 0.36 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.3 m
+sway 10 mm rms per place | shown west 0.00 front 0.25 mean 0.126 | all depths 0.34 0.36 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.4 m
+sway 16 mm rms per place | shown west 0.00 front 0.26 mean 0.131 | all depths 0.34 0.32 | wrong m 0.8 | wrong mean 0.500 | drawn 0.8 + 4.6 m
+# tilt seed 2
+tilt 0 deg rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+tilt 0.02 deg rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+tilt 0.05 deg rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.39 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+tilt 0.1 deg rms per place | shown west 0.00 front 0.25 mean 0.123 | all depths 0.36 0.36 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.3 m
+tilt 0.2 deg rms per place | shown west 0.00 front 0.25 mean 0.126 | all depths 0.35 0.33 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.4 m
+tilt 0.4 deg rms per place | shown west 0.00 front 0.26 mean 0.131 | all depths 0.35 0.33 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.6 m
+tilt 0.8 deg rms per place | shown west 0.00 front 0.27 mean 0.134 | all depths 0.33 0.34 | wrong m 0.2 | wrong mean 0.500 | drawn 0.2 + 4.7 m
+# phase seed 2
+phase 0 deg rms per tone and reading | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+phase 5 deg rms per tone and reading | shown west 0.00 front 0.27 mean 0.137 | all depths 0.35 0.37 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.8 m
+phase 10 deg rms per tone and reading | shown west 0.00 front 0.31 mean 0.157 | all depths 0.34 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 5.5 m
+phase 15 deg rms per tone and reading | shown west 0.00 front 0.33 mean 0.163 | all depths 0.35 0.37 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 5.7 m
+phase 20 deg rms per tone and reading | shown west 0.00 front 0.36 mean 0.180 | all depths 0.45 0.43 | wrong m 9.3 | wrong mean 0.675 | drawn 5.9 + 9.7 m
+phase 30 deg rms per tone and reading | shown west 0.00 front 0.41 mean 0.203 | all depths 0.41 0.54 | wrong m 76.0 | wrong mean 0.925 | drawn 39.7 + 42.7 m
+phase 60 deg rms per tone and reading | shown west 0.26 front 0.32 mean 0.289 | all depths 0.41 0.40 | wrong m 100.4 | wrong mean 0.938 | drawn 51.0 + 56.3 m
+phase 90 deg rms per tone and reading | shown west 0.23 front 0.39 mean 0.311 | all depths 0.36 0.50 | wrong m 82.2 | wrong mean 0.901 | drawn 43.1 + 48.6 m
+phase 130 deg rms per tone and reading | shown west 0.83 front 0.46 mean 0.646 | all depths 0.44 0.48 | wrong m 82.8 | wrong mean 0.873 | drawn 46.8 + 48.1 m
+# drift seed 2
+drift 0 mm from start to end of walk | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+drift 5 mm from start to end of walk | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+drift 10 mm from start to end of walk | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+drift 25 mm from start to end of walk | shown west 0.00 front 0.24 mean 0.120 | all depths 0.35 0.33 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+drift 50 mm from start to end of walk | shown west 0.00 front 0.24 mean 0.120 | all depths 0.35 0.35 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+drift 100 mm from start to end of walk | shown west 0.00 front 0.25 mean 0.123 | all depths 0.33 0.31 | wrong m 4.1 | wrong mean 0.653 | drawn 2.2 + 6.2 m
+drift 200 mm from start to end of walk | shown west 0.00 front 0.25 mean 0.126 | all depths 0.31 0.35 | wrong m 8.4 | wrong mean 0.711 | drawn 5.2 + 7.6 m
+# sway seed 3
+sway 0 mm rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+sway 1 mm rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+sway 2 mm rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.36 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+sway 4 mm rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.34 0.36 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+sway 6 mm rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.33 0.36 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+sway 10 mm rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.33 0.36 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+sway 16 mm rms per place | shown west 0.00 front 0.26 mean 0.131 | all depths 0.37 0.41 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.6 m
+# tilt seed 3
+tilt 0 deg rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+tilt 0.02 deg rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+tilt 0.05 deg rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.36 0.39 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+tilt 0.1 deg rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.34 0.36 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+tilt 0.2 deg rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.32 0.36 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+tilt 0.4 deg rms per place | shown west 0.00 front 0.26 mean 0.131 | all depths 0.36 0.39 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.6 m
+tilt 0.8 deg rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.30 0.37 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+# phase seed 3
+phase 0 deg rms per tone and reading | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+phase 5 deg rms per tone and reading | shown west 0.00 front 0.25 mean 0.126 | all depths 0.36 0.39 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.4 m
+phase 10 deg rms per tone and reading | shown west 0.00 front 0.27 mean 0.134 | all depths 0.34 0.43 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.7 m
+phase 15 deg rms per tone and reading | shown west 0.00 front 0.30 mean 0.151 | all depths 0.37 0.43 | wrong m 0.6 | wrong mean 0.051 | drawn 0.0 + 5.9 m
+phase 20 deg rms per tone and reading | shown west 0.00 front 0.30 mean 0.149 | all depths 0.47 0.40 | wrong m 5.7 | wrong mean 0.571 | drawn 4.8 + 6.3 m
+phase 30 deg rms per tone and reading | shown west 0.00 front 0.32 mean 0.160 | all depths 0.49 0.43 | wrong m 68.2 | wrong mean 0.888 | drawn 45.2 + 30.1 m
+phase 60 deg rms per tone and reading | shown west 0.00 front 0.32 mean 0.160 | all depths 0.34 0.33 | wrong m 91.9 | wrong mean 0.940 | drawn 47.1 + 50.9 m
+phase 90 deg rms per tone and reading | shown west 0.00 front 0.33 mean 0.163 | all depths 0.26 0.36 | wrong m 87.2 | wrong mean 0.933 | drawn 45.2 + 48.5 m
+phase 130 deg rms per tone and reading | shown west 0.11 front 0.30 mean 0.206 | all depths 0.36 0.32 | wrong m 79.1 | wrong mean 0.927 | drawn 43.8 + 41.4 m
+# drift seed 3
+drift 0 mm from start to end of walk | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+drift 5 mm from start to end of walk | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+drift 10 mm from start to end of walk | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+drift 25 mm from start to end of walk | shown west 0.00 front 0.24 mean 0.120 | all depths 0.35 0.33 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+drift 50 mm from start to end of walk | shown west 0.00 front 0.24 mean 0.120 | all depths 0.35 0.35 | wrong m 0.0 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+drift 100 mm from start to end of walk | shown west 0.00 front 0.25 mean 0.123 | all depths 0.33 0.31 | wrong m 4.1 | wrong mean 0.653 | drawn 2.2 + 6.2 m
+drift 200 mm from start to end of walk | shown west 0.00 front 0.25 mean 0.126 | all depths 0.31 0.35 | wrong m 8.4 | wrong mean 0.711 | drawn 5.2 + 7.6 m
+## one seed only (from the first full pass)
+# pos seed 1
+pos 0 mm rms along the wall per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+pos 10 mm rms along the wall per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.36 0.38 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+pos 25 mm rms along the wall per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.36 0.39 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+pos 50 mm rms along the wall per place | shown west 0.00 front 0.25 mean 0.123 | all depths 0.36 0.37 | wrong mean 0.000 | drawn 0.0 + 4.3 m
+pos 100 mm rms along the wall per place | shown west 0.00 front 0.25 mean 0.123 | all depths 0.35 0.37 | wrong mean 0.000 | drawn 0.0 + 4.3 m
+pos 200 mm rms along the wall per place | shown west 0.00 front 0.31 mean 0.154 | all depths 0.35 0.40 | wrong mean 0.000 | drawn 0.0 + 5.4 m
+pos 400 mm rms along the wall per place | shown west 0.00 front 0.31 mean 0.154 | all depths 0.36 0.38 | wrong mean 0.009 | drawn 0.0 + 5.5 m
+# jitter seed 1
+jitter 0 ps rms per reading | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+jitter 5 ps rms per reading | shown west 0.00 front 0.24 mean 0.120 | all depths 0.38 0.38 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+jitter 10 ps rms per reading | shown west 0.00 front 0.24 mean 0.120 | all depths 0.38 0.38 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+jitter 20 ps rms per reading | shown west 0.00 front 0.24 mean 0.120 | all depths 0.38 0.38 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+jitter 40 ps rms per reading | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.37 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+jitter 80 ps rms per reading | shown west 0.00 front 0.25 mean 0.123 | all depths 0.37 0.38 | wrong mean 0.000 | drawn 0.0 + 4.3 m
+jitter 160 ps rms per reading | shown west 0.00 front 0.26 mean 0.129 | all depths 0.43 0.34 | wrong mean 0.075 | drawn 0.0 + 5.3 m
+# gain seed 1
+gain 0 dB rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+gain 1 dB rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+gain 3 dB rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.36 0.37 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+gain 6 dB rms per place | shown west 0.00 front 0.24 mean 0.120 | all depths 0.35 0.33 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+gain 10 dB rms per place | shown west 0.00 front 0.23 mean 0.117 | all depths 0.32 0.32 | wrong mean 0.000 | drawn 0.0 + 4.1 m
+gain 16 dB rms per place | shown west 0.00 front 0.23 mean 0.114 | all depths 0.31 0.34 | wrong mean 0.000 | drawn 0.0 + 4.0 m
+# cable seed 1
+cable 0 deg rms per channel | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.38 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+cable 10 deg rms per channel | shown west 0.00 front 0.24 mean 0.120 | all depths 0.38 0.39 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+cable 20 deg rms per channel | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.39 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+cable 40 deg rms per channel | shown west 0.00 front 0.24 mean 0.120 | all depths 0.37 0.39 | wrong mean 0.000 | drawn 0.0 + 4.2 m
+cable 60 deg rms per channel | shown west 0.00 front 0.25 mean 0.126 | all depths 0.37 0.38 | wrong mean 0.000 | drawn 0.0 + 4.4 m
+cable 90 deg rms per channel | shown west 0.00 front 0.26 mean 0.131 | all depths 0.32 0.33 | wrong mean 0.000 | drawn 0.0 + 4.6 m
+cable 130 deg rms per channel | shown west 0.00 front 0.26 mean 0.131 | all depths 0.34 0.35 | wrong mean 0.000 | drawn 0.0 + 4.6 m

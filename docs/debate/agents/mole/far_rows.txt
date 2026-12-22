@@ -1,18 +1,18 @@
 rows (1.2, 1.5, 2.3, 2.8) m; antennas 27.0 m from the wall
-open doorway                          29.9  21.3   7.4  -1.5
-shut wood leaf                         5.2  12.1   6.3  -3.5
-shut steel leaf                      -17.7 -15.9  -7.7   1.1
-kitchen hatch 1.0-1.6 m                5.0   7.6  -0.7  -0.5
-glass pane (closed half of a slider) -10.8  -9.2  -4.5  -0.4
-open + metal chair 0.5 m behind         29.7  21.3   7.4  -1.5
-open + metal chair 1.0 m behind         29.9  21.3   7.4  -1.5
-open + washer 0.5 m behind         25.5  21.3   7.4  -1.5
-open + washer 1.0 m behind         29.9  21.3   7.4  -1.5
-focused strip against long wall: 5 cm -26.9 dB, 0.6 m 0.0 dB, 1.2 m -0.0 dB
-5 cm wood frame strip, full height:  -43.7 dB against block wall
-5 cm steel frame strip, full height:  -12.7 dB against block wall
-table edge 1.2 m wide, 4 cm thick at 0.75 m: against block wall by row -76.8 -74.8 -76.9 -76.4
-wall mirror 0.6 x 0.9 m at 1.0-1.9 m: against block wall by row   7.2  10.1  -3.2 -17.9
-wall mirror 1.2 x 1.0 m at 0.9-1.9 m: against block wall by row   9.1  11.6  -5.8 -17.5
+open doorway                          15.0  10.6   3.7  -0.8
+shut wood leaf                         2.6   6.1   3.1  -1.8
+shut steel leaf                       -8.8  -7.9  -3.8   0.5
+kitchen hatch 1.0-1.6 m                2.5   3.8  -0.4  -0.3
+glass pane (closed half of a slider)  -5.4  -4.6  -2.3  -0.2
+open + metal chair 0.5 m behind         14.8  10.6   3.7  -0.8
+open + metal chair 1.0 m behind         15.0  10.6   3.7  -0.8
+open + washer 0.5 m behind         12.7  10.6   3.7  -0.8
+open + washer 1.0 m behind         15.0  10.6   3.7  -0.8
+focused strip against long wall: 5 cm -13.5 dB, 0.6 m 0.0 dB, 1.2 m -0.0 dB
+5 cm wood frame strip, full height:  -21.9 dB against block wall
+5 cm steel frame strip, full height:   -6.4 dB against block wall
+table edge 1.2 m wide, 4 cm thick at 0.75 m: against block wall by row -38.4 -37.4 -38.5 -38.2
+wall mirror 0.6 x 0.9 m at 1.0-1.9 m: against block wall by row   3.6   5.0  -1.6  -8.9
+wall mirror 1.2 x 1.0 m at 0.9-1.9 m: against block wall by row   4.5   5.8  -2.9  -8.8
 a leaf or wall turned by an angle flashes to an antenna this far along from straight in front: 5 deg 2.4 m  10 deg 4.8 m  20 deg 9.8 m  30 deg 15.6 m  45 deg 27.0 m
 focused width at 3.2 GHz: middle of a 12 m walk 10.5 cm; at the walk's end (one side only, 6 m) 21.1 cm

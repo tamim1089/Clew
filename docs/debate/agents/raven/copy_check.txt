@@ -1,0 +1,9 @@
+west pole: depth 1.8 m, 10.5 m of wall-free lanes: median -55 dB, above -34 dB in 7 %
+west pole: depth 2.49 m, 10.5 m of wall-free lanes: median -39 dB, above -34 dB in 47 %
+west pole: depth 3.0 m, 10.5 m of wall-free lanes: median -47 dB, above -34 dB in 0 %
+front pole: depth 1.8 m, 12.3 m of wall-free lanes: median -54 dB, above -34 dB in 10 %
+front pole: depth 1.82 m, 12.3 m of wall-free lanes: median -54 dB, above -34 dB in 10 %
+front pole: depth 3.0 m, 12.3 m of wall-free lanes: median -57 dB, above -34 dB in 0 %
+west drone: depth 1.8 m, 10.5 m of wall-free lanes: median -39 dB, above -34 dB in 0 %
+west drone: depth 2.49 m, 10.5 m of wall-free lanes: median -48 dB, above -34 dB in 0 %
+west drone: depth 3.0 m, 10.5 m of wall-free lanes: median -53 dB, above -34 dB in 0 %

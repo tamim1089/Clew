@@ -1,0 +1,5 @@
+== raw_hollow_G502_west_far20_pole_aim.npz, aim = 0.9, union = 2
+   house face heard: -107.7 dB, 57 dB over the range's middle level, -0.0 dB against the mirror law
+  both floors: SHOWN 0.35 of all 36.9 m (0.35 of the 36.9 m looked at), wrong 0.21 of 18.4 m | walls moved 1.0 m 0.00, 2.5 m 0.06 | walls cut: 7.1 m drawn
+  lines called ground: 10.0 m, 0.64 of them on a wall of that floor, 0.57 of that floor's wall places shown
+  lines called upstairs: 8.2 m, 0.82 of them on a wall of that floor, 0.17 of that floor's wall places shown

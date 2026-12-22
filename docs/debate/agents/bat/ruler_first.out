@@ -1,0 +1,16 @@
+80 places | check of reading between receivers 10 cm apart: phase off by middle 1.1 deg, 9 in 10 under 7.8
+1.6 to 4.8 GHz    sway depth 5.0 mm rms | error mm, middle place (1 in 10 over), places over 0.5 mm: front 0.09 (0.25) 4 % | garden 0.05 (0.20) 4 % | both 0.06 (0.15) 4 %
+1.6 to 4.8 GHz    sway side  5.0 mm rms | error mm, middle place (1 in 10 over), places over 0.5 mm: front 0.01 (0.10) 1 % | garden 0.00 (0.01) 5 % | both 0.01 (0.04) 0 %
+1.6 to 4.8 GHz    sway both  2.5 mm rms | error mm, middle place (1 in 10 over), places over 0.5 mm: front 0.05 (0.12) 0 % | garden 0.02 (0.10) 5 % | both 0.03 (0.08) 0 %
+1.6 to 4.8 GHz    sway both  5.0 mm rms | error mm, middle place (1 in 10 over), places over 0.5 mm: front 0.11 (0.37) 5 % | garden 0.05 (0.54) 10 % | both 0.08 (0.31) 5 %
+1.6 to 4.8 GHz    sway both  8.0 mm rms | error mm, middle place (1 in 10 over), places over 0.5 mm: front 5.99 (13.06) 72 % | garden 6.60 (12.79) 76 % | both 5.99 (11.87) 72 %
+2.3 to 2.7 GHz    sway depth 5.0 mm rms | error mm, middle place (1 in 10 over), places over 0.5 mm: front 0.01 (0.02) 0 % | garden 0.33 (0.69) 34 % | both 0.02 (0.06) 0 %
+2.3 to 2.7 GHz    sway side  5.0 mm rms | error mm, middle place (1 in 10 over), places over 0.5 mm: front 0.02 (0.14) 6 % | garden 0.01 (0.02) 5 % | both 0.02 (0.11) 5 %
+2.3 to 2.7 GHz    sway both  2.5 mm rms | error mm, middle place (1 in 10 over), places over 0.5 mm: front 0.01 (0.10) 0 % | garden 0.19 (0.36) 5 % | both 0.02 (0.08) 0 %
+2.3 to 2.7 GHz    sway both  5.0 mm rms | error mm, middle place (1 in 10 over), places over 0.5 mm: front 0.03 (0.21) 8 % | garden 0.32 (0.68) 28 % | both 0.04 (0.17) 6 %
+2.3 to 2.7 GHz    sway both  8.0 mm rms | error mm, middle place (1 in 10 over), places over 0.5 mm: front 0.08 (7.67) 32 % | garden 0.65 (7.55) 51 % | both 0.10 (7.58) 34 %
+2.40 to 2.48 GHz  sway depth 5.0 mm rms | error mm, middle place (1 in 10 over), places over 0.5 mm: front 0.27 (0.59) 15 % | garden 5.14 (5.50) 100 % | both 5.00 (5.21) 100 %
+2.40 to 2.48 GHz  sway side  5.0 mm rms | error mm, middle place (1 in 10 over), places over 0.5 mm: front 0.04 (0.17) 6 % | garden 0.01 (0.01) 0 % | both 0.01 (0.02) 0 %
+2.40 to 2.48 GHz  sway both  2.5 mm rms | error mm, middle place (1 in 10 over), places over 0.5 mm: front 0.13 (0.37) 6 % | garden 2.59 (2.74) 100 % | both 2.50 (2.61) 100 %
+2.40 to 2.48 GHz  sway both  5.0 mm rms | error mm, middle place (1 in 10 over), places over 0.5 mm: front 0.26 (0.69) 19 % | garden 5.11 (5.47) 100 % | both 4.97 (5.18) 100 %
+2.40 to 2.48 GHz  sway both  8.0 mm rms | error mm, middle place (1 in 10 over), places over 0.5 mm: front 0.52 (7.96) 52 % | garden 8.14 (8.56) 100 % | both 7.85 (8.19) 100 %

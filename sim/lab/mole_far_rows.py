@@ -1,4 +1,5 @@
 """Mole: my door rows redone for 20 m outside the garden wall. Calculated (physical optics, flat faces, G502 block wall), no noise, no clutter, nothing measured.
+Fixed 2026-12-22 23:4x after Finch's check: db() is 20 log and was fed power ratios, so every dB from the first run was doubled.
 Along the wall the picture is focused (width lambda R / 2L); in height it is not: a level wall answers from a Fresnel patch at the antenna's own height.
 Floor bounce left out. Dip = dB weaker than whole wall at the opening's middle, peak taken from 0.10 m before to 0.45 m behind the wall (same gate as at 1 m).
 Run: PYTHONPATH=sim:sim/lab .venv/bin/python sim/lab/mole_far_rows.py"""
@@ -31,7 +32,7 @@ def dips(z=(0.0, 2.1), leaf=None, leafshare=1.0, behind=None, h_rows=ROWS):
         if behind is not None:
             top, back, share = behind
             total = total + np.exp(1j * np.outer(gate - back, 2 * k)) @ (W * share * M * col(0, top, h, R + back))
-        out.append(db(peak(solid) ** 2 / np.abs(total).max() ** 2) if True else 0)
+        out.append(db(peak(solid) / np.abs(total).max()))
     return out
 
 
@@ -63,12 +64,12 @@ def narrow(a):
 
 s5 = narrow(0.05); s12 = narrow(1.2); s6 = narrow(0.6)
 rm = lambda g: np.sqrt(np.sum(W * np.abs(g) ** 2))
-print(f"focused strip against long wall: 5 cm {db(s5 ** 2):.1f} dB, 0.6 m {db(s6 ** 2):.1f} dB, 1.2 m {db(s12 ** 2):.1f} dB")
+print(f"focused strip against long wall: 5 cm {db(s5):.1f} dB, 0.6 m {db(s6):.1f} dB, 1.2 m {db(s12):.1f} dB")
 for name, g in (("wood", P.R["wood"]), ("steel", M)):
-    print(f"5 cm {name} frame strip, full height: {db((s5 * rm(g) / rm(P.R_IN)) ** 2):6.1f} dB against block wall")
+    print(f"5 cm {name} frame strip, full height: {db(s5 * rm(g) / rm(P.R_IN)):6.1f} dB against block wall")
 full = lambda h: rm(col(0, 3.5, h, R))
 for name, wide, z0, z1 in (("table edge 1.2 m wide, 4 cm thick at 0.75 m", s12, 0.73, 0.77), ("wall mirror 0.6 x 0.9 m at 1.0-1.9 m", s6, 1.0, 1.9), ("wall mirror 1.2 x 1.0 m at 0.9-1.9 m", s12, 0.9, 1.9)):
     g = P.R["wood"] if "table" in name else M
-    print(f"{name}: against block wall by row", fmt([db((wide * rm(g * col(z0, z1, h, R)) / rm(P.R_IN * col(0, 3.5, h, R))) ** 2) for h in ROWS]))
+    print(f"{name}: against block wall by row", fmt([db(wide * rm(g * col(z0, z1, h, R)) / rm(P.R_IN * col(0, 3.5, h, R))) for h in ROWS]))
 print("a leaf or wall turned by an angle flashes to an antenna this far along from straight in front:", "  ".join(f"{a} deg {R * np.tan(np.radians(a)):.1f} m" for a in (5, 10, 20, 30, 45)))
 print("focused width at 3.2 GHz: middle of a 12 m walk", round(100 * .0937 * R / (2 * 12), 1), "cm; at the walk's end (one side only, 6 m)", round(100 * .0937 * R / (2 * 6), 1), "cm")

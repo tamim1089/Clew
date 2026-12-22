@@ -1,0 +1,4 @@
+row 1.2 m: lintel alone  -15.0 | wood leaf alone   -2.5 | steel top bar 5 cm  -19.6 | shut door (lintel+leaf)   -2.6 | open doorway  -15.0 | whole wall 0.0 dB
+row 1.5 m: lintel alone  -10.6 | wood leaf alone   -4.0 | steel top bar 5 cm  -18.5 | shut door (lintel+leaf)   -6.1 | open doorway  -10.6 | whole wall 0.0 dB
+row 2.3 m: lintel alone   -3.7 | wood leaf alone  -12.3 | steel top bar 5 cm  -19.6 | shut door (lintel+leaf)   -3.1 | open doorway   -3.7 | whole wall 0.0 dB
+row 2.8 m: lintel alone    0.8 | wood leaf alone  -16.8 | steel top bar 5 cm  -19.3 | shut door (lintel+leaf)    1.8 | open doorway    0.8 | whole wall 0.0 dB

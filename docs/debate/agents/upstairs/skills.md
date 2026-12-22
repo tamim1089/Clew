@@ -13,3 +13,7 @@
 23:05 | levers | walls are mapped once and kept, only people are re-listened; antenna height changed before adding minutes
 23:14 | verification-before-completion | reran every number on the card; fixed "later stops +1 a minute" (it is +3 to +4) and added the wrong-line warning from Crane
 23:15 | distill-frameworks | three rules with a counter-observation each, far_rules.md
+23:20 | think-on-paper | wrote the corner lateness (6.26 - h)^2 / 2R before scoring; it became the two-height test for upstairs lines
+23:28 | verification-before-completion | card said 27 % walls where I told Bee 26 %, and 17/21 cm where 6.0 m gives 15; both fixed
+23:50 | climb-and-branch | grouped the test rows by the number each one waits for, not by page section: one people trace feeds 79 rows and unlocks the mover rows; one yes from hex opens 25 plan rows
+00:17 | claim-strength-writing | exact.md: says the list shares the tracer's slab table, marks the 50/50 gate reading as inferred, 4-15 dB fixed to 8-13 dB after a per-run count, dropped the unchecked name of the 9.03 m echo; short_edges.md: narrowed never worse to what the grid covered

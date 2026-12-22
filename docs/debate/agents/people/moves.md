@@ -1,5 +1,9 @@
 # Waiting for a person to move (Owl, 2026-12-22)
 
+**Correction (22:47, do not quote the shift rows).** The detector weighs a posture shift at only 0.43 of breathing (calculated
+from its weights), so the shift gains below are too high. The rerun with the right weight was not finished: work moved to
+20 m. All shares here are for units 1 m out, not the 20 m setup. For 20 m see `far.md`.
+
 ## Written before any run or paper (20:58)
 
 **Weakest claims, worst first.** 1. The 16-minute shares use a detection curve fitted on 32 spots and not yet run on fewer. 2. "8 receive chains give 9 dB" is an ideal noise sum with no hardware behind it. 3. The back-sleeper penalty rests on one study of 15 men lying on their back.

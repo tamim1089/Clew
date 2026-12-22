@@ -1,0 +1,10 @@
+rows (1.2, 1.5, 2.3, 2.8)
+square opening 2.1 m         15.0  10.6   3.7  -0.8
+arch, crown 2.1 m (middle)   15.0  10.6   3.7  -0.8
+arch, mean head height       14.2   9.7   2.8  -1.2
+10 cm niche, 0.9 x 2.1 m     -0.1   0.0   3.6  -0.8
+1 cm marble on concrete   +2.0 dB against bare concrete
+2 cm marble on concrete   +0.8 dB against bare concrete
+thick marble              +1.2 dB against bare concrete
+height cell at 27 m, rows 1.2 to 2.8 m: 0.79 m
+height cell at 27 m, rows 1.2 to 6 m with a drone: 0.26 m

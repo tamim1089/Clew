@@ -1,0 +1,17 @@
+scan seconds 238.03475522994995 rays 8000000
+lines 128, step 0.40 m, rank 99% 3, 99.99% 15, every second place guessed: -14 dB
+signals of opportunity, extra free-space loss from 1 m to 22 m: 16 dB; a source 6 m inside: 12 dB
+sound through a wall patch: 21 dB weaker at 22 m than at 1 m (garden wall not counted)
+eye 1.7 m: house face hidden below 2.03 m
+eye 2.8 m: house face hidden below 1.92 m
+eye 3.66 m: house face hidden below 1.83 m
+thermal 160 px, 57 deg: one pixel is 13.7 cm at 22.1 m
+thermal 320 px, 57 deg: one pixel is 6.9 cm at 22.1 m
+thermal 640 px, 25 deg: one pixel is 1.5 cm at 22.1 m
+muons: both-ends rate falls (22/3)^2 = 54 times before the flatter angle: 3.2 h becomes 172 h or more
+sway 0.1 mm at 2.4 GHz leaves wall echo -40 dB, person is at -88 dB
+sway 1.0 mm at 2.4 GHz leaves wall echo -20 dB, person is at -88 dB
+sway 0.1 mm at 3.2 GHz leaves wall echo -37 dB, person is at -88 dB
+sway 1.0 mm at 3.2 GHz leaves wall echo -17 dB, person is at -88 dB
+face at 1.0 m takes 40.2 % of the rays
+face at 22.1 m takes 1.6 % of the rays

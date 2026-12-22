@@ -348,3 +348,36 @@ sim/lab/fox_drone.py frozen, sha256 578875fd8db43c72... Predictions, G502 west a
 ## fox_far.py on G502 west pole, 23:06, run once (east not home)
 
 368 boxes, 8 right, 360 wrong; the same count on a shifted house is 9.8. It finds nothing: predicted 0 right (0 to 2) by skill, and 8 is chance. The level-look reference (the outer wall at antenna height) is so weak from 20 m that almost every spot passes; spots behind the wall reach 18 dB above it.
+
+## fox_drone.py on G502 front, far20_high, run once (23:27; west not home at 23:26)
+
+0 boxes of 18 pieces and no wall corner line. Predicted 15 boxes, 3 right: wrong. The rule asks a spot to stand 10 dB above the middle level of its own depth; the most any spot does is 4.4 dB (practice look, after the score). The picture is lines along the side at 3.0, 4.8, 6.5 and 9.7 m, which are not the true walls at 5.55, 8.03 and 10.46 m. So from one side the sum (corners above noise) does not turn into pieces: the noise was never the limit, the other echoes are.
+
+Horizontal twin, not run, not tested: no file changes, only POL=H in front of the command (sim/walk_hollow.py line 277 reads it). Queue line:
+far_502_w_high_h | 60 | /content/clew | POL=H ROWS=8,10 NEON_RAYS=8000000 python3 -u sim/lab/claude_far_card.py G502 west 20 far20_high_h
+Why: looking down 20 degrees is close to the floor's Brewster angle (23 degrees above the floor for concrete), where vertical polarisation hardly reflects off the floor.
+
+## New road from 20 m: a shadow on the wall line, written 23:40 before looking
+
+A wall echo runs level at the antenna height. A piece in front of the wall can only dim it if the piece reaches that height. So:
+- from a pole (2.3 to 2.8 m) no piece under 2.2 m can throw a shadow;
+- from 1.2 to 1.5 m, through the garden wall, a fridge, wardrobe or bookshelf could, but a shut or open door dips the same way; only a shadow that slides along the wall as the walk moves is furniture.
+
+Test now, G502 front pole, the wall at 5.55 m (x 0 to 8.75, no doors), bookshelf 2.0 m high standing 0.12 m in front of it at x 5.88 to 7.63.
+Predictions: the wall line stands 6 dB or more over the levels at 4.3 and 6.8 m: 35 %. If it does, the bookshelf stretch is within 3 dB of the rest (no shadow from above): 80 %.
+
+## Bug found 23:41: my 20 m scores before this line are void
+
+things_score.focus_column does not wrap the 18.74 m range repeat. From 20 m the round trip is over 37.5 m, so every pixel read the same last bin. Void: fox_far on west pole (368 boxes) and fox_drone on front high (0 boxes). Fixed copies with only that change: fox_far_w.py, fox_drone_w.py, fox_drone_side_w.py, fox_shadow_w.py. The frozen originals are unchanged. 1.0 m results are not affected (paths under 37.5 m). The reruns below are not blind first runs, but no rule or prediction changed.
+
+| rerun (G502, simulated) | result | prediction | 
+|---|---|---|
+| fox_far_w, west pole | 184 boxes, 11 right, shifted house 6.5 | 0 right; no use as a detector |
+| fox_drone_w, front, 8 and 10 m | 25 boxes, 1 right, shifted house 1.2, no wall corner line | 15 boxes, 3 right: fails |
+| shadow test, front pole: wall at 5.55 m over its neighbours | +18 dB (2.3 m), +15 dB (2.8 m) | 35 % chance, it happened |
+| bookshelf stretch against the rest of that wall | -5.2 dB (2.3 m), -1.5 dB (2.8 m); the rest runs -3 to +4 | within 3 dB at 80 %: missed at 2.3 m |
+| same wall from 8 and 10 m | not seen (-10 to -1 dB against its neighbours) | |
+
+Reading: from a pole the wall line is readable at 5.55 m. A 2.0 m bookshelf dims it by 5 dB from 2.3 m and hardly from 2.8 m, which fits a ray just skimming the top, but it is one piece and barely outside the wall's own ups and downs. Next test on aimed or low files (1.2 to 1.5 m, through the garden wall): the fridge and bookshelf must dim the line, and the dim patch must slide along the wall when only the left or only the right half of the walk is used (a door's patch does not slide).
+
+Rows: the twelve Gecko flagged are corrected in items.md. H against V: I accept Lynx's sum (no H scan).

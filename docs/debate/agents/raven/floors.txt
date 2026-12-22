@@ -18,3 +18,17 @@ wall 14.5 m inside: height | ground wall | upstairs wall | ground minus upstairs
    4.5 m |  -17.2 |   +1.7 |  -18.9
    6.0 m |  -24.3 |   -3.6 |  -20.7
 pole: ground walls -27.3 dB (same walls moved 1.0 m: -52.3) | upstairs walls -42.0 dB (moved: -55.1) | depths ground [8.8, 13.4, 11.3] upstairs [6.3, 12.0, 9.4, 6.0, 8.8, 11.3, 12.9]
+
+== floor rule frozen 2026-12-22 23:19, sim/lab/raven_floor_rule.py sha256 aa0cba85a9a4448d72259560aa5b293c331b77657338b22d3736d107e468cf4b ==
+no drone or mast file of G502 west or front opened (of front_far20_high only the antenna heights, 8 and 10 m, were read)
+prediction with the 4.5/6.0 m drone as second file: west (about 16 m of lines) right floor 8 m (5 to 11), wrong floor 2 m (0.5 to 4); front (about 12 m) right 6 m (3 to 8), wrong 1.5 m (0 to 3); the rest not known or on no wall
+
+== 23:37 floor rule, frozen script, first run on the west drone file ==
+G502 west: 16.5 m of lines | labelled ground 9.4, upstairs 1.7, not known 5.4 | on a wall with the right floor 11.1 m, wrong floor 0.0 m
+G502 west CONTROL walls moved 1.0 m: 16.5 m of lines | labelled ground 9.4, upstairs 1.7, not known 5.4 | on a wall with the right floor 0.0 m, wrong floor 0.0 m
+  lines only on a ground wall: 4.6 m, change median -26.5 dB (10th to 90th -30.7 to -24.7)
+  lines only on a upstairs wall: 7.1 m, change median +4.2 dB (10th to 90th +1.5 to +7.4)
+  ground only: 4.6 m -> ground 4.6, upstairs 0.0, not known 0.0
+  upstairs only: 7.1 m -> ground 0.0, upstairs 1.7, not known 5.4
+  both floors: 4.8 m -> ground 4.8, upstairs 0.0, not known 0.0
+  no wall: 0.0 m -> ground 0.0, upstairs 0.0, not known 0.0

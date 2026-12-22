@@ -90,3 +90,17 @@ No published share of UAE villas on a corner plot, a lane or next to an empty pl
 
 ## For the officer
 Get the second man into a neighbour's garden, a side lane or a second street (the last can be about 20 m away, the first two are 3 to 6 m), or expect at best a quarter to a half of the inner walls in a block house (21 to 46 %).
+
+## Two boxes on a normal row, for people (calculated; sim/lab/bee_split.py; 2.45 GHz, flat mirrors, boxes 2.8 m, neighbour faces in one line: worst case)
+| halfway point opposite | front faces, dB against an endless wall |
+|---|---|
+| our house | 0 to -1 |
+| the neighbour's house (Lynx's "toward one end, 16 m apart") | 0 to -1: the trick dies |
+| the gap between two villas, 1.5 / 3.3 / 4.5 / 6.5 m | -8 / -14 / -18 / -20 |
+| lone or corner house, 3 m past its end | -24 to -27 |
+
+- The garden wall runs on along a row and mirrors at any halfway point: -16 dB for a 2.0 m wall and -8 for 2.5 m with 2.8 m poles; -21 and -13 with 3.5 m; -21 and -18 with 4.5 m. Lynx's sum needs this added, on lone plots too while the halfway point is in front of the plot wall.
+- Gap stance, 2.0 m wall, gap 3.3 to 6.5 m: front echoes together about 12 to 17 dB down, so about 73 to 78 dB over the person instead of 90 (Lynx's corner plot: 65). Surfaces 15 to 30 m behind seen through the gap (-5 to -7 dB less the gap's own loss) can eat part of that. An annex on the plot line closes the gap and the stance dies.
+- A tilt does not help: the wall mirror and the person are about 2 degrees apart.
+
+**For the officer:** for people, stand so that the point halfway between you two is opposite the open gap beside the villa (or past a free corner), poles as high as you can; for walls, stand so that it is on the house.

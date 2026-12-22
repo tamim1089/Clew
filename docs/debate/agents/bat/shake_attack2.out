@@ -20,3 +20,16 @@ case 10 cut by the 90 s limit
 ruler wrong by 0.5 mm              man   25 mW basis 100 % | basis+  98 %
 ruler wrong by 0.5 mm              man   1 W   basis 100 % | basis+  98 %
 ruler wrong by 0.5 mm              drone 25 mW basis 100 % | basis+  98 %
+case 11 cut by the 90 s limit
+ruler wrong by 2 mm                man   25 mW basis  40 % | basis+  38 %
+ruler wrong by 2 mm                man   1 W   basis  40 % | basis+  35 %
+ruler wrong by 2 mm                drone 25 mW basis  12 % | basis+   8 %
+case 12 cut by the 90 s limit
+corner angle wrong by 2 deg        man   25 mW basis 100 % | basis+ 100 %
+corner angle wrong by 2 deg        man   1 W   basis 100 % | basis+ 100 %
+corner angle wrong by 2 deg        drone 25 mW basis  65 % | basis+ 100 %
+case 13 cut by the 90 s limit
+up and down, with a third ruler    man   25 mW three rulers 100 %
+up and down, with a third ruler    man   1 W   three rulers 100 %
+up and down, with a third ruler    drone 25 mW three rulers 100 %
+up and down, with a third ruler    drone 1 W   three rulers 100 %

@@ -16,6 +16,7 @@ import people_owl_still as M, people_owl_moves as OM, people_owl_budget as PB
 SIDES = ("front", "back", "west", "east")
 NRM = {"front": (0, 1), "back": (0, -1), "west": (1, 0), "east": (-1, 0)}
 OUT, WALL_H, THROUGH, LAM = 20.0, 2.0, 25.0, 0.122          # metres outside the garden wall, its height, its two-way loss dB, wavelength
+BEAM = 35.0                                                  # 3 dB width of the far panel, degrees (about 14 dBi)
 TRIALS = 30
 # plan: windows of (seconds, far positions listened at the same time). Positions 0..3 = front, back, west, east.
 PLANS = {"one unit 2 min": [(60, [0]), (60, [1])], "one unit 8 min": [(120, [i]) for i in range(4)], "one unit 16 min": [(240, [i]) for i in range(4)],
@@ -44,13 +45,19 @@ def far_bodies(height):
             c = b["pos"][along] + (unit[along] - b["pos"][along]) * depth / full               # where the far line crosses the face
             p = min((i for i, pl in enumerate(near) if pl[2] == side), key=lambda i: abs(near[i][0][along] - c))
 
-            def path(a, za):
+            def path(a, za, beam=None):
                 dx, dy, dz = x - a[0], y - a[1], z - za
-                return np.sqrt(dx * dx + dy * dy + dz * dz) ** -4 * 10 ** (2 * PB.element_db(dx, dy, dz, NRM[side]) / 10)
+                if beam is None:                                                                   # the traced element (65 deg)
+                    g = PB.element_db(dx, dy, dz, NRM[side])
+                else:                                                                              # a panel of that 3 dB width, same 8 dBi reference
+                    bx, by = NRM[side]
+                    phi = np.degrees(np.arctan2(dx * by - dy * bx, dx * bx + dy * by)); el = np.degrees(np.arctan2(dz, np.hypot(dx, dy)))
+                    g = 8 - min(12 * (phi / beam) ** 2 + 12 * (el / beam) ** 2, 30)
+                return np.sqrt(dx * dx + dy * dy + dz * dz) ** -4 * 10 ** (2 * g / 10)
             zw = height + (z - height) * OUT / full                                            # height of the line at the garden wall
             v = (WALL_H - zw) * np.sqrt(2 * full / (LAM * OUT * (full - OUT)))
             loss[s] = max(0.0, -10 * np.log10(10 ** (-2 * knife(v) / 10) + 10 ** (-THROUGH / 10)))
-            amp[s] = b["amp"][p] * path(unit, height) / path(near[p][0], zn) * 10 ** (-loss[s] / 10)
+            amp[s] = b["amp"][p] * path(unit, height, BEAM) / path(near[p][0], zn) * 10 ** (-loss[s] / 10)
             units[s] = unit
         sway = b["msw"][0]
         m = OM.modulation(b, units)

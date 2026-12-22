@@ -1,0 +1,6 @@
+block 0.2 m, shell 0.039 m, plaster 0.018 m; depth in air behind the front face : level against it
+0.00 m 0.0 dB | 0.15 m -9.9 dB | 0.26 m -13.0 dB | 0.42 m -24.1 dB | 0.54 m -36.0 dB | 0.68 m -34.4 dB | 0.85 m -42.5 dB | 0.97 m -47.8 dB | 1.13 m -54.9 dB | 1.27 m -56.4 dB | 1.40 m -60.4 dB |
+loudest between 0.3 and 0.6 m: -14.7 dB
+loudest between 0.6 and 1.0 m: -34.4 dB
+loudest between 1.0 and 1.5 m: -51.3 dB
+loudest between 1.5 and 2.5 m: -66.0 dB

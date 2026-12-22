@@ -1,0 +1,5 @@
+G502_west_far20_pole_aim before -32: true 12.9 of 36.9 m, false 3.8, drawn 18.4 | under 6 m true 0.0, false 1.7 | walls moved 1.0/2.5 m true 0.0/2.1
+G502_west_far20_pole_aim before -40: true 16.1 of 36.9 m, false 31.0, drawn 50.2 | under 6 m true 0.0, false 23.5 | walls moved 1.0/2.5 m true 0.0/3.4
+G502_west_far20_pole_aim rank3  -32: true 12.9 of 36.9 m, false 3.8, drawn 18.4 | under 6 m true 0.0, false 1.7 | walls moved 1.0/2.5 m true 0.0/2.1
+G502_west_far20_pole_aim rank3  -40: true 16.1 of 36.9 m, false 10.0, drawn 29.2 | under 6 m true 0.0, false 2.5 | walls moved 1.0/2.5 m true 0.0/3.4
+   grey strips (a wall along the whole side could hide there), m behind the face: 0.25 to 1.5, 2.45 to 2.7, 2.9 to 2.95

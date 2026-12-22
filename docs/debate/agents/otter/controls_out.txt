@@ -1,0 +1,84 @@
+== G502 west pole, depths under 6 m
+real     shown 0.00 (0.00 to 0.00) of 3.5 m, wrong nan (nan to nan) of 0.0 m
+moved 1.0 shown 0.00, wrong nan
+moved 2.5 shown 0.00, wrong nan
+other G501 shown 0.00, wrong nan
+other G503 shown 0.00, wrong nan
+other G504 shown 0.00, wrong nan
+other G505 shown 0.00, wrong nan
+average  shown 0.00, wrong nan (0.0 m, no radar)
+tones    shown 1.00, wrong 0.95 (77.5 m drawn)
+places   shown 0.00, wrong nan (0.0 m drawn)
+second   shown 0.00, wrong nan
+== G502 front pole, depths under 6 m
+real     shown 0.24 (0.08 to 0.35) of 17.5 m, wrong 0.00 (0.00 to 0.00) of 4.2 m
+moved 1.0 shown 0.00, wrong 1.00
+moved 2.5 shown 0.00, wrong 1.00
+other G501 shown 0.00, wrong 0.43
+other G503 shown 0.00, wrong 0.00
+other G504 shown 0.00, wrong 1.00
+other G505 shown 0.00, wrong 1.00
+average  shown 0.00, wrong 1.00 (4.2 m, no radar)
+tones    shown 0.73, wrong 0.86 (97.5 m drawn)
+places   shown 0.00, wrong nan (0.0 m drawn)
+second   shown 0.24, wrong 0.00
+== G503 front pole, depths under 6 m
+real     shown 0.00 (0.00 to 0.00) of 9.7 m, wrong 1.00 (1.00 to 1.00) of 20.2 m
+moved 1.0 shown 0.00, wrong 1.00
+moved 2.5 shown 0.00, wrong 1.00
+other G501 shown 0.58, wrong 0.56
+other G502 shown 0.00, wrong 1.00
+other G504 shown 0.00, wrong 1.00
+other G505 shown 0.00, wrong 1.00
+average  shown 0.71, wrong 0.66 (20.2 m, no radar)
+tones    shown 0.76, wrong 0.88 (97.2 m drawn)
+places   shown 0.00, wrong 1.00 (23.6 m drawn)
+second   shown 0.00, wrong 1.00
+== G502 west pole_fine, depths under 6 m
+real     shown 0.00 (0.00 to 0.00) of 3.5 m, wrong nan (nan to nan) of 0.0 m
+moved 1.0 shown 0.00, wrong nan
+moved 2.5 shown 0.00, wrong nan
+other G501 shown 0.00, wrong nan
+other G503 shown 0.00, wrong nan
+other G504 shown 0.00, wrong nan
+other G505 shown 0.00, wrong nan
+average  shown 0.00, wrong nan (0.0 m, no radar)
+tones    shown 0.00, wrong 1.00 (56.6 m drawn)
+places   shown 0.00, wrong nan (0.0 m drawn)
+second   shown 0.00, wrong nan
+== G502 west pole_even, depths under 6 m
+real     shown 0.00 (0.00 to 0.00) of 3.5 m, wrong nan (nan to nan) of 0.0 m
+moved 1.0 shown 0.00, wrong nan
+moved 2.5 shown 0.00, wrong nan
+other G501 shown 0.00, wrong nan
+other G503 shown 0.00, wrong nan
+other G504 shown 0.00, wrong nan
+other G505 shown 0.00, wrong nan
+average  shown 0.00, wrong nan (0.0 m, no radar)
+tones    shown 1.00, wrong 0.96 (85.8 m drawn)
+places   shown 0.00, wrong nan (0.0 m drawn)
+second   shown 0.00, wrong nan
+== G502 west drone, depths under 6 m
+real     shown 0.97 (0.89 to 1.00) of 3.5 m, wrong 0.28 (0.00 to 0.74) of 4.7 m
+moved 1.0 shown 0.00, wrong 1.00
+moved 2.5 shown 0.00, wrong 1.00
+other G501 shown 0.00, wrong 1.00
+other G503 shown 0.20, wrong 0.17
+other G504 shown 0.00, wrong 1.00
+other G505 shown 0.00, wrong 1.00
+average  shown 0.00, wrong 1.00 (4.7 m, no radar)
+tones    shown 0.00, wrong 1.00 (80.3 m drawn)
+places   shown 0.00, wrong nan (0.0 m drawn)
+second   shown 0.97, wrong 0.28
+== G502 front high, depths under 6 m
+real     shown 0.03 (0.00 to 0.10) of 17.5 m, wrong 0.99 (0.96 to 1.00) of 47.4 m
+moved 1.0 shown 0.00, wrong 1.00
+moved 2.5 shown 0.00, wrong 1.00
+other G501 shown 0.12, wrong 0.96
+other G503 shown 0.02, wrong 0.98
+other G504 shown 0.00, wrong 1.00
+other G505 shown 0.08, wrong 0.98
+average  shown 0.82, wrong 0.67 (47.4 m, no radar)
+tones    shown 0.39, wrong 0.92 (90.5 m drawn)
+places   shown 0.06, wrong 0.98 (44.4 m drawn)
+second   shown 0.03, wrong 0.99

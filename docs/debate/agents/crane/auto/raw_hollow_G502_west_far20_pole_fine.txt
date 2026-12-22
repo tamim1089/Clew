@@ -1,0 +1,4 @@
+G502 west pole_fine A: shown 0.32 of 36.9 m, wrong 0.19 of 15.9 m | walls moved 1.0 m 0.00, 2.5 m 0.04 | walls cut: 24.5 m drawn
+G502 west pole_fine B: shown 0.40 of 36.9 m, wrong 0.11 of 18.5 m | walls moved 1.0 m 0.00, 2.5 m 0.05 | walls cut: 8.9 m drawn
+G502 west pole_fine C: shown 0.36 of 36.9 m, wrong 0.12 of 16.4 m | walls moved 1.0 m 0.00, 2.5 m 0.05 | walls cut: 4.4 m drawn
+8 marks -> docs/debate/agents/crane/far_marks_G502_west_pole_fine.json

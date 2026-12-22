@@ -60,3 +60,15 @@ P11.9.12 | ok | recheck: 20 m, reran, 56 to 60 m
 P11.9.14 | ok | recheck: 20 m, same distance; a choice about cables, not tested
 P11.9.17 | weaker | recheck: 20 m, row has no number of its own for 20 m (pole unweighed)
 P11.9.18 | weaker | recheck: 20 m, row has no 20 m number; it says the old totals don't hold
+
+## Owl radio table against .23 (2026-12-22 23:20, calculated; ant_owl_gap.py, ant/owl_gap_output.txt)
+Owl code, 2.8 m pole, two units 8 min, standing: as is 0.90 (both floors; his posted 0.92) / 0.81 ground; no panel 0.79 / 0.60; 25 dB every line 0.60 / 0.71; both 0.31 / 0.41. The 0.60 and 0.71 pair is both floors / ground: upstairs drops more when forced through the wall. Wolf, ground floor: 0.23.
+
+## Even-slab run against my prediction (2026-12-22 23:44, simulated; ant_even_score.py bfbe701f, unchanged)
+Against the hollow face, at 0, 0.3, 0.6, 1.05, 1.20, 1.50 m: hollow 0 -14 -32 -42 -41 -60; even slabs -1 -30 -41 -45 -41 -87.
+By the frozen lines: NOT THE CELLS (-45 and -41; 1.05 m is exactly at the edge). My bet (mixed, -48 and -44) was WRONG.
+The cells do make the near part (0.3 and 0.6 m) and the far tail (1.5 m). The line at 1.20 m does not move at all. Next suspect: the ground sheet, not tested.
+
+## The shallow lines, settled (2026-12-22 23:49, simulated and calculated; ant_wall_echo.py, ant_wall_echo2.py, ant/wall_echo_output.txt)
+G502 west: 0.3 to 1.0 m is the outer block echoing in itself (gone with even slabs, matches the block alone). 0.45 m is the roof edge. 1.12 to 1.26 m is the roof edge with one leg by way of the ground.
+"Not the cells" above holds only for the line at 1.2 m. My earlier "not roof (0.4 to 0.5 m)" was about the 1.05 m line and missed the ground leg.

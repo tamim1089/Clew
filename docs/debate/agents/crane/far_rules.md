@@ -50,3 +50,40 @@ Floor labels not yet run: no low or drone file exists.
 | G504 front pole | 0.30 / 0.30 / 20 | 0.35 / 0.35 / 6 | 0.28 / 0.25 / 2 |
 | G505 front pole | 0.28 / 0.30 / 20 | 0.30 / 0.30 / 3 | 0.25 / 0.25 / 0 |
 By these C passes on G501 only, so I expect it to fail the 3 of 4 line, on the shown share.
+
+## 20 m control worth knowing (23:22)
+sim/lab/crane_far_rows.py: rule C lines with places shuffled along the walk still show 0.25 (west) and 0.19 (front) against 0.37 and 0.38. The 1.02 m line is in the 4 MHz scan too (-38.3 dB, all lanes), so it is not a fold.
+
+## Two faces in one plan, floors apart (sim/lab/crane_far_two.py sha256 049a1beee8ec529e59aba777844cb6045102fca8e6b7bad1a1239044b9794684, frozen 23:42)
+Practice smoke run on the old G502 files comes after this line. Predictions for the joined-turns (aim) files, before any is on disk:
+- G502 west + front in one plan: shown 0.38, wrong 0.18, 6 m drawn with walls cut.
+- With the full echoes behind 6 m: shown changes by 0.05 at most, because walls that deep sit under the -32 dB limit; wrong may rise to 0.25 as deep clutter comes in too.
+- Floor from the 6.7 cm sign: of lines called upstairs 0.6 on an upstairs wall; of lines called ground 0.6 on a ground wall.
+- G503 front with aim: still fails (shown under 0.30 or wrong over 0.30).
+
+## Unseen G503 front pole, scored once by the auto script (simulated)
+A 0.19 / 0.79, cut 24.0 m; B 0.21 / 0.80, 19.0 m; C 0.18 / 0.73, 10.4 m. C FAILS all three lines. Predicted C 0.22 / 0.25 / 0 m: wrong share far off.
+From the line depths: 8.4 of 17.5 wrong metres sit 0.5 to 0.75 m behind the face, where the first wall is at 4.99 m; 4.2 m sit at 5.0 m, the hall wall's depth, on lanes with no wall (doorways or past its end); cause of the near lines not found. Without them it would still fail (about 0.58 wrong).
+
+## What the near lines on G503 front are (23:44, simulated; rule untouched)
+(a) facade flat at 0.00 m from 0 to 15 m, no step. (b) lines run at u 5.4 to 9.4 m where there is no ground-floor window; level -31.2 to -31.8 dB all along. (c) only kitchen units stand near there, 0.6 m of the walk. (f) no upstairs set-back.
+(e) fold: the 1.02 m line of G502 stays at 4 MHz tones; G503 itself has no fine file.
+(d) fits: raw close pairs show echoes at 0.38, 0.83, 1.17 to 1.27 m, near 1, 2, 3 round trips in a 0.2 m block of permittivity 3.87 (0.39 m each, some with the ground bounce at 0.14 m on top); the focusing adds 0.19 m of wall delay, so they are drawn near 0.2, 0.6 and 1.0 m. -28 to -34 dB, so just above Otter's -34 bound. Inferred from the spacing; the proof would be one scan with a solid outer block.
+Officer's picture: nothing closer than 1.2 m behind the face is drawn as a wall; that strip is shaded "the outer wall's own echo, not looked at". For the next rule, not this one: G503 would still fail without these lines.
+
+## Scorer v3 (00:04, sim/lab/crane_far_v3.py sha256 1023978666c31ec9, frozen before any pole_aim file)
+Headline = share of all wall places; face-echo check; private temp folder; share mode for two traces. Old files: shuffled tones draw 0 m on G502 and G503 front; face heard on every pole and drone file; refused on G502 front 8 and 10 m (-16.3 dB against the mirror law), which drew 0.99 wrong before. G503 front is heard at -9.6 dB, only 2.4 dB inside the limit.
+G503 front with the strips left out: 0.00 shown of 34.6 m, 1.00 wrong (all depths), not the 0.18 / 0.73 of the first score: its right lines were on the hall wall at 4.99 m, inside the two-garden-depths strip.
+Test of share mode: G502 west 8 MHz against 4 MHz: 16.5 and 16.4 m drawn, 16.3 m shared (same rays, so this is not the two-trace test).
+Command for the two traces: slot.sh .venv/bin/python sim/lab/crane_far_v3.py share results/neon/raw_hollow_G502_west_far20_pole_aim.npz results/neon/raw_hollow_G502_west_far20_pole_s43_aim.npz
+Prediction for that number: 80 % or more shared.
+
+## Freeze: crane_far_v4.py (wall type read from the face echo), 00:20, sha256 f8cbd74fbff4def5..., curves 2dc2e62314892fe1... (all simulated)
+Picked: colour of the face echo. Hollow or even block, whichever calculated curve is nearer; limit -32 dB or -44.6 dB (-32 minus the calculated 12.6). Colour trusted only if the face is within 3 dB of the mirror law, else -32.
+Dropped: floor behind the house. Two hollow scans give floors of -40.1 and -62.9 dB against the face (23 dB apart), so one margin cannot serve both. My guess that hollow and even block would give the same floor was also wrong (-62.9 and -77.4).
+Stored files: G502 west hollow reads hollow, 0.37 shown / 0.12 wrong (same as v3). G502 west even block reads solid, 0.43 / 0.11, walls cut 0.0 m (at -32 it drew nothing). G502 front 0.38 / 0.18. Shuffled tones: face not heard, 0.0 m drawn (tried before the 3 dB guard, which cannot add lines there).
+Limits of this: the colour margin is small (misfit 2.8 against 3.3 dB on the even-block file). The curves come from G502's blocks. The 3 dB guard was added after G503 front was first read as solid (28 m of wrong lines).
+Raven's case (line just outside the unseen strip, true wall just inside it): NOT JUDGED. The scorer declared that wall unseen, so it cannot call the line wrong or right. G503 front: counted as wrong 1.00 of 15.6 m; not judged 1.00 of 9.1 m.
+Predictions, front faces, before the new scans land:
+- G503: reads -32 (face weak), shown 0.20 or less, wrong 0.6 or more. Fails.
+- G501, G504, G505: each reads hollow or falls back to -32. Shown 0.25 to 0.40, wrong 0.15 to 0.50. At most 1 of the 3 meets 0.30 shown, 0.30 wrong, 5 m walls cut.

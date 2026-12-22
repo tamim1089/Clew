@@ -1,0 +1,5 @@
+path change per mm of sideways motion, there and back: 5 deg 0.17 mm (as depth 0.09 mm), 15 deg 0.52 mm (as depth 0.26 mm), 30 deg 1.00 mm (as depth 0.50 mm)
+pole sway 0.5 mm rms each way, 25 mW: depth ruler and shift back 100 % | depth ruler and fit-out 100 % | both directions and fit-out 100 %
+pole sway 1.0 mm rms each way, 25 mW: depth ruler and shift back  75 % | depth ruler and fit-out  78 % | both directions and fit-out 100 %
+pole sway 2.0 mm rms each way, 25 mW: depth ruler and shift back  22 % | depth ruler and fit-out  15 % | both directions and fit-out 100 %
+pole sway 5.0 mm rms each way, 25 mW: depth ruler and shift back  15 % | depth ruler and fit-out  15 % | both directions and fit-out 100 %

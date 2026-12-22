@@ -1,0 +1,50 @@
+== pairs fb,we every 1
+6120 lines, {'fb': 75, 'we': 75} senders
+  G503 straight rays, this line set        ground front-back walls limit 1.0 dB: shown 0.92 wrong 0.02 (28 m drawn) moved 0.00/0.02 ALIVE
+  G503 straight rays, this line set        ground side-side walls  limit 1.0 dB: shown 0.86 wrong 0.07 (13 m drawn) moved 0.00/0.08 ALIVE
+== pairs fb,we every 3
+2042 lines, {'fb': 25, 'we': 25} senders
+  G503 straight rays, this line set        ground front-back walls limit 1.0 dB: shown 0.91 wrong 0.03 (28 m drawn) moved 0.00/0.03 ALIVE
+  G503 straight rays, this line set        ground side-side walls  limit 1.0 dB: shown 0.92 wrong 0.08 (14 m drawn) moved 0.00/0.06 ALIVE
+== pairs fb every 1
+3439 lines, {'fb': 75} senders
+  G503 straight rays, this line set        ground front-back walls limit 1.0 dB: shown 0.93 wrong 0.09 (31 m drawn) moved 0.02/0.02 ALIVE
+  G503 straight rays, this line set        ground side-side walls  limit 1.0 dB: shown 0.38 wrong 0.15 (7 m drawn) moved 0.00/0.00 dead
+== pairs fb every 2
+1719 lines, {'fb': 38} senders
+  G503 straight rays, this line set        ground front-back walls limit 1.0 dB: shown 0.91 wrong 0.11 (30 m drawn) moved 0.00/0.02 ALIVE
+  G503 straight rays, this line set        ground side-side walls  limit 1.0 dB: shown 0.39 wrong 0.03 (6 m drawn) moved 0.00/0.00 dead
+== pairs we every 1
+2681 lines, {'we': 75} senders
+  G503 straight rays, this line set        ground front-back walls limit 1.0 dB: shown 0.24 wrong 0.22 (9 m drawn) moved 0.00/0.00 dead
+  G503 straight rays, this line set        ground side-side walls  limit 1.0 dB: shown 0.80 wrong 0.25 (16 m drawn) moved 0.00/0.08 ALIVE
+== pairs we every 2
+1341 lines, {'we': 38} senders
+  G503 straight rays, this line set        ground front-back walls limit 1.0 dB: shown 0.35 wrong 0.25 (17 m drawn) moved 0.00/0.07 dead
+  G503 straight rays, this line set        ground side-side walls  limit 1.0 dB: shown 0.78 wrong 0.20 (14 m drawn) moved 0.00/0.08 ALIVE
+== cell 0.0125 m, 28 steps a period
+slab eps (3.5-0.4j): 1 m behind, loss 10.28 dB, formula 10.07 dB, phase off -13 deg
+slab eps (3.5-0.4j): 5 m behind, loss 10.76 dB, formula 10.07 dB, phase off -26 deg
+slab eps (5-0.25j): 1 m behind, loss 6.06 dB, formula 6.06 dB, phase off -23 deg
+slab eps (5-0.25j): 5 m behind, loss 6.32 dB, formula 6.06 dB, phase off -20 deg
+column,   0 deg off the far side: total field off by +0.09 dB, -0 deg (column takes 3.86 dB there)
+column,  20 deg off the far side: total field off by -0.01 dB, +0 deg (column takes -0.28 dB there)
+column,  60 deg off the far side: total field off by +0.01 dB, +0 deg (column takes 0.23 dB there)
+column, 120 deg off the far side: total field off by +0.01 dB, -0 deg (column takes 0.24 dB there)
+== cell 0.015 m, 24 steps a period
+slab eps (3.5-0.4j): 1 m behind, loss 10.90 dB, formula 10.07 dB, phase off -26 deg
+slab eps (3.5-0.4j): 5 m behind, loss 10.76 dB, formula 10.07 dB, phase off -54 deg
+slab eps (5-0.25j): 1 m behind, loss 7.23 dB, formula 6.06 dB, phase off -48 deg
+slab eps (5-0.25j): 5 m behind, loss 8.78 dB, formula 6.06 dB, phase off -42 deg
+column,   0 deg off the far side: total field off by +0.14 dB, -0 deg (column takes 3.86 dB there)
+column,  20 deg off the far side: total field off by -0.01 dB, +0 deg (column takes -0.28 dB there)
+column,  60 deg off the far side: total field off by +0.02 dB, +0 deg (column takes 0.23 dB there)
+column, 120 deg off the far side: total field off by +0.01 dB, -0 deg (column takes 0.24 dB there)
+== pairs fb every 3
+1146 lines, {'fb': 25} senders
+  G503 straight rays, this line set        ground front-back walls limit 1.0 dB: shown 0.97 wrong 0.12 (33 m drawn) moved 0.00/0.04 ALIVE
+  G503 straight rays, this line set        ground side-side walls  limit 1.0 dB: shown 0.32 wrong 0.02 (5 m drawn) moved 0.00/0.00 dead
+== pairs fb every 4
+860 lines, {'fb': 19} senders
+  G503 straight rays, this line set        ground front-back walls limit 1.0 dB: shown 0.97 wrong 0.09 (32 m drawn) moved 0.00/0.03 ALIVE
+  G503 straight rays, this line set        ground side-side walls  limit 1.0 dB: shown 0.39 wrong 0.02 (6 m drawn) moved 0.00/0.00 dead

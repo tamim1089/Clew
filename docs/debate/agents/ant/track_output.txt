@@ -1,0 +1,47 @@
+
+CALCULATED on the old trace, 2.8 m, 25 mW, 10 windows of 1 min
+thing | runs | passes 'someone moved' | by moved-once | by walking | windows with any mark
+empty | 16 | 0.00 | 0.00 | 0.00 | 0.0
+never moves | 16 | 0.00 | 0.00 | 0.00 | 0.7
+gets up once | 16 | 0.00 | 0.00 | 0.00 | 0.7
+walking person | 16 | 0.50 | 0.12 | 0.50 | 4.9
+walking dog | 16 | 0.06 | 0.00 | 0.06 | 2.4
+walking cat | 16 | 0.00 | 0.00 | 0.00 | 2.1
+fan | 16 | 0.06 | 0.00 | 0.06 | 0.6
+curtain | 16 | 0.12 | 0.00 | 0.12 | 5.1
+lamp | 16 | 0.00 | 0.00 | 0.00 | 0.5
+washer | 16 | 0.00 | 0.00 | 0.00 | 0.6
+cat | 16 | 0.00 | 0.00 | 0.00 | 0.5
+dog | 16 | 0.00 | 0.00 | 0.00 | 1.2
+toy | 16 | 0.12 | 0.00 | 0.12 | 1.2
+chair | 16 | 0.00 | 0.00 | 0.00 | 3.2
+car | 16 | 0.06 | 0.06 | 0.00 | 10.0
+tree | 16 | 0.06 | 0.00 | 0.06 | 10.0
+passer-by | 16 | 0.19 | 0.00 | 0.19 | 10.0
+
+CALCULATED on the old trace, 6 m, 25 mW, 10 windows of 1 min
+thing | runs | passes 'someone moved' | by moved-once | by walking | windows with any mark
+empty | 16 | 0.00 | 0.00 | 0.00 | 0.0
+never moves | 16 | 0.06 | 0.00 | 0.06 | 3.8
+gets up once | 16 | 0.12 | 0.12 | 0.00 | 3.8
+walking person | 16 | 1.00 | 0.44 | 1.00 | 10.0
+walking dog | 16 | 0.31 | 0.06 | 0.25 | 4.2
+walking cat | 16 | 0.19 | 0.00 | 0.19 | 3.6
+fan | 16 | 0.25 | 0.00 | 0.25 | 3.8
+curtain | 16 | 0.50 | 0.00 | 0.50 | 9.9
+lamp | 16 | 0.06 | 0.00 | 0.06 | 2.9
+washer | 16 | 0.00 | 0.00 | 0.00 | 0.1
+cat | 16 | 0.00 | 0.00 | 0.00 | 0.2
+dog | 16 | 0.00 | 0.00 | 0.00 | 1.5
+toy | 16 | 0.12 | 0.00 | 0.12 | 2.2
+chair | 16 | 0.19 | 0.06 | 0.12 | 10.0
+car | 16 | 0.38 | 0.06 | 0.38 | 10.0
+tree | 16 | 0.38 | 0.06 | 0.38 | 10.0
+passer-by | 16 | 0.38 | 0.00 | 0.38 | 10.0
+
+strongest mark in a window, dB over the line (middle over runs and windows with a mark), 6 m
+walking person 7
+curtain 10
+car 17
+tree 27
+passer-by 28

@@ -33,3 +33,53 @@
 | P6.3.15 | ok | Reran bat_slabs.py: -0.6 and -12.1 dB; paper Table III lying under blanket 14 against 14 breaths per minute. |
 | P6.3.16 | ok | Reran bat_slabs.py: -57.3 dB. |
 | P6.4.1 | ok | people/paper.md: 1.0 m gives +3.9, +4.5, +2.0 dB. |
+
+
+## Fox, 20 m rows
+| P1.1.1 | ok | recheck: 20 m, reran fox_highsums.py, table agrees. |
+| P1.1.2 | ok | recheck: 20 m, geometry and arithmetic redone by hand. |
+| P1.1.6 | weaker | recheck: 20 m, strip against long wall holds for one antenna place; in a picture focused over a 12 m walk narrow strips read stronger (5 cm steel -13 dB, mole_far_rows.py). |
+| P1.1.7 | weaker | recheck: 20 m, one antenna place only; focused over 12 m a 5 cm steel strip is -13 dB, not -24 to -28 (mole_far_rows.py). |
+| P1.1.8 | weaker | recheck: 20 m, scaled single-place figure; focusing along the walk raises narrow targets against a wall, not rerun for the pipe. |
+| P1.1.15 | ok | recheck: 20 m, reran fox_far_rows.py, same numbers. |
+| P1.1.16 | ok | recheck: 20 m, geometry and arithmetic redone by hand. |
+| P1.1.19 | ok | recheck: 20 m, geometry and arithmetic redone by hand. |
+| P1.1.20 | ok | recheck: 20 m, geometry and arithmetic redone by hand. |
+| P1.2.1 | ok | recheck: 20 m, geometry and arithmetic redone by hand. |
+| P1.2.2 | ok | recheck: 20 m, reran fox_far_rows.py, same numbers. |
+| P1.2.6 | ok | recheck: 20 m, reran fox_highsums.py, table agrees. |
+| P1.2.7 | weaker | recheck: 20 m, 9 dB holds for one place (2.3 m zone, ratio redone); focused over 12 m a 0.6 m strip reads 0 dB against a long wall (mole_far_rows.py). |
+| P1.2.9 | ok | recheck: 20 m, reran fox_far_rows.py, same numbers. |
+| P1.2.12 | ok | recheck: 20 m, reran fox_highsums.py, table agrees. |
+| P1.2.16 | ok | recheck: 20 m, geometry and arithmetic redone by hand. |
+| P1.3.12 | ok | recheck: 20 m, reran fox_far_rows.py for the 12 m depth; slab losses not rechecked. |
+| P1.3.16 | ok | recheck: 20 m, reran the block part of fox_rows_a.py: 12.2 and 19.8 dB, ringing -12/-30/-34/-47 (20 deg figure is between). |
+| P1.4.1 | ok | recheck: 20 m, geometry and arithmetic redone by hand. |
+| P1.4.2 | ok | recheck: 20 m, geometry and arithmetic redone by hand. |
+| P1.4.4 | ok | recheck: 20 m, reran the block part of fox_rows_a.py: 12.2 and 19.8 dB, ringing -12/-30/-34/-47 (20 deg figure is between). |
+| P1.4.5 | ok | recheck: 20 m, reran fox_far_rows.py, same numbers. |
+| P1.4.6 | ok | recheck: 20 m, geometry and arithmetic redone by hand. |
+| P1.4.7 | ok | recheck: 20 m, claude_far_card.py removes neighbours and car and stands the radar far, so the 1 m riddle is moot. |
+| P1.4.8 | ok | recheck: 20 m, geometry and arithmetic redone by hand. |
+| P1.4.9 | weaker | recheck: 20 m, reran fox_far_rows.py: parapet 22.2 to 22.7 m right; the 27 to 29 m figure is a ground-floor inner wall corner, not a first-floor corner. |
+| P1.4.12 | ok | recheck: 20 m, reran fox_highsums.py, table agrees. |
+| P1.4.15 | ok | recheck: 20 m, reran fox_far_rows.py, same numbers. |
+| P1.4.16 | ok | recheck: 20 m, reran fox_far_rows.py, same numbers. |
+| P1.4.17 | ok | recheck: 20 m, reran fox_far_rows.py, same numbers. |
+| P1.4.18 | ok | recheck: 20 m, reran fox_far_rows.py, same numbers. |
+| P1.4.20 | ok | recheck: 20 m, reran fox_far_rows.py, same numbers. |
+| P1.6.2 | ok | recheck: 20 m, redid the angle and lambda R formulas by hand; near figures not rerun. |
+| P1.6.3 | ok | recheck: 20 m, redid the angle and lambda R formulas by hand; near figures not rerun. |
+| P1.6.7 | ok | recheck: 20 m, redid the angle and lambda R formulas by hand; near figures not rerun. |
+| P1.6.8 | ok | recheck: 20 m, redid the angle and lambda R formulas by hand; near figures not rerun. |
+| P1.6.9 | ok | recheck: 20 m, reran fox_highsums.py, table agrees. |
+| P1.6.11 | ok | recheck: 20 m, redid the angle and lambda R formulas by hand; near figures not rerun. |
+| P1.6.19 | ok | recheck: 20 m, redid the angle and lambda R formulas by hand; near figures not rerun. |
+| P1.7.2 | ok | recheck: 20 m, reran fox_highsums.py for the 29 and 12 dB; the mm bound itself not redone. |
+| P1.7.9 | ok | recheck: 20 m, reran fox_highsums.py, table agrees. |
+| P1.8.1 | ok | recheck: 20 m, claude_far_card.py removes neighbours and car and stands the radar far, so the 1 m riddle is moot. |
+| P1.8.6 | ok | recheck: 20 m, reran fox_highsums.py, table agrees. |
+| P1.8.11 | ok | recheck: 20 m, claude_far_card.py removes neighbours and car and stands the radar far, so the 1 m riddle is moot. |
+| P1.8.16 | ok | recheck: 20 m, reran the block part of fox_rows_a.py: 12.2 and 19.8 dB, ringing -12/-30/-34/-47 (20 deg figure is between). |
+| P1.8.17 | ok | recheck: 20 m, reran fox_far_rows.py, same numbers. |
+| P1.8.18 | ok | recheck: 20 m, claude_far_card.py removes neighbours and car and stands the radar far, so the 1 m riddle is moot. |

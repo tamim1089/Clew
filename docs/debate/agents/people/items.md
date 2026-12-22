@@ -390,7 +390,7 @@ P9.8.7 | ruled out | Knocking touches the house | hex limit
 P9.8.8 | open | Known plan stays a separate track (hex rule) | ROUND.md
 P9.8.9 | open | not looked at | -
 P9.8.10 | open | Magnet pipe finders need contact | -
-P9.8.11 | open | not looked at | -
+P9.8.11 | ruled out | 20 m: a 120 dB loudspeaker on the street moves a free 30 kg inner door about 0.24 um at 20 Hz through block; the door echo would need 109 dB over noise, we have about 44 dB at 1 microwatt and about 71 dB at 25 mW (all calculated, speaker and door assumed). Window wide open: needs 82 dB, still short. | sim/lab/crow_senses.py
 P9.8.12 | open | not looked at | -
 P9.8.13 | open | not looked at | -
 P9.8.14 | open | not looked at | -
@@ -400,8 +400,8 @@ P9.8.17 | open | not looked at | -
 P9.8.18 | open | not looked at | -
 P9.8.19 | open | not looked at | -
 P9.8.20 | test | An officer moving behind the radar appears inside; use it as a trap test for false people | blueprints/Owl.md
-P9.9.1 | test | 2.4 GHz radio: tells whether someone breathes, not where | claude_P6.md
-P9.9.2 | test | Does not share the noise limit; shares mirrored movers and the weak side view | blueprints/Owl.md
+P9.9.1 | solved | 20 m: from 22 m the only helpers with a hidden target are the second radio (breathing), router listening (movement), phone (presence), geophone (walking) and window laser (sound). None draws a wall or finds furniture. | docs/debate/agents/crow/senses.md
+P9.9.2 | solved | 20 m: router listening crosses one wall of loss, not two, but needs power; geophone and window laser do not use our radio, but miss a silent still person; the second radio shares our shake and flicker errors. | docs/debate/agents/crow/senses.md
 P9.9.3 | test | About 44 dB more power than our radar (calculated) | TDRA V5.0 p.12
 P9.9.4 | open | Still walls plus oscillator flicker; not measured | claude_P6.md
 P9.9.5 | open | not computed | -
@@ -411,11 +411,11 @@ P9.9.8 | open | not weighed | -
 P9.9.9 | open | Silent; tripods can be seen (guess) | -
 P9.9.10 | solved | 25 mW at 2400 to 2483.5 MHz is allowed for radiodetermination (TDRA V5.0 p.12) | TDRA V5.0
 P9.9.11 | solved | 25 mW is a quarter of a home router's allowed 100 mW | TDRA V4.0 text in part 3.20
-P9.9.12 | solved | Radio needs no light | physics
+P9.9.12 | solved | 20 m: none of the five kept helpers needs light, so all work at night; how loud traffic and air conditioners are to each is not measured. | docs/debate/agents/crow/senses.md
 P9.9.13 | open | not checked for 50 C heat | -
 P9.9.14 | open | Foam passes radio; foil backed boards would block (guess) | -
-P9.9.15 | open | Metal shutters block radio, wood passes | physics
-P9.9.16 | solved | Runs on its own battery | design
+P9.9.15 | solved | 20 m: a shutter over a window stops the window laser and reflects radio at that window; paths through block walls and the ground are unchanged. A foil layer costs over 100 dB (calculated, P9.9.14). | docs/debate/agents/crow/items.md
+P9.9.16 | solved | 20 m: with power cut, router listening dies; our radios, geophone, window laser and a charged phone still work. | docs/debate/agents/crow/senses.md
 P9.9.17 | open | not tested upstairs | -
 P9.9.18 | open | Lying is weak by geometry for any side radio | Takashima 2017
 P9.9.19 | test | One person behind one block wall, 2 minutes, then empty room | part 6
@@ -429,13 +429,13 @@ P9.10.6 | open | Could choose the next standing place (idea) | -
 P9.10.7 | open | not looked at | -
 P9.10.8 | open | Joining four partial views like reads (idea) | -
 P9.10.9 | open | Solving for unknown antenna places (idea) | -
-P9.10.10 | open | Phase lost problem resembles our unsynced scans (idea) | -
+P9.10.10 | ruled out | 20 m: crystallography rebuilds lost phase; each unit records phase, so it has no target. What is unknown between places is antenna position (needed to about 12 mm at 1.5 GHz, calculated by Lynx), which is fitted directly. Between the two units only strength is used. | docs/debate/agents/lynx/radio.md
 P9.10.11 | open | Model based source finding, as the fit we already use (idea) | -
 P9.10.12 | open | Loudspeaker pushes, radar watches (idea) | -
 P9.10.13 | open | not looked at | -
 P9.10.14 | test | Count a mark only when two views agree, like coincidence counting | blueprints/Owl.md
 P9.10.15 | open | Fit a wall model to the raw signal (idea) | -
-P9.10.16 | open | Cross-correlate house signals (idea) | -
+P9.10.16 | ruled out | 20 m: signals the house sends give distance cells of 7.5 m at 20 MHz and 0.94 m at 160 MHz (calculated), our radar 4.7 cm; they cannot draw walls. Movement listening is the router row, not this one. | sim/lab/crow_senses.py
 P9.10.17 | test | Block the strong near echo with a screen, like a coronagraph | blueprints/Owl.md
 P9.10.18 | open | Closure phase ignores antenna phase errors (idea) | -
 P9.10.19 | open | not looked at | -
@@ -445,7 +445,7 @@ P9.10.22 | open | not looked at | -
 P9.10.23 | open | not looked at | -
 P9.10.24 | open | Track before detect for walkers (idea) | -
 P9.10.25 | open | Full matrix focusing as in weld testing (idea) | -
-P9.10.26 | open | Two sensors to reject clutter (idea) | -
+P9.10.26 | ruled out | 20 m: mine clearing confirms a hit with a second physics; from 22 m none reaches a still person or a shoe (thermal stops at glass and block, lasers see outside or sound only, geophone needs footsteps). A shoe or cat call rests on radio alone. | docs/debate/agents/crow/senses.md
 P9.10.27 | open | Radar search for breathing under snow (idea) | -
 P9.10.28 | open | not looked at | -
 P9.10.29 | open | not looked at | -

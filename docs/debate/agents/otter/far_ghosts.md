@@ -46,3 +46,5 @@ Dead. Not tuned. (coordinator, 23:14)
 3.2 of 4.0 m wrong are shut doors. None of it is a garden bounce, a fold or a double bounce. The score calls them wrong because doorway lanes are not counted as wall. If a shut door counted as real, rule C's wrong share would be about 5 % west and 0 % front (worked out after seeing; the frozen score stays as it is).
 Which physical change removes most: none. Height, band, polarisation, side and a longer walk do not remove a real door. The change is to name it "door".
 Door against wall by the two pole rows: no. True-wall lines are also 6 dB (median) stronger at 2.3 than at 2.8 m, 68 to 74 % of them by 5 dB or more. Telling a shut door from a wall is not shown.
+
+Correction (23:43): the traced far scans do not show the garden copy fading with height as the table and my rows said: at 2.49 m west -47 dB (2.3 m row), -40 dB (2.8 m), -48 dB (drone); beside it -47 to -60 (far_copy_out.txt, simulated). The edge model was wrong.

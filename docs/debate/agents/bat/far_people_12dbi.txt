@@ -1,0 +1,8 @@
+96 of 96 bodies traced, 0 s
+TRACED | two units 8 min | 25 mW 8 dBi     | 2.8 m | standing 0.35 sitting 0.11 lying 0.00 cat 0.00
+TRACED | two units 8 min | 25 mW 8 dBi     | 6.0 m | standing 0.87 sitting 0.26 lying 0.00 cat 0.04
+TRACED | two units 8 min | 25 mW 12 dBi    | 2.8 m | standing 0.55 sitting 0.20 lying 0.00 cat 0.00
+TRACED | two units 8 min | 25 mW 12 dBi    | 6.0 m | standing 0.99 sitting 0.32 lying 0.08 cat 0.04
+TRACED | two units 8 min | 2.5 W 12 dBi    | 2.8 m | standing 0.96 sitting 0.79 lying 0.64 cat 0.13
+TRACED | two units 8 min | 2.5 W 12 dBi    | 6.0 m | standing 1.00 sitting 1.00 lying 0.92 cat 0.26
+DONE

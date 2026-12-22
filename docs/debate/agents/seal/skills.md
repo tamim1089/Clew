@@ -11,3 +11,4 @@
 23:06 | distill-frameworks (loaded earlier); research-lookup NOT loaded before the price searches, my miss | hardware list: prices opened or marked not confirmed
 23:12 | research-lookup | opened maker sheets instead of search text: antenna front-to-back is 13 to 28 dB, not the 25 we assumed
 23:13 | distill-frameworks | one rule for far rows: a number changes with standoff only if it depends on the path from unit to house (echo, rays, pixels, shake); cell size and packet rates do not
+- 00:14: ultimate-humanizer for docs/desk_test.md; TDRA permit read into hardware.md (temporary authorization, AED 100 + pro rata, 9 working days).

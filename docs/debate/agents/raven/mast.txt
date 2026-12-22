@@ -1,0 +1,16 @@
+MIRROR
+  second height 3.5: ground changes -10 to -5 dB, upstairs +4 to +10, separation 12 to 16; ranges with under 6 dB separation 0 %
+  second height 3.8: ground changes -13 to -8 dB, upstairs +8 to +14, separation 17 to 25; ranges with under 6 dB separation 0 %
+  second height 4.0: ground changes -15 to -8 dB, upstairs +10 to +15, separation 20 to 28; ranges with under 6 dB separation 0 %
+  second height 4.2: ground changes -17 to -10 dB, upstairs +10 to +17, separation 20 to 31; ranges with under 6 dB separation 0 %
+  second height 4.5: ground changes -19 to -11 dB, upstairs +13 to +17, separation 25 to 35; ranges with under 6 dB separation 0 %
+  second height 6.0: ground changes -28 to -16 dB, upstairs +10 to +15, separation 27 to 41; ranges with under 6 dB separation 0 %
+  lowest height with 6 dB separation at every range: 3.3 m; with each wall changing by 6 dB the right way (the frozen rule): 3.7 m
+CORNERS
+  second height 3.5: ground changes -11 to +3 dB, upstairs -15 to +15, separation -14 to 19; ranges with under 6 dB separation 66 %
+  second height 3.8: ground changes -15 to +6 dB, upstairs -8 to +14, separation -7 to 25; ranges with under 6 dB separation 34 %
+  second height 4.0: ground changes -19 to +3 dB, upstairs -5 to +16, separation -1 to 35; ranges with under 6 dB separation 37 %
+  second height 4.2: ground changes -20 to -3 dB, upstairs -8 to +21, separation 1 to 34; ranges with under 6 dB separation 14 %
+  second height 4.5: ground changes -24 to -6 dB, upstairs +9 to +22, separation 23 to 45; ranges with under 6 dB separation 0 %
+  second height 6.0: ground changes -31 to -9 dB, upstairs -5 to +16, separation 14 to 43; ranges with under 6 dB separation 0 %
+  lowest height with 6 dB separation at every range: 4.3 m; with each wall changing by 6 dB the right way (the frozen rule): 4.4 m

@@ -66,3 +66,106 @@
 23:10:09 A start far_502_w_pole_fine
 23:11:45 B end wolf_far rc=0 400s
 23:11:45 B start crow_picture
+23:18:04 B end crow_picture rc=-15 379s
+23:18:04 B start badger_far_check
+23:19:23 A end far_502_w_pole_fine rc=0 554s
+23:19:23 A start far_502_w_drone
+23:20:14 B end badger_far_check rc=0 130s
+23:20:14 B start far_503_f_pole
+23:22:39 A end far_502_w_drone rc=0 195s
+23:22:39 A start far_501_f_pole
+23:22:39 A end far_502_w_drone rc=0 195s
+23:22:39 A start far_501_f_pole
+23:24:59 A end far_501_f_pole rc=-15 140s
+23:24:59 A start aim_check
+23:25:08 B end far_503_f_pole rc=0 294s
+23:25:08 B start far_505_f_pole
+23:24:59 A end far_501_f_pole rc=-15 140s
+23:24:59 A start aim_check
+23:25:08 B end far_503_f_pole rc=0 294s
+23:25:08 B start far_505_f_pole
+23:25:47 B end far_505_f_pole rc=-15 39s
+23:25:47 B start far_502_w_pole_even
+23:25:47 B end far_505_f_pole rc=-15 39s
+23:25:47 B start far_502_w_pole_even
+23:27:38 A end aim_check rc=0 159s
+23:27:38 A start far_502_w_pole_r32
+23:27:38 A end aim_check rc=0 159s
+23:27:38 A start far_502_w_pole_r32
+23:28:44 B end far_502_w_pole_even rc=0 177s
+23:28:44 B start wolf_aim
+23:28:44 B end far_502_w_pole_even rc=0 177s
+23:28:44 B start wolf_aim
+23:30:29 A end far_502_w_pole_r32 rc=-15 172s
+23:30:29 A start badger_far_paths
+23:30:29 A end far_502_w_pole_r32 rc=-15 172s
+23:30:29 A start badger_far_paths
+23:31:50 A end badger_far_paths rc=0 80s
+23:31:50 A start st10
+23:31:50 A end badger_far_paths rc=0 80s
+23:31:50 A start st10
+23:33:24 A end st10 rc=-15 94s
+23:33:24 A start union_check
+23:33:24 A end st10 rc=-15 94s
+23:33:24 A start union_check
+23:35:07 A end union_check rc=-15 104s
+23:35:07 A start union_check2
+23:35:07 A end union_check rc=-15 104s
+23:35:07 A start union_check2
+23:35:53 B end wolf_aim rc=-15 429s
+23:35:53 B start crow_wave_check
+23:35:53 B end wolf_aim rc=-15 429s
+23:35:53 B start crow_wave_check
+23:43:02 A end union_check2 rc=0 474s
+23:43:02 A start st10b
+23:43:09 A end st10b rc=1 7s
+23:43:09 A start g505_f
+23:43:02 A end union_check2 rc=0 474s
+23:43:02 A start st10b
+23:43:09 A end st10b rc=1 7s
+23:43:09 A start g505_f
+23:43:16 A end g505_f rc=1 7s
+23:43:16 A start g505_b
+23:43:24 A end g505_b rc=1 8s
+23:43:24 A start g503_low_f
+23:43:16 A end g505_f rc=1 7s
+23:43:16 A start g505_b
+23:43:24 A end g505_b rc=1 8s
+23:43:24 A start g503_low_f
+23:43:32 A end g503_low_f rc=1 8s
+23:43:32 A start g503_low_b
+23:43:41 A end g503_low_b rc=1 9s
+23:43:41 A start g504_low_w
+23:44:00 A end g504_low_w rc=1 20s
+23:44:00 A start g504_low_e
+23:43:32 A end g503_low_f rc=1 8s
+23:43:32 A start g503_low_b
+23:43:41 A end g503_low_b rc=1 9s
+23:43:41 A start g504_low_w
+23:44:00 A end g504_low_w rc=1 20s
+23:44:00 A start g504_low_e
+23:45:30 B end crow_wave_check rc=0 577s
+23:45:30 B start crow_picture2
+23:45:30 B end crow_wave_check rc=0 577s
+23:45:30 B start crow_picture2
+23:47:22 A end g504_low_e rc=-15 201s
+23:47:22 A start even_check
+23:47:22 A end g504_low_e rc=-15 201s
+23:47:22 A start even_check
+23:47:28 B end crow_picture2 rc=-15 118s
+23:47:28 B start bat_movers
+23:53:31 A end even_check rc=0 369s
+23:53:31 A start low_f_v1
+23:53:31 A end even_check rc=0 369s
+23:53:31 A start low_f_v1
+23:55:56 A end low_f_v1 rc=-15 145s
+23:55:56 A start share_check
+23:57:38 B end bat_movers rc=-15 610s
+23:57:38 B start new_502_w_pole
+00:01:10 A end share_check rc=1 314s
+00:01:10 A start new_502_f_pole
+00:03:02 A end new_502_f_pole rc=-15 112s
+00:18:39 B end new_502_w_pole rc=0 1261s
+00:18:39 B start ray_check
+00:20:32 B end ray_check rc=1 113s
+00:20:32 B start one_502_f_pole

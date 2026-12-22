@@ -1,108 +1,192 @@
 # What to buy for seeing into a villa from 20 m
 
-Checked 22 December 2026. Advice only, nothing was bought. "Opened" prices were read on the linked page today. "Not confirmed" means the shop page would not open, and any figure beside it comes from a search result. Nothing here has been measured by us.
+## In five lines
 
-**Short answer**
-- **Buy first (step A, about USD 911):** one small software radio and a few cables and plugs. No antennas yet.
-- **It tests:** on a desk, with a laptop you already have, whether that radio is quiet and steady enough to notice someone breathing behind walls. If not, little money is lost.
-- **After that (step B, about USD 1,105 plus EUR 1,050 plus AED 805):** antennas, poles, position receivers and a meter, then one afternoon against a real wall from 20 m.
-- **Much later:** a second set for the second man. Drones last, and only for walls.
-- **Do not buy:** drones now, a second radio now, 24 to 77 GHz radar kits (they do not pass block), or anything sold as "sees through walls" with no published numbers.
+1. **Order first:** two Nuand bladeRF 2.0 micro xA4 radios with six attenuators, two dividers and five cables, about USD 1,645 before Nuand's shipping and duties; the dividers are out of stock until 24 December.
+2. **Prove on a desk before buying anything else:** the two radios, each on its own clock, step together through 320 MHz in under a tenth of a second, hold each tone's phase to 20 degrees from 1.6 to 4.4 GHz, and find a planted line at -145 dBm, as weak as a sitting person, under a main signal at -55 dBm (at -73 dBm only, it works from a corner plot or open end and not in a row of houses).
+3. **Do not buy yet:** bigger radios, antennas, poles, position receivers, the analyser or drones.
+4. **It can not do:** see through poured concrete or metal-lined walls, or tell whether a door is open or shut.
+5. **A desk pass does not show it hears a person:** nobody has published that through two walls at 27 m, it still needs a real wall and a permit to transmit, and on some plots a neighbour's house stands where the 20 m spot would be.
 
-**How sure we are.** The first set is what to buy to find out. The full set is only right if the first test passes: the far radio has to hear a person 112 dB under its own leakage, and no datasheet says it can.
+Checked 22 December 2026. Nothing was bought and nothing here was measured by us. "Opened" prices were read on the linked page today.
 
-## 1. First set: one unit, in two steps
+## The wall number that decides people
 
-### Step A: only what test 1 needs
+**House wall plus garden wall, one way, at 2.4 GHz: 20 dB or less for a sitting person, 22 dB or less for a walking one** (calculated: 25 mW, 2.8 m pole or 1.2 m tripod, both looking through the garden wall; [workings](debate/agents/finch/people_gap.md)). A pass only means a person is not ruled out.
+
+- **The free phone test cannot decide this.** A phone and laptop are good to about 6 dB on that sum (estimate), so it says go at 14 or under, no at 26 or over, and nothing in between. Published 20 cm block walls put two walls at 13 to 26 dB, almost all in between.
+- **The real test is one of the two radios with two of the AN220207 antennas** (step B): the radio sends through one antenna, receives through the other on the far side of the wall, and the same is repeated in open air at the same distance. The [sweep program](../tools/radio/sweep.py) already stores strength per tone; average the tones from 2.40 to 2.48 GHz and subtract.
+- **About 1 dB is our aim, not shown.** The radio takes away the phone's handling error (up to 10 dB). Paths around and over the wall remain; separating them needs the wide sweep and analysis code we have not written.
+- **It also needs** one long antenna cable (about 10 m, not on the list, not priced) and a permit, because it transmits from antennas (see "Asking for the permit"). Ask for the approved-device question in the same request.
+
+## Step A: order this and nothing else
 
 | part, number | qty | price each | weight | shop |
 |---|---|---|---|---|
-| Software radio, Nuand bladeRF 2.0 micro xA4 | 1 | USD 540 opened | 363 g | [Nuand](https://www.nuand.com/product/bladerf-xa4/) |
-| 30 dB attenuator, Mini-Circuits VAT-30A+ | 4 | USD 25.28 opened | not on page | [DigiKey](https://www.digikey.com/en/products/detail/mini-circuits/VAT-30A/19186461) |
-| Splitter (feeds a copy of the output back), Mini-Circuits ZFRSC-123-S+ | 1 | USD 126.74 opened, none in stock, 10 due 24 Dec | not on page | [DigiKey](https://www.digikey.com/en/products/detail/mini-circuits/ZFRSC-123-S/16682673) |
-| Cable 1 m SMA to SMA, Molex 0732305316 | 4 | USD 17.00 opened | not on page | [DigiKey](https://www.digikey.com/en/products/detail/molex/0732305316/15291714) |
+| Software radio, Nuand bladeRF 2.0 micro xA4 | 2 | USD 540 opened | 363 g | [Nuand](https://www.nuand.com/product/bladerf-xa4/) |
+| 30 dB attenuator, Mini-Circuits VAT-30A+ | 6 | USD 25.28 opened | not on page | [DigiKey](https://www.digikey.com/en/products/detail/mini-circuits/VAT-30A/19186461) |
+| Divider, used once to split and once to add, Mini-Circuits ZFRSC-123-S+ | 2 | USD 126.74 opened, none in stock, 10 due 24 Dec | not on page | [DigiKey](https://www.digikey.com/en/products/detail/mini-circuits/ZFRSC-123-S/16682673) |
+| Cable 1 m SMA to SMA, Molex 0732305316 | 5 | USD 17.00 opened | not on page | [DigiKey](https://www.digikey.com/en/products/detail/molex/0732305316/15291714) |
+| Laptop with two USB 3 ports | 1 | own one | | |
 
-**Step A: about USD 911**, with one DigiKey shipment (USD 75, [opened](https://www.digikey.com/en/help-support/delivery-information/international-shipping-rates?country=AE)). Nuand's shipping to the UAE is not stated.
+**About USD 1,645**, with one DigiKey shipment (USD 75, [opened](https://www.digikey.com/en/help-support/delivery-information/international-shipping-rates?country=AE)).
 
-We start with the cheaper radio because test 1 measures exactly what we need from it. Its noise figure is **not published**. If it fails test 1, do not give up: try the [Ettus USRP B210](https://www.ettus.com/all-products/ub210-kit/) (USD 2,483 opened, 350 g, noise figure under 8 dB). If the B210 fails too, people cannot be heard from a pole.
+Two cheap radios beat one good one here because the plan uses two boxes with two clocks, which one radio cannot test. The bladeRF publishes no noise figure, which is why the desk test runs at street signal levels. One [B210](https://www.ettus.com/all-products/ub210-kit/) first would cost USD 3,048 and test one box only; two cost USD 5,531. If the cheap pair fails and two B210 are then needed, we lose about USD 1,080 against buying them first; if it passes we save about USD 3,900.
 
-### Step B: only after test 1 passes
+## The desk tests
+
+**Test 0, hopping.** Both radios step together through seven pieces of about 50 MHz, 100 times. The two line up their steps from the received signal only, because in the field they share no laptop. Pass: one round under 100 ms, and phase repeating within 3 degrees after correction by the cable reference. The timing is the part likely to fail. The radio's library can store hop settings; no time is published.
+
+**Test 0b, the wall sweep.** One radio alone, as a wall unit works: port 1 sends and a cable copy goes back to its second receive port. Sweep 1.6 to 4.4 GHz in steps of 3.7 MHz (757 tones, about 50 pieces of 56 MHz), 20 times. Pass: after correction by the cable copy, each tone's phase stays within 20 degrees rms from sweep to sweep, 15 or less to have margin. Write down how long one sweep takes. We found neither number published for this board. The 20 degrees is where false wall lines start when faults are put into simulated scans (debate/agents/bat/shake_far.md): a weak probe on 4.2 m of front wall, walls only, nothing about furniture.
+
+**Do the parts reach 4.4 GHz?** Radio 47 MHz to 6 GHz ([Nuand](https://www.nuand.com/product/bladerf-xa4/)), attenuators 0 to 6 GHz ([DigiKey](https://www.digikey.com/en/products/detail/mini-circuits/VAT-30A/19186461)), dividers 0 to 12 GHz (maker's sheet, seen as a search summary). The cable's shop page gives no frequency, only that it is RG-316; tests 0b and 1 run through it, so a bad cable shows there. No part of step A changes.
+
+**Test 1, the planted line.** Sender port 1 is split: one cable to the listener's second port (reference, about -40 dBm), one to its first port (main signal). Sender port 2 plants a tone 0.3 Hz higher into the main path through the second divider. Set levels with the attenuators and the radio's own gain. Listen 30 s, at 1.7, 2.4, 3.5 and 4.3 GHz. "Seen" means 10 dB over the noise around it.
+
+| run | main signal | planted line | it means, if seen |
+|---|---|---|---|
+| 72 step | -73 dBm | -145 dBm | people can be tried from a corner plot or an open end |
+| 90 step | -55 dBm | -145 dBm | people can be tried from any street |
+
+Two controls, and the line must vanish in both: port 2 switched off; port 2 still sending but its cable unscrewed at the divider.
+
+The line at -145 dBm is calculated to stand about 36 dB over the noise of an 8 dB noise figure, so a miss points to the radios or the method.
+
+| what happened | what it means |
+|---|---|
+| the line stays in either control | it is leaking across: fix the set-up first |
+| seen in both steps | pass |
+| seen at 72, not at 90 | pass for a corner plot or open end only |
+| seen in neither, but seen with everything 30 dB louder | the bladeRF is too noisy: use B210 |
+| seen in neither, loud or quiet | clocks or method: one try with two B210, then drop people |
+
+## Limits
+
+- Poured concrete and metal-lined walls hide what is behind them. Doors open or shut cannot be told apart.
+- A police radio keyed 2 m from an antenna could swamp the receiver: about 14 dB over the B210's maximum input (calculated, 1 W near 400 MHz). It needs a filter. bladeRF not checked.
+- **1.6 to 4.4 GHz is enough for walls** (simulated, two faces of one house, old scans, to be repeated on new ones: debate/agents/lynx/band.md). 2.0 to 4.4 scores the same on that house but drops from 0.18 to 0.09 shown on a second one (Ibis rerun, simulated). 1.6 to 3.2, or the free band at 2.4 GHz, draws no walls.
+- **Sending over 1.6 to 4.4 GHz needs a permit.** It crosses bands used by mobile phones, Wi-Fi, satellite navigation near 1.6 GHz, air traffic radar near 2.8 GHz and aircraft radio altimeters at 4.2 to 4.4 GHz ([ITU-R M.2059](https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.2059-0-201402-I!!PDF-E.pdf), search summary). The UAE level for ordinary wideband devices is -85 dBm per MHz from 1.6 to 2.7 GHz and -70 to -80 above ([TDRA rules v5.0](https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/UWB-and-SRD-Regulations-50.ashx), article 4.2); our 20 dBm spread over 2,800 MHz is about -15, some 70 dB over (calculated). The wall radar class (4.5) is for use against the wall. Article 3.3 lets one apply to exceed the limits. Stopping at 4.0 GHz stays out of the altimeter band.
+- Taking a swaying pole out needs 320 MHz unbroken between 1.3 and 4.0 GHz, outside the licence-free 2.4 GHz band, so it needs a permit.
+- From the street alone, 21 to 46 % of the inside wall length can be seen with block inner walls; with a second unit on one side, 43 to 81 % (calculated). The job needs two units.
+
+## Step B: not a shopping list yet
+
+It will be revised after tests 0 and 1. As it stands:
+
+| part, number | qty | price each | weight | shop |
+|---|---|---|---|---|
+| Wideband antenna, Sevskiy AN220207-001, flat board 27 x 21 cm, 8 to 11 dBi above 1.5 GHz | 3 | USD 48.99 opened, plus 29 shipping | 200 g | [DigiKey](https://www.digikey.com/en/products/detail/sevskiy-gmbh/AN220207-001/22577397), [maker sheet](https://docs.sevskiy.com/datasheets/download.php?file=AN220207-001.pdf) |
+| Position receiver, SparkFun ZED-F9P SMA breakout | 2 | USD 259.95 opened | 6.8 g | [SparkFun](https://www.sparkfun.com/sparkfun-gps-rtk-sma-breakout-zed-f9p-qwiic.html) |
+| Position antenna, SparkFun GPS-15192 | 2 | USD 109.95 opened | 175 g | [SparkFun](https://www.sparkfun.com/gnss-multi-band-magnetic-mount-antenna-5m-sma.html) |
+| Pole, Manfrotto 1004BAC, up to 3.66 m. **Must be guyed**, or swapped for a heavy mast: see below | 2 | AED 402.45 opened, before VAT | 2.15 kg | [Thomann UAE](https://www.thomann.ae/manfrotto_1004bac_124366_cm_black.htm) |
+| Second computer with USB 3 (two boxes 5 to 20 m apart need one each) | 1 | not priced | | |
+| Tape and laser metre | 1 each | not confirmed | | any |
+
+**The mast must sway under 10 mm rms** toward the house, tilt under 0.2 degrees and drift under 50 mm over one walk (walls only; simulated fault runs, debate/agents/bat/shake_far.md, a weak probe that says nothing about furniture). False wall lines start at 16 mm, some at 10. A light 6 m pole without guys sways about 45 mm and a guyed or heavy one about 5 mm (calculated). We have no sway figure for this pole.
+
+**Antennas over 1.6 to 4.4 GHz:** the AN220207 covers it at about 8.5 to 11 dBi (read off the [maker's plot](https://docs.sevskiy.com/datasheets/download.php?file=AN220207-001.pdf)). That is enough for walls, which were simulated with 8 dBi. We found none with 14 dBi over the whole band; the nearest seen, an [L-com dish](https://www.l-com.com/1710-4200-MHz-17-dBi-Gain-Mesh-Parabolic-2x2-MIMO-Dish-Antenna-2-x-Type-N-Female-Connector-HG-1742DP-17EG-NF) (17 dBi, USD 297.99 opened, back order), covers only 1.7 to 4.2 GHz.
+
+About USD 916 plus AED 805, plus the second computer. The third antenna replaces the 2.4 GHz panel, which cannot carry the 320 MHz sway measurement. The people sums assumed 12 to 14 dBi and this antenna has 8 to 11 dBi; they were not redone. Hearing people needs a tripod or a guyed pole.
+
+**Only if tests 2 and 3 below are unclear,** an analyser to measure the walls up close:
 
 | part, number | qty | price each | weight | shop |
 |---|---|---|---|---|
 | Analyser, LibreVNA 2.0 with calibration kit and 2 short cables | 1 | EUR 1,049.92 opened, sale to 27 Dec | not on page | [sdrstore](https://www.sdrstore.eu/test-and-measurement/spectrum-analyzer/librevna-2-0-100khz6ghz-usb-vector-network-analyzer-full-2port-vna-with-calibration-kit/) (bare unit USD 529 on [Tindie](https://www.tindie.com/products/ryanyu/librevna/), no UAE shipping rate) |
 | Amplifier for the analyser's receive side, Nooelec LaNA WB, 0.3 to 8 GHz | 1 | USD 64.95 opened | not on page | [Nooelec](https://www.nooelec.com/store/lana-wb.html) |
-| Wideband antenna, Sevskiy AN220207-001, flat board 27 x 21 cm, 8 to 11 dBi above 1.5 GHz | 2 | USD 48.99 + 29 shipping opened | 200 g | [DigiKey](https://www.digikey.com/en/products/detail/sevskiy-gmbh/AN220207-001/22577397), [maker sheet](https://docs.sevskiy.com/datasheets/download.php?file=AN220207-001.pdf) |
-| 2.4 GHz panel for people, L-com HG2414P, 14 dBi  | 1 | USD 98.49 opened | 430 g | [L-com](https://www.l-com.com/wireless-antenna-24-ghz-14-dbi-flat-panel-antenna-integral-n-female-connector) |
-| Position receiver, SparkFun ZED-F9P SMA breakout | 2 | USD 259.95 opened | 6.8 g | [SparkFun](https://www.sparkfun.com/sparkfun-gps-rtk-sma-breakout-zed-f9p-qwiic.html) |
-| Position antenna, SparkFun GPS-15192 | 2 | USD 109.95 opened | 175 g | [SparkFun](https://www.sparkfun.com/gnss-multi-band-magnetic-mount-antenna-5m-sma.html) |
-| Pole, Manfrotto 1004BAC, up to 3.66 m | 2 | AED 402.45 opened, before VAT | 2.15 kg | [Thomann UAE](https://www.thomann.ae/manfrotto_1004bac_124366_cm_black.htm) |
-| N to SMA adapter for the panel; tape; laser metre | 1 each | not confirmed | | any |
-| Laptop with USB 3 | 1 | own one | | |
 
-**Step B: about USD 1,105 plus EUR 1,050 plus AED 805**, with one more DigiKey shipment. Other shipping and all duties are not confirmed. SparkFun ships abroad and does not list the UAE as barred ([opened](https://www.sparkfun.com/shipping)).
+**The second unit** (its radio is in step A): 3 antennas, 4 cables, 1 divider, 1 position receiver and antenna, one DigiKey shipment, about USD 816, plus 1 pole at AED 402.45.
 
-## 2. Full set, only after the afternoon test passes
+## Tests against a real wall (step B)
 
-**Two men** (one radio and one pole each, plus one position base). Add: 1 radio of the kind that passed, 2 antennas, 1 panel, 4 cables, 1 splitter, 1 position receiver and antenna, 1 DigiKey shipment. **Extra about USD 1,405 with the bladeRF, 3,348 with the B210.** A second laptop is not priced.
+Needs written permission to transmit. Write the predictions down first.
 
-**Two drones** (walls only; they reuse the two radios and antennas).
-
-| part | qty | price each | note |
+| # | what | go on | stop |
 |---|---|---|---|
-| Holybro X650 development kit | 2 | **not confirmed**: the maker's shop would not open (search: USD 899) | 2.0 kg, carries 3.1 kg with a 10,000 mAh battery ([opened](https://docs.holybro.com/drone-development-kit/x650-development-kit/overview)) |
-| 6S 10,000 mAh battery, Tattu 30C | 4 | USD 216.99 opened, shown both as out of stock and on sale | 1.35 kg; plug is EC5, the drone wants XT60, so an adapter. [shop](https://genstattu.com/ta-30c-10000-6s1p-ec5.html) |
-| Hand controller RadioMaster TX16S and R81 receiver | 2 | **not confirmed** (search: about USD 220 and 17) | sold separately from the kit |
-| Raspberry Pi 5, 8 GB | 2 | USD 175 opened, [PiShop](https://pishop.us/product/raspberry-pi-5-8gb/) | running the radio on it is untried |
-| 5 V, 5 A supply that takes 25 V | 2 | **not confirmed** | |
+| 2 | the wall test above on the house wall | loss 6 to 15 dB | house plus garden over 20 dB: no sitting person |
+| 3 | the same through the garden wall | sum with row 2: 20 dB or less | over 20 dB: going above the garden wall helps only about 10 dB, at 6 m (simulated) |
+| 4 | 20 m out, pole 2.8 m, house wall ahead, a second wall behind it, then without | second wall 10 dB over the look without it, within 35 cm of the tape | not seen: no rooms from 20 m |
+| 5 | walk 10 marked points with the position receiver; put the pole back twice | 5 cm or better; wall distance repeats within 2 cm | worse than 10 cm, or 3 cm |
+| 6 | a person still, 5 m inside, 2 minutes, then empty 2 minutes; two boxes on two computers | breathing line 10 dB over the empty run | no line, or one in the empty run |
 
-**Mounting the antennas flat (horizontal).** Calculated: looking down about 20 degrees, an upright (vertical) wave barely bounces off the floor, and a flat one does about 22 dB better. Screw each antenna board flat like a tray, by its four holes, under the drone, the narrow slot end pointing sideways at the house, tipped 20 degrees down. One sends, one listens, about 30 cm apart. The drone keeps that side turned to the house. The propellers are carbon and turn just above; what they do to the signal is untested. On a man's pole the same boards turn upright or flat by hand, two passes. The 2.4 GHz panel can be turned either way (maker's sheet).
-
-Load per drone: radio 363 g, two antennas 400 g, position parts 180 g, computer and supply not weighed: about 1.1 kg of 3.1 kg. A hovering drone shakes 10 to 16 mm, far too much to hear breathing. Its own control link is at 2.4 GHz, inside our band, so move it or leave a gap.
-
-## 3. What each part must do
-
-Numbers from debate/agents/lynx/radio.md (calculated). Tone step **2.5 MHz**: 4 MHz or closer is needed so echoes do not fold back into the house.
-
-| need | number | does the datasheet say so |
-|---|---|---|
-| receiver noise figure | 8 dB or better | bladeRF: **not stated**. B210: yes, under 8 dB ([sheet](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7161/b200_b210_spec_sheet-3236990.pdf)) |
-| output, walls | 20 dBm after the antenna | bladeRF +8 dBm plus 8 dBi: about 16, a little short. B210 over 10: yes |
-| steadiness (next table) | people | **not stated** for either radio |
-| wall antenna gain 9 dBi | walls | AN220207: 8 to 11 above 1.5 GHz: yes |
-| people antenna 14 dBi | people | HG2414P: yes |
-| weak to the back, 25 dB | both | **No.** AN220207 is 13 to 28 dB from 2 to 3.6 GHz (read off the maker's plot). HG2414P: not stated. Put a metal plate behind and measure |
-| position 12 mm (at 1.5 GHz) | walls | ZED-F9P 10 mm sideways: yes at 1.5 GHz, no above 2.45 |
-
-**The 112 dB question.** The radio's own leak is 112 dB stronger than a person. But the radio can sort echoes by distance, and the leak is at 0 m while the person is at 27 m. Calculated (sim/lab/seal_gate.py, 90 dB weighting):
-
-| strong echo | over the person | 57.5 MHz, one tuning | 85 MHz, two tunings that wobble alike |
-|---|---|---|---|
-| leak at the antennas | 112 dB | pushed down 92 | pushed down 91 |
-| house front wall, 5 m before the person | 88 dB | pushed down only 15 | pushed down 38 |
-
-So the front wall is the hard one, not the leak: the radio must hold that echo steady to about 83 dB (one tuning) or 60 dB (two), with 10 dB spare. If every tone wobbles on its own after retuning, sorting by distance gives only 12 dB. A swaying pole moves the wall echo far more than this, so each look must be divided by the front wall's own echo. Whether that works is untested.
-
-**Why the analyser is not the far radio.** Its maker's [spec sheet](https://raw.githubusercontent.com/jankae/LibreVNA/master/Documentation/UserManual/specsheet.pdf) gives 105 dB of range below 2.94 GHz and only 60 dB above (50 worst), at its slowest setting. It is for measuring walls up close and checking the radio.
-
-## 4. First test, one afternoon
-
-Needs written permission to transmit (section 5). A real block wall with a garden wall, or two walls set 2 to 5 m apart. Write the predictions down first.
-
-| # | place and measure | go on | stop: wrong hardware or plan |
-|---|---|---|---|
-| 1a | Step A, cables only: output split into a reference and a leak path through attenuators. 10 s. Look at the leak's noise at a 27 m distance, 0.2 to 0.5 per second | 122 dB or more under the leak | less than 112 dB |
-| 1b | Same run: leak divided by the reference, its wobble at 0.2 to 0.5 per second | 83 dB or more under | less than 60 dB: no people from a pole (try the B210 first) |
-| 2 | Antennas 1 m each side of the **house wall**, then same spacing in air | loss 6 to 15 dB at 2.4 GHz | 19 dB or more: no people at 2.4 GHz |
-| 3 | Same through the **garden wall** | 15 dB or less | 20 dB or more: antennas must go above it |
-| 4 | Unit **20 m** out, pole 2.8 m, house wall ahead, second wall behind it, then without | second wall 10 dB over the look without it, within 35 cm of the tape | not seen: no rooms from 20 m with this radio |
-| 5 | Walk 10 marked points with the position receiver; put the pole back twice | 5 cm or better along the walk; wall distance repeats within 2 cm | worse than 10 cm, or distance off by 3 cm or more |
-| 6 | **Person** standing still 5 m inside, 2 minutes; then empty 2 minutes | breathing line 10 dB over the empty run | no line, or a line in the empty run |
-
-Step A does not yet include a way to plant a known wobble 112 dB down and see the radio find it; without that, a quiet result could also mean the radio is deaf to it. The part for this is not chosen.
-
-Test 1 needs only step A. Buy step B after it passes. The pass numbers for 2 to 6 are chosen from our simulations and can be wrong.
-
-## 5. Law
+## Law
 
 Sending radio from 20 m into a house, and flying, both need permits in the UAE. The wall radar class in the [TDRA rules](https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/UWB-and-SRD-Regulations-50.ashx) is for use against the wall (about 1 m) and not from aircraft; at 20 m the only level we found is 25 mW at 2.4 GHz. Drones need [GCAA](https://www.gcaa.gov.ae/en/uas-registration) operating permission. Plan this as police or rescue use with permission, and ask before the first transmission outdoors. Whether customs holds radio parts was not checked.
+
+### Asking for the permit
+
+Read on TDRA's own pages on 23 December 2026. Nobody was contacted.
+
+- **Which permission:** not found: an experimental, research or police licence. The nearest is a **temporary spectrum authorization**, 1 to 90 days ([TDRA brochure](https://tdra.gov.ae/-/media/TDRA-Media/Brochures/English/HOW-TO-APPLY-FOR-SPECTRUM-AUTHORIZATION.ashx), old, still under the name TRA). "Technology trials", at AED 500 a day, is written for demonstrating new technology, such as at exhibitions ([fees regulation 4.0](https://tdra.gov.ae/-/media/0284891C230E4576950B1055FC674E21.ashx), note 26).
+- **Who and how:** online with a UAE Pass login, as individual, business or government ([wireless permits service](https://tdra.gov.ae/en/Services/issuance-of-wireless-permits)). The older brochure asks for a signed, printed form and a company letter. It also says no band in the UAE is licence-free.
+- **What the form asks:** field list not found (it is behind the login). The permit sets power, bandwidth, place, number of devices, user and dates (brochure). The service page says a TDRA-approved wireless device must be available; our bare radio boards may not be one, and [type approval](https://tdra.gov.ae/-/media/TDRA-Media/Resources/Resources-2025/TDRA-Service-Manual---EN---16-Oct-2025.ashx) is for registered equipment suppliers. Ask TDRA about this first.
+- **Cost:** AED 100 per application, plus the yearly frequency fee times days/365, at least AED 100 (fees regulation 4.0, note 3). The yearly fee for a 2.8 GHz sweep like ours: not found.
+- **Time:** 9 working days on the [service manual](https://tdra.gov.ae/-/media/TDRA-Media/Resources/Resources-2025/TDRA-Service-Manual---EN---16-Oct-2025.ashx) (16 October 2025, p. 15); "1 day to 4 weeks" in the brochure. Security clearance may add to it.
+- Not found in: the brochure, the two fees regulations (2.0 and 4.0), the service manual, the wireless permits page, the UWB and SRD rules, and searches of tdra.gov.ae. TDRA's spectrum services page returned "not found" (404).
+
+## Optional: the free phone test
+
+Not worth half an hour as a gate, and at 30 spots per wall it takes over an hour. It needs a phone and a Linux laptop. It can only catch a hopeless pair of walls (a sum of 26 dB or more).
+
+1. On the phone, turn on the hotspot and set it to the 2.4 GHz band.
+2. Join it from the laptop. Type `iw dev` and note the name after `Interface` (for example `wlp0s20f3`).
+3. Pick a house wall with no door or window within 3 m. Put the phone 1 m from it on one side and the laptop 1 m from it on the other, both on chairs.
+4. Run this and write down the middle value of the ten (put your own name for `wlp0s20f3`):
+   `for i in $(seq 10); do iw dev wlp0s20f3 link | grep signal; sleep 1; done`
+5. In open air, set phone and laptop the same distance apart as they were (2 m plus the wall's thickness), held the same way, and run it again.
+6. The wall's loss is the open air number minus the wall number. For example -40 and -52 is a loss of 12 dB.
+7. Do this at 30 spots along the house wall, then 30 along the garden wall, each spot with its own open air reading, phone and laptop held the same way every time. If the laptop drops the hotspot, write "lost".
+
+| spot | house: open air | house: wall | house: loss | garden: open air | garden: wall | garden: loss |
+|---|---|---|---|---|---|---|
+| 1 | | | | | | |
+| 2 | | | | | | |
+| 3 | | | | | | |
+| 4 | | | | | | |
+| 5 | | | | | | |
+| 6 | | | | | | |
+| 7 | | | | | | |
+| 8 | | | | | | |
+| 9 | | | | | | |
+| 10 | | | | | | |
+| 11 | | | | | | |
+| 12 | | | | | | |
+| 13 | | | | | | |
+| 14 | | | | | | |
+| 15 | | | | | | |
+| 16 | | | | | | |
+| 17 | | | | | | |
+| 18 | | | | | | |
+| 19 | | | | | | |
+| 20 | | | | | | |
+| 21 | | | | | | |
+| 22 | | | | | | |
+| 23 | | | | | | |
+| 24 | | | | | | |
+| 25 | | | | | | |
+| 26 | | | | | | |
+| 27 | | | | | | |
+| 28 | | | | | | |
+| 29 | | | | | | |
+| 30 | | | | | | |
+| middle | | | | | | |
+
+Add the two middle losses (house wall plus garden wall). 14 dB or less: go. 26 dB or more: no. Nothing in between.
+
+## Later and reference
+
+**Where two boxes stand for people** (calculated, debate/agents/lynx/split.md): in front of the house the wall mirrors a signal 90 dB over a sitting person; toward one end with an empty plot beyond, 72 dB; corner plot, one box per side, 65 dB.
+
+**Width and hopping of the two radios:**
+
+| what | bladeRF 2.0 micro xA4 | B210 |
+|---|---|---|
+| widest piece at once | 56 MHz ([maker](https://www.nuand.com/bladerf-2-0-micro/)); 122.88 MHz only in an overclocked mode that keeps 8 bits ([maker](https://www.nuand.com/2023-02-release-122-88mhz-bandwidth/)), too coarse for us | 56 MHz with one channel, 30.72 MHz with two ([sheet](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7161/b200_b210_spec_sheet-3236990.pdf)) |
+| time to change piece | maker's figures found only for the older bladeRF1: 0.13 ms with stored settings, about 4 ms without ([maker page](https://nuand.com/libbladeRF-doc/v2.5.0/tuning.html)); **none found for this board** | **none found from the maker**; users report about 1.5 ms for short hops and 170 ms for long ones (search summary only) |
+| phase after changing piece | **not published** | **not published** |
+
+The wall sweep of 2.8 GHz is about 50 pieces of 56 MHz (92 for a B210 with both receive ports). No time per hop is published for this board, so test 0b times it.
+
+**Antenna row, if a unit gets more than one pair** (simulated in free space, debate/agents/people/far.md): listen antennas 12 cm apart, send antennas 48 cm apart, tapered tones. Not traced in a house.
+
+**Drones** are left off this list: a man walks for walls and stands a tripod for people. They would be for walls only, later.

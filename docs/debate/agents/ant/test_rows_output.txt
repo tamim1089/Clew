@@ -1,0 +1,4 @@
+creeping wave, a = 0.15 m, field along the body (TM): front echo at -0.30 m, round-the-back echo at 0.47 m of path, -62.3 dB against the front echo
+creeping wave, a = 0.15 m, field across the body (TE): front echo at -0.30 m, round-the-back echo at 0.47 m of path, -35.8 dB against the front echo
+gypsum plaster 12.5 mm each face, extra loss one way by band (dB): +0.0 -1.1 -0.2 -0.6
+gypsum plaster 20.0 mm each face, extra loss one way by band (dB): -0.0 -0.7 +1.0 +1.1

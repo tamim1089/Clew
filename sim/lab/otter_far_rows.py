@@ -61,3 +61,12 @@ print(f"[ADD] roof tank 5 m behind the face, 7 m up, from 2.5 m: lands {np.hypot
 print(f"[ADD] ledge up to 8 m high reads at most {np.hypot(R0, 5.5) - R0:.2f} m behind the face from 2.5 m")
 print(f"[ADD] second round, wall 4 m in: spread against the first at 1 m {-20 * np.log10(9 / 5):.1f} dB, at 20 m {-20 * np.log10((R0 + 8) / (R0 + 4)):.1f} dB")
 print(f"[ADD] rain 0.005 dB per 30 m (ITU-R P.838-3, source in P2.2.19) over {2 * (R0 + H):.0f} m: {0.005 * 2 * (R0 + H) / 30:.3f} dB")
+
+# ---- after Lynx's second look: 1 copies from behind arrive by two equal paths (back lobe out, front home, and the reverse): up to +6 dB with one antenna
+# 2 the garden-wall edge loss is Lynx's truncated mirror (sim/lab/lynx_recheck_otter.py): 10 and 15 dB, replaces the knife-edge lines [COPY] above for rows over the wall
+for name, one, fb40 in (("block wall / shed 3 m", -30, -50), ("house 15 m", -33, -53), ("car 3 m", -21, -41), ("car 12 m", -24, -44), ("post 3 m", -40, -60), ("tank 2 m", -29, -49), ("mate 2 m", -34, -54), ("mate 4 m", -38, -58), ("own body", -27, -47), ("panel 2 m", -21, -41)):
+    print(f"[BOTH] {name:22s} copy {one + 6} dB (front to back 20), {fb40 + 6} dB (40)")
+r = (1 - np.sqrt(3.5)) / (1 + np.sqrt(3.5))           # smooth lossless block slab in air, eps 3.5 (villa.HB_EPS)
+print("[SLAB] back face and repeats against the front face:", ", ".join(f"{20 * np.log10((1 - r * r) * abs(r) ** (2 * n)):.1f}" for n in range(4)), "dB")
+chest = [h - (h - 1) * 20 / 27 for h in (2.3, 2.8)]
+print(f"[THROUGH] straight ray to a 1 m target 5 m in is at {chest[0]:.2f} / {chest[1]:.2f} m at the garden wall, under 1.96: a person there pays it; 17 - 25 = -8 dB (25 dB as claude_far_sums.py), Lynx -10")

@@ -12,12 +12,14 @@ def person(T, R):
     return pr + 20 * np.log10(max(np.cos(beta / 2), .1)), np.degrees(beta)
 def mirror(T, R, axis, c, lo, hi):                          # flat wall axis=c spanning lo..hi on the other coordinate
     o = 1 - axis; dt, dr = T[axis] - c, R[axis] - c
-    if dt * dr <= 0: return None
+    out = -1 if c == 0 else 1                           # a face is only seen from its outer side
+    if dt * out <= 0 or dr * out <= 0: return None
     hit = T[o] + (R[o] - T[o]) * abs(dt) / (abs(dt) + abs(dr))
     if not lo <= hit <= hi: return None
     I = T.copy(); I[axis] = 2 * c - T[axis]; H = np.zeros(2); H[axis] = c; H[o] = hit
     return fs(np.linalg.norm(R - I)) - 8 + pat(P - T, H - T) + pat(P - R, H - R)
 for name, T, R in [("street, 5 m apart", (5, -22.1), (10, -22.1)), ("street, 10 m apart", (2.5, -22.1), (12.5, -22.1)), ("street, 20 m apart", (-2.5, -22.1), (17.5, -22.1)),
+                   ("both right of house, mid off end", (10, -22.1), (26, -22.1)), ("corner, close: 8 m + 8 m out", (-2, -8), (-8, 2)),
                    ("street + west side (corner)", (7.5, -22.1), (-22.1, 5.)), ("street + back (opposite)", (7.5, -22.1), (7.5, 34.1))]:
     T, R = np.array(T, float), np.array(R, float)
     d = np.linalg.norm(R - T); direct = fs(d) + pat(P - T, R - T) + pat(P - R, T - R)

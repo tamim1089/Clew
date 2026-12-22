@@ -1,0 +1,30 @@
+== seal_far20
+== seal_sums
+dust eps (5-0.25j) 0.1 g/m3: 0.00002 dB over 10 m and back
+dust eps (5-0.25j) 1.0 g/m3: 0.00015 dB over 10 m and back
+dust eps (5-0.25j) 10.0 g/m3: 0.00154 dB over 10 m and back
+dust eps (10-2j) 0.1 g/m3: 0.00004 dB over 10 m and back
+dust eps (10-2j) 1.0 g/m3: 0.00041 dB over 10 m and back
+dust eps (10-2j) 10.0 g/m3: 0.00409 dB over 10 m and back
+float32 delay 20 ns: error -96 dB
+float32 delay 50 ns: error -90 dB
+float32 delay 100 ns: error -84 dB
+float32 delay 200 ns: error -78 dB
+phone mast 20 MHz: distance cell 7 m
+TV 8 MHz: distance cell 19 m
+DAB 1.5 MHz: distance cell 98 m
+GPS 1.023 MHz: distance cell 147 m
+mast: echo -112 dBm, 1 s gain: 55 dB over noise, 52 dB under the direct signal (mast level -60 dBm assumed)
+GPS: echo -181 dBm, breathing line in 120 s with a 0 dBi antenna -4 dB over noise, 52 dB under direct
+satellite internet: roof 43 dB, wall 15 dB, echo -165 dBm, 84 dB under direct
+wall 125 Hz: 43 dB; 60 dB speech arrives at 17 dB; echo in and out 86 dB under
+wall 500 Hz: 55 dB; 60 dB speech arrives at 5 dB; echo in and out 110 dB under
+wall 1000 Hz: 61 dB; 60 dB speech arrives at -1 dB; echo in and out 122 dB under
+coil at 0.3 m: -42 dB
+coil at 1.0 m: -99 dB
+coil at 1.3 m: -113 dB
+50 Hz skin depth in tissue 0.5 S/m: 101 m
+rooms 8 K apart, foam 0 cm: outer face step 1.36 K
+rooms 8 K apart, foam 2 cm: outer face step 0.54 K
+rooms 8 K apart, foam 5 cm: outer face step 0.28 K
+rooms 8 K apart, foam 10 cm: outer face step 0.16 K

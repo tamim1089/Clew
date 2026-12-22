@@ -1,0 +1,7 @@
+P11.4.10 | app/live.html draws no door marks and no word 'sure' (screenshot 390 and 1440 px). The old app/villa.html is unchanged.
+P11.4.11 | app/live.html draws no stairs (screenshot).
+P11.5.19 | The page holds its data (26 KB), shows 'Loading' until the script runs and drew first at 106 ms on this laptop; a phone was not timed.
+P11.6.15 | 12 wall pieces on G502 lie within 0.22 m of a true wall at depths 5.5 to 13.3 m (simulated, practice, ground or upstairs walls); a 5 m bar is now on the map.
+P11.7.10 | No 'Top' button; every control is whole at 390 px (screenshot).
+P11.7.11 | At 1024 x 768 no control is clipped and no label overlaps a control (screenshot, after moving the floor label clear of the house).
+P11.7.14 | Greyscale print keeps 'not looked at', 'not searched' and dotted floor apart; old parts print near black (print to PDF; button and fold now left off). No 'seen empty' state exists.

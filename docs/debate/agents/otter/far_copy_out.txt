@@ -1,0 +1,7 @@
+west  pole 2.3+2.8| depth 1.99: median -56.4 dB (10.5 m) | depth 2.49: median -39.5 dB (10.5 m) | depth 2.99: median -51.0 dB (10.5 m) | ground floor inner walls 10/50/90 %: -45 / -27 / -23 dB
+west  row 2.3     | depth 1.99: median -59.7 dB (10.5 m) | depth 2.49: median -47.1 dB (10.5 m) | depth 2.99: median -46.8 dB (10.5 m) | ground floor inner walls 10/50/90 %: -42 / -27 / -20 dB
+west  row 2.8     | depth 1.99: median -57.3 dB (10.5 m) | depth 2.49: median -40.1 dB (10.5 m) | depth 2.99: median -53.2 dB (10.5 m) | ground floor inner walls 10/50/90 %: -52 / -34 / -28 dB
+west  drone 4.5+6 | depth 1.99: median -58.7 dB (10.5 m) | depth 2.49: median -48.3 dB (10.5 m) | depth 2.99: median -54.4 dB (10.5 m) | ground floor inner walls 10/50/90 %: -57 / -53 / -47 dB
+front pole 2.3+2.8| depth 1.32: median -48.8 dB (14.0 m) | depth 1.82: median -56.5 dB (14.0 m) | depth 2.32: median -56.8 dB (14.0 m) | ground floor inner walls 10/50/90 %: -999 / -31 / -26 dB
+front row 2.3     | depth 1.32: median -53.1 dB (14.0 m) | depth 1.82: median -53.2 dB (14.0 m) | depth 2.32: median -53.5 dB (14.0 m) | ground floor inner walls 10/50/90 %: -999 / -30 / -22 dB
+front row 2.8     | depth 1.32: median -51.9 dB (14.0 m) | depth 1.82: median -61.9 dB (14.0 m) | depth 2.32: median -60.4 dB (14.0 m) | ground floor inner walls 10/50/90 %: -999 / -36 / -29 dB

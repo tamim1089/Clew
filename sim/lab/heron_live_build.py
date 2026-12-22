@@ -25,7 +25,7 @@ def floor(f):
     return dict(searched=dict(walls=on and f.get("walls_searched", True), furniture=bool(f.get("boxes_searched")),
                               doors=bool(f.get("doors_searched")), people=bool(f.get("people_searched"))),
                 walls=f.get("walls", []), boxes=f.get("boxes", []), doors=f.get("doors", []), people=f.get("people", []),
-                notSearched=f.get("not_searched", []))
+                notSearched=f.get("not_searched", []), blind=f.get("blind", []))
 
 
 floors = d.get("floors", {})
@@ -34,7 +34,7 @@ data = dict(name=a.house, practice="PRACTICE" in d.get("scanned_at", ""), dist=i
             house=d.get("house", dict(width=15, depth=HOUSES.get(a.house, (11, None))[0])),
             gaps=d.get("gaps", GAPS.get(a.house, ANY)),
             floors=[floor(floors.get("ground", {})), floor(floors.get("upstairs", {}))],
-            garden=dict(searched=bool(garden.get("searched")), items=garden.get("items", [])), note=d.get("note", ""))
+            garden=dict(searched=bool(garden.get("searched")), items=garden.get("items", [])), note=d.get("note", ""), walks=d.get("walks", []), redo=bool(d.get("redo")))
 page = open("app/live.html").read()
 page, n = re.subn(r"/\*DATA\*/.*?/\*END\*/", lambda m: "/*DATA*/" + json.dumps(data, separators=(",", ":")) + "/*END*/", page, flags=re.S)
 assert n == 1, "DATA block not found in app/live.html"

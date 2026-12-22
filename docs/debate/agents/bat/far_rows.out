@@ -1,0 +1,19 @@
+G501 from 22 m, four sides: clear places of 32, middle 15, 1 in 10 at most 9; spots needing 2+ inner walls from every place 0 %; front side only: no clear place 38 %, needs 2+ 15 %
+G502 from 22 m, four sides: clear places of 32, middle 16, 1 in 10 at most 10; spots needing 2+ inner walls from every place 0 %; front side only: no clear place 35 %, needs 2+ 1 %
+G503 from 22 m, four sides: clear places of 32, middle 14, 1 in 10 at most 7; spots needing 2+ inner walls from every place 0 %; front side only: no clear place 33 %, needs 2+ 2 %
+G504 from 22 m, four sides: clear places of 32, middle 13, 1 in 10 at most 8; spots needing 2+ inner walls from every place 0 %; front side only: no clear place 31 %, needs 2+ 14 %
+G505 from 22 m, four sides: clear places of 32, middle 14, 1 in 10 at most 7; spots needing 2+ inner walls from every place 0 %; front side only: no clear place 38 %, needs 2+ 10 %
+fridge 0.7 x 0.7 m, person 0.3 m behind, from 22 m: clear places middle 23 (loss 1.4 dB), 1 in 10 at most 23, least 23; no clear place 0 %
+metal shield 1.2 x 0.05 m, person 0.3 m behind, from 22 m: clear places middle 23 (loss 1.4 dB), 1 in 10 at most 23, least 23; no clear place 0 %
+car 4.5 x 1.8 m, person 0.3 m behind, from 22 m: clear places middle 21 (loss 1.8 dB), 1 in 10 at most 16, least 13; no clear place 0 %
+person 0.5 m inside against 5 m inside, distance only: from 22 m 3.2 dB; from 1 m 24.1 dB
+two people 0.5 m apart in depth, level ratio from distance: 0.32 dB at 22 m, 1.45 dB from 1 m
+sideways cell at 27 m, 3.2 GHz, walked 20 m: 0.06 m
+sideways cell at 27 m, 3.2 GHz, standing, antennas spread 0.85 m: 1.49 m
+sideways cell at 27 m, 3.2 GHz, standing, one 15 cm panel: 8.46 m
+looking down on a body 0.6 m high at 27 m from 2.8 / 6 m: 5 / 11 degrees
+floor corner adds to washer at 2 m, dB: 1.2 m +11.3; 2.3 m +75.5; 2.8 m +102.1; 4.5 m +141.9; 6.0 m +164.6
+floor corner adds to washer at 25 m, dB: 1.2 m +8.2; 2.3 m +15.1; 2.8 m +18.7; 4.5 m +23.7; 6.0 m +82.3
+floor corner adds to wardrobe at 2 m, dB: 1.2 m -0.0; 2.3 m +1.4; 2.8 m +12.0; 4.5 m +114.4; 6.0 m +146.1
+floor corner adds to wardrobe at 25 m, dB: 1.2 m +2.7; 2.3 m +2.8; 2.8 m +7.8; 4.5 m +17.4; 6.0 m +21.4
+bat_far_rows.py sha256 8296c4d83e368394

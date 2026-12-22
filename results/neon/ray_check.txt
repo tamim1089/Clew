@@ -1,0 +1,36 @@
+PASS LINES (written before any run):
+ - seed 43, table 2^28 and 16e6 rays against base: in every metre of depth from 0.6 to 14.45 m the profile difference is
+   22 dB or more under that window's loudest inner echo: pass. Any metre less than 13 dB under: WRONG SCAN. Between:
+   marginal. (22 dB is 15 dB under the drawing limit, which sits 7 dB under the loudest inner echo.) 4e6 rays is shown,
+   not judged.
+ - one plain wall alone in the scene (west wall without windows or concrete, no ground, no garden walls), straight ahead:
+   the traced echo within 1 dB of the mirror formula (image path, the block's own reflection, free space at 3.2 GHz as the
+   tracer does it). Changed after the dry check: the real facade at 22 m gives -3.5 dB, swinging with frequency, because
+   the 2 m Fresnel zone takes in the concrete beam and the beam to the face passes 0.34 m over the garden wall. The real
+   facade is shown, not judged. The same comparison on the 1 m scan of this wall gives -0.25 dB.
+ - paths: no sender's list full at the first try; the 2^27 table keeps 99 % or more of the paths the 2^28 table keeps.
+Profiles are averaged per pair in power, without focusing, so a difference is if anything overstated. Depth is read with
+wrap-around, because the range profile repeats every c/df = 37.47 m and the house is 45 to 74 m of path away.
+
+
+  base: shares [0.8, 0.5], ray_share 0.8, turns 2
+  traced pole base: 75,846 paths kept, most wanted by one sender 3,296,421, lists full at first try 0, 33.0 s
+  8M 43: shares [0.8, 0.5], ray_share 0.8, turns 2
+  traced pole 8M 43: 76,000 paths kept, most wanted by one sender 3,296,396, lists full at first try 0, 26.6 s
+  2M 42: shares [0.8, 0.5], ray_share 0.8, turns 2
+  traced pole 2M 42: 46,337 paths kept, most wanted by one sender 1,414,053, lists full at first try 0, 21.0 s
+  2M 43: shares [0.8, 0.5], ray_share 0.8, turns 2
+  traced pole 2M 43: 46,550 paths kept, most wanted by one sender 1,409,256, lists full at first try 0, 10.6 s
+  1M 42: shares [0.8, 0.5], ray_share 0.8, turns 2
+  traced pole 1M 42: 34,433 paths kept, most wanted by one sender 910,548, lists full at first try 0, 17.8 s
+
+pole: 72 pairs, loudest inner echo -26.2 dB under the face echo, at 9.03 m depth
+  difference from base, dB under the loudest inner echo, per metre of depth
+               face  0.6-1    1-2    2-3    3-4    4-5    5-6    6-7    7-8    8-9   9-10  10-11  11-12  12-13  13-14    14+
+  8M 43         -36    -50    -36    -42    -32    -35    -36    -18    -25    -11    -10    -43    -22    -25    -21    -19   worst -10 -> WRONG SCAN
+  2M 42         -36    -50    -31    -41    -32    -28    -34    -16    -27     -8     -7    -41    -21    -23    -21    -21   worst -7 -> WRONG SCAN
+  2M 43         -36    -43    -31    -40    -33    -29    -37    -16    -23     -7     -7    -40    -22    -25    -22    -30   worst -7 -> WRONG SCAN
+  1M 42         -37    -39    -31    -41    -32    -26    -34    -14    -23     -5     -4    -39    -18    -22    -22    -19   worst -4 -> WRONG SCAN
+  paths: base 75,846; 8M 43 76,000; 2M 42 46,337; 2M 43 46,550; 1M 42 34,433; lists full at first try: 0
+
+whole job 111 s; windows traced: ['pole']

@@ -21,6 +21,7 @@ One wall gives only the direction towards it. Moving each look back by the wall 
 - 1 microwatt: no breathing even on a tripod.
 - 25 mW and 1 W, hand or drone moving level: found 90 to 100 % with two rulers and the fit; 0 to 10 % without the fit.
 - Drone moving up and down too: two rulers fail (0 to 55 %); three rulers 100 % (only 16 runs for the drone).
+- Ruler error: 0.1 and 0.5 mm rms still found (98 to 100 %); 2 mm gives 8 to 40 %. Corner angle wrong by 2 degrees: 65 to 100 %. Clock drift 0.1 rad: 88 to 95 %. Some drone 1 W cells were cut by the 90 s limit.
 - Shake left after the rulers at 25 mW: 0.003 mm in the model. That is the noise floor of the ruler, not a real figure.
 
 ## What this has not tested

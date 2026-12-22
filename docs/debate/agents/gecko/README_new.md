@@ -8,18 +8,28 @@ Clew is a plan for a radar that lets police or rescue teams see inside a villa b
 
 ## The goal: see inside from 20 m
 
-Two people, or two drones, stay about 20 m outside the garden wall, send weak radio waves at the villa while they move round it, and build a live picture from the echoes. Any part of the picture that is old should turn red.
+Two people, or two drones, stay about 20 m outside the garden wall. They send weak radio waves at the villa while they move and build a live picture from the echoes. Any part of the picture that is old should turn red. That is the goal, and it is not reached.
 
-That is the goal, and it is not reached. First simulated looks from 20 m, on one practice house, ground floor:
+**A normal street gives less than 20 m.** From garden wall to the opposite garden wall an access lane is about 9 to 12 m and a residential street about 12 to 17 m (our sum from the Abu Dhabi street design manual; Dubai and Sharjah widths were not found). Use 20 m only on a wide road or an empty plot ([where to stand](docs/debate/agents/bee/where_to_stand.md)). Everything there is simulated or calculated, **nothing is tested on a real villa**, and **people are not covered**.
 
-- **Street side:** 54 % of the wall length was drawn, and 30 % of what was drawn is wrong. With the inner walls taken out, 1 m was still drawn.
-- **West side:** 77 % drawn and 63 % wrong, with 16 m drawn when the inner walls were taken out. That is a fail. About half of the wrong lines are walls of the floor above.
+### From 20 m, walls work in part and the rest mostly fails
 
-Both numbers come from the house the program was set up on ([result](docs/debate/agents/crane/far_rules.md)). Houses it has not seen are being scanned now.
+Made-up practice houses, ground floor. Figures marked "old scan" come from scans that are being repeated because the simulator had faults.
 
-**Two places are needed, and one of them is beside the house.** Walls that run away from the street send nothing back to the street from any height. By calculation, one unit on the street can see 21 to 46 % of the inner walls of a block house. A second unit on one side, in a lane, a second street or a neighbour's garden, brings that to 43 to 81 % ([sums](docs/debate/agents/bee/far_plots.md)).
+| What | From 20 m | Status and source |
+|---|---|---|
+| Walls | Some walls that face the unit are drawn on the house the rule was set on. On the one house it had not seen, 0.00 of the wall length was shown once the strips it cannot read were left out, and with the inner walls removed it still drew 10.7 m. Walls running away from the unit send no straight echo back | simulated, old scan, [rule](docs/debate/agents/crane/far_rules.md), [street rules](docs/debate/agents/things/street_rules.md) |
+| Doors | It can say "there is a wall here". An open and a shut door differ by 1 dB or less from a pole, so it cannot say which | calculated, [doors](docs/debate/agents/mole/far_doors.md) |
+| Furniture | Not found. 184 things were marked and 11 sat on a piece; chance gives 6.5 | simulated, old scan, [furniture](docs/debate/agents/fox/furniture.md) |
+| People | At best "something moves". The movement detector marks a sitting person in 0.62 of placements from 6 m height (0.12 from 2.8 m) and a curtain in 0.94 from 6 m. A newer rule that looks for a change of place failed, and it passes a still sitter in only 0.06 of runs. A quiet picture does not mean the house is empty | calculated, old scan, two units on opposite sides, 8 minutes each in the first test, [movers](docs/debate/agents/ant/movers.md), [change of place](docs/debate/agents/ant/track.md) |
+| Upstairs | The picture cannot say which floor a wall line is on | simulated, [rule](docs/debate/agents/crane/far_rules.md) |
+| Materials | One house traced with two computer models of its block walls: the rule as set draws 16.5 m of wall with one and 0 m with the other. A lower limit brings walls back, not yet tested blind | simulated, old scan, [block walls](docs/debate/agents/crane/solid.md) |
 
-The other results below come from 1 metre and tell us about the method only.
+Whether a still person could be heard at all depends on what two real walls cost, and we have not measured that ([sums](docs/debate/agents/finch/people_gap.md)). Distance alone costs a lot: a person 5 m inside gives an echo 26 dB weaker from 20 m than from 1 m (calculated, [sums](docs/debate/claude_far_sums.txt)).
+
+<!-- NEW SCANS: heading "### Wall scores from 20 m" and the table go here -->
+
+The results further down come from 1 metre and tell us about the method only.
 
 ## Results so far: some walls pass, people mostly missed
 
@@ -28,11 +38,11 @@ All numbers are simulated. "Shown" is the share of the true wall length that got
 | What | Result from 1 metre, method test | Source |
 |---|---|---|
 | Walls running front to back, ground floor, two houses the rule was not tuned on | 52 % shown, 9 % wrong and 55 % shown, 16 % wrong | [result](docs/debate/claude_wall_rule_G501_G505.txt) |
-| Walls running left to right, two other houses | **Failed.** 81 % shown with 39 % wrong, and 35 % shown with 41 % wrong | [result](docs/debate/claude_wall_rule_fb.txt) |
+| Walls running left to right, three other houses | **Failed.** 81 % shown with 39 % wrong, 35 % with 41 % wrong, 41 % with 40 % wrong | [result](docs/debate/claude_wall_rule_fb.txt) |
 | A house with no inner walls | **Failed.** The rule still draws 7.5 to 39.8 m of wall. It cannot say "nothing here" | [test](docs/debate/agents/crane/hall_and_control.md) |
 | Walls behind another inner wall | Not found | [split](docs/debate/claude_wall_split.txt) |
 | Doors | Open doors can sometimes be cut out of a wall line. Shut doors mostly can't | [test](docs/debate/agents/mole/door_cut.md) |
-| People (32 listening places, 2 minutes each) | 88 of 324 found. Standing 73 of 109, sitting 12 of 107, lying 3 of 108 | [notes](docs/handover/parts/people.md) |
+| People (32 listening places, 2 minutes each; old scan, before edge repairs) | 88 of 324 found. Standing 73 of 109, sitting 12 of 107, lying 3 of 108 | [notes](docs/handover/parts/people.md) |
 | False people | 0.39 false marks per house. The goal is 0.01 | [notes](docs/handover/parts/people.md) |
 | Furniture | One house: 7 marks right, 4 wrong. No names, no depth | [marks](docs/debate/agents/fox/boxes_G503.json) |
 | Upstairs and stairs | Not known | |
@@ -45,24 +55,39 @@ Three things make the wall numbers kinder than real life:
 
 The goal set for this project is 99 % on walls, doors, furniture and people. Nothing is near it. People can be in any empty area of the picture.
 
-## How two people or two drones would use it
+## How two people would use it
 
-None of this plan has been tried. Twenty metres of free ground is normal only on the street side of a UAE villa, and on the other sides the neighbour's house is usually 0 to 5 m behind the shared wall, so there the person would have to work from the neighbour's garden or roof ([reading of public street and setback rules](docs/debate/agents/bee/far_plots.md)).
+None of this has been tried.
 
-1. One stands about 20 m outside the garden wall on the street. The other stands on a side of the house, where often only a lane or a neighbour's garden is free.
-2. They walk round the villa. A pole holds the antenna at 2.3 to 2.8 m to look over a 2 m garden wall. A drone would fly at 4.5 to 6 m and look down into the ground floor.
-3. The screen shows a 3D grid of the house. Old blocks turn red.
-4. People who stand still have to be listened to for minutes. Sitting and lying people are often missed.
+1. One stands across the street (about 9 to 17 m). The other stands on a side of the house: a lane, a second street or a neighbour's garden.
+2. Each holds an antenna on a pole at 2.3 to 2.8 m, above a 2 m garden wall, and walks along the whole width of the house. The wave still passes through that wall to reach the lower part of the ground floor.
+3. With the street side alone, expect at most about a quarter to a half of the inner walls of a block house to show. With the side as well, at most about half to four fifths (calculated, [where to stand](docs/debate/agents/bee/where_to_stand.md)).
+4. A drone adds little. Over a neighbour's house it must fly 26 to 38 m up, and then it picks up only the foot of walls within about 2 m of that side (calculated).
 
-[app/live.html](app/live.html) shows how that screen could look. Open the file in a browser and two markers walk round a simulated house. It is a mock-up: the walls and things come from 1 metre scans, and the walking, the ageing and the lost link follow a demo rule.
+![Live view with two units outside the garden wall](docs/pictures/live_view_20m_1440.png)
 
-Distance costs a lot of signal. In a first calculation, a person 5 m inside gives an echo 26 dB weaker (400 times less power) than from 1 m ([sums](docs/debate/claude_far_sums.txt), script `sim/lab/claude_far_sums.py`).
+*Live view from 20 m. Simulated, practice house G502, the house the wall limit was tuned on; old scan, being repeated.*
 
-Rescaling the simulated echoes for a 25 milliwatt radio that looks through the garden wall, a standing person is found about 23 times in 100 with 16 minutes of listening (two units on opposite sides) and about 35 times in 100 with 64 minutes; 53 in 100 comes out if the change of viewing angle from 20 m is ignored. Sitting and lying people are almost never found (6 and 4 in 100, with 64 minutes). Looking over the wall gives far better numbers, but these are best cases that count receiver noise only and leave out shake and clutter (`sim/lab/wolf_far.py`, `sim/lab/ant_person_bridge.py`, `sim/lab/gecko_far.py`, calculated).
+[app/live.html](app/live.html) is that screen. Open the file in a browser: two markers walk the front and the west side (the second walks once, then stands), and parts that were not looked at for a while turn red. It is a mock-up. The walls come from simulated scans, and the walking, the ageing and the lost link follow a demo rule.
 
 ## Parts to buy: nothing bought yet
 
-The parts list with prices is in [docs/hardware.md](docs/hardware.md).
+1. **The wall number decides people.** House wall plus garden wall, one way, at 2.4 GHz: 20 dB or less for a sitting person, 22 dB or less for a walking one (calculated). A phone test says go only at 14 dB or under and no at 26 or over, so it is optional. The real wall test needs one radio, two antennas and a permit.
+2. **First order:** two Nuand bladeRF 2.0 micro xA4 radios with six attenuators, two dividers and five cables, about USD 1,645 before Nuand's shipping and duties (from the shop pages, read 22 December 2026). The dividers were out of stock until 24 December.
+3. **First day with the radios:** [the desk test page](docs/desk_test.md). Cables only, no antenna.
+4. **Permit:** any outdoor or antenna transmitting needs a TDRA permit. TDRA asks for an approved wireless device, and bare radio boards may not count as one. Ask TDRA about this first. This is our reading, not legal advice.
+
+The full list, with prices and what not to buy yet, is in [docs/hardware.md](docs/hardware.md).
+
+## Faults we found in the simulator, and fixed
+
+- **A 6 cm gate end became the loudest thing "inside" the house,** about 25 dB too strong, because the ray tracer treats every edge as endless ([fix](sim/short_edges.py)).
+- **The tracer had the sign of part of each edge echo wrong,** so small faces echoed like endless mirrors ([fix](sim/edge_fix.py)).
+- **Walls built of flat pieces echoed from their joins.** At the back of one house 10,338 of 14,597 echo paths were such false edges ([fix](sim/seam_rays.py)).
+- **Most echoes from inside were missed:** 200,000 rays gave 18 paths that touched inner walls or furniture, 2,000,000 gave 172 ([fix](sim/ray_share.py)).
+- **From 20 m only 1.6 % of the rays hit the house,** so two runs of one scan disagreed. Rays can now be aimed at it with `AIM=0.9` ([fix](sim/aim_rays.py)).
+
+These five figures come from simulation, and none of the fixes has been checked against a real wall.
 
 ## A block wall costs 25 dB, and metal stops the radar
 
@@ -89,7 +114,7 @@ uv venv --python /usr/bin/python3.12 .venv && uv pip install --python .venv/bin/
 The scans are made with the Sionna RT ray tracer and need an NVIDIA graphics card. This command traces the west side of one villa from 20 m and writes a file of echoes. It was written for a Google Colab machine and saves under `/content`.
 
 ```bash
-ROWS="2.3,2.8" .venv/bin/python sim/lab/claude_far_card.py G502 west 20 far20_pole
+AIM=0.9 ROWS="2.3,2.8" .venv/bin/python sim/lab/claude_far_card.py G502 west 20 far20_pole
 ```
 
 The large scan files are not stored in this repository.
@@ -115,11 +140,7 @@ The large scan files are not stored in this repository.
 - Whether a person who sits still behind a wall can be found, and how long it takes.
 - Whether a cat, a fan or a curtain is taken for a person.
 - How much the shake of a hand or a drone spoils the picture, and whether two units can share one clock.
-- Whether any of this works from 20 m outside a computer.
-
-## The law
-
-As we read the UAE rules, sending radar into a building from 20 m away or from a drone needs a permit from the telecom regulator. This is not legal advice.
+- Whether any of this works outside a computer, from 20 m or from across a street.
 
 ## Older work
 

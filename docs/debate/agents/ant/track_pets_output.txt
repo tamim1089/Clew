@@ -1,0 +1,9 @@
+echo level at equal place, dB (path gain and assumed size; calculated on the old trace)
+who | middle | 10 to 90 %
+adult | -11 | -17 to -6
+child | -14 | -19 to -9
+dog | -24 | -37 to -14
+cat | -30 | -42 to -20
+adult against child: best single line at -12 dB still gets 34 % wrong (50 % is a coin)
+adult against dog: best single line at -17 dB still gets 13 % wrong (50 % is a coin)
+adult against cat: best single line at -18 dB still gets 5 % wrong (50 % is a coin)

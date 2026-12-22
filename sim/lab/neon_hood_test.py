@@ -174,7 +174,7 @@ def trace_hood_side(villa, side, dist_m=0.05, fb_db=40.0, rays=2000000,
     out_raw = f"{out_dir}/raw_hollow_{villa}_{side}_{tag_extra}.npz"
     np.savez_compressed(out_prof, S=S_p, x=x_p, d=d_p, z=Z_p, f=EDGES / 1e9,
                         dist=float(dist_m), fb_db=float(fb_db), rays=int(rays), elapsed_s=dt)
-    np.savez_compressed(out_raw, H_hollow=H_arr, tx=T_arr, rx=R_arr, freqs=K.FREQS,
+    np.savez_compressed(out_raw, aim=os.environ.get("AIM", "0"), union=getattr(K, "UNION", 1), even=os.environ.get("EVEN", "0"), seed=K.SEED, s_fix=os.environ.get("S_FIX", "1"), edge_mix=os.environ.get("EDGE_MIX", "0"), joints=os.environ.get("JOINTS", "0"), rim_pairs=os.environ.get("RIM_PAIRS", "0"), edge_fix=os.environ.get("EDGE_FIX", "1"), seams=os.environ.get("SEAMS", "1"), **K.rim_marks(), H_hollow=H_arr, tx=T_arr, rx=R_arr, freqs=K.FREQS,
                         side=side, dist=float(dist_m), fb_db=float(fb_db), rays=int(rays), elapsed_s=dt)
     print(f"DONE {villa} {side} {tag_extra}: dist={dist_m} fb={fb_db} pairs={len(H_arr)} time={dt:.1f}s -> {out_prof}", flush=True)
 

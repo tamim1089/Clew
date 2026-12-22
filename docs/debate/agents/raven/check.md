@@ -64,3 +64,32 @@ P4.2.18 | ok | 8.7 cm per wall and 5 m x tan 1 deg / 5 = 1.7 cm per metre
 | P7.6.19 | ok | recheck: 20 m, reran bee_farplan.py, numbers match; 'clean yard' means neighbours and car removed, the garden wall is in; one side of one practice house
 | P7.7.17 | ok | recheck: 20 m, reran bee_farplan.py, numbers match; 'clean yard' means neighbours and car removed, the garden wall is in; one side of one practice house
 | P7.8.9 | ok | recheck: 20 m, reran bee_farplan.py, numbers match; 'clean yard' means neighbours and car removed, the garden wall is in; one side of one practice house
+
+## Otter block 3 (20 m), checked by Raven: reran sim/lab/otter_far_rows.py; Lynx had checked none of it
+P2.4.10 | ok | recheck: 20 m, redid -20 -2 -4.8 = -27 dB
+P2.4.11 | ok | recheck: 20 m, redid -21 dB (shape rule good to about 6 dB)
+P2.4.13 | ok | recheck: 20 m, face-to-face reflection of eps 4 is -10 dB twice, so 20 dB a round
+P2.4.14 | ok | recheck: 20 m, redid -1.2 against -5.1 dB
+P2.4.15 | ok | recheck: 20 m, reran script, mirrored ray meets the garden wall below its top; 21.8 dB is the script's block figure
+P2.4.17 | ok | recheck: 20 m, first Fresnel zone diameter at 22 m is 2.0 m
+P2.5.1 | ok | recheck: 20 m, geometry re-argued, script figures match the row
+P2.5.2 | ok | recheck: 20 m, geometry re-argued, script figures match the row
+P2.5.3 | ok | recheck: 20 m, reran, edge loss 15 and 22 dB; this is better than my own "no copy from a pole"
+P2.5.4 | ok | recheck: 20 m, geometry re-argued, script figures match the row
+P2.5.7 | ok | recheck: 20 m, geometry re-argued, script figures match the row
+P2.5.8 | ok | recheck: 20 m, geometry re-argued, script figures match the row
+P2.5.14 | ok | recheck: 20 m, geometry re-argued, script figures match the row
+P2.5.17 | ok | recheck: 20 m, geometry re-argued, script figures match the row
+P2.6.1 | ok | recheck: 20 m, reran script, range -21 to -40 dB matches
+P2.6.2 | ok | recheck: 20 m, geometry re-argued, script figures match the row
+P2.6.3 | weaker | recheck: 20 m, foam at the antennas still cuts the rear lobe, which makes the -21 to -40 dB copies of things behind (P2.6.1); say not needed because two distances do it, or keep as test
+P2.6.4 | weaker | recheck: 20 m, same: a curtain would cut the rear lobe; the reason for ruling it out is that two distances are cheaper, not that the yard moved
+P2.6.5 | ok | recheck: 20 m, reran script, car at 3 m -21 dB
+P2.6.9 | ok | recheck: 20 m, geometry re-argued, script figures match the row
+P2.6.10 | ok | recheck: 20 m, geometry re-argued, script figures match the row
+P2.6.11 | ok | recheck: 20 m, redid 0.8 dB
+P2.6.12 | weaker | recheck: 20 m, from 6 m the angle down to a 1 m target 5 m inside is atan(5/27) = 10.5 deg and to the floor 13 deg, not under 10; conclusion may hold, wording wrong
+P2.6.15 | ok | recheck: 20 m, 35 cm at 3.2 GHz resolves about 15 deg, paths are 5 deg apart
+P2.6.16 | ok | recheck: 20 m, geometry re-argued, script figures match the row
+P2.6.17 | ok | recheck: 20 m, geometry re-argued, script figures match the row
+P2.6.20 | ok | recheck: 20 m, redid 2 h / R: 23 and 54 cm

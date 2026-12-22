@@ -1,0 +1,2 @@
+G502 west pole C: walls shown 0.37 of 36.9 m | wrong 0.12 strict, 0.00 with doorways right (1.9 m of 16.5 m drawn are in doorways) | truth moved 1.0 m: wrong 1.00 (doorways 0.0 m), 2.5 m: 0.71 (doorways 0.9 m)
+G502 front pole C: walls shown 0.38 of 23.7 m | wrong 0.18 strict, 0.00 with doorways right (2.1 m of 11.7 m drawn are in doorways) | truth moved 1.0 m: wrong 1.00 (doorways 0.0 m), 2.5 m: 1.00 (doorways 0.0 m)

@@ -1,0 +1,20 @@
+1.600 4.800 G502 west | wrong<=0.3: shown 0.44 (wrong 0.26, limit -38, walls moved 0.00) | wrong<=0.5: shown 0.44 (wrong 0.26, limit -38, walls moved 0.00)
+1.600 4.800 G502 front | wrong<=0.3: shown 0.58 (wrong 0.26, limit -36, walls moved 0.00) | wrong<=0.5: shown 0.59 (wrong 0.50, limit -40, walls moved 0.00)
+1.600 4.800 G503 front | wrong<=0.3: nothing | wrong<=0.5: shown 0.16 (wrong 0.46, limit -30, walls moved 0.00)
+1.600 3.200 G502 west | wrong<=0.3: shown 0.02 (wrong 0.00, limit -30, walls moved 0.00) | wrong<=0.5: shown 0.25 (wrong 0.47, limit -42, walls moved 0.03)
+1.600 3.200 G502 front | wrong<=0.3: nothing | wrong<=0.5: nothing
+3.200 4.800 G502 west | wrong<=0.3: shown 0.00 (wrong 0.00, limit -38, walls moved 0.00) | wrong<=0.5: shown 0.00 (wrong 0.00, limit -38, walls moved 0.00)
+3.200 4.800 G502 front | wrong<=0.3: nothing | wrong<=0.5: nothing
+3.200 4.800 G503 front | wrong<=0.3: nothing | wrong<=0.5: shown 0.26 (wrong 0.41, limit -32, walls moved 0.05)
+1.600 2.400 G502 west | wrong<=0.3: nothing | wrong<=0.5: nothing
+1.600 2.400 G502 front | wrong<=0.3: nothing | wrong<=0.5: nothing
+1.600 2.400 G503 front | wrong<=0.3: nothing | wrong<=0.5: nothing
+2.400 3.200 G502 west | wrong<=0.3: nothing | wrong<=0.5: nothing
+2.400 3.200 G502 front | wrong<=0.3: nothing | wrong<=0.5: nothing
+2.400 3.200 G503 front | wrong<=0.3: nothing | wrong<=0.5: nothing
+3.040 3.360 G502 west | wrong<=0.3: nothing | wrong<=0.5: nothing
+3.040 3.360 G502 front | wrong<=0.3: nothing | wrong<=0.5: nothing
+3.040 3.360 G503 front | wrong<=0.3: nothing | wrong<=0.5: nothing
+2.400 2.483 G502 west | wrong<=0.3: nothing | wrong<=0.5: nothing
+2.400 2.483 G502 front | wrong<=0.3: nothing | wrong<=0.5: nothing
+2.400 2.483 G503 front | wrong<=0.3: nothing | wrong<=0.5: nothing

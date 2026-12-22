@@ -1,0 +1,4 @@
+walled           gain 52: ground floor standing 0.71 sitting 0.24 | both floors 0.60 0.20 | garden wall, ground floor standing, best side, middle 25 dB
+walled-nopanel   gain 46: ground floor standing 0.41 sitting 0.10 | both floors 0.31 0.07 | garden wall, ground floor standing, best side, middle 25 dB
+asis: ground .81 sit .34, both .90 .60 (14 dB)
+nopanel: ground .60 .16, both .79 .43

@@ -1,0 +1,52 @@
+1 mean density of 1 uW over 3.2 GHz: -65.1 dBm/MHz; over 3.1-4.8 LDC -41.3 gives total dBm -9.0
+2 heat time through 20 cm block L^2/(pi^2 a): 2.3 h (one time constant)
+  person 100 W spread over 40 m2 of wall, extra flux W/m2: 2.5 -> outer face rise at h=15 W/m2K, steady after a day, K: 0.05 (0.3 = share through outer wall, assumed)
+3 stripe on outer face, outdoor-indoor 5 K, foam 0 cm: 0.001 K (steady state, camera noise about 0.05 K)
+3 stripe on outer face, outdoor-indoor 10 K, foam 0 cm: 0.002 K (steady state, camera noise about 0.05 K)
+3 stripe on outer face, outdoor-indoor 20 K, foam 0 cm: 0.005 K (steady state, camera noise about 0.05 K)
+3 stripe on outer face, outdoor-indoor 10 K, foam 5 cm: 0.000 K (steady state, camera noise about 0.05 K)
+4 CO2 rise, 1 persons, 1000 m3, 0.25 air changes/h: 72 ppm; rise in one 40 m3 shut room at 0.25: 1800 ppm
+4 CO2 rise, 4 persons, 1000 m3, 0.25 air changes/h: 288 ppm; rise in one 40 m3 shut room at 0.25: 7200 ppm
+4 CO2 rise, 1 persons, 1000 m3, 0.5 air changes/h: 36 ppm; rise in one 40 m3 shut room at 0.5: 900 ppm
+4 CO2 rise, 4 persons, 1000 m3, 0.5 air changes/h: 144 ppm; rise in one 40 m3 shut room at 0.5: 3600 ppm
+4 CO2 rise, 1 persons, 1000 m3, 1.0 air changes/h: 18 ppm; rise in one 40 m3 shut room at 1.0: 450 ppm
+4 CO2 rise, 4 persons, 1000 m3, 1.0 air changes/h: 72 ppm; rise in one 40 m3 shut room at 1.0: 1800 ppm
+4 CO2 rise, 1 persons, 1000 m3, 2.5 air changes/h: 7 ppm; rise in one 40 m3 shut room at 2.5: 180 ppm
+4 CO2 rise, 4 persons, 1000 m3, 2.5 air changes/h: 29 ppm; rise in one 40 m3 shut room at 2.5: 720 ppm
+5 talking at 1 m: 60 dB inside -> about 15 dB outside (street night 40 to 50 dB)
+5 breathing at 1 m: 15 dB inside -> about -30 dB outside (street night 40 to 50 dB)
+5 shouting: 85 dB inside -> about 40 dB outside (street night 40 to 50 dB)
+6 band 1.6-4.8 water 0.1 mm: wall echo +0.6 dB, one way through -0.3 dB, echo left after subtracting dry -13 dB
+6 band 1.6-4.8 water 0.5 mm: wall echo +4.4 dB, one way through -2.3 dB, echo left after subtracting dry -1 dB
+6 band 1.6-4.8 water 2.0 mm: wall echo +7.1 dB, one way through -7.9 dB, echo left after subtracting dry +2 dB
+6 band 2.4-2.5 water 0.1 mm: wall echo +0.2 dB, one way through -0.1 dB, echo left after subtracting dry -18 dB
+6 band 2.4-2.5 water 0.5 mm: wall echo +2.5 dB, one way through -1.4 dB, echo left after subtracting dry -6 dB
+6 band 2.4-2.5 water 2.0 mm: wall echo +5.8 dB, one way through -6.7 dB, echo left after subtracting dry -0 dB
+7 sway 0.01 mm at 2.4 GHz: leftover of wall echo -60 dB
+7 sway 0.1 mm at 2.4 GHz: leftover of wall echo -40 dB
+7 sway 1.0 mm at 2.4 GHz: leftover of wall echo -20 dB
+7 sway 0.01 mm at 3.2 GHz: leftover of wall echo -57 dB
+7 sway 0.1 mm at 3.2 GHz: leftover of wall echo -37 dB
+7 sway 1.0 mm at 3.2 GHz: leftover of wall echo -17 dB
+8 places 117 step m 0.1
+  band 0: rank for 99% / 99.99% energy 1 / 7 of 117; every second place guessed by the mean of its neighbours: error -14 dB
+  band 1: rank for 99% / 99.99% energy 1 / 6 of 117; every second place guessed by the mean of its neighbours: error -14 dB
+  band 2: rank for 99% / 99.99% energy 1 / 6 of 117; every second place guessed by the mean of its neighbours: error -14 dB
+  band 3: rank for 99% / 99.99% energy 1 / 6 of 117; every second place guessed by the mean of its neighbours: error -15 dB
+9 inner piece k=2.3, 20 cm, indoor 10 K colder: outer face stripe 0.117 K
+9 inner piece k=2.3, 40 cm, indoor 10 K colder: outer face stripe 0.016 K
+9 inner piece k=1.0, 10 cm, indoor 10 K colder: outer face stripe 0.057 K
+9 two rooms 8 K apart: outer face step between the rooms 1.36 K
+10a gravity of 70 kg at 3 m: 5.2e-10 m/s2; gravimeter reading step 0.1 microGal = 1e-9, repeatability 5 microGal = 5e-8
+10b best case 5.4 muons/s through the person, 653 in 120 s, noise 26; a 2 % change (assumed) is 13 muons; hours for 5 sigma 3.2; at 80 deg from vertical (cos^2) 20 counts
+10c 100 GHz: 1211 dB/m, 82 dB through 6.8 cm one way
+10c 300 GHz: 5230 dB/m, 356 dB through 6.8 cm one way
+10d distance cell of a 25 kHz radio channel: 6.0 km; of GPS C/A code (1.023 MHz): 147 m
+10e flag needs 1 of 24 slots: empty room flagged 0.507; room with movement in 4 slots flagged 1.000
+10e flag needs 2 of 24 slots: empty room flagged 0.153; room with movement in 4 slots flagged 0.995
+10e flag needs 3 of 24 slots: empty room flagged 0.031; room with movement in 4 slots flagged 0.949
+10e flag needs 4 of 24 slots: empty room flagged 0.005; room with movement in 4 slots flagged 0.730
+11 typical analyser, 1 kHz IF: person echo -107 dBm, per point -22 dB, breathing line -18.0 dB, 120 s of 240 sweeps: 10 dB over noise
+11 worst analyser, 1 kHz IF: person echo -107 dBm, per point -42 dB, breathing line -18.0 dB, 120 s of 240 sweeps: -10 dB over noise
+12 plain block U 2.5: wardrobe (added R 1.0, 1.2 m wide) 0.83 K at its middle; 20 cm concrete column -0.50 K
+12 insulated block U 0.57: wardrobe (added R 1.0, 1.2 m wide) 0.09 K at its middle; 20 cm concrete column -1.46 K

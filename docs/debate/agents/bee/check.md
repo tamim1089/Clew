@@ -93,43 +93,24 @@ P8.6.20 | ok | Recounted the csv: 11 of 13 inside 11 to 28 by 10 to 24 m; 0.41 a
 
 ## Raven, 20 m rows (23:08)
 P2.7.1 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P2.7.2 | wrong | recheck: 20 m, Raven's level-ray sum does not hold in the G502 west pole scan (rows 2.3/2.8 m over a 1.96 m wall): at depth 2.49 m, the garden depth, lanes with no wall show median -39 dB against the face, -55 at 1.8 and -49 at 3.0 m, above -34 dB in 47 % (simulated, one side, crane_far_score.py maps). The pole does not remove the copy. At R01/R02 the wall is 2.49/2.57 m, above the 2.3 m row
 P2.7.3 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P2.7.4 | wrong | recheck: 20 m, Raven's level-ray sum does not hold in the G502 west pole scan (rows 2.3/2.8 m over a 1.96 m wall): at depth 2.49 m, the garden depth, lanes with no wall show median -39 dB against the face, -55 at 1.8 and -49 at 3.0 m, above -34 dB in 47 % (simulated, one side, crane_far_score.py maps). The pole does not remove the copy. At R01/R02 the wall is 2.49/2.57 m, above the 2.3 m row
 P2.7.5 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P2.7.6 | wrong | recheck: 20 m, Raven's level-ray sum does not hold in the G502 west pole scan (rows 2.3/2.8 m over a 1.96 m wall): at depth 2.49 m, the garden depth, lanes with no wall show median -39 dB against the face, -55 at 1.8 and -49 at 3.0 m, above -34 dB in 47 % (simulated, one side, crane_far_score.py maps). The pole does not remove the copy. At R01/R02 the wall is 2.49/2.57 m, above the 2.3 m row
-P2.7.11 | wrong | recheck: 20 m, Raven's level-ray sum does not hold in the G502 west pole scan (rows 2.3/2.8 m over a 1.96 m wall): at depth 2.49 m, the garden depth, lanes with no wall show median -39 dB against the face, -55 at 1.8 and -49 at 3.0 m, above -34 dB in 47 % (simulated, one side, crane_far_score.py maps). The pole does not remove the copy. At R01/R02 the wall is 2.49/2.57 m, above the 2.3 m row
 P2.7.12 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P2.7.13 | wrong | recheck: 20 m, Raven's level-ray sum does not hold in the G502 west pole scan (rows 2.3/2.8 m over a 1.96 m wall): at depth 2.49 m, the garden depth, lanes with no wall show median -39 dB against the face, -55 at 1.8 and -49 at 3.0 m, above -34 dB in 47 % (simulated, one side, crane_far_score.py maps). The pole does not remove the copy. At R01/R02 the wall is 2.49/2.57 m, above the 2.3 m row
 P2.7.14 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P2.7.18 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P2.7.19 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P2.8.1 | wrong | recheck: 20 m, Raven's level-ray sum does not hold in the G502 west pole scan (rows 2.3/2.8 m over a 1.96 m wall): at depth 2.49 m, the garden depth, lanes with no wall show median -39 dB against the face, -55 at 1.8 and -49 at 3.0 m, above -34 dB in 47 % (simulated, one side, crane_far_score.py maps). The pole does not remove the copy. At R01/R02 the wall is 2.49/2.57 m, above the 2.3 m row
 P2.8.6 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P2.8.9 | weaker | recheck: 20 m, script rerun gives the same text, but the row has no 20 m number of its own
-P2.9.1 | wrong | recheck: 20 m, Raven's level-ray sum does not hold in the G502 west pole scan (rows 2.3/2.8 m over a 1.96 m wall): at depth 2.49 m, the garden depth, lanes with no wall show median -39 dB against the face, -55 at 1.8 and -49 at 3.0 m, above -34 dB in 47 % (simulated, one side, crane_far_score.py maps). The pole does not remove the copy. At R01/R02 the wall is 2.49/2.57 m, above the 2.3 m row
-P2.9.2 | wrong | recheck: 20 m, Raven's level-ray sum does not hold in the G502 west pole scan (rows 2.3/2.8 m over a 1.96 m wall): at depth 2.49 m, the garden depth, lanes with no wall show median -39 dB against the face, -55 at 1.8 and -49 at 3.0 m, above -34 dB in 47 % (simulated, one side, crane_far_score.py maps). The pole does not remove the copy. At R01/R02 the wall is 2.49/2.57 m, above the 2.3 m row
-P2.9.3 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P2.9.4 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P2.9.5 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P2.9.6 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P2.9.7 | wrong | recheck: 20 m, Raven's level-ray sum does not hold in the G502 west pole scan (rows 2.3/2.8 m over a 1.96 m wall): at depth 2.49 m, the garden depth, lanes with no wall show median -39 dB against the face, -55 at 1.8 and -49 at 3.0 m, above -34 dB in 47 % (simulated, one side, crane_far_score.py maps). The pole does not remove the copy. At R01/R02 the wall is 2.49/2.57 m, above the 2.3 m row
-P2.9.8 | wrong | recheck: 20 m, Raven's level-ray sum does not hold in the G502 west pole scan (rows 2.3/2.8 m over a 1.96 m wall): at depth 2.49 m, the garden depth, lanes with no wall show median -39 dB against the face, -55 at 1.8 and -49 at 3.0 m, above -34 dB in 47 % (simulated, one side, crane_far_score.py maps). The pole does not remove the copy. At R01/R02 the wall is 2.49/2.57 m, above the 2.3 m row
 P2.9.9 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P2.9.10 | wrong | recheck: 20 m, Raven's level-ray sum does not hold in the G502 west pole scan (rows 2.3/2.8 m over a 1.96 m wall): at depth 2.49 m, the garden depth, lanes with no wall show median -39 dB against the face, -55 at 1.8 and -49 at 3.0 m, above -34 dB in 47 % (simulated, one side, crane_far_score.py maps). The pole does not remove the copy. At R01/R02 the wall is 2.49/2.57 m, above the 2.3 m row
-P2.9.11 | wrong | recheck: 20 m, Raven's level-ray sum does not hold in the G502 west pole scan (rows 2.3/2.8 m over a 1.96 m wall): at depth 2.49 m, the garden depth, lanes with no wall show median -39 dB against the face, -55 at 1.8 and -49 at 3.0 m, above -34 dB in 47 % (simulated, one side, crane_far_score.py maps). The pole does not remove the copy. At R01/R02 the wall is 2.49/2.57 m, above the 2.3 m row
 P2.9.12 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P2.9.17 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P2.9.18 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P2.9.19 | weaker | recheck: 20 m, script rerun gives the same text, but the row has no 20 m number of its own
 P2.9.20 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P2.10.4 | wrong | recheck: 20 m, Raven's level-ray sum does not hold in the G502 west pole scan (rows 2.3/2.8 m over a 1.96 m wall): at depth 2.49 m, the garden depth, lanes with no wall show median -39 dB against the face, -55 at 1.8 and -49 at 3.0 m, above -34 dB in 47 % (simulated, one side, crane_far_score.py maps). The pole does not remove the copy. At R01/R02 the wall is 2.49/2.57 m, above the 2.3 m row
 P2.10.9 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P2.10.13 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P2.10.14 | wrong | recheck: 20 m, Raven's level-ray sum does not hold in the G502 west pole scan (rows 2.3/2.8 m over a 1.96 m wall): at depth 2.49 m, the garden depth, lanes with no wall show median -39 dB against the face, -55 at 1.8 and -49 at 3.0 m, above -34 dB in 47 % (simulated, one side, crane_far_score.py maps). The pole does not remove the copy. At R01/R02 the wall is 2.49/2.57 m, above the 2.3 m row
 P3.1.1 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.1.2 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P3.1.3 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.1.5 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.1.6 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.1.7 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
@@ -141,44 +122,36 @@ P3.1.12 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text ide
 P3.1.13 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.1.14 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.1.15 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P3.1.16 | weaker | recheck: 20 m, -32/-42/-52 dB reproduced; that two men 0.25 to 0.5 m apart remove the copy behind is not scored
 P3.1.17 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.1.18 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.1.19 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.1.20 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.2.1 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.2.2 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P3.2.3 | weaker | recheck: 20 m, mole_far_calc.py's sums give an open door a 4 dB drop at 2.3 m, so 'stay hidden' is too strong
 P3.2.4 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P3.2.5 | wrong | recheck: 20 m, Raven's level-ray sum does not hold in the G502 west pole scan (rows 2.3/2.8 m over a 1.96 m wall): at depth 2.49 m, the garden depth, lanes with no wall show median -39 dB against the face, -55 at 1.8 and -49 at 3.0 m, above -34 dB in 47 % (simulated, one side, crane_far_score.py maps). The pole does not remove the copy. At R01/R02 the wall is 2.49/2.57 m, above the 2.3 m row
 P3.2.7 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.2.8 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.2.9 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.2.10 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.2.11 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.2.12 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P3.2.13 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.2.14 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.2.15 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.2.16 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P3.2.17 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.2.18 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.2.19 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.3.4 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.3.5 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.3.6 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.3.7 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P3.3.8 | weaker | recheck: 20 m, script rerun gives the same text, but the row has no 20 m number of its own
 P3.3.10 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.3.11 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P3.3.14 | weaker | recheck: 20 m, script rerun gives the same text, but the row has no 20 m number of its own
 P3.3.15 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.3.16 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.3.18 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.3.19 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.3.20 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.4.1 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
-P3.4.2 | weaker | recheck: 20 m, script rerun gives the same text, but the row has no 20 m number of its own
 P3.4.3 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.4.4 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.4.6 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
@@ -188,3 +161,34 @@ P3.4.9 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text iden
 P3.4.10 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.4.13 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
 P3.4.17 | ok | recheck: 20 m, reran raven_far_p2/p3.py without writing (text identical), heights, gaps and neighbour distances checked against villa G502
+
+## Raven's rewritten 20 m rows (23:45)
+P2.7.2 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P2.7.6 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P2.7.11 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P2.7.13 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P2.8.1 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P2.8.9 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P2.9.2 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P2.9.3 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P2.9.7 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P2.9.8 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P2.9.10 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P2.9.19 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P2.10.4 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P2.10.14 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P3.2.3 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P3.2.5 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P3.2.13 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P3.2.17 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P3.3.8 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P3.3.14 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+P3.4.2 | ok | recheck: 20 m, reran raven_far_fix.py (27 rows identical), raven_copy_check.py on the west and front pole and west drone scans, otter_far_rows.py, mole_far_calc.py
+
+## Raven's six rows, second look (00:13)
+P2.7.4 | ok | recheck: 20 m, row now says the strip is unseen and height does not tell copy from wall
+P2.9.1 | ok | recheck: 20 m, same; masking also hides a real wall there
+P2.9.4 | ok | recheck: 20 m, with the garden wall 16 and 63 dB become -8 and +38, matching otter_far_rows.py
+P3.1.3 | ok | recheck: 20 m, same numbers as P2.9.4
+P3.1.16 | ok | recheck: 20 m, -24/-15/-15 dB match the [BOTH] lines of otter_far_rows.py
+P2.9.11 | ok | recheck: 20 m, the 0.20-wrong condition and the 0.52 figure are now stated

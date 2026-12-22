@@ -1,0 +1,11 @@
+slab eps (3.5-0.4j): 1 m behind, loss 10.08 dB, formula 10.07 dB, phase off -6 deg
+slab eps (3.5-0.4j): 5 m behind, loss 10.38 dB, formula 10.07 dB, phase off -10 deg
+slab eps (5-0.25j): 1 m behind, loss 5.90 dB, formula 6.06 dB, phase off -10 deg
+slab eps (5-0.25j): 5 m behind, loss 5.93 dB, formula 6.06 dB, phase off -8 deg
+column,   0 deg off the far side: total field off by +0.04 dB, -0 deg (column takes 3.86 dB there)
+column,  20 deg off the far side: total field off by -0.01 dB, +0 deg (column takes -0.28 dB there)
+column,  60 deg off the far side: total field off by +0.01 dB, +0 deg (column takes 0.23 dB there)
+column, 120 deg off the far side: total field off by +0.01 dB, -0 deg (column takes 0.24 dB there)
+6120 lines, {'fb': 75, 'we': 75} senders
+  G503 straight rays, this line set        ground front-back walls limit 1.0 dB: shown 0.92 wrong 0.02 (28 m drawn) moved 0.00/0.02 ALIVE
+  G503 straight rays, this line set        ground side-side walls  limit 1.0 dB: shown 0.86 wrong 0.07 (13 m drawn) moved 0.00/0.08 ALIVE

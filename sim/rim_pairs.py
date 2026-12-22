@@ -14,7 +14,7 @@ def merge(a, inter, verts, objects, prims, tau, valid):
     if not len(i): return a
     o = np.lexsort((tau[i, j, p], j, i)); i, j, p = i[o], j[o], p[o]; I, V, O, t = inter[:, i, j, p], verts[:, i, j, p], objects[:, i, j, p], tau[i, j, p] * seams.C0; e = (I == 8).argmax(0); face = prims[e, i, j, p].astype(np.int64) // 2; lab = np.arange(len(i)); off = I == 0
     for _ in range(2):
-        for g in range(1, 6):
+        for g in range(1, 5 * int(os.environ.get("UNION", "1")) + 1):
             if len(i) <= g: break
             x = np.flatnonzero((i[g:] == i[:-g]) & (j[g:] == j[:-g]) & (np.abs(t[g:] - t[:-g]) < 1e-4)); y = x + g
             x, y = (q[((I[:, x] == I[:, y]) & ((O[:, x] == O[:, y]) | off[:, x]) & ((np.abs(V[:, x] - V[:, y]).max(-1) < 5e-3) | off[:, x])).all(0)] for q in (x, y)); np.minimum.at(lab, y, lab[x])
@@ -40,7 +40,7 @@ def switch(on):
 
     def apply(a, inter, verts, objects, tau, valid, *r):
         a = app(a, inter, verts, objects, tau, valid, *r)
-        if ON[0]: p = _S.pop("paths"); a = merge(a, inter, verts, objects, np.asarray(p.primitives.numpy()).reshape(inter.shape), tau, valid); del p
+        if ON[0]: p, q = _S.pop("paths"), _S.pop("prims", None); a = merge(a, inter, verts, objects, np.asarray(p.primitives.numpy()).reshape(inter.shape) if q is None else q, tau, valid); del p      # prims: the triangles of all turns together (UNION in walk_hollow.py)
         return a
     C._sample_radio_material, EdgeHasher.__call__, _p.PathSolver.__call__, seams.apply = material, edge_key, solve, apply
 

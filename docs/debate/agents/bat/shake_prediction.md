@@ -4,3 +4,5 @@ Person 5 m inside, 27 m away, breathing 5 mm peak to peak, 120 s. Still things i
 2. 25 milliwatt and 1 watt, tripod: found. Hand or drone shake with no correction: not found.
 3. One ruler (outer wall only): man found in under half of runs, drone not found.
 4. Two rulers, then fitting out every still direction: found at 25 milliwatt and 1 watt for both, shake left under 0.5 mm.
+
+After the run (23:18): 1, 2 held. 3 held, worse than I said: one ruler found nothing for man or drone. 4 held for level shake only; with a drone moving up and down two rulers failed, a third was needed.
