@@ -9,3 +9,5 @@
 22:50 | verification-before-completion | reran the validator and the one-page print check before reporting
 22:50 | distill-frameworks | three rules: (1) never leave switched-off tones empty, refill them (0.72 against 0.85 shown with 0.96 wrong); (2) a passive source with a narrow channel gives no depth (8 MHz is 19 m); (3) write the kill line with the date before the result, and mark later lines as later
 23:06 | distill-frameworks (loaded earlier); research-lookup NOT loaded before the price searches, my miss | hardware list: prices opened or marked not confirmed
+23:12 | research-lookup | opened maker sheets instead of search text: antenna front-to-back is 13 to 28 dB, not the 25 we assumed
+23:13 | distill-frameworks | one rule for far rows: a number changes with standoff only if it depends on the path from unit to house (echo, rays, pixels, shake); cell size and packet rates do not

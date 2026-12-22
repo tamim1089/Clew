@@ -10,7 +10,16 @@ Clew is a plan for a radar that lets police or rescue teams see inside a villa b
 
 Two people, or two drones, stay about 20 m outside the garden wall, send weak radio waves at the villa while they move round it, and build a live picture from the echoes. Any part of the picture that is old should turn red.
 
-That is the goal, and it is not reached. **The first result from 20 m is a fail.** On the west side of one practice house the computer drew 68 % of the wall length, but 50 % of what it drew was wrong, and it still drew 22 m of wall when the inner walls were taken out ([result](docs/debate/agents/crane/far_rules.md), simulated). Two of the wrong lines are walls of the floor above, so telling the floors apart comes next. The other results below come from 1 metre and tell us about the method only.
+That is the goal, and it is not reached. First simulated looks from 20 m, on one practice house, ground floor:
+
+- **Street side:** 54 % of the wall length was drawn, and 30 % of what was drawn is wrong. With the inner walls taken out, 1 m was still drawn.
+- **West side:** 77 % drawn and 63 % wrong, with 16 m drawn when the inner walls were taken out. That is a fail. About half of the wrong lines are walls of the floor above.
+
+Both numbers come from the house the program was set up on ([result](docs/debate/agents/crane/far_rules.md)). Houses it has not seen are being scanned now.
+
+**Two places are needed, and one of them is beside the house.** Walls that run away from the street send nothing back to the street from any height. By calculation, one unit on the street can see 21 to 46 % of the inner walls of a block house. A second unit on one side, in a lane, a second street or a neighbour's garden, brings that to 43 to 81 % ([sums](docs/debate/agents/bee/far_plots.md)).
+
+The other results below come from 1 metre and tell us about the method only.
 
 ## Results so far: some walls pass, people mostly missed
 
@@ -40,7 +49,7 @@ The goal set for this project is 99 % on walls, doors, furniture and people. Not
 
 None of this plan has been tried. Twenty metres of free ground is normal only on the street side of a UAE villa, and on the other sides the neighbour's house is usually 0 to 5 m behind the shared wall, so there the person would have to work from the neighbour's garden or roof ([reading of public street and setback rules](docs/debate/agents/bee/far_plots.md)).
 
-1. Both stand about 20 m outside the garden wall, on different sides.
+1. One stands about 20 m outside the garden wall on the street. The other stands on a side of the house, where often only a lane or a neighbour's garden is free.
 2. They walk round the villa. A pole holds the antenna at 2.3 to 2.8 m to look over a 2 m garden wall. A drone would fly at 4.5 to 6 m and look down into the ground floor.
 3. The screen shows a 3D grid of the house. Old blocks turn red.
 4. People who stand still have to be listened to for minutes. Sitting and lying people are often missed.
@@ -49,7 +58,7 @@ None of this plan has been tried. Twenty metres of free ground is normal only on
 
 Distance costs a lot of signal. In a first calculation, a person 5 m inside gives an echo 26 dB weaker (400 times less power) than from 1 m ([sums](docs/debate/claude_far_sums.txt), script `sim/lab/claude_far_sums.py`).
 
-Rescaling the simulated echoes for a 25 milliwatt radio that looks through the garden wall, a standing person is found about 25 times in 100 with 16 minutes of listening and 53 times in 100 with 64 minutes. Sitting and lying people are almost never found (4 and 2 in 100, with 64 minutes). Looking over the wall gives far better numbers, but these are best cases that count receiver noise only and leave out shake and clutter (`sim/lab/gecko_far.py` and `sim/lab/wolf_people_far.py`, calculated).
+Rescaling the simulated echoes for a 25 milliwatt radio that looks through the garden wall, a standing person is found about 23 times in 100 with 16 minutes of listening (two units on opposite sides) and about 35 times in 100 with 64 minutes; 53 in 100 comes out if the change of viewing angle from 20 m is ignored. Sitting and lying people are almost never found (6 and 4 in 100, with 64 minutes). Looking over the wall gives far better numbers, but these are best cases that count receiver noise only and leave out shake and clutter (`sim/lab/wolf_far.py`, `sim/lab/ant_person_bridge.py`, `sim/lab/gecko_far.py`, calculated).
 
 ## Parts to buy: nothing bought yet
 

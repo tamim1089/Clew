@@ -1,0 +1,32 @@
+dB against the face, at depth (m)   0.30  0.45  0.60  0.75  0.90  1.05  1.20  1.35  1.50  1.65  1.80
+block alone, hollow (calculated)     -14   -24   -35   -35   -43   -48   -56   -58   -64   -74   -76
+same wall as an even slab            -17   -15   -50   -46   -46   -93   -78   -82  -104  -103  -109
+west file, 676 pairs                 -14   -24   -32   -34   -43   -42   -41   -47   -60   -62   -59
+   west: at 0.0 m, share of the power that is the same on all pairs 0.93; left after subtracting the common part -11.8 dB
+   west: at 0.3 m, share of the power that is the same on all pairs 0.74; left after subtracting the common part -5.8 dB
+   west: at 0.6 m, share of the power that is the same on all pairs 0.28; left after subtracting the common part -1.4 dB
+   west: at 1.05 m, share of the power that is the same on all pairs 0.07; left after subtracting the common part -0.3 dB
+   west: at 1.2 m, share of the power that is the same on all pairs 0.68; left after subtracting the common part -5.0 dB
+front file, 881 pairs                -16   -26   -33   -36   -41   -46   -41   -43   -56   -58   -58
+   front: at 0.0 m, share of the power that is the same on all pairs 0.83; left after subtracting the common part -7.7 dB
+   front: at 0.3 m, share of the power that is the same on all pairs 0.61; left after subtracting the common part -4.1 dB
+   front: at 0.6 m, share of the power that is the same on all pairs 0.09; left after subtracting the common part -0.4 dB
+   front: at 1.05 m, share of the power that is the same on all pairs 0.01; left after subtracting the common part -0.0 dB
+   front: at 1.2 m, share of the power that is the same on all pairs 0.45; left after subtracting the common part -2.6 dB
+
+folding, tones 8 MHz apart (repeat 18.737 m of depth): far garden wall seen from west -1.66 m, from front -3.77 m; far house wall -3.74 / -7.31 m
+first floor slab edge, antenna 2.3 m: 0.03 m of depth
+first floor slab edge, antenna 2.8 m: 0.01 m of depth
+roof edge, antenna 2.3 m: 0.50 m of depth
+roof edge, antenna 2.8 m: 0.40 m of depth
+by antenna heights (tx, rx): where the line peaks between 0.85 and 1.30 m, its level, and the same-on-all-pairs share there; and across places along the face
+  west 2.3->2.3 m, 169 pairs: peak at 1.16 m, -33 dB, same share 0.97
+  west 2.3->2.8 m, 169 pairs: peak at 1.12 m, -43 dB, same share 0.90
+  west 2.8->2.3 m, 169 pairs: peak at 1.12 m, -42 dB, same share 0.92
+  west 2.8->2.8 m, 169 pairs: peak at 1.21 m, -40 dB, same share 0.97
+  west along the face, 1 m steps, dB: 
+  front 2.3->2.3 m, 221 pairs: peak at 1.20 m, -36 dB, same share 0.94
+  front 2.3->2.8 m, 216 pairs: peak at 0.85 m, -42 dB, same share 0.41
+  front 2.8->2.3 m, 222 pairs: peak at 0.85 m, -42 dB, same share 0.50
+  front 2.8->2.8 m, 222 pairs: peak at 1.25 m, -39 dB, same share 0.84
+  front along the face, 1 m steps, dB: -35 -39 -34 -36 -33 -34 -38 -38 -34 -35 -38

@@ -1,0 +1,16 @@
+
+west: 1.9 m wrong of 16.5 m drawn, 2 pieces; garden 2.49 m
+  1.1 m: lanes 4.3-5.4, depth 13.32 m, rows 2.3/2.8 = -26 -30 dB
+      wall g_y_street0 (ground) at 13.37, lanes 0.0-8.0, doors [(4.3, 5.7)]; wall f_y_bath0a (upstairs) at 12.93, lanes 5.8-8.2, doors []; door_g_y_street0_0 (door_wood) face at 13.35, height 0.0-2.1
+  0.8 m: lanes 10.1-10.9, depth 6.15 m, rows 2.3/2.8 = -24 -34 dB
+      wall f_y_back0 (upstairs) at 5.97, lanes 5.8-11.4, doors [(9.3, 11.2)]; kitchen_base (itu_chipboard) face at 6.18, height 0.0-0.9; kitchen_wall_units (itu_chipboard) face at 6.18, height 1.4-2.1; door_f_y_back0_0 (door_wood) face at 5.95, height 3.5-5.6
+  true-wall lines (14.6 m): level 2.3 minus 2.8 row, 10th/median/90th = 3 / 6 / 9 dB; 5 dB or more in 0.68 of it
+
+front: 2.1 m wrong of 11.7 m drawn, 3 pieces; garden 1.82 m
+  0.8 m: lanes 13.6-14.4, depth 7.98 m, rows 2.3/2.8 = -21 -26 dB
+      wall g_x_cross2 (ground) at 8.03, lanes 8.8-15.0, doors [(9.1, 11.0), (13.7, 14.5)]; cross wall g_y_street0 (ground) at u 13.37, its end; door_g_x_cross2_1 (door_wood) face at 8.01, height 0.0-2.1
+  0.7 m: lanes 9.1-9.8, depth 7.98 m, rows 2.3/2.8 = -24 -33 dB
+      wall g_x_cross2 (ground) at 8.03, lanes 8.8-15.0, doors [(9.1, 11.0), (13.7, 14.5)]; door_g_x_cross2_0 (door_wood) face at 8.01, height 0.0-2.1
+  0.6 m: lanes 10.3-10.9, depth 7.98 m, rows 2.3/2.8 = -23 -30 dB
+      wall g_x_cross2 (ground) at 8.03, lanes 8.8-15.0, doors [(9.1, 11.0), (13.7, 14.5)]; wall f_x_bath0b (upstairs) at 8.18, lanes 11.3-12.9, doors [(11.7, 12.5)]; door_g_x_cross2_0 (door_wood) face at 8.01, height 0.0-2.1
+  true-wall lines (9.6 m): level 2.3 minus 2.8 row, 10th/median/90th = 3 / 6 / 11 dB; 5 dB or more in 0.74 of it

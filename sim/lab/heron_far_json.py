@@ -123,6 +123,15 @@ def step_merge(villa, work, out, note, files):
                 floors[name]["people_searched"] = True
                 ran["people"] = True
 
+    # a rule that fires everywhere tells nothing: a pretend house holds about 18 pieces, so more than 40 marks from one side are not drawn
+    noisy = 0
+    counts = [len(json.load(open(p))) for f in files for p in [f"{work}/boxes_{os.path.basename(f)}.json"] if os.path.exists(p)]
+    if counts and max(counts) > 40:
+        noisy, ground["boxes"], ran["furniture"] = sum(counts), [], False
+        note += f" Furniture: not found at 20 m (the rule fired {noisy} times, so nothing is drawn)."
+    # no door outside the house (size only)
+    inside = [q for q in ground["doors"] if all(0 <= x <= W and 0 <= y <= D for x, y in (q["from"], q["to"]))]
+    outside, ground["doors"] = len(ground["doors"]) - len(inside), inside
     out_floors, not_found = {}, []
     for name, f in floors.items():
         on = bool(f["axes"]) or f.get("people_searched", False)
@@ -144,10 +153,12 @@ def step_merge(villa, work, out, note, files):
     one_way = [] if len({s in ("front", "back") for s in sides}) == 2 else ["walls in one direction only"]
     view = dict(status="simulated", dist=20, scanned_at=time.strftime("%H:%M", time.localtime(max(os.path.getmtime(f) for f in files))) + f" ({villa}: {tag})",
                 house=dict(width=W, depth=D), gaps=gaps, floors=out_floors, garden=dict(searched=False, items=[]),
-                sides=sides, not_looked=one_way, not_found={k: "not found at 20 m" for k in not_found}, note=note)
+                sides=sides, not_looked=one_way, not_found={k: "not found at 20 m" for k in not_found + (["furniture"] if noisy else [])},
+                dropped=dict(furniture_marks=noisy, doors_outside_house=outside), note=note)
     json.dump(view, open(out, "w"), indent=1)
     for name, f in out_floors.items():
         print(name, {k: len(f[k]) for k in ("walls", "boxes", "doors", "people")} | {k: f[k] for k in ("walls_searched", "boxes_searched", "doors_searched", "people_searched")} if f["searched"] else "not searched")
+    print("not drawn: furniture marks", noisy, "| doors outside the house", outside)
     print("not found at 20 m:", not_found or "-", "| people file:", people_file or "none, so people are 'not looked for'", "->", out)
 
 
@@ -163,7 +174,7 @@ def slot(*args, log):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("files", nargs="+"); ap.add_argument("--page", help="also build app/live.html's copy here")
-    ap.add_argument("--note", default="From 20 m no wall or door rule has passed its test yet, so a line or a door may be false. The two men and the ages are a demonstration, not this scan.")
+    ap.add_argument("--note", default="From 20 m no wall or door rule has passed its test yet, so a line or a door may be false.")
     a = ap.parse_args()
     os.chdir(ROOT)
     houses = {}
@@ -174,6 +185,7 @@ def main():
         else:
             print("skipped, not a far20 scan:", f)
     assert houses, "no far20 files given"
+    assert not any(re.fullmatch(r"G4(0\d|[1-3]\d|40)", h) for h in houses), "G401 to G440 are the final exam and are not opened here"
     assert a.page is None or len(houses) == 1, "--page takes one house at a time"
     for villa, files in houses.items():
         work = f"{SCR}/farjson/{villa}"; os.makedirs(work, exist_ok=True); os.makedirs(OUT, exist_ok=True)
@@ -181,8 +193,9 @@ def main():
             for f in sorted(files):
                 _, side, tag = NAME.search(f).groups()
                 steps = [("walls", f"{work}/walls_{os.path.basename(f)}")]
-                if tag != "drone":
+                if tag == "pole":
                     steps.append(("doors", f"{work}/doors_{os.path.basename(f)}.json"))
+                if tag != "drone":
                     if side in ("west", "east"):
                         steps.append(("boxes", f"{work}/boxes_{os.path.basename(f)}.json"))
                 for kind, to in steps:

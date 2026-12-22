@@ -1,0 +1,1 @@
+G502 west both agree   | shown 0.40 of 11.2 m, wrong 0.64 of 12.6 m drawn | walls moved 1.0 m 0.00, 2.5 m 0.00 | walls cut out: 6.6 m drawn

@@ -9,3 +9,7 @@
 22:46 | failure-guard | before the freeze: reproduced a known number and ran a test the control must fail; found the four upstairs files are not in watch.py's fetch list
 22:53 | verification-before-completion | hash, ground check, control, refusal without files and no upstairs file on disk rerun before the report
 22:53 | distill-frameworks | three rules with numbers, at the end of items.md (from notes)
+23:05 | polymath | looked at the walk as limited-angle imaging (an edge shows only if some look is square to it), so the walking pairs start on neighbouring sides
+23:05 | levers | walls are mapped once and kept, only people are re-listened; antenna height changed before adding minutes
+23:14 | verification-before-completion | reran every number on the card; fixed "later stops +1 a minute" (it is +3 to +4) and added the wrong-line warning from Crane
+23:15 | distill-frameworks | three rules with a counter-observation each, far_rules.md

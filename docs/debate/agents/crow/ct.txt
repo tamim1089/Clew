@@ -71,3 +71,8 @@ G502, 5554 lines; smoothing picked: l1 0.01, l2 30.0
   G502 6 GHz wide, 1 dB, averaged in amplitude ground side-side walls  limit 1.5 dB: shown 0.30 wrong 0.00 (6 m drawn) moved 0.00/0.00 dead
   G503 6 GHz wide, 1 dB, averaged in amplitude ground front-back walls limit 1.5 dB: shown 0.20 wrong 0.24 (12 m drawn) moved 0.00/0.00 dead
   G503 6 GHz wide, 1 dB, averaged in amplitude ground side-side walls  limit 1.5 dB: shown 0.09 wrong 0.43 (2 m drawn) moved 0.00/0.00 dead
+
+NOTES (Crow, 23:10). Script sim/lab/crow_ct.py, prediction ct_predict.md (thin lines did better than guessed, wide lines died as guessed).
+Optimistic in every line above: outer walls and windows taken off exactly; each line's error independent; walls in the truth are the same simple loss model the fit uses; routes to 60 degrees, which needs about 50 m of walking past the house middle on each side.
+"Averaged in amplitude" is my stand-in for a wave going round wall ends and through doorways. It is not a wave calculation.
+Prior work read: Karanam thesis 2020 ch. 2 (the IPSN 2017 work), https://escholarship.org/content/qt31b716nd/qt31b716nd.pdf : two brick-walled test areas 2.96 x 2.96 x 0.4 and 0.5 m, Wi-Fi power only, two drones on opposite sides, 8 level and 8 sloped routes, reading every 2 cm, 16 dBi Yagi about 25 degrees wide, tablet positioning, 3.6 and 3.84 % as many readings as cells; shapes inside seen, one distance 1.50 m against 1.48 m true; straight-line loss model; no wall-metre score. Depatla 2015 (2D, Rytov) NOT read: the university site's certificate failed.

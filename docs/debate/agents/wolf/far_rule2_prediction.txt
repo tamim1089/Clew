@@ -1,0 +1,8 @@
+RULE 2, frozen before any card result was seen (sim/lab/wolf_rule2.py). Rule 1 is scored first, unchanged.
+C: subtract each found person's whole picture (own rhythm and phase at every place), then look again. A: drop a mark in step with a stronger one. B: two opposite units must both see it. Table shows 1, A, B, AB, C, CB. The rule I put forward is C.
+Basis: made-up straight paths only (6 house runs, no walls, no bounces), seen before this was written: 25 mW 8 min 6 m false marks 3.5 (rule 1), 3.0 (A), 3.5 (B), 1.2 (C).
+PREDICTED on traced paths, 25 mW, 8 min, 6 m, two opposite: false marks a run rule 1 = 1 to 3; C = 0.5 to 1.5 (at least 1/3 fewer than rule 1); A removes under 0.5; B removes under 0.3.
+Found share under C: within 0.10 of rule 1 for standing, sitting, lying.
+KILL: C keeps more than 2/3 of rule 1's false marks, or loses more than 0.10 of found people in any posture -> C is dropped.
+Two real people merged by rhythm (A), motion alone, no noise, calculated: 2 in 1000 or fewer. It does not cover two people inside one range cell.
+Cat: no rule here tells a cat from a person. A still shoe gives no mark. An officer is told "someone here (person or animal)".

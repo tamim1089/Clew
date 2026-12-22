@@ -33,3 +33,20 @@ At 8 and 10 m a level line passes over the 7 m roof, so no upright wall mirrors 
 
 ## G502 front pole, scored once (23:08, frozen; far_front_pole.txt)
 A 0.51 / 0.43, walls cut 19.9 m. B 0.54 / 0.30, walls cut 1.0 m. Walls moved: 0.00 to 0.01. Predicted A 0.45/0.60, B 0.50/0.70. B's garden-wall estimate 3.07 m is not checked against the gap.
+
+## Upstairs walls (23:11, sim/lab/crane_far_up.py, west pole)
+Of A's 7.6 m wrong, 4.2 m are f_y_back0 and f_y_street0; B: 7.5 of 14.9 m. Moved 1.0 or 2.5 m those walls explain 0.0 m; of 22 moves of 0.5 to 3 m none does as well. All upstairs walls: A 4.6 m, B 7.9 m. They are upstairs walls, not luck.
+
+## Rule C, frozen before G501, G503 to G505 far front files (sim/lab/crane_far_c.py sha256 09fa4ab3cf182ec5470267ff77d5fbddbd7a2dbdd3c77804bfaae02b4331bd5d)
+Limit -32 dB chosen on G502 west and front pole (tune mode: -34 gives more shown but 9.9 m with walls cut, -30 gives 0.0 m cut but 0.25 to 0.28 shown). Its G502 numbers are practice, not evidence (far_c_practice.txt).
+Floor labels not yet run: no low or drone file exists.
+
+## Predictions for the next files, written 23:12 before any of them was on disk (shown / wrong / m drawn with walls cut, both floors)
+| file | A | B | C |
+|---|---|---|---|
+| G502 west fine | 0.32 / 0.20 / 24 | 0.42 / 0.28 / 14 | 0.37 / 0.12 / 4.5 |
+| G501 front pole | 0.35 / 0.25 / 20 | 0.40 / 0.30 / 5 | 0.33 / 0.20 / 1 |
+| G503 front pole | 0.25 / 0.30 / 20 | 0.28 / 0.35 / 4 | 0.22 / 0.25 / 0 |
+| G504 front pole | 0.30 / 0.30 / 20 | 0.35 / 0.35 / 6 | 0.28 / 0.25 / 2 |
+| G505 front pole | 0.28 / 0.30 / 20 | 0.30 / 0.30 / 3 | 0.25 / 0.25 / 0 |
+By these C passes on G501 only, so I expect it to fail the 3 of 4 line, on the shown share.

@@ -62,3 +62,7 @@
 23:05:04 B start wolf_far
 23:06:00 A end far_502_f_pole rc=0 258s
 23:06:00 A start far_502_f_high
+23:10:09 A end far_502_f_high rc=0 250s
+23:10:09 A start far_502_w_pole_fine
+23:11:45 B end wolf_far rc=0 400s
+23:11:45 B start crow_picture

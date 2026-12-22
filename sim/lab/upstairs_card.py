@@ -60,6 +60,7 @@ steps = [
     ("walk east + back at 6.1 m (drone)", W1, b[3], []),
 ]
 passes, st = run("drones: stops at 9 m", 9.0, steps)
+run("drones: stops at 6.5 m, at the roof beam (a straight-back echo to steady by)", 6.5, steps)
 mast = [s for s in steps if "6.1" not in s[0]]
 run("men: stops with the antenna on a 5 m mast", 5.0, mast)
 run("men: stops at pole height 2.8 m, no mast", 2.8, mast)

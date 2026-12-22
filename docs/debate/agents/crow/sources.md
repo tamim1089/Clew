@@ -17,3 +17,4 @@
 Search words for the two-round idea: none online; grep of ai-bridge and docs/debate for "rear facing" and "look away" found nothing. I did not search for sequential dwell radar papers, so I claim no novelty.
 | UAE Fire and Life Safety Code 2011 (opened while checking Mole) | part: 3.5, 3.6, stair table, by text search | Egress doors 915 mm clear, pair leaf 810 (915) mm; thresholds at most 13 mm. | https://fire-matrix.org/wp-content/uploads/2021/12/UAE-FIRE-CODE-EN.pdf |
 | NIJ 245746 and 246706 (opened while checking Gecko) | part: text search and use-case pages | Sensors should not be the only factor for entry; search warrant is rated wall contact. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf |
+- Karanam, Robotic RF Sensing with Off-the-Shelf Devices, UCSB thesis 2020, pages 29-58 and 126 read. https://escholarship.org/content/qt31b716nd/qt31b716nd.pdf

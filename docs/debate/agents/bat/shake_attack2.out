@@ -6,3 +6,17 @@ corner 60 dB under the wall        man   25 mW basis 100 % | basis+ 100 %
 corner 60 dB under the wall        man   1 W   basis 100 % | basis+ 100 %
 corner 60 dB under the wall        drone 25 mW basis 100 % | basis+ 100 %
 case 7 cut by the 90 s limit
+two clocks drift 0.01 rad          man   25 mW basis 100 % | basis+ 100 %
+two clocks drift 0.01 rad          man   1 W   basis 100 % | basis+ 100 %
+two clocks drift 0.01 rad          drone 25 mW basis 100 % | basis+ 100 %
+case 8 cut by the 90 s limit
+two clocks drift 0.1 rad           man   25 mW basis  88 % | basis+  88 %
+two clocks drift 0.1 rad           man   1 W   basis  88 % | basis+  88 %
+two clocks drift 0.1 rad           drone 25 mW basis  90 % | basis+  95 %
+case 9 cut by the 90 s limit
+ruler wrong by 0.1 mm              man   25 mW basis 100 % | basis+ 100 %
+ruler wrong by 0.1 mm              man   1 W   basis 100 % | basis+ 100 %
+case 10 cut by the 90 s limit
+ruler wrong by 0.5 mm              man   25 mW basis 100 % | basis+  98 %
+ruler wrong by 0.5 mm              man   1 W   basis 100 % | basis+  98 %
+ruler wrong by 0.5 mm              drone 25 mW basis 100 % | basis+  98 %

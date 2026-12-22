@@ -8,3 +8,4 @@
 22:49 | verification-before-completion | Checked the phone row against far.txt before reporting and corrected 45 dB to 39; reran the row validator.
 22:49 | distill-frameworks | The rule under tonight's far rows: another listener or clue helps only if it escapes a wall or a loss we pay; count the walls in its path first.
 22:53 | adversarial-truth-debate | Ran controls against the wall rule everyone quotes (mirror, random, shuffled places); it survives, and G504 turned out unable to tell left from right.
+23:10 | research-lookup | No paid search tool here; took its rule: claim only pages opened, name what was not (Depatla 2015).

@@ -1,0 +1,333 @@
+{
+ "status": "simulated",
+ "dist": 20,
+ "scanned_at": "23:06 (G502: PRACTICE house)",
+ "house": {
+  "width": 15.0,
+  "depth": 11.43
+ },
+ "gaps": {
+  "front": 1.82,
+  "west": 2.49,
+  "east": 2.08,
+  "back": 3.54
+ },
+ "floors": {
+  "ground": {
+   "searched": true,
+   "walls_searched": true,
+   "walls": [
+    {
+     "from": [
+      2.19,
+      7.75
+     ],
+     "to": [
+      2.19,
+      8.85
+     ],
+     "sure": "maybe",
+     "floor": "ground"
+    },
+    {
+     "from": [
+      6.15,
+      6.15
+     ],
+     "to": [
+      6.15,
+      8.15
+     ],
+     "sure": "maybe",
+     "floor": "ground"
+    },
+    {
+     "from": [
+      6.15,
+      10.15
+     ],
+     "to": [
+      6.15,
+      10.95
+     ],
+     "sure": "maybe",
+     "floor": "ground"
+    },
+    {
+     "from": [
+      6.45,
+      2.95
+     ],
+     "to": [
+      6.45,
+      5.15
+     ],
+     "sure": "maybe",
+     "floor": "ground"
+    },
+    {
+     "from": [
+      8.7,
+      5.85
+     ],
+     "to": [
+      8.7,
+      7.95
+     ],
+     "sure": "maybe",
+     "floor": "ground"
+    },
+    {
+     "from": [
+      11.31,
+      8.45
+     ],
+     "to": [
+      11.31,
+      10.95
+     ],
+     "sure": "maybe",
+     "floor": "ground"
+    },
+    {
+     "from": [
+      13.32,
+      0.45
+     ],
+     "to": [
+      13.32,
+      3.35
+     ],
+     "sure": "maybe",
+     "floor": "ground"
+    },
+    {
+     "from": [
+      13.32,
+      3.85
+     ],
+     "to": [
+      13.32,
+      5.45
+     ],
+     "sure": "maybe",
+     "floor": "ground"
+    },
+    {
+     "from": [
+      7.45,
+      3.36
+     ],
+     "to": [
+      8.35,
+      3.36
+     ],
+     "sure": "maybe",
+     "floor": "ground"
+    },
+    {
+     "from": [
+      0.45,
+      5.52
+     ],
+     "to": [
+      2.35,
+      5.52
+     ],
+     "sure": "maybe",
+     "floor": "ground"
+    },
+    {
+     "from": [
+      4.05,
+      5.52
+     ],
+     "to": [
+      6.45,
+      5.52
+     ],
+     "sure": "maybe",
+     "floor": "ground"
+    },
+    {
+     "from": [
+      0.45,
+      6.0
+     ],
+     "to": [
+      1.35,
+      6.0
+     ],
+     "sure": "maybe",
+     "floor": "ground"
+    },
+    {
+     "from": [
+      8.05,
+      6.02
+     ],
+     "to": [
+      9.65,
+      6.02
+     ],
+     "sure": "maybe",
+     "floor": "ground"
+    },
+    {
+     "from": [
+      8.75,
+      7.98
+     ],
+     "to": [
+      9.85,
+      7.98
+     ],
+     "sure": "maybe",
+     "floor": "ground"
+    },
+    {
+     "from": [
+      10.35,
+      8.01
+     ],
+     "to": [
+      14.45,
+      8.01
+     ],
+     "sure": "maybe",
+     "floor": "ground"
+    }
+   ],
+   "boxes": [],
+   "doors": [
+    {
+     "from": [
+      2.38,
+      4.2
+     ],
+     "to": [
+      2.38,
+      10.8
+     ],
+     "sure": "maybe"
+    },
+    {
+     "from": [
+      13.95,
+      4.8
+     ],
+     "to": [
+      13.95,
+      5.4
+     ],
+     "sure": "maybe"
+    },
+    {
+     "from": [
+      9.0,
+      0.98
+     ],
+     "to": [
+      10.8,
+      0.98
+     ],
+     "sure": "maybe"
+    },
+    {
+     "from": [
+      6.9,
+      5.65
+     ],
+     "to": [
+      9.0,
+      5.65
+     ],
+     "sure": "maybe"
+    },
+    {
+     "from": [
+      9.3,
+      5.65
+     ],
+     "to": [
+      10.5,
+      5.65
+     ],
+     "sure": "maybe"
+    },
+    {
+     "from": [
+      13.2,
+      5.65
+     ],
+     "to": [
+      14.1,
+      5.65
+     ],
+     "sure": "maybe"
+    },
+    {
+     "from": [
+      11.7,
+      8.15
+     ],
+     "to": [
+      12.6,
+      8.15
+     ],
+     "sure": "maybe"
+    }
+   ],
+   "people": [],
+   "boxes_searched": false,
+   "doors_searched": true,
+   "people_searched": false,
+   "not_searched": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 15.0,
+     "d": 0.5
+    },
+    {
+     "x": 0,
+     "y": 10.93,
+     "w": 15.0,
+     "d": 0.5
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "w": 0.5,
+     "d": 11.43
+    },
+    {
+     "x": 14.5,
+     "y": 0,
+     "w": 0.5,
+     "d": 11.43
+    }
+   ]
+  },
+  "upstairs": {
+   "searched": false
+  }
+ },
+ "garden": {
+  "searched": false,
+  "items": []
+ },
+ "sides": [
+  "front",
+  "west"
+ ],
+ "not_looked": [],
+ "not_found": {
+  "furniture": "not found at 20 m"
+ },
+ "dropped": {
+  "furniture_marks": 368,
+  "doors_outside_house": 2
+ },
+ "note": "From 20 m no wall or door rule has passed its test yet, so a line or a door may be false. Furniture: not found at 20 m (the rule fired 368 times, so nothing is drawn)."
+}

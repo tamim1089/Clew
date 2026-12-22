@@ -17,3 +17,4 @@ wall 14.5 m inside: height | ground wall | upstairs wall | ground minus upstairs
    2.8 m |   -4.6 |  -14.5 |   +9.8
    4.5 m |  -17.2 |   +1.7 |  -18.9
    6.0 m |  -24.3 |   -3.6 |  -20.7
+pole: ground walls -27.3 dB (same walls moved 1.0 m: -52.3) | upstairs walls -42.0 dB (moved: -55.1) | depths ground [8.8, 13.4, 11.3] upstairs [6.3, 12.0, 9.4, 6.0, 8.8, 11.3, 12.9]

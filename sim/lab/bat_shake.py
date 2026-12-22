@@ -44,7 +44,7 @@ def clean(y, thp, ry, mx, how):
     if how == "two rulers": return y * back
     vec = [(np.sin(th), np.cos(th)) for th in np.radians(np.linspace(-50, 50, 101))]
     if how == "basis+": vec = [(a, b) for a in np.linspace(-.8, .8, 25) for b in np.linspace(.3, 1, 11)]          # also every out-one-way-back-another path
-    if how == "three rulers": A = np.stack([np.exp(-1j * k * ((mx * np.sin(th) + ry * np.cos(th)) * np.cos(el) + TRIAL["mz"] * np.sin(el))) for th in np.radians(np.linspace(-50, 50, 51)) for el in np.radians(np.linspace(-12, 12, 9))], 1)
+    if how == "three rulers": A = np.stack([np.exp(-1j * k * ((mx * np.sin(th) + ry * np.cos(th)) * np.cos(el) + TRIAL["mz"] * np.sin(el))) for th in np.radians(np.linspace(-45, 45, 31)) for el in np.radians(np.linspace(-10, 10, 7))], 1)
     else: A = np.stack([np.exp(-1j * k * (mx * a + ry * b)) for a, b in vec], 1)
     U, s, _ = np.linalg.svd(A, full_matrices=False); U = U[:, s > 1e-3 * s[0]]; return (y - U @ (U.conj().T @ y)) * back
 
