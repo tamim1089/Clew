@@ -1,0 +1,10 @@
+import subprocess,os,signal,time
+W="/content/clew"; EV="0.8,0.5"; key=lambda l:l.split("|")[0].strip(); rd=lambda p:[l for l in open(p).read().splitlines() if l.strip()]; PA,PB="/content/claude/A.txt","/content/claude/B.txt"; A,B=rd(PA),rd(PB); H=dict(pole="2.3,2.8",low="1.2,1.5",drone="4.5,6.0"); T=dict(w="west",e="east",f="front",b="back")
+def l(v,s,h,off="20",tag="",seed=42,k="new"): return f'{k}_{v}_{s}_{h}{tag} | 45 | {W} | AIM=0.9 EVEN={EV} UNION=2 SEED={seed} ROWS="{H[h]}" NEON_RAYS=8000000 python3 -u sim/lab/claude_far_card.py G{v} {T[s]} {off} far20_{h}{tag}_aim'
+new=[l(502,"f","pole",k="one"),"wolf_even | 50 | /content/wolf_aim_in | bash wolf_far_aim.sh /content/wolf_aim_in /content/wolf_even",l(503,"f","pole"),l(502,"w","pole",tag="_s43",seed=43),l(501,"f","pole"),l(504,"f","pole"),l(505,"f","pole"),"fox_mat | 30 | /content/clew | python3 -u sim/lab/fox_mat_card.py",l(502,"f","pole","11.5","12m"),l(502,"w","drone"),l(502,"w","low")]
+ev=open("/content/claude/events.txt").read().splitlines(); run={x:[e.split()[3] for e in ev if f" {x} start" in e][-1] for x in "AB"}
+ia=list(map(key,A)).index(run["A"]); ib=list(map(key,B)).index(run["B"]); K=set(map(key,new)); drop=A[ia+1:]+[q for q in B[ib+1:] if key(q) not in K]; open("/content/claude/dropped.txt","a").write("\n".join(drop)+"\n")
+open(PA,"w").write("\n".join(A[:ia+1])+"\n"); open(PB,"w").write("\n".join(B[:ib+1]+new)+"\n")
+for x in subprocess.run("ps -eo pid,args",shell=True,capture_output=True,text=True).stdout.splitlines():
+    if run["A"]=="new_502_f_pole" and "python3 -u sim/lab/claude_far_card.py G502 front" in x and "bash" not in x: os.kill(int(x.split()[0]),signal.SIGTERM); print("ended my own",x[-60:])
+time.sleep(4); print("dropped",list(map(key,drop))); print("B",run["B"],"then",list(map(key,new))); print("\n".join(open("/content/claude/events.txt").read().splitlines()[-2:])); print(subprocess.run("nvidia-smi --query-gpu=memory.used --format=csv,noheader",shell=True,capture_output=True,text=True).stdout)
