@@ -98,9 +98,11 @@ P1.9.15 | Position error at 4.8 GHz costs 0.7 dB at 2 mm, 4.4 dB at 5 mm and 17.
 P1.9.19 | solved by Otter, confirmed at 20 m by a second helper: 20 m: my own sorting, no script. Laws: depth cell (4.7 cm at 1.6 to 4.8 GHz, calculated), sideways blur, reciprocity, noise, wall loss, mirror walls. Our choices: the band, 1 microwatt, 20 m, two side
 P1.10.1 | solved by Otter, confirmed at 20 m by a second helper: 20 m: one G502 ground floor wall is missing, the closet wall g_x_closet0 (median -49 dB, never over -32); the other five that the two scanned sides face are over -32 dB in 51 to 100 % of their lanes,
 P1.10.2 | solved by Otter, confirmed at 20 m by a second helper: 20 m: against the face the inner walls stand at -27 (g_y_step, g_y_back0), -28 (g_y_street0), -29 (g_x_cross2), -31 (g_x_cross1) and -49 dB (g_x_closet0, 17 dB under the drawing limit of -32) (simulat
+P1.10.3 | solved by Otter, confirmed at 20 m by a second helper: 20 m: the far rule draws each wall exactly in the lanes over -32 dB, so the loss is the limit: the closet wall is lost whole, the other five lose 0 to 49 % of their lanes (simulated, G502, limit picke
 P1.10.10 | Yes, a lot. Ruled out anyway: we may not touch the house
 P1.10.19 | solved by Otter, confirmed at 20 m by a second helper: 20 m: first attack: the frozen rule failed on the unseen G503 front, shown 0.18, wrong 0.73, and G502 is the house it was tuned on, with neighbours and car taken out (simulated). Nothing measured.
 P1.10.20 | solved by Otter, confirmed at 20 m by a second helper: 20 m: kill lines for far runs are written before the files are opened: docs/debate/GATES_FAR.md and the low band prediction in far_low.md. The curtain kill lines are moot.
+P2.1.3 | solved by Otter, confirmed at 20 m by a second helper: 20 m: our garden wall foot and ground corner are about 20.1 m from the antenna against 21.8 to 22.5 m for the house face, so they read 1.7 to 2.4 m in front of the house, outside the map, which starts
 P2.2.2 | Joints under 1 cm are far below the 8 to 23 mm that counts as rough at our waves, so jointed paving acts like flat ground (calculated).
 P2.2.3 | solved by Otter, confirmed at 20 m by a second helper: 20 m: wet ground gives about 9 dB more than dry, still under the 21.8 dB that the garden wall takes from that path (calculated).
 P2.2.4 | solved by Otter, confirmed at 20 m by a second helper: 20 m: pool water in the garden reflects 2 dB down, but the path to it and on to the ground floor crosses the garden wall, 21.8 dB (calculated).
@@ -118,6 +120,7 @@ P2.3.14 | Physics, not measured by us: a steel garage door passes nothing, so ev
 P2.3.16 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a dish at 4 m reads 0.25 m in front of the face from 2.5 m, so its flash cannot be an inside mark (geometry).
 P2.3.19 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a set back reads at its own depth, within 0.15 m from 2.5 m; it still has to come from a seen outline (geometry).
 P2.3.20 | Cladding grooves under 8 mm are smooth for waves of 62 mm and longer, so they change nothing (calculated).
+P2.4.2 | solved by Otter, confirmed at 20 m by a second helper: 20 m: an echo of our garden wall by way of the ground is at most 20.6 m long one way from 2.3 or 2.8 m, so it reads at least 1.2 m in front of the house face and is not drawn (calculated, G502). Copie
 P2.4.6 | solved by Otter, confirmed at 20 m by a second helper: 20 m: own wall by way of ground is lit through the garden wall from 20 m, 21.8 dB two ways (calculated).
 P2.4.9 | solved by Otter, confirmed at 20 m by a second helper: 20 m: 8 MHz tones repeat every 18.74 m, so anything 3.3 to 14.8 m from the radar lands inside the house; 4 MHz (37.47 m) ends that for G502. Things 22 to 33 m away in any direction still land there (c
 P2.4.15 | solved by Otter, confirmed at 20 m by a second helper: 20 m: ground copies of inner walls are lit through the garden wall, 21.8 dB two ways, on top of the straight path's own crossing (calculated).
@@ -381,6 +384,7 @@ P7.7.16 | General rule, not this house: the cheap depth score costs 0.5 to 0.8 m
 P7.7.17 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. The add, remove and slide test started from the true plan, which the tool will never have; from 20 m an added wall still won in 2 to 4 % of tries (sim
 P7.7.18 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: measured walls are not safe to freeze: the aimed practice-house scans give 0.21 wrong west and 0.23 front, above 1 in 5, with the limit chosen on that house (simulated).
 P7.8.4 | General rule, not this house: forbidding walls and tall furniture cannot filter false people: it covers a median 3.8 % of floor (simulated, 200 villas).
+P7.9.1 | ruled out by Ant, confirmed at 20 m by a second helper: 20 m: no wall may be called 'measured' today: rules without a plan draw wrong at 0.12 to 0.63 of drawn length on G502 west and front (kill line 0.05), with limits partly set on those files (simulated)
 P7.9.3 | A wall taken from a picked plan is often wrong: with the true plan in a list of 202, the radar picked it in 1 of 5 villas, and the other picks had 0 to 8 m right against 22 to 44 m wrong (simulated).
 P7.9.4 | Ruled out: 'Plan wall confirmed by radar' does not work today. At a limit that passes 5 % of wrong walls, only 5 % of the 43 true walls pass; ranking score 0.65 where 0.5 is a coin (simulated, raw scans, 5 villas).
 P7.9.5 | Ruled out: 'Plan wall contradicted by radar' does not work either: 26 % of true walls give a weaker echo than the middle wrong wall, so a weak echo is no proof the wall is missing (simulated).
@@ -401,13 +405,16 @@ P7.10.11 | On noise only the G502 true plan came first in 1 of 40 draws, median 
 P7.10.12 | ruled out by Ant, confirmed at 20 m by a second helper: 20 m: moot, the order is live measurement only, no house plans. Earlier, from 1 m or as noted: G501 to G505 as they are: first place once. These five are practice villas and nothing was tuned on them.
 P7.10.13 | ruled out by Ant, confirmed at 20 m by a second helper: 20 m: moot, the order is live measurement only, no house plans. Earlier, from 1 m or as noted: G506 to G540 have no traced scans for this match. Trace them and rerun; expect first place in about 1 of
 P7.10.14 | G401 to G440 stay closed until the rule is frozen and practice villas pass; none of my runs opened them.
+P7.10.15 | ruled out by Ant, confirmed at 20 m by a second helper: Moot: no house plans are used, so no plan is ranked. From the earlier plan tests: rank 20 and rank 128 both show a wrong house (reasoning).
 P7.10.16 | Ruled out: The lead in dB can't serve as trust: wrong winners lead by 2.0 to 3.7 dB over the true plan, the right winner led by 0.16 dB (simulated).
 P7.10.17 | Metres right after the match: 3.4, 28.1, 0.0, 6.9 and 7.8 m for G501 to G505, out of 46.8, 28.1, 49.9, 51.0 and 47.0 m (simulated).
 P7.10.18 | Metres wrong after the match: 22.4, 0.0, 44.1, 27.6 and 36.8 m. A wrong pick draws more false wall than real wall (simulated).
+P7.10.19 | ruled out by Ant, confirmed at 20 m by a second helper: Moot: no house plans are used. Earlier: scoring 202 plans took 0.13 to 0.38 s on one laptop core after the side maps existed (measured).
 P7.10.20 | Ruled out: No simple limit shows a failed match: the right winner fit 8.3 dB, wrong winners fit 6.6 to 8.9 dB (simulated). The screen should say 'no plan accepted' until a test finds a working limit.
 P8.1.3 | Ruled out: Near field at contact does not arise because hex ruled out touching the house.
 P8.1.7 | Plaster roughness of 1 to 3 mm takes 0.0 to 1.6 dB off a wall's mirror echo straight on, 5 mm takes up to 4.4 dB at 4.8 GHz, and at a slant of cos 0.3 even 5 mm takes only 0.4 dB (calculated).
 P8.1.8 | A bare bar grid (19 mm bars, 140 mm spacing) costs 2.8 dB at 3.2 GHz and 0.9 dB at 4.8 GHz once through, inside concrete about 2 dB more (measured by others). People upstairs lose twice that.
+P8.1.11 | ruled out by Ant, confirmed at 20 m by a second helper: 20 m: the wave that runs round a body is 36 dB (field across) or 62 dB (field along) under the front echo for a metal cylinder of 15 cm radius, 1.6 to 4.8 GHz; a lossy body gives less (calculated; kil
 P8.1.12 | Ringing in a small room is cut at a fixed number of bounces. Going from 8 to 12 touches changes only parts 22 dB or more under the echo, 0.5 to 10 m deep (simulated, two places).
 P8.1.18 | Movement during a sweep shifts a target by about speed times sweep time for our band (centre over width near 1): 1 m/s and 0.1 s give 10 cm. Breathing at millimetres per second is under 1 mm (calculated).
 P8.1.20 | Ruled out: Hot or damp air does not matter: a 15 C layer changes path length by about 1.2 mm over 20 m and a swing from 20 to 80 % humidity by 2.7 mm, at most 10 degrees of phase at 3.2 GHz (calculated).
@@ -423,16 +430,21 @@ P8.2.13 | Reflection at one tone is fixed only in the hollow block answer, where
 P8.2.14 | Repaired
 P8.2.16 | All 20 side scans of G501 to G505 used for my plan tests carry the late repair marks, so those maps are not mixed with old ones. The rule stays: only scans started after 11:40:40 count.
 P8.2.18 | Known-answer cases exist: exact half plane, rectangle integral, moment method for joints and a 2D full-wave solver.
+P8.2.19 | solved by Ant, confirmed at 20 m by a second helper: sim/lab/scan_check.py checks each scan, all 8 repair marks included (code read); proof_scan_check.py lists missing marks as a second look.
+P8.3.6 | ruled out by Ant, confirmed at 20 m by a second helper: 20 m: tiled curved bodies are not in any far people number (all use point bodies), so their 4 to 35 dB excess can't inflate them. A still ellipsoid was not traced.
 P8.3.7 | Smooth ground: at the grazing angles of our low antennas (cos 0.3) 5 mm roughness takes 0.04 to 0.4 dB off the ground bounce (calculated). Not worth modelling before the rest.
+P8.3.15 | ruled out by Ant, confirmed at 20 m by a second helper: 20 m: the 27 dB too-loud box body reaches no far people number, because Wolf, Owl and Gecko use point bodies of about -11 to -14 dB (code read).
 P8.4.1 | Dry US hollow block 194 to 203 mm: 10.9, 11.3, 14.9, 14.8 dB once through at 1.6, 2.0, 3.2, 4.8 GHz (measured by others). Danish 212 mm cavity block 13 dB mean. No UAE block measured.
 P8.4.3 | Foam in the cores barely matters by itself: 200 mm of plain foam costs 0.2 dB (calculated, permittivity 1.1 assumed), so a foam-filled block behaves like its concrete.
 P8.4.4 | 250 mm thermal block with 60 to 110 mm foam: 12.9 to 16.2 dB once through, depending on slits (calculated, dry). Walls behind it lose 2 to 6 dB more than behind hollow block, except 110 mm foam with solid leaves, which gains 1 dB.
 P8.4.6 | Red brick 65 mm costs 5.2 to 5.5 dB mean over 0.4 to 2.7 GHz (measured by others); the ITU value for 100 mm solid brick gives only 3.2 to 3.5 dB, so expect 3 to 6 dB.
 P8.4.9 | Gypsum board 12.5 mm costs 0.9 to 1.4 dB and echoes 7 to 9 dB under a mirror (calculated from ITU values); a measured 12.5 mm board was negligible.
 P8.4.10 | Cement plaster 15 to 20 mm on both faces adds 0.5 to 2 dB to a block wall if it holds no metal mesh (calculated).
+P8.4.11 | ruled out by Ant, confirmed at 20 m by a second helper: 20 m: gypsum plaster 12.5 to 20 mm on both faces of a hollow block changes the loss one way by -1.1 to +1.1 dB by band, under the 2 dB kill line (calculated, block as three layers).
 P8.4.13 | Marble 30 mm: 1.0 to 3.4 dB once through, echo -3 to -8 dB, swinging with frequency (calculated from ITU values, dry).
 P8.4.15 | Plain foam insulation is nearly invisible: 0.2 dB for 200 mm, echo -29 dB (calculated). Foil faced boards are a different thing, see foil.
 P8.4.16 | Any whole aluminium foil blocks the radio: over 100 dB in the slab sum (calculated), only gaps and seams let waves by. A foil faced room must show as 'can't see', never as empty.
+P8.4.17 | solved by Ant, confirmed at 20 m by a second helper: Single 6 mm glass: 1.5 to 3.2 dB once through, echo -3 to -6 dB (calculated, ITU). Clear glass measured 3.6 dB at 6.75 GHz; the paper's table says 1 cm thick, its text 0.5 cm.
 P8.4.18 | Plain double glass 6-12-6 swings from 0.6 dB at 1.6 to 2.4 GHz to 8.6 dB at 4 to 4.8 GHz (calculated, ITU), so low tones pass windows better.
 P8.4.19 | Coated windows: 23.6 to 26.3 dB mean, up to about 50 dB (measured by others, 0.4 to 2.7 GHz). Windows are not an easy way in, and a metal coated pane hides people behind it.
 P8.4.20 | Wood leaf 40 mm: about 1 dB by ITU values, but a solid fire door of 45 mm measured 5.8 dB at 6.75 GHz. Expect 1 to 6 dB; our villas draw 1.7 to 6.0 dB.
@@ -591,6 +603,7 @@ P10.9.14 | What works here: Claude claimed a cap of 0.16 from inside clutter and
 P10.9.15 | Seen here: hex complained that a week went into walls while people, doors and furniture had no number. Order of work is now people first.
 P10.9.16 | Seen here: contact antennas kept returning as the best number although hex ruled out touching the house. It is now marked reference only.
 P10.9.17 | hex asked for explanations a 5 year old follows and one-line replies; the channel rule bans formulas.
+P10.9.18 | solved by Gecko, confirmed at 20 m by a second helper: 20 m: a plan picture beside the true house exists for the practice villa: 29 % found and 26 % wrong counted by floor, 33 % and 21 % in the table (simulated, one practice house; the west scan still has
 P10.9.20 | Seen here: simulator repairs were ticked while stored small scans lack two of the repair marks. A tick needs a second helper who opens the file.
 P10.10.1 | Practised: both sides wrote their P6 people answer alone before reading the other.
 P10.10.2 | Practised and checked by me: the sha256 of claude_P6.md and neon_P6.md equal the two SEALED lines posted in the channel.
@@ -609,8 +622,12 @@ P11.1.4 | NIJ's hostage scenario rates fast result, few false marks, few misses,
 P11.1.6 | Ruled out: Not a use. Commercial through-wall sensors are extremely limited in spatial detail (NIJ) and ours cannot tell who a mark is, so it must never aim a shot.
 P11.1.11 | NIJ says every operator needs instruction from vendor or experienced user and should practise in the environment of real use (FAQ, printed p.13). A replay with known truth is my proposal for that.
 P11.1.13 | ruled out by Gecko, confirmed at 20 m by a second helper: Today's scan files cannot serve a judge. A changed byte is caught by sha256 (measured on a copy), but a file holds no operator, authority, date or software version (file keys read).
+P11.2.1 | ruled out by Gecko, confirmed at 20 m by a second helper: 20 m: today's plan cannot report 4 seated people: after 600 s a place one sitting person is found at 0.12 (0.03 after 60 s), or 0.46 with 9 dB more gain (not built), so all four 0.04 at best. Near-hou
 P11.2.3 | ruled out by Gecko, confirmed at 20 m by a second helper: No update under 2 s for a still person: one breath takes 3 to 6 s, so no rule can confirm breathing sooner (source read by the team). A walker may update faster; not tested.
+P11.2.4 | ruled out by Gecko, confirmed at 20 m by a second helper: 20 m: no whole-house people picture in 2 minutes: 7.5 s a place finds standing 0.13 and sitting 0.00 (with 9 dB more: 0.40, 0.03), walking not counted. Near-house simulated echoes rescaled to 25 mW th
 P11.2.6 | Ruled out: Not our product: rubble search has dedicated breathing radar (FINDER, a heartbeat under 9 m of debris, tested by NASA and DHS), and our villa mapping assumes standing walls.
+P11.2.7 | ruled out by Gecko, confirmed at 20 m by a second helper: 20 m: finding half of lying people in 10 minutes a place: 0.04 today, 0.23 with 9 dB more gain (not built). Near-house simulated echoes rescaled to 25 mW through the garden wall (calculated, best case
+P11.2.8 | ruled out by Gecko, confirmed at 20 m by a second helper: 20 m: finding 9 of 10 still sitting people with 10 minutes a place: 0.12 today, 0.46 with 9 dB more gain (not built). Near-house simulated echoes rescaled to 25 mW through the garden wall (calculated,
 P11.2.10 | ruled out by Gecko, confirmed at 20 m by a second helper: A person behind a metal cabinet or fridge cannot be found from that side: metal stops the wave (calculated, over 95 dB a sheet). Another side may see round it. Draw it unseen.
 P11.2.15 | For area searches such as a warrant NIJ rates speed Low to High, false marks Medium and misses Medium to High (section 5.4), so a slower multi-place scan may be acceptable here first.
 P11.2.19 | ruled out by Gecko, confirmed at 20 m by a second helper: Out of scope: hex's goal is a two-floor villa. NIJ says houses are easier than apartments, which often use rebar and metal doors.

@@ -105,7 +105,7 @@ About USD 916 plus AED 805, plus the second computer. The third antenna replaces
 
 ## Tests against a real wall (step B)
 
-Needs written permission to transmit. Write the predictions down first.
+Needs written permission to transmit. [The predictions, written before any reading](debate/agents/seal/one_day.md): what each row should read, and what would prove us wrong.
 
 | # | what | go on | stop |
 |---|---|---|---|

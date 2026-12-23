@@ -478,3 +478,44 @@ P1.6.7 | ok | recheck: 20 m, 1288 x 20/56 = 460
 P1.6.9 | weaker | recheck: 20 m, the dB over noise still lack "from 10 m, V, 1 microwatt"; at 25 mW they are 44 dB higher
 P1.7.9 | ok | recheck: 20 m, reran fox_highsums.py: 12, 20 and +44 dB hold (from 10 m, V)
 P1.8.6 | ok | recheck: 20 m, 29 against 12 on tile, reran
+
+## Ant's 11 solved or ruled out rows (second key, 04:16)
+P7.9.1 | ok | recheck: 20 m, wrong share over crane far_c_practice and far_west_pole runs from 0.12 to 0.63
+P7.10.15 | ok | recheck: 20 m, plan_tests_output.txt ranks G504 20th and G503 128th of 202
+P7.10.19 | ok | recheck: 20 m, the five times in plan_tests_output.txt run 0.13 to 0.38 s
+P8.1.11 | ok | recheck: 20 m, test_rows_output.txt gives -35.8 and -62.3 dB
+P8.2.5 | ok | recheck: 20 m, simulation_realism line 196 has the -92 dB and the 10 to 21 dB seed spread
+P8.2.19 | ok | recheck: 20 m, scan_check.py reads the repair marks, short_bounces among them (code read, not run)
+P8.3.6 | ok | recheck: 20 m, wolf_people_far.py places point bodies; no mesh body in it
+P8.3.15 | ok | recheck: 20 m, far codes use point bodies (wolf -11 dB mean, gecko_far -11 dB); the 27 dB figure itself not traced
+P8.4.11 | ok | recheck: 20 m, test_rows_output.txt gives -1.1 to +1.1 dB
+P8.4.17 | ok | recheck: 20 m, materials_output.txt single 6 mm glass 1.5 to 3.2 once, echo -2.9 to -5.6 dB; paper not reopened
+P8.6.20 | ok | recheck: 20 m, real_villa_plans.csv has 13 plans, smallest depth 15.1 m, none a plain rectangle; the 1.5 density ratio not redone
+
+## Ant's 26 test rows (second key, 04:16)
+P7.9.6 | ok | recheck: 20 m, 0.12 to 0.63 as in P7.9.1
+P7.9.8 | ok | recheck: 20 m, same range, reading test still missing
+P7.9.9 | ok | recheck: 20 m, crane far_west_pole ground floor A gives 0.68, 0.50 and 22.1 m
+P7.9.15 | ok | recheck: 20 m, 0.50 wrong matches, no hidden room tried
+P8.1.4 | ok | recheck: 20 m, simulation_realism gives -1.3 dB wall end and 6 to 16 dB wood corners
+P8.1.17 | ok | recheck: 20 m, reasoning only and the row says so
+P8.2.1 | ok | recheck: 20 m, edge table gives 8 dB for the 0.2 m square
+P8.3.1 | ok | recheck: 20 m, one-frequency table gives -20.0 against -10.2 and -8.3 against -13.8
+P8.3.2 | ok | recheck: 20 m, shut door table gives 10.5 and 11.2 dB from beside
+P8.3.3 | ok | recheck: 20 m, 13 dB matches line 338
+P8.3.4 | ok | recheck: 20 m, 0.5 to 7.5 dB, and 14.6 to 15.6 dB for a leaf in open air
+P8.3.10 | ok | recheck: 20 m, figures as quoted in hard_villa_sources question 9, report not reopened
+P8.3.19 | ok | recheck: 20 m, panel section gives 10 to 19 and 7.4 to 19.0 dB
+P8.6.1 | ok | recheck: 20 m, all G villas 15 m wide
+P8.6.3 | ok | recheck: 20 m, widths and depths match the plan table and houses_output
+P8.6.5 | ok | recheck: 20 m, 4 to 13, middle 9, matches the spread paragraph
+P8.6.7 | ok | recheck: 20 m, 766 inner walls at 0.1 m in houses_output, 2 to 9 dB in the doc
+P8.6.8 | ok | recheck: 20 m, far_rows_output gives 0, 6 and 36 of 40
+P8.6.9 | ok | recheck: 20 m, houses_output gives 3.52 to 7.36 m and 2.25 sides
+P8.6.10 | ok | recheck: 20 m, windows 7 to 19, glass 18.3 to 46.5 dB
+P8.6.11 | ok | recheck: 20 m, counts match houses_output
+P8.6.12 | ok | recheck: 20 m, 0 things under 0.3 m, 0 shoes
+P8.6.14 | ok | recheck: 20 m, two floors on one outline, as the spread paragraph says
+P8.6.18 | ok | recheck: 20 m, clutter table 45.1 and 11.1 m
+P8.1.19 | weaker | recheck: 20 m, the louvre -2 and curtain +1 dB are the one-tone runs; with the wide radio fanreal.out gives -10 and -5 dB. Name the radio
+P8.6.17 | weaker | recheck: 20 m, drawing 15 % of the metres shows 5.7 % of walls with 0.60 of the drawn part wrong; the row leaves out the wrong share

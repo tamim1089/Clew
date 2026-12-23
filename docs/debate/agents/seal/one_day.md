@@ -1,39 +1,32 @@
-# One real block wall, one day
+# Real wall day, 20 m stand: what we expect, and what would prove us wrong
 
-All "predicted" numbers come from simulation, calculation or others' measurements. We have measured none. Sources: one_day_sources.md.
+Written 23 December 2026, before any real reading. Nothing here is measured. Status: (sim) simulated, (calc) calculated, (ours) a line we chose. The older plan, with an analyser 1 m from one wall, is replaced; its file hash was 6fe5536f99ea5a5c.
 
-**The number that decides (row 5):** the second wall comes back no more than 46 dB under the first, and reads 0 to 35 cm too deep, and we go on. Quieter, or outside that depth, and we stop claiming a floor plan.
+**Before anyone transmits:** a written yes from the owner and a temporary permit from TDRA ([hardware.md](../../../hardware.md)).
 
-**First:** written yes from the wall's owner. Transmit only with a yes from TDRA, or inside a university RF lab under its rules.
+**Where to stand:** radios about 20 m outside the garden wall, on two sides at right angles (front and west), antennas at 2.3 and 2.8 m height (sim). Tape the house outline to 5 cm (sim). Hold the antennas within 5 mm toward the house while they read (sim). The kit on the buying list cannot measure that, and we have no way yet to hold it: without a sway reading, a bad wall result cannot be blamed on the simulator.
 
-**Take:** LibreVNA, 2 wideband antennas (1.6 to 4.8 GHz), 2 coax cables, 2 loads, 60 dB of attenuators (about USD 1,471 in all), laptop, a stick marked every 5 cm, tape, laser metre, camera, one adult.
+**Fix first, both in our own code:** group antenna rows by row, not by height rounded to 1 cm; count delays from the house front or in double precision, because single precision errs -72 dB at 250 ns against our -80 dB line (calc).
 
-**Wall:** 200 mm hollow block, plastered if possible, 2 m wide or more, open both sides. Ideal: a second wall 2 m behind with a 0.9 m gap and a door leaf. Look in: a civil engineering lab yard, a mason training bay, a villa under construction, a block factory yard, a mock-up wall.
+## The test rows in hardware.md
 
-**Settings:** S21, 1.6 to 4.8 GHz, 401 points, 1 kHz IF, -30 dBm. Save every raw sweep with its time.
-"Under the first wall" = first wall peak minus this peak, minus 20 log(distance to this / distance to first).
+| row | if the simulator is right | what proves us wrong |
+|---|---|---|
+| 2, house wall loss | no prediction | no prediction |
+| 3, garden wall loss | 21.8 dB there and back, so 10.9 dB one way (calc for a block wall, 1.6 to 4.8 GHz, sim/lab/otter_far_rows.py) | under 8 or over 14 dB one way (ours) |
+| 4, second wall from 20 m | no prediction for its strength or depth | no prediction. The plan stops if it is not seen (ours) |
+| 5, position receiver on 10 points | no prediction. Its 5 cm pass line does not test the 5 mm the antennas must hold | no prediction |
+| 6, a still person | no prediction. Our walking test found too little to say a person can be found (calc) | a breathing line in the empty run (ours) |
 
-| # | measure | min | predicted | kills |
-|---|---|---|---|---|
-| 1 | loads, then cables through attenuators | 10 | flat; drift under 1 dB | if not, fix the kit |
-| 2 | antennas face to face in air, wall + 60 cm apart | 10 | path = ruler | if not, fix the kit |
-| **3** | same, through the wall, 5 spots | 30 | **21 to 30 cm extra path**; loss 13 to 15 dB | see below |
-| 4 | one side, 1 m off, 20 spots along the stick | 20 | back face 41 to 54 cm (air) behind front | not seen: delay cannot be read from outside |
-| **5** | **second wall 2 m behind, 20 spots** | 40 | **13 to 30 dB under the first** | see below |
-| 6 | 0.9 m gap in second wall | 30 | 3 to 21 dB under the wall beside it | under 6 dB: no doorways drawn |
-| 7 | shut wooden leaf in gap | 20 | 2 to 8 dB under wall | within 3 dB of open gap: no "open or shut" |
-| 8 | person standing 1.8 m behind, 2 min, then empty | 20 | breathing line 20 dB over noise | none: no people behind block |
-| 9 | same, sitting | 20 | 10 dB over noise; less with a poor analyser | none: standing people only |
-| 10 | nobody within 5 m | 15 | no breathing line | any line: false alarms, people part stops |
+## The whole house, inner walls (not one of rows 2 to 6)
 
-**Row 3, delay.** Keep cables fixed from row 2. 10 to 40 cm, spots within 5 cm of each other: walls can be placed (with a correction, drawn as a 25 cm band). Spots over 10 cm apart: placing walls behind walls to 20 cm dies.
+| house in the simulator | walls shown | drawn lines that are wrong |
+|---|---|---|
+| practice house G502, two sides added together, so a wall seen from both counts twice (sim; the rule was tuned on this house) | 33 % | 21 % |
+| second house G503, street side, older scan, scored again without the strips nobody can look at (sim) | 0 % of 34.6 m, failed | 100 %, failed |
 
-**Row 5, second wall. The project is most likely to die here.**
-- **Go on:** 46 dB under the first or louder, and depth right: (measured air depth, minus 15 cm, minus tape) between 0 and 35 cm. It must also stand 6 dB over the same look aimed past the end of the second wall.
-- **Stop:** any of the three fails. We draw the first wall only.
-- Our simulated houses put inner walls 34 to 52 dB under the outer wall, so some already fail. Measured block loss says 13 to 30. This row settles it.
+The practice house also failed one control: with the inner walls taken out, its west side still drew 7.1 m of line, over the 5 m limit. So the one house the rule was not tuned on gave nothing, and a real house may give nothing too (our judgement).
 
-**Write down:** date, temperature, block size, photo of the holes, plaster, wet or dry, every distance to 5 mm, file names, who stood where and when.
+**Pass for saying "walls from 20 m" (all ours).** Score each side alone, inner walls on both floors, against a tape plan made before anyone looks at the picture. A side passes only with 30 % or more of its wall length shown, 30 % or less of the drawn length wrong, and under 5 m still drawn when the same rule runs on a simulated copy of that house without inner walls. The plan moved by 1 m must match almost nothing.
 
-## Nothing bought (1 hour, two laptops or phones)
-Sender 50 cm from one face, receiver 50 cm from the other, Wi-Fi channels 1, 6 and 11, ten spots 5 cm apart; repeat in open air at the same spacing. The difference is the loss at 2.4 GHz only. Predicted 6 to 16 dB. Two passes must stay under 46, so at 23 dB or more per wall row 5 fails. At 19 dB or more on every channel, 2.4 GHz people sensing dies too. No delay from this, and leaks round the wall flatter it.
+**Doors, furniture, stairs, upstairs:** no prediction.

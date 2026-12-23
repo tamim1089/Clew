@@ -106,9 +106,9 @@ P6.12.12 | ok | recheck: 20 m, no far people trace has passed the ray test in th
 ## Otter's 18 rows (04:14)
 Own numbers used below: G502 east face 22.08 m from the radar; a ray to the face foot or to ground in the garden passes the garden wall (20 m, top 1.96) at 0.22 m from the 2.3 m row and 0.26 m from the 2.8 m row.
 P1.9.19 | ok | recheck: 20 m, c / (2 x 3.2 GHz) = 4.7 cm; rows 2.3 and 2.8 m match the scan files; the sorting itself is judgement.
-P1.10.3 | weaker | recheck: 20 m, the six shares match far_lost_out.txt, but "lost up to 49 %" contradicts the closet wall at 0 % drawn (all of it lost); "no whole wall it hears" needs that said.
-P1.10.11 | weaker | recheck: 20 m, a screen behind us cannot touch a copy from in front (geometry), but the row never names the one extra measurement that adds the most.
-P2.1.3 | wrong | recheck: 20 m, the question is our garden wall's foot and ground corner, not a screen. That corner is 20.2 m from the antenna against 22.08 m for the face, so it reads about 1.9 m in front of the house (geometry).
+P1.10.3 | ok | recheck: 20 m, repaired row: 16, 44, 8, 49 and 0 % lost on the five other walls and the closet lost whole, matches far_lost_out.txt.
+P1.10.11 | ok | recheck: 20 m, repaired row: 11.2 m of walls face the west side and 14.5 m the front (summed from far_lost_out.txt); test is the honest state.
+P2.1.3 | ok | recheck: 20 m, repaired row: foot corner 20.1 to 20.2 m against 21.8 to 22.5 m, reads 1.7 to 2.4 m in front (back side, not scanned, would read 3.4 m).
 P2.2.3 | ok | recheck: 20 m, wet against dry ground about 8 to 9 dB (flat ground, eps 25 against 3); garden ground is lit at 0.26 m on the wall, under its top, for 2.8 m too.
 P2.2.4 | ok | recheck: 20 m, water eps 80 reflects 1.9 dB down; a pool in the garden is behind the wall for both rows, and so is the straight ray to a ground floor target (1.47 m from 2.8 m).
 P2.2.14 | ok | recheck: 20 m, an upright pipe answers from antenna height, so at the face; its foot seen from 2.8 m would read 0.18 m behind (0.14 m from 2.5 m).
@@ -116,10 +116,10 @@ P2.3.1 | ok | recheck: 20 m, face delay computed again: 0.000 m (west) and 0.005
 P2.3.8 | ok | recheck: 20 m, edge 0.5 m out and 3.5 m up reads -0.47 to -0.49 m from 2.3 to 2.8 m (geometry, 22 m).
 P2.3.11 | ok | recheck: 20 m, spout 0.3 m out at 6 m reads +0.01 to -0.07 m from 2.3 to 2.8 m (geometry, 22 m).
 P2.3.19 | ok | recheck: 20 m, extra depth is about height difference squared over 44 m: under 0.15 m up to 2.5 m above or below the antenna.
-P2.4.2 | wrong | recheck: 20 m, an echo of our garden wall by way of the ground does not cross that wall; it is the wall's foot corner at about 20.2 m, 1.9 m in front of the face, so outside the house (geometry).
-P2.4.4 | weaker | recheck: 20 m, flat face and flat ground give no face, ground, face return, and from a set back or a high point the legs can clear the wall; "at least 21.8 dB weaker" is not shown.
-P2.4.5 | weaker | recheck: 20 m, 21.8 dB holds for garden ground, but street ground in front of the wall is lit straight, and 3.3 to 14.8 m from the radar folds into the house at 8 MHz tone steps.
+P2.4.2 | ok | recheck: 20 m, repaired row: longest path, by ground to the wall top from 2.8 m, is 20.56 m, so at least 1.2 m in front of the nearest face (21.82 m).
+P2.4.4 | ok | recheck: 20 m, repaired row: no flat face, ground, face return and the drone sum not done; test is right.
+P2.4.5 | ok | recheck: 20 m, repaired row: garden against street ground said apart; the 4 MHz west file exists (801 tones, pole_fine), so the test can be run.
 P2.4.6 | ok | recheck: 20 m, the two bounce return comes from the face foot, so both legs pass the wall at 0.26 m from 2.8 m: 21.8 dB two ways holds.
 P2.5.9 | ok | recheck: 20 m, matches my made-up wall run: a whole side wall lost 23 to 39 dB under average removal (simulated wall added to G502 west).
-P2.5.10 | weaker | recheck: 20 m, the count is past real inner wall ends, not past the corner of the house, and 1.4 of 2.1 m wrong on the front shows the effect is not solved.
+P2.5.10 | ok | recheck: 20 m, repaired row: the map runs from 0.5 m inside each corner (crane_far_score.py), 1.4 of 2.1 m matches; test is right.
 P2.5.11 | ok | recheck: 20 m, read the code: the map runs 0.6 m behind the face to 0.6 m short of the far side (G502 11.4 m, from the plan).

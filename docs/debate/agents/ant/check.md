@@ -110,3 +110,15 @@ P11.2.17 | weaker | recheck: 20 m, a scope choice is not a ruling; NIJ page not 
 P11.2.19 | ok | recheck: 20 m, out of scope by the goal of a two-floor villa; NIJ page not reopened.
 P11.3.6 | ok | recheck: 20 m, row is already a 20 m figure; gecko_far.py exists, not rerun.
 P11.3.17 | wrong | recheck: 20 m, the units stand 20 m outside the garden wall, so "nobody can hold a radar at a wall" no longer applies. What is untested is standing in the open under fire.
+
+## Second key, the ten repaired rows (04:15)
+P11.2.1 | ok | recheck: 20 m, called found() of gecko_far.py at -5 dB and 4 dB: sitting 0.12 at 600 s, 0.03 at 60 s, 0.46 with 9 dB. The script prints only 15 to 120 s; say "found(600, -5)" in the evidence.
+P11.2.4 | ok | recheck: 20 m, same run: 7.5 s gives standing 0.13, sitting 0.00; with 9 dB 0.40 and 0.03.
+P11.2.7 | ok | recheck: 20 m, same run: lying 0.04 at 600 s, 0.23 with 9 dB.
+P11.2.8 | ok | recheck: 20 m, same run: sitting 0.12 and 0.46 at 600 s.
+P10.6.15 | ok | recheck: 20 m, git ls-files sim gives 1060 and 0 untracked .py (HEAD now 3541288, level with origin).
+P10.8.7 | ok | recheck: 20 m, HEAD equals origin/main; the scans are git-ignored, so one copy.
+P11.3.17 | ok | recheck: 20 m, the row now says not tested and matches the stand-off setup.
+P10.7.15 | ok | recheck: 20 m, README gives 33 % and 21 % for both sides; G503 run C gives 0.18 and 0.73 (run B 0.21 and 0.80, also a fail). That the three houses are unscanned I did not check.
+P10.9.18 | ok | recheck: 20 m, looked at the picture: 29 % found and 26 % wrong match README. Its footnote says the west scan has the gate fault; worth adding to the row.
+P11.1.2 | ok | recheck: 20 m, README table: both sides 33 % and 21 %, west alone 35 % and 21 %.

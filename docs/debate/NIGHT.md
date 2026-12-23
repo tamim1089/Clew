@@ -159,3 +159,5 @@ Bee: true plan ranks 1st of 201 on G502 west from 20 m (made-up rivals, practice
 - 04:13 Broken-radio checks: 4 of 5 fail as they should; a 1 degree drift passes test 0, whose limit is 10 degrees.
 - 04:14 Crow's control at 20 m: shuffling the places along the wall halves the ground score on G502 (0.60 to 0.29 west, 0.50 to 0.25 front) and does not lower it on G503 (0.44 to 0.49). In the README. Nine more old ticks with open objections taken back, 61 rows ticked after a clean second check. Bee, Crane, Raven, Heron, Mole done; Otter, Gecko, Crow, Seal, Fox still repairing.
 - 04:14 Live view key now says 'old, not a person' (Crane's catch), both shots looked at by eye. Bee, Crow, Crane, Heron, Raven, Fox done with their second-key rows. Seal rewrites the wall-day predictions for 20 m.
+- 04:15 Raven cleared Otter's 18 rows; 12 more rows ticked. P9.2.15 and P9.2.16 left open: the path through windows is not summed.
+- 04:16 CORRECTION: G503 front from 20 m is 0 % of 34.6 m shown and all lines wrong when counted like the practice table (strips left out). 18/73 was the older count; it was in the README and told to hex. README fixed. Gecko and Ant done.

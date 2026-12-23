@@ -181,3 +181,8 @@ P9.4.10 | ok | recheck: 20 m, reran: 1.36 and 0.28 K; test is right.
 P9.4.15 | ok | recheck: 20 m, test is right; 4.6 cm as checked before, distance not given.
 P9.5.8 | ok | recheck: 20 m, test is right; electric field not summed.
 P9.5.18 | ok | recheck: 20 m, reran: -255 dB at 20 m.
+P8.9.5 | ok | recheck: 20 m, after the fix: test, 1 m run named as such.
+P9.2.5 | ok | recheck: 20 m, after the fix: test, waits for a link sum.
+P9.2.15 | ok | recheck: 20 m, after the fix: claim limited to block walls.
+P9.2.16 | ok | recheck: 20 m, after the fix: claim limited to block walls.
+P8.10.19 | ok | recheck: 20 m, after the fix: second unit listed.
