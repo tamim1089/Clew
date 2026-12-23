@@ -54,7 +54,7 @@ def mover(kind, r, pts):
         for _ in range(5):
             d = slow_noise(r, .05, 1.5, .005); g = np.linspace(d.min(), d.max(), 24); st = np.clip(((d - d.min()) / np.ptp(d) * 23.999).astype(int), 0, 23); out.append(part("plant", r.uniform(-.2, .2, 3) + vec(0, g, 0), -22, time_weights(24, st)))
         return out
-    if kind in ("cat_asleep", "dog_asleep"):          # cat rate 19 (9 to 37) a minute at rest: PMC11383104; dog rate, depths and sizes guessed
+    if kind in ("cat_asleep", "dog_asleep"):          # cat rate guessed; the abstract of PMC11383104 has a median near 21 a minute for 59 healthy cats asleep; dog rate, depths and sizes guessed
         hz, pp, db, nm = (r.uniform(.15, .6), .002, -15, "cat") if kind[0] == "c" else (r.uniform(.2, .45), .008, -11, "dog"); S = 240; q = np.interp(np.linspace(0, t[-1], S), t, breathing(r, pp, hz)); return [part(nm, vec(), db, time_weights(S), q, (0, -1, 0))]
     if kind == "cat_walk": return [walker(r, pts, "catw", r.uniform(.2, .6), -15, pause=True)]
     if kind == "dog_walk": return [walker(r, pts, "dogw", r.uniform(.3, 1.), -11, pause=True)]

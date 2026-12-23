@@ -102,3 +102,14 @@ Withdrawn 04:09: "5 mm position error: west wrong 0.21 to 0.30-0.35, front shown
 ## Before any real scan
 The map builder (sim/lab/neon_hood_reconstruct.py) adds up antenna pairs in groups keyed by height rounded to 1 cm. In the simulator every height is exact; a real mast or drone is not, and a 5 mm height error then splits the groups and changes the score (shown 0.35 to 0.31, wrong 0.21 to 0.32 west; 0.30 to 0.38 shown front; simulated, docs/debate/claude_pos_error.txt). Before a measured scan goes in, the program must group antennas by which row they belong to (the row number from the rig), and use the measured height only for the distances. It also never reads y, the way toward the house; a real walk will not be a straight line, so that has to be read too. The frozen files (v3, v4, rule C) are not changed; the fix goes into a new file with its own freeze, checked against the simulated scores first.
 Also fix before any real scan (Seal, 04:15, calculated): delays held in single precision err -72 dB at 250 ns, over our -80 dB line; 20 m round trips reach about 250 ns. Count delays from the house front, or use double precision (sim/lab/seal_sums.py).
+
+## 2026-12-23 04:27: what rested on "walls cut"
+walls_cut (crane_far_c.py) blanks picture dots within 0.40 m of each true wall. The echoes stay in the data and their skirts stay in the picture. So a low figure does not show the lines came from walls, and a high one does not show they did not. It is not an empty house; no traced empty house is home.
+- Choice of -32 dB for rule C ("-34 draws 9.9 m with walls cut, -30 draws 0.0"): that reason does not stand. The limit stays frozen as a choice made on G502, with shown and wrong as its only support.
+- The pass line "5 m or less with walls cut": carries no weight, passed or missed. "West aimed now misses it" (7.1 m) is withdrawn as a finding, and so is any pass by front's 0.0 m or the drone's 3.6 m.
+- G503 front fails: stands, on shown and wrong (0.18 / 0.73 as first scored), not on the 10.4 m cut.
+- Rules A and B fail on the first G502 west file: stands on 0.50 and 0.63 wrong; "A still draws 22.1 m with wall echoes cut" is withdrawn as evidence.
+- Even block at -44.6 dB "walls cut 0.0 m": no support. 0.43 shown / 0.11 wrong and moved walls 0.00 / 0.09 remain, on the tuned house.
+- "Lower limits on hollow only add false lines": stands only where counted as wrong share, not the 22 to 42 m cut figures.
+- My predictions that use "5 m walls cut" (G501, G504, G505): judge them on 0.30 shown and 0.30 wrong alone.
+- Second fault: v3 counts a line wrong when its true wall lies in the unseen strip. v4 prints it both ways. It changes no G502 number (no true wall in G502's strips); on G503 front it is 6.5 m.

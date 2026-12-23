@@ -71,3 +71,5 @@ strip ±0.000 G502 west: shown 0.35 of 36.9 m, wrong 14.3 of 28.9 m drawn, wrong
   f_x_bath2b     1.8 m: lanes above 90 % of its own wall-free depths   0%, above 75 %   0%, no data   0%
 all walls: 13.8 of 34.7 m stand above 90% of wall-free depths = 40%
 all walls: 20.7 of 34.7 m stand above 75% of wall-free depths = 60%
+
+Note added 04:27, from Ibis (sim/lab/ibis_g503_lanes.py, not rerun by Otter): the G503 lines at 5.07 to 5.16 m run in 0.89 of the lanes without the hall wall and 0.70 of the lanes with it, so "shown 0.18" is no proof of that wall.

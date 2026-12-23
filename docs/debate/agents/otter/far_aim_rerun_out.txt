@@ -1,0 +1,29 @@
+== walls aimed
+west  g_y_step      8.75 m in, 2.5 m | wall       median -25 dB, over -32 dB in 84%
+west  g_y_step      8.75 m in, 2.5 m | 1 m deeper median -55 dB, over -32 dB in 0%
+west  g_y_street0  13.37 m in, 6.2 m | wall       median -28 dB, over -32 dB in 63%
+west  g_y_back0    11.34 m in, 2.5 m | wall       median -24 dB, over -32 dB in 100%
+west  g_y_back0    11.34 m in, 2.5 m | 1 m deeper median -49 dB, over -32 dB in 0%
+front g_x_cross1    5.55 m in, 8.3 m | wall       median -35 dB, over -32 dB in 48%
+front g_x_cross1    5.55 m in, 8.3 m | 1 m deeper median -52 dB, over -32 dB in 0%
+front g_x_cross2    8.03 m in, 3.1 m | wall       median -28 dB, over -32 dB in 97%
+front g_x_cross2    8.03 m in, 3.1 m | 1 m deeper median -57 dB, over -32 dB in 0%
+front g_x_closet0  10.46 m in, 3.1 m | wall       median -47 dB, over -32 dB in 0%
+== lost aimed
+west: face echo comes 3.73 m garden depth, zero shift 0.00 m
+  g_y_step     2.5 m: over -32 dB 84%, drawn 84%
+  g_y_street0  6.2 m: over -32 dB 63%, drawn 60%
+  g_y_back0    2.5 m: over -32 dB 100%, drawn 100%
+  drawn 18.4 m, wrong 3.8 m, of that within 1.5 m past a real wall end at its depth: 0.1 m
+front: face echo comes 3.07 m garden depth, zero shift 0.01 m
+  g_x_cross1   8.3 m: over -32 dB 48%, drawn 48%
+  g_x_cross2   3.1 m: over -32 dB 97%, drawn 97%
+  g_x_closet0  3.1 m: over -32 dB 0%, drawn 0%
+  drawn 9.1 m, wrong 2.1 m, of that within 1.5 m past a real wall end at its depth: 1.4 m
+== windows aimed
+west  windows     0.7 m: garden depth 2.49 m, quartiles -18.4 / -17.5 / -17.5 dB, over -32 dB in 100%
+west  blank wall  9.8 m: garden depth 2.49 m, quartiles -28.8 / -28.7 / -28.6 dB, over -32 dB in 100%
+west  all lanes  10.5 m: garden depth 2.49 m, quartiles -28.8 / -28.7 / -28.6 dB, over -32 dB in 100%
+front windows     4.9 m: garden depth 1.82 m, quartiles -21.3 / -20.5 / -18.9 dB, over -32 dB in 100%
+front blank wall  8.0 m: garden depth 1.82 m, quartiles -31.3 / -29.2 / -27.4 dB, over -32 dB in 79%
+front all lanes  14.0 m: garden depth 1.82 m, quartiles -30.0 / -27.4 / -21.2 dB, over -32 dB in 80%

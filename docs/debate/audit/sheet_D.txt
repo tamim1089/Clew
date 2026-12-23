@@ -1,0 +1,61 @@
+# Audit sheet D: 12 ticked rows drawn at random (seed 20261223) from 642
+
+## P8.4.20
+Problem: Wood
+Answer (solved): Wood leaf 40 mm: about 1 dB by ITU values, but a solid fire door of 45 mm measured 5.8 dB at 6.75 GHz. Expect 1 to 6 dB; our villas draw 1.7 to 6.0 dB.
+Source named: sim/lab/ant_materials.py, output docs/debate/agents/ant/materials_output.txt; Shakya 2024, arXiv 2405.01362, table II (read full), measured at 6.75 GHz; sim/lab/ant_houses.py, output docs/debate/agents/ant/houses_output.txt
+
+## P10.7.8
+Problem: Upload and download
+Answer (ruled out): Raw scans of 40 villas fit on this laptop: 5 villas take 1.17 GB (measured), so 40 need about 9.3 GB (calculated) against 1.6 GB free (measured 20:42).
+Source named: evidence: docs/handover/ARCHIVES.md; data/oneside/colab_home/raw.sha256
+
+## P1.2.3
+Problem: Walls behind a tiled bathroom
+Answer (solved): Tiles add 0.7 dB of loss (calculated), so a dry tiled bathroom hides little. Damp and metal mesh are separate rows, P1.3.2 and P1.3.7.
+Source named: sim/lab/fox_materials.py (calculated)
+
+## P7.2.2
+Problem: Separate entrance for guests
+Answer (solved): General rule, not this house: a separate guest entrance into the majlis is shown in government plans from 1974 and 2000 and in folk houses with two entrances (two papers). So a second front door is expected, not a mistake.
+Source named: https://cogitatiopress.com/urbanplanning/article/download/7775/3670 https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2023.1153892/full
+
+## P7.7.9
+Problem: Keeping several answers
+Answer (ruled out): 20 m: keeping only walls shared by well-fitting plans did not work even at 1 m: at 50 m drawn, 61 % was wrong pooled (19.5 m right), 40 to 80 % per villa at 10 m drawn (simulated, method knowledge). From 20 m the radar has less to go on (assumed).
+Source named: sim/lab/ant_vote.py; docs/debate/agents/ant/vote_output.txt
+
+## P2.5.13
+Problem: Does not change when a door inside moves
+Answer (ruled out): 20 m: police cannot move doors inside a house from 20 m, so the idea has no use for us (the row's own reason).
+Source named: sim/lab/otter_far_rows.py and sim/lab/lynx_recheck_otter.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P11.7.4
+Problem: Rooms with shade
+Answer (ruled out): 20 m: under a third of the readable wall is found (simulated G502), so no room is closed and none is tinted or shaded.
+Source named: app/live.html ; docs/pictures/live_view_20m_1440.png ; docs/pictures/scan_vs_truth_20m.png
+
+## P10.10.1
+Problem: Write alone first
+Answer (solved): Practised: both sides wrote their P6 people answer alone before reading the other.
+Source named: evidence: docs/debate/claude_P6.md; results/neon/neon_P6.md
+
+## P1.1.12
+Problem: Echo from tiles on a bathroom or kitchen wall
+Answer (solved): An 8 mm tile on mortar makes the wall echo about 3 dB stronger (-6.3 against -9.2 dB) and adds 0.7 dB of loss (calculated, dry, no mesh).
+Source named: sim/lab/fox_materials.py (calculated)
+
+## P9.10.12
+Problem: Ultrasound elastography
+Answer (ruled out): Elastography needs a push inside the object and a fast view of the wave; pushing a house is contact and its furniture carries no shear wave to read.
+Source named: docs/debate/agents/TEAM.md
+
+## P9.9.6
+Problem: Time needed
+Answer (solved): Time cost for our own radar is known: 32 places at 120 s is 64 minutes of standing; every helper must be compared against that figure (simulated setup).
+Source named: docs/handover/parts/people.md
+
+## P1.2.11
+Problem: Gypsum partitions with metal studs
+Answer (solved): Two gypsum boards with a gap reflect -6 dB and pass with 2 dB (calculated). Metal studs every 40 to 60 cm add bright points and leave the wall mostly open, so people behind are far easier than behind block.
+Source named: sim/lab/fox_materials.py (calculated)

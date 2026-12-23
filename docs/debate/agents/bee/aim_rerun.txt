@@ -1,0 +1,23 @@
+# Bee: plan tests rerun on the aimed 20 m scans, 2026-12-23 04:34:08. Simulated, G502.
+G502 west 1.0 m: true fit 7.29 dB | rank 18 of 201 | best wrong +5.69 dB | rival sd 2.20 dB
+  wall moved 0.1 m: beats true 33 %, median change 0.39 dB (6 tries)
+  wall moved 0.3 m: beats true 17 %, median change 0.61 dB (6 tries)
+  wall moved 0.7 m: beats true 0 %, median change 2.03 dB (6 tries)
+  wall moved 1.5 m: beats true 0 %, median change 2.11 dB (6 tries)
+  wall removed: beats true 0 %, change 1.15 dB (3 tries)
+  made-up wall added: beats true 26 %, change 0.78 dB (200 tries)
+  scale 0.95 / 1.05: change -4.01 dB / -4.15 dB
+  mirrored left-right: -5.83 dB against the truth, rank 183 among rivals
+  mirrored front-back: -2.64 dB against the truth, rank 78 among rivals
+  corr(number of walls, fit) over rivals -0.04
+G502 west 20 m: true fit 23.46 dB | rank 1 of 201 | best wrong -6.75 dB | rival sd 3.68 dB
+  wall moved 0.1 m: beats true 0 %, median change 0.07 dB (6 tries)
+  wall moved 0.3 m: beats true 0 %, median change 2.68 dB (6 tries)
+  wall moved 0.7 m: beats true 0 %, median change 6.75 dB (6 tries)
+  wall moved 1.5 m: beats true 0 %, median change 6.61 dB (6 tries)
+  wall removed: beats true 0 %, change 1.60 dB (3 tries)
+  made-up wall added: beats true 8 %, change 4.53 dB (200 tries)
+  scale 0.95 / 1.05: change -20.93 dB / -17.18 dB
+  mirrored left-right: -17.53 dB against the truth, rank 104 among rivals
+  mirrored front-back: -16.15 dB against the truth, rank 70 among rivals
+  corr(number of walls, fit) over rivals -0.11

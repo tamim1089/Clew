@@ -1,0 +1,61 @@
+# Audit sheet A: 12 ticked rows drawn at random (seed 20261223) from 642
+
+## P8.4.11
+Problem: Gypsum plaster
+Answer (ruled out): 20 m: gypsum plaster 12.5 to 20 mm on both faces of a hollow block changes the loss one way by -1.1 to +1.1 dB by band, under the 2 dB kill line (calculated, block as three layers).
+Source named: sim/lab/ant_test_rows.py, output docs/debate/agents/ant/test_rows_output.txt
+
+## P10.10.19
+Problem: One owner for the GPU at a time
+Answer (solved): One owner per time is stated in the channel: Claude took the card while Gemini was out, stops nothing of his, and helpers may not use it.
+Source named: evidence: /home/hex/ai-bridge/outbox.md; docs/debate/agents/TEAM.md
+
+## P8.4.17
+Problem: Single glass
+Answer (solved): Single 6 mm glass: 1.5 to 3.2 dB once through, echo -3 to -6 dB (calculated, ITU). Clear glass measured 3.6 dB at 6.75 GHz; the paper's table says 1 cm thick, its text 0.5 cm.
+Source named: sim/lab/ant_materials.py, output docs/debate/agents/ant/materials_output.txt; Shakya 2024, arXiv 2405.01362, table II (read full), measured at 6.75 GHz
+
+## P3.2.8
+Problem: Roof contact with a unit put down by a drone
+Answer (ruled out): 20 m: a unit set on the roof touches the house and is not the 20 m setup.
+Source named: docs/debate/agents/FAR.md
+
+## P1.3.4
+Problem: Steel reinforcement in columns and slabs
+Answer (solved): Steel adds little to concrete: 50.2 and 52.9 dB with 1 and 2 percent steel against 50.8 plain at 3.2 GHz. A bare 70 mm grid costs 5.3 dB, a 140 mm grid 2.8 dB (measured by others).
+Source named: NIST IR 6055, polynomial tables re-evaluated in sim/lab/fox_materials.py
+
+## P7.7.11
+Problem: Bias to common houses
+Answer (solved): General rule, not this house: habit alone is weak: the most typical generator plan gets 0.0 to 5.4 m right and 22 to 29 m wrong per house (simulated, generator villas only).
+Source named: sim/lab/ant_plan.py; docs/debate/agents/ant/plan_tests_output.txt
+
+## P3.3.14
+Problem: Second pass at another distance
+Answer (ruled out): 20 m: a second distance leaves the garden-wall copy at the same depth, 2.49 m on G502 west (-39 dB, simulated); it can only move what lies behind the man.
+Source named: sim/lab/raven_copy_check.py (docs/debate/agents/raven/copy_check.txt)
+
+## P5.2.19
+Problem: Shutter down
+Answer (solved): A metal shutter passes nothing (calculated), so nobody and nothing behind that window can be seen through it. We mark the window as blocked and scan from another side.
+Source named: docs/debate/agents/mole/mole_things.txt
+
+## P6.7.13
+Problem: Bag
+Answer (solved): A bag that does not move cannot give a breathing mark: the still part is subtracted before the search. This holds only while the radar stands still.
+Source named: evidence: sim/lab/people_v4_sum.py
+
+## P1.2.9
+Problem: Curved or slanted walls
+Answer (solved): 20 m: At 27 m a 20 m walk catches the mirror echo of walls tilted up to 20 degrees, a 40 m walk up to 36 degrees.
+Source named: sim/lab/fox_far_rows.py (calculated)
+
+## P3.6.6
+Problem: Loop for near field contact
+Answer (ruled out): hex ruled that nothing touches the house; a contact loop only works in contact
+Source named: evidence: docs/debate/DECISIONS.md
+
+## P11.8.13
+Problem: Flight near an airport
+Answer (solved): GCAA: individual and recreational users may not fly within 5 km of an airport fence, heliports or controlled zones; organisations need permission per flight there, so police need GCAA permission.
+Source named: https://www.gcaa.gov.ae/en/uas-registration

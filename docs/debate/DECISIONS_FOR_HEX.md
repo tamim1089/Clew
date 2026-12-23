@@ -4,7 +4,7 @@ For hex, night of 22 to 23 December 2026. A short yes, no or number is enough. W
 
 **1. May I start a rented Colab machine to scan three houses the wall rule has never seen?**
 
-My suggestion: Yes. It is the cheapest way to learn whether the rule works on a new house: it found a third of the walls in the house we tuned it on, and in the one other house tried from 20 m three quarters of what it drew was wrong (simulated). I expect fewer than 10 of your 135 paid units.
+My suggestion: Yes. It is the cheapest way to learn whether the rule works on a new house: it found a third of the walls in the house we tuned it on, and in the one other house tried from 20 m three quarters of what it drew was wrong (simulated). It would also scan the practice house without its inner walls, a check we have never made. I expect fewer than 15 of your 135 paid units.
 
 **2. May the tool use a drawing of the house, if the police or the owner have one?**
 

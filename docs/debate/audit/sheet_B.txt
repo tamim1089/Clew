@@ -1,0 +1,61 @@
+# Audit sheet B: 12 ticked rows drawn at random (seed 20261223) from 642
+
+## P7.2.19
+Problem: Older villas with additions
+Answer (solved): General rule, not this house: additions are normal: residents of government houses added bedrooms, majlis and garages, some with approval, and put the roof to use for sleeping (paper). So any old plan must be allowed to be wrong.
+Source named: https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2023.1153892/full
+
+## P10.10.17
+Problem: Shared list of dead ideas
+Answer (solved): The dead list exists: touching the house, crossed polarisation for flat walls, more power for ground floor walls, PC 1 and 2.
+Source named: evidence: docs/debate/agents/TEAM.md
+
+## P2.2.6
+Problem: Manhole covers
+Answer (ruled out): 20 m: a cover under the radar echoes from about 2.5 m, which with 4 MHz tones is far in front of the house and cannot fold into it (calculated).
+Source named: sim/lab/otter_far_rows.py and sim/lab/lynx_recheck_otter.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P1.4.10
+Problem: Window frames
+Answer (solved): Window frames sit at the facade's own depth, so they stripe the outer wall line and not the rooms; a 5 cm metal bar is 16 to 20 dB under a flat wall (calculated).
+Source named: sim/lab/fox_echoes.py (calculated)
+
+## P1.8.17
+Problem: Noise level per side
+Answer (solved): 20 m: From 20 m the noise is the same on every side: it depends on the radio and the walk, not the garden (calculated).
+Source named: sim/lab/fox_far_rows.py (calculated)
+
+## P8.2.14
+Problem: Tone dependence at edges
+Answer (solved): Wall edges now carry the slab delay and loss at every tone; the largest jump fell from 0.96 to 0.013 of the free field.
+Source named: docs/research/one-side/simulation_realism_2026-12-22.md, 'Tenth fault'
+
+## P1.8.16
+Problem: Wall in the shadow of the outer wall ringing
+Answer (ruled out): 20 m: moot at 20 m: the riddle was the near scan's; ringing is -30 dB at 0.5 m and -47 at 1 m in hollow block (calculated).
+Source named: sim/lab/fox_rows_a.py
+
+## P2.6.17
+Problem: Time gate in the receiver
+Answer (ruled out): 20 m: the copy still has the same delay as a wall 2.08 m inside, so a receive time gate cannot help (geometry).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P9.9.14
+Problem: Works with foam cladding
+Answer (solved): 200 mm of plain foam costs 0.2 dB (calculated, permittivity 1.1 assumed), so foam cladding leaves the people budget as it is. A foil faced board is different: over 100 dB, mark it can't see. Sound is not covered.
+Source named: sim/lab/ant_materials.py, docs/debate/agents/ant/materials_output.txt
+
+## P5.9.20
+Problem: Boxes and clothes
+Answer (solved): A 40 cm box of clothes returns -22 dB of a mirror and costs 2.7 dB there and back (calculated, eps 1.3 assumed): faint, and it hides little.
+Source named: sim/lab/bat_small.py
+
+## P5.11.15
+Problem: Balance of open and shut
+Answer (solved): Open and shut are each scored against solid wall on their own (0.5 is a coin toss), so 9 open against 23 shut does not inflate either; it only widens the open range (simulated).
+Source named: results/neon/signal_doors_log.md
+
+## P10.10.2
+Problem: Seal the first answer
+Answer (solved): Practised and checked by me: the sha256 of claude_P6.md and neon_P6.md equal the two SEALED lines posted in the channel.
+Source named: evidence: docs/debate/claude_P6.md; results/neon/neon_P6.md; /home/hex/ai-bridge/inbox.md; /home/hex/ai-bridge/outbox.md

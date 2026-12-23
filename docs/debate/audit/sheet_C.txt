@@ -1,0 +1,61 @@
+# Audit sheet C: 12 ticked rows drawn at random (seed 20261223) from 642
+
+## P1.8.1
+Problem: West hears 70 %, east 4 % of the same house
+Answer (ruled out): 20 m: moot: this riddle was east against west from 1 m with the yard between radar and house.
+Source named: sim/lab/claude_far_card.py
+
+## P10.2.2
+Problem: Best of many runs shown
+Answer (solved): Trying many rules and showing the best inflates the score; an audit found four rules tried against one test villa. Guard: one frozen rule, one run.
+Source named: docs/research/audit/14_validation-statistics.md
+
+## P7.3.19
+Problem: Cars and shoes at the door
+Answer (ruled out): 20 m: cars and shoes at the door are behind the garden wall from across the street: sight reaches the house only above about 2.6 m (calculated).
+Source named: sim/lab/bee_far_rows.py
+
+## P2.5.8
+Problem: Arrival under or over the horizon
+Answer (ruled out): 20 m: the ground paths now cross the garden wall and sit 21.8 dB down, and they were not the yard mirrors anyway (geometry).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P6.7.12
+Problem: Shoe
+Answer (solved): A still shoe before a still radar gives no movement at all, so no moving mark. With a shaken radar it made at most 3 of up to 112 false marks (simulated, older version).
+Source named: evidence: docs/handover/parts/people.md
+
+## P1.3.1
+Problem: Dry hollow block, one way: 11 to 15 dB (measured by others)
+Answer (solved): Dry 20 cm hollow block loses 10.9 to 14.9 dB one way at 1.6 to 4.8 GHz (measured by others, no plaster); plaster adds 0.5 to 2 dB (calculated). That is about 22 to 34 dB there and back for a person behind it.
+Source named: NIST IR 6055, polynomial tables re-evaluated in sim/lab/fox_materials.py; docs/research/one-side/simulation_realism_2026-12-22.md lines 171-175
+
+## P10.8.6
+Problem: Sleep on battery
+Answer (solved): On battery the laptop sleeps after 15 idle minutes and once lost 2.5 hours of fetching. It was on mains at 20:20; keep it plugged in.
+Source named: evidence: OPEN.md
+
+## P1.2.12
+Problem: Half height walls and kitchen counters
+Answer (solved): 20 m: From a drone no antenna height falls within a 0.9 m counter, so it gives no mirror echo at all; only its corner with the floor answers.
+Source named: sim/lab/fox_highsums.py (calculated)
+
+## P6.1.19
+Problem: Weapon
+Answer (ruled out): 20 m: we cannot say armed or not. A rifle sits on a body that echoes more; the sideways cell at 27 m is 6 cm with a 20 m walk but 1.5 m for a standing unit with antennas 0.85 m apart, which is how people are listened for (calculated).
+Source named: evidence: sim/lab/bat_far_rows.py, docs/debate/agents/bat/far_rows.out
+
+## P11.10.4
+Problem: Range-R by L3Harris
+Answer (solved): Range-R gives one number, the distance to a mover. NIJ: 74 % overall, 100 % moving, 58 % still, and only 33 % still through cinder block. USD 6,000 in 2012.
+Source named: https://www.ojp.gov/pdffiles1/nij/grants/245944.pdf
+
+## P2.5.3
+Problem: Delay that changes with our height
+Answer (ruled out): 20 m: height does not move the depth of the garden wall copy, it stays at the garden depth, 2.49 m west (geometry, calculated).
+Source named: geometry
+
+## P1.6.7
+Problem: Rank of the measurement matrix for one side
+Answer (solved): 20 m: one side from 27 m sees the patch over about 20 degrees each way, so the mode count falls to about 460 from 1288 (calculated by fox_dof.py's formula, linear in the angle).
+Source named: sim/lab/fox_geometry.py, docs/debate/agents/fox/geometry_out.txt

@@ -1,0 +1,13 @@
+P1.1.16 17.5 dB more for one repeat between block walls 4 m apart (two extra reflections 16.3, spread 1.2); at 5 m from the radar 21.4
+P1.1.19 -22.1 m: depth of the mirror point on a side wall (0 = facade, negative = outside the house)
+P1.1.20 -22.1 m: depth of the mirror point on a side wall (0 = facade, negative = outside the house)
+P1.2.1 -7.8 dB: 10 cm end face against a long mirror wall, focused over a 12 m walk
+P1.4.1 0.40 m behind the back wall: second leak copy at 37.50 m range, first at 18.75
+P1.4.2 -49 -75 dB of what we send at 1 m and 22.1 m (perfect mirror, isotropic antennas)
+P1.4.8 0.1 15.1 m depth inside: fold of ranges 41 and 56 m (range 22.2 to 37.2 m)
+P1.6.2 219 453 angles at 20 and 45 degrees each way, 15 m scene
+P1.6.3 63 23 cm height cell for spans 2 and 5.5 m
+P1.6.7 465 1288 modes one side far and near (sector 41 and 113 degrees)
+P1.6.8 1860 0.45 modes four sides far (no overlap between sides), and share of the near four-side count
+P1.6.11 217262 bits a side at the same assumed 8 dB a number (angle factor sin20/sin45)
+P1.6.19 6.3 4.2 cm antenna spacing for a 20 m walk at 3.2 and 4.8 GHz

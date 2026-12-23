@@ -71,3 +71,10 @@ P5.2.12 | ok | recheck: 20 m, reran mole_far_redo.py: air half 3.7 dB weaker and
 P5.2.15 | ok | recheck: 20 m, reran mole_far_rows.py: rows 2.3 and 2.8 m read 3.7 and -0.8 dB with and without chair or washer. Flat model
 P5.3.6 | ok | recheck: 20 m, reran mole_far_redo.py: open door loses 3.7 dB at row 2.3 m, none at 2.8 (-0.8), shut wood 3.1. Flat model
 P4.11.3 | ok | recheck: 20 m, the numbers are those of fox_far_nine_copy.py on the aimed files (-28.5 and -26.3 dB at 2.49 and 1.82 m); the second strip at twice the depth is rule C's setting, not measured here. My own scan sums, so weigh as same-author
+P2.4.20 | ok | recheck: 20 m, hand sum: 8.75 cm gives a second beam at 45.6 degrees at 4.8 GHz, none at 3.2 (wavelength 9.4 cm); 4 elements span 26.25 cm; limits are one wavelength and half a wavelength at 4.8 GHz
+P2.6.3 | ok | recheck: 20 m, read otter_far_rows.py and its output: -15 (car side 3 m) to -24 dB (block wall 3 m) are the printed copies plus 6 dB for the two equal paths, at 20 dB front to back. Calculated; marked test
+P2.6.4 | ok | recheck: 20 m, same sum as P2.6.3: -15 to -24 dB at 3 m behind, 20 dB front to back. Calculated; marked test
+P2.6.12 | ok | recheck: 20 m, redone: atan(5/27) 10.5 degrees to the 1 m target, atan(6/27) 12.5 to the floor. Floor bounce lines from the drone not summed; marked test
+P5.4.8 | ok | recheck: 20 m, reran things_physics.py: fridge 9.3 to 10.3 dB over block wall at 2.0 m depth, nothing through metal. A near sum, not a 20 m one, and the text says so
+P5.4.11 | ok | recheck: 20 m, reran things_physics.py and read mole_things.txt: steel door 8.2 and glass sliding door 5.3 dB louder, shut wood 2.3 to 7.2 weaker in the cited files; the doorway table reaches 8.8, so 7 is not a ceiling
+P10.5.17 | ok | recheck: 20 m, reran gecko_far.py at -17 dB (-26 plus 9), 120 s: standing 0.13, sitting and lying 0.00. Noise only, rescaled from 1 m echoes

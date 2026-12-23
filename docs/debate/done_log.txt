@@ -977,3 +977,64 @@
 2026-12-23 04:26:35 P7.1.20 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: standing inside the fence is ruled out: hex's order is about 20 m outside the garden wall. For the record, Abu Dhabi cut the front setback to 1.5 m in 2025 (search summary).
 2026-12-23 04:26:35 P10.8.8 | solved by Gecko, confirmed at 20 m by a second helper: The code and notes are saved in git and pushed: head and origin main are both 801b076 (read with git log and git ls-remote, 04:20). Left out on purpose: scan data in data/ and third-party PDFs.
 2026-12-23 04:26:35 P10.8.20 | solved by Gecko, confirmed at 20 m by a second helper: A copy of the code and notes is now outside the laptop, on GitHub at 801b076 (read with git ls-remote, 04:20). The scan data and third-party PDFs are left out, so the scans still exist once.
+2026-12-23 04:29:45 P1.1.14 | solved by Fox, confirmed at 20 m by a second helper: A solid wall draws things behind it t x (sqrt(er) - 1) deeper: 12 to 25 cm for 20 cm and 6 to 12 cm for 10 cm at er 2.5 to 5; the wall table gives 25 cm for 200 mm hollow block with plaster and 22 to
+2026-12-23 04:29:45 P1.3.8 | solved by Fox, confirmed at 20 m by a second helper: A coated window is a bad way in: ten low-e windows average 23.6 dB (V) and 26.3 dB (H) one way, worst about 50 dB, at 0.4 to 2.7 GHz (Zhekov 2018, measured by others, read by others); 3 GHz and above
+2026-12-23 04:29:45 P2.4.20 | solved by Otter, confirmed at 20 m by a second helper: Four elements 8.75 cm apart (26 cm end to end) give a second beam at 46 degrees at 4.8 GHz, none at 3.2 GHz. A beam straight ahead needs under 6.2 cm; full steering to the side, or a two way array, ne
+2026-12-23 04:30:12 P4.2.2 | solved by Lynx, confirmed at 20 m by a second helper: Each 10 cm block inner wall adds 8.7 cm: the error is 17, 26 and 35 cm behind zero, one and two inner walls (calculated). The rules in use draw 15 cm nearer, leaving 2, 11 and 20 cm, so one inner wall
+2026-12-23 04:30:12 P4.2.4 | solved by Lynx, confirmed at 20 m by a second helper: 2 cm error in wall thickness moves depth by 1.7 cm (calculated), small against the 20 cm hit window.
+2026-12-23 04:30:12 P4.2.5 | solved by Lynx, confirmed at 20 m by a second helper: Permittivity 2.5 or 4.5 in place of 3.5 moves depth by -6 or +5 cm for a 20 cm wall (calculated), against a 20 cm hit window.
+2026-12-23 04:30:12 P10.6.2 | solved by Gecko, confirmed at 20 m by a second helper: Depth cell, two-way wall loss, mirror depth and block delay are written as equations with numbers. The 4.7 cm depth cell is for a radio covering 3.2 GHz of band; a 2.4 GHz radio, 83 MHz wide, gets abo
+2026-12-23 04:30:12 P11.1.17 | ruled out by Gecko, confirmed at 20 m by a second helper: The radar cannot see a person behind whole aluminium foil: foil costs 115 dB once through, about 230 dB there and back (calculated, slab). Gaps and other sides can still let waves by.
+2026-12-23 04:31:35 -P1.9.12 | text changed after its last second look: waits for a new one (04:33)
+2026-12-23 04:31:35 -P1.10.1 | text changed after its last second look: waits for a new one (04:33)
+2026-12-23 04:31:35 -P1.10.2 | text changed after its last second look: waits for a new one (04:33)
+2026-12-23 04:31:35 -P1.10.3 | text changed after its last second look: waits for a new one (04:33)
+2026-12-23 04:31:35 -P2.5.3 | text changed after its last second look: waits for a new one (04:33)
+2026-12-23 04:31:35 -P2.6.1 | text changed after its last second look: waits for a new one (04:33)
+2026-12-23 04:31:35 -P10.5.17 | text changed after its last second look: waits for a new one (04:33)
+2026-12-23 04:31:35 -P5.4.8 | text changed after its last second look: waits for a new one (04:33)
+2026-12-23 04:31:35 -P5.4.11 | text changed after its last second look: waits for a new one (04:33)
+2026-12-23 04:31:35 -P7.6.10 | numbers come from the first, unaimed far scan: to be rerun on the aimed one (04:33)
+2026-12-23 04:31:35 -P7.6.15 | numbers come from the first, unaimed far scan: to be rerun on the aimed one (04:33)
+2026-12-23 04:31:35 -P7.6.19 | numbers come from the first, unaimed far scan: to be rerun on the aimed one (04:33)
+2026-12-23 04:31:35 -P8.9.14 | numbers come from the first, unaimed far scan: to be rerun on the aimed one (04:33)
+2026-12-23 04:33:19 P1.9.12 | solved by Otter, confirmed at 20 m by a second helper: 20 m: aimed pole scans: ground floor inner walls stand at medians -24 to -28 dB against the face on the west and -28 to -47 dB on the front (simulated, G502).
+2026-12-23 04:33:19 P1.10.1 | solved by Otter, confirmed at 20 m by a second helper: 20 m: one G502 ground floor wall is missing, the closet wall g_x_closet0 (median -47 dB, never over -32); the other five facing the two scanned sides are over -32 dB in 48 to 100 % of their lanes (sim
+2026-12-23 04:33:19 P1.10.2 | solved by Otter, confirmed at 20 m by a second helper: 20 m: against the face the inner walls stand at -25 (g_y_step), -24 (g_y_back0), -28 (g_y_street0, g_x_cross2), -35 (g_x_cross1) and -47 dB (g_x_closet0, 15 dB under the -32 limit) (simulated medians,
+2026-12-23 04:33:19 P1.10.3 | solved by Otter, confirmed at 20 m by a second helper: 20 m: the far rule draws nearly every wall lane that is over -32 dB, so the loss is the limit: the closet wall is lost whole, the other five lose 0 to 52 % of their lanes (simulated, G502 aimed, limit
+2026-12-23 04:33:19 P2.5.3 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: height does not move the depth of the garden wall copy, it stays at the garden depth, 2.49 m west (geometry, calculated).
+2026-12-23 04:33:19 P2.6.1 | solved by Otter, confirmed at 20 m by a second helper: 20 m: 20 dB more front to back lowers what comes from behind by 20 dB; it does not vanish (a car 3 m behind is still -35 dB at 40 dB), and the garden wall copy does not change (calculated).
+2026-12-23 04:33:19 P8.9.14 | solved by Seal, confirmed at 20 m by a second helper: 20 m: on the aimed far west scan (from before the gate fix), 128 lines of 11 to 31 places, the middle line needs 3 patterns for 99 % of its energy (range 1 to 11) and 15 for 99.99 % (7 to 29), compute
+2026-12-23 04:33:20 P5.4.8 | solved by Mole, confirmed at 20 m by a second helper: A fridge echoes about 10 dB over block wall at 2 m depth (9.3 to 10.3 dB by row) and passes nothing (calculated, from near). It never looks like a gap but can hide one; that stretch is marked unseen.
+2026-12-23 04:33:20 P5.4.11 | solved by Mole, confirmed at 20 m by a second helper: Yes: steel and glass doors echo louder than block wall, and a shut wood door ranges from about the same to 7 dB weaker (calculated, from near), so a shut door can pass a weak-stretch rule.
+2026-12-23 04:33:20 P10.5.17 | ruled out by Gecko, confirmed at 20 m by a second helper: 20 m: 8 receive chains (9 dB) don't win back the distance: at 1 microwatt and 120 s a place, standing 0.13, sitting and lying 0.00 (simulated echoes changed by -17 dB, calculated).
+2026-12-23 04:33:20 -P7.9.3 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.9.4 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.9.5 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.9.11 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.9.13 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.2 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.3 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.4 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.5 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.6 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.7 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.8 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.9 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.10 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.11 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.12 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.13 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.15 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.16 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.17 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.18 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.19 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P7.10.20 | rested on an order hex never gave (no house plans); tried from 1 m only
+2026-12-23 04:33:20 -P1.1.16 | number corrected by Fox at 04:33: waits for a new second look
+2026-12-23 04:33:20 -P1.2.1 | number corrected by Fox at 04:33: waits for a new second look
+2026-12-23 04:33:20 -P1.4.2 | number corrected by Fox at 04:33: waits for a new second look
+2026-12-23 04:33:20 -P1.4.8 | number corrected by Fox at 04:33: waits for a new second look
+2026-12-23 04:33:20 -P1.6.8 | number corrected by Fox at 04:33: waits for a new second look
+2026-12-23 04:33:20 -P1.6.11 | number corrected by Fox at 04:33: waits for a new second look
+2026-12-23 04:33:20 -P1.6.19 | number corrected by Fox at 04:33: waits for a new second look

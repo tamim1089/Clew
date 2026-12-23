@@ -99,3 +99,29 @@ Tally: 36 rows. 27 ok, 6 weaker, 3 wrong. The verdicts of Mole's rows stand exce
 | P11.9.19 | ok | recheck: 20 m, wording now says prices seen; NIJ file not reopened (Gecko read 47,500 and 9,000) |
 | P11.10.8 | ok | recheck: 20 m, refetched: price, battery, location, moving, breathing, phones |
 | P11.8.2 | ok | recheck: 20 m, row now names the band; my sum of tdra.txt 4.2.1 over 1.6 to 4.8 GHz gives -37.5 dBm, 1.6 to 2.7 gives -54.6 |
+
+## Second look at Mole's 7 rows (2026-12-23, 04:28)
+
+| item | verdict | what I opened or redid |
+|---|---|---|
+| P4.11.3 | ok | recheck: 20 m, reran fox_far_nine_copy.py: -28.5 and -26.3 dB; my own band of +-0.12 m gives -28.7 and -27.4, over -32 dB in 100 % west and 80 % front of wall-free lanes |
+| P5.1.15 | weaker | recheck: 20 m, reran mole_far_redo.py: hatch -0.4 and -0.3 dB on rows 2.3 and 2.8. Drone heights were not calculated, so "drones cannot see it" goes further than the numbers |
+| P5.2.11 | ok | recheck: 20 m, rerun: open 3.7, shut wood 3.1 (row 2.3); -0.8, -1.8 (row 2.8) |
+| P5.2.12 | ok | recheck: 20 m, rerun: air half 3.7, glass -2.3 at 2.3 m; under 1 dB at 2.8 m |
+| P5.2.15 | ok | recheck: 20 m, reran mole_far_rows.py: with chair or washer behind, rows 2.3 and 2.8 read 3.7 and -0.8, the same as the bare opening |
+| P5.2.16 | ok | recheck: 20 m, layers_out.txt 2.0 and 0.8 dB; reran things_physics.py: 7.7 dB for two faces, both ways |
+| P5.3.6 | ok | recheck: 20 m, rerun: row 2.3 loses 3.7 dB, row 2.8 none |
+| P5.1.15 | ok | recheck: 20 m, row now says pole rows only, drone heights not calculated; -0.4 and -0.3 dB as my rerun |
+| P2.4.3 | ok | recheck: 20 m, reran otter_far_strip.py: 100 % and 80 % aimed, 10 % and 4 % first scans; 14.3 and 14.1 m wrong as in g503_break_out.txt |
+| P2.6.9 | ok | recheck: 20 m, same rerun and file |
+
+## Second look at Otter's rewritten rows (2026-12-23, 04:32): all six walls recomputed from the two aimed scans, own loop
+
+| item | verdict | what I opened or redid |
+|---|---|---|
+| P1.9.12 | ok | recheck: 20 m, recomputed: west -25.0, -28.0, -24.4 dB; front -34.5, -28.1, -46.9 dB, as far_aim_rerun_out.txt |
+| P1.10.1 | ok | recheck: 20 m, closet wall -46.9 dB, over -32 in 0 %; the other five over -32 in 48 to 100 %. Rule C does draw them (48 to 100 % of lanes), so "not yet a drawn wall" is more cautious than needed |
+| P1.10.2 | ok | recheck: 20 m, all six medians match to 1 dB |
+| P1.10.3 | ok | recheck: 20 m, my own drawn shares 84, 60, 100, 48, 97, 0 %, so five walls lose 0 to 52 % |
+| P2.5.3 | ok | recheck: 20 m, copy peak on the 2.3 and 2.8 m rows alone: 2.34 m west on both, 1.65 m front on both (0.15 to 0.17 m nearer than the tape depth); height does not move it |
+| P2.6.1 | ok | recheck: 20 m, car 3 m behind -15 dB at 20 dB front to back, so -35 at 40 (calculated); the garden wall stands in front, so front to back does not touch its copy |

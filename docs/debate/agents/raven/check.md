@@ -123,3 +123,17 @@ P2.4.6 | ok | recheck: 20 m, the two bounce return comes from the face foot, so 
 P2.5.9 | ok | recheck: 20 m, matches my made-up wall run: a whole side wall lost 23 to 39 dB under average removal (simulated wall added to G502 west).
 P2.5.10 | ok | recheck: 20 m, repaired row: the map runs from 0.5 m inside each corner (crane_far_score.py), 1.4 of 2.1 m matches; test is right.
 P2.5.11 | ok | recheck: 20 m, read the code: the map runs 0.6 m behind the face to 0.6 m short of the far side (G502 11.4 m, from the plan).
+
+## Lynx's 9 after repair (04:29)
+P3.5.7 | ok | recheck: 20 m, none (1 m rows): results_tests.txt 0.586 and 0.664 filled at 10 %, 0.762 at 20 %, against 0.759; test is right.
+P3.7.16 | ok | recheck: 20 m, none (1 m row): walls.md line 214 has 29, 42, 56 cm and spreads 21, 17, 26.
+P3.8.2 | ok | recheck: 20 m, none: results.txt leak -7 to -47 dBm and noise figure 6.0 to 35 dB match; test is right.
+P3.9.8 | ok | recheck: 20 m, not redone at 20 m: 73/109, 12/107, 3/108 match TEAM.md; from 20 m the echo is weaker still, so "not enough for sitting or lying" holds more strongly.
+P3.10.7 | ok | recheck: 20 m, none (1 m row): the three shares match the table in results.txt.
+P4.2.2 | weaker | recheck: 20 m, 17, 26, 35 cm match, and claude_p1_score4.py applies no depth shift, but the rules in use now (claude_wall_rule, Crane B and C) draw 15 cm nearer, leaving about 2, 11 and 20 cm: behind one inner wall a line still hits.
+P4.2.4 | ok | recheck: 20 m, none: 1.7 cm matches results.txt; 20 cm window matches the scorer.
+P4.2.5 | ok | recheck: 20 m, none: -5.8 and +5.0 cm match results.txt.
+P4.2.7 | weaker | recheck: 20 m, Raven's jit:10 is 10 mm, not 10 cm (raven_tests.py, jit:<mm>): 71 % there agrees with your 0.67 at 1 cm, so the two runs do not disagree; say 1 cm keeps about 0.7 and 3 cm about 0.1.
+P4.2.2 | ok | recheck: 20 m, none (1 m row), fixed text: 17-15, 26-15, 35-15 = 2, 11, 20 cm against a 20 cm hit window.
+P4.2.7 | weaker | recheck: 20 m, none (1 m row), fixed text: 1 cm 0.67 and 3 cm 0.11 are for error independent from stop to stop; in the same file a slowly wandering error keeps 0.71 at 3 cm. Say "independent from stop to stop".
+P4.2.7 | ok | recheck: 20 m, none (1 m row), text as it now stands: says the 3 cm figure is for stop to stop error and a slowly wandering 3 cm keeps 0.71, matching results_hand.txt.

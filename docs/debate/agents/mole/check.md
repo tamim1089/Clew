@@ -105,3 +105,10 @@
 | P1.2.6 | ok | recheck: 20 m, reran fox_highsums.py: 29 and 51 dB on tile, 40 and 48 on carpet, H lifts the facade corner by 31 dB; noise only, row is a test. |
 | P1.2.7 | ok | recheck: 20 m, reran fox_focus_narrow.py: 0.8 m wall 0.0 dB focused, 9 dB under at one place by 20 log(0.8 / 2.26). |
 | P1.6.9 | ok | recheck: 20 m, reran fox_highsums.py: 29 and 12 dB on tile, 40 and 20 on carpet, 25 mW adds 44 dB; noise only as the row says. |
+
+## Crane, 4 repaired rows, 04:28
+
+| P4.4.12 | ok | recheck: 20 m, opened far_aim_rows.txt: low half 0.13 shown, 0.61 wrong; full band 0.35; the text matches and leaves half bands open |
+| P4.10.1 | ok | recheck: 20 m, opened both auto/ aim outputs: moved walls 0.00/0.06 west, 0.00/0.00 front, against 0.35 and 0.30 |
+| P4.10.2 | ok | recheck: 20 m, opened far_aim_rows.txt: other villas' plans 0.00 to 0.06 west, 0.00 to 0.11 front |
+| P4.10.20 | ok | recheck: 20 m, looked at far_walls_vs_truth.png and read far_break.txt: three upstairs walls missed, false marks 5.6 to 5.9 m, front 0.23 wrong all at doorways |

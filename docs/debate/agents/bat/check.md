@@ -14,7 +14,7 @@ P6.7.12 | ok | people.md lines 46, 130
 P6.7.13 | ok | people.md 130, code header
 P6.7.14 | ok | code header, same physics
 P6.7.16 | ok | code header, physics
-P6.8.3 | ok | opened PMC11383104: median 19, 9-37, 57 cats
+P6.8.3 | wrong | old verdict of mine (said "opened": median 19, 9-37, 57 cats); the abstract gives median near 21 and 59 cats, no range. See the newer line below.
 P6.8.6 | ok | opened PMC10832729: 132, SD 19, 16 cats
 P6.9.6 | weaker | people.md lines 188-191 hold; path unnamed and no fix finished
 P6.9.7 | ok | people.md line 161
@@ -102,3 +102,19 @@ P4.2.8 | ok | recheck: 0.75 to 0.76, and 0.00 at +20 cm; -20 cm keeps 0.76, so t
 P4.2.10 | ok | recheck: 72 places, 24 and 32.7 cm, search window said.
 P4.2.12 | ok | recheck: 15 and 18 cm, window said.
 P4.2.13 | ok | recheck: 103 places, 3 and 24 cm, window said.
+
+## Desk job, 04:30: rows in repair.txt, text as it stood at this time
+P6.5.14 | ok | recheck: 20 m, pdftotext of V4.0: 25 mW e.i.r.p. radiodetermination 2400 to 2483.5 MHz, EN 300 440. V5.0 not opened by me.
+P6.6.18 | ok | recheck: 20 m, people.md 3.6 gives 5 to 50 mm and the 2 mm limit; my three-ruler drone runs are made-up data, 16 runs a cell, rulers are wall, corner and roof edge of the house.
+P6.8.3 | ok | recheck: 20 m, text as changed by Wolf (now test): median near 21, 59 cats, matches the abstract I fetched; model 12 to 20 matches the code.
+P6.9.5 | ok | recheck: 20 m, two_verdict.out all runs: rhythm 9 false = 1.06 a house, same as no rule; 17 floors, pairs 2.
+P6.10.3 | ok | recheck: 20 m, the aircraft claim is gone; people.md lines 127 and 128 match; same limit on the shake runs as P6.6.18.
+P6.11.7 | ok | recheck: 20 m, V4.0 art. 3.2.1 and 3.2.2 read: class authorisation, non-interference. Equipment approval said as not checked.
+P6.12.15 | ok | recheck: 20 m, people_v4_run.py lines 116 to 125: MOVE default is old (made up), measured uses 48 standing rms and 0.7/0.6 mm sitting.
+P7.9.14 | weaker | recheck: 20 m, figures hold (22.4 to 44.1 m), but the row says "the order is live measurement only, no house plans": house plans are not decided, so drop "moot" and the order claim.
+P8.2.12 | wrong | recheck: 20 m, the same doc, line 277: jumps of 0.16 to 0.40 stay within about 1 m of where pane, concrete and block meet, so "0.013 or less" is not true everywhere.
+P8.2.15 | weaker | recheck: 20 m, the rule holds but up_subtract.py removes neighbour copies; the one-batch code is people_around.py line 51.
+P8.8.17 | ok | recheck: 20 m, text as changed by Seal: matches my rerun of block_nist.py (3 of 5 within 1 dB, all within 2.6).
+P9.3.3 | ok | recheck: 20 m, text as changed by Seal: 0.08 (3.7) and 15 (44) % match the paper table I read with pdftotext.
+P9.9.16 | weaker | recheck: 20 m, senses.md says router listening dies and our radios still work, but neither it nor docs/hardware.md names a battery for our two units. Say they need their own batteries, not yet chosen.
+P8.9.14 | ok | recheck: 20 m, reran seal_rank_aim.py: 128 lines, 11 to 31 places, 3 (1 to 11) at 99 %, 15 (7 to 29) at 99.99 %, as the row says. Note: this west scan is the one before the gate fix (garden gate end too strong).

@@ -27,3 +27,17 @@ P2.10.14 | ok | recheck: 20 m, copy_check.txt -39 dB; no model run exists, as th
 P3.2.2 | ok | recheck: 20 m, raven_far_p3.py row and the 1.96 m wall geometry; 25 dB is assumed, as the row says.
 P3.2.3 | ok | recheck: 20 m, reran mole_far_calc.py: open door at 2.3 m row -3.9 and -4.0 dB at 27 and 30 m.
 P3.2.11 | weaker | recheck: 20 m, geometry: "under 1.96 m looks through the wall" is too broad; from a 2.8 m pole a 2.0 m point on the house face passes the wall at 2.08 m, and a drone sees lower; table height (0.75 m) is behind it (0.94 m at the wall).
+
+## Bat and Gecko, rows on repair.txt (checked 2026-12-23 04:30, text as it stood then)
+
+P5.8.15 | ok | recheck: 20 m, batch2.out: 1 mm leaves -17.1 dB, 10 mm +2.0 dB; calculation does not depend on distance.
+P5.8.19 | weaker | recheck: 20 m, things4_house.py keeps sides=[f["side"]] only; the row still says antenna rows.
+P6.3.20 | weaker | recheck: 20 m, fig_officer_view.py line 81 prints the sentence; 0.39 is in docs/handover/parts/people.md line 34, I did not find it in the cited agents file.
+P10.6.2 | ok | recheck: 20 m, equations.md: c/(2 x 3.2 GHz) = 4.7 cm; 83 MHz gives 1.8 m.
+P10.8.4 | ok | recheck: 20 m, du: data/oneside 6.6 GB, colab_home 2.1 GB; .gitignore line data/.
+P10.8.17 | ok | recheck: 20 m, recounted done.txt: 667 item lines, 3 name a .py file.
+P10.8.18 | ok | recheck: 20 m, my count 151 of 932 (stricter name match, one more script); all 146 list lines are still named nowhere.
+P11.1.17 | ok | recheck: 20 m, materials_output.txt: foil 115.6 dB and up, once through.
+P5.8.19 | ok | recheck: 20 m, things4_house.py: sides=[f["side"] for f in g]; the row no longer claims antenna rows.
+P6.3.20 | ok | recheck: 20 m, handover/parts/people.md line 34: 0.39 a house; fig_officer_view.py writes the sentence.
+P5.8.15 | ok | recheck: 20 m, batch2.out line 19: 1 mm -17.1 dB, 10 mm +2.0 dB; row is now test.

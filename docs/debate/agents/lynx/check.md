@@ -156,3 +156,12 @@ P2.6.15 | ok | recheck: read against the geometry, no new sum
 P2.6.16 | ok | recheck: read against the geometry, no new sum
 P2.6.17 | ok | recheck: read against the geometry, no new sum
 P2.6.20 | ok | recheck: read against the geometry, no new sum
+
+## Raven's 7 after repair, looked at 04:28
+P2.7.9 | ok | recheck: 20 m, none (1 m rows): results.txt off:none/mean:none give 0.72 to 0.88 (lines 163, 164) and 0.94 to 0.53 (screen run); limit note is there
+P2.8.3 | ok | recheck: 20 m, none (1 m rows): 0.76 is model:0; 18 % matches DECISIONS "exact outside removed"; cause marked not settled
+P2.8.4 | ok | recheck: 20 m, none (1 m rows): off:none 0.94/0.42/0.39 against mean:none 0.53/0.43/0.40, as written
+P2.8.7 | ok | recheck: 20 m, none (1 m rows): matches the geometry and DECISIONS "mirrored yard stays at the same depth"
+P2.8.11 | ok | recheck: 20 m, none (1 m rows): DECISIONS names garden wall foot and the longer path, both counted as inner walls
+P2.10.19 | ok | recheck: 20 m, none (1 m rows): crane/runs.txt line 8 has 0.13 at 0.98; limit note is there
+P3.3.13 | ok | recheck: 20 m, none (1 m rows): noise:0 0.71 and model:0 0.76 at 20 % wrong, as written

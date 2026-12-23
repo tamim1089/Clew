@@ -1,4 +1,4 @@
-sim/lab scripts that no md, txt or json in docs, results or ai-bridge names (Gecko, 2026-12-23 04:14). Treat as unchecked.
+sim/lab scripts that no md, txt or json in docs, results or ai-bridge names (Gecko, 2026-12-23 04:27). Treat as unchecked.
 sim/lab/ant_cache.py
 sim/lab/ant_heard.py
 sim/lab/ant_later.py
@@ -22,6 +22,7 @@ sim/lab/claude_aim_check.py
 sim/lab/claude_crosspol.py
 sim/lab/claude_even_read.py
 sim/lab/claude_far_fine.py
+sim/lab/claude_g503_why.py
 sim/lab/claude_level_ref.py
 sim/lab/claude_p2_screen.py
 sim/lab/claude_ray_check.py
@@ -93,6 +94,7 @@ sim/lab/neon_verify_ui.py
 sim/lab/otter_clutter.py
 sim/lab/otter_clutter_furn.py
 sim/lab/otter_decide.py
+sim/lab/otter_g503_break.py
 sim/lab/otter_garden_control.py
 sim/lab/otter_knife.py
 sim/lab/otter_margin.py
@@ -119,7 +121,6 @@ sim/lab/rim_calc.py
 sim/lab/rim_rule.py
 sim/lab/rim_who.py
 sim/lab/seal_pair.py
-sim/lab/seal_tones.py
 sim/lab/seal_yard_score.py
 sim/lab/second_distance_depths.py
 sim/lab/second_table.py

@@ -186,3 +186,14 @@ P9.2.5 | ok | recheck: 20 m, after the fix: test, waits for a link sum.
 P9.2.15 | ok | recheck: 20 m, after the fix: claim limited to block walls.
 P9.2.16 | ok | recheck: 20 m, after the fix: claim limited to block walls.
 P8.10.19 | ok | recheck: 20 m, after the fix: second unit listed.
+
+## Fox's 7 repaired rows (Otter, 04:28)
+P1.1.14 | ok | recheck: 20 m, er 2.5 to 5 sums redone (11.6 to 24.7 cm and 5.8 to 12.4 cm); 25 and 22 to 34 cm are in the table; the 50 cm line is gone.
+P1.2.17 | ok | recheck: 20 m, 4 cells matches; the merge distance is now stated as not computed; test is right.
+P1.3.8 | ok | recheck: 20 m, 23.6, 26.3 and worst about 50 dB match hard_numbers.json; the paper itself not opened.
+P1.4.13 | ok | recheck: 20 m, numbers match my focused run; says 1 m, west; test is right.
+P1.5.1 | ok | recheck: 20 m, no touching the house, laser not tried; test is right.
+P1.6.9 | ok | recheck: 20 m, reran fox_highsums.py: 29, 12, 40, 20 dB at 10 m V and 44 dB for 25 mW match.
+P1.7.7 | ok | recheck: 20 m, same figures as P1.4.13; test is right.
+
+Note 04:31 (Otter): P9.8.20 (Crow), which I marked ok, quotes my -47 and -40 dB from the first, unaimed scan; on the aimed west scan the copy median is -28.7 dB. The geometry it rests on stands; the two levels should be changed or dropped.

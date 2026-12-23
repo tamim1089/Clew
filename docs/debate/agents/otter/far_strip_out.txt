@@ -1,0 +1,4 @@
+west  raw_hollow_G502_west_far20_pole.npz        garden depth 2.49 m, 10.5 m of lanes | exact: median -39.5 dB, over -32 in 9% | w12: median -39.5 dB, over -32 in 10% | w15: median -39.0 dB, over -32 in 10%
+west  raw_hollow_G502_west_far20_pole_aim.npz    garden depth 2.49 m, 10.5 m of lanes | exact: median -28.7 dB, over -32 in 100% | w12: median -28.7 dB, over -32 in 100% | w15: median -28.5 dB, over -32 in 100%
+front raw_hollow_G502_front_far20_pole.npz       garden depth 1.82 m, 14.0 m of lanes | exact: median -59.6 dB, over -32 in 0% | w12: median -56.5 dB, over -32 in 4% | w15: median -56.1 dB, over -32 in 4%
+front raw_hollow_G502_front_far20_pole_aim.npz   garden depth 1.82 m, 14.0 m of lanes | exact: median -29.9 dB, over -32 in 57% | w12: median -27.4 dB, over -32 in 80% | w15: median -26.3 dB, over -32 in 88%
