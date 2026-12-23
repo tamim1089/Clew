@@ -66,5 +66,22 @@
 "cut_all": 0.5,
 "true_lost": 1.4000000000000001,
 "drawn_m": 25.200000000000003
+},
+"G903": {
+"men": 2,
+"lines": 5,
+"first": 5,
+"doors": 5,
+"found_first": 2,
+"found": 2,
+"marks": 3,
+"wrong": 1,
+"luck_first": 0.925,
+"luck_wrong": 2.075,
+"wrong_m": 8.1,
+"cut_right": 0.0,
+"cut_all": 0.0,
+"true_lost": 0.0,
+"drawn_m": 17.900000000000002
 }
 }

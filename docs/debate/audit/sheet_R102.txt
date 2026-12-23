@@ -1,0 +1,19 @@
+## P7.8.19
+Parts that can be frozen
+Answer (solved): No inner wall may be frozen today: 0.27, 0.70 and 0.74 of the drawn length was wrong on three unseen houses (two men, 20 m, simulated). Windows, stairs, the outer faces and the garden wall were not scored in those files, so they give no ground to freeze those either.
+Source named: results/oneside/r901_unseen.txt; results/oneside/r902_unseen.txt; results/oneside/r903_unseen.txt
+
+## P3.2.4
+Pole at 3 to 4 m
+Answer (solved): Upstairs walls do show from a 4.1 m mast, with too many false lines. Shown and wrong on three unseen houses: G901 0.48 and 0.20, G902 0.66 and 0.37, G903 0.87 and 0.45; random depths show 0.07 on G902 and G903 (20 m, two men, simulated). One of three is within the marks of 0.30 and 0.30. Ground floor from 4.1 m was not scored.
+Source named: results/oneside/r901_unseen.txt; results/oneside/r902_unseen.txt; results/oneside/r903_unseen.txt; docs/debate/NIGHT.md (12:46)
+
+## P7.9.1
+Measured wall
+Answer (solved): No wall may be called measured: everything is simulated and no real wall has been measured by us. On three unseen houses 0.27, 0.70 and 0.74 of the drawn wall length was wrong (two men, 20 m, simulated).
+Source named: docs/what_the_screen_may_say.md; results/oneside/r901_unseen.txt; results/oneside/r902_unseen.txt; results/oneside/r903_unseen.txt
+
+## P3.2.5
+Above the garden wall
+Answer (solved): With antennas 0.5 to 1 m over the garden wall the ground floor missed the marks on all three unseen houses: shown and wrong 1.00 and 0.33, 0.00 and 1.00, 0.18 and 0.93. Upstairs from 4.1 m met them on one of three: 0.48 and 0.20, 0.66 and 0.37, 0.87 and 0.45 (20 m, two men, simulated, marks 0.30 and 0.30).
+Source named: results/oneside/r901_unseen.txt; results/oneside/r902_unseen.txt; results/oneside/r903_unseen.txt; docs/debate/NIGHT.md (07:25 and 12:46)

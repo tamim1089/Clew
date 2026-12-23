@@ -1,0 +1,6 @@
+P11.2.10 | NOT ANSWERED | numbers match (-36.2 both, -94.2 both), but one hiding place behind one metal cabinet does not answer "burglar inside"; write it as test, scoped to that case
+P2.3.18 | WRONG | ant_small.py builds the face wall x 0 to 7.5 m with the side wall at x 3.5 m, running in behind it: the face goes 3.5 m past the side wall, so this is not an outer corner; -58.5 and -44.8 dB match the file but test the wrong shape
+P3.2.4 | RIGHT | r901/2/3: 0.48/0.20, 0.66/0.37, 0.87/0.45, random 0.07, moved 0.20; NIGHT.md 12:46 limit 0.05, ground from the low rows
+P2.4.19 | TOO STRONG | -81.9 and -84.5 dB at 1.26 m match, for one blank even wall with no ground; "not a cause of false lines here" reaches windows, edges and real block, none traced; say "a blank even wall alone leaves no line"
+P5.9.1 | RIGHT | -61.3 and -82.0 dB match; script has the chair behind a 0.2 m even concrete face wall, scoped to one chair and one place (the row could name the concrete wall)
+META: read the scene's coordinates in the script, not only its name: the "corner" is a junction.

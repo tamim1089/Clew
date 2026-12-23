@@ -1,0 +1,33 @@
+G902 ground floor, the 27.3 m of wrong lines (simulated, seen after scoring; frozen reader; depths from the street face unless said).
+Script: sim/lab/raven_g902_look.py G902 (and G901). "shown" = read from the stored files; "guessed" = not isolated by a test.
+
+THE LINES
+1. Street man, depth 6.35 m, u 5.8 to 14.4 m, 8.7 m long.
+   Ground wall g_x_cross2 at 6.75 m (u 6.2 to 15.0) drawn short: its echo peaks at 6.60 m (-33 dB, limit -44.6), and the reader
+   then takes off its fixed 0.25 m. 0.40 m off, the mark allows 0.3. SHOWN: with the offset at 0 ground shown goes 0 -> 59 of 142 places.
+   The upper hall wall f_x_hall1 at 6.53 m sits under the same line; its share in the echo is GUESSED.
+2. Garden man, depth 6.65 m (4.85 m from his face), u 0.5 to 5.0 m, 4.6 m long.
+   No ground wall there (g_x_cross1 is at 4.44 m). The upper floor's hall wall f_x_hall1 (6.53 m, u 0 to 15) is there, and antennas at
+   3.33 and 3.83 m are level with or above the floor slab. Position SHOWN; that it is this wall and not an upper door leaf or beam, GUESSED.
+3. Garden man, depth 10.55 m (first depth the reader searches, 1.2 m behind the back face), u 0.5 to 14.4 m, the full 14.0 m.
+   Nothing stands there across the width (only partial upper-floor walls and door leaves). Not the garden wall copy: g = 2.09, 2g = 4.18 m. SHOWN.
+   A sharp peak at the same 1.2 m shows behind BOTH faces (-34 dB back; -36 dB front, lanes u over 6.3), so it goes with man and face. SHOWN.
+   Likely the face seen by way of the ground (down, face, back): calculated 1.1 m for antennas at 3.58 m mean height, 0.8 m for G901's
+   3.06 m; G901's back face has a peak at 1.0 m (-41 dB). GUESSED (no trace without ground; the ray would also have to pass the garden wall).
+   Slab or facade-edge echo: not ruled out.
+Strict count: lines 1 and 2 (13.3 m) fit an upper-floor wall, so they are wrong for the ground floor; line 3 (14.0 m) fits almost nothing.
+Not found at these depths: garden wall copy at g or 2g (street 2.32 / 4.64, garden 2.09 / 4.18 m), neighbour, furniture across a line's width.
+
+TRUE GROUND WALLS FACING A MAN (depth from his face, best level, limit -44.6 dB)
+g_x_cross1 (y 4.44, u 0 to 6.2): street man 4.44 m, -54 dB, too weak (also 0.20 m from his 2g). Garden man 7.05 m, -43 dB, over the limit but
+   beaten in the same lanes by stronger echoes at 1.2, 2.0 and 5.1 m (the reader wants 3 dB over every other depth). SHOWN.
+g_x_cross2 (y 6.75, u 6.2 to 15): street man -33 dB, drawn but 0.25 m short (line 1). Garden man 4.74 m, -39 dB, beaten by the 1.2 m echo (-34). SHOWN.
+g_x_closet1 (y 5.85, u 11.6 to 15): street man -40 dB, beaten by cross2 behind it in the same lanes (-33). Garden man -51 dB, too weak. SHOWN.
+
+GARDEN DEPTH AND HEIGHT (street / garden side)
+G901: depth 3.59 / 2.59 m, wall 2.32 m, antennas 2.81 and 3.31 m, ceiling 2.77 m.  Ground 1.00 shown, 0.33 wrong.
+G902: depth 2.32 / 2.09 m, wall 2.84 m, antennas 3.33 and 3.83 m, ceiling 2.95 m.  Ground 0.00 shown, 1.00 wrong.
+G902's taller garden wall lifts the antennas about 0.5 m higher, to the upper floor's level. That this is what brings lines 2 and 3: GUESSED.
+
+LOOK ONLY, not a change to make: offset 0 gives G902 ground 0.42 shown with 13.8 of 27.3 m on no wall of any floor (still fails);
+on G901 it draws more (26.7 m against 14.5) with 7.7 m wrong against 4.1.

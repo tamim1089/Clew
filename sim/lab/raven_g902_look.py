@@ -2,10 +2,8 @@
 import sys, io, contextlib, warnings; sys.path[:0] = ["sim", "sim/lab"]; warnings.filterwarnings("ignore")
 import numpy as np
 h = sys.argv[1]
-src = open("sim/lab/raven_house.py").read()
 with contextlib.redirect_stdout(io.StringIO()):
     import crane_own_height as C
-    ns = {"json": None}; exec(src[src.index("METHOD ="):src.index("def work():")].replace('h = sys.argv[1]; choose = "--choose" in sys.argv\n', "choose = False\n").replace('assert not choose or h in ("G501", "G502", "G503", "G504"), "--choose is for seen houses only"\n', ""), {**globals(), "sys": sys}, ns) if False else None
     rns = {}; exec(open("sim/lab/raven_reader.py").read().split("\ndef show(")[0], rns)
     Q = [C.load(C.path(h, s, "over")) for s in ("front", "back")]
     M = [rns["read"](q) for q in Q]

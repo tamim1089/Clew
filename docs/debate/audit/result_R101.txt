@@ -1,0 +1,12 @@
+P7.8.1 | NOT ANSWERED | row asks walls and doors solved together; r903 4/16, 17/22, luck 2.8 confirmed, but that is a separate doorway finder run on finished wall lines, joint solving was not tried
+P7.8.19 | TOO STRONG | 0.27/0.70/0.74 confirmed in r901-r903; only drawn inner-wall lines were scored, so "nothing may be frozen" does not cover the outer shell or garden wall, which the answer never considers
+P1.10.19 | RIGHT | NIGHT 07:18-07:23 gives 0.18/0.00/0.24; NIGHT 16:46 and r903 give 1 of 3, 4 of 16, 17 of 22
+P4.8.1 | TOO STRONG | 0.65/0.27, 0.41/0.70, 0.53/0.74 confirmed; "No" rests on two frozen rules, not on every way of drawing lines, and the first-rule failure is in NIGHT.md, which is not named
+P7.9.1 | WRONG | named what_the_screen_may_say.md and r903 hold only 0.74; 0.27 and 0.70 are in r901 and r902, not named (numbers themselves true)
+P1.10.17 | RIGHT | r901-r903 HOUSE lines match; 1 of 3 met, claim not met
+P3.2.4 | CANNOT SAY | upstairs shares and random 0.07 confirmed, but r901-r903 never state 4.1 m, the height the row is about; NIGHT 12:46 does, add it
+P2.8.18 | RIGHT | r901-r903 HOUSE lines match, two men, 1 of 3 met
+P4.10.18 | RIGHT | shares match, files mark the runs "frozen", r903 1 of 3; NIGHT 12:46 and 13:35 confirm freeze before scans (not named)
+P7.4.20 | RIGHT | 1 of 3 and wrong shares 0.27/0.70/0.74 confirmed in r901-r903
+P3.2.5 | CANNOT SAY | all shown/wrong pairs confirmed, but r901-r903 never state 0.5 to 1 m over the garden wall or 4.1 m; NIGHT 07:25 and 12:46 do, add it
+P4.9.1 | RIGHT | NIGHT 07:18-07:23 and r901-r903 give every number

@@ -12,7 +12,7 @@ Two people, or two drones, stay about 20 m outside the garden wall. They send we
 
 **A normal street gives less than 20 m.** From garden wall to the opposite garden wall an access lane is about 9 to 12 m and a residential street about 12 to 17 m (our sum from the Abu Dhabi street design manual; Dubai and Sharjah widths were not found). Use 20 m only on a wide road or an empty plot ([where to stand](docs/debate/agents/bee/where_to_stand.md)). Everything there is simulated or calculated, **nothing is tested on a real villa**, and **people are not covered**.
 
-### Two houses nobody had looked at, scored once
+### Three houses nobody had looked at, scored once: one passed, so the method is not good enough yet
 
 The rules were fixed before the scans and nothing was changed afterwards. Two men, street side and back, about 20 m outside the garden wall, simulated, 2026-12-23. A house passes with at least 30 % of its walls shown and at most 30 % of the drawn line wrong.
 
@@ -24,8 +24,11 @@ The rules were fixed before the scans and nothing was changed afterwards. Two me
 | G902 | Ground floor | 0 % | 100 % | no |
 | G902 | Upstairs, from a 4.1 m mast | 66 % | 37 % | no |
 | G902 | Whole house | 41 % | 70 % | **no** |
+| G903 | Ground floor | 18 % | 93 % | no |
+| G903 | Upstairs, from a 4.1 m mast | 87 % | 45 % | no |
+| G903 | Whole house | 53 % | 74 % | **no** |
 
-An earlier rule, also fixed beforehand, failed on all three houses it had not seen (G501, G504, G505). Lines put at random depths show only 4 to 8 % of the walls, so the walls found upstairs, and on G901's ground floor, are real finds. On G902's ground floor nothing was found. One house in two is not a method you can trust. A doorway finder on the same scans found 2 of 11 doorways and 16 of its 19 marks were wrong, no better than luck. Sources: [G901](results/oneside/r901_unseen.txt), [G902](results/oneside/r902_unseen.txt). A third house decides (2 of 3 must pass).
+An earlier rule, also fixed beforehand, failed on all three houses it had not seen (G501, G504, G505). Lines put at random depths show only 3 to 8 % of the walls, so the walls found upstairs, and on G901's ground floor, are real finds. One caution: G903's upstairs lines also match 20 % of walls that we moved on purpose (limit 5 %), so part of its 87 % may be luck. The trouble is the false lines drawn next to them. On the ground floor of G902 and G903 nearly every line was wrong. The longest of those false lines, 12 and 14 m, are the edge of the roof heard by way of the ground in front of the house: the geometry gives their depth in all 12 stored rows within 1.2 cm ([sum](sim/lab/claude_roof_echo.py), calculated against simulated scans). Leaving that depth out did not help on the houses we have already seen, because the reader then draws the next echo instead, and it showed that G903's one ground-floor wall was a lucky match. We had set the mark at two houses of three beforehand, and it was missed. A doorway finder on the same scans found 4 of 16 doorways, and 17 of its 22 marks were wrong; luck alone finds about 3. Sources: [G901](results/oneside/r901_unseen.txt), [G902](results/oneside/r902_unseen.txt), [G903](results/oneside/r903_unseen.txt).
 
 ### From 20 m, walls work in part and the rest mostly fails
 

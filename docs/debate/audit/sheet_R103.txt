@@ -1,0 +1,24 @@
+## P11.2.10
+Burglar inside
+Answer (solved): A person behind a metal cabinet adds nothing: at the person's place -36.2 dB with and without them at 0.1 m behind, -94.2 dB both at 1 m. One cabinet 1.8 m high, no walls behind for a bounce round it. Simulated, 20 m, even slabs, one surface.
+Source named: results/neon/ant_small.txt
+
+## P2.3.18
+Outer corner of the house
+Answer (solved): One outer corner with nothing inside does not put a line in the end lanes: -58.5 dB at 6.2 m and -44.8 dB at 8.0 m behind the face, under the -32 dB draw limit. One corner shape, 3 m high, even slabs, 20 m, simulated. What draws the wrong end lines on G502 is still open.
+Source named: results/neon/ant_small.txt
+
+## P3.2.4
+Pole at 3 to 4 m
+Answer (solved): Upstairs walls do show from a 4.1 m mast, with too many false lines. Shown and wrong on three unseen houses: G901 0.48 and 0.20, G902 0.66 and 0.37, G903 0.87 and 0.45 (20 m, two men, simulated); random depths show 0.07 on G902 and G903. On G903 the lines also match 0.20 of walls moved on purpose, over the 0.05 limit, so part of its 0.87 may be luck. One of three passes. Ground floor from 4.1 m was not scored.
+Source named: results/oneside/r901_unseen.txt; results/oneside/r902_unseen.txt; results/oneside/r903_unseen.txt; docs/debate/NIGHT.md (12:46)
+
+## P2.4.19
+Sidelobe of the outer wall in angle
+Answer (solved): Not a cause of false lines here. One flat blank wall alone, focused from 20 m, leaves nothing near the -32 dB draw limit at 1.2 m or more behind it: loudest -81.9 dB (rows 2.81 and 3.31 m) and -84.5 dB (rows 3.33 and 3.83 m), both at 1.26 m. Simulated, even slab, one surface, no ground.
+Source named: results/neon/ant_small.txt
+
+## P5.9.1
+Metal frame
+Answer (solved): An open metal chair frame 1.5 m inside is not seen: its place reads -61.3 dB (-82.0 without it) against a -32 dB draw limit, although this tracer makes small metal too strong. One chair, one place. Simulated, 20 m, even slabs, one surface.
+Source named: results/neon/ant_small.txt

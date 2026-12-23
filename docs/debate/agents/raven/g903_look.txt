@@ -1,0 +1,32 @@
+G903 false lines, both floors (simulated, seen after scoring; frozen method, strict count). Script: sim/lab/raven_g903_look.py.
+y = depth from the street face; "own" = depth from the man who drew it. "shown" = read from the stored files or arithmetic; "guessed" = cause not isolated.
+Garden g = 2.58 m (street), 2.89 m (garden side); garden wall 2.93 m; ground antennas 3.43 and 3.93 m; ceiling 2.97 m; house 10.85 m deep.
+
+GROUND FLOOR, false 24.7 of 26.7 m
+length  y      own          u (m)        nearest true surface (distance)                   cause
+12.0 m  9.90   garden 0.95  0.5 to 14.4  back face 0.95; upper cross wall 1.73             (3) returns. Three pieces: 9.5, 1.8, 0.7 m
+ 5.6 m  8.00   street 8.00  8.9 to 14.4  upper wall f_x_cross 0.17 (83% of lanes)          (2) returns
+ 4.5 m  8.50   garden 2.35  0.5 to 4.9   box 7, 0.43 (51%); no wall near                   new: edge of the garden strip
+ 2.6 m  2.45   garden 8.40  6.9 to 9.4   front face 2.45                                   new: third garden copy
+
+UPSTAIRS, false 8.1 of 17.9 m
+ 2.6 m  9.00   garden 1.85  11.0 to 13.5 upper cross wall 0.83; ground closet wall 0.89     new, no cause found
+ 2.4 m  7.41   street 7.41  12.1 to 14.4 upper box 19, 0.36; upper cross wall 0.76          new; a near miss of the box or unexplained
+ 0.9 m  8.04   street 8.04  0.8 to 1.6   upper cross wall depth 8.17 (0.13), lanes without that wall: its doorway or end (guessed)
+ 0.7 m  8.16   street 8.16  9.6 to 10.2  the same, 0.01
+ 1.0 m  2.31   garden 8.54  7.1 to 8.2   front face 2.31                                   new: third garden copy
+ 0.5 m  in pieces under 0.4 m
+
+THE THREE G902 CAUSES
+(1) our fixed 0.25 m shift: does NOT return. At shift 0 the ground floor shows 0.00 (frozen 0.18), wrong 0.93 as before. SHOWN.
+(2) an upstairs wall's depth on the ground floor: RETURNS, 5.6 m. Position SHOWN; that the echo comes off that wall GUESSED.
+(3) line behind the back face: RETURNS, 12.0 m, same first search depth (echo peak 1.2 m behind the face, -38 dB, limit -44.6). SHOWN.
+    Ground path calculated 1.17 m for these antennas (1.11 G902). That this is the cause: GUESSED.
+
+NEW
+- Third copy of the garden wall: 3g = 8.67 m on the garden side; lines at 8.65 (ground, raw) and 8.54 m (upstairs), 3.6 m in all.
+  The reader and rule masks cover only g and 2g (shown). Depth match SHOWN; cause GUESSED.
+- 4.5 m line: raw depth 2.60 m, first step outside the masked strip (g 2.89 - 0.25). SHOWN. That it is the copy's flank: GUESSED.
+- Upstairs 2.6 and 2.4 m: no cause found.
+Pattern, GUESSED from 3 houses: the two failed ground floors have garden walls of 2.8 m or more (antennas at 3.3 to 3.9 m);
+G901 (wall 2.32 m, antennas 2.8 and 3.3 m) showed all its ground walls, with 0.33 of its lines wrong.

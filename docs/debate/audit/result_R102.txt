@@ -1,0 +1,4 @@
+P7.8.19 | RIGHT | 0.27, 0.70, 0.74 are in the three r files (HOUSE, one line one wall); no window, stair, face or garden wall score is in them
+P3.2.4 | TOO STRONG | numbers match, but G903 upstairs has moved 1 m 0.20 (mark 0.05), so part of its 0.87 is chance and the answer omits it; 4.1 m also lies just above the asked 3 to 4 m, and the seen-house rows at 3.07 to 3.64 m (NIGHT.md, "over") are left out
+P7.9.1 | RIGHT | 0.27, 0.70, 0.74 in the r files; "No real wall has been measured" in what_the_screen_may_say.md
+P3.2.5 | RIGHT | all six ground and upstairs pairs match the r files; 0.5 and 1.0 m over the wall and the 4.1 m row are in NIGHT.md 07:25 and 12:46
