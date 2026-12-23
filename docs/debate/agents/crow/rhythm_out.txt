@@ -1,0 +1,9 @@
+324 bodies
+best 4 places used (chosen by strength in the loud radio), threshold 36.6
+gain over today   standing sitting lying
+  0.0 dB today                        0.89 0.23 0.07
+  4.5 dB 1.0 m                        0.98 0.45 0.22
+  9.0 dB 8 receivers at once          1.00 0.68 0.45
+ 13.5 dB both                         1.00 0.86 0.69
+ 19.5 dB both and 480 s               1.00 0.97 0.88
+ 23.5 dB both, 480 s, low row 4 dB    1.00 0.99 0.94

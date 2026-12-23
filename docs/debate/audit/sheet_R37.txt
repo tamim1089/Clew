@@ -1,0 +1,141 @@
+# Sheet R37: 28 rows
+
+## P5.5.18
+Problem: Officer hears a door
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: An officer may hear a door. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; https://www.fireengineering.com/magazine/residential-primary-search-their-lives-depend-on-it/
+
+## P9.7.1
+Problem: Person who escaped
+Answer (solved): Person who escaped: Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/handover/START_HERE.md
+
+## P5.5.3
+Problem: Sound that passes
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: Sound leaks more through an open or thin door than through block. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P4.4.17
+Problem: Delay of things behind the wall
+Answer (solved): Decided by us as a default the owner can change: Yes, the second man or drone may stand behind the villa as sender where there is free ground; it stays an extra, not a need. Reason: two are already allowed; through-sending is not yet good enough (simulated). What is known: May one man or drone stand behind the villa as a sender while the other listens in front, yes or no? Counting walls by delay gave 29, 42, 56 cm for 1, 2, 3 walls, 0.5 to 0.6 spreads apart, too close so far (simulated, nearer than 20 m).
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/mass/BRIEF.md
+
+## P9.2.20
+Problem: Mast that we ask to change its beam
+Answer (solved): Decided by us as a default the owner can change: No, do not ask an operator to turn a mast; our own sender is used. Reason: weaker than our own wide band from 20 m. What is known: 20 m: would the police ask a phone operator to turn a mast toward a house? From 20 m our own wide band and receivers are still the better tool; I would not spend on it
+Source named: docs/debate/mass/hex_sort.txt; evidence: none yet
+
+## P6.8.13
+Problem: Reaction to a sound
+Answer (solved): Decided by us as a default the owner can change: The tool gives no prompt to knock, call or make noise; if they do on their own order, the live picture just shows what moves. Reason: it warns the people inside, so it is the commander's call.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md
+
+## P11.8.7
+Problem: Data kept or deleted
+Answer (solved): Decided by us as a default the owner can change: Delete raw scans 30 days after the case closes unless the case file must keep them. Reason: police policy can override. What is known: The page stores nothing in the browser; scan files are kept without a rule.
+Source named: docs/debate/mass/hex_sort.txt; app/villa.html
+
+## P5.1.12
+Problem: Front door
+Answer (solved): Decided by us as a default the owner can change: The officer looks at the front door himself; it is not drawn as a radar finding. Reason: his eye beats radar there. What is known: The front door is in the outer wall, behind a 2 m garden wall.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/mole/mole_things.txt
+
+## P11.5.12
+Problem: Faces or bodies that look real
+Answer (solved): Decided by us as a default the owner can change: Plain boxes and flat discs; assumed heights and postures are not drawn as measured (not built). Reason: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found". What is known: needs people: reading_sheet.md, 30 minutes. Fault: every person is drawn standing. Passes when a flat disc is shown and the officer, asked the posture, answers 'not known'.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P9.6.4
+Problem: Ball through a window
+Answer (solved): Ball through a window: Decided by us as a default the owner can change: Version one sends nothing into the house and asks no officer to. Reason: the set-up keeps our kit outside the garden wall; entry tools are a police decision.
+Source named: docs/debate/mass/hex_sort.txt; https://www.reconrobotics.com/products/throwbot-2-robot/
+
+## P10.7.4
+Problem: Units left
+Answer (solved): Decided by us as a default the owner can change: Read the unit balance when the next card job starts and stop the card when the queue ends. Reason: no decision needed. What is known: The unit balance was 142.07 at about 18:17 on 22 Dec and was not read again.
+Source named: docs/debate/mass/hex_sort.txt; evidence: /home/hex/ai-bridge/inbox.md
+
+## P4.5.1
+Problem: West and east for one direction of walls
+Answer (solved): Answered: Yes, plan for both sides where there is free ground; otherwise that side is shown as not seen. What is known: Can the two men normally stand 20 m out on two opposite sides of the villa, yes or no? Without it the east face, and what joining it adds, stays unknown (west and front each show about a third, simulated). Said where: owner 22 Dec: "Two people or drones can walk around all four sides".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/crane/far_sums.txt
+
+## P9.5.17
+Problem: Power use at the meter
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: Electricity data tells occupied or not at about 90 % in two test homes (measured by others), no rooms or count. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; evidence: https://escholarship.org/content/qt6rf7x5x9/qt6rf7x5x9.pdf
+
+## P9.6.6
+Problem: Small robot through a drain
+Answer (solved): Small robot through a drain: Decided by us as a default the owner can change: Version one sends nothing into the house and asks no officer to. Reason: the set-up keeps our kit outside the garden wall; entry tools are a police decision.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P9.6.5
+Problem: Small robot under the door
+Answer (solved): Small robot under the door: Decided by us as a default the owner can change: Version one sends nothing into the house and asks no officer to. Reason: the set-up keeps our kit outside the garden wall; entry tools are a police decision.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P9.7.14
+Problem: Social media photo
+Answer (solved): Social media photo: Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P10.4.12
+Problem: Check houses
+Answer (solved): Decided by us as a default the owner can change: Yes, keep G531 to G540 unused for one rehearsal. Reason: costs nothing. What is known: No check set is named between practice and the sealed villas.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/research/one-side/test_protocol_99.md
+
+## P4.11.19
+Problem: Harm of a missing wall for an officer
+Answer (solved): Answered: No trade is chosen: missed and false are both held to the 99 % limits, and both numbers are printed. What is known: A missing wall can make two rooms look like one, so an officer expects a clear line that is blocked. Which share of missing walls would an officer accept? No source found. Said where: owner 22 Dec: "Keep these definitions as they are. A number below 99 % is reported as not reached".
+Source named: docs/debate/mass/hex_sort.txt; https://www.fireengineering.com/magazine/residential-primary-search-their-lives-depend-on-it/
+
+## P7.7.12
+Problem: Rare house is erased by the habit
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: with its own plan left out, the winner of 1000 had 5.1 of 12.0 m facing wall right on the west side and 9.7 of 16.1 m on the front (simulated, aimed scans, G502).
+Source named: docs/debate/NIGHT.md; docs/debate/agents/bee/aim_rerun.txt
+
+## P10.8.20
+Problem: Backup outside the laptop
+Answer (solved): Decided by us as a default the owner can change: Copy raw scans to the Google Drive folder Clew_raw_scans; delete nothing of the owner's without his yes. Reason: the project already records this backup route. What is known: Code and notes have a copy outside the laptop, on GitHub (read with git ls-remote). The raw scans do not: data/ (8.5 GB) and results/neon (0.45 GB) exist only on this laptop. Needs a second disk from hex, or a yes to an online store.
+Source named: docs/debate/mass/hex_sort.txt; evidence: .gitignore; results/README.md
+
+## P4.1.5
+Problem: Half height wall
+Answer (solved): Decided by us as a default the owner can change: Half-height wall gets its own low mark and is scored apart from walls. Reason: it is cover but not a room divider. What is known: hex: is a half height wall (about 1.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/prompt-99.md
+
+## P4.4.18
+Problem: Loss of things behind the wall
+Answer (solved): Decided by us as a default the owner can change: Yes, the second man or drone may stand behind the villa as sender where there is free ground; it stays an extra, not a need. Reason: two are already allowed; through-sending is not yet good enough (simulated). What is known: Is a far-side sender acceptable for a loss reading, yes or no? Loss was -9.4, -18.6, -24.1 dB for 1, 2, 3 walls, 0.8 to 1.5 spreads apart where 2 are needed (simulated, senders at the plot wall).
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/mass/BRIEF.md
+
+## P11.9.15
+Problem: Spare parts
+Answer (solved): Answered: No spares are budgeted now; decide when the first set is ordered. Said where: owner 22 Dec: "Don't buy, publish, commit or push anything".
+Source named: docs/debate/mass/hex_sort.txt; docs/research/one-side/G_buy_list.md
+
+## P7.7.13
+Problem: Radar evidence against habit
+Answer (ruled out): 20 m: radar evidence over habit is not enough to draw: of 10 m drawn, the radar-weighted vote got 3.5, 0.0, 0.0 m right, the no-radar vote 0.0, 0.0, 0.5 m (G501, G502, G504, simulated, street side).
+Source named: sim/lab/bee_vote20.py; docs/debate/agents/bee/vote20.txt
+
+## P4.11.20
+Problem: Whether 99 % is the right target for every wall
+Answer (solved): Answered: 99 % stays the target for every wall; marks below it are reported as not reached. What is known: 99 % for every wall has no simulated support at a distance (best 0.76 at 20 % wrong). Said where: owner 22 Dec: "Keep these definitions as they are. A number below 99 % is reported as not reached".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/DECISIONS.md
+
+## P6.8.15
+Problem: Answer to a loudspeaker
+Answer (solved): Decided by us as a default the owner can change: The tool gives no prompt to knock, call or make noise; if they do on their own order, the live picture just shows what moves. Reason: it warns the people inside, so it is the commander's call.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md
+
+## P9.6.19
+Problem: Police dog with a camera
+Answer (solved): Police dog with a camera: Decided by us as a default the owner can change: Version one sends nothing into the house and asks no officer to. Reason: the set-up keeps our kit outside the garden wall; entry tools are a police decision.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P2.9.11
+Problem: Position accuracy each method needs
+Answer (solved): 20 m: position needs about 1 cm. With 3 and 10 mm error the 3-pattern removal leaves the copy at -46 and -43 dB west (-47 exact) and -34 and -33 front (-35 exact); walls shown hold up to 30 mm but false lines double near 20 mm on the west (simulated, G502, one draw for removal).
+Source named: sim/lab/raven_p2.py; docs/debate/agents/raven/p2_out.txt; docs/debate/agents/raven/now_out.txt

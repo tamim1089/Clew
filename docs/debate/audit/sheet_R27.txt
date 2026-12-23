@@ -1,0 +1,81 @@
+# Sheet R27: 16 rows
+
+## P3.3.12
+Problem: Random walk against straight walk
+Answer (solved): 20 m: a straight walk is wanted only for the average-over-places removal. Unknown wobble toward the house of 3 mm rms changes nothing; 30 mm lifts the west garden-wall copy left after removal from -42 to -35 dB; walls shown after removal move by 2.5 m at most (simulated, G502, wobble applied as one phase for all echoes, 1 draw).
+Source named: sim/lab/raven_p1.py; docs/debate/agents/raven/p1_out.txt
+
+## P8.3.1
+Problem: Reflection of doors, glass and furniture at one frequency
+Answer (solved): 20 m: the scored output (H_hollow) gives every sheet and block wall its reflection and passage at each tone; the 3.2 GHz values stay only in H, which is not scored (code read). So the 10 dB (3 cm door leaf) and 5 dB (chipboard) one-tone errors are not in scored results.
+Source named: sim/hollow.py (top text); sim/lab/crane_far_score.py, line reading H_hollow
+
+## P3.9.15
+Problem: Stop rule when the picture is good enough
+Answer (solved): Stop rule for walls: one walk along the side at 0.8 m steps (16 stops) gives 0.30 and 0.34 shown against 0.35 and 0.30 with 32 and 40 stops (simulated, G502), so stop at the end of the side.
+Source named: evidence: docs/debate/agents/lynx/now_out.txt, docs/debate/agents/lynx/results.txt
+
+## P3.5.18
+Problem: Two tones and their mix product
+Answer (ruled out): Two coded tones are not in the plan: one sender and one tone at a time, a full pass of 8 pairs in 0.32 s (calculated), so there is no mix product to make.
+Source named: evidence: docs/debate/agents/lynx/sums_out.txt, sim/lab/lynx_calc.py, docs/debate/agents/lynx/radio.md
+
+## P3.2.16
+Problem: Two officers at two heights
+Answer (ruled out): 20 m: a second officer at a second pole height adds no walls: 2.3 m alone shows 7.2 front and 11.1 west, 2.8 m alone 7.8 and 13.5, both together 7.0 and 12.9 m, false within 0.6 m (simulated, G502). Not tried: a drone height, or people.
+Source named: sim/lab/raven_places.py; docs/debate/agents/raven/places_out.txt
+
+## P3.9.20
+Problem: What happens when one unit fails
+Answer (solved): If one unit fails the places done per minute halve (found 0.44 to 0.19 and 0.78 to 0.44, simulated) and its side stays unsearched. The live screen already marks not searched places and names the unit that must walk again.
+Source named: evidence: app/live.html, docs/debate/agents/lynx/results.txt
+
+## P3.9.9
+Problem: One hour with units left behind
+Answer (ruled out): Leaving a unit an hour buys about 7 dB over 120 s when added in blocks (calculated), less than the 9 dB that moved found from 0.10 to 0.19, and people move within an hour.
+Source named: evidence: docs/debate/agents/lynx/sums_out.txt, docs/debate/agents/wolf/far.out, docs/debate/agents/lynx/results.txt
+
+## P3.10.10
+Problem: Budget of 5, 10, 20 minutes
+Answer (solved): Time budgets from 20 m: 2, 8, 16 minutes give standing found 0.10, 0.15, 0.19 for one unit and 0.16, 0.23, 0.29 for two opposite (calculated). 5, 10, 20 minutes lie on that flat curve.
+Source named: evidence: docs/debate/agents/wolf/far.out, docs/debate/agents/heron/items.md, (P11.9.1)
+
+## P4.1.15
+Problem: Wall between two doors, under 0.5 m
+Answer (ruled out): A short piece is not lost: the 0.35 m piece by a door is drawn in 3 of 4 lanes against 0.59 for long ground walls, though it echoes 9.5 dB less (calculated). The line also runs into the doorway, so piece and gap look alike. One piece.
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, docs/debate/agents/lynx/sums_out.txt, docs/prompt-99.md
+
+## P3.5.17
+Problem: Waveform that changes with each echo
+Answer (ruled out): Changing what is sent after an echo adds no energy: extra time on a quarter of the tones is worth the same as that time on all of them when the echo is even across tones (calculated); longer listening is P3.10.18.
+Source named: evidence: docs/debate/agents/lynx/sums_out.txt, sim/lab/lynx_places.py
+
+## P3.10.19
+Problem: When more places add nothing
+Answer (solved): No natural stopping point shows up to 16 minutes (standing found 0.10 to 0.19, calculated), so stop at the time limit and never write empty; say not found.
+Source named: evidence: docs/debate/agents/wolf/far.out, docs/debate/agents/heron/items.md, (P11.9.1)
+
+## P3.6.20
+Problem: Calibration of each antenna
+Answer (ruled out): Fixed errors of 5 degrees and 0.5 dB per antenna pair do not hurt walls: shown 0.36 and 0.30 against 0.35 and 0.30, wrong 0.24 and 0.23 against 0.21 and 0.23 (simulated, G502, 20 m). No per antenna calibration needed at that size.
+Source named: evidence: docs/debate/agents/lynx/redo_runs.txt, docs/research/audit/06_antenna-array.md
+
+## P3.9.13
+Problem: First rough picture in one minute
+Answer (solved): A one minute picture from 20 m finds at most about 0.10 of standing people: it has 3 dB less than the 2 minute run that found 0.10 (calculated). Show walls, and say people: not known.
+Source named: evidence: docs/debate/agents/lynx/sums_out.txt, docs/debate/agents/wolf/far.out, docs/debate/agents/lynx/results.txt
+
+## P4.2.12
+Problem: Shift between bands
+Answer (ruled out): No shift between bands: lines from 1.6 to 3.2 and 3.2 to 4.8 GHz differ by 0.0 cm median, 9 in 10 within 9 cm west and 6 cm front (224 and 93 pairs, simulated, G502, 20 m).
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, docs/debate/agents/lynx/now_out.txt, sim/lab/lynx_now.py
+
+## P3.10.16
+Problem: Place to separate the two floors
+Answer (ruled out): Two pole heights cannot separate floors by range: at 22 m a mark 3.0 m up differs by 1.0 cm between 2.3 and 2.8 m antennas, under the 4.7 cm cell (calculated). The floor comes from raising a unit to 4.5 m or more.
+Source named: evidence: docs/debate/agents/lynx/sums_out.txt, docs/handover/parts/people.md
+
+## P3.10.11
+Problem: Same places for people and walls
+Answer (solved): 16 stops instead of 32 or 40 show 0.30 and 0.34 against 0.35 and 0.30, wrong 0.15 and 0.22 (simulated, G502, 20 m); walls moved 1 m score 0.00. West loses a seventh, front loses nothing.
+Source named: evidence: docs/debate/agents/lynx/now_out.txt, sim/lab/lynx_now.py

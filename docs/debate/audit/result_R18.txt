@@ -1,0 +1,27 @@
+P9.10.2 | NOT ANSWERED | read crow items: the row it defers to (P9.10.29) is still "test", hint-then-listen not run at 20 m; crow_twopass.py uses old distances | keep as test, merged with P9.10.29
+P7.10.10 | RIGHT | owner words in OPEN.md; 5 by 5 table in ant/plan_tests_output.txt gives 6 to 198 and 3 of 5 | name plan_tests_output.txt, OPEN.md lacks the numbers
+P7.6.13 | RIGHT | aim_rerun.txt: wall removed median 0.86 dB, spread 2.90 dB |
+P4.11.16 | RIGHT | lines_off.txt and script match all eight values |
+P7.5.19 | RIGHT | aim_rerun.txt gap 0.80 dB west; bee_farattack.py blanks within 0.4 m |
+P11.9.4 | NOT ANSWERED | hardware.md has the Molex line, but also a needed cable of about 10 m, not priced or chosen; loss not calculated | add the 10 m cable and its loss
+P7.5.7 | RIGHT | ruled out by owner words, row is only about plans; the "match openings, test turned" part is an untested proposal | say not tested
+P1.5.17 | RIGHT | pile1_out.txt: 5 bodies, 4 numbers each = 20 |
+P1.5.14 | RIGHT | pile1_out.txt: 31 pieces x 3 = 93 |
+P7.5.6 | RIGHT | aim_rerun.txt ranks front 91 and 15, west 104 and 70 of 200 |
+P9.1.18 | NOT ANSWERED | named source is the answer itself; covers the key only, the car's own radios are not looked at | answer "car" too
+P7.10.2 | WRONG | text says never tried from 20 m; aim_rerun.txt has G502 front alone at 20 m: true plan rank 2 of 201 (1 m numbers match plan_tests_output.txt) | give the 20 m rank, say front-only did not fail that badly there (one house)
+P7.10.18 | WRONG | 1 m numbers match; "never from 20 m" is false: aim_rerun.txt has 20 m G502 picks and metres wrong (truth absent: 27.7 m drawn wrong west, 32.3 m front) | add 20 m figures
+P7.10.19 | RIGHT | plan_tests_output.txt: 0.13 to 0.38 s for 202 plans; no 20 m timing found | name that file
+P1.5.4 | WRONG | counts 12 and 18 match; "median end error 0.55 m" is in neither named source; the 22 end shortfalls in crane/far_sums.txt give median 0.50 m | write 0.50 m with that source and "walls with 0.8 m or more drawn", or show where 0.55 comes from
+P2.3.3 | WRONG | reran block solver (G502 outer, 0 deg): strongest past 0.6 m is -30.3 dB, not under -34 (-34 is past 0.75 m, fox/pile1_out.txt); past 1.2 m -46.9 dB; named sources lack the figure | "past 0.6 m up to -30 dB, past 1.2 m -47 dB"
+P7.10.6 | WRONG | text says at most 0.25 dB and never from 20 m; aim_rerun.txt at 20 m: one door closed +0.02 to +0.41 dB | give both
+P7.6.14 | RIGHT | plan_edits files: wall removed beats truth 62, 33, 45, 50, 62 %, at 1 m as stated |
+P7.9.17 | RIGHT | owner words in OPEN.md; "two searches" is in no source opened (OPEN.md lacks it) | drop it or list the searches
+P9.2.10 | TOO STRONG | 60 log10(22) = 80.5 dB is right, but no 1 m signal or noise floor is given, so "nothing to read" is not shown | add the absolute level against noise
+P1.10.9 | NOT ANSWERED | now_out.txt numbers match, but the row asks about drones and no drone height was tried | run or cite drone heights
+P4.7.7 | RIGHT | far_sums.txt: 0.0 m at 10.65 m, 0.9 m at 8.91 m on a true wall; scope stated |
+P4.5.11 | NOT ANSWERED | far_sums.txt numbers match; only a fixed 0.1 m per wall was compared, solving the delay together with positions was never run | keep as test
+P7.10.7 | RIGHT | plan_tests_output.txt medians 12, 1, 65, 10, 50; 100-rival draws not run at 20 m | name that file
+P4.6.7 | NOT ANSWERED | far_sums.txt: 0.0 m over stair, front only; raw map never searched for steps | search the raw map
+P9.2.9 | RIGHT | the reason holds by itself (cannot be called up); named mass/BRIEF.md has no word on lightning | drop that source
+P10.5.20 | RIGHT | far_people_12dbi.txt: 25 mW lying 0.00 to 0.08, sitting 0.11 to 0.32 |

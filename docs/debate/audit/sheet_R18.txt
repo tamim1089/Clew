@@ -1,0 +1,136 @@
+# Sheet R18: 27 rows
+
+## P9.10.2
+Problem: Dolphins
+Answer (ruled out): Same question as P9.10.29 (choose the next place from the last echo, then stay), so it is not a second idea to test; no dolphin source was opened. The calculated gain is in P9.10.27.
+Source named: evidence: sim/lab/crow_twopass.py
+
+## P7.10.10
+Problem: Radar data of another house
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: Another house's radar data does not point to that house: in the 5 by 5 table the plans rank 6 to 198 on other houses' data, and in 3 of 5 houses some other house's plan ranks better than the own one (simulated).
+Source named: OPEN.md
+
+## P7.6.13
+Problem: Rivals that differ by one wall
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: Plans one wall apart stay close: removing one wall changed the two-side score by a median 0.86 dB against 2.90 dB spread (simulated, aimed scans, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farplan2.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P4.11.16
+Problem: Which part is inference
+Answer (solved): The line rules add no wall: off, shown is 0.38 and 0.43 against 0.35 and 0.30, wrong 0.30 and 0.20 against 0.21 and 0.23 (G502 west and front, 20 m, simulated, one house).
+Source named: sim/lab/mole_lines_off.py and docs/debate/agents/mole/lines_off.txt
+
+## P7.5.19
+Problem: Radar must be able to say the plan is wrong
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: A plan score also cannot say 'none of these': with the picture blanked within 0.4 m of the facing inner walls a plan still wins, gap 0.80 dB (west) (simulated, aimed scans, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farattack.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P11.9.4
+Problem: Cables
+Answer (solved): Cable to buy: 1 m SMA to SMA, Molex 0732305316, USD 17.00 each, 5 pieces (price opened, source). The Mini-Circuits cable is no longer on the list. Its loss was not calculated.
+Source named: docs/hardware.md
+
+## P7.5.7
+Problem: Turned plan
+Answer (ruled out): No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: A turned plan changes which side the majlis door and windows are on, which the eye sees. Match the facade openings first, then the echoes; test on our villas turned by 90 degrees.
+Source named: docs/debate/NIGHT.md; sim/lab/bee_plan.py, docs/debate/agents/bee/plan_edits_G503_5.txt, plan_edits_G501_2.txt
+
+## P1.5.17
+Problem: Place and pose of each person
+Answer (solved): Unknowns for place and pose: 4 numbers per body (x, y, floor, pose), 20 for G502's 5 bodies (counted). This counts what must be found, not that it can be.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P1.5.14
+Problem: Size of each piece
+Answer (solved): Unknowns for size: 3 numbers per piece, 93 for G502's 31 pieces (counted). This counts what must be found, not that it can be.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P7.5.6
+Problem: Mirrored plan
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: the mirrored plans ranked 15th and 91st of 200 on the front and 70th and 104th on the west (simulated, aimed scans, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farplan.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P9.1.18
+Problem: Car key and car
+Answer (ruled out): A car key sends only when its button is pressed, so it cannot say whether people are in the house at the time of a scan
+Source named: evidence: docs/debate/agents/seal/items.md
+
+## P7.10.2
+Problem: Best plan by the facade only
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: Picking the plan from the front side alone fails: the true plan ranks 45, 6, 109, 60 and 107 of 202 in G501 to G505 (simulated).
+Source named: OPEN.md
+
+## P7.10.18
+Problem: Metres wrong after the match
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: Metres wrong after the match: 22.4, 0.0, 44.1, 27.6 and 36.8 m. A wrong pick draws more false wall than real wall (simulated).
+Source named: OPEN.md
+
+## P7.10.19
+Problem: Time per house
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: scoring 202 plans took 0.13 to 0.38 s on one laptop core after the side maps existed (measured).
+Source named: OPEN.md
+
+## P1.5.4
+Problem: Length of each inner wall
+Answer (solved): Unknowns for inner wall lengths: two ends per piece, 12 on the G502 ground floor and 18 upstairs (counted). On the aimed west and front scans the median end error was 0.55 m (simulated).
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P2.3.3
+Problem: Repeated bounces in the outer wall
+Answer (ruled out): 20 m: for the drawn G502 hollow block nothing past 0.6 m is over -34 dB, straight on, and the frozen rule draws nothing nearer than 1.2 m (calculated). This does not cover other blocks; that is P2.4.13.
+Source named: sim/lab/crane_far_v4.py; sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P7.10.6
+Problem: True plan with one door closed
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: Closing one doorway in the plan changes the fit by at most 0.25 dB, against 1 to 3 dB spread between plans. Plan matching can't say whether a door is open or shut (the fit skips doorway places).
+Source named: OPEN.md
+
+## P7.6.14
+Problem: Rivals from the same compound
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: no same-compound variants were run; as a stand-in, taking one wall away beat the true plan in 33 to 62 % of cases (simulated at 1 m).
+Source named: docs/debate/NIGHT.md; docs/debate/agents/bee/plan_edits_G503_5.txt
+
+## P7.9.17
+Problem: Time to get a plan at night
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: For the record: two searches found no night access to villa drawings (0 sources).
+Source named: OPEN.md
+
+## P9.2.10
+Problem: Mains field
+Answer (ruled out): 20 m: a body bending the 50 Hz field is a dipole effect that falls as 1/distance cubed, 81 dB weaker at 22 m than at 1 m (calculated): nothing to read from the stands
+Source named: evidence: sim/lab/seal_mass.py, docs/debate/agents/seal/mass_out.txt
+
+## P1.10.9
+Problem: Does a drone above the garden wall change it
+Answer (solved): 20 m: height from the poles changes the garden copy little: 2.8 m is 4 to 6 dB weaker than 2.3 m, and it stays over -32 dB in 70 to 85 % of wall-free lanes against 85 to 100 % (simulated, G502 west and front, aimed). Drone heights were not tried here.
+Source named: sim/lab/otter_now.py (docs/debate/agents/otter/now_out.txt)
+
+## P4.7.7
+Problem: Bedrooms with wardrobes
+Answer (solved): 20 m, aimed G502 west: the upstairs wardrobe at 10.65 m draws no line. The 0.9 m at the other wardrobe's 8.91 m has a true wall within 0.3 m, so no false wall from wardrobes (simulated, one house, pole rows).
+Source named: docs/debate/agents/crane/far_sums.txt
+
+## P4.5.11
+Problem: Solving the wall delay at the same time
+Answer (ruled out): 20 m west: the middle depth error is -0.18 m with no line in front and +0.03 and +0.05 m behind one and two. Adding 0.1 m per wall in front does not fit this (simulated, one house).
+Source named: docs/debate/agents/crane/far_sums.txt
+
+## P7.10.7
+Problem: 100 rivals from the same generator
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: With only 100 rivals from the same generator (20 draws), the median rank is 12, 1, 65, 10 and 50. Only G502 comes first (simulated).
+Source named: OPEN.md
+
+## P4.6.7
+Problem: Stairs
+Answer (ruled out): 20 m, aimed G502 front pole rows: no line is drawn over the stair (x 7.0 to 8.6 m), so the picture shows no step pattern to find stairs by. The raw map was not searched for steps (simulated, one house).
+Source named: docs/debate/agents/crane/far_sums.txt
+
+## P9.2.9
+Problem: Lightning
+Answer (ruled out): Lightning cannot be called up when an officer needs a scan, so no live picture can rest on it
+Source named: evidence: docs/debate/mass/BRIEF.md
+
+## P10.5.20
+Problem: Is it safe to rely on
+Answer (ruled out): 20 m: it is not safe to read empty as empty: at 25 mW a lying person is found at 0.00 to 0.08 and a sitting one at 0.11 to 0.32. Traced 20 m echoes, one set of 96 bodies, two units 8 min, 25 mW, not converged (simulated).
+Source named: evidence: docs/debate/agents/bat/far_people_12dbi.txt

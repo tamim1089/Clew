@@ -1,0 +1,141 @@
+# Sheet R39: 28 rows
+
+## P3.10.4
+Problem: Danger of standing there
+Answer (solved): Decided by us as a default the owner can change: The officer decides where it is safe to stand; the screen only suggests. Reason: the radar knows nothing of the threat.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md
+
+## P11.7.17
+Problem: Arabic and English
+Answer (solved): Decided by us as a default the owner can change: English first, Arabic before any police trial; leave room for right-to-left. Reason: UAE users, and the words are still changing. What is known: The page has no Arabic and no right-to-left layout. hex: must the first version be in both languages? Plan the top line for translation now.
+Source named: docs/debate/mass/hex_sort.txt; app/villa.html
+
+## P5.8.18
+Problem: Chance of its type
+Answer (solved): Decided by us as a default the owner can change: Show boxes without names, and a type chance only where a type has passed a held-out test; none shown as reached below 99 %. Reason: names were right for 30 of 184 pieces (simulated, faulty edges). What is known: Type was sure only for fridge (10 of 11) and small metal things (20 of 24), with faulty edges.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/doors_and_furniture.md
+
+## P11.7.18
+Problem: Turn by finger
+Answer (solved): Decided by us as a default the owner can change: Keep finger turn, zoom and one-tap reset as coded; check on a phone before a trial. Reason: already in the code, untried. What is known: needs people: reading_sheet.md, 30 minutes. Turning is set in the orbit control but no finger has tried it. Passes when an officer turns the house on a phone and finds the front again.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P3.9.11
+Problem: Time to set up
+Answer (solved): Decided by us as a default the owner can change: Two officers, one pole each, set up within 2 minutes (our target, not tried). Reason: two men are already the set-up.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/research/audit/HARDWARE_SPEC.md
+
+## P11.8.20
+Problem: Approval by the municipality for plans
+Answer (solved): Answered: No, do not ask the municipality for plans; the tool uses no drawing. What is known: Using municipality drawings is a separate track that hex has not opened (TEAM.md). Said where: owner 2026-12-23 06:47: "for the drawing no need".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P5.8.6
+Problem: Type
+Answer (solved): Decided by us as a default the owner can change: Show boxes without names, and a type chance only where a type has passed a held-out test; none shown as reached below 99 %. Reason: names were right for 30 of 184 pieces (simulated, faulty edges). What is known: Names were right for 30 of 184 pieces (simulated, faulty edges).
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/doors_and_furniture.md
+
+## P7.5.13
+Problem: Scale error
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: the outline is taken as known (to be taped, not measured by radar); a plan 5 % small cost 14.9 dB on the front, 5 % large 1.3 dB (simulated, aimed scans, G502).
+Source named: docs/debate/NIGHT.md; docs/debate/agents/bee/aim_rerun.txt
+
+## P7.4.8
+Problem: Utility company file
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: A utility file is not a drawing and no source was found that it holds a layout. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P11.2.11
+Problem: Terror attack
+Answer (solved): Decided by us as a default the owner can change: Terror attacks, embassies and palaces are out of scope for version one. Reason: metal and many moving people are untested. What is known: In a terror attack team movement and many people confuse marks, and NIJ notes team motion causes false signals.
+Source named: docs/debate/mass/hex_sort.txt; evidence: https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
+
+## P11.7.19
+Problem: Zoom
+Answer (solved): Decided by us as a default the owner can change: Keep finger turn, zoom and one-tap reset as coded; check on a phone before a trial. Reason: already in the code, untried. What is known: needs people: reading_sheet.md, 30 minutes. Zoom is on by default in code, untried on a phone. Passes when an officer zooms to one room and the labels stay readable.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P7.9.8
+Problem: Officer must not take a guess as measured
+Answer (solved): Answered: Keep guesses, drawn differently from measured walls and left out of the measured count. What is known: 20 m: a rule's guess may be read as a measured wall, and no line can be called measured while 21 to 23 % are wrong (simulated, one house). Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "sure and guessed marks drawn differently".
+Source named: docs/debate/mass/hex_sort.txt; README.md, 'Wall scores from 20 m'
+
+## P11.1.18
+Problem: Someone who abuses it
+Answer (solved): Decided by us as a default the owner can change: Sell only to named police or rescue bodies, with no consumer version; login, scan log, and a key that expires weekly (none built). Reason: a who-is-home radar invites abuse. What is known: A burglar or stalker could use a copy to learn who is home.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/research/one-side/F_product.md section 77
+
+## P5.5.19
+Problem: Camera through a window
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: A camera through an open curtain shows real doors. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; https://www.fireengineering.com/magazine/residential-primary-search-their-lives-depend-on-it/
+
+## P4.11.14
+Problem: What the last 4 % needs
+Answer (solved): Answered: No. The tool uses no drawing of the house. What is known: 20 m: waits for hex: may the tool use a drawing of the house? Not decided. Places behind metal, at corners and under doorways must show as not seen (not tested). Said where: owner 2026-12-23 06:47: "for the drawing no need".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/DECISIONS_FOR_HEX.md
+
+## P9.5.16
+Problem: Water flow in the meter
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: Water meter flow shows a tap or toilet used now, strong sign of an awake person (measured by others: water is sparse and weak alone). Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; evidence: https://escholarship.org/content/qt6rf7x5x9/qt6rf7x5x9.pdf
+
+## P5.5.15
+Problem: Swing direction rules
+Answer (solved): Decided by us as a default the owner can change: No house habits in version one, neither to draw nor to rank echoes. Reason: unmeasured in real UAE villas, and the owner wants only what the radar found. What is known: May the tool use house habits to rank unclear echoes (never to draw them), yes or no? Reading swing direction as bedroom or bathroom is one (US source).
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/things/answer.md
+
+## P5.5.4
+Problem: Air pressure change
+Answer (solved): Decided by us as a default the owner can change: Version one sends nothing into the house and asks no officer to. Reason: the set-up keeps our kit outside the garden wall; entry tools are a police decision. What is known: A door moving makes a pressure step inside.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/DECISIONS_FOR_HEX.md
+
+## P9.7.4
+Problem: Owner
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: The owner's drawing is out ("for the drawing no need"), but what he says aloud, such as the room count and who is inside, is not covered by those words. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; evidence: OPEN.md
+
+## P11.6.9
+Problem: Missing wall
+Answer (solved): Decided by us as a default the owner can change: Unproven walls dashed, unseen stretches hatched, with no faint look-alikes (not built). Reason: the officer must not read a guess as fact. What is known: needs people: reading_sheet.md, 30 minutes. Missed stretches show as dotted 'nothing seen' floor without hatching.
+Source named: docs/debate/mass/hex_sort.txt; app/live.html ; docs/pictures/live_view_20m_1440.png
+
+## P5.11.11
+Problem: Hidden objects left out or not
+Answer (solved): Answered: Hidden pieces stay in the count as misses; the hidden share is printed beside it. What is known: hex: do pieces with no echo at all (behind metal, table tops) stay in the count as misses? Bat says yes, and print the hidden share beside it. Said where: owner 22 Dec: "Keep these definitions as they are. A number below 99 % is reported as not reached".
+Source named: docs/debate/mass/hex_sort.txt; sim/lab/things_physics.py (run 2026-12-22 by Bat; material and face tables)
+
+## P6.11.18
+Problem: Knock, then watch what moves
+Answer (solved): Decided by us as a default the owner can change: The tool gives no prompt to knock, call or make noise; if they do on their own order, the live picture just shows what moves. Reason: it warns the people inside, so it is the commander's call. What is known: May officers knock on the house while the radar watches from 20 m? Touching by our kit is ruled out; knocking by officers is neither tested nor ruled out.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/debate/agents/TEAM.md
+
+## P11.5.5
+Problem: Long text
+Answer (solved): Decided by us as a default the owner can change: Remove method names, score lines, the developer fold and assumed floor tiles from the officer view (not built). Reason: nothing the officer needs for the next step. What is known: needs people: reading_sheet.md, 30 minutes. Fault: three lines of scores and caveats sit under the picture at 1440 px. Passes when they are gone and the officer can name people, floor and way in within 10 s.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P11.1.15
+Problem: Neighbours
+Answer (solved): Decided by us as a default the owner can change: Only the case team sees the picture, everything outside the warrant plot is cropped, and Clew announces nothing. Reason: least exposure; publicity is the police's call. What is known: The beam also reaches party walls and next villas.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/research/audit/19_field-ops.md B028
+
+## P11.8.17
+Problem: Misuse by stalkers
+Answer (solved): Decided by us as a default the owner can change: Sell only to named police or rescue bodies, with no consumer version; login, scan log, and a key that expires weekly (none built). Reason: a who-is-home radar invites abuse. What is known: A stalker could watch a bedroom through a wall; Cybercrime law article 44 punishes privacy breach with AED 150,000 to 500,000 (Gulf News).
+Source named: docs/debate/mass/hex_sort.txt; https://gulfnews.com/living-in-uae/ask-us/uae-up-to-dh500000-for-taking-someones-picture-without-permission-1.1604935039441
+
+## P3.4.9
+Problem: Markers stuck to the wall
+Answer (solved): Decided by us as a default the owner can change: No stickers or laser dots on the house. Reason: the team does not cross the garden wall.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/FAR.md
+
+## P5.6.18
+Problem: Outside stairs
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: Outside stairs are seen by a camera. Should the picture include them from a photo? Radar is not needed. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P11.8.9
+Problem: Who may see it
+Answer (solved): Decided by us as a default the owner can change: Only the case team sees the picture, everything outside the warrant plot is cropped, and Clew announces nothing. Reason: least exposure; publicity is the police's call. What is known: The page has no login; anyone with the file sees the inside of a home.
+Source named: docs/debate/mass/hex_sort.txt; app/villa.html

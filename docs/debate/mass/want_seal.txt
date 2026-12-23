@@ -1,0 +1,4 @@
+seed43 | G502 front, same settings as the base scan, SEED=43 | P8.8.13 P8.8.20 (also the noise floor for front_door_open) | walls shown and wrong share within 0.02 of the base | kill "one seed is enough" if either moves over 0.05
+rays16m | G502 front, NEON_RAYS=16000000 | P8.8.12 P8.9.2 | shown and wrong within 0.02 of the 8 million base | kill "8 million rays are enough" if either moves over 0.05
+front_door_open | G502 front | P8.7.16 | 3 m or more to the side of the door, the change from the base is within 6 dB of the seed43 change | kill "an opened door spoils subtraction elsewhere" if within 6 dB; it stands if over
+car_in_street | G502 front | P8.7.17 | shown drops by under 0.05 and wrong rises by under 0.05 (car is lower than the 1.96 m garden wall) | kill "a parked car does not hurt" if either moves 0.05 or more

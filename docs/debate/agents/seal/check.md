@@ -102,3 +102,4 @@ P9.10.12 | ok | re-read: set to test, the open window is stated.
 - P9.3.19 (sum): kill if a person's echo of compressor noise at 22 m, best case (open gap or pane, quiet night, 10 min adding up), stays under 10 dB over the noise.
 - P8.9.5 (stored G502 aimed west and front scans, crane_far_v4): kill if filling every second tone lowers walls shown or raises wrong share by more than 0.02. Control: all tones.
 - P9.5.10 (sum): kill if a person on the floor in shoes changes the ground resistance reading by under 0.1 % (meter repeatability, assumed). Control: bare wet feet must come out above it.
+- P8.9.3 (stored G502 aimed west and front, 07:12): kill if keeping every second place lowers walls shown or raises wrong share by more than 0.02. Control: all places.

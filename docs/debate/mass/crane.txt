@@ -1,0 +1,128 @@
+P4.3.1 | G502 at 1.0 m draws no line past a true wall end at 20 % wrong (simulated). Old scans drew two walls 5.4 m too far. Cut lines at crossing walls on G503; kill if over 1 m still runs past.
+P4.3.2 | The long wall shows 3.9 of 6.2 m (simulated): from the east the outer door blinds 1.5 m, from the west another wall stands in front of its end. Scan at an angle; kill if under half returns.
+P4.3.3 | A real doorway should cut the line. With rows under the 2.1 m door top, expect the line to stop at both jambs; kill if the doorway is under 8 dB below its wall.
+P4.3.4 | Cause found (simulated): rows at 2.0 and 2.3 m hear the wall above the 2.1 m door. Doorway is 5 to 6 dB below the wall at 2.0 m, 0 or less at 2.3 m. Cure to test: 0.5 to 1.5 m rows.
+P4.3.5 | 20 m: aimed G502 rule C shows about a third of the wall places on two faces (simulated, practice). No bare-room far scan, so end errors are not split. Score wall ends on unseen houses; kill if off by 0.3 m or more.
+P4.3.7 | Real pairs can be 0.6 to 0.9 m apart (closets in new villas), and lines merge only within 0.35 m. Score such a pair on G506 or later; kill if one line comes out.
+P4.3.8 | In the picture the wall at 11.34 m comes out in two pieces, at 11.2 and 11.46 m depth (simulated). Join pieces within 0.3 m that touch end to end; kill if it adds wrong metres.
+P4.3.9 | With the yard present, mirrored garden and neighbour walls run along whole sides (simulated). Without the yard none does. Test the screen scan; kill if a full-length line survives.
+P4.3.11 | On G502 with the yard gone, the 1.2 m of wrong marks are all in doorways or 0.15 m off (simulated): none crosses a room. Repeat on G503 to G505; kill if a room line appears.
+P4.3.12 | G502 has no columns in the model. Add a 25 cm concrete column in front of an inner wall and measure the missing length; kill the worry if under 0.3 m.
+P4.3.13 | Walls that meet the facade run front to back and are read from east and west; the first one shows from 0.0 m (simulated, one wall). Walls along the facade need front and back scans at 1.0 m.
+P4.3.14 | End shortfalls on three walls are 0.0 to 0.3 m, except the hidden 3.7 m (simulated). The last 0.5 m at each corner is never scored. Extend the walk past the corner and rescore.
+P4.3.16 | Snap a line end to a crossing wall when within 0.5 m, as a price not a rule. Test on G503 lines; kill if it adds more wrong metres than shown metres.
+P4.3.17 | No double line on G502: 0 places with two marks 0.2 to 0.5 m apart (simulated, 10 cm walls). A 20 cm real wall has faces about 0.4 m apart in echo delay. Trace one; kill if two lines appear.
+P4.3.18 | Table tops are flat and level, so from antennas beside them they return little. Compare rows 0.5 to 1.5 m with and without furniture; kill if no new line sits at the dining table.
+P4.3.19 | A sofa back is upright foam and cloth, expected weak. Check the furnished low-row scan for a line at long_sofa's depth; kill if it stays under the wall limit.
+P4.3.20 | Kitchen units and fridge are upright and partly metal, so expect a false line there. Score marks within 0.3 m of them; a second antenna height above 2.2 m should lose the line.
+P4.4.1 | 20 m: depth peaks held over 0.8 m show about a third of wall places with about a fifth of lines wrong on aimed G502 (simulated, limit chosen there); the unseen G503 front failed. Pass 0.3 shown, 0.3 wrong on unseen houses.
+P4.4.2 | A line must be at least 0.8 m along the row today. Score 0.4, 0.8 and 1.2 m runs on G503; kill the longer run if short walls drop more than wrong metres.
+P4.4.3 | A plain check for a second echo 0.1 to 0.2 m away changed nothing (0.76 and 0.19, simulated). A fit of two faces with hollow block delay is untried; kill if wrong metres do not fall.
+P4.4.4 | 1 to 3 cm of tile and mortar add 2.4 to 6 cm of echo depth, about one 4.7 cm depth cell, so a third peak is unlikely to separate (calculated, rough). Trace one tiled wall; kill if peaks merge.
+P4.4.5 | 20 m: no jamb fit was run. A fixed limit and 0.8 m runs cannot place a jamb. Fit the edge curve on a far scan with 4 MHz tones; kill if the error stays over 0.2 m.
+P4.4.6 | 20 m: not run (status: no 20 m number). The 1 m fit failed on the east side only, which hears almost nothing, so the method is not ruled out. Fit the wall model to the aimed west scan; kill if walls add under 3 dB.
+P4.4.7 | Sparse solve is reported to work in simulation and lab (Lagunas and others, summary only). Not run on our scans. Kill if it shows no more than 0.76 on G502 at 20 % wrong.
+P4.4.8 | 20 m: not run far out; no 20 m number exists (status: not run). Run echo families with the outer wall inside on the aimed G502 scans; kill if second walls found stay under 0.5.
+P4.4.9 | A full wave fit needs echo phase right to millimetres, the fault that sank the family fit. Try it only on one made-up wall pair with 5 mm error; kill if the second wall is lost.
+P4.4.10 | 20 m: not run (status: no 20 m number). Echo families failed on the 1 m east side only; the west side was not tried. Run them on the aimed G502 west scan; kill if wrong depths reach the true walls' level.
+P4.4.11 | 20 m: summing over 0.5 m of walk is what the maps do (about a third shown, simulated); one place alone was not run. Refocus with a one-bin sum; kill if it shows as much.
+P4.4.12 | 20 m: at the full band's limit, the low half shows about a tenth of west walls with most lines wrong, against about a third on the full band (simulated); no half got its own limit, so half bands are not ruled out.
+P4.4.14 | 20 m: summing length was not varied; only the 0.5 m box was run (about a third shown, simulated). Run 1, 3 and 5 places; kill if one place does as well.
+P4.4.16 | 20 m: not run. Compare the deeper line's level on both sides of a near wall end on a far scan; kill if the step is under 3 dB.
+P4.4.17 | 20 m: counting walls by the delay of sending through G502 failed: 29, 42, 56 cm for 1, 2, 3 walls, only 0.6 and 0.5 spreads apart (simulated, one house, 1 to 2 GHz, far side sender). Not run from 20 m.
+P4.4.18 | 20 m: loss through the house gave -9.4, -18.6, -24.1 dB for 1, 2, 3 walls, 1.5 and 0.8 spreads apart where 2 were needed (simulated, senders at the plot wall). Not run from 20 m.
+P4.4.19 | 20 m: not testable with what exists: pole rows 2.3 and 2.8 m are both above the 2.1 m door top (from the villa plan) and there is no low-row far file. Kill if a doorway in a low-row file drops under 8 dB.
+P4.4.20 | 20 m: crossed polarisation is 84 dB under the normal one for flat walls (simulated); it scored 0.51 at 20 % wrong at 1 m until a -45 dB leak took it to 0.00. HH minus VV (13 to 29 dB) is untried; test it far out.
+P4.5.1 | 20 m: west and front each show about a third of their walls (simulated, aimed G502); there is no east file, so what a second opposite side adds is not known. Scan east; keep the join only if it adds walls.
+P4.5.2 | Walls along the other direction need front and back scans at 1.0 m without the yard. Expect 0.5 to 0.8 shown at 20 % wrong; kill if under 0.3 on G502.
+P4.5.3 | The long wall shows 3.9 m from each side and the back wall 2.4 m from each, although one is 13 m away on one side (simulated). Make faces confirm each other on G503; kill if wrong metres do not fall.
+P4.5.4 | 20 m: each aimed face hears its own near walls, about a third on the west and on the front (simulated). No east file, so one-sided walls are not counted. Keep one-sided marks meanwhile.
+P4.5.5 | 20 m: no opposite pair exists, and Bee found 20 m of free ground is normal on the street side only, so agreement of two sides may never be there. Test on an east far file if one is made.
+P4.5.6 | 20 m: not measured: a gain tilt needs two opposite sides 20 m out. A corner or open plot has them; a street front usually does not (Bee's finding). Kill if opposite-side files show no level step.
+P4.5.7 | Weight each mark by how many drawn walls stand in front of it. Test on G502 lines from west and east; kill if shown at 1 % wrong does not rise above 0.19.
+P4.5.8 | 20 m: rule C drops the strips at 1 and 2 garden depths (tape measure). The 0.00 of true walls there only says G502 has none; on another house a wall in the strip is lost. Count lost walls on unseen houses.
+P4.5.9 | Both sides are written in metres from the west wall, the opposite side mirrored. Forgetting to mirror drops shown from about three quarters to about a half in the 1.0 m scans (simulated). No two opposite sides were scanned from 20 m yet; the back side scan would settle it.
+P4.5.10 | A shift along the walk of 0.3 m costs 0.10 shown; 0.1 to 0.3 m in depth costs nothing at 20 % wrong (simulated). Fit one offset per side on corner echoes; kill if error stays over 0.2 m.
+P4.5.11 | Marks behind sit 0.12 to 0.15 m too deep (11.46 against 11.34, 13.50 against 13.37 m), the delay of walls crossed. Add 0.1 m per drawn wall in front; kill if tolerance hits do not rise.
+P4.5.12 | 20 m: at 1 m a mirrored side cost about three quarters to a half of walls shown (simulated); not rerun at 20 m, and the check of the side label against the outer door is not built. Build it and feed it a mirrored file.
+P4.5.14 | 20 m: through sending as a judge of walls kept 0.15 of true walls where 0.50 was required, with near-house geometry only (simulated). Not run from 20 m.
+P4.5.15 | A corner of the house is seen by two walks. Check that the wall nearest the back corner of G502 gets the same depth from both; kill if they differ over 0.2 m.
+P4.5.16 | Stronger of two beats the mean at 20 % wrong (0.76 against 0.70) and loses at 1 % (0.19 against 0.45), simulated. A learned chance per side needs many villas; kill if G503 ranks them otherwise.
+P4.5.17 | Both sides look through the same outer wall type and the same model, so their errors may repeat. Count wrong marks within 0.3 m from both sides on G503; kill the worry if near zero.
+P4.5.18 | 20 m: the two aimed faces together show about a third of wall places with about a fifth of lines wrong (simulated, practice). The one unseen face, G503 front, failed: under a fifth shown, most lines wrong.
+P4.5.19 | 20 m: not run. The far scans have the neighbour removed. Add a neighbour between radar and garden wall or behind the house; kill if its copies show as walls.
+P4.6.2 | No furnished 1.0 m scan is home. Compare G502 rows with and without table and chairs; kill the worry if shown walls drop under 0.05.
+P4.6.3 | Kitchens put metal and tile on a wall face, which can hide what is behind. Trace G502 with its kitchen units; kill if the wall behind the kitchen keeps its marks.
+P4.6.4 | A majlis door in the outer wall blinds a strip of about 1.5 m along that side, as the east door does on G502. Scan the strip at an angle; kill if the wall behind stays hidden.
+P4.6.5 | No test villa has a garage with its large metal door. Add one to the generator; expect nothing behind the closed door and mark it 'not looked'.
+P4.6.6 | A maid room is small, with walls 1 to 2 m apart. Score pairs under 1.7 m on a villa that has one; old results found 0 of 9 m of corridor pairs.
+P4.6.7 | Stairs run front to back in G502, so east and west see them side on only. Test a front scan for the step pattern; kill if no rising row of echoes shows.
+P4.6.8 | Few walls means more ways to invent one. Score a villa with the inner walls removed at 1.0 m; kill the limit if it draws over 1 m of wall there.
+P4.6.10 | Porch columns are narrow and in front of the wall. Add two 30 cm columns to G502; kill the worry if the line behind them keeps its length within 0.3 m.
+P4.6.11 | A wet tiled bathroom beside the entrance stacks tile, pipes and mirror. Score the wall behind a bathroom on a G506 type villa; kill if it shows like a dry wall.
+P4.6.12 | Boxes under the stairs add small echoes, not a flat face over 0.8 m. Check the furnished scan near x 7 to 8.6 m; kill the worry if no line appears there.
+P4.6.13 | A metal electric board is flat and loud and could pass as a short wall. Add a 0.8 m board; kill if the 0.8 m run rule drops it at both heights.
+P4.6.14 | A metal lift shaft lets nothing through, so everything straight behind it must be drawn 'not looked'. Add one and count false lines from its echo.
+P4.6.15 | In the made-up G502 only 2 of 9 upper walls have a wall under them (simulated villa, no structural design), so it cannot say which real walls carry the floor. Count this on real villa drawings.
+P4.6.17 | A car is a large metal body; a garage with a car hides what lies behind. The model has a 'behind_car' item. Compare with and without; count lost wall metres.
+P4.6.19 | Rugs lie flat and cushions are small, so neither should make an upright line. Check the furnished low-row scan; kill the worry if no new line over 0.8 m appears.
+P4.6.20 | 20 m: outer doors blind about 1.7 m of walk on the G502 front and none on the west, taken from the villa plan and not checked on a far scan. Mark it 'not looked'; check the strip on a far scan with the door shut and open.
+P4.7.1 | 20 m: aimed pole rows call 8.2 m of west lines upstairs, 0.82 of them on an upstairs wall (0.17 of upstairs places); the front gives 0.2 m, none on a wall (simulated, G502).
+P4.7.3 | 20 m: between the 2.3 and 2.8 m rows, about seven in ten right lines repeat and about half of wrong lines do (simulated, aimed G502). Wrong lines do not all move, and nothing shows they are ceiling folds. Trace with the ground-floor ceiling removed.
+P4.7.4 | 20 m: drone rows 4.5 and 6.0 m show about a quarter of upstairs wall places, about four in five of their lines on an upstairs wall (simulated, G502 west, old trace without aimed rays). Around the 0.3 kill line; rerun aimed.
+P4.7.6 | No test villa has a balcony. A balcony slab and rail stand in front of the upper wall and doors. Add one to the generator; kill the worry if walls behind keep 0.8 of their length.
+P4.7.7 | Wardrobes upstairs stand flat against walls and can pass as walls. G502 has two; score marks at their depth in the upper scan, kill if none stands 0.3 m off a true wall.
+P4.7.8 | Bathrooms stacked over each other put tile and pipes at the same place on both floors. Judge each floor from its own antenna height; kill if bath walls show under half.
+P4.7.9 | Middle walls sit behind another wall from both sides and were the weakest in old scans. Score them alone in the 4.0/4.3 m scan; kill the upper plan if under 0.3 show.
+P4.7.10 | Over the stair hole there is no slab, so lower echoes reach upper antennas there. Check for extra lines between x 7.0 and 8.6 m; kill the worry if none appear.
+P4.7.11 | Beams 0.3 to 0.7 m deep under each slab echo at their own height and can fake a wall near floor level. Keep antennas 1 m from the slab line and compare two heights.
+P4.7.13 | 20 m: a ground floor wall sends no square-on echo to 4.5 or 6 m antennas (geometry), but their ray to 1 m height still enters the facade at about 2 m, so corner and edge echoes are not ruled out. Trace one ground wall seen from drone rows.
+P4.7.14 | 20 m: slab-edge depths calculated at 1.0 m are void; from 22 m the slant is about 5 degrees at 4 m up (calculated). Compare two heights on a drone file; kill if marks there do not move.
+P4.7.17 | Water tanks and air conditioners on the roof matter only if we look down. From a side mast they sit above the walls; add them and check that no line appears under 7 m.
+P4.7.19 | 20 m: upstairs walls rise above the drawing limit in the drone file: about a quarter of 30 m shown (simulated, old trace without aimed rays). The 19 to 44 dB noise margin is calculated, not checked with noise on.
+P4.7.20 | No sound upper-floor scan is home yet. Rows 4.0/4.3 and 5.9/6.2 m are queued with Hawk's sealed guess of 0.60 and 0.50 shown at 20 % wrong; kill under 0.35.
+P4.8.1 | 20 m: a mark is a depth peak above -32 dB held 0.8 m; aimed G502 gives lines of which about a fifth are wrong (simulated, limit chosen on G502). It failed on the unseen G503 front, so it is not a solved way to draw walls.
+P4.8.2 | Rooms need closed loops, and we have lines in one direction only at 1.0 m. Add front and back, then close loops; kill if fewer than half of G502 rooms close.
+P4.8.3 | Every test villa is drawn square, so right angles cost nothing there and prove nothing. Turn one wall 10 degrees and see whether it still shows; kill the rule if it vanishes.
+P4.8.6 | Our generator assumes corridors of 1.0 to 1.5 m (CORRIDOR, marked assumed), so a corridor rule should allow 1.0 m. Measure corridor widths on real new villa plans before fixing it.
+P4.8.7 | Every room has a door, but our doorway marks are unreliable at 2.0 m rows. Use the rule only after low rows give doorways; kill if it opens doors where none are.
+P4.8.8 | A room with no way in points to a missed door. Flag it for the officer instead of inventing one; test how often the flag is right on G501 to G505.
+P4.8.9 | Outer walls are 20 cm and inner 10 cm in the model; real inner walls may be 20 cm block. A second-face check changed nothing (simulated). Fit both faces; kill if thickness error exceeds 5 cm.
+P4.8.10 | Draw rooms as points and shared walls as links, so the officer sees what connects. Needs both wall directions; test on G502 and count wrong links, kill if over 1 in 5.
+P4.8.11 | Choosing a whole plan from 202 put the true one first on G502 by only 0.2 dB, and 21st to 128th on four other villas. A shortest-description chooser must beat that.
+P4.8.12 | Since the echoes cannot yet separate plans (Bee: one removed wall often scores better), keep the three best and show walls they agree on. Kill if agreed walls are no more often right.
+P4.8.13 | A learned chance per 0.5 m piece exists but scattered from 0.00 to 0.2 shown between training draws. Calibrate on new villas; kill if '90 %' pieces are right under 8 in 10.
+P4.8.14 | A limit set on one half of the walk gives 0.58 shown at 0.09 wrong on the other, the reverse gives 0.98 at 0.51 (simulated). Set sure and likely on G502, freeze, score G503.
+P4.8.15 | 20 m: no echo is not proof of no wall: rule C shows only about a third of wall places on the aimed G502 scans (simulated). Outer-shell removal was not run far out. Draw silence as unknown.
+P4.8.16 | 20 m: not checked from 20 m whether places behind outer doors and past the walk ends are never heard; we should hatch them as not looked. Score walls behind a door on a far scan with and without it.
+P4.8.17 | Redraw after each side and keep what changed visible, so an officer sees a line appear or go. Test on the four-side order; kill if more than 1 in 5 sure lines later vanishes.
+P4.8.19 | The stair hole in the slab places the stairs on both floors. It was not found from any echo yet; test a front scan for steps, kill if no rising pattern.
+P4.9.1 | 20 m: the hand rule shows about a third of wall places with about a fifth of lines wrong on G502 (simulated, limit chosen there); on the unseen G503 front most lines are wrong. It does not yet carry to another house.
+P4.9.2 | 20 m: the six-input learned rule was not run far out; no 20 m number exists (status: not run). Rule C failed its unseen face, so this is now due: run once on unseen far files; kill if wrong exceeds 0.30.
+P4.9.3 | 20 m: the boosted-tree score was not run far out; no 20 m number exists (status: not run). Same test as the six-input rule, on far files it never saw.
+P4.9.4 | A network on the raw echo is not in the list of tried methods. With one or two sound villas it would learn them by heart. Train after 20 sound villas; kill if moved walls score alike.
+P4.9.5 | A network that cleans a drawn plan can invent walls that look normal. Train on plans only, test on G503; kill if it draws walls where the echo map is empty.
+P4.9.6 | A net that takes all four sides at once needs four sound sides for many villas; we have them for few. Start with the trees' inputs; kill if it loses to 'stronger of two'.
+P4.9.7 | Physics inside the learner needs millimetre phase, which sank the family fit. Try learning a correction per echo family on one made-up pair; kill if the second wall stays hidden.
+P4.9.10 | Labels from a traced shell beat wrong places 0.77 of the time against 0.74 for loudness alone (G502, simulated). Kill unless a second villa gives over 0.85.
+P4.9.11 | Short walls and odd angles are few in the training villas. Weight them up and watch the short-wall score (0.88 on 2.5 m today, simulated); kill if wrong metres rise.
+P4.9.12 | The score counts metres shown at a fixed wrong share, the trees learn single 0.5 m pieces. Train on the share directly; kill if 1 % wrong does not gain 0.05 on G503.
+P4.9.13 | 20 m: with 5 mm position error put into the echo phase, rule C still shows about a third of walls with about a fifth of lines wrong (simulated, 3 draws). Slow drift along the walk was not tried; kill if it loses a third of that.
+P4.9.14 | Trace the same villa with two ray settings and train on both. A second seed already changed found places 0.85 to 0.79 (G503 back, simulated).
+P4.9.15 | Inner walls in the scored scans are one hollow block type; real houses use 10 and 20 cm, gypsum and concrete. Draw them at random in training; kill if each type scores under 0.5.
+P4.9.16 | 20 m: it shows again: about a third of walls shown on G502, where the limit was chosen, against under a fifth with most lines wrong on the unseen G503 front (simulated). The cause is not isolated.
+P4.9.17 | The limit moves: set on one half of the G502 walk it is 40, on the other 29.5, giving 0.09 or 0.51 wrong (simulated). Try a limit tied to each house's own noise floor; kill if wrong stays over 0.2.
+P4.9.18 | 20 m: made-up noise of the size two tracer runs differ by leaves G502 at about a third shown and a fifth to a quarter wrong (simulated, 5 draws), which stands in for seeds but is not one. Trace one face twice with new seeds.
+P4.9.19 | 20 m: no 20 m number: the old learned rule's inputs were made at 1 m (status: not run). Its 1 m score says nothing here; rebuild the inputs from far files or drop it.
+P4.9.20 | Not run and must not be yet: G401 to G440 stay closed until a rule with a frozen limit passes on new practice villas. Kill line: over 1 % wrong or under the promised share.
+P4.10.3 | Random echo with no house draws 0.0 m at the same limit (simulated). A real house without inner walls at 1.0 m is not scanned; run it, kill the score if over 1 m is drawn.
+P4.10.4 | 20 m: weak control: with places along the walk shuffled 20 times, about a quarter west and a sixth front still show, against about a third (simulated, aimed). Depth alone gives much of the shown share.
+P4.10.5 | 20 m: the average plan drawn without radar was not rebuilt against both floors; the radar's own figure to beat is about a third shown (simulated). Kill the radar claim if the average plan reaches that with a fifth wrong.
+P4.10.7 | 20 m: rule C blanks 1 and 2 garden depths, and G502 has no true wall there, so its 0.00 is circular. It says nothing about copies or walls on another house; count on unseen houses.
+P4.10.11 | Only G502 is scanned at 1.0 m, so the 0.76 is one villa. Scan G503 to G505 the same way with the limit frozen; kill the claim if the mean falls under 0.5.
+P4.10.13 | 20 m: aimed G502 shows about 0.3 to 0.4 of wall places in every 2 m depth step from 4 to 14 m behind the face (simulated, practice). Repeat on unseen houses; kill deep walls under 0.3.
+P4.10.14 | All inner walls in the scan are one block type, so there is no score per material yet. Scan one villa with gypsum and concrete inner walls and score each.
+P4.10.16 | 20 m: there is no independent second program: Raven's rule gives the same 12.9 of 36.9 m west, but it scores through my crane_far_v3.py, so that agreement proves nothing (simulated). Write a scorer from the scan files alone; kill any number that differs by over 0.02.
+P4.10.17 | 20 m: no second scorer written from the scan files alone exists; Raven's rule scores through my code. A person or a fresh program writes one; kill any number that differs by over 0.02.
+P4.10.18 | Today's score picks its limit using the true plan, which flatters it: half-walk transfer gives 0.58 at 0.09 wrong or 0.98 at 0.51. Freeze the limit 33 on G502 and score G503; kill if over 0.2 wrong.
+P4.10.19 | 20 m: no five ray trace seeds far out (status: not run); antenna position draws are not seeds. Trace one face five times and report the spread of shown and wrong.

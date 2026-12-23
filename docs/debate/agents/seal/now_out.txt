@@ -35,3 +35,21 @@ wrong 0.66 of 55.1 m
 125 Hz: echo under direct sound, block 86 dB, closed 4 mm pane 30 dB
 500 Hz: echo under direct sound, block 110 dB, closed 4 mm pane 54 dB
 1000 Hz: echo under direct sound, block 122 dB, closed 4 mm pane 66 dB
+## west half
+  both floors: SHOWN 0.36 of all 36.9 m (0.36 of the 36.9 m looked at), wrong 0.22 of 17.7 m | walls moved 1.0 m 0.00, 2.5 m 0.06 | walls cut: 9.9 m drawn
+  lines called ground: 7.8 m, 0.53 of them on a wall of that floor, 0.37 of that floor's wall places shown
+  lines called upstairs: 6.0 m, 0.73 of them on a wall of that floor, 0.14 of that floor's wall places shown
+places 1156 -> 632 rows 144
+places 158 -> 89 rows 36
+places 2232 -> 1156 rows 144
+places 289 -> 158 rows 36
+wrong 0.22 of 17.7 m
+## front half
+  both floors: SHOWN 0.35 of all 23.7 m (0.35 of the 23.7 m looked at), wrong 0.24 of 11.0 m | walls moved 1.0 m 0.00, 2.5 m 0.00 | walls cut: 0.8 m drawn
+  lines called ground: 4.6 m, 0.85 of them on a wall of that floor, 0.27 of that floor's wall places shown
+  lines called upstairs: 4.4 m, 0.59 of them on a wall of that floor, 0.16 of that floor's wall places shown
+places 1452 -> 764 rows 144
+places 191 -> 104 rows 36
+places 2836 -> 1452 rows 144
+places 363 -> 191 rows 36
+wrong 0.24 of 11.0 m

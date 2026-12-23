@@ -1,0 +1,81 @@
+# Sheet R29: 16 rows
+
+## P3.5.14
+Problem: Tones where the outer wall is nearly transparent
+Answer (ruled out): Picking tones the outer wall passes best gains 0.3 dB at most: measured US block loses 14.7 to 15.0 dB from 3 to 8 GHz (NIST, quoted in our audit).
+Source named: evidence: docs/research/audit/03_materials-em.md
+
+## P3.6.14
+Problem: Side lobe level
+Answer (ruled out): Element side lobes do not set how a wall spills sideways from 20 m: a place 1 m aside is 2.6 degrees off (calculated), inside the main beam, where -10 and -20 dB side lobe patterns are alike.
+Source named: evidence: docs/research/audit/06_antenna-array.md
+
+## P3.8.15
+Problem: Two of our own units disturbing each other
+Answer (solved): Two units in random tone order meet on about 1 tone in 401 (calculated). Send that step again, which costs 0.25 % of the time, and leave no hole, because random holes ruin walls (P3.5.7).
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, docs/debate/agents/lynx/results.txt
+
+## P3.5.4
+Problem: 5 to 8 GHz for fine shape
+Answer (ruled out): Adding 5 to 8 GHz is not needed: 1.6 to 4.8 already has a 4.7 cm depth cell against the 20 cm the score allows, and 8 GHz returns 8.5 dB less than 3 GHz at the same antenna gain (calculated).
+Source named: evidence: docs/debate/agents/lynx/sums_out.txt, https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/UWB-and-SRD-Regulations-50.ashx
+
+## P3.5.20
+Problem: Time reversal of the measured echo
+Answer (ruled out): Time reversal in the computer with only the outer wall known is the same sum as the matched filter we already use (theory); a focus through the inside needs the walls we are looking for.
+Source named: evidence: sim/lab/claude_p2_fdtd.py
+
+## P4.2.1
+Problem: Delay in the outer wall
+Answer (solved): Aimed 20 m scans read marks 2 to 6 cm near after the extra 15 cm shift, so the block face draws 9 to 13 cm deep (simulated, G502); the echo chain sum gave 10.5 cm. Two routes agree. Other block types need their own number.
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, docs/debate/agents/otter/otter_delay_out.txt, docs/debate/agents/otter/real_yard.md
+
+## P4.2.14
+Problem: Doorway shifts the visible part
+Answer (solved): A doorway does not cost the wall ends consistently (within 0.5 m of a door 10 of 15 against 73 of 97 west, 13 of 14 against 57 of 131 front, ground). The fault is that lines fill the opening: 10 of 10 and 14 of 19 lanes (simulated).
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, docs/agents/2026-12-22/doors_furniture.md
+
+## P3.10.5
+Problem: Places that split two rival plans
+Answer (ruled out): Choosing a place by two rival floor plans needs guessed walls; the owner said of drawings: "for the drawing no need", and chooser lists gave no steady gain over an even walk (simulated).
+Source named: evidence: sim/lab/claude_p2_score.py
+
+## P3.7.17
+Problem: Loss map through the house
+Answer (ruled out): A loss map cannot count walls: -9.4, -18.6, -24.1 dB for one, two, three walls with spreads of 4.3 to 6.5 dB, so neighbours overlap (simulated in 2D, METHOD 6). Not run from 20 m, where the path inside is no shorter.
+Source named: evidence: docs/agents/2026-12-22/walls.md, sim/lab/cross6.py
+
+## P3.7.2
+Problem: Two officers on neighbouring sides
+Answer (solved): Neighbouring sides from 20 m, garden wall included: standing found 0.13, 0.20, 0.26 at 2, 8, 16 min; opposite sides 0.16, 0.23, 0.29; one unit 0.10, 0.15, 0.19 (calculated, wall loss guessed). Opposite beats neighbouring.
+Source named: evidence: docs/debate/agents/wolf/far.out, docs/debate/agents/lynx/split.md
+
+## P2.10.16
+Problem: Count of false metres before and after, same true metres
+Answer (solved): 20 m count, under 6 m deep, same true metres: at -32 dB only G503 front had false walls, 13.7 m before and 4.2 m after removing 3 patterns (6.4 m true both); at -40 dB false goes 19.8, 9.7, 25.0, 21.2 to 1.6, 0.5, 6.8, 2.5 m on four files (simulated, G502 and G503).
+Source named: docs/debate/agents/raven/remove_far.md
+
+## P3.9.7
+Problem: Averaging while walking
+Answer (solved): Walls: a walk with 10 to 30 mm position error per stop keeps shown 0.30 to 0.38, wrong 0.20 to 0.30; 3 cm fresh per reading raises wrong to 0.46 (simulated). People: movement is removed only up to about 1 mm, so stand still to listen.
+Source named: evidence: docs/debate/agents/lynx/pos20_out.txt, docs/handover/parts/people.md, docs/debate/agents/lynx/hand_held.md
+
+## P3.9.6
+Problem: Averaging in time
+Answer (ruled out): Longer listening does not rescue sitting people from 20 m: 0.00 at 2 minutes, 0.02 at 8, 0.03 at 16 for one unit (calculated, garden wall loss guessed), a rise far under 0.1.
+Source named: evidence: docs/debate/agents/wolf/far.out, docs/debate/agents/people/paper.md
+
+## P3.10.6
+Problem: Places that test one suspected false echo
+Answer (solved): Mirror copies from 20 m are removed by rule: dropping marks at one and two garden depths takes wrong from 0.50 to 0.21 west and 0.67 to 0.23 front with shown unchanged within 0.02 (simulated, G502).
+Source named: evidence: docs/debate/agents/lynx/redo_runs.txt, docs/handover/parts/people.md
+
+## P3.10.1
+Problem: Map of what is still unknown
+Answer (solved): The screen already carries the map of what is unknown: not searched and unseen places are drawn apart from empty ones, and old marks turn red with the unit that must walk again.
+Source named: evidence: app/live.html, sim/lab/lynx_places.py
+
+## P3.2.7
+Problem: Above the roof looking down
+Answer (ruled out): 20 m: from above the roof the walls are seen edge on: an upright flat face mirrors a downward ray onward and down, not back, so walls give no mirror echo from above their top (geometry). People under two slabs from above are not looked at. A drone beside the house is a different row.
+Source named: sum checked in docs/debate/agents/raven/paper.md

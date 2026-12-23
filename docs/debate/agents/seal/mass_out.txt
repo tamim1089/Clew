@@ -1,0 +1,12 @@
+P9.2.10 body field change, dipole 1/r^3, 1 m to 22 m: 81 dB weaker
+P9.5.6 steel, moment 100 A m2 (assumed, generous), at 22 m: 1.9 nT
+P9.5.8/9 detail of size 2 m seen from 22 m changes a quasi-static field by about (s/r)^2 = 0.826 %
+P9.5.8/9 detail of size 0.1 m seen from 22 m changes a quasi-static field by about (s/r)^2 = 0.002 %
+P9.5.10 foot voltage share 6.2e-06, resistance change at most 6.4e-10 %
+P8.9.15 half: spacing of numbers at 250 ns is 0.125 ns; one 4.8 GHz period is 0.208 ns
+P8.9.15 single: spacing of numbers at 250 ns is 1.52587890625e-05 ns; one 4.8 GHz period is 0.208 ns
+P8.9.19 west raw file 6.7 MB
+P8.9.19 front raw file 8.4 MB
+four sides about 30 MB: under 3 minutes above 1.3 Mbit/s
+P9.3.15 air loss 1.32 dB/m; at the gap 49 dB SPL; person echo back at 22 m -89 dB SPL; with 40 dB adding up -49
+P8.9.8 front yard m: G501 3.11, G502 1.82, G503 2.39, G504 3.70, G505 2.92

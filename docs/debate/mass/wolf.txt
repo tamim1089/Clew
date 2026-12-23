@@ -1,0 +1,115 @@
+P6.5.1 | 20 m, calculated (G501 to G505 plans, 25 mW): sitting people found 0.12 with one unit for 2 min, 0.37 with two opposite units for 8 min each. That gains 7.6 dB if the breathing rhythm stays in step, and still misses the kill line of half found. The same 16 min from one side gives 0.31. Through the garden wall it is far lower (0.03, guessed wall loss, far.out). No fix is in hand; traced people from 20 m would settle it.
+P6.5.2 | 20 m, calculated (G501 to G505 plans, 25 mW): lying people found 0.06 with one unit for 2 min, 0.21 with two opposite units for 8 min each. That gains 7.6 dB if the breathing rhythm stays in step, and still misses the kill line of half found. The same 16 min from one side gives 0.19. Through the garden wall it is far lower (0.02, guessed wall loss, far.out). No fix is in hand; traced people from 20 m would settle it.
+P6.5.3 | Lying belly moves 5.5 to 9 mm at the front and under 1 mm at the side (two measured studies, as used by our model and by Owl); no value for sitting. Run postures with their own depths; kill: sitting share shifts under 0.05.
+P6.5.4 | Only chest movement along the radar line shifts phase: 60 degrees away costs 6 dB, side on about 9 dB (Kiriazi 2021, read by Claude). No filter returns it. A second side is the candidate; kill: side-on bodies found no more often.
+P6.5.5 | -8 to -11 dBsm is a 3 dB spread resting mostly on one measured person. Run -15 to -8 and report the share found; kill: -11 is not inside what more measured bodies show.
+P6.5.6 | Two crossings of a dry block wall cost about 26 to 30 dB (measured wall data used in our model), damp solid about 36 dB. Our own villa wall is unmeasured; a damp run for people settles the effect.
+P6.5.7 | Each block wall costs 10.9 to 14.9 dB one way from 1.6 to 4.8 GHz (measured by others, Stone 1997), so 22 to 30 dB there and back per inner wall. Score people by number of walls between; kill: no drop with wall count.
+P6.5.9 | 480 s in place of 120 s is +6 dB only if the breathing rhythm stays in step; counted as +3 dB it takes 32 places about 4 hours unless units run at once. Run 480 s on the measured movement.
+P6.5.10 | 20 m: with two units on opposite sides and 3 places a side, the best 2 of 6 places hold 85 % of the summed echo (middle value, calculated from geometry of G501 to G505, no scan).
+P6.5.11 | 20 m: the best of 6 places is 4.7 dB over the average place (middle value, calculated, opposite sides), less than the 12.5 dB seen at 1 m, because all places look from nearly the same direction.
+P6.5.13 | A 2 x 2 patch adds about 6 dB of receive area (calculated) but sees a narrower part of the house. Run the element pattern; kill: share found over all spots rises under 0.05.
+P6.5.15 | At 1.1 GHz in place of 3.2 GHz a block wall gives 6.6 dB back; the +9.3 dB of a bigger antenna and -9.3 dB of weaker chest phase cancel (calculated, one block loss formula). The antenna is about 2.9 times wider and resolution at low band is not worked out. Kill: net gain under 3 dB on a traced wall.
+P6.5.16 | Our model assumes a 6 dB noise figure; a 2 dB front end would give 4 dB (calculated). It only counts while receiver noise, not leak or flicker, is the floor; run the budget with the leak.
+P6.5.18 | Fan-blown grass spoiled breathing detection within 2 m and hardly beyond (measured by others, no wall). Add a moving bush in the yard to the run; kill: a false mark inside the house.
+P6.5.19 | Simulated: antenna sway up to 1 mm can be removed at a third of the person's signal, 2 mm cannot. The strong narrow radio has not been tried; put 0.1 mm sway on it, kill under 35 dB removed.
+P6.5.20 | Today's rule finds half at a summed echo of 82; an ideal sum over 32 places searching the whole house needs 37, so up to 3.4 dB is in the rule (calculated, noise only). Run that detector on the saved runs.
+P6.6.1 | Ceiling fan with the real scan timing: it lands in the breathing band when blades or motor fold, at 75 to 82 turns a minute (+4 dB against a person) and 225 turns (+2 dB elsewhere), 2.45 GHz, fan echo set equal to a person's (calculated, free space). Kill: the same fan in the traced house.
+P6.6.2 | A standing fan sits at 1.0 to 1.3 m, the height of a sitting person, at 850 to 1350 rpm (retail specs). One measured Wi-Fi study saw standing fans not at all and swinging ones as periodic. Trace one.
+P6.6.3 | A shuffled look order removes those folds (+4 to -16 dB) and costs the breathing person 0.0 dB, but spreads every other fan into a floor 17 dB (2.45 GHz) or 26 dB (1.6 to 4.8 GHz) under a person (calculated). Shuffle only when a fold shows.
+P6.6.4 | A louvre swinging every 6 s and a swaying curtain sit inside the breathing band: -2 and +1 dB against a person at 2.45 GHz, -10 and -5 dB at 1.6 to 4.8 GHz (calculated, made-up motions). Look timing changes nothing.
+P6.6.5 | A 0.5 m pendulum swings at 0.7 Hz (calculated), inside breathing for children; it is one pure fading tone and hangs above 2 m. Add it to a run and check the height gate removes it.
+P6.6.6 | A drum at 900 rpm is 15 Hz and folds to 1.0 Hz at 4 looks a second (calculated); it shakes a metal box near the floor. Trace it shaking 1 mm; kill: a person mark.
+P6.6.8 | A full pipe with flowing water does not move its surface or wall, so no phase change is expected. Check with a water cylinder whose fill stays fixed; kill: any mark above empty.
+P6.6.10 | A pump near 48 Hz folds close to zero or to a low line at 4 looks a second (calculated). Random look times should smear it; add it to the fan jitter case.
+P6.6.11 | A screen picture moves nothing; a speaker cone moves only above 20 Hz, which folds down at 4 looks a second. Run a small disc at 50 Hz; kill: a line between 0.1 and 0.7 Hz.
+P6.6.12 | A yard plant can appear inside the house, because the house wall mirrors the yard (decided on G502 static echoes). Add a swaying plant at 0.5 to 2 m from the facade and count inside marks.
+P6.6.13 | A tree is larger than a plant and 7 m walls mirror it too; wind rhythm is irregular and slow. One run with a swaying 2 m crown; kill: a person mark at the mirrored depth.
+P6.6.14 | A car passes in seconds, so it should show as one burst inside a 120 s look; drop bursts before the rhythm search. Run one car at 5 m/s and check the person behind is still found.
+P6.6.15 | A walker in the street is nearer than the wall on the direct path but can mirror to an inside depth. Run one, and cancel inside marks sharing the outside mark's time series.
+P6.6.16 | A neighbour inside their own house is behind two more outer walls, about 50 dB extra (calculated from 26 dB per wall pair), and beyond our far wall. One run with 7 m neighbour and a person in it.
+P6.6.18 | A hovering drone holds its place to about 5 to 50 mm (read mostly as search summaries) and a one-reference correction fails from 2 mm (simulated). One measurement settles it: a breathing target seen by a radio moved 50 mm by hand, with three fixed reflectors in view (Bat's made-up runs say three can remove the shake).
+P6.6.20 | An aquarium has moving water and bubbles at about 1 m height, so height will not reject it and only irregularity can. Trace a rippling water box; kill: marked person.
+P6.7.1 | Only a breathing cat has been simulated. A walking cat changes cells within the 120 s; run one crossing a room and count whether it is called a person.
+P6.7.2 | A sleeping cat gave one mark called person on 108 floors in the newest run (simulated, range wide). Needs 300 or more fresh cat houses to prove 1 in 100.
+P6.7.3 | A table top is 0.75 m, above the height line near 0.6 m, so the current rule should read a cat there as a person. Change the cat height in saved floors and count.
+P6.7.4 | A bed puts a cat at about 0.5 to 0.6 m, on the height line itself; expect about half called person. Same saved floor run with the cat raised to 0.55 m.
+P6.7.5 | A small dog is near a cat in height; no run exists. Add a 5 kg ellipsoid breathing 2 to 3 mm and count person calls at floor level.
+P6.7.6 | A large dog lying has the height of a person lying on the floor, and measured dog echo sometimes exceeds human echo (measured at 1 m). Height and strength cannot separate them; run it and show 'low, alive'.
+P6.7.7 | A large standing dog reaches about 0.6 m and its echo can match a human (measured by others at 1 m). Expect wrong calls; run a 35 kg dog standing in a room.
+P6.7.9 | A goat in the yard is nearer than the facade on the direct path but the wall can mirror it inside. Run one in the yard and check whether its time series appears at inside depth.
+P6.7.11 | A vacuum is under 0.1 m high and drives steadily; one measured Wi-Fi study saw no effect unless it was near the sender. Run a driving disc; kill: called person.
+P6.7.12 | With a shaken radar the shoe made no false marks of its own; at most 3 of up to 112 were near it (simulated, older version, not from 20 m). Settle: a still shoe seen from 20 m by a moved radar.
+P6.7.15 | A moving toy can copy a rhythm; its height and weak echo are the only marks. Run a small target with 0.3 Hz movement at 0.1 m and count person calls.
+P6.7.17 | A coat that hangs still gives no mark; in a draught it sways irregularly at 1.5 m. Same run as the curtain with a small hanging sheet.
+P6.7.18 | A balloon drifting in air conditioning moves centimetres without rhythm and echoes very weakly. One run of a thin shell drifting; kill: a person mark.
+P6.7.19 | A turning chair slows and stops within seconds, so a 120 s look should reject it if marks must hold through the look. Add a decaying rotation and check.
+P6.7.20 | A cat within 1 m of a person is merged into one mark by the 1 m rule, which still reports the person but hides the cat. A dog lying on a person was never run.
+P6.8.1 | Saved marks: of 120 'person' marks 2 were cats (and 19 nothing); of 101 found people 2 were called 'low'; of 15 cat marks 13 were 'low' (simulated, cats on the floor only, old distance). A cat on a bed or table was never run.
+P6.8.2 | 20 m, calculated: a strength line that keeps 9 in 10 people lets through 0.27 of cats 12 dB weaker (distance and walls corrected) or 0.32 (not corrected); shuffled labels give 0.90. It needs a cat 15 to 18 dB weaker to pass only 1 in 10. The 12 dB is our model's choice, not a measured cat, and measured dogs reach human levels (at 1 m). Settle: measure a real cat's breathing echo against a person's.
+P6.8.3 | Whether breathing speed separates cats from people is not shown: 59 healthy cats asleep at home had a median near 21 breaths a minute (measured, abstract; no range given there) and our model draws adults at 12 to 20 (model). The cats' range from the full paper settles it; kill for a speed rule: ranges overlap.
+P6.8.5 | The second harmonic depends on breathing shape and we model a pure sine, so it cannot be judged yet. Use recorded human breathing curves and compare; no cat curve exists in our files.
+P6.8.6 | Heart rate is not usable now: the heart echo is 20 to 34 dB under breathing (calculated). Home cats beat 132 a minute, SD 19 (measured, 16 cats); no human range is sourced here, so overlap is not shown.
+P6.8.7 | A lying adult is 1.7 m long against a 0.5 m cat; our range cell is 4.7 cm but sideways spread is coarse. Measure the mark's extent in the saved runs; kill: the two overlap.
+P6.8.8 | Limbs walking at 1 m/s give about 21 Hz, far above the 2 Hz our 4 looks a second can show. Needs a faster look mode; then run a walker against a walking cat.
+P6.8.9 | Step length needs limb speed lines that our present 4 looks a second fold away. A measured Wi-Fi system used gait to cut pet false alarms from 63 % to 8 %, with walking only.
+P6.8.10 | A person crossing cells gives a speed of about 1 m/s and a cat similar, so speed alone will not decide. Track marks between places in a walking run.
+P6.8.11 | Awake people shift about 10 to 60 times an hour (measured by others), no number for cats found. Count shifts per mark over one hour in a simulated session.
+P6.8.12 | Chest and belly move in step in a person at different heights; our two rows are too coarse to split them by calculation alone. Trace two body parts and test whether they separate.
+P6.8.17 | Bodies and a metal appliance should change differently from 1.6 to 4.8 GHz, but the model gives all postures one strength. Compare the echo against frequency of person and box in one trace.
+P6.8.18 | Ruled out only for flat walls (84 dB under the main channel); for a body it has not been traced. One cross channel trace of person against furniture; kill: cross under noise.
+P6.8.19 | A mark that moves through a closed door a cat cannot open would be a person, but closed or open is not yet readable. Test after doors are scored.
+P6.9.1 | Copies by a wall are 19 to 24 dB under their owner in the tuning villa; matching movement removed 6 or 7 of 11 false marks. Run that rule once on a villa nobody tuned on.
+P6.9.2 | A ground copy arrives late and reads at a wrong height with the same time series. Turn ground paths off in one trace and count which false marks vanish.
+P6.9.3 | The yard appears inside the house at its mirrored depth (decided for still echoes, G502), so a mover outside can too. Trace a moving person in the yard and count inside marks.
+P6.9.4 | The direct path reads in front of the facade and is dropped, its copy reads inside and is weaker but moves identically. Drop inside marks that match an outside mover; run it.
+P6.9.5 | From 1.8 m from the house, not 20 m: the one-trace rhythm rule removed 0 of 9 false marks on rebuilt two-person traces and left 1.06 false people a house against a line of 0.39 (simulated, 17 floors, G501 paths, fan and curtain on), so it failed there. Whether it deletes real second people is untested (2 pairs). The rule used one movement pattern; a real body has several. Settle: the same rule on people traced from 20 m.
+P6.9.6 | It is a copy of the standing person at (12.94, 2.7): in 5 of 24 draws with them, absent with a cat there (simulated). The bounce path is not named and no fix is finished.
+P6.9.10 | A strong walker's smear across other rhythms and ranges is not modelled with the measured movement. Put one walker with two still people and count what disappears.
+P6.9.12 | Two units in one band would add to each other's noise unless they take turns or use separate tones. Model the second sender as interference; simplest rule: take turns.
+P6.9.14 | The pair test took false marks from 11 to 0 on the tuning villa with people kept at 30 of 144. That is tuning; run it once on the unopened villa.
+P6.9.15 | Matching movement shows a shared cause, which a fan or road shake also gives to two marks. Require the match and a weaker, longer path; count wrong deletions.
+P6.9.16 | Two people share a breathing rate within 0.5 a minute in about 1 pair in 10 (calculated, spread 3 a minute), so compare whole time series, not rates.
+P6.9.17 | Never tested: each run draws one floor with its own people, so no body on the other floor can leak in. Trace people on both floors in one run.
+P6.9.18 | None of 69 found people were marked across an inner wall from where they are (simulated, matches within 1 m only). False marks were not checked, and they are the danger. Kill: a false mark placed in a wrong room in more than 1 in 10 houses.
+P6.9.19 | A rule dropping a mark near one 20 times stronger would delete a sitter beside a standing person in 64 % and a lying one in 79 % of pairs (body echoes alone, simulated, G501; short range shadows not modelled). Do not use it.
+P6.9.20 | A mother with a child or two people within 1 m become one mark by the merge rule. Run pairs at 0.3 to 2.5 m; show 'one or more people', never a count.
+P6.10.1 | Two rows 1.4 m apart with 4.7 cm distance error give 0.14 m height error at 3 m and 0.28 m at 6 m (calculated, no bounces). Rerun the first echo height on right edges.
+P6.10.2 | A pole above the garden wall changes what upstairs sees; only fixed masts at 4.1 and 5.5 m were simulated for people. Run the same spots from a pole carried by hand with its sway.
+P6.10.3 | A hovering drone moves about 5 to 50 mm (published sizes, summaries) and a one-reference correction handles about 1 mm (simulated). One measurement settles it: a breathing target seen by a radio moved 50 mm by hand, with three fixed reflectors in view (Bat's made-up runs say three can remove the shake).
+P6.10.4 | Units on two facades each have their own yard copies, so a mark seen by both in one place is more likely real. Join two sides in a run and count copies that survive.
+P6.10.5 | A concrete slab costs far more than a block wall, so a ground unit should not hear an upstairs person through it, only through the facade. Trace and check the path kinds.
+P6.10.6 | Stairs could carry an echo to the upper floor, never traced with people. One run with a person on the landing and one above the void.
+P6.10.7 | A sitting person at 1.2 m mirrored by the ceiling lands near 4.8 m, which is where a sitting person upstairs would be (calculated mirror). Run both floors together and count such copies.
+P6.10.8 | Two people one above the other differ only in height; with rows 1.4 m apart the slab is between them and their rhythms differ. Put a pair in one run.
+P6.10.9 | A bed is 0.5 to 0.75 m, on the person or cat line near 0.6 m. Trace lying bodies at bed height, which the path files never had.
+P6.10.10 | A wardrobe top near 2 m puts a cat at adult height, so the height rule calls it a person; only strength is left. Place the cat at 2.0 m in saved floors.
+P6.10.11 | Height error grows with distance: 0.28 m at 6 m for 4.7 cm distance error, 0.06 m for 1 cm (calculated). Measure the error against depth in the runs.
+P6.10.12 | Confirmed: paths were traced to 1.2 m and 0.2 m only, so sitting at 0.8 m and lying at 0.55 m reuse other paths. Trace the two heights once on the graphics card.
+P6.10.13 | Source range for 200 mm concrete is 18 to 52.8 dB one way; 30 is an estimate and no slab was checked, against about 15 dB for a block wall. No remedy. Measure a slab; kill: under 30 dB two way margin left.
+P6.10.16 | A 32 place scan takes 64 minutes at 120 s each, so people will move floors in it. Time stamp each look and test several units looking at once.
+P6.10.17 | A two storey void removes the slab, so height can be read but floor number is unclear. One run with a person on each side of the void.
+P6.10.18 | A person on a landing sits near 1.75 m above the ground floor, between the two. Show the measured height, not a floor number, when it falls between 1.8 and 3.5 m.
+P6.10.19 | A unit on the roof touches the house, which is forbidden. A hovering drone is closed only for the breathing method (needs about 1 mm). For upstairs it is open: in one simulated ground floor wall run at 1.0 m, reading strength only, 10 cm of shake still showed 0.70 of the inner wall length; no person has been looked for through a roof from the air. To settle: a radar moved by hand about 10 cm above a roof slab, with a person walking under it.
+P6.11.1 | A router inside saves a wall, 7 to 22 dB by hand calculation; the script was never run. Run it, and count the direct signal against a moving chest.
+P6.11.4 | Phones move with their owners; the measured Wi-Fi study excludes them as fixed senders. Test only as a bonus source of 'something is on', never as distance.
+P6.11.5 | An hour allows large movements to show themselves; sitting awake people shift 10 to 60 times an hour (measured by others). False marks of this evidence were never counted.
+P6.11.6 | Large shifts are far stronger than breathing, so count a mark from any shift over the hour; simulate with the published shift rates and count false marks too.
+P6.11.10 | Straight through, chest movement toward the receiver changes phase by 0 rad against 0.54 rad for the echo back (calculated); only a shadow width change about 36 dB under the shadow remains.
+P6.11.11 | 20 m: adding all places before deciding was never scored from far; the far score adds them, but 0 far people traces have passed the ray test (seed difference 2.19 dB, limit 1 dB; simulated).
+P6.11.12 | Joining all times helps only if the rhythm stays; breathing drifts. Compare one 480 s look against four 120 s decisions on the measured movement.
+P6.11.13 | A mark moving through a doorway is a person or a pet, not a copy of furniture. Track a simulated walker across rooms once walking runs exist.
+P6.11.14 | Walls from the other part could veto marks and mirror copies, but no wall map from outside is good enough yet, and copies did not reveal walls in 7 cases. Test with true walls first.
+P6.11.15 | Furniture as likely places raises sitting finds but also turns a fan or cat on a sofa into a person. Score both with and without the prior.
+P6.12.2 | 20 m: a mark up to 1.5 m off lands behind an inner wall from the person in 19 of 100 cases (calculated, random body spots, G501 to G505), so the room is not guaranteed.
+P6.12.3 | Right floor was never scored: the detector is told the floor and sees only its people. Run both floors at once and score the floor of every mark.
+P6.12.7 | No children are in the test: one adult echo strength of -11 dBsm with 3 dB spread. Add a child body about 6 dB weaker with faster breathing and score it alone.
+P6.12.8 | The empty houses held receiver noise only. Add empty houses with a fan, curtain and washing machine before any empty house claim.
+P6.12.9 | A cat alone was called a person in 0 of 48 floors (simulated, breathing cat, older run). Needs 300 or more with walking and raised cats.
+P6.12.10 | From 1.8 to 2.9 m from the house, not 20 m: 21 false marks in 54 houses of two floors, 39 per 100 houses, against a goal of 1 (simulated, noise and copies only, two working villas, before the edge repair). There is no 20 m false-people rate. Settle: the same count with people traced from 20 m that passes the seed test.
+P6.12.12 | 20 m: 0 houses have a far people result that passed the ray test (simulated: G501 and G503 traced, not converged), so no found share is counted per house.
+P6.12.13 | One body strength is drawn with 3 dB spread and one shape for all. Add height, weight and clothing spread before quoting one share.
+P6.12.14 | Breathing is a made up sine with 3 % jitter at a measured depth. Replace it with recorded breathing curves and compare the share found.
+P6.12.16 | From 1 m, on a made-up house (simulated): up to about 1 mm of radar movement can be removed at the cost of about a third of the person's power; from 2 mm on it cannot. From 20 m it is not tested; settle it with a breathing target seen from 20 m by a moved radio.
+P6.12.17 | Neighbours moving were never simulated; the earlier neighbour was a still wall. Put a walker beside and behind the house and count inside marks.
+P6.12.18 | Fans were never in any run; our calculation says they fold into breathing at 4 looks a second. Add them with random look times and without.

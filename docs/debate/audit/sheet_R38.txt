@@ -1,0 +1,141 @@
+# Sheet R38: 28 rows
+
+## P11.8.16
+Problem: Misuse by thieves
+Answer (solved): Decided by us as a default the owner can change: Sell only to named police or rescue bodies, with no consumer version; login, scan log, and a key that expires weekly (none built). Reason: a who-is-home radar invites abuse. What is known: A radar that says who is home helps a burglar.
+Source named: docs/debate/mass/hex_sort.txt; docs/research/one-side/F_product.md
+
+## P9.7.17
+Problem: Smart home app of the owner
+Answer (solved): Smart home app of the owner: Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P7.4.16
+Problem: Street photo
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: A street photo is not a drawing and shows one side only. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P5.11.10
+Problem: Score weighted by danger
+Answer (solved): Answered: No weighting; every piece counts once. Said where: owner 22 Dec: "Keep these definitions as they are. A number below 99 % is reported as not reached".
+Source named: docs/debate/mass/hex_sort.txt; none yet
+
+## P7.4.15
+Problem: Aerial photo during construction
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: A past aerial photo is not a drawing; none was checked for a given plot. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P6.8.16
+Problem: Voice
+Answer (solved): Decided by us as a default the owner can change: No: no use of phones, routers, microphones or lasers aimed at the home in version one. Reason: privacy law risk and not needed for the radar picture.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md
+
+## P4.1.20
+Problem: Door leaf, which is not a wall
+Answer (solved): Decided by us as a default the owner can change: A shut door is scored as a door; a wall line across the leaf counts wrong. Reason: the officer must know it opens.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/prompt-99.md
+
+## P11.8.12
+Problem: Flight at night
+Answer (solved): Decided by us as a default the owner can change: No night or airport-zone flight without the police partner's own written permission. Reason: the aviation rule as read bars hobby use there. What is known: 20 m: the wall-radar class bars aircraft, and the GCAA page limits hobby drones to daytime.
+Source named: docs/debate/mass/hex_sort.txt; results/oneside/around/people/colab_copy/paper_texts/tdra.txt; https://www.gcaa.gov.ae/en/uas-registration
+
+## P9.6.3
+Problem: Tag through the letter slot
+Answer (solved): Tag through the letter slot: Decided by us as a default the owner can change: Version one sends nothing into the house and asks no officer to. Reason: the set-up keeps our kit outside the garden wall; entry tools are a police decision.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P9.6.7
+Problem: Drone through a broken window
+Answer (solved): Drone through a broken window: Decided by us as a default the owner can change: Version one sends nothing into the house and asks no officer to. Reason: the set-up keeps our kit outside the garden wall; entry tools are a police decision.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P5.5.16
+Problem: Habit: bedroom doors shut at night
+Answer (solved): Decided by us as a default the owner can change: Draw nothing from household habits. Reason: no source, and a guess could mislead an entry. What is known: Do bedroom doors in your area stay shut at night? A habit like this would be drawn as a guess, never as seen. We have no source.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P8.7.12
+Problem: Jammer of the police
+Answer (solved): Decided by us as a default the owner can change: Assume no jammer; ask the police partner about jamming before any field day. Reason: cheap to ask later, changes nothing in the simulator. What is known: Do the police run a jammer at the scene during a raid, and on which bands? If it covers 1.6 to 4.8 GHz the radar must scan before it is switched on
+Source named: docs/debate/mass/hex_sort.txt; evidence: none yet
+
+## P10.6.18
+Problem: Ethics of looking into homes
+Answer (solved): Decided by us as a default the owner can change: Yes: warrant or life at risk, every scan logged, outside the plot cropped, data deleted. Reason: standard care for looking into homes. What is known: Seeing into homes and neighbours needs stated rules: warrant or life at risk, scans logged, outside plot cropped, data deleted.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/research/one-side/F_product.md section 77
+
+## P10.6.1
+Problem: One claim per section
+Answer (solved): Decided by us as a default the owner can change: No paper is written now. Reason: the goal is the working page. What is known: No paper draft exists, so claims per section cannot be checked.
+Source named: docs/debate/mass/hex_sort.txt; evidence: find for .tex at 20:20
+
+## P11.1.3
+Problem: Drone pilot
+Answer (solved): Decided by us as a default the owner can change: Plan on men with poles; the drone is an extra only if a permit is given. Reason: works without a permit for flying. What is known: If the telecom regulator does not allow this radar on a drone, do you still want us to plan for a drone? Yes or no.
+Source named: docs/debate/mass/hex_sort.txt; evidence: /home/hex/ai-bridge/helpers.md 20:18
+
+## P6.12.20
+Problem: What an officer loses with each miss
+Answer (solved): Answered: No trade is chosen: missed and false are both held to the 99 % limits, and both numbers are printed. Said where: owner 22 Dec: "Keep these definitions as they are. A number below 99 % is reported as not reached".
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md
+
+## P9.7.16
+Problem: Security camera inside
+Answer (solved): Security camera inside: Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P9.9.20
+Problem: Number that kills it
+Answer (solved): Decided by us as a default the owner can change: Keep the kill lines as written before any run. Reason: moving them after a result would cheat the test. What is known: Proposed kill lines, written before any run: router fails if sitting stays under 0.6 found at matched false rate; footsteps fail if rooms are confused more than 1 time in 4; a laser fails beyond 3 m inside. Question: keep these three lines, yes or no? They are not in the test protocol.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/research/one-side/test_protocol_99.md
+
+## P11.7.20
+Problem: Back to start with one tap
+Answer (solved): Decided by us as a default the owner can change: Keep finger turn, zoom and one-tap reset as coded; check on a phone before a trial. Reason: already in the code, untried. What is known: needs people: reading_sheet.md, 30 minutes. Code refits the camera on 3D or Top, untried by tap. Passes when an officer who has turned and zoomed gets the first view back in one tap.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P4.5.14
+Problem: Through signals between opposite sides
+Answer (solved): Decided by us as a default the owner can change: Yes, the second man or drone may stand behind the villa as sender where there is free ground; it stays an extra, not a need. Reason: two are already allowed; through-sending is not yet good enough (simulated). What is known: If a sender behind the house is allowed, yes or no, through-sending could judge walls; it kept 0.15 of true walls where 0.50 was required with near-house geometry (simulated, not run from 20 m).
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/mass/BRIEF.md
+
+## P11.6.16
+Problem: Guess taken as a fact
+Answer (solved): Decided by us as a default the owner can change: Unproven walls dashed, unseen stretches hatched, with no faint look-alikes (not built). Reason: the officer must not read a guess as fact. What is known: needs people: reading_sheet.md, 30 minutes. Guessed walls are drawn at 30 % opacity with a dashed edge, close to real walls at a glance. Test: officers label each wall seen or guessed; dead if more than 1 in 20 guesses is called seen.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P5.5.10
+Problem: Doors near corners
+Answer (solved): Decided by us as a default the owner can change: No house habits in version one, neither to draw nor to rank echoes. Reason: unmeasured in real UAE villas, and the owner wants only what the radar found. What is known: May the tool use house habits to rank unclear echoes (never to draw them), yes or no? Doors near corners is one, unmeasured in real UAE villas.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/things/answer.md
+
+## P11.7.13
+Problem: Glasses or helmet display
+Answer (solved): Decided by us as a default the owner can change: No helmet view in version one. Reason: the 3D page does not fit a one-line display. What is known: The 3D page is too dense for a one-line head display; RealWear sells one (price page refused me).
+Source named: docs/debate/mass/hex_sort.txt; app/villa.html
+
+## P2.10.16
+Problem: Count of false metres before and after, same true metres
+Answer (solved): 20 m count under 6 m deep at -32 dB, false walls before and after removing 3 patterns: G503 front 13.7 to 4.2 m, G502 west drone 1.3 unchanged, the other two 0. At -40 dB: 19.8, 9.7, 25.0, 21.2 to 1.6, 0.5, 6.8, 2.5 m (simulated, G502 and G503, true metres the same).
+Source named: docs/debate/agents/raven/remove_far.md
+
+## P4.7.16
+Problem: Looking down through the roof
+Answer (solved): Decided by us as a default the owner can change: No looking down through the roof in version one. Reason: needs flight over the house under a permit we do not have. What is known: 20 m: looking down through the roof means flying over the house with a radar the present radio class does not allow.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/FAR.md
+
+## P3.3.13
+Problem: Repeat of the same path for averaging
+Answer (ruled out): 20 m: repeating the walk to average receiver noise is not needed for walls. Noise added to each reading 30 and 10 dB under the median reading moves true wall metres by 1.6 m at most; real noise is about 54 dB under that median (calculated from 14 dBm, face -63 dBm, noise -120 dBm a tone). It breaks only at 0 dB (simulated, G502; leak and jamming not counted; the rule fails on G501, G504).
+Source named: sim/lab/raven_p1.py; docs/debate/agents/raven/p1_out.txt; sim/lab/raven_face_power.py
+
+## P5.11.8
+Problem: Size within 20 %
+Answer (solved): Decided by us as a default the owner can change: Count 0.3 m on both sides, as guess_things does, and print the 20 % figure too. Reason: one scoring rule, already in the code. What is known: Size within 20 %, or both sides within 0.3 m as guess_things uses now? hex: which should count.
+Source named: docs/debate/mass/hex_sort.txt; sim/lab/guess_things.py
+
+## P3.3.12
+Problem: Random walk against straight walk
+Answer (solved): 20 m: a straight walk matters only for the average-over-places removal. Unknown wobble toward the house of 3 mm changes nothing there; 30 mm leaves the west copy at -35 dB instead of -42. West true wall length 12.9, 13.4, 12.4 m at 0, 3, 30 mm (simulated, G502 only, one draw; the rule fails on G501, G504).
+Source named: sim/lab/raven_p1.py; docs/debate/agents/raven/p1_out.txt

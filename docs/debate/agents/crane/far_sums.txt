@@ -1,0 +1,19 @@
+west run 0.4 m: shown 0.37, wrong 0.31 of 23.1 m, right 15.9 m wrong 7.2 m
+west run 0.8 m: shown 0.35, wrong 0.21 of 18.4 m, right 14.6 m wrong 3.8 m
+west run 1.2 m: shown 0.35, wrong 0.10 of 15.3 m, right 13.7 m wrong 1.6 m
+front run 0.4 m: shown 0.38, wrong 0.22 of 11.7 m, right 9.1 m wrong 2.6 m
+front run 0.8 m: shown 0.30, wrong 0.23 of 9.1 m, right 7.0 m wrong 2.1 m
+front run 1.2 m: shown 0.28, wrong 0.17 of 8.1 m, right 6.7 m wrong 1.4 m
+west depth bin 0.030 m, a peak must top +-0.24 m
+  end shortfall of walls with 0.8 m or more drawn (m): [0.4, 0.1, 0.5, 2.5, 0.1, 0.5, 0.7, 0.7, 0.5, 0.5, 0.1, 3.5, 2.2, 0.5]
+  0 drawn lines in front: 10.1 m, wrong 0.17, middle signed depth error -0.18 m
+  1 drawn lines in front: 7.2 m, wrong 0.00, middle signed depth error +0.03 m
+  2 drawn lines in front: 1.1 m, wrong 0.00, middle signed depth error +0.05 m
+front depth bin 0.030 m, a peak must top +-0.24 m
+  end shortfall of walls with 0.8 m or more drawn (m): [0.5, 2.7, 0.1, 0.6, 0.5, 8.9, 0.1, 0.0]
+  0 drawn lines in front: 9.1 m, wrong 0.00, middle signed depth error +0.05 m
+wardrobe_up face at 10.65 m: 0.0 m of line within 0.3 m; true wall within 0.3 m of that face: False
+wardrobe_up_2 face at 8.91 m: 0.9 m of line within 0.3 m; true wall within 0.3 m of that face: True
+front, lanes over the stair (x 7.0 to 8.6): 0.0 m drawn, depths [] | not on a wall: 0.0 m
+west: 3.8 m of lines scored wrong, 2.1 m of them on a wall's own line in a doorway lane
+front: 2.1 m of lines scored wrong, 2.1 m of them on a wall's own line in a doorway lane

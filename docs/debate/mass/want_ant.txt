@@ -1,0 +1,8 @@
+damp (HB_SIG and damp_db, outer and garden walls 8 dB damp) | G502 front | P8.6.4 | inner walls shown falls from about 30 % to under 10 % (two more walls of 6 dB, both ways) | kill "damp walls break the wall picture" if shown stays at 20 % or more
+inner20 (15 inner walls 10->20 cm, rays and hollow tables) | G502 front | P8.6.7 | share shown falls under 0.05 below base, walls behind the first cross wall weaker by 2 to 9 dB | kill if those walls are within 2 dB of base, or over 9 dB weaker
+clear_glass (all windows) | G502 front | P8.6.10 P8.6.4 | shown and wrong within 0.05 of base | kill "window glass does not matter from outside" if either moves over 0.10
+metal_fittings (furniture 49 -> 103) | G502 front | P8.3.8 P8.3.9 P8.3.12 P8.1.6 P8.6.13 | wall marks move under 0.1 m, wrong up under 0.05 | kill "small metal does not matter" if wrong rises over 0.10 or shown falls over 0.10
+pool (furniture 49 -> 50) | G502 front | P8.4.29 | shown and wrong within 0.05 of base | kill "a pool in front does no harm" if either moves over 0.10
+gyp_partition (ground inner walls as two boards, studs) | G502 front | none of mine; use in place of gyp_studs for P1.2.11 P1.7.19 P1.5.6 | walls behind the first cross wall 10 dB louder than behind block | walls behind under 3 dB louder than base
+rays16m (already queued) | G502 front | P8.2.10 | shown and wrong within 0.02 of 8 million rays | kill "8 million rays are enough" if either moves over 0.05
+clutter (already queued) | G502 front | P8.6.11 P8.6.12 P8.6.18 | shown within 0.05 of the plain scan, wrong up at most 0.10 | kill "loose things do not matter" if shown falls over 0.10 or wrong rises over 0.15

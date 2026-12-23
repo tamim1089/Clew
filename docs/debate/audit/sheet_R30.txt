@@ -1,0 +1,81 @@
+# Sheet R30: 16 rows
+
+## P3.2.17
+Problem: Height known to the millimetre or centimetre
+Answer (solved): 20 m: height to 1 cm is enough at pole look angles: 1 cm of height moves the path 0.9 mm at 5 degrees, against 1 mm along the sight line = 7.7 degrees of phase at 3.2 GHz. From steep drone angles 1 cm moves it 9 mm, so there height needs 1 mm (calculated).
+Source named: sum checked in docs/debate/agents/raven/paper.md
+
+## P3.10.18
+Problem: Place to test one doubtful person
+Answer (solved): Longer listening settles little from 20 m: standing found 0.10 at 2 minutes, 0.15 at 8, 0.19 at 16 for one unit (calculated, garden wall loss guessed). A doubtful mark stays doubtful.
+Source named: evidence: docs/debate/agents/wolf/far.out, docs/debate/agents/heron/items.md, (P11.9.1)
+
+## P3.10.20
+Problem: How to prove the choice beats a fixed route
+Answer (ruled out): Proving a chooser on 10 villas is not needed because no chooser is used: walk each side evenly (fixed lists gave no steady gain, simulated).
+Source named: evidence: docs/debate/agents/lynx/results.txt
+
+## P4.1.11
+Problem: Stair wall
+Answer (ruled out): Stair walls did not throw more false lines: within 1 m of the stairs 0 of 29 marks are wrong against 38 of 155 elsewhere on the west face; the front draws nothing near the stairs (simulated, one house).
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, docs/prompt-99.md
+
+## P3.6.15
+Problem: Pattern through the wall when close
+Answer (ruled out): The near field ends 3.9 m from a 35 cm array at 4.8 GHz and the units stand 20 m out (calculated). 1.0 m runs are only method tests (the owner's set-up).
+Source named: evidence: docs/debate/agents/lynx/sums_out.txt, sim/lab/claude_p2_fdtd3d.py
+
+## P3.7.6
+Problem: Units left on the wall
+Answer (ruled out): A unit left 20 m out does not find sitting people: 0.04 at 16 minutes with two units, 0.03 with one, far under 0.3 (calculated, garden wall loss guessed). A ledge or stand at the house is not allowed by the set-up.
+Source named: evidence: docs/debate/agents/wolf/far.out, sim/lab/lynx_places.py
+
+## P3.3.13
+Problem: Repeat of the same path for averaging
+Answer (ruled out): 20 m: repeating the walk to average receiver noise is not needed for walls. Noise added to each reading 30 and 10 dB under the median reading moves true wall metres by 1.6 m at most; real noise is about 54 dB under that median (calculated from 14 dBm, face -63 dBm, noise -120 dBm a tone). It breaks only at 0 dB (simulated, G502; leak and jamming not counted).
+Source named: sim/lab/raven_p1.py; docs/debate/agents/raven/p1_out.txt; sim/lab/raven_face_power.py
+
+## P3.10.13
+Problem: Two units planned together
+Answer (solved): Plan two units as two separate sides, not as a pair: a pair beats its better place in about 1 to 2 % of cases, while opposite sides find 0.29 against 0.19 (simulated and rescaled).
+Source named: evidence: docs/debate/agents/wolf/far.out, docs/debate/agents/lynx/results.txt
+
+## P2.8.4
+Problem: Removing constant patterns also removes long walls
+Answer (solved): 20 m: yes, it can cost a wall that runs the whole side (a made-up one is weakened by 12 to 16 dB). On the G502 aimed plan itself the average over places taken off costs nothing: west 12.9 and front 7.0 m true, false 3.8 and 2.1, before and after (simulated, one house, limit -32). Use it beside the plain picture.
+Source named: sim/lab/raven_p1.py; docs/debate/agents/raven/p1_out.txt; docs/debate/agents/raven/remove_far.md
+
+## P1.7.12
+Problem: Antennas inside the house as an upper limit
+Answer (ruled out): A sender inside the house is outside the set-up the owner gave: "two men or two drones, about 20 m outside the garden wall, moving for a while".
+Source named: docs/debate/mass/BRIEF.md, the owner's words
+
+## P4.2.17
+Problem: Snapping to a wrong neighbour wall
+Answer (ruled out): The 20 m program has no snapping step: each mark is drawn where its echo passes the limit, shifted by a fixed 15 cm (read in the code), so nothing can be pulled onto a neighbour wall.
+Source named: evidence: sim/lab/crane_far_score.py, sim/lab/crane_far_c.py, sim/lab/claude_p1_score4.py
+
+## P4.1.1
+Problem: Block wall
+Answer (solved): From 20 m inner block walls are partly drawn: 0.32 west and 0.26 front of the walls behind the first, against 0.43 and 0.33 of the first inner wall (simulated, G502).
+Source named: evidence: docs/debate/agents/lynx/redo_runs.txt, sim/lab/lynx_far_redo.py
+
+## P3.1.8
+Problem: Few good places against many
+Answer (solved): 20 m: standing spots every 0.8 m do as well as every 0.4 m (front 9.9 against 7.0 m true, false 2.5 against 2.1; west 13.0 against 12.9, false 3.8 both); every 1.6 m loses walls (front 4.5, west 3.0) and every 3.2 m draws 8 m false (simulated, G502, subsets of the stored scans).
+Source named: sim/lab/raven_places.py; docs/debate/agents/raven/places_out.txt
+
+## P3.10.7
+Problem: Greedy choice against a full plan
+Answer (ruled out): A place list built on another villa gave no steady gain from 1.0 m (0.50 against 0.44, 0.75 against 0.78, 0.19 against 0.31, simulated); from 20 m walk the whole side evenly.
+Source named: evidence: docs/debate/agents/lynx/results.txt
+
+## P3.10.14
+Problem: Drones that share a map
+Answer (solved): Drones can share the map but cannot listen for breathing while hovering (5 to 50 mm movement) and cannot carry the wall band, which bars aircraft (source). Count only landed drones for listening.
+Source named: evidence: docs/handover/parts/people.md
+
+## P3.2.14
+Problem: Vertical aperture for floor separation
+Answer (solved): 20 m: to tell two floors 3.5 m apart at 22.5 m needs 0.3 m of filled height at 3.2 GHz, 0.6 m for half a floor, with rows at most 0.15 m apart so a floor does not repeat within 7 m. Two rows 0.3 m apart repeat every 3.5 m and put upstairs on downstairs (calculated, small objects).
+Source named: sum checked in docs/debate/agents/raven/paper.md

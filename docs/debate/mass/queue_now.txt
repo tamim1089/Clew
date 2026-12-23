@@ -1,0 +1,98 @@
+G501 front over
+G504 front over
+G505 front over
+G502 front over
+G503 front over
+G503 front
+! python3 -u sim/lab/wolf_far_people.py run 6
+! sh -c "python3 -u sim/lab/wolf_far_people.py more > results/neon/wolf_people/more.txt 2>&1; python3 -u sim/lab/wolf_far_people.py free > results/neon/wolf_people/free.txt 2>&1; tail -3 results/neon/wolf_people/free.txt"
+G502 front no_furn
+G502 front noin
+G502 front seed43
+G502 front low
+G502 front low doors_open
+G502 front low door_kinds
+G502 front low furn_front
+G502 front low no_furn
+G502 front low shafts
+G502 front low door_layouts
+G502 front doors_open
+G502 front bare_box
+G502 front furn_front
+G502 front bat_front_fridges
+G502 front shafts
+G502 west
+G502 east
+G502 back
+G502 front drone
+G502 west drone
+G502 west low
+G502 west low doors_open
+G502 west low door_kinds
+G502 west low no_furn
+G502 west no_furn
+G502 east no_furn
+G502 east east_door_open
+G502 east no_ystreet0
+G502 back low
+G502 front no_cross2
+G502 front otter_yard
+G502 front otter_high
+G502 front otter_street
+G502 front raven_yard_gone
+G502 front raven_gw_4m
+G502 front raven_copy_wall
+G502 front raven_gw_1m
+G502 front raven_no_windows
+G502 front raven_wet_ground
+G502 front raven_no_house
+G502 front raven_ground_absorber
+G502 front garage
+G502 front wall_mats
+G502 front street_extras
+G502 front no_people
+G502 front metal_fittings
+G502 front inner20
+G502 front damp
+G502 front clear_glass
+G502 front no_doorways
+G502 front gyp_partition
+G502 front gyp_inner
+G502 front glass_cross1
+G502 front concrete_cross1
+G502 front conc_cross2
+G502 front cross1_deep
+G502 front short_walls
+G502 front niche_col_cross1
+G502 front front_beam
+G502 front wall10cm
+G502 front no_ceil
+G502 front no_void
+G502 front rays16m
+G502 front otter_wet
+G502 front otter_front_blockwin
+G502 front clutter
+G502 front pool
+G502 front car_in_street
+G502 front parked_car
+G502 front yard_things
+G502 front gwall_1m5
+G502 front gwall_2m5
+G502 front pair_bath
+G502 front door_behind
+G502 front stair_kinds
+G502 front stair_person
+G502 front no_stairs
+G502 front front_door_open
+G502 front neighbour_back
+G502 front neighbour_person
+G502 front neighbour_east
+G502 front roof_tank
+G503 front noin
+G503 east
+G503 west
+G504 east
+G504 west
+G502 west low door_layouts
+G502 west low garage
+G502 front roof_room

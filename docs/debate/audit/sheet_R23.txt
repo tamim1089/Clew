@@ -1,0 +1,136 @@
+# Sheet R23: 27 rows
+
+## P7.6.5
+Problem: Compare empty places too
+Answer (ruled out): No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: Empty places as evidence: add a penalty for a loud echo where the plan has no wall. My removed-wall test shows the present score ignores them; kill the idea if the edit test does not improve.
+Source named: docs/debate/NIGHT.md; sim/lab/bee_plan.py, docs/debate/agents/bee/plan_edits_G503_5.txt, plan_edits_G501_2.txt
+
+## P7.6.3
+Problem: Compare strengths
+Answer (ruled out): No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: Comparing strengths needs a shell and materials per plan; with an exact shell G502 came first by only 0.1 to 0.2 dB. Test on G503, where the raw fit fails.
+Source named: docs/debate/NIGHT.md; docs/handover/parts/walls_ground_floor.md
+
+## P7.6.15
+Problem: Thousands of candidate plans
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: more rivals can only push the truth down (logic): 1st of 201 and of 1001 on the west, 2nd and 4th on the front (simulated, aimed scans, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farattack.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P1.2.17
+Problem: Two parallel walls closer than one range cell
+Answer (solved): Two equal flat faces show as two peaks once they are 10.5 cm apart in path, about 4.6 cm of block, with the 1.6 to 4.8 GHz band and a Hann window (calculated, noise-free, faces in or out of phase). So the two faces of a 10 cm wall are separable if both echo.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P2.5.10
+Problem: Continues past the corner of the house
+Answer (ruled out): The garden wall copy needs our house face twice, so it stops at the house corner as real walls do; running past the corner cannot mark it (geometry), and the far map is cut 0.5 m inside both corners anyway.
+Source named: geometry; sim/lab/crane_far_v4.py
+
+## P11.2.1
+Problem: Hostage in a villa
+Answer (ruled out): 20 m: 4 seated people cannot be counted: a sitting person is found at 0.11 to 0.32, so all four at about 0.01 at best. Traced 20 m echoes, one set of 96 bodies, two units 8 min, 25 mW, not converged (simulated).
+Source named: evidence: docs/debate/agents/bat/far_people_12dbi.txt
+
+## P7.5.18
+Problem: Plan with a secret room missing
+Answer (ruled out): No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: A hidden room is a space the plan calls solid or merges. Only a presence search in every part of the footprint protects against it, whatever the plan says; test with a person behind a false wall.
+Source named: docs/debate/NIGHT.md; sim/lab/bee_plan.py, docs/debate/agents/bee/plan_edits_G503_5.txt, plan_edits_G501_2.txt
+
+## P1.5.8
+Problem: State of each door
+Answer (solved): Unknowns for door state: one open or shut answer per door, 14 in G502 (4 ground, 8 upper, 2 outer; counted). This counts what must be found, not that it can be.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P7.4.3
+Problem: Real estate listing
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: no source opened on floor plans in real estate listings (status: not checked).
+Source named: docs/debate/NIGHT.md; docs/debate/NIGHT.md
+
+## P7.10.8
+Problem: 100 rivals from another generator
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: Against 200 plans from the second generator the true plan ranks 10, 1, 134, 12 and 54, so changing the generator does not rescue it (simulated).
+Source named: OPEN.md
+
+## P7.6.10
+Problem: Penalty for complex plans
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: a penalty for wall count was not run; wall count and fit correlate only -0.11 (west) and +0.12 (front) (simulated, aimed scans, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farplan.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P9.5.9
+Problem: Wiring map from the mains hum
+Answer (ruled out): 20 m: a socket map needs a sweep within centimetres; at 22 m a 0.1 m detail changes the field by 0.002 % (calculated) and the set-up is not at the wall
+Source named: evidence: sim/lab/seal_mass.py, docs/debate/agents/seal/mass_out.txt
+
+## P10.10.11
+Problem: One writes the scorer, the other the method
+Answer (solved): Written rule: one side writes the method and the other the scorer, with the prediction written down before the run. Nothing enforces it.
+Source named: evidence: docs/debate/PROMPT_DEBATE_GEMINI.md step 5
+
+## P4.7.9
+Problem: Corridor in the middle
+Answer (ruled out): The owner's set-up is 20 m out and '1.0 m results only method test', so the middle-wall score in a 4.0/4.3 m high scan made at 1.0 m is not wanted. Upstairs from 20 m is the drone rows' question (P4.7.4).
+Source named: docs/debate/mass/BRIEF.md
+
+## P5.5.20
+Problem: Known plan
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: A plan would show every door but not whether it is open now.
+Source named: OPEN.md
+
+## P1.3.20
+Problem: Energy trapped inside the hollow cells
+Answer (solved): Hollow blocks ring longer than a solid slab: a 24 cm hollow block straight on stays -30 dB beyond 0.5 m and -47 beyond 1 m behind its face, against -39 at 0.5 m for a solid 20 cm one (calculated). The -45 dB kill line is not met, so the worry stands near the face.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P7.6.7
+Problem: Fit outline shift per plan
+Answer (ruled out): No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: Fitting an outline shift per plan is needed because the outline error moves every depth; search plus or minus 0.3 m and check that wrong plans do not gain more than the true one.
+Source named: docs/debate/NIGHT.md; sim/lab/bee_plan.py, docs/debate/agents/bee/plan_edits_G503_5.txt, plan_edits_G501_2.txt
+
+## P2.2.7
+Problem: Steps to the front door
+Answer (ruled out): 20 m: door steps 0.3 to 1 m out copy at most as far inside as they stand out, under the 1.2 m where the frozen rule draws nothing (geometry, one bounce by the face).
+Source named: geometry; sim/lab/crane_far_v4.py
+
+## P1.10.17
+Problem: If not, what is the highest honest number
+Answer (solved): 20 m, today: the highest score from a rule frozen before scoring is 35 % of inner wall shown west and 30 % front at 21 and 23 % wrong (simulated, one house, one side each); the same rule did not hold on the G503 front.
+Source named: docs/debate/NIGHT.md; sim/lab/otter_mass.py (docs/debate/agents/otter/mass_out.txt)
+
+## P7.10.16
+Problem: Margin in dB
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: The lead in dB can't serve as trust: wrong winners lead by 2.0 to 3.7 dB over the true plan, the right winner led by 0.16 dB (simulated).
+Source named: OPEN.md
+
+## P9.1.19
+Problem: Smart meter
+Answer (ruled out): A smart meter sends whether or not anyone is home and sits outside, so it cannot say there is a person in the house
+Source named: evidence: docs/debate/mass/BRIEF.md
+
+## P4.8.15
+Problem: Empty space as proof of no wall
+Answer (solved): No echo is not proof of no wall: at 20 m rule C shows 0.35 of west and 0.30 of front wall places on aimed G502, so the picture must draw silence as 'unknown', never as open (simulated, one house).
+Source named: docs/debate/agents/crane/far_sums.txt
+
+## P9.3.13
+Problem: Bass that passes walls
+Answer (ruled out): Bass from a TV shows that a TV is on, not that a person is there, and the owner asks to make sure there are people
+Source named: evidence: docs/debate/mass/BRIEF.md
+
+## P10.3.9
+Problem: Shuffled sides
+Answer (solved): 20 m: one side's lines scored on another side's walls show 0.06 (west lines on front walls, 0.90 wrong) and 0.00 (front on west, 1.00 wrong), against 0.33 shown on the own sides (simulated, G502, frozen v4).
+Source named: evidence: sim/lab/crow_mass.py, docs/debate/agents/crow/mass_out.txt
+
+## P1.1.5
+Problem: Corner echo where two walls meet
+Answer (solved): 20 m: a corner of two block walls, against one wall face seen square on, is 0.3 to 2.4 dB weaker in H and 1.6 to 23 dB weaker in V for 2 to 20 degrees off square (calculated, two reflections, same lit area, smooth walls).
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P11.2.7
+Problem: Person who fell and can't open
+Answer (ruled out): 20 m: a lying person is found at 0.00 to 0.08 at 25 mW, so someone who fell cannot be relied on to show. 2.5 W would give 0.64 to 0.92, a power with no permit known. Traced 20 m echoes, one set of 96 bodies, two units 8 min, 25 mW, not converged (simulated).
+Source named: evidence: docs/debate/agents/bat/far_people_12dbi.txt
+
+## P1.9.20
+Problem: Which limit bites first
+Answer (solved): 20 m: for walls the outside copy bites first, over -32 dB at the garden depth in 100 % of wall-free lanes west and 80 % front (simulated, aimed, G502); for a person noise bites first, -8 to +4 dB over it at 1 microwatt (calculated).
+Source named: sim/lab/otter_far_strip.py (docs/debate/agents/otter/far_strip_out.txt); sim/lab/claude_far_sums.py

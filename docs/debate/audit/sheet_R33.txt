@@ -1,0 +1,106 @@
+# Sheet R33: 21 rows
+
+## P3.7.2
+Problem: Two officers on neighbouring sides
+Answer (solved): Neighbouring sides from 20 m, garden wall included: standing found 0.13, 0.20, 0.26 at 2, 8, 16 min; opposite sides 0.16, 0.23, 0.29; one unit 0.10, 0.15, 0.19 (calculated, wall loss guessed). Opposite beats neighbouring. Calculated from a 1 m sim; no traced 20 m confirmation.
+Source named: evidence: docs/debate/agents/wolf/far.out, docs/debate/agents/lynx/split.md
+
+## P10.7.15
+Problem: Test on one villa next
+Answer (solved): 20 m: done, and the rule failed: scored once from the street, unseen house G501 shows 0.18 of 41.0 m with 0.24 of 11.8 m wrong, under the 0.30 mark, and G504 draws nothing (simulated).
+Source named: evidence: docs/debate/claude_unseen_G501_front.txt; docs/debate/claude_unseen_G504_front.txt
+
+## P3.5.16
+Problem: Band chosen after measuring the wall
+Answer (ruled out): Choosing half the band from the wall fails: both faces are the same block, yet 1.6 to 3.2 GHz gives 0.42 shown, 0.21 wrong front and 0.39, 0.59 wrong west (full band wrong 0.21 to 0.23). Simulated, one house. Rule failed on unseen G501, G504.
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, docs/debate/agents/lynx/now_out.txt, sim/lab/lynx_now.py
+
+## P9.3.15
+Problem: Air ultrasound through a gap
+Answer (ruled out): 20 m: 40 kHz sound through a 1 cm by 1 m door gap brings a person's echo back to 22 m at -89 dB SPL, -49 after 40 dB of adding up, under a 0 dB noise floor even with 30 dB of horn gain (calculated; 1.32 dB/m air loss; source and echo area assumed)
+Source named: evidence: sim/lab/seal_mass.py, docs/debate/agents/seal/mass_out.txt
+
+## P4.1.11
+Problem: Stair wall
+Answer (ruled out): Stair walls did not throw more false lines: within 1 m of the stairs 0 of 29 marks are wrong against 38 of 155 elsewhere on the west face; the front draws nothing near the stairs (simulated, one house). Rule failed on unseen G501, G504.
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, docs/prompt-99.md, docs/debate/agents/crow/items.md
+
+## P4.1.1
+Problem: Block wall
+Answer (solved): From 20 m inner block walls are partly drawn: 0.32 west and 0.26 front of the walls behind the first, against 0.43 and 0.33 of the first inner wall (simulated, G502). Rule failed on unseen G501, G504.
+Source named: evidence: docs/debate/agents/lynx/redo_runs.txt, sim/lab/lynx_far_redo.py, docs/debate/agents/crow/items.md
+
+## P3.5.7
+Problem: Holes in the band for legal limits
+Answer (solved): Random holes ruin the 20 m map: 10 or 20 % of tones missing, zeroed or filled, draws 124 to 252 m, 0.78 to 0.91 wrong (simulated, G502, 30 draws). One 80 MHz gap costs little (0.38, 0.33 shown, wrong 0.27, 0.28). Legal gaps must be few solid blocks. Rule failed on unseen G501, G504.
+Source named: evidence: docs/debate/agents/lynx/redo_runs.txt, docs/debate/agents/lynx/sums_out.txt
+
+## P7.9.11
+Problem: Score with a plan
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec: "for the drawing no need". At 1 m, method test, list of 202 plans: the pick gave the whole inner plan in 1 of 5 villas (G502); the other four got 0.0 to 7.8 m right of 47 to 51 m inner wall (simulated).
+Source named: docs/debate/agents/ant/plan_tests_output.txt; OPEN.md
+
+## P3.9.6
+Problem: Averaging in time
+Answer (solved): From pole height longer listening barely helps sitting people (0.00, 0.02, 0.03 at 2, 8, 16 min). From 6 m up it does: 0.12, 0.23, 0.31 (calculated from a 1 m sim, one 25 mW unit; not confirmed by traced 20 m test).
+Source named: evidence: sim/lab/wolf_far.py, docs/debate/agents/wolf/far.out
+
+## P7.10.17
+Problem: Metres right after the match
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: Metres right after the match: 3.4, 28.1, 0.0, 6.9 and 7.8 m for G501 to G505, out of 46.8, 28.1, 49.9, 51.0 and 47.0 m (simulated).
+Source named: OPEN.md
+
+## P11.4.9
+Problem: Doors open
+Answer (ruled out): 20 m: no gap is read as an open door, because drawn lines cross doorways more often than wall: front 2.1 of 2.7 m of doorway against 7.2 of 16.0 m of wall, west 1.6 of 2.1 against 8.6 of 11.8 (all ground-floor inner walls facing that side, simulated, one house).
+Source named: docs/debate/agents/crane/far_lines_G502_front_pole_aim.json ; docs/debate/agents/crane/far_lines_G502_west_pole_aim.json ; sim/villa.py
+
+## P11.9.18
+Problem: Price per set
+Answer (solved): Price list for walls, two units: step A about USD 1,645, second unit about USD 446, first unit's three antennas USD 176 with shipping (two for the wall test USD 127), two poles AED 805: about USD 2,267 plus AED 805 (shop prices, source). Not priced: 10 m cable, crossbars, second computer, duties.
+Source named: docs/hardware.md
+
+## P7.10.9
+Problem: Real plan as the rival
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: Two plans copied from real Abu Dhabi drawings, stretched to the outline, fit 2.6 to 5.3 dB. One of them beats the true plan in G503; the true plan beats both in the other four (simulated).
+Source named: OPEN.md
+
+## P10.5.12
+Problem: Show the worst case
+Answer (solved): 20 m: two failures to show. The frozen wall rule drew nothing on unseen house G504, 0.00 of 37.4 m. With 1 microwatt one unit finds standing 0.02, sitting and lying 0.00 after 2 minutes (calculated). Lower cases may exist.
+Source named: evidence: docs/debate/claude_unseen_G504_front.txt; docs/debate/agents/wolf/far.out
+
+## P10.3.12
+Problem: Lines at the most common depths
+Answer (solved): 20 m: a guess with no radar, using the commonest wall places of G506 to G540 and the same drawn metres, shows 0.00 of G502 walls; 300 draws by how common show 0.05, against the rule's 0.33 (simulated; one house, the one the limit was set on, scan file lacks 4 repair marks). Unseen G501 front: 0.18, G504: none.
+Source named: evidence: sim/lab/crow_now.py, docs/debate/agents/crow/now_out.txt
+
+## P4.2.13
+Problem: Shift between heights
+Answer (solved): 2.3 and 2.8 m rows, west: median 3 cm apart, 1 in 10 by 51 cm or more, 83 % within 20 cm. Front: median 0 cm, 9 in 10 within 3 cm, 92 % within 20 cm (simulated, G502 only, 20 m).
+Source named: evidence: docs/debate/agents/lynx/redo_runs.txt, docs/debate/agents/crow/items.md
+
+## P9.10.15
+Problem: Full waveform inversion
+Answer (ruled out): 20 m: echoes go out and back, so full waveform fitting needs a start depth within a quarter wavelength, 1.6 to 4.7 cm at 1.6 to 4.8 GHz (calculated). On G502 only 0.01 and 0.17 of wall places have one of our lines that close (simulated, tuning house), and no house plan is used to start it.
+Source named: evidence: sim/lab/crow_mass.py, docs/debate/agents/crow/mass_out.txt
+
+## P10.6.9
+Problem: Spread
+Answer (solved): 20 m: the spread between houses is large: the same frozen street-side rule shows 0.39 of walls on the practice house G502, 0.18 on unseen G501 and nothing on unseen G504 (simulated).
+Source named: evidence: docs/debate/NIGHT.md 06:42 to 07:21; docs/debate/claude_unseen_G501_front.txt; docs/debate/claude_unseen_G504_front.txt
+
+## P7.10.16
+Problem: Margin in dB
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: The lead in dB can't serve as trust: wrong winners lead by 2.0 to 3.7 dB over the true plan, the right winner led by 0.16 dB (simulated).
+Source named: OPEN.md
+
+## P2.5.5
+Problem: Loss with frequency from two wall crossings
+Answer (solved): 20 m: high band minus low parts walls from the garden wall copy (0.94 west, 0.98 front on G502, 0.93 on the unseen G501 front) but not from other false peaks (0.52, 0.57, 0.50; 0.5 is a coin). So it can mark that copy and nothing else (simulated).
+Source named: sim/lab/otter_more.py (docs/debate/agents/otter/more_out.txt); docs/debate/agents/otter/now_out.txt
+
+## P7.10.19
+Problem: Time per house
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: scoring 202 plans took 0.13 to 0.38 s on one laptop core after the side maps existed (measured).
+Source named: OPEN.md

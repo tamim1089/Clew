@@ -1,0 +1,70 @@
+P4.3.1 | count line metres past true ends and doorways in the queued unseen street scans (G501, G504, G505) scored once
+P4.3.8 | join pieces within 0.3 m end to end in a new script on the two aimed G502 files, then the queued unseen street scans (G501, G504, G505) scored once; no added wrong metres
+P4.3.9 | rerun the aimed G502 map with garden and neighbour walls kept and count full-length lines: new script on existing files
+P4.3.16 | snap rule script on the drawn lines: added wrong against added shown, the queued unseen street scans (G501, G504, G505) scored once
+P4.4.1 | pass mark on the queued unseen street scans (G501, G504, G505) scored once
+P4.5.18 | pass mark on the queued unseen street scans (G501, G504, G505) scored once
+P4.9.1 | pass mark on the queued unseen street scans (G501, G504, G505) scored once
+P4.9.16 | pass mark on the queued unseen street scans (G501, G504, G505) scored once
+P4.4.2 | run 1.2 m reading (crane_far_run12.py) once on G504 and G505
+P4.4.3 | two-face delay fit script on the aimed G502 files
+P4.4.5 | edge-curve jamb fit on a far file traced with 4 MHz tones: needs the _fine tone option in the card batch
+P4.4.6 | wall-model fit script on the aimed west file; kill if walls add under 3 dB
+P4.4.7 | sparse solve script on the aimed G502 files, compared with 0.35 shown
+P4.4.8 | echo-family script on the aimed G502 files
+P4.4.10 | echo-family script on the aimed G502 files
+P4.4.11 | refocus the aimed files over 1, 3, 5 places instead of the 0.5 m box: new map script
+P4.4.14 | refocus the aimed files over 1, 3, 5 places instead of the 0.5 m box: new map script
+P4.4.12 | give each half band its own limit on one half walk, score on the other: script on existing files
+P4.4.16 | script: deeper line level either side of a near wall end on the aimed files
+P4.4.20 | trace G502 front with both antennas turned (vertical) and subtract: needs a polarisation switch in the scan
+P4.5.3 | G502 east scan (want file)
+P4.5.4 | G502 east scan (want file)
+P4.5.15 | G502 east scan (want file)
+P4.5.17 | G502 east scan (want file)
+P4.5.9 | G502 east scan, then join with and without mirroring
+P4.5.12 | mirrored-label check script, fed the G502 east scan
+P4.5.16 | learned chance per side needs many villas with two sides; first compare on G502 west and east
+P4.6.6 | pair_bath scan (want file)
+P4.6.11 | pair_bath scan (want file)
+P4.7.8 | pair_bath scan (want file)
+P4.6.19 | rugs and cushions: furn_front scan already wanted (carpet, cushion)
+P4.7.1 | low and drone rows with the pole rows on G502 front, then floor labels
+P4.7.4 | drone rows on G502 (want file)
+P4.7.13 | drone rows on G502 (want file)
+P4.7.14 | drone rows on G502 (want file)
+P4.7.19 | drone rows on G502 (want file)
+P4.8.1 | the rule on the queued unseen street scans (G501, G504, G505) scored once
+P4.8.2 | close-loop count script on front plus west lines; kill if under half the rooms close
+P4.8.3 | wall turned 10 degrees: needs a tilted-wall option in the villa builder, then one scan
+P4.8.7 | doorway reading from the doors_open low-row scan, then the room rule on it
+P4.8.8 | doorway reading from the doors_open low-row scan, then the room rule on it
+P4.8.10 | wrong-link count from front plus west lines: script
+P4.8.11 | plan chooser rerun with far maps as input: script, no new scan
+P4.8.12 | plan chooser rerun with far maps as input: script, no new scan
+P4.8.13 | calibration or training script on far files of many villas; G502 alone cannot settle it
+P4.8.14 | calibration or training script on far files of many villas; G502 alone cannot settle it
+P4.9.11 | calibration or training script on far files of many villas; G502 alone cannot settle it
+P4.9.12 | calibration or training script on far files of many villas; G502 alone cannot settle it
+P4.8.17 | count sure lines that vanish as G502 front then west are added: script
+P4.8.19 | search the aimed front map (not only lines) for a rising step pattern over x 7.0 to 8.6
+P4.9.2 | run the frozen learned rules on the queued unseen street scans (G501, G504, G505) scored once (inputs rebuilt from far maps)
+P4.9.3 | run the frozen learned rules on the queued unseen street scans (G501, G504, G505) scored once (inputs rebuilt from far maps)
+P4.9.4 | needs 20 sound traced villas first; card time, not hardware
+P4.9.5 | needs 20 sound traced villas first; card time, not hardware
+P4.9.6 | needs 20 sound traced villas first; card time, not hardware
+P4.9.10 | shell labels on a second villa: script on G504 or G505 files
+P4.9.13 | script adding slow drift to the aimed files; kill if a third of shown is lost
+P4.9.14 | second trace of G502 front (want file)
+P4.9.18 | second trace of G502 front (want file)
+P4.10.19 | second trace of G502 front (want file)
+P4.9.17 | noise-floor limit script, tried on the queued unseen street scans (G501, G504, G505) scored once
+P4.9.19 | rebuild the old rule's inputs from far files, or drop it
+P4.9.20 | stays closed until a frozen rule passes on new practice villas
+P4.10.4 | shuffle depth as well as place in the control script
+P4.10.5 | radar-free average plan script scored against the same walls
+P4.10.7 | count copies outside the strips on the queued unseen street scans (G501, G504, G505) scored once
+P4.10.13 | per depth step on the queued unseen street scans (G501, G504, G505) scored once
+P4.10.16 | a fresh program by someone else, written from the scan files alone
+P4.10.17 | a fresh program by someone else, written from the scan files alone
+P4.10.18 | limit frozen on G502, score G503 aimed: needs an aimed G503 front scan, a plain side-and-house run with no variant

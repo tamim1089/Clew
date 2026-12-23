@@ -1,0 +1,18 @@
+bare_box | G502 front | P1.7.17 P1.8.16 P1.2.14 P1.4.19 P1.6.10 P1.7.8 | rule C draws under 5 m of false line; level at 5.55 and 10.46 m under -45 dB of the face | over 5 m false kills the chain; over -35 dB at those depths means outside plus ringing can fake an inner wall
+no_cross2 | G502 front | P1.2.2 P1.1.13 P1.1.15 P1.7.5 P1.8.18 | closet wall (10.46 m in) goes from 0 % to over 30 % of lanes above -32 dB, level up 10 dB or more; far wall steps behind lanes 9 to 15 m | closet level up under 3 dB: that wall is not what hides it
+no_doorways | G502 front | P1.2.8 P1.5.7 P1.5.8 P1.7.18 | marks at doorway places rise by 0.3 of lanes once bricked, against the with-door scan | rise under 0.1: the map does not see a shut wooden door against block
+east_door_open | G502 east | P1.8.12 | with the door open, lanes 6.3 to 7.3 m show the 13.37 m partition gap: echo from beyond rises 6 dB or more over base east | change under 3 dB: the door adds no path (needs the base east line below, same batch)
+wall10cm | G502 front | P1.7.6 P1.6.13 P1.7.3 | the first cross wall's peak moves 10 cm deeper, within 5 cm | peak moves under 5 cm or over 15 cm
+base (no variant file, no change) | G502 east | P1.8.1 P1.8.4 P1.2.15 P1.8.13 P1.8.14 P1.6.20 | outer wall at its true depth within 10 cm; east shows at least 0.2 of its wall places; flipped walls score under half of true | east under 0.1 shown, or flipped scores as high as true
+no_furn (already queued) | G502 front | P1.4.13 P1.7.7 P1.5.13 | wall share shown changes by under 0.1 | change over 0.1: furniture decides what walls are drawn
+gyp_partition (Ant's variant and scan, no new run; gyp_studs withdrawn) | G502 front | P1.2.11 P1.7.19 P1.5.6 | against base front: walls behind the gypsum walls 10 dB or more louder; the studded first cross wall shown on at least 30 % of its lanes | walls behind under 3 dB louder, or studded wall shown under 10 %
+base (no change), in the same batch | G502 front | P1.6.10 P1.7.8 P1.2.6 P1.4.12 | base minus bare_box: over 10 % of the inside energy lies outside the empty shell's strongest modes; shell subtracted, wall places shown rise by 0.1 | under 10 % outside, or shown rises under 0.05
+base, drone heights 4.5 and 6.0 m | G502 front | P1.2.6 P1.4.12 P1.2.13 | ground inner walls shown 0.3 or more; upstairs walls 0.2 or more | ground under 0.2, or upstairs under 0.1
+base | G503 east and G504 east | P1.8.19 P1.8.20 | written before the scan: on G503 east, g_y_back1 (2.79 m, in the garden copy at 2.62 m) shows under 20 %, g_y_street0 (4.85 m) and g_y_back0 (4.91 m) show over 30 % | under 2 of 3 right
+short_walls | G502 front | P1.2.7 P1.1.6 | the four 0.8 m pieces are each shown on at least half their lanes; marks at their free ends within 0.3 m | under 2 of 4 pieces shown
+neighbour_east | G502 front | P1.4.7 P1.8.7 | wall share shown changes by under 0.05 and no new false line over 1 m long | over 1 m of new false line
+no_ystreet0 | G502 east | P1.8.6 P1.8.18 | with the long wall gone, wall places deeper than 1.63 m rise by 0.2 of their count against base east | rise under 0.05
+conc_cross2 | G502 front | P1.2.5 | closet wall behind 20 cm concrete stays at 0 % of lanes and its level drops 10 dB or more against gyp_partition or base | drops under 3 dB
+yard_things | G502 front | P1.2.20 P1.4.11 | car and two outdoor units add no line deeper than 0.5 m above -32 dB of the face | any new line past 0.5 m over 0.5 m long
+cross1_deep | G502 front | P1.8.11 | the first cross wall moved to 7.55 m in is still shown on at least 30 % of its lanes | shown under 10 %
+no_furn (same variant, other side) | G502 east | P1.8.10 | east wall share shown rises by under 0.1 without furniture | rises 0.1 or more: wardrobe and fridge shade the east walls

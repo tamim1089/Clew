@@ -1,0 +1,131 @@
+# Sheet R25: 26 rows
+
+## P7.8.20
+Problem: Errors that spread from one part to the next
+Answer (solved): General rule, not this house: one missed or invented 10 cm block wall moves marks behind it by about 9 cm (calculated, permittivity 3.5). So a wall rule may rank a person mark but must not delete it (design choice).
+Source named: sim/lab/bee_sums.py
+
+## P1.5.12
+Problem: Number of furniture pieces
+Answer (solved): Furniture and appliances to count in G502: 31 pieces, 24 downstairs and 7 upstairs, without doors, gates and 4 ducts (counted). This counts what must be found, not that it can be.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P1.10.14
+Problem: How much does a known facade add
+Answer (solved): 20 m front: hiding the lanes behind the face windows cuts wrong lines from 2.1 to 0.8 m but right lines from 7.0 to 3.6 m, so the mask does not pay (simulated, G502, one house, window places taken from the plan).
+Source named: sim/lab/otter_mass.py (docs/debate/agents/otter/mass_out.txt)
+
+## P11.4.9
+Problem: Doors open
+Answer (ruled out): 20 m: no gap is read as an open door. Drawn lines cross doorways about as often as wall: front 2.1 of 2.7 m of doorway against 7.2 of 12.3 m of wall, west 1.6 of 2.1 against 8.6 of 11.8 (ground floor, simulated, one house).
+Source named: docs/debate/agents/crane/far_lines_G502_front_pole_aim.json ; docs/debate/agents/crane/far_lines_G502_west_pole_aim.json ; sim/villa.py
+
+## P7.5.15
+Problem: Drawing without door state
+Answer (ruled out): No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: A drawing shows door places, not whether they are shut; a shut and an open door look alike from the side in our full field check (within 2 dB). Test from the front only.
+Source named: docs/debate/NIGHT.md; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P7.8.6
+Problem: Wall material and position
+Answer (solved): General rule, not this house: a permittivity wrong by 1 moves depths behind a 20 cm block wall by about 5 cm (calculated, 3.5 against 4.5: 0.20 m times the change in its square root).
+Source named: sim/lab/bee_sums.py
+
+## P9.10.17
+Problem: Exoplanet imaging
+Answer (ruled out): It needs the glare to stay put while the object turns. Our walls, garden wall and ground all stand still together, so there is nothing to turn against them; for people the matching idea is time differencing, which the people runs already use (reasoning).
+Source named: evidence: https://arxiv.org/abs/astro-ph/0512335
+
+## P4.5.7
+Problem: Weight by the number of walls crossed
+Answer (ruled out): 20 m west: lines with no drawn line in front are the least reliable (0.17 off any wall line against 0.00 behind one or two), so down-weighting marks behind walls would cut the better ones (simulated, one house).
+Source named: docs/debate/agents/crane/far_sums.txt
+
+## P7.5.2
+Problem: Wall removed
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: with west and front together 2 of 6 plans with a wall removed still beat the true plan (simulated, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farplan2.py
+
+## P11.4.7
+Problem: Walls that are likely
+Answer (ruled out): 20 m: the screen has no 'likely' wall class (code search of app/live.html). Its only two wall styles count scans, 'seen once' and 'seen twice', not how likely the wall is.
+Source named: app/live.html
+
+## P5.10.14
+Problem: IKEA style catalogues
+Answer (ruled out): A catalogue gives outer sizes, not echoes, and cannot say which pieces stand in a given house, so it cannot find or name furniture. At most it sets the size range in a size test, which the generated villas already vary.
+Source named: evidence: docs/handover/parts/doors_and_furniture.md
+
+## P9.2.14
+Problem: Wind pressure
+Answer (ruled out): A door-opening pressure step is read at the door gap, and the set-up is two men or two drones about 20 m outside the garden wall, not at the door
+Source named: evidence: docs/debate/mass/BRIEF.md
+
+## P1.5.13
+Problem: Place and turn of each piece
+Answer (solved): Unknowns for place and turn: 3 numbers per piece, 93 for G502's 31 pieces (counted). This counts what must be found, not that it can be.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P7.10.5
+Problem: True plan with one wall moved
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: One true wall moved 0.25 to 1.0 m: the moved plan fits better than the true one in 2 of 12 up to 18 of 22 cases per villa. The match can't place a wall (simulated).
+Source named: OPEN.md
+
+## P1.6.9
+Problem: Singular values above the noise
+Answer (solved): 20 m: one aimed side of G502 holds 170 (front) and 149 (west) singular values above 1 microwatt noise at 1 kHz a tone, out of 401; 33 and 30 are over 10 times that edge (simulated, one house, outside echoes included, so not all are about the inside).
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P1.6.13
+Problem: Bits lost to unknown wall delay
+Answer (solved): 20 m: one uncorrected 20 cm wall costs 0.3 dB of focusing at 3.2 GHz over a +-20 degree walk, three cost 3.2 dB (7.4 at 4.8 GHz); 10 cm walls cost 0.1 and 0.8 dB (calculated). Delay matters only behind several walls.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P7.6.2
+Problem: Predict only strong echoes
+Answer (ruled out): No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: Predicting only strong echoes: restrict the fit to wall places within Fresnel reach and facing the side, then see if ranks improve over 1, 21, 128, 19, 98. Kill if no villa gains.
+Source named: docs/debate/NIGHT.md; sim/lab/bee_plan.py, docs/debate/agents/bee/plan_edits_G503_5.txt, plan_edits_G501_2.txt
+
+## P7.4.6
+Problem: Building permit
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: a drawing copy took 3 working days, AED 100 (private blog summary, page gone).
+Source named: docs/debate/NIGHT.md; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P1.10.13
+Problem: How much does a known outline add
+Answer (solved): 20 m: each side's lines are measured from that side's own face echo, so a wrong house width does not move them; lines carried over to the opposite side would move by the error, and 0.5 m takes shown walls from 35 and 30 % to 0 % (simulated, G502 west and front).
+Source named: sim/lab/otter_mass.py (docs/debate/agents/otter/mass_out.txt)
+
+## P7.10.4
+Problem: True plan missing from the list
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: With the true plan missing, a winner still comes out, 0.26 to 1.30 dB ahead of the second. That lead is as big as or bigger than the true plan's lead where it won (0.16 dB).
+Source named: OPEN.md
+
+## P4.3.11
+Problem: Wall drawn through a room
+Answer (ruled out): 20 m: 'wrong marks only in doorways' holds on the aimed G502 front (all 2.1 m), not on the west (2.1 of 3.8 m), so 1.7 m of west lines lie where no wall line is (simulated, one house).
+Source named: docs/debate/agents/crane/far_sums.txt
+
+## P7.6.11
+Problem: Chance that no plan fits
+Answer (ruled out): No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: A none-fits answer needs a score that means the same in every house; true fits spread 3.3 to 8.3 dB. Test a score relative to shifted copies of the same plan.
+Source named: docs/debate/NIGHT.md; sim/lab/bee_plan.py, docs/debate/agents/bee/plan_edits_G503_5.txt, plan_edits_G501_2.txt
+
+## P11.9.18
+Problem: Price per set
+Answer (solved): Priced list for walls: step A about USD 1,645 (two radios and cables); second unit about USD 446 plus one pole AED 402.45 (shop prices, source). Second computer and crossbars are not priced; no people kit is priced.
+Source named: docs/hardware.md
+
+## P7.4.2
+Problem: Developer brochure
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: no source opened on developer brochure plans (status: not checked).
+Source named: docs/debate/NIGHT.md; docs/debate/NIGHT.md
+
+## P7.7.17
+Problem: Mixed moves: add, remove, slide a wall
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: The add, remove and slide test started from the true plan, which the tool will never have; from 20 m an added wall still won in 2 to 4 % of tries (simulated, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farplan.py
+
+## P9.5.14
+Problem: Dust flow under a door
+Answer (ruled out): A smoke test at a door gap needs a person at the door and says nothing by itself; the set-up is two men or two drones about 20 m outside the garden wall
+Source named: evidence: docs/debate/mass/BRIEF.md

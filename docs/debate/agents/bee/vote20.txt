@@ -1,0 +1,39 @@
+
+G501 front, 1200 plans, truth left out; 1290 half-metre pieces, 9.1 % on a true facing wall
+  vote, no radar           right of 5 m drawn 0.0 m, of 10 m drawn 0.0 m
+  vote weighted by radar   right of 5 m drawn 2.0 m, of 10 m drawn 3.5 m
+  radar echo alone         right of 5 m drawn 0.0 m, of 10 m drawn 2.0 m
+  weight of radar against habit (0 = habit only), right m of 10 m drawn: 0.00: 0.0, 0.25: 1.5, 0.50: 4.5, 0.75: 3.0, 1.00: 2.0
+  pieces shown at 20 to 40 %: 56, of them real 57 %
+  pieces shown at 40 to 60 %: 23, of them real 9 %
+  pieces shown at 60 to 80 %: 8, of them real 75 %
+  pieces shown at 80 to 100 %: 18, of them real 44 %
+  stop rule, largest change of any piece's share when 200 more plans are added: 200: 0.97, 400: 0.07, 600: 0.33, 800: 0.08
+  truth: fit 14.27 dB, best sampled 20.31 dB; true facing pieces 58.5 m; best plan holds 7.0 m, ten best median 14.8 m, any plan median 3.2 m
+  random-move search from the true plan, 3000 moves: fit 14.27 -> 31.47 dB, true facing pieces kept 0.0 of 58.5 m, walls 8 -> 7
+
+G502 front, 1200 plans, truth left out; 1200 half-metre pieces, 7.2 % on a true facing wall
+  vote, no radar           right of 5 m drawn 0.0 m, of 10 m drawn 0.0 m
+  vote weighted by radar   right of 5 m drawn 0.0 m, of 10 m drawn 0.0 m
+  radar echo alone         right of 5 m drawn 0.0 m, of 10 m drawn 3.0 m
+  weight of radar against habit (0 = habit only), right m of 10 m drawn: 0.00: 0.0, 0.25: 2.0, 0.50: 5.5, 0.75: 5.0, 1.00: 3.0
+  pieces shown at 20 to 40 %: 31, of them real 45 %
+  pieces shown at 40 to 60 %: 43, of them real 21 %
+  pieces shown at 60 to 80 %: 20, of them real 35 %
+  pieces shown at 80 to 100 %: 9, of them real 0 %
+  stop rule, largest change of any piece's share when 200 more plans are added: 200: 0.21, 400: 0.46, 600: 0.19, 800: 0.14
+  truth: fit 24.47 dB, best sampled 26.18 dB; true facing pieces 43.0 m; best plan holds 19.0 m, ten best median 7.2 m, any plan median 4.0 m
+  random-move search from the true plan, 3000 moves: fit 24.47 -> 38.59 dB, true facing pieces kept 0.0 of 43.0 m, walls 6 -> 5
+
+G504 front, 1200 plans, truth left out; 1290 half-metre pieces, 10.3 % on a true facing wall
+  vote, no radar           right of 5 m drawn 0.0 m, of 10 m drawn 0.5 m
+  vote weighted by radar   right of 5 m drawn 0.0 m, of 10 m drawn 0.0 m
+  radar echo alone         right of 5 m drawn 0.0 m, of 10 m drawn 0.0 m
+  weight of radar against habit (0 = habit only), right m of 10 m drawn: 0.00: 0.5, 0.25: 7.5, 0.50: 8.0, 0.75: 1.5, 1.00: 0.0
+  pieces shown at 20 to 40 %: 0, of them real 0 %
+  pieces shown at 40 to 60 %: 0, of them real 0 %
+  pieces shown at 60 to 80 %: 0, of them real 0 %
+  pieces shown at 80 to 100 %: 66, of them real 0 %
+  stop rule, largest change of any piece's share when 200 more plans are added: 200: 0.60, 400: 0.10, 600: 0.33, 800: 0.15
+  truth: fit 7.94 dB, best sampled 23.56 dB; true facing pieces 66.5 m; best plan holds 0.0 m, ten best median 2.5 m, any plan median 7.0 m
+  random-move search from the true plan, 3000 moves: fit 7.94 -> 32.98 dB, true facing pieces kept 0.0 of 66.5 m, walls 10 -> 8

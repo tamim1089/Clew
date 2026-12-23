@@ -1,0 +1,27 @@
+P1.5.3 | RIGHT | reran fox_pile1.py count: G502 inner pieces ground 6, upper 9; group is "How many unknowns a villa has" | 
+P7.4.7 | RIGHT | owner's words in NIGHT.md; handover 3.8 has Civil Defence 2008, villas not named; row is only about a plan file | 
+P9.7.4 | NOT ANSWERED | group is "People as sensors": the owner as a source can tell rooms and who is inside; only his drawing is excluded by "for the drawing no need" | keep drawing ruled out, answer what the owner's spoken information is used for, or ask hex
+P10.9.6 | RIGHT | read docs/prompt-99.md: ceiling, best number, three short lines are there; row says nothing enforces it | 
+P10.3.5 | RIGHT | crow_mass.py and mass_out.txt: face not heard, 0.0 m, gate off 108.6 and 81.9 m; gate is a stand-out ratio so noise scale does not decide it | 
+P7.5.11 | RIGHT | plan_tests_output: true winner G502 8.27, wrong winners 6.61 to 8.88 dB; NIGHT.md has owner's words | 
+P2.2.9 | TOO STRONG | geometry: only a bush under 1.2 m in front gives a copy under 1.2 m inside; a garden bush 1.5 to 3 m in front (house 1.5 to 4 m behind wall) copies to 1.5 to 3 m inside, where the rule draws | state "only bushes within 1.2 m of the face"; others open
+P7.6.19 | WRONG | aim_rerun gives -17.53 and -15.48 dB (ok), but "G503 has no 20 m file" is false: results/neon/raw_hollow_G503_front_far20_pole.npz exists (12-22 23:26) and was scored; at 1.0 m the G503 mirror beat the truth by 2.89 dB but was rank 2, not the winner | write "G503 has only a front file, not aimed, mirror test not run on it"; "beat the truth" for "won"
+P2.3.5 | RIGHT | crane_far_v4.py: NEAR = 1.2 removes every line nearer than 1.2 m; a frame is at face depth | 
+P7.6.8 | RIGHT | aim_rerun: rank 1 and 2 of 201; winners without truth 0.0 of 12.0 and 9.7 of 16.1 m facing | 
+P4.3.5 | NOT ANSWERED | recounted far_sums lists: 16 of 22 short by 0.3 m or more, worst 8.9 (numbers ok); crane_far_sums.py never looks at which ends have furniture in front | split the 22 ends into furniture-hidden and clear, or say furniture effect not tested
+P7.3.3 | RIGHT | redid bee_sums: seen above 2.56 to 2.66 m (2.5 m wall), 2.02 to 2.06 m (2.0 m wall); group is "visible from outside", optical | 
+P11.1.8 | RIGHT | far_people_12dbi.txt: lying at 25 mW 0.00, 0.00, 0.00, 0.08 | 
+P1.1.4 | RIGHT | pile1_out: difference 0.1 to 0.2 dB; 1.2 and 0.7 m over 27 m gives 2.5 and 1.5 deg | 
+P11.2.8 | RIGHT | same file: sitting at 25 mW 0.11, 0.26, 0.20, 0.32 | 
+P4.11.15 | TOO STRONG | read draw/on_at: peaks only deleted, but each is then moved 15 cm (B_SHIFT); and lines_off says 2.1 of 3.8 m (west) and 2.1 of 2.1 m (front) scored wrong sit on a wall's own line in a doorway, so "on no wall" is false for them | say "measured peak moved 15 cm"; "scored wrong (partly doorway lanes)" instead of "on no wall"
+P1.6.11 | TOO STRONG | pile1_out: 2813/32 s/88 and 2448/26 s/95 ok; but the sum takes one number per singular mode of a (pairs x tones) matrix, ignoring what the mode shapes carry, so it is not the bits one side gives nor a bit rate | call it "sum of log2(1+SNR) over the data matrix's modes", or compute a real capacity
+P4.10.11 | NOT ANSWERED | per-villa score asked; only the 1 m figure is dropped. At 20 m G502 is scored and unseen G503 front failed (crane items P4.5.18: under a fifth shown, most lines wrong) | give the 20 m per-villa numbers
+P7.5.10 | RIGHT | row sits under "When the plan is wrong", owner's words in NIGHT.md; the trace is written as a test, not as done | 
+P1.4.9 | RIGHT | redid hypot: 0.60 m (2.3 m) and 0.14 m (10 m), both inside 1.2 m | 
+P1.5.16 | RIGHT | reran fox_pile1.py count: 5 bodies, four people and a cat | 
+P2.3.13 | RIGHT | crane_far_v4.py NEAR = 1.2; door and frame at face depth | 
+P5.10.5 | RIGHT | 0.094x27/1.0 = 2.54 m, 0.34 m for 3.7 m spread; bat_far_two.out has both | 
+P10.10.12 | RIGHT | TEAM.md line 53: never open G401 to G440; row says nothing enforces it | 
+P7.9.5 | RIGHT | owner's words cover a plan wall; 26 % found in ant/plan_tests_output.txt line 84, marked 1 m only | name that file as source for the 26 %
+P7.10.20 | RIGHT | row is about a failed plan match; 8.3 and 6.6 to 8.9 dB match plan_tests_output (1 m, said so) | name that file as source, OPEN.md holds only the owner's words
+P9.10.21 | WRONG | claude_rhythm_key.py (rerun) says the loud 2.4 GHz radio learns the person's movement itself, then the fine radio looks for it: no earlier recording is needed. 0.45 and 0.86 are sitting people with 4.5 and 13.5 dB assumed extra gain (today 0.23) | drop "no such recording"; say: needs the loud radio to learn the rhythm from outside, not shown; give gains with the numbers, or reopen

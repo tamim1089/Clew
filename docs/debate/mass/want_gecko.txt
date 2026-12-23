@@ -1,0 +1,2 @@
+no_inner | G503 front | P10.5.16, P10.6.7 | with inner walls gone the rule draws under 5 m of line (15.4 m with walls, older scan) | 7.7 m or more drawn kills the claim that the lines come from inner walls
+car_in_street | G502 front | P10.5.9 | share of wall shown moves by under 0.05 (car is lower than the garden wall) | a move of 0.05 or more: a parked car in the street changes what is found

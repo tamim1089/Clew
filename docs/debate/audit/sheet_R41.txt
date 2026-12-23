@@ -1,0 +1,141 @@
+# Sheet R41: 28 rows
+
+## P9.1.6
+Problem: Phones on the mobile network
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: 20 m: operator location of phones does not depend on where we stand; it needs a legal order. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; evidence: none yet
+
+## P5.11.9
+Problem: Small objects left out or not
+Answer (solved): Answered: Every piece counts, small ones too; also print the score for pieces a person can hide behind. What is known: Should chairs, lamps and small tables count against us? hex: score only things a person can hide behind or in, or everything. Said where: owner 22 Dec: "Keep these definitions as they are. A number below 99 % is reported as not reached".
+Source named: docs/debate/mass/hex_sort.txt; sim/lab/things_physics.py (run 2026-12-22 by Bat; material and face tables)
+
+## P3.1.2
+Problem: Front only, when the back is closed
+Answer (solved): 20 m, front only: it can show only walls parallel to the front (mirror law). Of those, five houses show 0.18 (G501), 0.40 (G502), 0.00 (G503), 0.00 (G504) and 0.24 (G505) of their length, so a closed back means most walls are missing (simulated, one front scan each).
+Source named: docs/debate/agents/raven/houses_out.txt
+
+## P1.10.16
+Problem: Is 99 % possible from outside with radar alone
+Answer (solved): Answered: Yes, go on; the screen reports what is below 99 % as not reached. What is known: Question for hex: the best from 20 m so far is about a third of the inner wall, one house (simulated), and 99 % is not shown by anyone. Said where: owner 22 Dec: "Keep these definitions as they are. A number below 99 % is reported as not reached".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/otter/check.md
+
+## P11.5.20
+Problem: Anything not needed for this step
+Answer (solved): Decided by us as a default the owner can change: Keep picture, top line and key; fold or drop the rest (not built). Reason: only what the step needs. What is known: hex: remove the button, unit map, note and fold, so only picture, top line and key stay? Today all of them are on the screen.
+Source named: docs/debate/mass/hex_sort.txt; app/live.html
+
+## P9.8.5
+Problem: Radar and phones
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: A phone sending 0 to 20 dBm is 7 to 39 dB over noise through one block wall at 10 to 40 m (calculated, free space plus 15 dB wall); hearing is easy, placing it is not shown. hex must allow reading that signal. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/crow/far.txt, sim/lab/crow_far.py
+
+## P6.8.20
+Problem: Unknown shown as unknown
+Answer (solved): Decided by us as a default the owner can change: Yes: show it as "moving, kind unknown" with its own shape, kept on screen and not counted as a person. Reason: follows the owner's human versus cat requirement without inventing.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md
+
+## P9.8.13
+Problem: Light pushes, sound listens
+Answer (solved): Decided by us as a default the owner can change: No: no use of phones, routers, microphones or lasers aimed at the home in version one. Reason: privacy law risk and not needed for the radar picture. What is known: 20 m: a laser cannot work through block walls; only bare window glass is left, untried.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/debate/agents/bee/check.md
+
+## P11.10.7
+Problem: Iceni Labs
+Answer (solved): Decided by us as a default the owner can change: Drop Iceni Labs. Reason: only old news summaries. What is known: Iceni Labs SafeScan appears in 2020 news only (search summaries, not opened).
+Source named: docs/debate/mass/hex_sort.txt; docs/research/one-side/F_product.md
+
+## P4.1.19
+Problem: Outer wall, which is known
+Answer (solved): Decided by us as a default the owner can change: Print inner and outer wall scores apart; the inner score is the headline. Reason: the outer wall can be taped, so it must not lift the score. What is known: The outer wall can be taped from outside, so it may be taken as known.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/prompt-99.md
+
+## P5.5.11
+Problem: Bathroom doors on corridors
+Answer (solved): Decided by us as a default the owner can change: No house habits in version one, neither to draw nor to rank echoes. Reason: unmeasured in real UAE villas, and the owner wants only what the radar found. What is known: May the tool use house habits to rank unclear echoes (never to draw them), yes or no? A narrow bathroom door on a corridor is one, unmeasured.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/things/answer.md
+
+## P3.10.9
+Problem: Choice shown as one arrow
+Answer (solved): Decided by us as a default the owner can change: Yes: one arrow and metres to the next spot (not built). Reason: usual form for a handheld. What is known: One arrow and a distance is the usual form for a person holding a unit; nothing here tests it.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/debate/agents/lynx/sources.md
+
+## P3.1.20
+Problem: Places an officer may not reach
+Answer (solved): Decided by us as a default the owner can change: Use only sides with free public or plot-side ground; mark the rest as not seen. Reason: access to other land has not been given. What is known: 20 m: which sides can officers use? A 20 m stand needs 20 m free plus the street; the villa file has a 9 to 15 m road, so one side may offer only 13 m.
+Source named: docs/debate/mass/hex_sort.txt; sim/villa_hard.py
+
+## P8.10.1
+Problem: Analyser with two ports and two antennas
+Answer (solved): Answered: No kit is bought now. What is known: May we buy the bench kit (LibreVNA about 650 to 700 USD or EUR, two LP0965 antennas at 111 USD each, cables)? Prices are listings read on 12 December Said where: owner 22 Dec: "Don't buy, publish, commit or push anything".
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/research/one-side/G_buy_list.md
+
+## P11.5.13
+Problem: Certainty we don't have
+Answer (solved): Decided by us as a default the owner can change: No "sure" word and no percentage until a held-out score exists (not built). Reason: no measured rate to back them. What is known: needs people: reading_sheet.md, 30 minutes. Fault: 'Wall sure' and 'Shut door sure' have no measured rate. Passes when the words are gone until a held-out score exists and the officer asks to confirm a door by eye.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P6.10.15
+Problem: Phone signal height
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md
+
+## P3.9.18
+Problem: Charging in the field
+Answer (solved): Decided by us as a default the owner can change: Yes: car-socket charging and one shift of running (design target, not tested). Reason: normal police field gear.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/research/audit/HARDWARE_SPEC.md
+
+## P11.5.15
+Problem: Bright white at night
+Answer (solved): Decided by us as a default the owner can change: Light page by day, dark view at night (not built). Reason: glare in a dark street; both views are cheap. What is known: needs people: reading_sheet.md, 30 minutes. Fault: the page is cream with no dark style. Passes when a night view exists and officers read the top line in a dark room without complaint of glare.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P9.5.13
+Problem: Smell
+Answer (solved): Decided by us as a default the owner can change: Radar and a phone screen only; dogs, meters and intercepts are police procedure outside the tool. Reason: one method to prove first. What is known: Would a police dog at the door be acceptable? A dog smells live people through gaps; an electronic nose for this was not found by me and was not searched deeply
+Source named: docs/debate/mass/hex_sort.txt; evidence: none yet
+
+## P11.9.12
+Problem: Screen behind the officer
+Answer (solved): Decided by us as a default the owner can change: One screen in version one. Reason: the second needs a radio link that is not built. What is known: 20 m: two men on opposite sides are 56 to 60 m apart (calculated), so a second screen needs its own radio link; none is built or tested.
+Source named: docs/debate/mass/hex_sort.txt; sim/lab/heron_far_rows.py; app/live.html
+
+## P3.10.8
+Problem: Choice made by the officer
+Answer (solved): Decided by us as a default the owner can change: Yes, he can overrule, and the screen recounts the rest. Reason: the officer is responsible for his position.
+Source named: docs/debate/mass/hex_sort.txt; evidence: sim/lab/lynx_places.py
+
+## P3.7.8
+Problem: Unit slid under the door
+Answer (solved): Decided by us as a default the owner can change: Version one sends nothing into the house and asks no officer to. Reason: the set-up keeps our kit outside the garden wall; entry tools are a police decision. What is known: A unit slid under the door goes into the house. hex ruled out touching the wall from outside; whether police tools may go inside was never asked (question 3).
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/debate/DECISIONS.md
+
+## P2.9.9
+Problem: Removal by processing alone
+Answer (solved): 20 m, processing alone takes off the garden-wall copy at its depth: 3 patterns 19 dB west and 13 dB front; low rank plus sparse split 29 and 33 dB (from -28 and -22 against the face, middle wall-free lane). It removes nothing else measured here, and long real walls can suffer (simulated, G502).
+Source named: sim/lab/raven_p2.py; docs/debate/agents/raven/p2_out.txt
+
+## P9.7.18
+Problem: Phone location history
+Answer (solved): Phone location history: Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P3.9.10
+Problem: Time until entry in a real case
+Answer (solved): Decided by us as a default the owner can change: Design for a first picture in 2 minutes and a full one in 15. Reason: police times unknown; both cases covered.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md
+
+## P11.4.19
+Problem: Next place to scan
+Answer (solved): Decided by us as a default the owner can change: Show one next standing spot (not built; test with people under question 2). Reason: one next action. What is known: needs people: reading_sheet.md, 30 minutes. The older app says 'Stop here and hold still'; villa.html names no next spot. Crow calculated that long parking at suspect places lifts one sitting person from 0.14 to 0.41. Test with three people and false hints.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P9.10.13
+Problem: Photoacoustic imaging
+Answer (solved): Decided by us as a default the owner can change: No: no use of phones, routers, microphones or lasers aimed at the home in version one. Reason: privacy law risk and not needed for the radar picture. What is known: 20 m: photoacoustic cannot work through block walls; only bare window glass is left, untried.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/debate/agents/bee/check.md
+
+## P9.6.18
+Problem: Negotiation phone
+Answer (solved): Negotiation phone: Decided by us as a default the owner can change: Version one sends nothing into the house and asks no officer to. Reason: the set-up keeps our kit outside the garden wall; entry tools are a police decision.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md

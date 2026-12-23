@@ -1,0 +1,238 @@
+P1.9.8 | c | Waits on question 1 (TDRA and lawyer). Nothing is sent or transmitted until then. | only the owner can send a letter or hire counsel
+P1.9.9 | b | Design for 2 minutes held still per side and report what 30 s gives. | short stand; 120 to 480 s adds only 6 dB (calculated)
+P1.10.16 | a | Yes, go on; the screen reports what is below 99 % as not reached. | owner 22 Dec: "Keep these definitions as they are. A number below 99 % is reported as not reached"
+P1.10.18 | b | Nothing is placed inside; what that loses is reported as not reached. | the set-up is outside the garden wall
+P2.1.8 | a | No. Every side with room is used; a side with no standing room is shown as not seen. | owner 22 Dec: "Two people or drones can walk around all four sides"
+P2.5.14 | b | No screen behind the antennas in version one. | one more thing to carry, and it leaves the garden wall copy
+P2.5.20 | b | No scan of a neighbour's villa. | another family, no warrant
+P2.9.14 | a | Use the free software removal; ask no price and buy no absorber now. | owner 22 Dec: "Don't buy, publish, commit or push anything"
+P3.1.11 | b | No neighbour roof or plot; that side is shown as not seen. | needs a third party's consent
+P3.1.20 | b | Use only sides with free public or plot-side ground; mark the rest as not seen. | access to other land has not been given
+P3.2.19 | b | Accept that he may be seen; the screen says nothing about concealment. | commander's judgement
+P3.2.20 | b | Officers are told not to raise a mast under or near overhead lines. | cheap safety rule, and no UAE clearance figure was found
+P3.4.9 | b | No stickers or laser dots on the house. | the team does not cross the garden wall
+P3.5.2 | c | Waits on question 1 (TDRA and lawyer). Nothing is sent or transmitted until then. | only the owner can send a letter or hire counsel
+P3.7.8 | b | Version one sends nothing into the house and asks no officer to. | the set-up keeps our kit outside the garden wall; entry tools are a police decision
+P3.9.1 | c | Waits on question 1 (TDRA and lawyer). Nothing is sent or transmitted until then. | only the owner can send a letter or hire counsel
+P3.9.4 | c | Waits on question 1 (TDRA and lawyer). Nothing is sent or transmitted until then. | only the owner can send a letter or hire counsel
+P3.9.10 | b | Design for a first picture in 2 minutes and a full one in 15. | police times unknown; both cases covered
+P3.9.11 | b | Two officers, one pole each, set up within 2 minutes (our target, not tried). | two men are already the set-up
+P3.9.18 | b | Yes: car-socket charging and one shift of running (design target, not tested). | normal police field gear
+P3.9.19 | b | One spare set per team and half a day of training (targets, not tested or priced). | ordinary practice
+P3.10.4 | b | The officer decides where it is safe to stand; the screen only suggests. | the radar knows nothing of the threat
+P3.10.8 | b | Yes, he can overrule, and the screen recounts the rest. | the officer is responsible for his position
+P3.10.9 | b | Yes: one arrow and metres to the next spot (not built). | usual form for a handheld
+P4.1.5 | b | Half-height wall gets its own low mark and is scored apart from walls. | it is cover but not a room divider
+P4.1.6 | b | A counter drawn as a low block is right; drawn as a wall it counts wrong. | an officer can see and shoot over it
+P4.1.7 | b | A floor-to-ceiling wardrobe that closes a room counts as wall. | it blocks sight and movement like one
+P4.1.14 | b | A parapet or balcony wall is drawn as a low wall and scored with outer walls. | it is outside the rooms
+P4.1.19 | b | Print inner and outer wall scores apart; the inner score is the headline. | the outer wall can be taped, so it must not lift the score
+P4.1.20 | b | A shut door is scored as a door; a wall line across the leaf counts wrong. | the officer must know it opens
+P4.2.20 | b | Keep 0.35 m and print the score at 0.2 m beside it. | changing the pass mark would break comparisons
+P4.4.17 | b | Yes, the second man or drone may stand behind the villa as sender where there is free ground; it stays an extra, not a need. | two are already allowed; through-sending is not yet good enough (simulated)
+P4.4.18 | b | Yes, the second man or drone may stand behind the villa as sender where there is free ground; it stays an extra, not a need. | two are already allowed; through-sending is not yet good enough (simulated)
+P4.5.1 | a | Yes, plan for both sides where there is free ground; otherwise that side is shown as not seen. | owner 22 Dec: "Two people or drones can walk around all four sides"
+P4.5.5 | a | Yes, plan for both sides where there is free ground; otherwise that side is shown as not seen. | owner 22 Dec: "Two people or drones can walk around all four sides"
+P4.5.6 | b | Do not require two facing sides; use a facing pair for calibration only when both exist. | many plots will not give both
+P4.5.14 | b | Yes, the second man or drone may stand behind the villa as sender where there is free ground; it stays an extra, not a need. | two are already allowed; through-sending is not yet good enough (simulated)
+P4.6.15 | b | No: the picture does not claim which walls carry the floor. | radar gives no such reading
+P4.7.15 | a | Plan for drones and poles; nothing flies before a written permit (question 1). | owner's set-up of 22 Dec, 22:51, as written in docs/debate/mass/BRIEF.md: two men or two drones, about 20 m outside the garden wall
+P4.7.16 | b | No looking down through the roof in version one. | needs flight over the house under a permit we do not have
+P4.8.6 | b | Keep 1.0 to 1.5 m, labelled assumed, until a real house is measured. | nothing turns on it yet
+P4.8.20 | a | People and where we could not look come first; walls after. | owner's set-up of 22 Dec, 22:51, as written in docs/debate/mass/BRIEF.md: "just wanna make sure there is people there, and differeciat that it sa human not a shoe or a cat"
+P4.11.5 | b | No house habits in version one, neither to draw nor to rank echoes. | unmeasured in real UAE villas, and the owner wants only what the radar found
+P4.11.10 | c | Waits on question 2 (people to try the screen). The script and page come from us. | only the owner can bring people
+P4.11.14 | a | No. The tool uses no drawing of the house. | owner 2026-12-23 06:47: "for the drawing no need"
+P4.11.17 | c | Waits on question 2 (people to try the screen). The script and page come from us. | only the owner can bring people
+P4.11.18 | a | No trade is chosen: missed and false are both held to the 99 % limits, and both numbers are printed. | owner 22 Dec: "Keep these definitions as they are. A number below 99 % is reported as not reached"
+P4.11.19 | a | No trade is chosen: missed and false are both held to the 99 % limits, and both numbers are printed. | owner 22 Dec: "Keep these definitions as they are. A number below 99 % is reported as not reached"
+P4.11.20 | a | 99 % stays the target for every wall; marks below it are reported as not reached. | owner 22 Dec: "Keep these definitions as they are. A number below 99 % is reported as not reached"
+P5.1.12 | b | The officer looks at the front door himself; it is not drawn as a radar finding. | his eye beats radar there
+P5.5.3 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P5.5.4 | b | Version one sends nothing into the house and asks no officer to. | the set-up keeps our kit outside the garden wall; entry tools are a police decision
+P5.5.7 | b | No: no use of phones, routers, microphones or lasers aimed at the home in version one. | privacy law risk and not needed for the radar picture
+P5.5.8 | b | No house habits in version one, neither to draw nor to rank echoes. | unmeasured in real UAE villas, and the owner wants only what the radar found
+P5.5.10 | b | No house habits in version one, neither to draw nor to rank echoes. | unmeasured in real UAE villas, and the owner wants only what the radar found
+P5.5.11 | b | No house habits in version one, neither to draw nor to rank echoes. | unmeasured in real UAE villas, and the owner wants only what the radar found
+P5.5.12 | b | No house habits in version one, neither to draw nor to rank echoes. | unmeasured in real UAE villas, and the owner wants only what the radar found
+P5.5.15 | b | No house habits in version one, neither to draw nor to rank echoes. | unmeasured in real UAE villas, and the owner wants only what the radar found
+P5.5.16 | b | Draw nothing from household habits. | no source, and a guess could mislead an entry
+P5.5.17 | b | Draw nothing from household habits. | no source, and a guess could mislead an entry
+P5.5.18 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P5.5.19 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P5.6.17 | b | No basements in version one; shown as not seen. | the soil blocks the radar and no test villa has one
+P5.6.18 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P5.8.6 | b | Show boxes without names, and a type chance only where a type has passed a held-out test; none shown as reached below 99 %. | names were right for 30 of 184 pieces (simulated, faulty edges)
+P5.8.18 | b | Show boxes without names, and a type chance only where a type has passed a held-out test; none shown as reached below 99 %. | names were right for 30 of 184 pieces (simulated, faulty edges)
+P5.11.8 | b | Count 0.3 m on both sides, as guess_things does, and print the 20 % figure too. | one scoring rule, already in the code
+P5.11.9 | a | Every piece counts, small ones too; also print the score for pieces a person can hide behind. | owner 22 Dec: "Keep these definitions as they are. A number below 99 % is reported as not reached"
+P5.11.10 | a | No weighting; every piece counts once. | owner 22 Dec: "Keep these definitions as they are. A number below 99 % is reported as not reached"
+P5.11.11 | a | Hidden pieces stay in the count as misses; the hidden share is printed beside it. | owner 22 Dec: "Keep these definitions as they are. A number below 99 % is reported as not reached"
+P6.1.16 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P6.1.17 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P6.8.13 | b | The tool gives no prompt to knock, call or make noise; if they do on their own order, the live picture just shows what moves. | it warns the people inside, so it is the commander's call
+P6.8.14 | b | The tool gives no prompt to knock, call or make noise; if they do on their own order, the live picture just shows what moves. | it warns the people inside, so it is the commander's call
+P6.8.15 | b | The tool gives no prompt to knock, call or make noise; if they do on their own order, the live picture just shows what moves. | it warns the people inside, so it is the commander's call
+P6.8.16 | b | No: no use of phones, routers, microphones or lasers aimed at the home in version one. | privacy law risk and not needed for the radar picture
+P6.8.20 | b | Yes: show it as "moving, kind unknown" with its own shape, kept on screen and not counted as a person. | follows the owner's human versus cat requirement without inventing
+P6.10.15 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P6.10.20 | b | Yes: one mark on both floors labelled "floor unknown". | honest and simple
+P6.11.16 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P6.11.17 | b | The tool gives no prompt to knock, call or make noise; if they do on their own order, the live picture just shows what moves. | it warns the people inside, so it is the commander's call
+P6.11.18 | b | The tool gives no prompt to knock, call or make noise; if they do on their own order, the live picture just shows what moves. | it warns the people inside, so it is the commander's call
+P6.11.20 | b | Version one sends nothing into the house and asks no officer to. | the set-up keeps our kit outside the garden wall; entry tools are a police decision
+P6.12.4 | b | Test houses hold 0 to 15 people, mostly 3 per floor, and include 1, 6 and 15. | covers empty, family and gathering
+P6.12.5 | b | Keep one third lying and one third sitting, and report each posture apart. | the police mix is unknown; per-posture numbers can be reweighted later
+P6.12.6 | b | Keep one third lying and one third sitting, and report each posture apart. | the police mix is unknown; per-posture numbers can be reweighted later
+P6.12.20 | a | No trade is chosen: missed and false are both held to the 99 % limits, and both numbers are printed. | owner 22 Dec: "Keep these definitions as they are. A number below 99 % is reported as not reached"
+P7.3.13 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P7.4.4 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P7.4.5 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P7.4.8 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P7.4.9 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P7.4.11 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P7.4.15 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P7.4.16 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P7.4.18 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P7.9.6 | c | Waits on question 2 (people to try the screen). The script and page come from us. | only the owner can bring people
+P7.9.7 | c | Waits on question 2 (people to try the screen). The script and page come from us. | only the owner can bring people
+P7.9.8 | a | Keep guesses, drawn differently from measured walls and left out of the measured count. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "sure and guessed marks drawn differently"
+P7.9.14 | a | No. The tool uses no drawing of the house. | owner 2026-12-23 06:47: "for the drawing no need"
+P8.6.15 | b | No basements in version one; shown as not seen. | the soil blocks the radar and no test villa has one
+P8.7.12 | b | Assume no jammer; ask the police partner about jamming before any field day. | cheap to ask later, changes nothing in the simulator
+P8.10.1 | a | No kit is bought now. | owner 22 Dec: "Don't buy, publish, commit or push anything"
+P8.10.10 | c | Waits on question 3 (a real wall or house to test on). | only the owner knows what walls he can use and who owns them
+P8.10.11 | c | Waits on question 4 (police or civil-defence sponsor). | only the owner knows who he can bring
+P8.10.12 | c | Waits on question 4 (police or civil-defence sponsor). | only the owner knows who he can bring
+P8.10.17 | c | Waits on question 1 (TDRA and lawyer). Nothing is sent or transmitted until then. | only the owner can send a letter or hire counsel
+P8.10.18 | c | Waits on question 3 (a real wall or house to test on). | only the owner knows what walls he can use and who owns them
+P9.1.6 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P9.2.20 | b | No, do not ask an operator to turn a mast; our own sender is used. | weaker than our own wide band from 20 m
+P9.5.1 | b | No X-ray, gamma or neutron method. | radiation on people inside is not justifiable
+P9.5.2 | b | No X-ray, gamma or neutron method. | radiation on people inside is not justifiable
+P9.5.3 | b | No X-ray, gamma or neutron method. | radiation on people inside is not justifiable
+P9.5.13 | b | Radar and a phone screen only; dogs, meters and intercepts are police procedure outside the tool. | one method to prove first
+P9.5.16 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P9.5.17 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P9.5.20 | b | Radar and a phone screen only; dogs, meters and intercepts are police procedure outside the tool. | one method to prove first
+P9.6.3 | b | Version one sends nothing into the house and asks no officer to. | the set-up keeps our kit outside the garden wall; entry tools are a police decision
+P9.6.4 | b | Version one sends nothing into the house and asks no officer to. | the set-up keeps our kit outside the garden wall; entry tools are a police decision
+P9.6.5 | b | Version one sends nothing into the house and asks no officer to. | the set-up keeps our kit outside the garden wall; entry tools are a police decision
+P9.6.6 | b | Version one sends nothing into the house and asks no officer to. | the set-up keeps our kit outside the garden wall; entry tools are a police decision
+P9.6.7 | b | Version one sends nothing into the house and asks no officer to. | the set-up keeps our kit outside the garden wall; entry tools are a police decision
+P9.6.15 | b | No: no use of phones, routers, microphones or lasers aimed at the home in version one. | privacy law risk and not needed for the radar picture
+P9.6.17 | b | Version one sends nothing into the house and asks no officer to. | the set-up keeps our kit outside the garden wall; entry tools are a police decision
+P9.6.18 | b | Version one sends nothing into the house and asks no officer to. | the set-up keeps our kit outside the garden wall; entry tools are a police decision
+P9.6.19 | b | Version one sends nothing into the house and asks no officer to. | the set-up keeps our kit outside the garden wall; entry tools are a police decision
+P9.7.1 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P9.7.4 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P9.7.11 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P9.7.13 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P9.7.14 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P9.7.15 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P9.7.16 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P9.7.17 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P9.7.18 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P9.8.5 | a | Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P9.8.13 | b | No: no use of phones, routers, microphones or lasers aimed at the home in version one. | privacy law risk and not needed for the radar picture
+P9.9.8 | a | Yes, a second person may carry it. | owner's set-up of 22 Dec, 22:51, as written in docs/debate/mass/BRIEF.md: two men or two drones, about 20 m outside the garden wall
+P9.9.10 | b | No helper method is designed until a lawyer has cleared it. | avoids building something unlawful
+P9.9.20 | b | Keep the kill lines as written before any run. | moving them after a result would cheat the test
+P9.10.7 | b | Assume no earlier visit; every scan must work on its own. | a raid gives no rehearsal
+P9.10.13 | b | No: no use of phones, routers, microphones or lasers aimed at the home in version one. | privacy law risk and not needed for the radar picture
+P10.1.14 | b | 99 % is pooled over all villas; also print best, middle and worst villa and how many villas reach it. | pooling is how the definitions read, and the worst house stays visible
+P10.1.15 | b | 99 % is pooled over all villas; also print best, middle and worst villa and how many villas reach it. | pooling is how the definitions read, and the worst house stays visible
+P10.1.16 | b | 99 % is pooled over all villas; also print best, middle and worst villa and how many villas reach it. | pooling is how the definitions read, and the worst house stays visible
+P10.4.12 | b | Yes, keep G531 to G540 unused for one rehearsal. | costs nothing
+P10.5.6 | c | Waits on question 1 (TDRA and lawyer). Nothing is sent or transmitted until then. | only the owner can send a letter or hire counsel
+P10.5.19 | c | Waits on question 1 (TDRA and lawyer). Nothing is sent or transmitted until then. | only the owner can send a letter or hire counsel
+P10.6.1 | b | No paper is written now. | the goal is the working page
+P10.6.13 | b | No paper is written now. | the goal is the working page
+P10.6.18 | b | Yes: warrant or life at risk, every scan logged, outside the plot cropped, data deleted. | standard care for looking into homes
+P10.6.19 | c | Waits on question 1 (TDRA and lawyer). Nothing is sent or transmitted until then. | only the owner can send a letter or hire counsel
+P10.7.4 | b | Read the unit balance when the next card job starts and stop the card when the queue ends. | no decision needed
+P10.8.3 | b | Copy raw scans to the Google Drive folder Clew_raw_scans; delete nothing of the owner's without his yes. | the project already records this backup route
+P10.8.20 | b | Copy raw scans to the Google Drive folder Clew_raw_scans; delete nothing of the owner's without his yes. | the project already records this backup route
+P10.10.10 | b | Yes, builder and attacker swap each round. | costs little and catches more faults
+P11.1.1 | c | Waits on question 2 (people to try the screen). The script and page come from us. | only the owner can bring people
+P11.1.3 | b | Plan on men with poles; the drone is an extra only if a permit is given. | works without a permit for flying
+P11.1.5 | c | Waits on question 2 (people to try the screen). The script and page come from us. | only the owner can bring people
+P11.1.10 | c | Waits on question 2 (people to try the screen). The script and page come from us. | only the owner can bring people
+P11.1.14 | b | Only the case team sees the picture, everything outside the warrant plot is cropped, and Clew announces nothing. | least exposure; publicity is the police's call
+P11.1.15 | b | Only the case team sees the picture, everything outside the warrant plot is cropped, and Clew announces nothing. | least exposure; publicity is the police's call
+P11.1.16 | b | Only the case team sees the picture, everything outside the warrant plot is cropped, and Clew announces nothing. | least exposure; publicity is the police's call
+P11.1.18 | b | Sell only to named police or rescue bodies, with no consumer version; login, scan log, and a key that expires weekly (none built). | a who-is-home radar invites abuse
+P11.1.19 | c | Waits on question 4 (police or civil-defence sponsor). | only the owner knows who he can bring
+P11.1.20 | c | Waits on question 4 (police or civil-defence sponsor). | only the owner knows who he can bring
+P11.2.11 | b | Terror attacks, embassies and palaces are out of scope for version one. | metal and many moving people are untested
+P11.2.14 | b | No welfare-check use without a lawful order. | no active threat to justify looking in
+P11.2.17 | b | Terror attacks, embassies and palaces are out of scope for version one. | metal and many moving people are untested
+P11.3.9 | c | Waits on question 2 (people to try the screen). The script and page come from us. | only the owner can bring people
+P11.3.10 | c | Waits on question 2 (people to try the screen). The script and page come from us. | only the owner can bring people
+P11.3.12 | c | Waits on question 2 (people to try the screen). The script and page come from us. | only the owner can bring people
+P11.3.19 | c | Waits on question 2 (people to try the screen). The script and page come from us. | only the owner can bring people
+P11.4.1 | c | Waits on question 2 (people to try the screen). The script and page come from us. | only the owner can bring people
+P11.4.5 | b | Label sides by the street: front, left, right, back. | works with no compass
+P11.4.8 | b | Make unseen areas darker than seen floor, at least 3 to 1 (not built). | WCAG contrast rule
+P11.4.15 | a | Yes: a part not refreshed turns red, and tapping or the top line gives its age in words. | owner's set-up of 22 Dec, 22:51, as written in docs/debate/mass/BRIEF.md: live picture, stale parts red
+P11.4.18 | b | Show openings only, with no entry advice. | the radar knows nothing about safety
+P11.4.19 | b | Show one next standing spot (not built; test with people under question 2). | one next action
+P11.4.20 | b | Show seconds left of the listen (not built). | Nielsen: show system status
+P11.5.4 | b | Remove method names, score lines, the developer fold and assumed floor tiles from the officer view (not built). | nothing the officer needs for the next step
+P11.5.5 | b | Remove method names, score lines, the developer fold and assumed floor tiles from the officer view (not built). | nothing the officer needs for the next step
+P11.5.6 | b | Remove method names, score lines, the developer fold and assumed floor tiles from the officer view (not built). | nothing the officer needs for the next step
+P11.5.7 | b | Remove method names, score lines, the developer fold and assumed floor tiles from the officer view (not built). | nothing the officer needs for the next step
+P11.5.8 | b | Separate person, door and uncertain marks by shape and word, not colour alone (not built). | WCAG: no colour-only meaning
+P11.5.10 | b | Plain boxes and flat discs; assumed heights and postures are not drawn as measured (not built). | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P11.5.11 | b | Plain boxes and flat discs; assumed heights and postures are not drawn as measured (not built). | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P11.5.12 | b | Plain boxes and flat discs; assumed heights and postures are not drawn as measured (not built). | docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found"
+P11.5.13 | b | No "sure" word and no percentage until a held-out score exists (not built). | no measured rate to back them
+P11.5.15 | b | Light page by day, dark view at night (not built). | glare in a dark street; both views are cheap
+P11.5.20 | b | Keep picture, top line and key; fold or drop the rest (not built). | only what the step needs
+P11.6.1 | b | A room with nothing shown is labelled "may still hold someone" in place of empty (not built). | lying people are missed most (simulated)
+P11.6.8 | b | Unproven walls dashed, unseen stretches hatched, with no faint look-alikes (not built). | the officer must not read a guess as fact
+P11.6.9 | b | Unproven walls dashed, unseen stretches hatched, with no faint look-alikes (not built). | the officer must not read a guess as fact
+P11.6.10 | b | Door marks are not drawn until they pass a held-out score (not built). | only 23 to 33 of 100 are real (simulated)
+P11.6.12 | b | Print scan time and age in the top line and fade old marks (not built). | a picture with no clock reads as live
+P11.6.16 | b | Unproven walls dashed, unseen stretches hatched, with no faint look-alikes (not built). | the officer must not read a guess as fact
+P11.6.17 | b | A room with nothing shown is labelled "may still hold someone" in place of empty (not built). | lying people are missed most (simulated)
+P11.6.19 | b | Print scan time and age in the top line and fade old marks (not built). | a picture with no clock reads as live
+P11.6.20 | b | No "sure" word and no percentage until a held-out score exists (not built). | no measured rate to back them
+P11.7.7 | b | Light page by day, dark view at night (not built). | glare in a dark street; both views are cheap
+P11.7.13 | b | No helmet view in version one. | the 3D page does not fit a one-line display
+P11.7.15 | b | High-contrast top line and hatch for sunlight (not built; check outdoors). | modelled glare hides them
+P11.7.16 | b | Separate person, door and uncertain marks by shape and word, not colour alone (not built). | WCAG: no colour-only meaning
+P11.7.17 | b | English first, Arabic before any police trial; leave room for right-to-left. | UAE users, and the words are still changing
+P11.7.18 | b | Keep finger turn, zoom and one-tap reset as coded; check on a phone before a trial. | already in the code, untried
+P11.7.19 | b | Keep finger turn, zoom and one-tap reset as coded; check on a phone before a trial. | already in the code, untried
+P11.7.20 | b | Keep finger turn, zoom and one-tap reset as coded; check on a phone before a trial. | already in the code, untried
+P11.8.1 | c | Waits on question 1 (TDRA and lawyer). Nothing is sent or transmitted until then. | only the owner can send a letter or hire counsel
+P11.8.2 | c | Waits on question 1 (TDRA and lawyer). Nothing is sent or transmitted until then. | only the owner can send a letter or hire counsel
+P11.8.3 | c | Waits on question 4 (police or civil-defence sponsor). | only the owner knows who he can bring
+P11.8.4 | c | Waits on question 1 (TDRA and lawyer). Nothing is sent or transmitted until then. | only the owner can send a letter or hire counsel
+P11.8.5 | c | Waits on question 1 (TDRA and lawyer). Nothing is sent or transmitted until then. | only the owner can send a letter or hire counsel
+P11.8.7 | b | Delete raw scans 30 days after the case closes unless the case file must keep them. | police policy can override
+P11.8.8 | b | Pictures are planning aids only and are kept out of evidence. | no chain of custody exists
+P11.8.9 | b | Only the case team sees the picture, everything outside the warrant plot is cropped, and Clew announces nothing. | least exposure; publicity is the police's call
+P11.8.10 | b | No sale or shipment abroad before an export ruling. | safe until checked
+P11.8.12 | b | No night or airport-zone flight without the police partner's own written permission. | the aviation rule as read bars hobby use there
+P11.8.13 | b | No night or airport-zone flight without the police partner's own written permission. | the aviation rule as read bars hobby use there
+P11.8.16 | b | Sell only to named police or rescue bodies, with no consumer version; login, scan log, and a key that expires weekly (none built). | a who-is-home radar invites abuse
+P11.8.17 | b | Sell only to named police or rescue bodies, with no consumer version; login, scan log, and a key that expires weekly (none built). | a who-is-home radar invites abuse
+P11.8.18 | b | Sell only to named police or rescue bodies, with no consumer version; login, scan log, and a key that expires weekly (none built). | a who-is-home radar invites abuse
+P11.8.19 | b | Sell only to named police or rescue bodies, with no consumer version; login, scan log, and a key that expires weekly (none built). | a who-is-home radar invites abuse
+P11.8.20 | a | No, do not ask the municipality for plans; the tool uses no drawing. | owner 2026-12-23 06:47: "for the drawing no need"
+P11.9.8 | b | Keep both: poles for walls, a drone only where a permit allows; a low pole does not see people over the wall. | owner's set-up of 22 Dec, 22:51, as written in docs/debate/mass/BRIEF.md: two men or two drones, about 20 m outside the garden wall; heights are calculated
+P11.9.12 | b | One screen in version one. | the second needs a radio link that is not built
+P11.9.15 | a | No spares are budgeted now; decide when the first set is ordered. | owner 22 Dec: "Don't buy, publish, commit or push anything"
+P11.9.20 | b | One spare set per team and half a day of training (targets, not tested or priced). | ordinary practice
+P11.10.7 | b | Drop Iceni Labs. | only old news summaries
+P11.10.11 | b | Drop the Darmstadt line unless a paper turns up. | nothing found to follow
+P11.11.11 | c | Waits on question 2 (people to try the screen). The script and page come from us. | only the owner can bring people
+P11.11.12 | c | Waits on question 2 (people to try the screen). The script and page come from us. | only the owner can bring people
+
+QUESTIONS (yes or no):
+1. Will you, or your university, send TDRA the written permit question (20 m and drones) and get a lawyer's view on warrants?
+2. Can you get at least one officer or rescue worker, ideally 10, to try the screen for 30 minutes?
+3. Can you get a room with a block outer wall and free ground outside for one day, with the owner's written yes?
+4. Do you have a police or civil-defence contact who could sponsor the project and lend a training villa?

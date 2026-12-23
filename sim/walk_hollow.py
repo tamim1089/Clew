@@ -19,7 +19,7 @@ import villa as V
 from e3_scene import write_ply, box_quads
 
 ROOT = V.ROOT
-DATA = os.path.join(ROOT, "data", "oneside")
+DATA = os.environ.get("SCENE_DIR") or os.path.join(ROOT, "data", "oneside")      # processes that run side by side each need their own folder: they write the wall files again and again and would read each other's house
 F0, F1, NF = 1.6e9, 4.8e9, 401
 FREQS = np.linspace(F0, F1, NF)
 FC = 3.2e9

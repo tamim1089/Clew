@@ -1,0 +1,8 @@
+# Wolf: what would settle my other test rows (P6.). Written while the card job waits.
+MORE  (written: wolf_far_people.py more, stored paths, no new trace; motions and sizes made up; 5.5 gives -8 and -15 dBsm; 7.2 and 12.9 get 160 cat pictures, one house, not 300 houses) | 18 rows | 5.3 5.5 6.1 6.5 6.6 6.10 6.11 7.2 7.11 7.15 7.17 7.18 7.19 9.17 9.19 10.7 10.8 12.9
+FREE  (stored paths, scorer not written yet: place choice, another detector, copy rules, pairs under 1 m, height from four rows, shifts over an hour, shuffled looks, body spread) | 24 rows | 5.10 5.11 5.20 6.3 6.20 7.20 8.1 8.7 9.1 9.5 9.6 9.14 9.15 9.16 9.20 10.1 10.10 10.11 11.5 11.6 11.15 12.2 12.13 12.10
+TRACE (needs a new trace: walkers, things in the yard or street, stairs, void, landing, other body heights, second polarisation, ground off) | 24 rows | 5.18 6.12 6.13 6.14 6.15 6.16 7.1 7.9 8.8 8.10 8.12 8.18 9.2 9.3 9.4 9.10 10.4 10.6 10.9 10.12 10.17 10.18 11.13 12.17
+HARDWARE (a measured number or a recording: radio, antenna, noise, sway, drone, real dog, real breathing, water pipe, two radios together) | 20 rows | 5.9 5.13 5.15 5.16 5.19 6.8 7.5 7.6 7.7 7.12 8.5 8.11 8.17 9.12 10.3 10.19 11.10 11.12 12.14 12.16
+DESK  (a published source to open) | 2 rows | 8.3 8.6
+WAITS (on a wall or door map good enough to use) | 2 rows | 8.19 11.14
+HEX   (yes or no from the owner: 11.1 and 11.4 may we use a sender inside the house; 10.16 is a scan of an hour acceptable; 8.9 may one look mode be only for walking people) | 4 rows | 8.9 10.16 11.1 11.4

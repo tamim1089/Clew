@@ -1,0 +1,136 @@
+# Sheet R24: 27 rows
+
+## P7.5.5
+Problem: Door added
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: A closed door also cannot be seen: closing one doorway raised the score in all 4 cases, by 0.02 to 0.41 dB (west and front, simulated, aimed scans, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farplan2.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P1.2.14
+Problem: Walls close behind the outer wall, inside its ringing
+Answer (solved): Ringing can drown things near the facade: a 24 cm hollow block straight on rings at -12 dB beyond 0.25 m, -30 beyond 0.5, -34 beyond 0.75 and -47 beyond 1 m; a 13 cm one -13, -21, -28, -43 (calculated). So about the first metre is at risk.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P7.9.13
+Problem: Gain that radar adds to the plan
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: With the true plan missing, radar adds almost nothing: over 5 villas its pick gets 27 m of inner wall right and 168 m wrong, the typical plan with no radar 15 m right and 125 m wrong (14 % against 11 % of drawn wall right, simulated).
+Source named: OPEN.md
+
+## P4.5.2
+Problem: Front and back for the other
+Answer (ruled out): The owner's set-up is 20 m out and '1.0 m results only method test', so walls of the other direction are not sought by 1.0 m front and back scans; the aimed front face at 20 m hears them (0.30 shown, simulated, one house).
+Source named: docs/debate/mass/BRIEF.md
+
+## P1.5.7
+Problem: Position of each doorway
+Answer (solved): Unknowns for doorways: middle and width for each; G502 has 4 inner doorways downstairs, 8 upstairs and 2 outer doors (counted). This counts what must be found, not that it can be.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P7.10.13
+Problem: G506 to G540 when traced
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: G506 to G540 have no traced scans for this match. Trace them and rerun; expect first place in about 1 of 5. Drop plan matching if under half come first.
+Source named: OPEN.md
+
+## P1.4.5
+Problem: Ground bounce
+Answer (solved): 20 m: one bounce off a concrete ground is about 1 dB (H) or 7 dB (V) under the straight path from 2.5 m, and 3 dB (H) or 31 dB (V) from 10 m, arriving 0.28 and 1.11 m later on a 1.5 m target (calculated). So V from a high antenna hardly sees the ground.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P10.9.11
+Problem: Repeats a dead idea with a new name
+Answer (solved): Written check against a renamed dead idea: name the new input (height, place, time); if there is none, do not run it. Nothing enforces it.
+Source named: evidence: docs/debate/RULES.md rule 2
+
+## P7.7.12
+Problem: Rare house is erased by the habit
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: The reason it matters: without its own plan in the list, the longer list's winner had 0.6 of 12.0 m facing wall right on the west side (simulated, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farattack.py; docs/debate/agents/bee/farplan_test.md
+
+## P7.6.20
+Problem: False echoes that favour one plan
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: false echoes did favour wrong plans: with raw scans the best wrong plan stood 2.0 to 3.7 dB above the true one in G501, G503, G504 and G505 (simulated at 1 m).
+Source named: docs/debate/NIGHT.md; docs/debate/agents/bee/plan_edits_G503_5.txt
+
+## P7.10.12
+Problem: G501 to G505 as they are
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: G501 to G505 as they are: first place once. These five are practice villas and nothing was tuned on them.
+Source named: OPEN.md
+
+## P8.9.15
+Problem: Half precision
+Answer (ruled out): 20 m: half precision cannot hold the delays: at 250 ns its numbers are 0.125 ns apart, 0.6 of a 4.8 GHz period (calculated)
+Source named: evidence: sim/lab/seal_mass.py, docs/debate/agents/seal/mass_out.txt
+
+## P7.6.1
+Problem: Predict the echoes of each plan
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: Predicting each plan's echoes needs the truth in the list: without it, the winner of 1000 had 9.7 of 16.1 m facing wall right on the front but 5.1 of 12.0 on the west (simulated, aimed scans, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farattack.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P7.5.16
+Problem: Plan of the neighbour
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: A neighbour's plan is not loaded; without the true plan the winner of 200 made-up plans had 0.0 of 12.0 m of facing wall right on the west side (simulated, aimed scans, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farattack.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P1.7.10
+Problem: Infinite bandwidth as an upper limit
+Answer (ruled out): 20 m: more bandwidth does not remove the yard copy, a real echo with its own delay; on the east side it lands at 2.08 m and the first wall at 1.63 m, 0.45 m or 9 of today's 4.7 cm cells apart (calculated). Bandwidth is not what limits that pair.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P7.4.10
+Problem: Owner or relative who draws it
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: a relative's sketch may be wrong or meant to mislead (my reasoning, no source).
+Source named: docs/debate/NIGHT.md; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P1.5.5
+Problem: Thickness of each inner wall
+Answer (solved): Unknowns for inner wall thickness: one per piece, 6 ground and 9 upper in G502 (counted). This counts what must be found, not that it can be.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P5.10.6
+Problem: Metal from polarisation
+Answer (ruled out): Seen square, a flat metal face and a flat block wall both send back the polarisation they got, as do upright or level straight legs and edges (mirror and symmetry rule), so crossed polarisation cannot tell a flat fridge from a wall. Slanted parts and oblique views were not run.
+Source named: evidence: sim/lab/things_physics.py (flat metal reflects -1 for both polarisations)
+
+## P9.8.8
+Problem: Radar and plan
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Radar finds walls from live measurement and does not check them against a plan.
+Source named: OPEN.md
+
+## P1.5.11
+Problem: Slab thickness
+Answer (solved): Unknowns for the slab: 1 number, its thickness (0.2 m in G502; counted). This counts what must be found, not that it can be.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P1.2.12
+Problem: Half height walls and kitchen counters
+Answer (solved): 20 m: a 0.9 m counter gives no mirror echo to antennas above it; its floor corner is as loud as a full wall's from a 2.8 m pole and 1.8 dB under it from a 10 m drone (calculated). So it shows like a wall and the corner alone does not tell its height. Its top edge is not computed.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P1.5.6
+Problem: Material of each inner wall
+Answer (solved): Unknowns for inner wall material: one per piece, 6 ground and 9 upper in G502 (counted). This counts what must be found, not that it can be.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P7.9.18
+Problem: Privacy of the plan
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: For the record: federal data law 45 of 2021 was found in a search result and not opened.
+Source named: OPEN.md
+
+## P7.10.17
+Problem: Metres right after the match
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: Metres right after the match: 3.4, 28.1, 0.0, 6.9 and 7.8 m for G501 to G505, out of 46.8, 28.1, 49.9, 51.0 and 47.0 m (simulated).
+Source named: OPEN.md
+
+## P7.9.19
+Problem: Storage of the plan on the unit
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: For the record: the unit holds no plan, so nothing needs erasing (design choice).
+Source named: OPEN.md
+
+## P4.7.20
+Problem: No valid test yet
+Answer (ruled out): The owner's set-up is 20 m out and '1.0 m results only method test', so the queued 4.0/4.3 and 5.9/6.2 m rows at 1.0 m and their sealed guess are not run. No 20 m upstairs claim rests on them.
+Source named: docs/debate/mass/BRIEF.md
+
+## P9.2.19
+Problem: Passing lorries as shakers
+Answer (ruled out): Lorry shaking could be read only by a sensor touching the wall, and the set-up is two men or two drones about 20 m outside the garden wall
+Source named: evidence: docs/debate/mass/BRIEF.md

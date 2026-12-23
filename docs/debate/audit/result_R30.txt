@@ -1,0 +1,16 @@
+P3.2.17 | RIGHT | own sum: 10 mm x sin5 = 0.87 mm; 1 mm = 7.7 deg two way at 3.2 GHz; steep 9 mm needs 64 deg look. raven/paper.md does not hold these mm figures | cite the sum itself
+P3.10.18 | NOT ANSWERED | far.out: one unit standing 0.10/0.15/0.19 matches, but no place for testing one doubtful person is named or tried from 20 m (and 0.10 to 0.19 is near double) | answer where to stand, or mark open
+P3.10.20 | TOO STRONG | ran nothing; read lynx/results.txt and lynx_places.py: coverage is from the 1 m set, not said; the adaptive follow-up there gained (G501 0.66 against 0.44) | say 1 m, report the follow-up gain
+P4.1.11 | RIGHT | rows_runs.txt and lynx_far_rows.py (20 m scans): west 0 of 29 vs 38 of 155, front 0 marks near stairs; prompt-99 adds nothing |
+P3.6.15 | RIGHT | own sum 2 x 0.35^2 / 0.0625 = 3.9 m; sums_out.txt matches |
+P3.7.6 | RIGHT | far.out garden-wall block: sitting 16 min 0.03 one unit, 0.04 two opposite |
+P3.3.13 | RIGHT | p1_out.txt: -30/-10 dB shift true metres 0.4/1.6 at most, breaks at 0; face -63 from raven_face_power.py sum; -120 dBm noise is assumed, no script gives it |
+P3.10.13 | TOO STRONG | lynx_pairs 1.0/0.9 % matches but uses 1 m coverage data; 0.19 is ONE unit at 16 min, not a pair (two neighbouring sides 0.26 vs opposite 0.29, far.out) | say pair test is 1 m; write "one unit 0.19, neighbouring 0.26, opposite 0.29"
+P2.8.4 | WRONG | p1_out 12.9/7.0, 3.8/2.1 match; remove_far.md table: the average over places (mean6) weakens a full-side made-up wall by 23 to 39 dB; 12 to 16 dB is rank3 | write 23 to 39 dB
+P1.7.12 | RIGHT | owner's set-up words found in mass/BRIEF.md as quoted |
+P4.2.17 | RIGHT | read crane_far_score.py/crane_far_c.py: marks kept by limit, ping-pong drop, fixed 0.15 m shift; no snapping; grep of crane_far_v4.py for snap empty |
+P4.1.1 | RIGHT | redo_runs.txt base: behind 0.32/0.26, first 0.43/0.33; C.plan holds inner walls only |
+P3.1.8 | RIGHT | places_out.txt all/every2/every4/every8 numbers match |
+P3.10.7 | TOO STRONG | results.txt 1 m numbers match, but "ruled out" for the chooser rests on 1 m only; 20 m places_out tests spacing, not choosing | say not tried at 20 m
+P3.10.14 | TOO STRONG | people.md has hover 5 to 50 mm (mostly search summaries) but nothing on the aircraft bar; it is in docs/hardware.md line 139 and materials.md line 59 | add that source
+P3.2.14 | RIGHT | own sum: 0.0937 x 22.5 / (2 x 3.5) = 0.30 m, half floor 0.60; rows 0.15 m repeat 7 m, 0.3 m repeat 3.5 m |

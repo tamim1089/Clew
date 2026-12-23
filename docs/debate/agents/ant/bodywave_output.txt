@@ -1,0 +1,6 @@
+body 5 cm before a metal cabinet, 1 m, 0 deg: both together against sum of the two alone  -7.4 dB (all tones),  -6.7 dB (strongest echo); what the body adds to the cabinet against the body alone  +7.4 dB
+body 5 cm before a metal cabinet, 1 m, 30 deg: both together against sum of the two alone  +2.3 dB (all tones),  +0.4 dB (strongest echo); what the body adds to the cabinet against the body alone  +2.5 dB
+body 5 cm before a metal cabinet, 3 m, 0 deg: both together against sum of the two alone  -6.2 dB (all tones),  -7.9 dB (strongest echo); what the body adds to the cabinet against the body alone +11.3 dB
+body 5 cm before a metal cabinet, 3 m, 30 deg: both together against sum of the two alone  +5.6 dB (all tones),  +4.4 dB (strongest echo); what the body adds to the cabinet against the body alone  +4.4 dB
+body 5 cm before a metal cabinet, 3 m, 55 deg: both together against sum of the two alone  +7.2 dB (all tones),  +4.3 dB (strongest echo); what the body adds to the cabinet against the body alone  +4.2 dB
+body 5 cm before a metal cabinet, 20 m, 0 deg: both together against sum of the two alone  -4.4 dB (all tones),  -4.4 dB (strongest echo); what the body adds to the cabinet against the body alone +12.9 dB

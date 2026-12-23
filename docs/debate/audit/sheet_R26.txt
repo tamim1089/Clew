@@ -1,0 +1,86 @@
+# Sheet R26: 17 rows
+
+## P4.1.10
+Problem: Wall with a pocket door
+Answer (solved): From 20 m a pocket door reads as wall whether shut or open: lines stand at the wall depth inside open doorways in 10 of 10 lanes west and 14 of 19 front (simulated, G502, plain doorways).
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, sim/lab/doors6_solve.py
+
+## P3.7.19
+Problem: Number of pairs that give new facts
+Answer (solved): Cross pairs add no correct wall metre but take away wrong ones on one face: close pairs only 0.29 shown, 0.38 wrong west and 0.38, 0.27 front; all pairs 0.35, 0.21 and 0.30, 0.23 (simulated, G502, 20 m). Keep them.
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, docs/debate/agents/lynx/results.txt
+
+## P4.2.19
+Problem: Error that differs left and right
+Answer (solved): First and second half of the walk differ by 2.8 cm west and 1.2 front; a position error growing to 5 cm along the walk moves one half by 2.6 cm west and costs 0.04 shown there, nothing front (simulated, G502, 20 m).
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, docs/debate/agents/lynx/results.txt
+
+## P3.4.18
+Problem: Accuracy needed for strength only
+Answer (solved): 20 m: position error of 10, 20, 30 mm rms per axis, 3 draws: west true 11.7 to 12.5 m (12.9 with none) but false 7.1 to 9.8 m (3.8); front false 2.7 to 3.6 (2.1). So the price shows as false lines, not lost walls; true metres hold even at 1000 mm, so judge by false metres (simulated, G502 aimed, limit -32).
+Source named: sim/lab/raven_now.py; docs/debate/agents/raven/p1_out.txt; docs/debate/agents/raven/now_out.txt
+
+## P3.6.8
+Problem: Array on a vest
+Answer (ruled out): A worn vest cannot listen for people: body motion was removed only up to about 1 mm and a third of the person was lost (simulated); a person standing still sways more than that. Units stand on their own while listening.
+Source named: evidence: docs/handover/parts/people.md
+
+## P3.10.17
+Problem: Place to look through an open door
+Answer (solved): Stand facing a window or door first: the officer sees them, and each skips up to about 15 dB of block each way (NIST block loss; closed glass still costs a little). The gain in found share is not measured.
+Source named: evidence: docs/debate/agents/people/paper.md
+
+## P3.5.7
+Problem: Holes in the band for legal limits
+Answer (solved): Random holes ruin the 20 m map: 10 or 20 % of tones missing, zeroed or filled, draws 124 to 252 m, 0.78 to 0.91 wrong (simulated, G502, 30 draws). One 80 MHz gap costs little (0.38, 0.33 shown, wrong 0.27, 0.28). Legal gaps must be few solid blocks.
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, docs/debate/agents/lynx/redo_runs.txt, docs/debate/agents/lynx/sums_out.txt
+
+## P3.7.20
+Problem: Pairs that hear walls at right angles to the facade
+Answer (solved): Walls at right angles to the front are heard from the side: the west walk alone shows 0.35 of them, 0.21 wrong (simulated, G502, 20 m); ground pieces 21 of 25, 37 of 39, 25 of 25 lanes and one 0 of 23. Walk that side; no front to back pair needed.
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, sim/lab/lynx_errors.py
+
+## P3.7.16
+Problem: Travel time map through the house
+Answer (ruled out): One line delay cannot count inner walls: 29, 42 and 56 cm for one, two, three walls with 17 to 26 cm spread (simulated, G502), and from 20 m the line crosses the same house plus the garden wall. The picture comes from echoes.
+Source named: evidence: docs/agents/2026-12-22/walls.md, sim/lab/cross6.py
+
+## P3.5.19
+Problem: Phase coded sender and receiver pairs
+Answer (ruled out): Phase codes save scan time only, and there is almost none to save: 8 pairs x 401 tones x 100 microseconds is 0.32 s against 120 s at a stop (calculated).
+Source named: evidence: docs/debate/agents/lynx/sums_out.txt, sim/lab/lynx_ruler.py
+
+## P3.5.12
+Problem: Noise waveform
+Answer (ruled out): A noise waveform is not needed: stepped tones with one sender at a time have no cross side lobes, and a full pass of 8 pairs takes 0.32 s (calculated).
+Source named: evidence: docs/debate/agents/lynx/sums_out.txt, sim/lab/lynx_calc.py, docs/debate/agents/lynx/radio.md
+
+## P2.10.19
+Problem: No radar control
+Answer (solved): 20 m: without radar, drawing the plan of G503, G504 or G505 as the answer for G502 gives false metres of 46, 31 and 28 m (west) and 25 to 31 m (front), against the radar's 3.8 and 2.1. True metres alone can be guessed once (front, G503 plan: 7.0 m, the same as radar), so both are always given (simulated).
+Source named: sim/lab/raven_p1.py; docs/debate/agents/raven/p1_out.txt
+
+## P8.1.14
+Problem: Phase after many bounces
+Answer (solved): 20 m: the scored output (H_hollow) gives every sheet and block wall its reflection and passage at each tone; the 3.2 GHz values stay only in H, which is not scored (code read). Not compared with a full-wave room.
+Source named: sim/hollow.py (top text); sim/lab/crane_far_score.py, line reading H_hollow
+
+## P3.1.6
+Problem: Row past the corner of the house
+Answer (ruled out): 20 m: walking 3 m past the corner changes the look angle to the side wall by 8 degrees only, and a flat side wall needs 90 degrees to mirror back, so the extension cannot replace a side walk (calculated; edge echoes not counted).
+Source named: sum checked in docs/debate/agents/raven/paper.md
+
+## P3.9.14
+Problem: Better picture while the scan runs
+Answer (solved): From 20 m one unit finds 0.10 of standing people at 2 minutes and 0.19 at 16 (calculated). Walls from 16 stops: 0.30 and 0.34 shown against 0.35 and 0.30 from all (simulated). Walls during the walk; people stay mostly unfound.
+Source named: evidence: docs/debate/agents/lynx/now_out.txt, docs/debate/agents/wolf/far.out, docs/debate/agents/heron/items.md
+
+## P3.6.17
+Problem: Cross polarisation purity
+Answer (ruled out): Crossed polarisation lay 84 dB under the normal channel at 1.83 m and a -45 dB leak took it to 0.00 (simulated); at 22 m the echo is 43 dB weaker again (calculated) and the leak stays.
+Source named: evidence: docs/debate/agents/lynx/sums_out.txt, docs/debate/DECISIONS.md, sim/lab/claude_leak.py
+
+## P3.7.5
+Problem: One drone and one officer
+Answer (solved): A drone cannot carry the fine wall band: that class bars radars on aircraft (source), and a hovering drone moves 5 to 50 mm, too much for breathing (simulated and sources). Drones carry at most the 2.4 GHz unit, under drone rules.
+Source named: evidence: docs/handover/parts/people.md

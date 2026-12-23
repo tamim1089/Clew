@@ -1,0 +1,33 @@
+P1.5.1 outline: 4 numbers for a rectangle, G502 15.0 by 11.427 m
+P1.5.2/3/4/5/6 inner wall pieces: ground 6, upper 9; positions 6+9, ends 12+18, thicknesses and materials 6+9 each
+P1.5.7/8 doorways: ground 4, upper 8, outer doors 2; 2 numbers (middle, width) and 1 state each
+P1.5.9 stairs: dict {'x': (6.979, 8.579), 'y0': 0.6, 'n': 14, 'run': 0.28, 'rise': 0.25}
+P1.5.10/11 floor height 3.5 m: 1 number; slab 0.2 m: 1 number
+P1.5.12/13/14/15 furniture and appliances: 31 pieces (24 ground, 7 upper, ducts 4 not counted); place+turn 93, sizes 93, materials 31; kinds ['itu_chipboard', 'itu_metal', 'itu_wood', 'mattress', 'sofa']
+P1.5.16/17 bodies: 5 (['P1_standing', 'P2_walking', 'P3_lying', 'P4_standing_up', 'cat']); 4 numbers each (x, y, floor, pose)
+P1.1.4 antenna 2.3 m, ray meets the ceiling at 2.5 deg, H: gypsum reflects -0.1 dB, tile -0.3 dB, difference 0.2 dB
+P1.1.4 antenna 2.3 m, ray meets the ceiling at 2.5 deg, V: gypsum reflects -0.3 dB, tile -0.5 dB, difference 0.2 dB
+P1.1.4 antenna 2.8 m, ray meets the ceiling at 1.5 deg, H: gypsum reflects -0.0 dB, tile -0.1 dB, difference 0.1 dB
+P1.1.4 antenna 2.8 m, ray meets the ceiling at 1.5 deg, V: gypsum reflects -0.1 dB, tile -0.2 dB, difference 0.1 dB
+P1.2.17 two equal flat faces show as two peaks (3 dB dip, in phase or opposed, Hann window 1.6-4.8 GHz) from 10.5 cm apart in path, 4.6 cm of block
+P1.6.13 1 walls of 20 cm uncorrected over a +-20 deg walk: extra path varies 1.4 cm there and back; focusing loses 0.1 / 0.3 / 0.8 dB at 1.6 / 3.2 / 4.8 GHz
+P1.6.13 3 walls of 20 cm uncorrected over a +-20 deg walk: extra path varies 4.2 cm there and back; focusing loses 0.8 / 3.2 / 7.4 dB at 1.6 / 3.2 / 4.8 GHz
+P1.6.13 1 walls of 10 cm uncorrected over a +-20 deg walk: extra path varies 0.7 cm there and back; focusing loses 0.0 / 0.1 / 0.2 dB at 1.6 / 3.2 / 4.8 GHz
+P1.6.13 3 walls of 10 cm uncorrected over a +-20 deg walk: extra path varies 2.1 cm there and back; focusing loses 0.2 / 0.8 / 1.8 dB at 1.6 / 3.2 / 4.8 GHz
+P1.2.12 antenna 2.8 m: floor corner of a counter 0.9 m: lit strip 0.31 m, level against the full wall 0.0 dB; a mirror echo from the face needs the antenna below 0.9 m
+P1.2.12 antenna 2.8 m: floor corner of a full wall 3 m: lit strip 0.31 m, level against the full wall 0.0 dB; a mirror echo from the face needs the antenna below 3.0 m
+P1.2.12 antenna 10.0 m: floor corner of a counter 0.9 m: lit strip 0.84 m, level against the full wall -1.8 dB; a mirror echo from the face needs the antenna below 0.9 m
+P1.2.12 antenna 10.0 m: floor corner of a full wall 3 m: lit strip 1.04 m, level against the full wall 0.0 dB; a mirror echo from the face needs the antenna below 3.0 m
+P1.3.15 wardrobe boards only: loses 6.4 dB there and back on average (1.6-2.4 GHz 6.5, 4.0-4.8 GHz 6.2); contents not modelled
+P1.4.5 antenna 2.5 m, target 1.5 m: one ground bounce on concrete at 8 deg is -1 dB (H) or -7 dB (V) under the straight path, 0.28 m later
+P1.4.5 antenna 10.0 m, target 1.5 m: one ground bounce on concrete at 23 deg is -3 dB (H) or -31 dB (V) under the straight path, 1.11 m later
+P1.4.9 antenna 2.3 m: parapet top (7.5 m, 22.1 m out) lands 0.60 m behind the facade depth; mirror echo from the parapet face needs the antenna between 7.0 and 7.5 m
+P1.4.9 antenna 10.0 m: parapet top (7.5 m, 22.1 m out) lands 0.14 m behind the facade depth; mirror echo from the parapet face needs the antenna between 7.0 and 7.5 m
+P1.6.9 front: 2836 sender-receiver pairs x 401 tones; singular values above 1 microwatt noise (1 kHz a tone): 170 of 401; above 10x and 100x that edge: 33, 9
+P1.6.11 front: 2813 bits over 80 sender places x 401 tones x 1 ms = 32 s, 88 bits a second
+P1.6.9 west: 2232 sender-receiver pairs x 401 tones; singular values above 1 microwatt noise (1 kHz a tone): 149 of 401; above 10x and 100x that edge: 30, 7
+P1.6.11 west: 2448 bits over 64 sender places x 401 tones x 1 ms = 26 s, 95 bits a second
+A out block 24 cm, 0 deg: one-way loss mean 12.2 dB (1.6-2.4: 9.1, 4.0-4.8: 16.7) | ringing beyond 0.25 m -12 dB beyond 0.50 m -30 dB beyond 0.75 m -34 dB beyond 1.00 m -47 dB
+A out block 24 cm, 45 deg: one-way loss mean 19.8 dB (1.6-2.4: 19.4, 4.0-4.8: 28.3) | ringing beyond 0.25 m -24 dB beyond 0.50 m -29 dB beyond 0.75 m -31 dB beyond 1.00 m -42 dB
+A in  block 13 cm, 0 deg: one-way loss mean 10.0 dB (1.6-2.4: 8.3, 4.0-4.8: 11.7) | ringing beyond 0.25 m -13 dB beyond 0.50 m -21 dB beyond 0.75 m -28 dB beyond 1.00 m -43 dB
+A in  block 13 cm, 45 deg: one-way loss mean 12.9 dB (1.6-2.4: 12.5, 4.0-4.8: 11.7) | ringing beyond 0.25 m -22 dB beyond 0.50 m -28 dB beyond 0.75 m -43 dB beyond 1.00 m -43 dB

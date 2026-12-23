@@ -32,14 +32,21 @@ def tones(f, mode):
         q = load(p, *a, **k)
         if not str(p).endswith("_aim.npz"): return q
         z = Z({n: q[n] for n in q.files}); H = z["H_hollow"].copy(); fr = z["freqs"]
-        if mode != "full":
+        if mode not in ("full", "half"):
             tau = 0.
             if mode == "aligned":   # turn by the path to the house middle, 6 m behind the face, before filling
                 tx, rx = z["tx"].astype(float), z["rx"].astype(float); tau = (np.sqrt(((rx - tx) ** 2)[:, [0, 2]].sum(1) + (2 * float(z["dist"])) ** 2) + 12.)[:, None] / 299792458.
             turn = np.exp(2j * np.pi * fr * tau); G = H * turn
             G[:, 1:-1:2] = (G[:, :-2:2] + G[:, 2::2]) / 2
             H = (G / turn).astype(np.complex64)
-        z["H_hollow"] = H; return z
+        z["H_hollow"] = H
+        if mode == "half":   # keep every second place in each row of places (same heights, same sender to receiver offset)
+            tx, rx = z["tx"].astype(float), z["rx"].astype(float); ax = int(np.argmax(np.ptp((tx + rx)[:, :2], 0))); groups = {}
+            for i in range(len(tx)): groups.setdefault((round(tx[i, 2], 2), round(rx[i, 2], 2), *np.round(rx[i, :2] - tx[i, :2], 2)), []).append(i)
+            keep = sorted(j for g in groups.values() for j in sorted(g, key=lambda i: tx[i, ax])[::2])
+            print("places", len(tx), "->", len(keep), "rows", len(groups))
+            for n in ("H_hollow", "tx", "rx"): z[n] = z[n][keep]
+        return z
     np.load = patched
     sys.path[:0] = ["sim", "sim/lab"]
     import crane_far_v4 as v4

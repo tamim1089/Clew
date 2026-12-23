@@ -1,0 +1,3 @@
+P1.1.10 order 1 (near 7 deg at 3.2 GHz): -14.0 dB against the face echo square on (band mean, hollow block, pitch 40 cm)
+P1.1.10 order 2 (near 14 deg at 3.2 GHz): -15.3 dB against the face echo square on (band mean, hollow block, pitch 40 cm)
+P1.1.10 order 3 (near 21 deg at 3.2 GHz): -14.6 dB against the face echo square on (band mean, hollow block, pitch 40 cm)

@@ -1,0 +1,27 @@
+P4.11.9 | TOO STRONG | Ranks 21,1,128,20,98 match ant/plan_tests_output.txt, but they are 1 m scans and the row does not say so; aimed 20 m rerun on G502 gives 1st west, 2nd front; OPEN.md holds only the owner's words | Add "from 1 m only" and cite the output file
+P9.4.17 | TOO STRONG | Read mass/BRIEF.md: nothing about mirrors or windows; "cannot arrange" does not show a chance reflection cannot be used, nothing computed or tried | Say it is not tried and depends on chance; drop "cannot use it" or give evidence
+P7.3.20 | RIGHT | Owner words in NIGHT.md/OPEN.md; bee/sources.md records the UAE paper's government house plans, read in part (URL not reopened) | -
+P1.5.2 | RIGHT | pile1_out.txt: ground 6, upper 9 pieces; row says it only counts | -
+P7.6.4 | RIGHT | Sum: 3.2 GHz wavelength 9.37 cm, two-way 90 deg = 1/8 = 11.7 mm; rules_stats.txt agrees; ruled out by owner's words | -
+P7.4.17 | RIGHT | PROBLEMS.md: P7.4 is "Sources of a plan", so the owner's words cover it; row says content not checked (URL not reopened) | -
+P2.1.5 | TOO STRONG | mass_out numbers match (-25.2/-29.2, 100/71 %); otter_mass.py reads only within 0.12 m of the garden wall depth, so it cannot show "no new false depth" anywhere | Say "the copy at 1.82 m is 4 dB stronger; other depths not checked"
+P7.6.16 | RIGHT | aim_rerun.txt front: 2nd of 201, 4th of 1001; ruled out by owner's words | -
+P4.3.14 | RIGHT | BRIEF.md has the 20 m set-up and method-test words; crane items P4.3.5 does give 20 m end errors | The quote is worded "1.0 m results are only a method test" in BRIEF.md
+P10.10.4 | RIGHT | PROMPT_DEBATE_GEMINI.md step 4 states the rule | -
+P7.5.4 | RIGHT | plan_edits files (1 m) and aim_rerun.txt (20 m: closed doorway beats truth in 4 of 4) both show edits of this size missed | -
+P9.10.15 | WRONG | Echo goes there and back: half-cycle limit on depth is wavelength/4 = 1.6 to 4.7 cm at 1.6-4.8 GHz; row says 3 to 9 cm (the one-way half wavelength); crow_mass.py computes no such limit | Write 1.6 to 4.7 cm and recount the share of wall places within it (conclusion only gets stronger)
+P9.3.18 | RIGHT | BRIEF.md gives the 20 m set-up with no contact on the house, which rules out a pipe sensor | No source for the pipe-sensor method itself
+P7.6.12 | RIGHT | plan_tests_output: wrong-winner gaps 0.26 to 1.30 dB, G502 true win 8.27-8.11 = 0.16; labelled 1 m | -
+P11.9.7 | RIGHT | hardware.md and claude_sway_in_sweep.txt: 45 mm/0.5 s aligned wrong 0.16-0.22; 16 mm/2 s aligned west 0.39-0.49; labelled walls only, one house | Could add "west side" to the 2 s failure
+P5.5.13 | TOO STRONG | "13 plans" matches the CSV, but "developer villas do repeat one plan" is not in OPEN.md, and handover 3.8 says repeats are "likely but not stated" | Say "likely repeat, not shown"
+P8.9.3 | TOO STRONG | now_out.txt numbers match, but the map is not the same: front shown 0.30 -> 0.35, lines left with inner walls cut 0.0 -> 0.8 m front, 7.1 -> 9.9 m west | Say "scores about the same" and give the cut-wall control
+P11.6.4 | RIGHT | grep of app/live.html: 0 hits for hostage/attacker; person word is "someone here" | -
+P7.5.9 | RIGHT | bee_plan.py fit is ground floor only, no upper plan score; owner's words apply | "no upper wall score" means plan-fit score; upper wall line scores do exist
+P7.4.19 | RIGHT | handover 3.8: Dubai lists building or altering without permit among violations (news) | -
+P7.10.9 | RIGHT | plan_tests_output: H541/H542 2.64 to 5.26 dB, beat truth only in G503 (3.42 vs 3.27); labelled 1 m | Numbers are in ant/plan_tests_output.txt, not OPEN.md
+P1.5.1 | RIGHT | pile1_out.txt: 4 numbers, 15.0 by 11.427 m; row says it only counts | -
+P9.5.8 | RIGHT | Sum: (2/22)^2 = 0.83 %, (0.1/22)^2 = 0.002 %; matches mass_out.txt; rough scaling, labelled calculated | -
+P7.9.3 | RIGHT | plan_tests_output picks: 0 to 7.8 m right, 22.4 to 44.1 m wrong, 1 of 5 true; labelled 1 m | Cite the output file as well as OPEN.md
+P7.5.13 | TOO STRONG | aim_rerun front -14.92/-1.32 dB matches, but "the outline is measured" is shown nowhere: scans and scores assume it (things P7.3.1), hardware.md only plans taping | Say "the outline is taken as known (to be taped; not measured by radar)"
+P7.5.8 | RIGHT | aim_rerun front: inner walls cut, still a winner 18.58 dB; owner's words apply | -
+P7.9.4 | RIGHT | plan_tests_output: 43 true walls, 5 % pass at the 5 % limit, AUC 0.65; OPEN.md has 5 of 100; labelled 1 m | -

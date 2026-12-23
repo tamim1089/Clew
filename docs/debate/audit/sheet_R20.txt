@@ -1,0 +1,136 @@
+# Sheet R20: 27 rows
+
+## P4.11.9
+Problem: Walls proven by a known plan
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Our plan matcher ranked the true plan 21st, 1st, 128th, 20th and 98th of 202 on five villas (simulated).
+Source named: OPEN.md
+
+## P9.4.17
+Problem: Reflections in a window or picture
+Answer (ruled out): A reflection is readable only if a mirror or picture happens to face an open window, which an officer cannot arrange, so the live picture cannot use it
+Source named: evidence: docs/debate/mass/BRIEF.md
+
+## P7.3.20
+Problem: Neighbour villa of the same type
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: a UAE study shows standard government house plans (paper, read in part).
+Source named: docs/debate/NIGHT.md; https://cogitatiopress.com/urbanplanning/article/download/7775/3670
+
+## P1.5.2
+Problem: Number of rooms
+Answer (solved): Unknowns behind the room count: G502 has 6 ground and 9 upper inner wall pieces, and the rooms follow from these and the outline (counted). This counts what must be found, not that it can be.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P7.6.4
+Problem: Compare phases
+Answer (ruled out): No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: Direct phase comparison with a catalogue plan: at 3.2 GHz a wall 12 mm off turns the phase 90 degrees (calculated), far finer than any drawing. It could return only if each wall's shift is fitted first.
+Source named: docs/debate/NIGHT.md; sim/lab/bee_rules.py, docs/debate/agents/bee/rules_stats.txt
+
+## P7.4.17
+Problem: 3D city model
+Answer (ruled out): No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). A city digital twin of the house would be its drawing; what it holds was not checked.
+Source named: docs/debate/NIGHT.md; https://bonarchdraft.com/dubai-bim-circular-9-1-3/
+
+## P2.1.5
+Problem: Garden gate made of steel
+Answer (solved): 20 m: behind the steel gates the garden copy is 4 dB stronger than behind block (median -25.2 against -29.2 dB, over -32 dB in 100 against 71 % of wall-free lanes) at the same 1.82 m depth, so the gate adds no new false depth (simulated, G502 front, aimed, one house).
+Source named: sim/lab/otter_mass.py (docs/debate/agents/otter/mass_out.txt)
+
+## P7.6.16
+Problem: Fast screen, slow check
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: No screen is built; the true plan's front rank slips from 2nd of 201 to 4th of 1001 as made-up plans are added (simulated, aimed scans, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farattack.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P4.3.14
+Problem: Missing last metre at a corner
+Answer (ruled out): The owner's set-up is 20 m out and '1.0 m results only method test', so extending the 1.0 m walk past the corners is dropped. End errors from 20 m are measured in P4.3.5.
+Source named: docs/debate/mass/BRIEF.md
+
+## P10.10.4
+Problem: State the other view fairly
+Answer (solved): Written rule: say the other side's view back so well that it agrees, then attack the one assumption it stands on. Nothing enforces it.
+Source named: evidence: docs/debate/PROMPT_DEBATE_GEMINI.md step 4
+
+## P7.5.4
+Problem: Door closed up
+Answer (ruled out): No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: A closed-up door is one door-width of new wall, smaller than the edits we already miss. Test a doorway-only comparison of two plans at that spot once a doorway score exists.
+Source named: docs/debate/NIGHT.md; sim/lab/bee_plan.py, docs/debate/agents/bee/plan_edits_G503_5.txt, plan_edits_G501_2.txt
+
+## P9.10.15
+Problem: Full waveform inversion
+Answer (ruled out): 20 m: full waveform fitting needs a start within 3 to 9 cm (calculated); only 0.26 of G502's wall places have one of our lines within 9 cm (simulated, one house), and no house plan is used to start it, so it cannot find the missing walls.
+Source named: evidence: sim/lab/crow_mass.py, docs/debate/agents/crow/mass_out.txt
+
+## P9.3.18
+Problem: Water hammer in pipes
+Answer (ruled out): Water noise is read with a sensor on the pipe at the house, and the set-up is two men or two drones about 20 m outside the garden wall
+Source named: evidence: docs/debate/mass/BRIEF.md
+
+## P7.6.12
+Problem: Margin between first and second plan
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: winner over second was 0.26 to 1.30 dB when the winner was wrong and 0.16 dB in the one right case, so the margin was not shown to give trust (simulated at 1 m).
+Source named: docs/debate/NIGHT.md; docs/debate/agents/ant/plan_tests_output.txt
+
+## P11.9.7
+Problem: Pole
+Answer (solved): 20 m: the echo of the house front lines the sweeps up (follows a move to about 0.6 mm), so a light pole may sway 45 mm rms if one sweep takes 0.5 s or less; with 2 s even 16 mm fails (simulated, walls only, one house).
+Source named: docs/hardware.md ; sim/line_up.py
+
+## P5.5.13
+Problem: Plan type of the developer
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Developer villas do repeat one plan, so a plan would be a real hint (13 real plans held).
+Source named: OPEN.md
+
+## P8.9.3
+Problem: Number of places
+Answer (solved): 20 m: keeping every second place gives the same wall map on the stored aimed G502 scans: shown 0.35 to 0.36 west and 0.30 to 0.35 front, wrong 0.21 to 0.22 and 0.23 to 0.24 (simulated, one house; trace time saving not timed)
+Source named: evidence: sim/lab/seal_now.py, docs/debate/agents/seal/now_out.txt
+
+## P11.6.4
+Problem: Hostage shown as attacker
+Answer (solved): 20 m: the screen cannot label a hostage as an attacker: app/live.html holds neither word, and a person mark, if a people file ever gives one, reads only 'someone here' (code search). Telling armed from unarmed is not tried.
+Source named: app/live.html
+
+## P7.5.9
+Problem: Upper floor changed only
+Answer (ruled out): No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: An upstairs change cannot be judged: the fit uses the ground floor only and no upper wall score exists. Run the same edit test on upper scans after they are retraced.
+Source named: docs/debate/NIGHT.md; sim/lab/bee_plan.py, docs/debate/agents/bee/plan_edits_G503_5.txt, plan_edits_G501_2.txt
+
+## P7.4.19
+Problem: Renovation permit
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: Dubai reported building or altering without permit among violations (news).
+Source named: docs/debate/NIGHT.md; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P7.10.9
+Problem: Real plan as the rival
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: Two plans copied from real Abu Dhabi drawings, stretched to the outline, fit 2.6 to 5.3 dB. One of them beats the true plan in G503; the true plan beats both in the other four (simulated).
+Source named: OPEN.md
+
+## P1.5.1
+Problem: Outer outline
+Answer (solved): Unknowns for the outline: 4 numbers for a rectangular house (practice house G502: 15.0 by 11.4 m, counted). This counts what must be found, not that it can be.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P9.5.8
+Problem: Electric field of the mains wiring
+Answer (ruled out): 20 m: at 22 m, wiring detail 2 m across changes the 50 Hz field by about 0.8 % and 0.1 m detail by 0.002 % (calculated, quasi-static), so no wire map comes from the stands
+Source named: evidence: sim/lab/seal_mass.py, docs/debate/agents/seal/mass_out.txt
+
+## P7.9.3
+Problem: Wall from a plan
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: A wall taken from a picked plan is often wrong: with the true plan in a list of 202, the radar picked it in 1 of 5 villas, and the other picks had 0 to 8 m right against 22 to 44 m wrong (simulated).
+Source named: OPEN.md
+
+## P7.5.13
+Problem: Scale error
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: Scale needs no plan: the outline is measured; for the record a plan 5 % small cost 14.9 dB on the front but 5 % large only 1.3 dB (simulated, aimed scans, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farplan.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P7.5.8
+Problem: Other type of the same compound
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: The score cannot name a type: with the true plan taken out a plan still wins, also with the picture blanked within 0.4 m of the facing inner walls (18.6 dB front) (simulated, aimed scans, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farattack.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P7.9.4
+Problem: Wall from a plan, confirmed by radar
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: 'Plan wall confirmed by radar' does not work today. At a limit that passes 5 % of wrong walls, only 5 % of the 43 true walls pass; ranking score 0.65 where 0.5 is a coin (simulated, raw scans, 5 villas).
+Source named: OPEN.md

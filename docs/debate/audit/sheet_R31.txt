@@ -1,0 +1,111 @@
+# Sheet R31: 22 rows
+
+## P2.2.7
+Problem: Steps to the front door
+Answer (ruled out): 20 m: door steps 0.3 to 1 m out copy at most as far inside as they stand out, under the 1.2 m where the current rule draws nothing (geometry, one bounce by the face). That rule fails on the unseen G501 and G504 fronts; a new rule would need the same blank.
+Source named: geometry; sim/lab/crane_far_v4.py
+
+## P7.9.13
+Problem: Gain that radar adds to the plan
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: With the true plan missing, radar adds almost nothing: over 5 villas its pick gets 27 m of inner wall right and 168 m wrong, the typical plan with no radar 15 m right and 125 m wrong (14 % against 11 % of drawn wall right, simulated).
+Source named: OPEN.md
+
+## P7.9.5
+Problem: Wall from a plan, contradicted by radar
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: 'Plan wall contradicted by radar' does not work either: 26 % of true walls give a weaker echo than the middle wrong wall, so a weak echo is no proof the wall is missing (simulated).
+Source named: OPEN.md
+
+## P2.3.13
+Problem: Front door and its frame
+Answer (ruled out): 20 m: the front door and its frame sit at the depth of the face, and the current rule draws nothing nearer than 1.2 m, so they cannot become an inner wall line (geometry). Finding the door is another row. That rule fails on the unseen G501 and G504 fronts; a new rule would need the same blank.
+Source named: geometry; sim/lab/crane_far_v4.py
+
+## P7.10.13
+Problem: G506 to G540 when traced
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: G506 to G540 have no traced scans for this match. Trace them and rerun; expect first place in about 1 of 5. Drop plan matching if under half come first.
+Source named: OPEN.md
+
+## P3.5.20
+Problem: Time reversal of the measured echo
+Answer (ruled out): Time reversal in the computer with only the outer wall known is the same sum as the matched filter we already use (checked, sums_out); a focus through the inside needs the walls we are looking for.
+Source named: evidence: docs/debate/agents/lynx/sums_out.txt, sim/lab/lynx_sums.py
+
+## P11.9.16
+Problem: Calibration plate
+Answer (ruled out): 20 m: for lining sweeps up we need no plate: the house's own front echo follows a move at one stop to about 0.6 mm, about 2 mm against true distance, within 10 mm in 95 of 100 sweeps (simulated, one house). The copper pole was MIT's calibration target. Whether our real radios need one to calibrate is not shown.
+Source named: docs/research/one-side/H_prior_systems.md ; docs/hardware.md
+
+## P3.9.14
+Problem: Better picture while the scan runs
+Answer (solved): One 2.4 GHz 25 mW unit from 20 m finds 0.10 of standing people at 2 min, 0.19 at 16 (calculated, garden wall loss guessed 25 dB). Walls from 16 stops 0.30, 0.34 against 0.35, 0.30 (simulated, G502 only).
+Source named: evidence: docs/debate/agents/wolf/far.out, docs/debate/agents/lynx/now_out.txt, docs/debate/agents/crow/items.md
+
+## P1.5.4
+Problem: Length of each inner wall
+Answer (solved): Unknowns for inner wall lengths: two ends per piece, 12 on the G502 ground floor and 18 upstairs (counted). On the aimed 20 m scans the median end error was 0.33 m west and 0.77 m front over the pieces found (simulated, one house).
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt; docs/debate/agents/fox/now_out.txt
+
+## P7.10.6
+Problem: True plan with one door closed
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec: "for the drawing no need". Closing one doorway changes the fit by at most 0.25 dB at 1 m (method test, 5 villas) and by +0.02 to +0.41 dB at 20 m (G502, 4 cases; simulated). Plan matching is not shown to tell an open door from a shut one.
+Source named: docs/debate/agents/ant/plan_tests_output.txt; docs/debate/agents/bee/aim_rerun.txt; OPEN.md
+
+## P7.9.4
+Problem: Wall from a plan, confirmed by radar
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: 'Plan wall confirmed by radar' does not work today. At a limit that passes 5 % of wrong walls, only 5 % of the 43 true walls pass; ranking score 0.65 where 0.5 is a coin (simulated, raw scans, 5 villas).
+Source named: OPEN.md
+
+## P10.3.11
+Problem: Random lines with the same length
+Answer (solved): 20 m: the same number of marks at random depths shows 0.02 to 0.04 of walls with 0.94 to 0.95 wrong on three sides, against the rule's 0.44 to 0.60 shown (simulated, ground walls, 1000 draws). The stored G502 lines come from the first scan, whose file carries no repair marks. G502 tuned the rule; unseen houses did far worse.
+Source named: evidence: sim/lab/crow_far_ctrl.py, docs/debate/agents/crow/far_ctrl.txt
+
+## P3.9.13
+Problem: First rough picture in one minute
+Answer (solved): One unit from 20 m finds at most about 0.10 of standing people in one minute: 3 dB less than its 2 minute 0.10 (calculated, 1 m sim rescaled). Two opposite units give 0.16 at 2 min. Show walls; people not known.
+Source named: evidence: docs/debate/agents/lynx/sums_out.txt, docs/debate/agents/wolf/far.out
+
+## P11.9.4
+Problem: Cables
+Answer (solved): Cables: five 1 m SMA cables, Molex 0732305316, USD 17.00 each (opened, loss not calculated); one of about 10 m for the wall test, LMR-240 type, loses about 4 dB at 2.5 GHz (42.3 dB per 100 m) and 6.7 dB at 5.8 GHz (maker data, source); its price was not opened.
+Source named: docs/hardware.md ; https://www.fairviewmicrowave.com/images/productPDF/LMR-240.pdf
+
+## P3.10.17
+Problem: Place to look through an open door
+Answer (solved): Stand facing a window or door: it skips up to 11 to 15 dB of dry block each way (measured by others, PROBLEMS P1.3.1). From 20 m the garden wall stays in the way, and the gain in found share is not measured.
+Source named: evidence: docs/debate/PROBLEMS.md, docs/debate/agents/fox/items.md
+
+## P4.11.16
+Problem: Which part is inference
+Answer (solved): The line rules add no wall: off, shown is 0.38 and 0.43 against 0.35 and 0.30, wrong 0.30 and 0.20 against 0.21 and 0.23 (G502 west and front, 20 m, simulated). This is the tuning house; the rule failed on unseen G501 and G504.
+Source named: sim/lab/mole_lines_off.py, docs/debate/agents/mole/lines_off.txt and docs/debate/NIGHT.md
+
+## P2.4.17
+Problem: Edge of the scan row
+Answer (solved): 20 m: a flat wall answers from a patch 2.0 to 2.25 m wide, so antennas must reach 1.1 m past the outermost map lane on each side; the far scans reach 1.0 m, 0.1 m short, so their end lanes are a little weak (calculated; antenna span read from the files).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt); sim/lab/otter_mass.py (docs/debate/agents/otter/mass_out.txt)
+
+## P2.3.3
+Problem: Repeated bounces in the outer wall
+Answer (ruled out): 20 m: the drawn G502 outer block rings up to -30 dB past 0.6 m and -47 dB past 1.2 m, straight on (calculated), and nothing nearer than 1.2 m is drawn. Other blocks are P2.4.13. That rule fails on the unseen G501 and G504 fronts; a new rule would need the same blank.
+Source named: docs/debate/agents/fox/pile1_out.txt; sim/lab/crane_far_v4.py
+
+## P3.10.16
+Problem: Place to separate the two floors
+Answer (solved): Two pole heights cannot separate floors by range: at 22 m a mark 3.0 m up differs by 1.0 cm between 2.3 and 2.8 m antennas, under the 4.7 cm depth cell (calculated). How to find the floor is not settled here.
+Source named: evidence: docs/debate/agents/lynx/sums_out.txt
+
+## P4.11.9
+Problem: Walls proven by a known plan
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". Before that, from 1 m only, our plan matcher ranked the true plan 21st, 1st, 128th, 20th and 98th of 202 on five villas (simulated).
+Source named: docs/debate/mass/BRIEF.md and docs/debate/agents/ant/plan_tests_output.txt
+
+## P11.3.5
+Problem: First walk
+Answer (solved): 20 m: a first 8 minute listen from two units finds standing 0.35 to 0.99, sitting 0.11 to 0.32 and lying 0.00 to 0.08, depending on antenna and height. Traced 20 m echoes, one set of 96 bodies, two units 8 min, 25 mW, not converged (simulated).
+Source named: evidence: docs/debate/agents/bat/far_people_12dbi.txt
+
+## P8.9.5
+Problem: Interpolation between tones
+Answer (ruled out): 20 m: filling every second tone from its neighbours breaks the wall map on G502, the simulated house the wall rule was tuned on: wrong share rises from 0.21 to 0.69 west and 0.23 to 1.00 front; turning by the path to the house first still gives 0.86 and 0.66 (stored aimed scans, one house)
+Source named: evidence: sim/lab/seal_now.py, docs/debate/agents/seal/now_out.txt

@@ -1,0 +1,14 @@
+v for 0.5 dB one way: -0.71
+1.6 GHz: clearance above the wall, ground floor: g 1.8 m: 0.71, g 3.7 m: 0.73 | upper floor ray: g 1.8: 0.28, g 3.7: 0.38
+3.2 GHz: clearance above the wall, ground floor: g 1.8 m: 0.50, g 3.7 m: 0.52 | upper floor ray: g 1.8: 0.20, g 3.7: 0.27
+4.8 GHz: clearance above the wall, ground floor: g 1.8 m: 0.41, g 3.7 m: 0.42 | upper floor ray: g 1.8: 0.16, g 3.7: 0.22
+wall 2.0 m, 1.6 GHz, antenna height in m: g 1.8: ground 2.71, upper 0.00 | g 3.7: ground 2.73, upper 0.00
+wall 2.0 m, 3.2 GHz, antenna height in m: g 1.8: ground 2.50, upper 0.00 | g 3.7: ground 2.52, upper 0.00
+wall 2.0 m, 4.8 GHz, antenna height in m: g 1.8: ground 2.41, upper 0.00 | g 3.7: ground 2.42, upper 0.00
+wall 2.5 m, 1.6 GHz, antenna height in m: g 1.8: ground 3.21, upper 0.00 | g 3.7: ground 3.23, upper 0.00
+wall 2.5 m, 3.2 GHz, antenna height in m: g 1.8: ground 3.00, upper 0.00 | g 3.7: ground 3.02, upper 0.00
+wall 2.5 m, 4.8 GHz, antenna height in m: g 1.8: ground 2.91, upper 0.00 | g 3.7: ground 2.92, upper 0.00
+wall 3.0 m, 1.6 GHz, antenna height in m: g 1.8: ground 3.71, upper 0.81 | g 3.7: ground 3.73, upper 2.74
+wall 3.0 m, 3.2 GHz, antenna height in m: g 1.8: ground 3.50, upper 0.00 | g 3.7: ground 3.52, upper 2.03
+wall 3.0 m, 4.8 GHz, antenna height in m: g 1.8: ground 3.41, upper 0.00 | g 3.7: ground 3.42, upper 1.71
+check against the simulated rows at 3.2 GHz (loss there and back, dB): {'G501 2.8': 6.7, 'G504 2.8': 8.5, 'G502 2.3': 4.2}

@@ -1,0 +1,22 @@
+# ground floor: all furniture out (doors, gates stay), then one row of test pieces 2.5 m behind the front face, 0.8 m apart
+V.FURNITURE[:] = [f for f in V.FURNITURE if f["cls"] in ("door", "gate", "car")]
+V.CUSTOM["water"] = (78.0, 3.0, 0.3)
+def put(name, x, w, d, z0, z1, mat, y=2.5):
+    V.FURNITURE.append(dict(name="t_" + name, box=(x - w / 2, x + w / 2, y, y + d, z0, z1), mat=mat, cls="test"))
+put("armchair", 0.6, 0.9, 0.8, 0.0, 0.9, "sofa")
+put("cushion", 1.4, 0.6, 0.6, 0.0, 0.45, "sofa")
+put("bunk", 2.4, 0.9, 1.9, 1.5, 1.7, "mattress")
+put("cot", 3.4, 0.7, 0.05, 0.3, 1.0, "itu_wood")
+put("nightstand", 4.3, 0.5, 0.45, 0.0, 0.55, "itu_wood")
+put("chest", 5.1, 0.8, 0.5, 0.0, 0.9, "itu_chipboard")
+put("desk_top", 6.2, 1.2, 0.6, 0.72, 0.75, "itu_wood")
+put("desk_side", 6.2, 1.2, 0.03, 0.0, 0.72, "itu_chipboard", y=3.07)
+put("tv", 7.3, 1.2, 0.05, 1.0, 1.7, "itu_metal")
+put("sink", 8.3, 0.5, 0.4, 0.75, 0.9, "itu_metal")
+put("bath", 9.4, 1.0, 0.7, 0.0, 0.55, "water")
+put("shower_glass", 10.5, 0.9, 0.008, 0.0, 2.0, "itu_glass")
+put("toilet", 11.4, 0.4, 0.6, 0.0, 0.45, "itu_marble")
+put("heater", 12.3, 0.45, 0.45, 1.8, 2.4, "itu_metal")
+put("lamp_pole", 13.1, 0.04, 0.04, 0.0, 1.7, "itu_metal")
+put("carpet", 13.9, 1.4, 1.8, 0.01, 0.02, "sofa")
+put("plant", 14.6, 0.4, 0.4, 0.0, 0.5, "water")

@@ -1,0 +1,22 @@
+P11.2.18 | RIGHT | compared bat/far_people_12dbi.txt: 25 mW rows give sitting 0.11-0.32, lying 0.00-0.08 | (standing reaches 0.99 at 6 m; the answer is about sitting and lying)
+P7.10.15 | RIGHT | checked ranks in ant output (128 G503, 20 G504) and bee aim_rerun (1 and 2 of 201), owner quote in OPEN.md |
+P5.5.13 | RIGHT | read simulator_and_realism.md lines 218 and 263: 13 plans, repeat likely but not stated |
+P3.10.14 | TOO STRONG | read people.md 128, hardware.md 139, materials.md 59: hover verdict is for people only (NIGHT 05:03: swaying pole passes for walls); wall band is permit-able, and the 1 m limit hits ground units at 20 m too | say drones can't hear people while hovering; wall band needs a permit at 20 m, flying or not
+P2.1.5 | RIGHT | compared otter/mass_out.txt lines and checked otter_mass.py loads the aimed scan |
+P7.10.18 | RIGHT | matched 22.4/0.0/44.1/27.6/36.8 in ant output and 27.7/32.3 of 28.1 in bee aim_rerun |
+P3.6.20 | WRONG | numbers match lynx/redo_runs.txt (0.36/0.24, 0.30/0.23), but neither named source (audit/06, crow/items.md) holds them; one draw, one house | name lynx/redo_runs.txt
+P4.3.5 | RIGHT | counted far_sums.txt end shortfalls: 16 of 22 at 0.3 m or more, worst 8.9 |
+P1.1.5 | RIGHT | recomputed with own script: 0.3-2.4 dB vertical, 1.6-22.9 dB horizontal | pile1_out.txt lacks the P1.1.5 lines; save them
+P2.4.4 | RIGHT | geometry: a mirror off a flat face then flat ground keeps moving away; exclusions stated |
+P7.10.8 | WRONG | ranks 10,1,134,12,54 match ant/plan_tests_output.txt, but the named source OPEN.md (15 lines) has none of them | name ant/plan_tests_output.txt
+P2.5.19 | RIGHT | more_out.txt: G501 0.69, widths 0.27/0.33; G502 1.00 found in otter/now_out.txt | also name now_out.txt
+P7.10.7 | WRONG | medians 12,1,65,10,50 match ant output, but named source OPEN.md does not hold them | name ant/plan_tests_output.txt
+P7.9.3 | WRONG | 1 of 5, 0-8 right, 22-44 wrong match ant output, but named source OPEN.md does not hold them | name ant/plan_tests_output.txt
+P8.9.8 | RIGHT | read front gap from villa.py for G501-G505: 1.82 to 3.70 m; seal_mass.py only prints typed values | wavelength is 6 to 19 cm over the band, not "the 6 cm"
+P4.2.12 | RIGHT | compared lynx/rows_runs.txt: 224 and 93 pairs, median 0.0, 9/6 cm, 42 cm; west halves 0.59/0.49 |
+P1.9.20 | RIGHT | far_strip_out 100 % and 57-88 %; ran claude_far_sums.py: 17 dB, -8 with 25 dB wall; +4 follows from 12.5-13 dB wall (otter_far_rows.py note), not from the named files | name the source of +4; at 25 mW the person is 38 dB over noise, so "noise first" is for 1 microwatt only
+P3.10.10 | WRONG | read wolf/far.out: values are 25 mW with a guessed 25 dB garden wall; answer says no traced 20 m confirmation, but bat/far_people_12dbi.txt is one (standing 0.35 at 2.8 m, two units 8 min, 8 dBi, against 0.23 calculated); 0.10 to 0.19 is not flat | state 25 mW and guessed wall, cite the traced run
+P10.4.7 | RIGHT | checked the logic; test_protocol_99 names FROZEN.txt and results/oneside/around/final99/ does not exist |
+P1.10.17 | WRONG | claude_there_and_back.txt front runs reach 0.42 shown at 0.20 wrong and 0.41 at 0.17, not "best 39 % at 18 %"; also leaves out unseen G505 0.24 shown, 0.25 wrong (NIGHT 07:23), the highest unseen number | best practice 41 % at 17 %; unseen 18 %, 0, 24 %
+P4.2.1 | WRONG | 2-6 cm near matches lynx/rows_runs.txt (-2.3 to -5.8 cm); neither named otter file holds any aimed 20 m number (only the 10.5 cm sum) | add lynx/rows_runs.txt
+P4.10.11 | RIGHT | matched NIGHT.md 07:18-07:23: 0.18/0.24, nothing, 0.24/0.25; 0.76 at 1 m is in DECISIONS.md, not NIGHT.md |

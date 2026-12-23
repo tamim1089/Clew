@@ -1,0 +1,5 @@
+concrete_cross1 | G502 front | P4.1.2 | g_x_cross1 line shown stays 0.48 or more (base 0.48 of 8.3 m, rule C) and reads deeper; block 25.9 m2 -> concrete | kill: cross1 shown under 0.24
+gyp_inner | G502 front | P4.1.3 | inner walls 15 -> 0, plus 59 gypsum boxes; cross1+cross2 shown falls from 0.61 to about 0.15 | kill for "gypsum walls are drawn": under 0.50 shown; over 0.50 kills my expectation
+glass_cross1 | G502 front | P4.1.4 | cross1 as 6 mm glass still draws, shown 0.30 or more | kill: cross1 shown under 0.10
+niche_col_cross1 | G502 front | P4.1.9,P4.1.8 | niche x 4.5 to 5.5: a line within 0.1 m of 5.85 m in 5 of 10 lanes; column x 1.4 to 1.7: line unbroken | kill niche: under 3 lanes; kill "column breaks the wall": all 3 column lanes still within 0.2 m of 5.55
+front_beam | G502 front | P4.1.16 | beam at 3.0 m, where no wall stands: 1 to 4 m of new lines within 0.2 m of it (base 0.0 m) | kill "beam is drawn as a wall": under 0.5 m

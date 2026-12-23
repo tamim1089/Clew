@@ -1,0 +1,27 @@
+P7.6.5 | RIGHT | ruled out on owner's words in OPEN.md, row is plan comparison | note: "present score ignores removed walls" is old data; aim_rerun 20 m west: removed wall beats truth 0 %, 1.6 dB
+P7.6.3 | RIGHT | OPEN.md words; plan_tests_output G502 margin +0.16 dB, walls_ground_floor 0.2 dB |
+P7.6.15 | RIGHT | aim_rerun: 1st of 201/1001 west, 2nd/4th front |
+P1.2.17 | RIGHT | pile1_out and code: 10.5 cm path, 4.6 cm block; only phases 0 and pi, noise-free, as stated |
+P2.5.10 | RIGHT | geometry; lanes in mass_out stop 0.5 m inside both corners |
+P11.2.1 | RIGHT | far_people_12dbi: sitting 0.11 to 0.32 at 25 mW; 0.32^4 = 0.01 (independence assumed) |
+P7.5.18 | RIGHT | ruled out on owner's words, row is about a plan |
+P1.5.8 | RIGHT | pile1_out: 4 + 8 + 2 = 14 doors |
+P7.4.3 | RIGHT | ruled out on owner's words, row is about listing plans |
+P7.10.8 | RIGHT | plan_tests_output second generator ranks 10, 1, 134, 12, 54 | numbers are in ant/plan_tests_output.txt, not OPEN.md: name it
+P7.6.10 | RIGHT | aim_rerun corr -0.11 west, +0.12 front |
+P9.5.9 | RIGHT | (0.1/22)^2 = 0.002 %, same in seal/mass_out |
+P10.10.11 | RIGHT | PROMPT_DEBATE_GEMINI step 5 says it |
+P4.7.9 | NOT ANSWERED | ruled out because the only scan is at 1 m, question passed to P4.7.4 which is still "test" | mark as test/open with P4.7.4, or score a middle wall from 20 m
+P5.5.20 | RIGHT | ruled out on owner's words, row is a known plan |
+P1.3.20 | RIGHT | pile1_out: -30 at 0.5 m, -47 at 1 m; solid -39 not printed there, own slab sum gives -39 with brick-like material (concrete -37) | print the solid-slab line in a script and name the material
+P7.6.7 | RIGHT | ruled out on owner's words, row is per-plan fit |
+P2.2.7 | RIGHT | mirror geometry: copy depth at most step distance 1.0 m, under NEAR = 1.2 m in crane_far_v4 |
+P1.10.17 | WRONG | claude_there_and_back.txt: same frozen rule, G502 street, 316 stops shows 0.39 at 0.18 wrong (draws 0.36 to 0.42), written as highest 0.30 at 0.23; NIGHT 23:12 also has other frozen rules higher shown with more wrong | give 39 % front at 18 % wrong, or say "full-scan, one walk"
+P7.10.16 | RIGHT | plan_tests_output margins -2.04 to -3.67 dB, G502 +0.16 | numbers are in ant/plan_tests_output.txt, not OPEN.md: name it
+P9.1.19 | RIGHT | logic against owner's "make sure there is people" in mass BRIEF: a meter on the outside wall sends regardless |
+P4.8.15 | RIGHT | far_sums run 0.8 m: 0.35 west, 0.30 front, so most wall places are silent |
+P9.3.13 | RIGHT | owner's words in mass BRIEF; TV sound shows a TV |
+P10.3.9 | RIGHT | crow/mass_out: 0.06/0.90, 0.00/1.00, own 0.33 |
+P1.1.5 | WRONG | pile1 "H" formula is s-polarisation; at a corner of vertical walls that is the VERTICAL antenna. Row has H 0.3-2.4, V 1.6-23 dB; correct is V 0.3-2.4, H 1.6-23 dB | swap H and V here and in fox_pile1.py
+P11.2.7 | RIGHT | far_people_12dbi: lying 0.00 to 0.08 at 25 mW, 0.64 to 0.92 at 2.5 W |
+P1.9.20 | TOO STRONG | far_strip_out: front aim over -32 in 57 % at the garden depth, 80 % only within +-0.12 m (88 % +-0.15); person -8 to +4 dB needs the garden-wall loss taken off claude_far_sums' 17 dB | write "front 57 to 88 %" and "through the garden wall from pole height"

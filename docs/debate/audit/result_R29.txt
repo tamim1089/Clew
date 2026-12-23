@@ -1,0 +1,16 @@
+P3.5.14 | WRONG | read 03_materials-em B003/B017: NIST 14.7-15.0 dB is 3-8 GHz only; same file gives 10.9 dB at 1.6 and 11.3 at 2.0 against 14.9 at 3.2, inside our 1.6-4.8 band | picking tones gains up to about 4 dB one way, not 0.3; reopen
+P3.6.14 | CAN'T TELL | 2.6 deg = atan(1/22) checks; searched 06_antenna-array and sim/lab: no "-10 and -20 dB patterns are alike" sum or statement (B007 says side lobes are untested for ghosts) | add the two-pattern calculation as a script, or reopen
+P3.8.15 | TOO STRONG | own sum 1/401 = 0.25 % checks; neither named file contains it; no unit detects or resends a hit step | mark as plan, not solved; name a script for the sum
+P3.5.4 | RIGHT | sums_out: 4.7 cm and -8.5 dB; own sum 20log(8/3)=8.5 and c/(2x3.2 GHz)=4.7 cm; web link not opened |
+P3.5.20 | CAN'T TELL | claude_p2_fdtd.py is a yard-echo screen run, nothing on time reversal; the equivalence itself is sound by reciprocity | replace the source
+P4.2.1 | RIGHT | rows_runs depth medians -5.1,+0.3,-5.8,-4.6,-5.1,-2.3 cm; otter chain 10.5 cm; one half reads +0.3, outside "2 to 6 near" | say 0 to 6 cm near
+P4.2.14 | RIGHT | rows_runs lines 20 and 42: 10/15 vs 73/97, 13/14 vs 57/131, 10/10, 14/19 all match |
+P3.10.5 | TOO STRONG | claude_p2_score.py is unrelated; even-walk result is in lynx/results.txt (people places, old 1 m set-up, mixed gains); the owner's quote is about house drawings, not plans the program guesses | cite results.txt, say not tried from 20 m, drop the quote
+P3.7.17 | TOO STRONG | walls.md 13:13 numbers match (doors shut, 2D, 1-2 GHz, one house, transmission across the house); no 20 m run, "path no shorter" is argument only | say "failed across the house; not run from 20 m", not "cannot count walls"
+P3.7.2 | RIGHT | wolf/far.out bottom block: 0.13/0.20/0.26, 0.16/0.23/0.29, 0.10/0.15/0.19 standing, 25 mW, below 6 m | add 25 mW
+P2.10.16 | WRONG | remove_far.txt d_before/d_rank3 at -32: G502 west drone also has false 1.3 -> 1.3 m; answer says only G503 front had false walls (its own -40 and -32 table shows 1.3). Other numbers match | "G503 front 13.7 -> 4.2; G502 drone 1.3 unchanged; other two 0"
+P3.9.7 | RIGHT | pos20_out 0.30-0.38 / 0.20-0.30; redo_runs west sway 3 cm jitter wrong 0.46 (front 0.30); people.md 1 mm | add redo_runs.txt to sources, say 0.46 is west face
+P3.9.6 | TOO STRONG | far.out: 0.00/0.02/0.03 only below 6 m (through garden wall); same file from 6 m up, 25 mW, sitting 0.12/0.23/0.31, a rise of 0.19 | say "from pole height only; from 6 m up longer listening helps"
+P3.10.6 | NOT ANSWERED | redo_runs: 0.50->0.21, 0.67->0.23 match; but it is a fixed rule for garden mirror copies, no places that test a suspected echo, and wrong 0.21 remains | keep open for other false echoes
+P3.10.1 | RIGHT | app/live.html: hatched not known, grey not searched, red old, "unit N must walk again" (lines 163, 219, 296-299); read code, no screenshot |
+P3.2.7 | NOT ANSWERED | raven/paper.md has no roof sum (only corner step and height cell); the single-bounce mirror geometry is correct, but people from above are "not looked at" by the answer's own words | split the people part into an open row; fix the source

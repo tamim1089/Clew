@@ -1,0 +1,14 @@
+               ~~~~^^^
+IndexError: list index out of range
+P2.9.11 west 0 mm, then 3 patterns off: copy at 2.49 m, middle wall-free lane -47 dB
+P2.9.11 west 3 mm, then 3 patterns off: copy at 2.49 m, middle wall-free lane -46 dB
+P2.9.11 west 10 mm, then 3 patterns off: copy at 2.49 m, middle wall-free lane -43 dB
+               ~~~~^^^
+IndexError: list index out of range
+P2.9.11 front 0 mm, then 3 patterns off: copy at 1.82 m, middle wall-free lane -35 dB
+P2.9.11 front 3 mm, then 3 patterns off: copy at 1.82 m, middle wall-free lane -34 dB
+P2.9.11 front 10 mm, then 3 patterns off: copy at 1.82 m, middle wall-free lane -33 dB
+ranks taken [23, 51, 59, 20, 50, 40, 49, 20]
+P2.7.10 west low rank part off: copy at 2.49 m, middle wall-free lane -57 dB; true 12.9 of 36.9 m, false 3.8, drawn 18.4, walls moved 2.5 m 2.1
+ranks taken [28, 65, 73, 23, 65, 53, 65, 23]
+P2.7.10 front low rank part off: copy at 1.82 m, middle wall-free lane -55 dB; true 7.0 of 23.7 m, false 2.1, drawn 9.1, walls moved 2.5 m 0.0

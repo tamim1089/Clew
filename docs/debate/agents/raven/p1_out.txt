@@ -1,0 +1,41 @@
+P2.8.4 west untouched: true 12.9 of 36.9 m, false 3.8, drawn 18.4, walls moved 2.5 m 2.1
+P2.8.4 west average over places off: true 12.9 of 36.9 m, false 3.8, drawn 18.4, walls moved 2.5 m 2.1
+P2.10.19 west radar: true 12.9 of 36.9 m, false 3.8, drawn 18.4, walls moved 2.5 m 2.1
+P2.10.19 west no radar, plan of G503 drawn as the answer: true 5.6 of 36.9 m, false 45.8, drawn 51.4
+P2.10.19 west no radar, plan of G504 drawn as the answer: true 3.2 of 36.9 m, false 31.1, drawn 34.5
+P2.10.19 west no radar, plan of G505 drawn as the answer: true 6.7 of 36.9 m, false 28.0, drawn 36.2
+P3.3.12 west wobble 0 mm rms toward the house, unknown, then average off: copy at 2.49 m, middle wall-free lane -42 dB; true 12.9 of 36.9 m, false 3.8, drawn 18.4, walls moved 2.5 m 2.1
+P3.3.12 west wobble 3 mm rms toward the house, unknown, then average off: copy at 2.49 m, middle wall-free lane -42 dB; true 13.4 of 36.9 m, false 4.4, drawn 18.9, walls moved 2.5 m 2.1
+P3.3.12 west wobble 30 mm rms toward the house, unknown, then average off: copy at 2.49 m, middle wall-free lane -35 dB; true 12.4 of 36.9 m, false 4.0, drawn 18.2, walls moved 2.5 m 2.2
+P3.3.13 west noise -30 dB against the median reading (median -80 dB re sent): true 12.5 of 36.9 m, false 3.8, drawn 18.4, walls moved 2.5 m 2.1
+P3.3.13 west noise -10 dB against the median reading (median -80 dB re sent): true 12.3 of 36.9 m, false 4.8, drawn 19.5, walls moved 2.5 m 2.0
+P3.3.13 west noise 0 dB against the median reading (median -80 dB re sent): true 18.3 of 36.9 m, false 95.8, drawn 120.0, walls moved 2.5 m 8.0
+P3.3.13 west noise 10 dB against the median reading (median -80 dB re sent): true 0.0 of 36.9 m, false 0.0, drawn 0.0, walls moved 2.5 m 0.0
+west 20 mm seed 1: true 12.4 of 36.9 m, false 8.8, drawn 25.2 | walls moved 1.0/2.5 m: 0.0/2.2 m | face heard, limit -32.0
+west 20 mm seed 2: true 12.5 of 36.9 m, false 9.0, drawn 27.6 | walls moved 1.0/2.5 m: 0.0/2.2 m | face heard, limit -32.0
+west 20 mm seed 3: true 12.1 of 36.9 m, false 9.5, drawn 27.2 | walls moved 1.0/2.5 m: 0.0/2.2 m | face heard, limit -32.0
+west 30 mm seed 1: true 12.0 of 36.9 m, false 9.7, drawn 27.3 | walls moved 1.0/2.5 m: 0.0/2.2 m | face heard, limit -32.0
+west 30 mm seed 2: true 11.7 of 36.9 m, false 8.7, drawn 25.9 | walls moved 1.0/2.5 m: 0.0/2.2 m | face heard, limit -32.0
+west 30 mm seed 3: true 11.8 of 36.9 m, false 9.8, drawn 27.2 | walls moved 1.0/2.5 m: 0.0/2.3 m | face heard, limit -32.0
+P2.8.4 front untouched: true 7.0 of 23.7 m, false 2.1, drawn 9.1, walls moved 2.5 m 0.0
+P2.8.4 front average over places off: true 7.0 of 23.7 m, false 2.1, drawn 9.1, walls moved 2.5 m 0.0
+P2.10.19 front radar: true 7.0 of 23.7 m, false 2.1, drawn 9.1, walls moved 2.5 m 0.0
+P2.10.19 front no radar, plan of G503 drawn as the answer: true 7.0 of 23.7 m, false 25.2, drawn 34.6
+P2.10.19 front no radar, plan of G504 drawn as the answer: true 2.1 of 23.7 m, false 30.9, drawn 37.4
+P2.10.19 front no radar, plan of G505 drawn as the answer: true 0.4 of 23.7 m, false 30.8, drawn 31.2
+P3.3.12 front wobble 0 mm rms toward the house, unknown, then average off: copy at 1.82 m, middle wall-free lane -24 dB; true 7.0 of 23.7 m, false 2.1, drawn 9.1, walls moved 2.5 m 0.0
+P3.3.12 front wobble 3 mm rms toward the house, unknown, then average off: copy at 1.82 m, middle wall-free lane -23 dB; true 7.0 of 23.7 m, false 2.1, drawn 9.1, walls moved 2.5 m 0.0
+P3.3.12 front wobble 30 mm rms toward the house, unknown, then average off: copy at 1.82 m, middle wall-free lane -23 dB; true 9.5 of 23.7 m, false 3.2, drawn 12.7, walls moved 2.5 m 0.0
+P3.3.13 front noise -30 dB against the median reading (median -78 dB re sent): true 7.0 of 23.7 m, false 2.1, drawn 9.1, walls moved 2.5 m 0.0
+P3.3.13 front noise -10 dB against the median reading (median -78 dB re sent): true 8.6 of 23.7 m, false 2.4, drawn 11.1, walls moved 2.5 m 0.0
+P3.3.13 front noise 0 dB against the median reading (median -78 dB re sent): true 11.1 of 23.7 m, false 50.9, drawn 63.8, walls moved 2.5 m 5.7
+P3.3.13 front noise 10 dB against the median reading (median -78 dB re sent): true 0.0 of 23.7 m, false 0.0, drawn 0.0, walls moved 2.5 m 0.0
+front 20 mm seed 1: true 9.1 of 23.7 m, false 3.1, drawn 12.4 | walls moved 1.0/2.5 m: 0.0/0.0 m | face heard, limit -32.0
+front 20 mm seed 2: true 8.8 of 23.7 m, false 3.6, drawn 12.7 | walls moved 1.0/2.5 m: 0.0/0.0 m | face heard, limit -32.0
+front 20 mm seed 3: true 9.5 of 23.7 m, false 3.4, drawn 13.0 | walls moved 1.0/2.5 m: 0.0/0.0 m | face heard, limit -32.0
+front 30 mm seed 1: true 9.1 of 23.7 m, false 3.6, drawn 13.0 | walls moved 1.0/2.5 m: 0.0/0.0 m | face heard, limit -32.0
+front 30 mm seed 2: true 9.1 of 23.7 m, false 3.5, drawn 12.9 | walls moved 1.0/2.5 m: 0.0/0.0 m | face heard, limit -32.0
+front 30 mm seed 3: true 9.2 of 23.7 m, false 3.5, drawn 13.0 | walls moved 1.0/2.5 m: 0.0/0.0 m | face heard, limit -32.0
+P2.10.10 west 4 MHz steps: true 13.4 of 36.9 m, false 1.9, drawn 16.4, walls moved 2.5 m 1.8
+P2.10.10 west 8 MHz steps, same trace: true 13.5 of 36.9 m, false 1.9, drawn 16.5, walls moved 2.5 m 1.8
+P2.10.10 west marks only with 4 MHz 0.5 m, only with 8 MHz 0.6 m, both 15.9 m

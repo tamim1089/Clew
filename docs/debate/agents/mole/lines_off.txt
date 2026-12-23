@@ -1,0 +1,4 @@
+west with line rules (rule C): shown 0.35 wrong 0.21, 18.4 m drawn | walls moved 1.0 m 0.00
+west rules off: shown 0.38 wrong 0.30, 28.1 m drawn | walls moved 1.0 m 0.00
+front with line rules (rule C): shown 0.30 wrong 0.23, 9.1 m drawn | walls moved 1.0 m 0.00
+front rules off: shown 0.43 wrong 0.20, 13.7 m drawn | walls moved 1.0 m 0.00

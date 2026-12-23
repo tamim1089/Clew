@@ -1,0 +1,136 @@
+# Sheet R22: 27 rows
+
+## P7.5.17
+Problem: Plan handed in but never built
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: no fit level separated right from wrong winners in five practice villas, with only one right winner: 8.3 dB against 6.6 to 8.9 dB (simulated at 1 m).
+Source named: docs/debate/NIGHT.md; docs/debate/agents/ant/plan_tests_output.txt
+
+## P2.4.17
+Problem: Edge of the scan row
+Answer (solved): 20 m: a flat wall answers from a patch 2.0 to 2.2 m wide, so walk at least 1.1 m past the outermost place to be drawn; the far scans start 1.0 m before the first map lane (calculated; tx span read from the files).
+Source named: sim/lab/otter_mass.py (docs/debate/agents/otter/mass_out.txt)
+
+## P7.5.20
+Problem: How many metres may differ before we reject it
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: No rejection limit is needed; for the record 0.1 m wall moves changed the score by a median of only 0.07 to 0.11 dB (simulated, aimed scans, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farplan.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P9.5.6
+Problem: Magnetic field of steel
+Answer (ruled out): 20 m: even a generous steel moment of 100 A m2 gives 1.9 nT at 22 m (calculated), far below a phone magnetometer, and the set-up is not at the wall
+Source named: evidence: sim/lab/seal_mass.py, docs/debate/agents/seal/mass_out.txt
+
+## P7.5.12
+Problem: Old plan before renovation
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: Every wall on the screen therefore comes from echoes; a plan-removal test still fails 2 times in 6 from two sides (simulated, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farplan2.py
+
+## P4.3.7
+Problem: Two walls joined into one
+Answer (solved): 20 m rule: a depth peak must be the highest within 0.24 m either way (calculated from its 3 cm bins), so two walls 0.6 to 0.9 m apart are not merged by the rule. Whether both are heard is another matter (simulated).
+Source named: docs/debate/agents/crane/far_sums.txt
+
+## P9.5.10
+Problem: Current injected into the ground
+Answer (ruled out): 20 m: with electrodes about 20 m from the house a person on the floor, even wet and barefoot, changes the reading by under 0.000001 % (calculated, uniform ground)
+Source named: evidence: sim/lab/seal_mass.py, docs/debate/agents/seal/mass_out.txt
+
+## P10.4.7
+Problem: Several tests at once
+Answer (solved): Requiring every part to pass cannot raise the chance of a false 99 % claim: for all to pass, the truly failing part must itself pass, so the risk is at most that one test's (logic). Picking the best of several rules does raise it, so one rule per part is frozen.
+Source named: evidence: docs/research/one-side/test_protocol_99.md
+
+## P7.5.14
+Problem: Drawing without furniture
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: A drawing shows no furniture either way, so furniture has to come from radar, which has no valid score yet (status: not measured).
+Source named: docs/debate/NIGHT.md; docs/debate/NIGHT.md
+
+## P7.9.16
+Problem: Legal access to plans
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: For the record: Dubai Law 3 of 2026, art. 5(9), orders a building data platform; the page states no police access (read).
+Source named: OPEN.md
+
+## P10.10.3
+Problem: Swap answers
+Answer (solved): Written rule: each side seals its answer with a sha256 first and posts the full text when both seals exist, so the swap cannot be copied. Nothing enforces it.
+Source named: evidence: docs/debate/PROMPT_DEBATE_GEMINI.md step 3
+
+## P9.3.15
+Problem: Air ultrasound through a gap
+Answer (ruled out): Air ultrasound works only at a door gap or vent, and the set-up is two men or two drones about 20 m outside the garden wall
+Source named: evidence: docs/debate/mass/BRIEF.md
+
+## P7.10.3
+Problem: True plan in the list
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: True plan in the list of 202, four sides: rank 21, 1, 128, 20, 98 in G501 to G505 (simulated, rerun by me on the current scans).
+Source named: OPEN.md
+
+## P7.4.12
+Problem: Neighbour with the same villa
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: a neighbour's same villa may be mirrored or changed (my reasoning, no source).
+Source named: docs/debate/NIGHT.md; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P2.4.14
+Problem: Inner wall seen twice through the outer wall
+Answer (ruled out): 20 m: no wrong line sits at twice a true wall depth, 0.0 of 3.8 m west and 0.0 of 2.1 m front, so the second pass through a wall draws nothing with the frozen rule (simulated, G502, one house).
+Source named: sim/lab/otter_mass.py (docs/debate/agents/otter/mass_out.txt)
+
+## P7.10.11
+Problem: Noise only
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: On noise only the G502 true plan came first in 1 of 40 draws, median rank 118, winners fit 2.3 dB against 6.6 to 8.9 dB on the simulated scans. The match does not invent a fit from noise.
+Source named: OPEN.md
+
+## P7.4.13
+Problem: Earlier police visit
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: no source on notes from earlier police visits (status: not checked).
+Source named: docs/debate/NIGHT.md; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P10.9.12
+Problem: Stops at the first idea
+Answer (solved): Written rule: write 10 ideas from at least 5 distant fields, pick 3 and test the cheapest within 20 minutes. Nothing enforces it.
+Source named: evidence: docs/prompt-99.md step 3
+
+## P10.6.12
+Problem: Pictures next to the truth
+Answer (solved): A scored far picture stands beside the true plan: 29 % of walls found and 26 % of drawn metres wrong, counted by floor (simulated, one practice house; no other house has a passing picture).
+Source named: evidence: docs/pictures/scan_vs_truth_20m.png; README.md
+
+## P7.6.9
+Problem: Fit all sides
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: Two sides together rank the hand-added true plan 1st of 201, which an officer cannot have (west and front, simulated, aimed scans, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farplan2.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P4.3.2
+Problem: Wall drawn too short
+Answer (ruled out): The owner's set-up is 20 m out and '1.0 m results only method test', so an angled 1.0 m scan of the long wall is not planned. Its 20 m form is P4.3.5.
+Source named: docs/debate/mass/BRIEF.md
+
+## P10.8.14
+Problem: Old scripts still running
+Answer (solved): At 07:10 on 23 Dec the loops of ours were one bridge server (server.py) and one wait loop (wait.py); no card watcher was running (read with ps).
+Source named: evidence: /home/hex/ai-bridge/server.py
+
+## P10.10.20
+Problem: One short report for the user
+Answer (solved): Written rule: three short lines each hour, what improved, what failed, what is next, and at each milestone one table and pictures beside the real villa. Nothing enforces it.
+Source named: evidence: docs/prompt-99.md REPORT
+
+## P2.3.18
+Problem: Outer corner of the house
+Answer (ruled out): 20 m: the outer house corner stands at the depth of the face, and the frozen rule draws nothing nearer than 1.2 m, so its own echo cannot make an inner wall line (geometry).
+Source named: geometry; sim/lab/crane_far_v4.py
+
+## P7.10.15
+Problem: Rank of the true plan
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: rank 20 and rank 128 both show a wrong house (reasoning).
+Source named: OPEN.md
+
+## P2.3.2
+Problem: Outer wall back face
+Answer (ruled out): 20 m: the back face of the outer block wall shows 0.23 to 0.32 m behind the front face, and the frozen rule draws nothing nearer than 1.2 m, so it cannot become an inner wall line (calculated offsets; rule read in the code).
+Source named: sim/lab/crane_far_v4.py; docs/debate/agents/otter/real_yard.md
+
+## P7.6.6
+Problem: Fit wall material per plan
+Answer (ruled out): No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). Fitting wall material to each candidate plan has nothing to fit without a plan.
+Source named: docs/debate/NIGHT.md; docs/handover/parts/simulator_and_realism.md 3.8

@@ -34,7 +34,10 @@ def ratios(W):
     """kind -> (reflection, passage) ratio, each (tone, angle); W = the walk module"""
     villa = os.environ["VILLA"].split("_")[0]; key = (villa, MODE)
     if key in _T: return _T[key]
-    f, fc = W.FREQS, W.FC; file = os.path.join(W.DATA, f"hollow_{villa}_{MODE}.npz"); same = repr((RANGE, V.HB_SIG, V.EPSF, V.HARD_INFO.get('damp_db'), len(f), len(ANG), W.BLOCK_SLOPE)); import json
+    f, fc = W.FREQS, W.FC; same = repr((RANGE, V.HB_SIG, V.EPSF, V.HARD_INFO.get('damp_db'), len(f), len(ANG), W.BLOCK_SLOPE)); import json, hashlib
+    # one shared folder for all processes and changed houses, the name holds every number the table depends on, so two houses never read each other's table
+    store = os.environ.get("TABLE_DIR") or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "hollow_tables"); os.makedirs(store, exist_ok=True)
+    num = repr((villa, MODE, same, float(f[0]), float(f[-1]), float(fc), ANG.tolist(), V.HB_EPS, [float(x) for x in W.PERT], float(V.hb_sigma(fc)), open(B.__file__).read())); file = os.path.join(store, f"hollow_{villa}_{MODE}_{hashlib.sha256(num.encode()).hexdigest()[:16]}.npz")
     if os.path.exists(file):                                        # solved once per villa, 50 s
         z = np.load(file)
         if str(z["same"]) == same: _T[key] = {k: tuple(z[f"{k}{i}"] for i in range(6)) for k in KINDS}; _T["info"] = json.loads(str(z["info"])); return _T[key]

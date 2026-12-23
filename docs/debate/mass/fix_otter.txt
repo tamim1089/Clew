@@ -1,0 +1,3 @@
+P2.4.17 | WRONG | otter mass_out spans: west antennas -0.5..11.9, lanes 0.5..10.9 (1.0 m both ends); front antennas -0.5..15.1, lanes 0.5..14.4: east end reaches 0.7 m, not 1.0 | "reach 1.0 m, but 0.7 m at the east end of the front: 0.4 m short there"
+P1.10.17 | WRONG | claude_there_and_back.txt front runs reach 0.42 shown at 0.20 wrong and 0.41 at 0.17, not "best 39 % at 18 %"; also leaves out unseen G505 0.24 shown, 0.25 wrong (NIGHT 07:23), the highest unseen number | best practice 41 % at 17 %; unseen 18 %, 0, 24 %
+P2.4.5 | NOT ANSWERED | more_out 16.4/16.5 m, 0.1/0.2 m match; it tests only folding between tone steps (a separate row), not whether ground seen on a slant draws a line | test or calculate the direct slant ground echo

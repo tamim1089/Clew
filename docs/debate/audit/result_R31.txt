@@ -1,0 +1,22 @@
+P2.2.7 | RIGHT | one-bounce geometry: a copy lands no deeper than the step's 0.3-1 m, under NEAR = 1.2 in crane_far_v4.py; G501/G504 fails in NIGHT.md |
+P7.9.13 | RIGHT | summed plan_tests_output over 5 villas: 26.8/168.4 m against 14.7/124.6 m, 14 % and 11 %; owner's words in OPEN.md | add docs/debate/agents/ant/plan_tests_output.txt as source; OPEN.md lacks these numbers
+P7.9.5 | RIGHT | 26 % of true walls below median wrong wall in plan_tests_output; owner's words in OPEN.md | add plan_tests_output.txt as source; OPEN.md lacks the 26 %
+P2.3.13 | RIGHT | geometry: door and frame at face depth, under the 1.2 m blank in crane_far_v4.py |
+P7.10.13 | RIGHT | owner's words in OPEN.md line 15; G502 is the one first place of G501-G505 (1 of 5) in plan_tests_output | add plan_tests_output.txt as source; OPEN.md lacks the G506 text
+P3.5.20 | RIGHT | sums_out: matched filter minus time-reversal focus 2.3e-14 |
+P11.9.16 | RIGHT | 0.6 mm, 2 mm, 10 mm in 95 of 100 stand in hardware.md; 0.57-0.60 mm in claude_face_ruler.txt; MIT pole in H_prior_systems | name claude_face_ruler.txt; no run output for the 2 mm / 10 mm figures found outside the audit file hardware.md cites
+P3.9.14 | RIGHT | far.out 0.10 and 0.19 (one unit, wall 25 dB); now_out 16 stops west 0.30, front 0.34 against 0.35, 0.30 |
+P1.5.4 | RIGHT | pile1_out: 12 and 18 ends; median end error 0.33 and 0.77 m; script reads the _aim scans |
+P7.10.6 | RIGHT | plan_tests doorway changes max 0.25 dB over 5 villas; aim_rerun 4 cases +0.02 to +0.41 dB |
+P7.9.4 | RIGHT | plan_tests_output: 43 true walls, 5 % pass at 5 % false limit, AUC 0.65; OPEN.md has "5 of 100" | add plan_tests_output.txt as source
+P10.3.11 | RIGHT | far_ctrl.txt: random 0.02-0.04 shown, 0.93-0.96 wrong (first three rows 0.94-0.95), rule 0.60/0.50/0.44 |
+P3.9.13 | TOO STRONG | far.out: 0.10 at 2 min, 1 min is 3 dB less, opposite pair 0.16; no named source shows walls can be drawn in one minute | drop "Show walls" or give the time a wall walk takes
+P11.9.4 | RIGHT | DigiKey row in hardware.md; opened LMR-240 PDF: 42.32 and 66.93 dB/100 m, so 4.2 and 6.7 dB for 10 m |
+P3.10.17 | RIGHT | 11-15 dB one way is P1.3.1 in PROBLEMS.md; gain stated as not measured | say "open window or door" (G502 front door is steel); fox/items.md does not carry the claim
+P4.11.16 | RIGHT | lines_off.txt: off 0.38/0.43 shown, 0.30/0.20 wrong against 0.35/0.30, 0.21/0.23; G501, G504 fails in NIGHT.md |
+P2.4.17 | WRONG | otter mass_out spans: west antennas -0.5..11.9, lanes 0.5..10.9 (1.0 m both ends); front antennas -0.5..15.1, lanes 0.5..14.4: east end reaches 0.7 m, not 1.0 | "reach 1.0 m, but 0.7 m at the east end of the front: 0.4 m short there"
+P2.3.3 | RIGHT | pile1_out outer block: beyond 0.5 m -30 dB, beyond 1.0 m -47 dB straight on, so the bounds at 0.6 and 1.2 m hold |
+P3.10.16 | NOT ANSWERED | own sum: 1.02 cm range difference at 22 m, under 4.7 cm; the answer itself says how to find the floor is not settled | mark open
+P4.11.9 | RIGHT | ranks 21, 1, 128, 20, 98 of 202 in plan_tests_output; marked 1 m only; owner's words decide |
+P11.3.5 | RIGHT | far_people_12dbi.txt 25 mW rows: standing 0.35-0.99, sitting 0.11-0.32, lying 0.00-0.08 |
+P8.9.5 | RIGHT | now_out: wrong 0.21 to 0.69 west, 0.23 to 1.00 front, aligned 0.86 and 0.66; fill code read in seal_now.py |

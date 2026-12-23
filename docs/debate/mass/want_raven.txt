@@ -1,0 +1,16 @@
+raven_yard_gone | G502 front | P2.8.3 P2.10.3 P2.10.14 P2.8.1 P2.9.3 | rule C (-32, crane_far_v4; keep the 1.82 m strips) shows at least 9 of 23.7 m (now 7.0), false at most 2.1 m | dies if under 7.7 m shown: then the outside is not what limits the front
+raven_copy_wall | G502 front | P2.8.5 P2.9.1 P2.7.11 | a 6 m wall at 1.82 m depth: rule C draws under 1 m of it (it skips that depth), though it echoes above -32 dB | dies if 3 m or more of it is drawn
+raven_gw_1m | G502 front | P2.10.4 P2.10.1 P2.7.11 | the copy moves from 1.82 to 2.82 m: middle wall-free lane there -22 +/- 6 dB, and under -35 dB at 1.82 | dies if the level at 1.82 m stays above -30 dB
+raven_gw_4m | G502 front | P2.9.18 P2.8.13 P3.2.4 | from the 2.3/2.8 m pole, shown true metres fall from 7.0 to under 3.5 of 23.7 (the straight line to the ground floor is blocked) | dies if 5.6 m or more is still shown
+raven_no_windows | G502 front | P2.8.8 P3.1.12 | false metres change by under 1.0 m from 2.1, so window edges are not read as walls | dies if false metres drop by 1.0 m or more
+raven_wet_ground | G502 front | P2.8.15 P2.9.16 P3.4.15 | shown share changes by under 0.05 from 0.30 and false by under 1.5 m | dies if share moves 0.10 or more
+raven_no_house | G502 front | P2.10.2 | the direct garden echo stays; at 1.82 m inside the front the copy level falls by 20 dB or more against base, so the house face makes the copy | dies if the level falls under 10 dB
+raven_ground_absorber (the variant check cannot see a ground material change; materials() takes V.CUSTOM first) | G502 front | P2.10.6 | shown true metres within 1.5 m of base 7.0 | dies if they move 3 m or more
+none, ROWS=0.2,0.5 (no variant) | G502 front | P3.2.1 | through the garden wall the foot row shows under 2 of 23.7 m | dies if 5 m or more is shown
+none, ROWS=3.3,3.8 (no variant) | G502 front | P3.2.4 P2.10.8 | copy stays at 1.82 m within 6 dB of -22; shown within 1.5 m of 7.0 | dies if the copy moves in depth over 0.3 m
+none, off 20.5 m instead of 20 (no variant) | G502 front | P2.10.9 P2.8.9 P2.8.7 | copy stays at 1.82 m within 0.05 m and 3 dB | dies if it moves 0.3 m or more
+none (no variant), aimed | G502 back | P3.1.1 P3.1.2 | with front, west, east (queued): four sides show at least 1.5 times the front's true metres | dies if under 1.2 times
+none (no variant), aimed | G504 front and G505 front | P2.10.15 P2.10.20 P2.8.12 | frozen rule: false metres under half of drawn on both | dies if either is over half
+none, ROWS=4.5,6.0 (Otter's or whoever queued it, west) | G502 west | P2.7.4 P2.9.8 P3.2.5 P2.9.10 | drone copy over -32 dB in under half of wall-free lanes | dies if over half
+pool (not mine) | G502 front | P3.1.17 | shown and wrong within 0.05 of base | a pool matters if either moves over 0.10
+none, ROWS=1.2,1.5 (already queued) | G502 front | P3.2.2 | chest row shows under 4 of 23.7 m | dies if 6 m or more

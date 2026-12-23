@@ -1,0 +1,106 @@
+# Sheet R34: 21 rows
+
+## P3.7.20
+Problem: Pairs that hear walls at right angles to the facade
+Answer (solved): From the side, the west walk shows 0.35 of walls at right angles to the front, 0.21 wrong; 0.65 stay unshown and two upper floor pieces are 0 of 45 and 0 of 54 (simulated, G502 only). Front to back pairs not tested.
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, docs/debate/agents/crow/items.md
+
+## P4.2.11
+Problem: Shift between sides
+Answer (ruled out): A shift per side is not needed: median depth error is 2 to 6 cm on both west and front (simulated, G502), and telling the program a wall distance 5 cm wrong changes nothing, against a 20 cm score. Rule failed on unseen G501, G504.
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, docs/debate/agents/lynx/redo_runs.txt, docs/agents/2026-12-22/walls.md
+
+## P7.10.5
+Problem: True plan with one wall moved
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec: "for the drawing no need". At 1 m, method test: one true wall moved 0.25 to 1.0 m fits better than the true plan in 2 of 12 up to 18 of 22 cases per villa. At 1 m the match can't place a wall (simulated).
+Source named: docs/debate/agents/ant/plan_tests_output.txt; OPEN.md
+
+## P4.2.14
+Problem: Doorway shifts the visible part
+Answer (solved): A doorway does not cost the wall ends consistently (within 0.5 m of a door 10 of 15 against 73 of 97 west, 13 of 14 against 57 of 131 front, ground). The fault is that lines fill the opening: 10 of 10 and 14 of 19 lanes (simulated). Rule failed on unseen G501, G504.
+Source named: evidence: docs/agents/2026-12-22/doors_furniture.md, docs/debate/agents/crow/items.md
+
+## P3.10.13
+Problem: Two units planned together
+Answer (solved): A pair beats its better place in about 1 % of cases (simulated, 1 m, method test). From 20 m, 16 min: one unit 0.19, neighbouring sides 0.26, opposite 0.29 standing (calculated): plan two sides, not a pair.
+Source named: evidence: docs/debate/agents/lynx/results.txt, docs/debate/agents/wolf/far.out
+
+## P7.10.3
+Problem: True plan in the list
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec: "for the drawing no need". True plan in the list, four sides, at 1 m (method test): rank 21, 1, 128, 20, 98 of 202 in G501 to G505. At 20 m, aimed, G502 only: rank 1 of 201 west, 2 front, 1 both sides (simulated).
+Source named: docs/debate/agents/ant/plan_tests_output.txt; docs/debate/agents/bee/aim_rerun.txt; OPEN.md
+
+## P2.4.5
+Problem: Ground only, seen under a slant
+Answer (solved): 20 m: the same 4 MHz west trace read with 8 MHz tones draws the same lines, 0.1 and 0.2 m apart of 16 m, so ground echoes folding back add nothing here (simulated, G502 west, unaimed; no street houses or cars in the scene).
+Source named: sim/lab/otter_more.py (docs/debate/agents/otter/more_out.txt)
+
+## P2.3.2
+Problem: Outer wall back face
+Answer (ruled out): 20 m: the back face of the outer block wall shows 0.23 to 0.32 m behind the front face, and the current rule draws nothing nearer than 1.2 m, so it cannot become an inner wall line (calculated offsets; rule read in the code). That rule fails on the unseen G501 and G504 fronts; a new rule would need the same blank.
+Source named: sim/lab/crane_far_v4.py; docs/debate/agents/otter/real_yard.md
+
+## P10.3.9
+Problem: Shuffled sides
+Answer (solved): 20 m: one side's lines scored on another side's walls show 0.06 (west lines on front walls, 0.90 wrong) and 0.00 (front on west, 1.00 wrong), against 0.33 shown on the own sides (simulated, G502, frozen v4). The rule fails on unseen houses.
+Source named: evidence: sim/lab/crow_mass.py, docs/debate/agents/crow/mass_out.txt
+
+## P7.10.20
+Problem: Failure shown as a failure
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: No simple limit shows a failed match: the right winner fit 8.3 dB, wrong winners fit 6.6 to 8.9 dB (simulated). The screen should say 'no plan accepted' until a test finds a working limit.
+Source named: OPEN.md
+
+## P3.7.19
+Problem: Number of pairs that give new facts
+Answer (solved): Cross pairs lower wrong lines (0.38 to 0.21 west, 0.27 to 0.23 front) but front shown falls 0.38 to 0.30, about 10.1 to 7.0 m, so keeping them trades wall for fewer false lines (simulated, G502 only, 20 m).
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, docs/debate/agents/crow/items.md
+
+## P7.10.2
+Problem: Best plan by the facade only
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec: "for the drawing no need". At 1 m, method test: front side alone ranks the true plan 45, 6, 109, 60, 107 of 202 (G501 to G505). At 20 m, aimed, G502 only: front alone ranks it 2 of 201 (4 of 1001), so it did not fail that badly there (simulated).
+Source named: docs/debate/agents/ant/plan_tests_output.txt; docs/debate/agents/bee/aim_rerun.txt; OPEN.md
+
+## P3.7.5
+Problem: One drone and one officer
+Answer (solved): A drone cannot carry the fine wall band: that class is for radars in contact with or within 1 m of the wall (EN 302 066 and TDRA, quoted in our audit). Its hover moves 5 to 50 mm, too much for breathing (mostly search summaries).
+Source named: evidence: docs/debate/agents/proof/items.md, docs/hardware.md, docs/handover/parts/people.md
+
+## P11.2.9
+Problem: Kidnapped child
+Answer (ruled out): 20 m: a sleeping child cannot be relied on to show: a lying adult is found at 0.00 to 0.08, and a smaller body should echo less (no child body was traced). Traced 20 m echoes, one set of 96 bodies, two units 8 min, 25 mW, not converged (simulated).
+Source named: evidence: docs/debate/agents/bat/far_people_12dbi.txt
+
+## P10.3.5
+Problem: No radar
+Answer (solved): 20 m: fed receiver noise alone on G502 west and front, the face gate hears no house and draws 0.0 m; with the gate switched off the same rule would draw 108.6 and 81.9 m, so the gate is what stops it (simulated, one house, frozen v4). It also drew nothing on the real unseen G504 front.
+Source named: evidence: sim/lab/crow_mass.py, docs/debate/agents/crow/mass_out.txt
+
+## P7.10.12
+Problem: G501 to G505 as they are
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec: "for the drawing no need". At 1 m, method test: G501 to G505 as they are, the true plan came first in one of the five, G502, which is the tuning house (simulated).
+Source named: docs/debate/agents/ant/plan_tests_output.txt; docs/debate/NIGHT.md, line 00:40; OPEN.md
+
+## P7.10.4
+Problem: True plan missing from the list
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec: "for the drawing no need". True plan missing: a winner still comes out. At 1 m (method test) it led the second by 0.26 to 1.30 dB, against 0.16 dB when the true plan won. At 20 m, G502, the gap without the truth is 0.80 dB west, 2.55 dB front (simulated).
+Source named: docs/debate/agents/ant/plan_tests_output.txt; docs/debate/agents/bee/aim_rerun.txt; OPEN.md
+
+## P7.10.11
+Problem: Noise only
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: On noise only the G502 true plan came first in 1 of 40 draws, median rank 118, winners fit 2.3 dB against 6.6 to 8.9 dB on the simulated scans. The match does not invent a fit from noise.
+Source named: OPEN.md
+
+## P4.11.15
+Problem: Which part is measurement
+Answer (solved): Every line rule C draws is a measured echo peak moved 15 cm; its rules only delete peaks. On G502 from 20 m, 0.21 and 0.23 of drawn length is scored wrong, partly doorway lanes (simulated). The rule failed on unseen G501 and G504.
+Source named: sim/lab/mole_lines_off.py, docs/debate/agents/mole/lines_off.txt and docs/debate/NIGHT.md
+
+## P2.3.5
+Problem: Window frame
+Answer (ruled out): 20 m: a window frame sits at the depth of the face, and the current rule draws nothing nearer than 1.2 m, so it cannot become an inner wall line (geometry). Telling windows from doors is another row. That rule fails on the unseen G501 and G504 fronts; a new rule would need the same blank.
+Source named: geometry; sim/lab/crane_far_v4.py
+
+## P7.10.10
+Problem: Radar data of another house
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: Another house's radar data does not point to that house: in the 5 by 5 table the plans rank 6 to 198 on other houses' data, and in 3 of 5 houses some other house's plan ranks better than the own one (simulated).
+Source named: OPEN.md

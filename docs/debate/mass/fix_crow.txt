@@ -1,0 +1,1 @@
+P10.3.5 | TOO STRONG | mass_out matches; the G504 front "nothing drawn" was a miss of a real house (0.00 of 37.4 m, claude_unseen_G504_front.txt), not support for a no-radar control | delete that sentence or call it a failure

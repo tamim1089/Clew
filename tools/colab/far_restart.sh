@@ -10,6 +10,7 @@ line() { echo "$1 | 45 | /content/clew | AIM=0.9 EVEN=0.8,0.5 UNION=2 SEED=42 RO
 { line new_501_f_pole G501 front; line new_504_f_pole G504 front; line new_505_f_pole G505 front; line one_502_w_pole G502 west; line new_503_f_pole G503 front
   for w in "one_502_f_noin G502 front" "one_502_w_noin G502 west"; do set -- $w; line $1 $2 $3 | sed "s/| AIM=/| NOINNER=1 AIM=/; s/far20_pole_aim/far20_pole_noin/"; done; } > $T/B.txt
 colab sessions 2>&1 | grep -q '\[clew\]' || { COLAB_CLI_REQUEST_TIMEOUT=90 setsid nohup colab new -s clew --gpu $GPU > $T/new.log 2>&1 < /dev/null; tail -2 $T/new.log; }
+colab sessions 2>&1 | grep -q '\[clew\]' || { echo "No $GPU to be had, no machine is on."; exit 2; }
 ver() { echo 'import importlib.metadata as m; print("VERSION", m.version("sionna-rt"), m.version("drjit"), m.version("mitsuba"))' | timeout 60 colab exec --timeout 50 -s clew 2>&1 | grep -o 'VERSION [0-9].*'; }
 for i in 1 2 3 4; do ver && break; timeout 200 colab install -s clew sionna-rt==2.2.1 2>&1 | tail -1; sleep 5; done; [ -n "$(ver)" ] || { echo "simulator not installed. The machine is ON and costs units: colab stop -s clew"; exit 1; }
 for f in clew.tgz lanes.py B.txt; do timeout 100 colab upload -s clew $T/$f /content/$f 2>&1 | tail -1; done

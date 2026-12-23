@@ -1,0 +1,27 @@
+P8.9.19 | RIGHT | files on disk 6.65 and 8.45 MB; 4 sides 30 MB; 240 Mbit/180 s = 1.33 Mbit/s |
+P7.6.17 | RIGHT | row sits in plan-matching block P7.6; owner's words in OPEN.md line 15 |
+P6.7.3 | RIGHT | far.out 0.10/0.48 m; 27*1.41*0.01/3.7=0.10, *0.047=0.48; 0.80-0.75=5 cm |
+P10.5.12 | TOO STRONG | 0.35/0.11/0.00 match the table, but it is not the worst case: far.out one unit/1 uW is lower, and G503 front walls show 0.00 of 34.6 m | say "worst row of this people table", add the G503 wall failure
+P1.10.15 | RIGHT | OPEN.md line 15 holds the words; row asks only about a known plan type |
+P4.5.8 | NOT ANSWERED | strip shares match far_strips.txt, but nothing about false echoes from two sides agreeing by chance | count chance agreements between sides (e.g. shuffled-side control)
+P7.6.18 | RIGHT | aim_rerun.txt G502 front 20 m: added wall beats true 2 % of 200 |
+P7.5.3 | RIGHT | aim_rerun.txt: west medians 2.68/6.75/6.61 dB; front 17 % of 6 = 1 of 6 |
+P7.9.11 | CAN'T TELL | named OPEN.md has none of 202 plans, 1 of 5 or 0.0-7.8 m; 1 of 5 confirmed in ant/plan_tests_output.txt; metres found only in done_log.txt | name the file that holds the metres
+P9.10.12 | RIGHT | ran crow_senses.py: 109 dB needed; 44+44 dB (25 mW) = 88; short 21 dB |
+P1.5.9 | RIGHT | ran fox_pile1.py count: two sides, start, 14, 0.28, 0.25 = 6; section asks for unknown counts |
+P1.5.15 | RIGHT | ran fox_pile1.py count: 31 pieces, 5 kinds; section asks for unknown counts |
+P4.3.13 | NOT ANSWERED | dropping 1.0 m front/back scans does not settle walls missing near a facade from 20 m (near strip still not drawn; back not scanned) | state the unseen depth at the facade as the answer or keep open
+P7.5.1 | RIGHT | aim_rerun.txt G502 west 20 m: added wall 8 % of 200 |
+P7.4.1 | RIGHT | owner's words cover it; dm.gov.ae/en/?p=396430 lists copy of engineering drawings |
+P11.4.6 | RIGHT | live.html: all 17 walls "maybe", none "sure"; 0.21 of 27.5 m in far_rules.md/NIGHT.md |
+P9.5.11 | TOO STRONG | named mass/BRIEF.md says nothing on ground resistance; ground does enter radar ground echoes; "changes nothing" unshown | cite P9.5.10 sum or say not used, not computed
+P6.7.4 | RIGHT | villa.py lying 0.50-0.75 m, bed top 0.5; far.out 0.10/0.48 |
+P7.8.3 | NOT ANSWERED | walkers.md: doors from walking paths without any plan never tried ("did not try to name doorways"); 0 of 5 is only 8 radars/1 uW (4 of 5 with 32) | keep open; "only judged plans" is wrong, paths-alone wall test exists
+P2.1.4 | RIGHT | printed G502 scene: garden walls x -2.49 and 17.08 (house 0-15), back 14.97 (house 11.43) |
+P7.9.20 | RIGHT | OPEN.md line 15; 1 of 5 confirmed in ant/plan_tests_output.txt (not in OPEN.md) | add that source
+P10.7.13 | NOT ANSWERED | BRIEF.md rule limits laptop load (over 20 s goes to card); it does not stop the card being used for laptop work, the reverse; slot.sh does enforce 90 s | write a card-side rule
+P11.2.4 | RIGHT | far_people_12dbi.txt 25 mW rows: 0.35-0.99, 0.11-0.32, 0.00-0.08 |
+P11.3.6 | RIGHT | same table, sitting 0.11-0.32, lying 0.00-0.08 |
+P1.1.10 | RIGHT | reran fox_side_orders.py: -14.0, -15.3, -14.6 dB; asin angles 7/14/21 deg |
+P4.7.10 | RIGHT | far_sums.txt: front, x 7.0-8.6 m, 0.0 m drawn; one house stated |
+P11.9.16 | TOO STRONG | H_prior pole 3 m ok; hardware.md says 0.6 mm for a move "at one stop", not "between stops" (2 mm against true); simulation cannot show a real radio needs no calibration target | fix wording; limit to line-up

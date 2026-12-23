@@ -1,0 +1,141 @@
+# Sheet R42: 28 rows
+
+## P11.5.11
+Problem: Furniture nobody measured
+Answer (solved): Decided by us as a default the owner can change: Plain boxes and flat discs; assumed heights and postures are not drawn as measured (not built). Reason: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found". What is known: needs people: reading_sheet.md, 30 minutes. Fault: a 0.7 m height and the wall height are assumed and unmarked. Passes when the officer can say which heights were measured (today none).
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P7.4.11
+Problem: Cleaner or guard who describes it
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: Talk from a cleaner or guard is not a drawing. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P9.6.15
+Problem: Phone of a hostage
+Answer (solved): Decided by us as a default the owner can change: No: no use of phones, routers, microphones or lasers aimed at the home in version one. Reason: privacy law risk and not needed for the radar picture. What is known: Question for hex: may the plan use a hostage's own phone (needs the carrier or the hostage's consent); indoor height from a phone is only roughly a floor.
+Source named: docs/debate/mass/hex_sort.txt; https://www.federalregister.gov/documents/2020/08/28/2020-18795/wireless-e911-location-accuracy-requirements
+
+## P7.7.19
+Problem: Stop rule
+Answer (ruled out): 20 m: stopping when no wall share moves by over 0.05 did not work: adding 200 plans still moved a share by 0.07 to 0.97 up to 1000 plans (G501, G502, G504, simulated). Stop on a time limit instead.
+Source named: sim/lab/bee_vote20.py; docs/debate/agents/bee/vote20.txt
+
+## P6.12.5
+Problem: Share of lying people in the test
+Answer (solved): Decided by us as a default the owner can change: Keep one third lying and one third sitting, and report each posture apart. Reason: the police mix is unknown; per-posture numbers can be reweighted later.
+Source named: docs/debate/mass/hex_sort.txt; evidence: sim/lab/people_v4_run.py
+
+## P9.9.10
+Problem: Legal
+Answer (solved): Decided by us as a default the owner can change: No helper method is designed until a lawyer has cleared it. Reason: avoids building something unlawful.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P10.8.3
+Problem: 1.6 GB of disk free
+Answer (solved): Decided by us as a default the owner can change: Copy raw scans to the Google Drive folder Clew_raw_scans; delete nothing of the owner's without his yes. Reason: the project already records this backup route. What is known: The disk is 100 % used with 1.0 GB free (df, measured 04:58 on 23 Dec), under the 1.2 GB floor. It waits for the USB disk or for files you agree to remove.
+Source named: docs/debate/mass/hex_sort.txt; evidence: df; docs/handover/START_HERE.md section 8
+
+## P9.7.13
+Problem: Video call from inside
+Answer (solved): Video call from inside: Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P7.6.19
+Problem: Mirror and turn of each plan
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: the left-right mirror sits 17.5 dB under the truth west, 15.5 dB front (simulated, aimed, G502). At 1 m, method test, the G503 mirror beat the truth by 2.89 dB. G503 has only a front 20 m file, not aimed; mirror test not run.
+Source named: docs/debate/NIGHT.md; docs/debate/agents/bee/aim_rerun.txt
+
+## P11.5.10
+Problem: Fake detail
+Answer (solved): Decided by us as a default the owner can change: Plain boxes and flat discs; assumed heights and postures are not drawn as measured (not built). Reason: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found". What is known: needs people: reading_sheet.md, 30 minutes. Fault: named boxes are drawn as beds and sofas that were not measured. Passes when plain boxes with a word show and the officer says 'something bed sized' rather than describing its shape.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P11.8.18
+Problem: Lock on lost units
+Answer (solved): Decided by us as a default the owner can change: Sell only to named police or rescue bodies, with no consumer version; login, scan log, and a key that expires weekly (none built). Reason: a who-is-home radar invites abuse. What is known: No lock exists. A cheap answer is a key that expires weekly from the unit's server.
+Source named: docs/debate/mass/hex_sort.txt; app/villa.html
+
+## P9.6.17
+Problem: Food delivery with a sensor
+Answer (solved): Food delivery with a sensor: Decided by us as a default the owner can change: Version one sends nothing into the house and asks no officer to. Reason: the set-up keeps our kit outside the garden wall; entry tools are a police decision.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P6.10.20
+Problem: Rule when the floor is unsure
+Answer (solved): Decided by us as a default the owner can change: Yes: one mark on both floors labelled "floor unknown". Reason: honest and simple.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md
+
+## P2.8.4
+Problem: Removing constant patterns also removes long walls
+Answer (solved): 20 m: yes, it can cost a wall that runs the whole side (a made-up one is weakened by 23 to 39 dB). On the G502 aimed plan itself the average over places taken off costs nothing: west 12.9 and front 7.0 m true, false 3.8 and 2.1, before and after (simulated, G502 only, limit -32). Use it beside the plain picture.
+Source named: sim/lab/raven_p1.py; docs/debate/agents/raven/p1_out.txt; docs/debate/agents/raven/remove_far.md
+
+## P6.11.20
+Problem: Small robot under the door
+Answer (solved): Decided by us as a default the owner can change: Version one sends nothing into the house and asks no officer to. Reason: the set-up keeps our kit outside the garden wall; entry tools are a police decision. What is known: A robot under the door goes into the house. hex ruled out touching the wall from outside; whether police tools may go inside was never asked (question 3).
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/debate/agents/TEAM.md
+
+## P6.11.17
+Problem: Loudspeaker, then listen
+Answer (solved): Decided by us as a default the owner can change: The tool gives no prompt to knock, call or make noise; if they do on their own order, the live picture just shows what moves. Reason: it warns the people inside, so it is the commander's call.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md
+
+## P5.6.17
+Problem: Basement stairs
+Answer (solved): Decided by us as a default the owner can change: No basements in version one; shown as not seen. Reason: the soil blocks the radar and no test villa has one. What is known: Do the target villas have basements? Below ground the soil blocks us and we would show the stair top only.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P9.7.11
+Problem: Child who talks
+Answer (solved): Child who talks: Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P9.5.1
+Problem: Neutron backscatter for water
+Answer (solved): Decided by us as a default the owner can change: No X-ray, gamma or neutron method. Reason: radiation on people inside is not justifiable. What is known: Neutron sources aimed at a house with people would need a radiation regulator's justification; I advise not to go there.
+Source named: docs/debate/mass/hex_sort.txt; evidence: https://www.u-tokai.ac.jp/uploads/2025/04/2025_04_GSR-Part-3.pdf (university slides on IAEA GSR Part 3)
+
+## P11.2.14
+Problem: Welfare check
+Answer (solved): Decided by us as a default the owner can change: No welfare-check use without a lawful order. Reason: no active threat to justify looking in. What is known: A welfare check looks for someone lying still and has no active threat, where NIJ says most US states want a warrant.
+Source named: docs/debate/mass/hex_sort.txt; evidence: https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
+
+## P2.10.15
+Problem: Blind test on a villa with a different garden
+Answer (solved): 20 m blind test run: the wall rule, set on G502, was scored on other houses from the street. G501 shows 0.18 of wall metres with 0.24 of lines wrong, G504 draws nothing (face 12.9 dB under the mirror law), G505 0.24 with 0.25 wrong, against 0.40 and 0.17 on G502. It does not carry over (simulated).
+Source named: docs/debate/agents/raven/houses_out.txt
+
+## P11.8.8
+Problem: Data as evidence
+Answer (solved): Decided by us as a default the owner can change: Pictures are planning aids only and are kept out of evidence. Reason: no chain of custody exists. What is known: No scan log, time or file hash reaches the screen or the file view.
+Source named: docs/debate/mass/hex_sort.txt; app/villa.html
+
+## P5.5.12
+Problem: Same place on both floors
+Answer (solved): Decided by us as a default the owner can change: No house habits in version one, neither to draw nor to rank echoes. Reason: unmeasured in real UAE villas, and the owner wants only what the radar found. What is known: May the tool use house habits to rank unclear echoes (never to draw them), yes or no? Doors stacked on two floors is one, unmeasured.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/things/answer.md
+
+## P9.9.8
+Problem: Weight
+Answer (solved): Answered: Yes, a second person may carry it. What is known: Weight matters only for what is carried or held on a pole. Said where: owner's set-up of 22 Dec, 22:51, as written in docs/debate/mass/BRIEF.md: two men or two drones, about 20 m outside the garden wall.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/debate/agents/TEAM.md
+
+## P11.4.20
+Problem: Time left
+Answer (solved): Decided by us as a default the owner can change: Show seconds left of the listen (not built). Reason: Nielsen: show system status. What is known: needs people: reading_sheet.md, 30 minutes. No countdown exists, and Nielsen's first heuristic is to keep users informed of system status. Test: show seconds left of the listen and check in a dry run that people do not leave early.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P11.6.8
+Problem: Wall that isn't there
+Answer (solved): Decided by us as a default the owner can change: Unproven walls dashed, unseen stretches hatched, with no faint look-alikes (not built). Reason: the officer must not read a guess as fact. What is known: needs people: reading_sheet.md, 30 minutes. About 1 wall mark in 5 is wrong in the best simulated case. Passes when unproven walls look different and the officer does not plan a move on one of them.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P11.6.20
+Problem: Blind trust in the machine
+Answer (solved): Decided by us as a default the owner can change: No "sure" word and no percentage until a held-out score exists (not built). Reason: no measured rate to back them. What is known: needs people: reading_sheet.md, 30 minutes. A DHS field test saw 100 % confidence on false targets. Passes when no percentage shows and, after a planted miss, officers still say they would search every room.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P7.3.13
+Problem: Curtains and light at night
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: General rule, not this house: curtains and lights at night show which room is in use without any radio, but need a watcher with sight of the windows. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; sim/lab/bee_rules.py, docs/debate/agents/bee/rules_stats.txt

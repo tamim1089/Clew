@@ -1,0 +1,14 @@
+plain  shown 0.33 of 60.6 m, wrong 0.21 of 27.5 m
+lines of west on front walls: shown 0.06 of 23.7 m, wrong 0.90 of 18.4 m
+lines of front on west walls: shown 0.00 of 36.9 m, wrong 1.00 of 5.6 m
+wall places with a line within 0.09 m: 0.26 of 60.6 m
+wall places with a line within 0.20 m: 0.33 of 60.6 m
+noise only west: face heard False, lines drawn 0.0 m (gate off 108.6 m)
+noise only front: face heard False, lines drawn 0.0 m (gate off 81.9 m)
+antenna spots off 1 mm rms in depth: shown 0.33 of 60.6 m, wrong 0.21 of 27.6 m
+antenna spots off 5 mm rms in depth: shown 0.32 of 60.6 m, wrong 0.23 of 27.5 m
+antenna spots off 10 mm rms in depth: shown 0.32 of 60.6 m, wrong 0.24 of 28.7 m
+ground shown 0.60 of 25.7 m, wrong 0.44 of 27.5 m
+up shown 0.23 of 40.5 m, wrong 0.51 of 27.5 m
+wall places with a line within 1.6 cm: 0.01 of 60.6 m
+wall places with a line within 4.7 cm: 0.17 of 60.6 m

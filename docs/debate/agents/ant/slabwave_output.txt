@@ -1,0 +1,18 @@
+check, perfect mirror: integral against exact image, 6.9e-06 relative error
+slab 20 cm, 1 m off, antennas 0 m apart: part the ray lacks is  -49.3 dB against the wall echo (all tones  -46.9 dB)
+slab 20 cm, 1 m off, antennas 1 m apart: part the ray lacks is  -49.2 dB against the wall echo (all tones  -46.2 dB)
+slab 20 cm, 1 m off, antennas 2 m apart: part the ray lacks is  -50.1 dB against the wall echo (all tones  -46.8 dB)
+slab 20 cm, 1 m off, antennas 4 m apart: part the ray lacks is  -53.4 dB against the wall echo (all tones  -51.3 dB)
+slab 20 cm, 3 m off, antennas 0 m apart: part the ray lacks is  -60.1 dB against the wall echo (all tones  -57.0 dB)
+slab 20 cm, 3 m off, antennas 1 m apart: part the ray lacks is  -58.8 dB against the wall echo (all tones  -56.4 dB)
+slab 20 cm, 3 m off, antennas 2 m apart: part the ray lacks is  -58.8 dB against the wall echo (all tones  -56.0 dB)
+slab 20 cm, 3 m off, antennas 4 m apart: part the ray lacks is  -58.9 dB against the wall echo (all tones  -55.4 dB)
+slab 25 cm, 1 m off, antennas 0 m apart: part the ray lacks is  -49.3 dB against the wall echo (all tones  -47.5 dB)
+slab 25 cm, 1 m off, antennas 1 m apart: part the ray lacks is  -49.2 dB against the wall echo (all tones  -46.9 dB)
+slab 25 cm, 1 m off, antennas 2 m apart: part the ray lacks is  -50.1 dB against the wall echo (all tones  -47.2 dB)
+slab 25 cm, 1 m off, antennas 4 m apart: part the ray lacks is  -53.4 dB against the wall echo (all tones  -51.4 dB)
+slab 25 cm, 3 m off, antennas 0 m apart: part the ray lacks is  -60.1 dB against the wall echo (all tones  -57.7 dB)
+slab 25 cm, 3 m off, antennas 1 m apart: part the ray lacks is  -58.8 dB against the wall echo (all tones  -56.9 dB)
+slab 25 cm, 3 m off, antennas 2 m apart: part the ray lacks is  -58.8 dB against the wall echo (all tones  -56.8 dB)
+slab 25 cm, 3 m off, antennas 4 m apart: part the ray lacks is  -58.9 dB against the wall echo (all tones  -56.2 dB)
+1 s

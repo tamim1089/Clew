@@ -193,3 +193,9 @@ Run now, written before the run (Crow, 04:56). Both aimed G502 pole scans from 2
 P10.3.8 | kill the rule's trust if tones shuffled in every sweep still show more than 0.10 of walls, with the face-heard gate off.
 P10.3.2 | kill if the same drawn lines scored on another house's walls (G501, G503, G504, G505) reach half of the G502 score or more.
 P10.3.12 | kill if a habit guess (commonest wall places of G506 to G540, same drawn metres, no radar) reaches half of the rule's shown share or more.
+
+Pile 1 runs, kill lines written before (Crow, 07:13). Aimed G502 west and front, frozen v4, simulated.
+P10.3.5 | kill if a scan of receiver noise alone draws any line with the face gate on.
+P10.3.9 | kill if one side's lines scored on the other side's walls show more than 0.10.
+P10.1.19 | walls do not survive 5 mm antenna position error if shown falls under 0.17 or wrong passes 0.45.
+P9.10.15 | our picture cannot start a full waveform fit if under half the wall places have a line within 0.09 m.

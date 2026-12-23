@@ -1,0 +1,146 @@
+# Sheet R36: 29 rows
+
+## P11.9.8
+Problem: Drone
+Answer (solved): Decided by us as a default the owner can change: Keep both: poles for walls, a drone only where a permit allows; a low pole does not see people over the wall. Reason: owner's set-up of 22 Dec, 22:51, as written in docs/debate/mass/BRIEF.md: two men or two drones, about 20 m outside the garden wall; heights are calculated. What is known: 20 m: a 2.3 to 2.8 m pole does not see over the garden wall to a person 1 m high inside, in any of 40 pretend houses (walls 2.44 m in the middle). From 6 m it does in 6 of 40 for a person 3 m inside, from 9 m in 36 of 40 (calculated).
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/ant/far_rows_output.txt
+
+## P3.9.19
+Problem: Spare units
+Answer (solved): Decided by us as a default the owner can change: One spare set per team and half a day of training (targets, not tested or priced). Reason: ordinary practice.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/research/audit/HARDWARE_SPEC.md
+
+## P2.9.14
+Problem: Price each method adds
+Answer (solved): Answered: Use the free software removal; ask no price and buy no absorber now. What is known: Price: software removal costs nothing, a foam panel costs money we have not quoted; may we ask a price for 2. Said where: owner 22 Dec: "Don't buy, publish, commit or push anything".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/claude_P2_items.md
+
+## P6.8.14
+Problem: Reaction to a phone call
+Answer (solved): Decided by us as a default the owner can change: The tool gives no prompt to knock, call or make noise; if they do on their own order, the live picture just shows what moves. Reason: it warns the people inside, so it is the commander's call.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md
+
+## P11.5.4
+Problem: Method names
+Answer (solved): Decided by us as a default the owner can change: Remove method names, score lines, the developer fold and assumed floor tiles from the officer view (not built). Reason: nothing the officer needs for the next step. What is known: needs people: reading_sheet.md, 30 minutes. Fault: the footer prints the method field and 'Sionna RT 2.2.1'. Passes when the officer view shows no method word and an officer can read the whole screen aloud without asking what a term means.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P7.7.10
+Problem: Chance for each wall over all samples
+Answer (ruled out): 20 m: vote shares are not honest chances: pieces shown at 80 to 100 % were real 44, 0 and 0 % of the time on G501, G502, G504 (simulated, street side). Don't show them as chances.
+Source named: sim/lab/bee_vote20.py; docs/debate/agents/bee/vote20.txt
+
+## P11.4.15
+Problem: When each person was last seen
+Answer (solved): Answered: Yes: a part not refreshed turns red, and tapping or the top line gives its age in words. What is known: hex: should each wall carry its age in words on the picture? Today age shows on tap, and a part turns red after 60 s without cover (our choice, no officer asked). Said where: owner's set-up of 22 Dec, 22:51, as written in docs/debate/mass/BRIEF.md: live picture, stale parts red.
+Source named: docs/debate/mass/hex_sort.txt; app/live.html
+
+## P1.9.9
+Problem: Time an officer can stay
+Answer (solved): Decided by us as a default the owner can change: Design for 2 minutes held still per side and report what 30 s gives. Reason: short stand; 120 to 480 s adds only 6 dB (calculated). What is known: Question for hex: how many seconds may the officer stand at one side, 30, 120 or 480? A radar held still gains 6 dB from 120 to 480 s (calculated).
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P11.7.15
+Problem: Sun on the screen
+Answer (solved): Decided by us as a default the owner can change: High-contrast top line and hatch for sunlight (not built; check outdoors). Reason: modelled glare hides them. What is known: needs people: reading_sheet.md, 30 minutes. Modelled glare takes text from 15.4 to 3.4 and the hatch to 1.3. Passes when an officer reads the top line and finds unsearched rooms outdoors at noon.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P11.4.8
+Problem: Areas we don't know
+Answer (solved): Decided by us as a default the owner can change: Make unseen areas darker than seen floor, at least 3 to 1 (not built). Reason: WCAG contrast rule. What is known: needs people: reading_sheet.md, 30 minutes. Fault measured: the unseen hatch is 1.48 to 1 and unseen against seen floor 1.21 to 1, under WCAG's 3 to 1. Passes when the page shows it darker and an officer can point to every unsearched area in 10 s.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P7.7.17
+Problem: Mixed moves: add, remove, slide a wall
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: starting from the true plan, a made-up wall added still won in 2 % (front) and 8 % (west) of 200 tries (simulated, aimed scans, G502).
+Source named: docs/debate/NIGHT.md; docs/debate/agents/bee/aim_rerun.txt
+
+## P3.4.18
+Problem: Accuracy needed for strength only
+Answer (solved): 20 m: position error of 10, 20, 30 mm rms per axis, 3 draws: west true 11.6 to 12.5 m (12.9 with none) but false 7.1 to 9.8 m (3.8); front false 2.7 to 3.6 (2.1). So the price shows as false lines, not lost walls; true metres hold even at 1000 mm, judge by false metres (simulated, G502 only; the rule fails on G501, G504).
+Source named: sim/lab/raven_now.py; docs/debate/agents/raven/p1_out.txt; docs/debate/agents/raven/now_out.txt
+
+## P4.11.5
+Problem: Walls guessed from the floor above or below
+Answer (solved): Decided by us as a default the owner can change: No house habits in version one, neither to draw nor to rank echoes. Reason: unmeasured in real UAE villas, and the owner wants only what the radar found. What is known: May the tool use house habits to rank unclear echoes (never to draw them), yes or no? Stacked walls would be one: how often real villas stack is not measured.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/things/answer.md
+
+## P6.12.6
+Problem: Share of sitting people in the test
+Answer (solved): Decided by us as a default the owner can change: Keep one third lying and one third sitting, and report each posture apart. Reason: the police mix is unknown; per-posture numbers can be reweighted later.
+Source named: docs/debate/mass/hex_sort.txt; evidence: sim/lab/people_v4_run.py
+
+## P11.7.7
+Problem: Dark mode
+Answer (solved): Decided by us as a default the owner can change: Light page by day, dark view at night (not built). Reason: glare in a dark street; both views are cheap. What is known: villa.html is light only, the older app is dark. hex: may the night view be dark, against your warm paper rule? Sun favours dark ink on light.
+Source named: docs/debate/mass/hex_sort.txt; app/villa.html ; app/index.html
+
+## P10.10.10
+Problem: Change roles each round
+Answer (solved): Decided by us as a default the owner can change: Yes, builder and attacker swap each round. Reason: costs little and catches more faults. What is known: Roles are not rotated today.
+Source named: docs/debate/mass/hex_sort.txt; evidence: /home/hex/ai-bridge/outbox.md
+
+## P4.7.15
+Problem: Pole or drone height
+Answer (solved): Answered: Plan for drones and poles; nothing flies before a written permit (question 1). What is known: 20 m: may police fly a radar drone or raise a braced mast 20 m from a house? The wall radar rule ends near 1 m from the wall and bars aircraft (FAR.md, TDRA text, not reread by me). Said where: owner's set-up of 22 Dec, 22:51, as written in docs/debate/mass/BRIEF.md: two men or two drones, about 20 m outside the garden wall.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/FAR.md
+
+## P7.4.5
+Problem: Virtual tour
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: A virtual tour is not a drawing, so hex's word on drawings does not cover it. It shows one past date. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P4.8.20
+Problem: Picture for the officer
+Answer (solved): Answered: People and where we could not look come first; walls after. What is known: What should the officer see first: people with 'where we could not look', or the wall plan? I suggest people and doors first, walls only where sure. Said where: owner's set-up of 22 Dec, 22:51, as written in docs/debate/mass/BRIEF.md: "just wanna make sure there is people there, and differeciat that it sa human not a shoe or a cat".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/crane/walls_vs_truth.png
+
+## P11.9.20
+Problem: Price of training
+Answer (solved): Decided by us as a default the owner can change: One spare set per team and half a day of training (targets, not tested or priced). Reason: ordinary practice. What is known: The 2012 survey lists training as included for commercial units.
+Source named: docs/debate/mass/hex_sort.txt; https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf
+
+## P2.1.8
+Problem: Neighbour house front
+Answer (solved): Answered: No. Every side with room is used; a side with no standing room is shown as not seen. What is known: Question for hex: the G502 practice house has neighbour houses 4.2 to 5.9 m from three sides, so 20 m is possible only from the street side. Said where: owner 22 Dec: "Two people or drones can walk around all four sides".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/otter/check.md
+
+## P1.10.18
+Problem: What must be placed or sensed inside to reach 99 %
+Answer (solved): Decided by us as a default the owner can change: Nothing is placed inside; what that loses is reported as not reached. Reason: the set-up is outside the garden wall. What is known: 20 m: a person 5 m in from pole height, through the garden wall: -8 to +4 dB over noise at 1 microwatt (our drawn block 25 dB two ways, or 6.7 dB one way; block not settled); 36 dB echo over noise at best at 25 mW, not a detection (calculated).
+Source named: docs/debate/mass/hex_sort.txt; sim/lab/otter_far_rows.py and sim/lab/lynx_recheck_otter.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P7.8.9
+Problem: Noise level
+Answer (ruled out): 20 m: the 75th-percentile wall limit on the two-man street scans: G501 0.21 shown, 0.74 of drawn wrong; G502 and G504 0.00 shown, all drawn wrong (ground floor, simulated).
+Source named: sim/lab/crane_far_score.py; docs/debate/agents/bee/remove20.txt
+
+## P4.5.6
+Problem: Weight by how deaf a side is
+Answer (solved): Decided by us as a default the owner can change: Do not require two facing sides; use a facing pair for calibration only when both exist. Reason: many plots will not give both. What is known: May the tool require two facing viewpoints for a calibration step, yes or no? A gain tilt between sides is measurable only with both, and was never measured (no opposite far file, simulated).
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/crane/far_bee.txt
+
+## P7.5.5
+Problem: Door added
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: closing one doorway in the plan, where the house holds a shut wooden door, raised the score in 4 of 4 cases by 0.02 to 0.41 dB: toward the true state, too small to rely on (simulated, G502).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farplan2.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P11.8.10
+Problem: Export rules
+Answer (solved): Decided by us as a default the owner can change: No sale or shipment abroad before an export ruling. Reason: safe until checked. What is known: A research file reads US export class 6A008 as covering this kind of imaging radar; that is a helper's reading, not a ruling. hex: ask an export lawyer before any sale or shipment abroad.
+Source named: docs/debate/mass/hex_sort.txt; docs/research/one-side/F_product.md
+
+## P5.5.17
+Problem: Habit: majlis door open for guests
+Answer (solved): Decided by us as a default the owner can change: Draw nothing from household habits. Reason: no source, and a guess could mislead an entry. What is known: Is the majlis door usually open when guests are there? If yes it is a hint for the officer, not a radar finding.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P11.10.11
+Problem: Research at Darmstadt
+Answer (solved): Decided by us as a default the owner can change: Drop the Darmstadt line unless a paper turns up. Reason: nothing found to follow. What is known: I found no Darmstadt through-wall building work with 'TU Darmstadt through-the-wall radar imaging 2024 2025'.
+Source named: docs/debate/mass/hex_sort.txt; docs/research/one-side/F_product.md
+
+## P6.11.16
+Problem: Ask the building: water and power use
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md

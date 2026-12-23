@@ -1,0 +1,6 @@
+G501 ground: AUC 0.74 (129 wall places, 12047 free) | walls moved 1 m 0.59
+G501 upstairs: AUC 0.71 (219 wall places, 12047 free) | walls moved 1 m 0.55
+G502 ground: AUC 0.82 (145 wall places, 11444 free) | walls moved 1 m 0.62
+G502 upstairs: AUC 0.85 (101 wall places, 11444 free) | walls moved 1 m 0.65
+G504 ground: AUC 0.74 (245 wall places, 11606 free) | walls moved 1 m 0.53
+G504 upstairs: AUC 0.63 (129 wall places, 11606 free) | walls moved 1 m 0.38

@@ -1,0 +1,136 @@
+# Sheet R21: 27 rows
+
+## P1.5.3
+Problem: Position of each inner wall
+Answer (solved): Unknowns for inner wall positions: one depth per straight piece, 6 on the G502 ground floor and 9 upstairs (counted). This counts what must be found, not that it can be.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P7.4.7
+Problem: Fire department file
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: Dubai Civil Defence stores plans of new buildings (news, 2008); villas not named.
+Source named: docs/debate/NIGHT.md; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P9.7.4
+Problem: Owner
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: The owner's drawing or sketch is not entered; walls come from live measurement only.
+Source named: OPEN.md
+
+## P10.9.6
+Problem: Hides a failure in a long text
+Answer (solved): Written rule against it: a part under 99 % is shown with its ceiling and best number, and the report is three short lines: what improved, what failed, what is next. Nothing enforces it.
+Source named: evidence: docs/prompt-99.md
+
+## P10.3.5
+Problem: No radar
+Answer (solved): 20 m: fed receiver noise alone on G502 west and front, the face gate hears no house and draws 0.0 m; with the gate switched off the same rule would draw 108.6 and 81.9 m, so the gate is what stops it (simulated, one house, frozen v4).
+Source named: evidence: sim/lab/crow_mass.py, docs/debate/agents/crow/mass_out.txt
+
+## P7.5.11
+Problem: Room divided for workers
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: fit level could not say 'the plan does not fit': the one right winner fit 8.3 dB, wrong winners 6.6 to 8.9 dB (simulated at 1 m).
+Source named: docs/debate/NIGHT.md; docs/debate/agents/ant/plan_tests_output.txt
+
+## P2.2.9
+Problem: Bushes
+Answer (ruled out): 20 m: a bush 1 m in front echoes in front of the face and its copy lands 1 m inside, under the 1.2 m where the frozen rule draws nothing (geometry). Moving leaves change level, not these depths.
+Source named: geometry; sim/lab/crane_far_v4.py
+
+## P7.6.19
+Problem: Mirror and turn of each plan
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: the left-right mirror sits 17.5 dB under the truth on the west and 15.5 dB on the front; G503, where it won at 1.0 m, has no 20 m file (simulated, aimed scans, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farplan.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P7.9.5
+Problem: Wall from a plan, contradicted by radar
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: 'Plan wall contradicted by radar' does not work either: 26 % of true walls give a weaker echo than the middle wrong wall, so a weak echo is no proof the wall is missing (simulated).
+Source named: OPEN.md
+
+## P10.10.12
+Problem: One never sees the truth
+Answer (solved): Written rule: the exam villas G401 to G440 are never opened, so neither the method writer nor the scorer sees their truth before the final score. Nothing enforces it.
+Source named: evidence: docs/debate/agents/TEAM.md
+
+## P2.3.5
+Problem: Window frame
+Answer (ruled out): 20 m: a window frame sits at the depth of the face, and the frozen rule draws nothing nearer than 1.2 m, so it cannot become an inner wall line (geometry). Telling windows from doors is another row.
+Source named: geometry; sim/lab/crane_far_v4.py
+
+## P7.6.8
+Problem: Fit one side at a time
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: One side alone: true plan 1st (west) and 2nd (front) of 201, but without it the winners of 200 had 0.0 of 12.0 and 9.7 of 16.1 m facing wall right (simulated, aimed scans, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farattack.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P7.10.20
+Problem: Failure shown as a failure
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: Tried from 1 m only, never from 20 m: No simple limit shows a failed match: the right winner fit 8.3 dB, wrong winners fit 6.6 to 8.9 dB (simulated). The screen should say 'no plan accepted' until a test finds a working limit.
+Source named: OPEN.md
+
+## P4.3.5
+Problem: Wall end hidden by furniture
+Answer (ruled out): 20 m, aimed G502 west and front: wall ends are not placed to 0.3 m. Of 22 ends of walls with 0.8 m or more drawn, 16 fall short by 0.3 m or more, the worst by 8.9 m (simulated, one house).
+Source named: docs/debate/agents/crane/far_sums.txt
+
+## P7.3.3
+Problem: Windows and their size
+Answer (solved): 20 m: from eye height a 2.5 m garden wall hides every ground window (top 2.2 m, assumed); a 2.0 m wall leaves at most the top 0.2 m. Upstairs windows are seen (calculated, house 1.5 to 4 m behind the wall; curtains and drones not counted).
+Source named: sim/lab/bee_sums.py
+
+## P11.1.8
+Problem: Fire commander
+Answer (ruled out): 20 m: we cannot tell a fire commander where sleepers are: a lying person is found at 0.00 to 0.08 at 25 mW, under the half needed. Traced 20 m echoes, one set of 96 bodies, two units 8 min, 25 mW, not converged (simulated).
+Source named: evidence: docs/debate/agents/bat/far_people_12dbi.txt
+
+## P1.1.4
+Problem: Corner echo where wall meets ceiling
+Answer (ruled out): 20 m: from a 2.3 to 2.8 m pole the ray meets a 3.5 m ceiling at 1.5 to 2.5 degrees, where 12.5 mm gypsum and 15 mm tile reflect within 0.2 dB of each other (calculated, flat sheets), so the ceiling type does not change the wall-ceiling corner. Drones above 3.5 m do not see under a ground floor ceiling.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P11.2.8
+Problem: Suicide threat
+Answer (ruled out): 20 m: 9 of 10 still sitting people is not reached: 0.11 to 0.32 are found at 25 mW. Traced 20 m echoes, one set of 96 bodies, two units 8 min, 25 mW, not converged (simulated).
+Source named: evidence: docs/debate/agents/bat/far_people_12dbi.txt
+
+## P4.11.15
+Problem: Which part is measurement
+Answer (solved): Every line rule C draws is a measured echo peak; its rules only delete peaks. Still 0.21 and 0.23 of drawn length is on no wall (G502 west and front from 20 m, simulated, one house).
+Source named: sim/lab/mole_lines_off.py and docs/debate/agents/mole/lines_off.txt
+
+## P1.6.11
+Problem: Bits per second at 1 microwatt
+Answer (solved): 20 m: at 1 microwatt and 1 ms a tone, one side of G502 gives about 2800 bits in 32 s front and 2400 in 26 s west, near 90 bits a second (calculated from the simulated scans; one sender at a time; outside echoes are part of those bits).
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P4.10.11
+Problem: Score per villa
+Answer (ruled out): The owner's set-up is 20 m out and '1.0 m results only method test', so the 1.0 m figure 0.76 is not repeated on G503 to G505 and is not to be quoted as what the tool does.
+Source named: docs/debate/mass/BRIEF.md
+
+## P7.5.10
+Problem: Partition of gypsum
+Answer (ruled out): No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: Gypsum is thinner and weaker than block, so a new partition of it may be silent. Test: one gypsum wall in G502, trace, compare its echo with the block wall at the same place.
+Source named: docs/debate/NIGHT.md; docs/research/one-side/F_product.md sec. 69 and 70 (search summaries)
+
+## P1.4.9
+Problem: Echo of the roof edge and parapet
+Answer (solved): 20 m: the parapet top lands 0.14 to 0.60 m behind the facade's own depth from 10 and 2.3 m, inside the 1.2 m strip the far rule does not draw, and only an antenna at 7.0 to 7.5 m gets its mirror echo (geometry). It cannot pass for an inner wall deeper than that.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P1.5.16
+Problem: Number of people
+Answer (solved): Bodies to count in G502: 5, four people and a cat (counted). This counts what must be found, not that it can be.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P9.10.21
+Problem: Codebreaking
+Answer (ruled out): The known-signal trick needs the breathing rhythm of the person inside beforehand, and an officer outside has no such recording of the people he is looking for; 0.45 and 0.86 found stay only as an upper bound (calculated by Claude, not rerun).
+Source named: evidence: sim/lab/claude_rhythm_key.py
+
+## P2.3.13
+Problem: Front door and its frame
+Answer (ruled out): 20 m: the front door and its frame sit at the depth of the face, and the frozen rule draws nothing nearer than 1.2 m, so they cannot become an inner wall line (geometry). Finding the door is another row.
+Source named: geometry; sim/lab/crane_far_v4.py
+
+## P5.10.5
+Problem: Height from two rows
+Answer (ruled out): 20 m: two fixed rows 0.5 m apart give a height cell of 2.5 m at 27 m (wavelength x range / 2 x spread = 0.094 x 27 / 1.0), so they cannot tell a low piece from a tall one (calculated, 3.2 GHz). A pole or drone moved from 2.3 to 6 m is another set-up, not traced.
+Source named: evidence: sim/lab/bat_far_two.py, docs/debate/agents/bat/far_two.out

@@ -1,0 +1,17 @@
+P4.1.10 | TOO STRONG | rows_runs gives 10/10 and 14/19 lines in open plain doorways; lynx_far_rows.py counts only those, no shut or pocket door was scored; doors6_solve.py did not make these counts | say "open plain doorway reads as wall; shut and pocket doors not simulated"; cite sim/lab/lynx_far_rows.py
+P3.7.19 | TOO STRONG | numbers match rows_runs; in metres cross pairs also remove correct wall on the front (shown 0.38 to 0.30, about 10.1 to 7.0 m) and wrong metres fall on both faces | say front shown falls 0.38 to 0.30, so "keep them" trades wall for fewer false lines
+P4.2.19 | RIGHT | halves -5.1/-2.3 and -5.8/-4.6; ramp moves the second half 2.6 cm (-2.3 to +0.3), shown 0.35 to 0.31 west, front no loss; phase applied two way in lynx_far_rows.py |
+P3.4.18 | WRONG | read all 10/20/30 mm lines in now_out.txt: west true runs 11.6 to 12.5 m (10 mm seed 1 is 11.6), answer says 11.7; false ranges and front match | write 11.6 to 12.5 m
+P3.6.8 | RIGHT | people.md 3.6 has 1 mm and a third of the power lost; 3.14 has measured standing sway 2.5 to 8 mm rms |
+P3.10.17 | TOO STRONG | read all of people/paper.md: nothing on doors, windows, NIST or 15 dB; 15 dB is only in other files (PROBLEMS.md P1.3.1, 11 to 15 dB one way) | cite that source; the garden wall still stays in the way from 20 m
+P3.5.7 | RIGHT | counted 30 draws in rows_runs, drawn 123.6 to 252.3 m, wrong 0.78 to 0.91; gap rows 0.38/0.27 and 0.33/0.28 |
+P3.7.20 | TOO STRONG | west 0.35/0.21 and lane counts match rows_runs; "no front to back pair needed" was never tested and 0.65 of these walls stay unshown, upper floor pieces 0 of 45 and 0 of 54 | drop "no front to back pair needed" or say untested
+P3.7.16 | RIGHT | walls.md step 1 table: delay 29, 42, 56 cm, spreads 21, 17, 26, G502 |
+P3.5.19 | RIGHT | 8 x 401 x 100 us = 0.32 s, same in sums_out.txt (100 us per tone is an assumption) |
+P3.5.12 | RIGHT | same sum, 0.32 s; one sender at a time has no cross terms |
+P2.10.19 | RIGHT | p1_out.txt cheat lines: 45.8, 31.1, 28.0 west, 25.2 to 30.9 front, radar 3.8/2.1, G503 front true 7.0; raven_p1.py read |
+P8.1.14 | RIGHT | hollow.py top text and crane_far_score.py line 33 reading H_hollow |
+P3.1.6 | RIGHT | atan(3/22.5) = 7.6 deg; raven/paper.md line 23 has it |
+P3.9.14 | TOO STRONG | far.out: 0.10 and 0.19 are the 25 mW 2.4 GHz unit with a guessed -25 dB garden wall (1 uW gives 0.02 to 0.05); wall numbers match now_out.txt | name power, band and guessed wall loss beside 0.10/0.19
+P3.6.17 | RIGHT | DECISIONS line: 84 dB under, -45 dB leak gives 0.00; claude_leak.py read (1.83 m); 40 log10(22/1.83) = 43 dB; leak to echo ratio does not change with distance |
+P3.7.5 | TOO STRONG | people.md has the 5 to 50 mm hover figure but nothing on the aircraft bar (grep aircraft, EN 302); that is in proof/items.md P11.8.2 and docs/research/audit/04 | add that source

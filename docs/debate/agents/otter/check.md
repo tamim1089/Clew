@@ -237,3 +237,8 @@ Kill numbers, written before the run:
 - P2.5.5 high band (4.0 to 4.8 GHz) minus low (1.6 to 2.4): the idea dies for this stand if walls against garden copy separate under 0.80 (0.5 is a coin) on either side, or within 0.10 of walls moved 1.0 m.
 - P2.5.19 width in depth 6 dB under the peak: dies the same way, under 0.80 or within 0.10 of the moved walls.
 Result: no kill number triggered against the garden copy (0.94/0.98 band, 1.00 width; 2.3 to 2.8 m differs 5.7 and 4.1 dB). Moved-wall control empty (0 loud places), so all three stay test. Other-false-peak comparison was added after the first look.
+
+## 07:23, written before the runs (stored scans only; script sim/lab/otter_more.py)
+- P2.4.5 fold: the 4 MHz west file against itself with every other tone (8 MHz), same trace. Folding "adds nothing from the ground" dies if the frozen rule's drawn lines differ by more than 0.5 m in total.
+- P2.3.18 corners: wrong lines in the lanes within 1.5 m of either house corner (west and front aimed). The corner row is not a problem if their wrong share is no higher than in the middle lanes.
+- P2.5.5 and P2.5.19 on G501 front (316 places, unseen by these two features, already scored once by the frozen rule): same feature code, same kill lines as the 04:54 run (under 0.80 dies).

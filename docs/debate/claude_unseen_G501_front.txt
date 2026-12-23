@@ -1,0 +1,7 @@
+== raw_hollow_G501_front_far20_pole_back10.npz, aim = 0.9, union = 2
+   face is -10.6 dB against the mirror law: colour not trusted
+   wall read from the face echo: hollow (misfit hollow 4.31 dB, solid 3.86 dB), limit -32.0 dB
+   house face heard: -118.5 dB, 53 dB over the range's middle level, -10.6 dB against the mirror law
+  both floors: SHOWN 0.18 of all 41.0 m (0.22 of the 34.8 m looked at), wrong 0.24 of 11.8 m | walls moved 1.0 m 0.00, 2.5 m 0.01 | walls cut: 6.9 m drawn
+  lines called ground: 10.3 m, 0.48 of them on a wall of that floor, 0.26 of that floor's wall places shown
+  lines called upstairs: 0.4 m, 0.50 of them on a wall of that floor, 0.01 of that floor's wall places shown

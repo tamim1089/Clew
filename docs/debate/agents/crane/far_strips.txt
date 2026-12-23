@@ -1,0 +1,5 @@
+G501: front 6.7 of 45.9 m (0.15), west 7.5 of 49.0 m (0.15), east 8.4 of 49.0 m (0.17), back 6.7 of 45.9 m (0.15)
+G502: front 0.0 of 27.0 m (0.00), west 0.0 of 44.8 m (0.00), east 2.4 of 44.8 m (0.05), back 3.5 of 27.0 m (0.13)
+G503: front 10.3 of 38.2 m (0.27), west 4.8 of 56.8 m (0.09), east 5.8 of 56.8 m (0.10), back 10.7 of 38.2 m (0.28)
+G504: front 0.0 of 41.2 m (0.00), west 2.8 of 41.0 m (0.07), east 0.0 of 41.0 m (0.00), back 13.6 of 41.2 m (0.33)
+G505: front 1.7 of 34.2 m (0.05), west 0.0 of 38.8 m (0.00), east 10.2 of 38.8 m (0.26), back 0.0 of 34.2 m (0.00)

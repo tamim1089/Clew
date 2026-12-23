@@ -1,0 +1,22 @@
+even slab 1.6 GHz: |t| differs -0.02 dB, |r| +0.10 dB
+even slab 4.8 GHz: |t| differs -0.26 dB, |r| -0.26 dB
+20 cm, webs 20 cm, 62 %, 0 deg: passage by band [ 0.06 -0.07  0.22 -0.2 ] dB, reflection [ 0.07  0.07  0.19 -0.02] dB; worst tone passage 1.50 dB, reflection where louder than -15 dB 1.27 dB
+20 cm, webs 20 cm, 62 %, 40 deg: passage by band [-0.01 -0.05  2.2   1.5 ] dB, reflection [ 0.05  0.02  0.17 -0.09] dB; worst tone passage 6.26 dB, reflection where louder than -15 dB 0.89 dB
+20 cm, webs 13 cm, 60 %, 0 deg: passage by band [ 0.05  0.16 -0.59  0.42] dB, reflection [ 0.06  0.11 -0.05  0.3 ] dB; worst tone passage 9.80 dB, reflection where louder than -15 dB 1.00 dB
+20 cm, webs 13 cm, 60 %, 40 deg: passage by band [ 0.   -0.05  0.2   0.41] dB, reflection [0.02 0.08 0.03 0.13] dB; worst tone passage 4.29 dB, reflection where louder than -15 dB 0.70 dB
+20 cm, webs 20 cm, 65 %, 0 deg: passage by band [ 0.1  -0.12  0.04 -0.58] dB, reflection [0.01 0.1  0.11 0.06] dB; worst tone passage 2.62 dB, reflection where louder than -15 dB 1.25 dB
+20 cm, webs 20 cm, 65 %, 40 deg: passage by band [-0.03  0.28  2.15  2.24] dB, reflection [0.01 0.09 0.08 0.23] dB; worst tone passage 11.51 dB, reflection where louder than -15 dB 1.39 dB
+10 cm, webs 20 cm, 62 %, 0 deg: passage by band [ 0.08 -0.08 -0.07 -0.27] dB, reflection [-0.02  0.15 -0.2   0.2 ] dB; worst tone passage 0.63 dB, reflection where louder than -15 dB 1.31 dB
+10 cm, webs 20 cm, 62 %, 40 deg: passage by band [ 0.03 -0.13  0.33  1.69] dB, reflection [-0.01  0.09 -0.03  0.1 ] dB; worst tone passage 3.33 dB, reflection where louder than -15 dB 1.06 dB
+10 cm, webs 13 cm, 62 %, 0 deg: passage by band [ 0.01 -0.01  0.04  0.46] dB, reflection [-0.    0.04  0.2  -0.1 ] dB; worst tone passage 1.32 dB, reflection where louder than -15 dB 1.59 dB
+10 cm, webs 13 cm, 62 %, 40 deg: passage by band [ 0.01 -0.1  -0.04  0.71] dB, reflection [ 0.02  0.04  0.17 -0.18] dB; worst tone passage 3.12 dB, reflection where louder than -15 dB 0.72 dB
+largest band difference: passage 2.24 dB, reflection 0.30 dB; 6 against 16 waves, passage 2.64 dB; 29 s
+16 waves against the grid: passage by band up to 0.59 dB; single tones: median 0.17 dB, 2.1 % of tones over 3 dB, worst 12.86 dB
+7 tones over 3 dB at 2 mm grid
+20 cm, webs 13 cm, 60 % 0 deg 3.4 GHz: passage -48 dB; 2 mm -12.9, 1 mm -4.3 dB; 24 waves against 1 mm -4.5 dB
+20 cm, webs 13 cm, 60 % 0 deg 4.8 GHz: passage -18 dB; 2 mm +3.1, 1 mm +0.7 dB; 24 waves against 1 mm +0.6 dB
+20 cm, webs 13 cm, 60 % 40 deg 3.9 GHz: passage -32 dB; 2 mm -3.8, 1 mm -1.0 dB; 24 waves against 1 mm -1.0 dB
+20 cm, webs 20 cm, 65 % 40 deg 2.9 GHz: passage -37 dB; 2 mm +3.7, 1 mm +0.9 dB; 24 waves against 1 mm +0.8 dB
+20 cm, webs 20 cm, 65 % 40 deg 4.0 GHz: passage -34 dB; 2 mm +3.0, 1 mm +0.7 dB; 24 waves against 1 mm +0.7 dB
+20 cm, webs 20 cm, 65 % 40 deg 4.3 GHz: passage -44 dB; 2 mm -7.7, 1 mm -2.0 dB; 24 waves against 1 mm -2.3 dB
+10 cm, webs 13 cm, 62 % 40 deg 1.8 GHz: passage -36 dB; 2 mm +3.3, 1 mm +0.4 dB; 24 waves against 1 mm +0.4 dB

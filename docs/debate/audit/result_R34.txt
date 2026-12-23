@@ -1,0 +1,21 @@
+P3.7.20 | NOT ANSWERED | rows_runs numbers match (0.35/0.21, 0/45, 0/54); p03 lists this among antenna-pair items, the answer scores a west walk and no pair type | say which pairs hear side walls (base against close pairs on west), or leave open
+P4.2.11 | RIGHT | rows_runs depth errors -2.3 to -5.8 cm; lynx_far_redo outline +-5 cm identical to base (that test changes the garden-wall distance) | -
+P7.10.5 | RIGHT | counted moved-wall lines in ant output: 2/12 to 18/22 | -
+P4.2.14 | TOO STRONG | ground numbers match, but all floors in rows_runs show doors lose on both sides (13/35 against 162/381 west, 13/60 against 57/186 front) | give the all-floor counts and limit "not consistently" to ground west
+P3.10.13 | TOO STRONG | 1.0 and 0.9 % in lynx results; 0.19/0.26/0.29 are in wolf far.out, but rest on a guessed -25 dB garden wall that the answer leaves out | add "garden wall loss guessed, standing only; sitting and lying 0.04 or less"
+P7.10.3 | RIGHT | ranks 21,1,128,20,98 in ant output; 20 m ranks 1, 2, 1 in bee aim_rerun | -
+P2.4.5 | NOT ANSWERED | more_out 16.4/16.5 m, 0.1/0.2 m match; it tests only folding between tone steps (a separate row), not whether ground seen on a slant draws a line | test or calculate the direct slant ground echo
+P2.3.2 | RIGHT | 0.23/0.32 m at real_yard line 189; NEAR = 1.2 in crane_far_v4 | -
+P10.3.9 | RIGHT | mass_out: 0.06/0.90, 0.00/1.00, own 0.33 | -
+P7.10.20 | WRONG | OPEN.md (15 lines) has none of 8.3 or 6.6 to 8.9 dB; ant plan_tests_output does (8.27; 6.61 to 8.88) | name docs/debate/agents/ant/plan_tests_output.txt
+P3.7.19 | WRONG | rows_runs own against base: shown front 0.38 to 0.30 is about 9.0 to 7.1 m of 23.7 m (10.1/7.0 are right line lengths); west shown RISES 0.29 to 0.35 with cross pairs, omitted | "west: more wall (0.29 to 0.35) and fewer false lines; front: less wall (0.38 to 0.30) for fewer false"
+P7.10.2 | RIGHT | front-alone ranks 45,6,109,60,107; 20 m 2 of 201 and 4 of 1001 | -
+P3.7.5 | TOO STRONG | people.md: 5 to 50 mm, search summaries; but proof P11.9.8 says Bat's three-ruler method found breathing with 4 cm shake (made-up data, 16 runs) | "not shown with hover shake", cite the 4 cm result
+P11.2.9 | RIGHT | far_people_12dbi 25 mW rows: lying 0.00 to 0.08 | -
+P10.3.5 | TOO STRONG | mass_out matches; the G504 front "nothing drawn" was a miss of a real house (0.00 of 37.4 m, claude_unseen_G504_front.txt), not support for a no-radar control | delete that sentence or call it a failure
+P7.10.12 | RIGHT | only G502 rank 1 in ant output; NIGHT 00:40 calls G502 the tuning house | -
+P7.10.4 | RIGHT | margins 0.28,0.26,0.53,1.30,0.81 and 0.16; 20 m 0.80/2.55 | -
+P7.10.11 | WRONG | OPEN.md has no noise test; numbers (1/40, 118, 2.3 dB) match ant output | name ant/plan_tests_output.txt
+P4.11.15 | RIGHT | lines_off 0.21/0.23; read on_at and draw: peaks, run filter, 15 cm shift, nothing added | -
+P2.3.5 | RIGHT | NEAR = 1.2 rule; a frame at face depth falls inside it (geometry) | -
+P7.10.10 | WRONG | OPEN.md has no 5 by 5 table; numbers (6 to 198, 3 of 5) match the table in ant output | name ant/plan_tests_output.txt

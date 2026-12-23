@@ -1,0 +1,28 @@
+# Wolf. Card job, not a variant: python3 -u sim/lab/wolf_far_people.py run 6   (from the repo root; result in results/neon/wolf_people/result.txt; restart safe). Time on the card is not measured; my estimate 12 to 15 minutes.
+# G501, one house, both floors, 8 spots a floor, 20 m outside the garden wall, rows 2.3/2.8 and 4.5/6.0 m, one body at a time, point bodies (no mesh). Kill lines written 2026-12-23 before any run. Simulated.
+SEED line | gate | seed 42 against 43 | quote nothing if fewer than 0.90 of spot and place pairs are 15 dB down (moved and still looks of a pair share one trace, so their static difference is 0 by construction)
+FOUND lines | P6.5.1 P6.5.2 P6.11.11 P6.12.12 P6.10.2 | two opposite, 8 min, 4.5/6.0 m | standing under 0.30: people not shown from 20 m; sitting or lying under 0.50: the missing decibels stay
+FOUND child | P6.12.7 | same | child under half of the standing share
+FOUND and FALSE curtain, fan | P6.12.8 P6.12.18 P6.6.2 P6.6.4 | made up motions, as strong as an adult | marked in more than 0.10 of cases: reads as a person
+CAT lines | P6.8.2 | strength line keeping 9 in 10 found adults | passes more than 0.10 of cats: strength cannot tell
+FLOOR lines | P6.12.3 P6.10.5 | upstairs heard from the ground stand, right floor | right floor under 0.90: floor cannot be shown
+WALLS lines | P6.5.7 | found share by inner walls between | no drop with wall count
+SIDE line | P6.5.4 | one unit, side-on against facing | side-on within 0.10 of facing: facing does not matter
+FALSE people | P6.9.18 (only copies of one person) | mark farther than 1.5 m | in more than 0.10 of pictures: copies are marked
+After run: python3 -u sim/lab/wolf_far_people.py more   (stored paths only). MORE line: a moving thing marked in more than 0.10 of pictures reads as a person (P6.6.1 6.5 6.6 6.10 6.11 7.11 7.15 7.17 7.18 7.19); strong/weak shares apart by over 0.20 mean the body strength decides (P6.5.5); sit_deep within 0.05 of sitting: posture depth does not matter (P6.5.3); two_apart or two_floors under sitting by over 0.10: a second person hides the first (P6.9.19 9.17 10.7 10.8). GHOST line over 0.10: copies are marked.
+free (kill lines written 2026-12-23 before any result; 4.5/6.0 m, two units 8 min, true place known where a height is read, so heights are a best case; python3 -u sim/lab/wolf_far_people.py free)
+PLACES 5.10 5.11: best 2 of 6 places hold under 0.70 of the summed echo, or best over average is more than 3 dB from 4.7 dB: the old calculation is wrong
+BAND 5.20: a breathing-band detector gains under 0.05 in sitting found share: no help
+SHUFFLE 6.3: shuffled look times leave the fan or drum marked in more than 0.10 of pictures: no fix
+OTHER 6.20 11.5 11.6 12.13: aquarium marked over 0.10 reads as a person; a 5 cm posture shift found under sitting + 0.20 does not help; body spread moves sitting found share by more than 0.10
+PAIRS 7.20 9.20: two marks in under 0.50 of pictures at 1.0 m: show one or more, never a count
+COPY 9.1 9.5 9.15 9.16: the rule removes under half of the false marks, or loses more than 0.05 of real second people: rule dropped
+SIDES 10.4: keeping only marks both sides see removes under half of the false marks
+ROOM 12.2: strongest mark behind an inner wall from the person in more than 0.10 of found: show no room
+FALSE 12.10: more than 0.01 false marks a picture: the goal of 1 house in 100 is missed
+SIZE and HEIGHT 8.1 8.7 10.1 10.10 10.11: over 0.50 of cats as large as the smaller tenth of lying people; median height error over 0.30 m, or cats on floor called person over 0.10: height cannot tell
+run2 (one trace job, python3 -u sim/lab/wolf_far_people.py run2 6, after run; 18 pieces, my guess 15 to 20 minutes on the card)
+OUT 5.18 6.12 6.13 6.14 6.15 6.16 7.9 9.3 9.4 12.17: a mover outside leaves a mark inside the house in more than 0.10 of pictures
+WALK 7.1 9.10: walking cat marked over 0.10; still sitter beside a walker found under the lone sitter minus 0.10
+INSIDE 10.6 10.9 10.12 10.18 11.15: stairs found under 0.30; bed and seat height shares differ from the 0.2 and 1.2 m points by more than 0.10
+GROUND 9.2: ground off removes under half of the false marks: ground is not their source

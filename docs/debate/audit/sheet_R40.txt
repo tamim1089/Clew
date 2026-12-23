@@ -1,0 +1,141 @@
+# Sheet R40: 28 rows
+
+## P3.2.20
+Problem: Height limits near a power line
+Answer (solved): Decided by us as a default the owner can change: Officers are told not to raise a mast under or near overhead lines. Reason: cheap safety rule, and no UAE clearance figure was found.
+Source named: docs/debate/mass/hex_sort.txt; https://www.osha.gov/etools/electric-power/overhead-line-work/line-clearance-tree-trimming-operations
+
+## P2.7.10
+Problem: Low rank plus sparse split
+Answer (solved): 20 m: the low rank plus sparse split was run: the garden copy goes from -28 to -57 dB west and -22 to -55 front, better than 3 patterns (-47, -35), with the same true and false metres at -32. It takes 20 to 73 patterns, so a long real wall at risk is not tested (simulated, G502 aimed).
+Source named: sim/lab/raven_p2.py; docs/debate/agents/raven/p2_out.txt
+
+## P4.6.15
+Problem: Wall lines that carry the upper floor
+Answer (solved): Decided by us as a default the owner can change: No: the picture does not claim which walls carry the floor. Reason: radar gives no such reading. What is known: Does the officer need the picture to say which walls hold up the floor, yes or no? The radar gives no such reading, and G502 (2 of 9 upper walls over a lower one, simulated) cannot stand in for real houses.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/mass/BRIEF.md
+
+## P7.7.9
+Problem: Keeping several answers
+Answer (ruled out): 20 m: a vote over 1200 echo-weighted plans drew 3.5, 0.0 and 0.0 m right out of 10 m on G501, G502, G504 (simulated, street side, truth not in the list).
+Source named: sim/lab/bee_vote20.py; docs/debate/agents/bee/vote20.txt
+
+## P9.5.20
+Problem: Which of these are legal and safe near people
+Answer (solved): Decided by us as a default the owner can change: Radar and a phone screen only; dogs, meters and intercepts are police procedure outside the tool. Reason: one method to prove first. What is known: Legal and safe for a police unit without touching: our radar (needs permit), thermal and photo cameras, laser scanner, CO2 meter, listening to radio.
+Source named: docs/debate/mass/hex_sort.txt; evidence: https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/UWB-and-SRD-Regulations-50.ashx
+
+## P11.2.17
+Problem: Embassy or palace
+Answer (solved): Decided by us as a default the owner can change: Terror attacks, embassies and palaces are out of scope for version one. Reason: metal and many moving people are untested. What is known: Not tested at an embassy or palace, and NIJ says only that metal blocks these radars.
+Source named: docs/debate/mass/hex_sort.txt; evidence: https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
+
+## P11.8.19
+Problem: Log of every use
+Answer (solved): Decided by us as a default the owner can change: Sell only to named police or rescue bodies, with no consumer version; login, scan log, and a key that expires weekly (none built). Reason: a who-is-home radar invites abuse. What is known: Nothing records who scanned what.
+Source named: docs/debate/mass/hex_sort.txt; app/villa.html
+
+## P7.4.4
+Problem: Photos in a listing
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: Photos in a listing are not a drawing, so hex's word on drawings does not cover them. They may be years old (no source). Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P11.7.16
+Problem: Colour blind officer
+Answer (solved): Decided by us as a default the owner can change: Separate person, door and uncertain marks by shape and word, not colour alone (not built). Reason: WCAG: no colour-only meaning. What is known: needs people: reading_sheet.md, 30 minutes. Modelled red-blind view halves the person against door difference. Passes when shape or text separates them and a colour blind reader names each mark.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P4.5.5
+Problem: Agreement in position within the error
+Answer (solved): Answered: Yes, plan for both sides where there is free ground; otherwise that side is shown as not seen. What is known: Is there usually 20 m of free ground on a second side facing the first, yes or no? Agreement of two facing sides can be had only then; the street side alone cannot give it (simulated). Said where: owner 22 Dec: "Two people or drones can walk around all four sides".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/crane/far_bee.txt
+
+## P7.8.7
+Problem: Outside and inside
+Answer (ruled out): 20 m: removing the near outside lines failed its line on unseen houses: at -40 dB false metres went 21.6 to 18.8 (G501) and 17.5 to 11.8 (G504), not halved; true unchanged. At -32 dB they fell, 20.0 to 5.0 and 15.6 to 0.0 (simulated).
+Source named: sim/lab/raven_remove.py; docs/debate/agents/bee/remove20.txt
+
+## P2.5.20
+Problem: Same echo at the neighbour's house
+Answer (solved): Decided by us as a default the owner can change: No scan of a neighbour's villa. Reason: another family, no warrant.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/DECISIONS.md
+
+## P6.1.17
+Problem: Phone and watch signals
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/debate/agents/FAR.md
+
+## P9.7.15
+Problem: Doorbell video
+Answer (solved): Doorbell video: Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P11.5.7
+Problem: Decoration
+Answer (solved): Decided by us as a default the owner can change: Remove method names, score lines, the developer fold and assumed floor tiles from the officer view (not built). Reason: nothing the officer needs for the next step. What is known: needs people: reading_sheet.md, 30 minutes. Fault: assumed floor tiles are drawn. Passes when tiles are gone and the officer can still tell floor, wall and unsearched area apart.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P11.1.16
+Problem: Press
+Answer (solved): Decided by us as a default the owner can change: Only the case team sees the picture, everything outside the warrant plot is cropped, and Clew announces nothing. Reason: least exposure; publicity is the police's call. What is known: Reporters found about 50 US agencies using a 6,000 dollar radar quietly in 2015, and that became the story.
+Source named: docs/debate/mass/hex_sort.txt; evidence: https://www.pbs.org/newshour/nation/without-warrant-police-use-radar-device-peer-inside-homes
+
+## P4.1.7
+Problem: Wardrobe wall
+Answer (solved): Decided by us as a default the owner can change: A floor-to-ceiling wardrobe that closes a room counts as wall. Reason: it blocks sight and movement like one.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/prompt-99.md
+
+## P6.12.4
+Problem: People per house
+Answer (solved): Decided by us as a default the owner can change: Test houses hold 0 to 15 people, mostly 3 per floor, and include 1, 6 and 15. Reason: covers empty, family and gathering.
+Source named: docs/debate/mass/hex_sort.txt; evidence: sim/lab/people_v4_run.py
+
+## P10.1.16
+Problem: Share of houses that pass
+Answer (solved): Share of houses that pass: Decided by us as a default the owner can change: 99 % is pooled over all villas; also print best, middle and worst villa and how many villas reach it. Reason: pooling is how the definitions read, and the worst house stays visible.
+Source named: docs/debate/mass/hex_sort.txt; docs/research/one-side/test_protocol_99.md
+
+## P11.6.12
+Problem: Old picture taken as live
+Answer (solved): Decided by us as a default the owner can change: Print scan time and age in the top line and fade old marks (not built). Reason: a picture with no clock reads as live. What is known: needs people: reading_sheet.md, 30 minutes. Certain to happen today: the picture carries no clock. Fix: print scan time and age in the top line and fade marks after a set age. Test: officers shown a 10 min old picture must notice it.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P10.1.14
+Problem: Average over houses or over metres
+Answer (solved): Average over houses or over metres: Decided by us as a default the owner can change: 99 % is pooled over all villas; also print best, middle and worst villa and how many villas reach it. Reason: pooling is how the definitions read, and the worst house stays visible.
+Source named: docs/debate/mass/hex_sort.txt; docs/research/one-side/test_protocol_99.md
+
+## P4.1.14
+Problem: Balcony wall
+Answer (solved): Decided by us as a default the owner can change: A parapet or balcony wall is drawn as a low wall and scored with outer walls. Reason: it is outside the rooms.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/prompt-99.md
+
+## P7.7.18
+Problem: Start from the best measured walls
+Answer (ruled out): 20 m: measured walls are not safe to freeze: drawn metres are 0.21 to 0.23 wrong on practice house G502 and 0.24 and 0.25 on unseen G501 and G505, above 1 in 5 (simulated).
+Source named: docs/debate/agents/crane/far_rules.md; docs/debate/claude_unseen_G501_front.txt; docs/debate/claude_unseen_G504_front.txt; docs/debate/claude_unseen_G505_front.txt
+
+## P7.8.15
+Problem: Search with random moves
+Answer (ruled out): 20 m: random-move search drifts off: started at the true plan, 3000 moves raised the fit by 14 to 25 dB and kept none of the true facing walls on G501, G502, G504 (simulated, street side).
+Source named: sim/lab/bee_vote20.py; docs/debate/agents/bee/vote20.txt
+
+## P11.6.10
+Problem: Door that isn't there
+Answer (solved): Decided by us as a default the owner can change: Door marks are not drawn until they pass a held-out score (not built). Reason: only 23 to 33 of 100 are real (simulated). What is known: needs people: reading_sheet.md, 30 minutes. Only 23 to 33 of 100 simulated door marks are real doors (Bat). Passes when unscored doors are not drawn and the officer does not name a door the picture cannot back.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P7.4.18
+Problem: Insurance file
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: An insurer's room count is not a drawing; no source found that insurers hold layouts. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P4.2.20
+Problem: Tolerance used in the score
+Answer (solved): Decided by us as a default the owner can change: Keep 0.35 m and print the score at 0.2 m beside it. Reason: changing the pass mark would break comparisons. What is known: The score forgives 0.35 m (0.10 m wall plus 0.25 m depth). hex: is a wall drawn a forearm's length off still right for an officer, or do you want 0.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/agents/2026-12-22/walls.md
+
+## P2.10.20
+Problem: Score on G503 to G505 without a change
+Answer (solved): 20 m, unchanged rule on G503, G504, G505 front: G503 shows 0.00 with all 9.1 m judged lines wrong (older scan), G504 draws nothing (face not heard), G505 shows 0.24 of 31.2 m with 0.25 wrong (simulated, front only). The score on G502 does not transfer.
+Source named: docs/debate/agents/raven/houses_out.txt

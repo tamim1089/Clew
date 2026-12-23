@@ -1,0 +1,30 @@
+Rows with no scan on 23 December 07:20, one line each: what settles it.
+P1.1.6 short_walls scan (free ends)
+P1.1.17 hardware: two-channel radar
+P1.2.5 conc_cross2 scan
+P1.2.6 base front, drone and pole
+P1.2.7 short_walls scan
+P1.2.9 hardware: real tilted and curved wall
+P1.2.13 base front from drone
+P1.2.20 yard_things scan
+P1.4.7 neighbour_east scan
+P1.4.11 yard_things scan
+P1.4.12 base front from drone
+P1.6.4 hardware: two-channel radar
+P1.6.10 bare_box and base front, same batch
+P1.6.15 script on existing aimed files, no scan (not written)
+P1.6.16 script on existing aimed files, no scan (not written)
+P1.6.17 planting script on an aimed file, no scan (not written)
+P1.7.3 wall10cm scan against base
+P1.7.4 search script with a mirror model, no scan (not written)
+P1.7.8 bare_box and base front, same batch
+P1.7.12 ruled out by the owner's set-up
+P1.7.15 script ranking decoys on existing scans (not written)
+P1.7.16 scans of 16 houses; not one variant
+P1.7.18 no_doorways scan
+P1.8.6 no_ystreet0 scan, east
+P1.8.7 neighbour_east scan
+P1.8.10 no_furn scan, east
+P1.8.11 cross1_deep scan
+P1.8.19 base G503 east and G504 east
+P1.8.20 base G503 east, prediction written in want_fox.txt

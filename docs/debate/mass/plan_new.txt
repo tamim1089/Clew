@@ -1,0 +1,98 @@
+P1.10.15 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P4.11.9 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P4.11.14 | unchanged | asks for more than the drawing question
+P5.5.13 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P5.5.20 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.3.20 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.4.1 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.4.2 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.4.3 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.4.4 | unchanged | asks for more than the drawing question
+P7.4.5 | unchanged | asks for more than the drawing question
+P7.4.6 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.4.7 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.4.8 | unchanged | asks for more than the drawing question
+P7.4.9 | unchanged | asks for more than the drawing question
+P7.4.10 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.4.11 | unchanged | asks for more than the drawing question
+P7.4.12 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.4.13 | unchanged | asks for more than the drawing question
+P7.4.15 | unchanged | asks for more than the drawing question
+P7.4.16 | unchanged | asks for more than the drawing question
+P7.4.18 | unchanged | asks for more than the drawing question
+P7.4.19 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.4.20 | unchanged | asks for more than the drawing question
+P7.5.1 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.5.2 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.5.3 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.5.4 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.5.5 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.5.6 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.5.7 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.5.8 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.5.9 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.5.10 | unchanged | asks for more than the drawing question
+P7.5.11 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.5.12 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.5.13 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.5.14 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.5.15 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.5.16 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.5.17 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.5.18 | unchanged | asks for more than the drawing question
+P7.5.19 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.5.20 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.1 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.2 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.3 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.4 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.5 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.7 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.8 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.9 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.10 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.11 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.12 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.13 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.14 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.15 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.16 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.17 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.18 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.19 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.6.20 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.7.12 | unchanged | asks for more than the drawing question
+P7.7.17 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.8.3 | unchanged | asks for more than the drawing question
+P7.9.3 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.9.4 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.9.5 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.9.11 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.9.13 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.9.14 | unchanged | asks for more than the drawing question
+P7.9.16 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.9.17 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.9.18 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.9.19 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.9.20 | solved | Decided. The owner, 23 Dec, on house drawings: "for the drawing no need". No house plan is used as input.
+P7.10.2 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.10.3 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.10.4 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.10.5 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.10.6 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.10.7 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.10.8 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.10.9 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.10.10 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.10.11 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.10.12 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.10.13 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.10.15 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.10.16 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.10.17 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.10.18 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.10.19 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P7.10.20 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P9.7.4 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P9.8.8 | ruled out | No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+P9.10.15 | unchanged | asks for more than the drawing question

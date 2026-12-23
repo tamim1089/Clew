@@ -1,0 +1,27 @@
+P7.5.5 | WRONG | listed G502 door leaves: all 4 tested doorways hold a shut wooden door, so closing them in the plan moves toward the truth and the score rose 4 of 4 (aim_rerun 0.02-0.41 dB ok) | drop "A closed door also cannot be seen"; say the score rose slightly toward the true shut state, 4 cases, too small to rely on
+P1.2.14 | RIGHT | all 8 ringing values match pile1_out.txt | source script is fox_rows_a.py, not fox_pile1.py
+P7.9.13 | RIGHT | order found in OPEN.md; re-added ant/plan_tests_output.txt: 26.8 right/168.4 wrong, no radar 14.7/124.6 | also name plan_tests_output.txt
+P4.5.2 | TOO STRONG | NIGHT: G502 front 0.30 shown is the tuning house; G503 front from 20 m is 0.18 shown, 0.73 wrong (fail); back side from 20 m not addressed; BRIEF has no 0.30 | "heard weakly on G502 only, G503 fails, back not tried"
+P1.5.7 | RIGHT | listed villa walls: 4 ground, 8 upper doorways, 2 outer doors | -
+P7.10.13 | RIGHT | order in OPEN.md; row is only plan matching; "1 of 5" is worded as expectation | also name ant output
+P1.4.5 | RIGHT | matches pile1_out.txt; path delay 2h*1.5/27.1 = 0.28 and 1.11 m | -
+P10.9.11 | RIGHT | read RULES.md rule 2: new input or do not run | -
+P7.7.12 | WRONG | farplan_test.md 0.6 of 12.0 m is from the older un-aimed scan; aim_rerun.txt (aimed, winner of 1000, west) gives 5.1 of 12.0 m (front 9.7 of 16.1) | write 5.1 of 12.0 m, cite aim_rerun.txt
+P7.6.20 | TOO STRONG | margins -2.04/-3.34/-2.62/-3.67 dB match (1 m); no test shows false echoes are the cause, and on G502 the true plan won | "wrong plans outscored the true one in 4 of 5 villas, cause not tested"
+P7.10.12 | TOO STRONG | first place once matches plan_tests_output.txt; "nothing was tuned on them" is in no named source and G502, the one first place, is the tuning house (NIGHT 00:40) | drop that clause
+P8.9.15 | RIGHT | own sum: float16 step at 250 ns 0.125 ns; 1/4.8 GHz 0.208 ns; ratio 0.6 | -
+P7.6.1 | RIGHT | aim_rerun.txt: 9.7 of 16.1 front, 5.1 of 12.0 west, winner of 1000 | -
+P7.5.16 | RIGHT | aim_rerun.txt west, winner of 200: 0.0 of 12.0 m | -
+P1.7.10 | NOT ANSWERED | pile1_out.txt and script hold no yard-copy numbers (they are in fox items P1.8.2/P1.2.15); one east pair does not say what infinite bandwidth would bound elsewhere (ringing, thin faces) | run or compute the upper-bound test, fix source
+P7.4.10 | RIGHT | row only about a drawing; order in OPEN.md; marked as own reasoning | -
+P1.5.5 | RIGHT | listed walls: 6 ground, 9 upper | -
+P5.10.6 | RIGHT | things_physics.py metal = -1; symmetry argument holds for square view; limits stated | -
+P9.8.8 | RIGHT | row about checking against a plan; order excludes it | -
+P1.5.11 | RIGHT | pile1_out.txt: slab 0.2 m, one number | -
+P1.2.12 | TOO STRONG | numbers match, but script is geometry only: counter given same material as wall, 3 m free floor assumed, no scan; "shows like a wall" not shown | say "lit strip is as long as a wall's; material and level not computed"
+P1.5.6 | RIGHT | listed walls: 6 ground, 9 upper | -
+P7.9.18 | RIGHT | law 45/2021 is in docs/research/one-side/F_product.md from law-firm summaries; no plan used | also name that file
+P7.10.17 | RIGHT | plan_tests_output.txt: 3.4, 28.1, 0.0, 6.9, 7.8 of 46.8, 28.1, 49.9, 51.0, 47.0 m | also name that file
+P7.9.19 | RIGHT | follows from the no-drawing order, labelled design choice | -
+P4.7.20 | NOT ANSWERED | only drops 1 m rows; a 20 m upstairs score exists and shows 0.00 (NIGHT 00:40, G502 front), so upstairs is still open, no valid passing test | state the 20 m result and keep open
+P9.2.19 | TOO STRONG | BRIEF.md gives only the set-up; "only by a sensor touching the wall" has no source or sum, the radar's own phase or a laser reads vibration from afar | compute lorry wall motion against radar phase noise at 20 m

@@ -1,0 +1,26 @@
+P7.8.20 | RIGHT | reran bee_sums.py: 10 cm block at 3.5 moves marks 8.7 cm; rule stated as general and as design choice |
+P1.5.12 | RIGHT | pile1_out and script: 31 pieces, 24 ground, 7 upper, 4 ducts left out |
+P1.10.14 | RIGHT | mass_out: wrong 2.1 to 0.8 m, right 7.0 to 3.6 m, G502 front, windows from the plan |
+P11.4.9 | WRONG | recounted json against walls_of(G502 front): wall 7.2 of 12.3 m leaves out ground wall g_x_closet0 (3.7 m, no lines on it); all walls give about 7.2 of 16.0 m; doorway 2.1 of 2.7 ok; west counts 8.3 of 11.8 by my lane match against 8.6 written | write 7.2 of 16.0 m (doorways crossed more often than wall) or say the closet wall is left out; recheck west 8.6
+P7.5.15 | RIGHT | ruled out on the owner's words; 2 dB side look-alike is in simulator_and_realism.md (line 269, section 4 rather than 3.8) |
+P7.8.6 | RIGHT | reran: 0.20 x (sqrt 4.5 - sqrt 3.5) = 5.0 cm |
+P9.10.17 | RIGHT | opened arXiv astro-ph/0512335: ADI needs the field to turn while the speckle stays; the rest is labelled reasoning |
+P4.5.7 | RIGHT | far_sums: 0.17 at 0 lines in front, 0.00 behind 1-2; reran with doorway lines counted wrong: 0.30 / 0.10 / 0.09, same direction; west only, stated |
+P7.5.2 | RIGHT | reran bee_farplan2 on old and aimed scans: 2 of 6 both times; ruled out on owner's words |
+P11.4.7 | NOT ANSWERED | live.html: no 'likely' class (styles seen once, seen twice, a 'not seen' tie); a missing feature does not settle whether likely walls can be told or should be shown | keep open, or give the reason the officer does not need it
+P5.10.14 | WRONG | sim/villa_gen.py lines 16-22 and 143-148: every generated villa uses one fixed CATALOGUE of furniture sizes; only places change | delete 'which the generated villas already vary'; say sizes are fixed in the generator
+P9.2.14 | RIGHT | mass/BRIEF: two men or drones about 20 m outside the wall; nobody is at the door to read a pressure step |
+P1.5.13 | RIGHT | pile1_out: 31 pieces, place+turn 93 |
+P7.10.5 | WRONG | ruling ok (owner's words are in OPEN.md); numbers 2 of 12 to 18 of 22 match ant/plan_tests_output.txt but OPEN.md, the only source named, does not contain them | add docs/debate/agents/ant/plan_tests_output.txt as source
+P1.6.9 | RIGHT | pile1_out and script: 170/149 of 401, 33/30 over 10x, aimed G502 | wording: 'noise, for a 1 microwatt radio', not '1 microwatt noise'
+P1.6.13 | RIGHT | pile1_out and code: 0.3 / 3.2 / 7.4 dB and 0.1 / 0.8 dB, two-way phase, +-20 deg |
+P7.6.2 | RIGHT | ranks 1, 21, 128, 19, 98 match plan_edits files; ruled out on owner's words | label the ranks 'simulated at 1 m'
+P7.4.6 | RIGHT | simulator_and_realism.md 3.8: AED 100, 3 working days, private blog, page gone |
+P1.10.13 | RIGHT | mass_out: shown 0.35 and 0.30 to 0.00 with 0.5 m shift; code takes depth from each side's face gap |
+P7.10.4 | WRONG | ruling ok; 0.26 to 1.30 dB and 0.16 dB match ant/plan_tests_output.txt but OPEN.md, the only source named, does not contain them | name plan_tests_output.txt as source
+P4.3.11 | NOT ANSWERED | far_sums: 3.8 m wrong, 2.1 m in doorway lanes, so 1.7 m of west lines are walls drawn where none is; that shows the problem is present, not ruled out | mark open (or solved as a measured fault), not ruled out
+P7.6.11 | RIGHT | plan_edits true fits 3.27 to 8.27 dB; ruled out on owner's words | label 'simulated at 1 m'
+P11.9.18 | WRONG | docs/hardware.md: USD 1,645, 446, AED 402.45 match, but the list leaves out the first unit's wall-test antennas (USD 127 with shipping), 10 m cable (not priced), third antenna USD 49 and the first unit's pole | add them to the price per set
+P7.4.2 | RIGHT | only about using a developer's drawing; owner's words cover it; 'not checked' is said |
+P7.7.17 | WRONG | reran bee_farplan.py: written 2 to 4 % is from the old unaimed scans (west 2, front 4); aimed scans give west 8 %, front 2 % | write 2 to 8 % and use the _aim files
+P9.5.14 | RIGHT | mass/BRIEF set-up; a smoke test needs someone at the door |

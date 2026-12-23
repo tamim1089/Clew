@@ -1,0 +1,1 @@
+P5.10.14 | WRONG | sim/villa_gen.py lines 16-22 and 143-148: every generated villa uses one fixed CATALOGUE of furniture sizes; only places change | delete 'which the generated villas already vary'; say sizes are fixed in the generator

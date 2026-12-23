@@ -1,0 +1,27 @@
+P7.5.17 | RIGHT | ant plan_tests_output: true fit 8.27 rank 1 only in G502; wrong winners 6.61 to 8.88 dB; owner words in OPEN.md |
+P2.4.17 | TOO STRONG | sqrt(2 lam R) at 22 to 27 m = 2.0 to 2.25 m, lead-in 1.0 m in mass_out; but half a patch is 1.1 m, more than the 1.0 m scanned; patch is printed by otter_far_rows.py, not the named source | say the scans start 0.1 m short of the need, or mark the edge lanes unsure; name otter_far_rows.py
+P7.5.20 | RIGHT | aim_rerun G502 20 m: 0.1 m wall move median 0.07 (west) and 0.11 dB (front) |
+P9.5.6 | RIGHT | sum: 1e-7*2*100/22^3 = 1.9 nT, matches seal mass_out |
+P7.5.12 | RIGHT | aim_rerun line 66, both sides: one wall removed, 2 of 6 beat the truth |
+P4.3.7 | RIGHT | far_sums: 3 cm bins, peak must top +-0.24 m; under the 0.6 m spacing |
+P9.5.10 | RIGHT | redid sum: share 6.2e-6, change 6.4e-10 %, under the 1e-6 % written (uniform ground) |
+P10.4.7 | TOO STRONG | logic of all-must-pass holds; "one rule per part is frozen" is the protocol's plan: final99/FROZEN.txt does not exist | write "is to be frozen"
+P7.5.14 | RIGHT | owner words cover drawings; README furniture result is from an old scan, so no valid score |
+P7.9.16 | RIGHT | owner words in OPEN.md line 15; Law 3 art. 5(9) is in ant/sources.md, not in OPEN.md | add agents/ant/sources.md as source
+P10.10.3 | RIGHT | PROMPT_DEBATE_GEMINI step 3: seal first, full text when both seals exist |
+P9.3.15 | TOO STRONG | mass/BRIEF.md gives only the 20 m set-up; "works only at a door gap or vent" is not in it and no 20 m air sum is given | add a source or an air-loss sum for 20 m
+P7.10.3 | WRONG | written "Tried from 1 m only, never from 20 m"; bee aim_rerun has the true plan in the list at 20 m: G502 rank 1 of 201 west, 2 front, 1 both sides (ranks 21,1,128,20,98 match ant file) | give the 20 m ranks, one house
+P7.4.12 | RIGHT | plan-source row (PROBLEMS P7.4); owner words apply; mirrored/changed marked as own reasoning |
+P2.4.14 | RIGHT | mass_out: 0.0 of 3.8 m west and 0.0 of 2.1 m front at twice depth; one house stated |
+P7.10.11 | RIGHT | ant file: true first 1/40, median rank 118, winner fit 2.26 dB; found no 20 m noise run in bee files |
+P7.4.13 | RIGHT | plan-source row (PROBLEMS P7.4); ruled out by owner words; rest marked not checked |
+P10.9.12 | RIGHT | prompt-99.md step c has 10 ideas, 5 fields, 3 picked, 20 min; says nothing enforces it |
+P10.6.12 | RIGHT | opened PNG: real house beside radar; 13.2/46.0 = 29 %, 5.1/19.6 = 26 % |
+P7.6.9 | RIGHT | aim_rerun: both sides true 22.78 dB, rank 1 of 201 |
+P4.3.2 | NOT ANSWERED | P4.3.5 measures the fault at 20 m: 16 of 22 wall ends fall short by 0.3 m or more, so walls are drawn too short; ruling out the 1 m scan does not close that | mark open and quote the 16 of 22
+P10.8.14 | WRONG | ps now: two shells started 22 Dec 20:27 still run "while true; do python3 docs/debate/agents/publish.py; sleep 60", alive at 07:10; answer lists only server.py and wait.py | add the publish.py loop(s)
+P10.10.20 | RIGHT | prompt-99.md REPORT: three lines hourly, one table, pictures beside the real villa |
+P2.3.18 | TOO STRONG | rule's 1.2 m floor read in crane_far_v4; geometry covers only the lane at the corner (slant depth to side lanes is larger) and no scan check of corner lines was run | read wrong lines near the corners in the stored scans
+P7.10.15 | WRONG | written "Tried from 1 m only, never from 20 m"; bee aim_rerun ranks the true plan at 20 m (1 and 2 of 201, G502) | give the 20 m ranks
+P2.3.2 | RIGHT | real_yard.md offsets 0.23 and 0.32 m; NEAR = 1.2 m in crane_far_v4 |
+P7.6.6 | RIGHT | row is only about candidate plans; owner words apply |

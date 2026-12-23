@@ -1,0 +1,14 @@
+west: antennas along the wall from -0.5 to 11.9 m, map lanes 0.5 to 10.9 m
+  rule C: shown 0.35, wrong 0.21 of 18.4 m
+  [P1.10.13] same lines judged 0.5 m off: shown 0.00, wrong 0.91
+  [P2.4.14] wrong lines at twice a wall depth: 0.0 of 3.8 m
+  [P2.4.14] wrong lines control, twice plus 1.0 m: 0.0 of 3.8 m
+front: antennas along the wall from -0.5 to 15.1 m, map lanes 0.5 to 14.4 m
+  rule C: shown 0.30, wrong 0.23 of 9.1 m
+  [P1.10.13] same lines judged 0.5 m off: shown 0.00, wrong 1.00
+  [P2.1.5] behind steel gate: median -25.2 dB, over -32 in 100% of 4.9 m
+  [P2.1.5] behind block: median -29.2 dB, over -32 in 71% of 7.9 m
+  [P1.10.14] window lanes 7.7 m: wrong lines 2.1 m of 9.1 drawn; with window lanes masked 0.8 m of 4.4; right lines 7.0 -> 3.6 m
+  [P2.3.13] front door at 2.6 to 3.7 m, steel: ['itu_metal']
+  [P2.4.14] wrong lines at twice a wall depth: 0.0 of 2.1 m
+  [P2.4.14] wrong lines control, twice plus 1.0 m: 0.0 of 2.1 m

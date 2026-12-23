@@ -1,0 +1,124 @@
+P4.11.2 | 20 m: the share hidden by outside echo is not split out. On the two practice sides rule C shows 0.37 and 0.38 of wall places, both floors, unaimed files with deep walls in doubt (simulated). Redo on aimed scans.
+P4.11.5 | Draw each upper wall on the ground floor and score it, against the same walls shifted 0.5 m. Our generator decides how often walls stack, so only real plans can set the odds; under 2 in 3 stacked kills the clue.
+P4.11.6 | A doorway mark says a wall runs there, but only 18 of 54 marks were right on true walls (simulated), so today it adds nothing. Test: adding marks as wall hints on found walls must raise shown share by 0.05 at the same wrong share.
+P4.11.7 | A walking track through a drawn line disproves that wall and marks a doorway; it cannot prove a wall. Simulate tracks on G502 with the tracker's position error; kill if true walls get crossed more than 1 time in 20.
+P4.11.8 | Counting walls by sending through failed: 1, 2, 3 walls give -9, -19, -24 dB, spreads 4 to 6 dB (simulated, one house, senders 1.6 to 3.3 m). Nothing run from 20 m. Test: the same count from the stand.
+P4.11.10 | Rule agreed: draw only proven walls and show the rest as not seen, never as empty. Whether a viewer reads it so is untested: one person, phone, three questions, clock.
+P4.11.11 | 20 m: 60 % is not reached on the first files: rule C shows 0.37 and 0.38 of wall places at 0.12 and 0.18 wrong (practice sides, both floors, unaimed scans, simulated). Under 0.60 with all four sides aimed kills it.
+P4.11.12 | 20 m: the 1 m figure of 0.76 does not carry over: rule B shows 0.41 and 0.33 at 0.30 wrong on G502 west and front (both floors, unaimed scans, simulated). Redo aimed, all four sides, on a villa nobody tuned on.
+P4.11.13 | 20 m: nothing near 95 %: the best practice side shows 0.41 of wall places (simulated, one side, unaimed scan). The full-wave joint fit of all sides is still untried.
+P4.11.15 | 20 m: the close-up 0.76 does not carry over: rule C shows 0.35 and 0.30 of wall at 0.21 and 0.23 wrong on G502 west and front, the sides it was tuned on (simulated, aimed). Test on an unseen villa.
+P4.11.16 | Joining echo dots into straight walls is inference. Score the same scan with the straight-line and length rules switched off; the drop in shown share is the inferred part, not yet separated.
+P4.11.17 | Three marks on the page: solid line for echo seen, dashed for rule-filled, hatched area for not seen. Kill it if a reader calls a dashed wall certain in 1 of 5 trials.
+P5.1.1 | Open doorways in block walls rank above solid wall 71 times in 100, shut ones 72, on true walls (4 simulated villas, frozen rule, coin toss is 50). Only 18 of 54 marks were right. It works partly.
+P5.1.2 | A gypsum stud wall echoes about as strongly as block (-5.6 against -6.9 dB, calculated), so the gap should show as well. No villa of ours has gypsum; add one partition and score it, kill under 70 in 100.
+P5.1.3 | From 1.0 m: 22 doorways 0.8 to 1.05 m wide beat solid places 66 in 100; 12 marked against 13 % of solid places (simulated, true wall lines). No width test at 20 m. Test: aimed 20 m scan, low row.
+P5.1.4 | Double doors: 4 in the frozen run beat solid wall 76 times in 100 with a range of 48 to 98 (simulated); too few. Needs villas with more wide doorways.
+P5.1.5 | A shut glass slider echoes 5 dB louder than block wall (calculated 8 mm glass), so it looks bright, not like a gap. Add one sliding door to a villa; kill the idea if it cannot be told from metal.
+P5.1.6 | Pocket door open: a plain gap, with the leaf hidden inside the wall as a metal or wood layer beside it. Simulate a 10 cm wall with a leaf inside; expect the gap seen and the pocket not.
+P5.1.7 | Folding panels stand at angles; a panel tilted 30 degrees sends its flash 1.5 m along the row (at 2.6 m, calculated). Expect a gap with stray flashes; simulate one folding door.
+P5.1.10 | A shut steel door echoes 7 to 8 dB louder than block wall (calculated), and nothing passes through it. The doorway rule looks only for weak stretches, so add a bright-stretch rule and score it.
+P5.1.11 | Doorways under 0.8 m: 3 in the frozen run, 76 times in 100, 2 marked (simulated); too few to say. Needs a scan of villas with bathrooms near the front.
+P5.1.12 | The front door sits in the outer wall and is visible from the street, so radar need not find it. Whether it stands open behind a gate needs a look or a scan; G502's is steel.
+P5.1.13 | Garden doors are usually glazed in our guess; coated glass hides what is behind and echoes like metal. Scan one with glass and with open leaf; expect position found by eye, state by echo.
+P5.1.14 | Through a metal garage roller door nothing passes (calculated), so the inner house door behind it must be looked for from another side. Test on a villa with a garage from its side wall.
+P5.1.17 | A second door behind an open one lies metres deeper and depth cells are 4.7 cm, so both can separate, but the far one loses signal. Two doors in line at 2 and 5 m in one simulation.
+P5.1.18 | Three doorways with a neighbour within 0.8 m score 0.71 (range 39 to 87, simulated): too few. Needs a villa with a pillar sweep.
+P5.1.19 | Corner doorways score 0.67 against 0.69 for others (8 and 21 doors, ranges overlap): no large loss, but a 0.1 loss cannot be excluded (simulated).
+P5.1.20 | A door at a corridor end is on a facing wall, lit straight on from the front side only and behind other walls. Frozen scores pool all walls; report this class apart, expect under 0.6.
+P5.2.2 | Flat against the side wall the leaf faces that wall's side, 4 cm proud; from there expect a 1 m strip slightly unlike the wall. One leaf added in simulation, seen from the matching side.
+P5.2.3 | A leaf half open at 45 degrees flashes back only 2.6 m along the row from the hinge (at 2.6 m range, calculated). A moving row can catch it and read the angle; simulate 30, 45, 60 degrees.
+P5.2.4 | A hand-wide gap alone dims the echo 1.7 dB and a 1 cm gap at the floor echoes 23 dB under wall, both inside the clutter (calculated). The leaf turned 6 degrees moves its flash about 0.3 m; test that.
+P5.2.5 | From 1.0 m: 20 shut doorways beat solid places 69 in 100; 10 marked against 13 % of solid (simulated). At 20 m a row change ranked 4 shut doors 0.87 on G502, 0.42 on G503. Test: aimed unseen house.
+P5.2.7 | A wardrobe front echoes about like block wall (-0.5 to +0.8 dB, calculated) from 0.6 m nearer, so it can hide an open leaf. Rule: second surface 0.9 m of path in front means furniture, not door.
+P5.2.8 | Body and 4 cm leaf fall into about one 4.7 cm depth cell, so they separate only by movement; wood costs 3.8 dB there and back (calculated). Simulate a breathing person touching a shut door.
+P5.2.9 | A draught moves a 1 by 2 m leaf by millimetres with a strong echo, so the motion filter could call it a person. Breathing repeats 0.2 to 0.5 times a second; feed a random swaying leaf to the people rule.
+P5.2.10 | A door opened mid-scan changes the echo between positions; Beaver's open-against-shut score on tonight's two variants gives the size. Expect 3 of 4 open higher than shut.
+P5.2.12 | 20 m: flat model gives 6 dB between the open and glass halves of a slider at row 2.3 m and about 0.6 dB at 2.8 m (calculated), not tested against wall scatter. Test: half-open slider from the stand.
+P5.2.13 | Lift doors are steel: shut they echo 8 dB over block wall (calculated); open, the steel car behind also echoes. Expect bright both ways, state readable by depth only.
+P5.2.14 | Barricading is intent; radar can only see a strong object right behind a doorway. Simulate a mattress and a metal cabinet against a shut door and check the doorway reads 'something behind'.
+P5.2.16 | 20 m: a shut wood door costs 0.8 to 2.0 dB there and back, 7.7 dB as our simulator builds it (calculated). Test: from the 20 m stand, the same person's walk behind the door, shut against open.
+P5.2.17 | A broken leaf is a hole of odd shape with loose pieces at angles. Expect it to read as partly open. One simulated leaf with a 0.5 m lower hole.
+P5.2.18 | From 1.0 m: 9 doorways with no leaf beat solid places 67 in 100 and 6 were marked (simulated, true wall lines). Not run at 20 m. Test: open doorways on an aimed 20 m scan with a low row.
+P5.2.20 | From 1.0 m: open beats shut 50 in 100, median dips 2.3 and 1.3 dB. From 20 m, pole rows differ about 1 dB (calculated). Showing 'unknown' is not built. Test: open against shut from the stand.
+P5.3.1 | 20 m: at row 1.5 m an open door is 11 dB weaker than wall, a shut wood leaf 6, a shut steel leaf 8 dB louder (calculated, no noise). Rows 2.3 and 2.8 m show 4 and -1 dB. Test on the far low files.
+P5.3.2 | 20 m: after focusing, a doorway edge falls 75 to 25 % in 28 to 30 cm (calculated, no noise). Edge strength in real clutter is not measured: score edges at true door sides on the far low files.
+P5.3.3 | 20 m: a 5 cm steel frame strip is under the 11 cm focused width and echoes 6 dB under block wall (calculated; 10 dB at 1 m). Put frames in a far scan and count false door-width pairs.
+P5.3.7 | 20 m: row 2.8 minus 2.3 m at plan depth works on 4 shut doorways of G502 (0.87) and fails on 6 of G503 (0.42, old unaimed scan), simulated. Settled by an aimed scan of an unseen house.
+P5.3.11 | 20 m: a leaf turned 10 degrees flashes to a radar 4.8 m along from straight in front, 30 degrees 16 m (calculated, 27 m). A 20 m walk catches small angles only. Test left against right hinge on a far half open pair.
+P5.3.13 | 20 m: the hollow and solid leaf difference stays 17 dB under the wall echo. An inner wall is about 19 dB over noise through the garden wall at 1 microwatt (calculated, claude_far_sums.py), so the difference is 2 dB over noise: too weak without 20 dB more power.
+P5.3.14 | 20 m: a wall behind an opening sits at its own depth and does not fill the gap in the picture (calculated). Whether it marks the opening is untested: compare a far open and shut pair; kill under 60 in 100.
+P5.3.17 | A floor threshold is at most 13 mm high by code. A 1 cm metal strip echoes 18 to 37 dB under wall from about 1 m (calculated); not redone for 20 m. Test: a strip in a doorway, seen from the 20 m stand.
+P5.3.18 | Flat walls do not turn polarisation, a vertical edge might; no one has computed it for a door frame, and the earlier wall result lived 84 dB down. Run one edge in the full field solver.
+P5.3.19 | 20 m: the part of a shut wood leaf echo that a wall cannot copy stays 10 dB under the wall echo, about 9 dB over noise through the garden wall at 1 microwatt (calculated, claude_far_sums.py). Real walls vary by more than that may allow; measure.
+P5.3.20 | Opening a door joins two rooms, changing late echoes. From outside they are weak after two wall passes. Compare late-time energy between tonight's open and shut variants; kill if under the repeat noise.
+P5.4.1 | The solver skips a whole row group that does not show a wall; it cannot mark single buried stretches, which can still be called doors. Add a per-place cannot-tell rule and score it.
+P5.4.2 | 20 m: from the pole an open and a shut wood door differ 0.6 dB (calculated), so there are no pole door marks for furniture to spoil. Test: low rows through the garden wall, with and without furniture, count door calls on solid wall.
+P5.4.4 | The scorer drops only shallow furniture marks in outer openings; doorways behind a window are labelled, not left out. Score wall places behind windows apart.
+P5.4.6 | Concrete columns echo within 0.4 dB of block wall (calculated) but shade everything behind them. Comparing with rows above the door tops should cancel their shade; that is untested on repaired scans.
+P5.4.7 | A wardrobe door is thin board with air behind, near wall strength from 0.6 m in front. Depth tells it from a room door; score wardrobe places as a negative class tonight.
+P5.4.8 | A fridge echoes 9.3 to 10.3 dB over block wall at 2 m depth, seen from 1 m, and passes nothing (calculated). No 20 m number, and no mark behind furniture is built. Test: a fridge behind the wall from the 20 m stand.
+P5.4.9 | A pipe shaft has metal pipes and an air void in a box; expect bright narrow lines, not a door-wide gap. Add one shaft to a villa and count false doors.
+P5.4.10 | 20 m: a 10 cm crossing wall meets the line within one 11 cm focused width (calculated, 12 m walk). From the pole no door call is possible. Test: low rows through the garden wall, count false door calls where walls meet.
+P5.4.11 | Steel and glass doors echo louder than block wall and shut wood about the same to 7 dB weaker, computed from 1 m only. At 22 m the wall patch is about 2 m, wider than a 0.9 m leaf. Test: the three leaves from the 20 m stand.
+P5.4.12 | 20 m: of rule C's west lines 0.37 lie only on upstairs walls (0.00 with those walls moved 1 m; front 0.00), so a line cannot be called ground wall. G502, simulated. Test: the same count on an unseen house.
+P5.4.13 | 20 m: a place at the end of the walk is seen from one side only and its focused width doubles from 11 to 21 cm (calculated, 12 m walk). Walk 6 m past each corner where there is ground, and compare.
+P5.4.14 | A wall end drawn early makes a false opening at the corner. Score the last 0.3 m of every wall apart, as Beaver's scorer already excludes 0.2 m.
+P5.4.15 | The door rule was scored on true wall lines. Shift the lines 0.1 and 0.2 m and rescore the four frozen villas on dev data only; expect the 0.71 to fall toward chance at 0.2 m.
+P5.4.16 | Our inner walls are all 10 cm; real ones may be 20 cm and echo differently over frequency. Rerun the door score on a 20 cm villa; kill the rule if it loses 0.1.
+P5.4.17 | Doorways with a door in a parallel wall score 0.62 against 0.71 and 2 of 7 were marked (simulated); ranges overlap. Needs more villas.
+P5.4.18 | 20 m: every door in a side-facing wall has an antenna level with it, but rows 2.3 and 2.8 m are above the 2.1 m head and no 20 m scan has a low row. Test: trace row 1.2 m from the stand and score doors.
+P5.4.19 | Our scans show +9.6 dB change 1 m beside a shut door where the full field gives +0.8 dB. The front-only rule only avoids it; a repaired shut-door model has not been run.
+P5.4.20 | 20 m: depth cell stays 4.7 cm and the focused width is 11 cm, so two doorways side by side on walls 0.5 m apart in depth should stay apart (calculated). Simulate that pair from 20 m.
+P5.5.1 | Someone walking through proves an opening even if the radar never saw the gap. Simulate a person through G502's doors with position error; kill if the crossing point is off by more than 0.5 m.
+P5.5.2 | A person's path from room to room draws the connection between them. It needs people who move during the scan; score found doors per minute of walking.
+P5.5.8 | Without radar, the door-per-room rule finds about 0.11 of doors (made-up villas). With walls found by radar it is not tested. Test: score the rule on radar walls of a villa not used for tuning.
+P5.5.10 | Doors often sit near corners in our generator; whether real UAE villas do is unmeasured. Count door-to-corner distance on the 13 real plans we hold.
+P5.5.11 | A bathroom on a corridor suggests a narrow door there, but only after rooms are found. Count on real plans how often a small room's door faces the corridor.
+P5.5.12 | Doors above each other would let a found ground door hint an upper one. Count on real two-floor plans; under half kills it.
+P5.5.15 | Fire crews read inward swing as bedroom or bathroom (US source). Radar sees swing only on a partly open leaf, so it depends on the half-open test.
+P5.6.1 | Tried on the stored G502 front scan at rows 2.0 and 2.3: the true stair ranked behind 21 % of positions and a flat wrong comb did better, so high rows fail. Missing: the G502 front low-row scan.
+P5.6.2 | A landing is flat and sends nothing back to low antennas; the turn shows as the step pattern ending or changing direction. Simulate an L-shaped stair, kill if it reads as two walls.
+P5.6.3 | Spiral steps each face a new direction, so each flashes at a different place along the row. Simulate one spiral; expect a diagonal trail, not a comb.
+P5.6.4 | 20 m: one steel riser face at pole height echoes about 5 dB under block wall (calculated, flat face, step corner not counted); steel against bare concrete stays about 16 dB at corners. Test: far scan of a house with a steel stair.
+P5.6.6 | An equal-step comb on the high rows missed G502's stair (rank behind 14 to 21 % of positions, wrong combs better). Missing: front low rows at 0.5 to 1.5 m, where the sum says 4 to 5 corners show.
+P5.6.8 | A cupboard under the stairs is board in front of the slab; expect a shut-cupboard echo inside the stair block. Add one and check that it is not called a door.
+P5.6.9 | A thin steel rail echoes about 11 to 15 dB under wall (calculated for a 4 cm pole, flattering); a glass balustrade is strong but low. Expect unclear; simulate both.
+P5.6.10 | The void above a flight is missing floor slab; from outside it shows as absence upstairs. Compare upstairs scans with and without the hole.
+P5.6.11 | The wall beside the flight is a normal block wall and should be found like others; its echo mixes with step corners. Score it apart on G502.
+P5.6.12 | Stair start and end are the first and last corners of the comb. From the front expect the start within 0.3 m; the top lies above ground rows and needs the drone rows.
+P5.6.14 | A lift shaft is a tall box of concrete or steel on both floors at one spot; expect two strong walls repeating upstairs and down. Add one shaft to a villa.
+P5.6.15 | A steel car is a strong flat target whose height changes; its position should read from the echo if the shaft is open to the signal. Block or steel shaft walls may stop it.
+P5.6.16 | A roof exit is a small room above the upper floor, visible by eye or drone camera. Whether radar adds anything needs a scan from drone height.
+P5.6.19 | A central stair is 6 to 7 m in from either side on G502, behind other things; noise allows it, clutter may not. Scan from front and back and score the stair block.
+P5.6.20 | A second narrow stair looks like the first with a shorter step row. Add one to a villa and check the finder reports two, not one.
+P5.7.1 | G502's long sofa shows 16 dB above one scan's clutter when the scans with and without furniture are subtracted (simulated). One scan alone found furniture no better than luck: 2 of 18, luck 2.2.
+P5.7.2 | An armchair echoes 7 to 15 dB under wall (calculated), like a sofa but 0.9 m wide. Expect a weak blob, not nameable. Not in tonight's villa; add one.
+P5.7.3 | Floor cushions 45 cm high echo 14 to 16 dB under wall (calculated), below the lowest antenna. Expect faint or nothing; needs a majlis villa and a 0.3 m row.
+P5.7.4 | A coffee table board echoes 22 to 30 dB under block wall in near scans (calculated, 3 to 11 m; surroundings from 1.8 m). Nothing computed at 20 m. Test: a table behind the wall from the 20 m stand.
+P5.7.5 | A bare table edge is 24 to 32 dB under wall (calculated), yet the dining table spot changes 18 dB above clutter between the two G502 scans; its chairs may be the cause (simulated). Scan a table alone.
+P5.7.6 | A metal chair echoes up to 10 dB over wall at 0.5 m (calculated); G502's wood chairs are far weaker. Expect the metal one found, wood ones not. Small faces are flattered in simulation.
+P5.7.7 | G502's bed changes the scan only 7 dB above clutter with against without furniture (simulated, it sits 0.2 m behind the outer wall). Expect one scan to miss it.
+P5.7.8 | The upper bunk echoes 8 to 27 dB under wall depending on row (calculated); only two-level echoes would name it. Add a bunk to a villa.
+P5.7.9 | Cot slats add up to 12 dB under wall at best and 30 at worst (calculated, rough). Expect missed; say a child may be in any room. Simulate real slats before claiming.
+P5.7.10 | A bedside table echoes 4 to 7 dB under wall (calculated) but is 0.5 m small, where simulation flatters. Expect it merged with the bed.
+P5.7.11 | A wardrobe echoes within 1 dB of block wall (calculated) and stands 2.2 m tall, so it can pass for a wall. Expect found as a surface 0.6 m in front; name unsure.
+P5.7.12 | A chest of drawers echoes 0 to 8 dB under wall (calculated). Expect a low blob; low and wide is all we can say. Not in tonight's villa.
+P5.7.13 | A desk top edge is 25 to 34 dB under wall (calculated), so only its side panels could show. Model a desk with panels, not a bare board.
+P5.7.14 | An office chair back echoes +1 to -16 dB against wall by row (calculated); the metal base is near the floor. Expect unreliable; add one.
+P5.7.15 | G502's bookshelf, 5.9 m in from the west, stands 23 dB above clutter in the with-and-without difference (simulated). That needs two scans; one scan alone did not place it reliably.
+P5.7.16 | A TV screen echoes up to 8 dB over wall from one row (calculated, metal sheet) and its low wood stand is weak. Expect found if hung at antenna height; tonight's villa has the stand only.
+P5.7.17 | A fridge is the surest piece: about 10 dB over block wall on every row and a full shadow (calculated). Expect G502's found from the east; name needs height, so 'tall metal'.
+P5.7.18 | An oven front echoes 4 to 12 dB over wall (calculated). Expect found as small metal thing; washer and oven cannot be told apart.
+P5.7.19 | A washer echoes 4 to 12 dB over wall, strongest on the 0.5 m row (calculated). Expect found; G502's also blocks the back0 doorway.
+P5.7.20 | Kitchen base units range from +1 to -7 dB against wall, wall units -5 to -22 (calculated). Expect the base run seen as a long low face.
+P5.7.21 | A marble island echoes +5 to -4 dB against wall (calculated) and stands free, so it should appear as a low block mid-room. Not in tonight's villa.
+P5.7.22 | A steel sink bowl echoes +3 to -8 dB (calculated) but sits inside kitchen units, so it cannot be split from them. Add one and check.
+P5.7.23 | A bath full of water echoes +1 to -8 dB, an empty plastic panel 10 to 18 dB under wall (calculated). Expect seen only when full or metal; simulate.
+P5.7.24 | A glass shower screen echoes 4 to 5 dB over wall (calculated) and behind tiles looks like a wall piece. Add one; watch for false walls.
+P5.7.25 | A toilet modelled as a ceramic box gives +6 to -3 dB (calculated); a real curved bowl with water scatters less. Treat the number as an upper bound.
+P5.7.26 | A metal heater high on the wall gives 5 to 15 dB under wall from low rows (calculated, 1.8 to 2.4 m). G502 has two near 3 m; drone rows should see them better.
+P5.7.27 | A mirror echoes 11 dB over wall at its best row (calculated) and looks like a fridge or TV. G502 has one; expect found but misnamed.
+P5.7.28 | A carpet lies flat, so by geometry its mirror echo should leave away from the antennas; no script or scan of ours has a carpet. Test: the same room with and without a carpet from the 20 m stand.
+P5.7.29 | A lamp pole echoes 11 to 15 dB under wall (calculated, this method flatters thin poles). Expect lost in clutter; one simulated lamp in the full field.
+P5.7.30 | A plant in wet soil gives 0 to +5 dB for the pot (calculated as a water face, upper bound); leaves scatter. A plant could read as a small metal thing; check.

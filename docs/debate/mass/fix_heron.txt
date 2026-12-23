@@ -1,0 +1,1 @@
+P11.9.18 | WRONG | sum of hardware.md: 1,645, 446, 176, 127 ok, but it lists 2 poles (AED 805) for the first unit PLUS 1 pole (AED 402.45) for the second, which the 446 excludes | written "about USD 2,267 plus AED 805"; source gives plus AED 1,207

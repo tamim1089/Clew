@@ -1,0 +1,111 @@
+# Sheet R32: 22 rows
+
+## P11.2.18
+Problem: Labour housing
+Answer (ruled out): 20 m: 8 people per room cannot be counted within 30 %: that needs 0.70 found, and sitting people are found at 0.11 to 0.32 and lying at 0.00 to 0.08. Traced 20 m echoes, one set of 96 bodies, two units 8 min, 25 mW, not converged (simulated).
+Source named: evidence: docs/debate/agents/bat/far_people_12dbi.txt
+
+## P7.10.15
+Problem: Rank of the true plan
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec: "for the drawing no need". At 1 m, method test: ranks 20 and 128 both pick a wrong house. At 20 m, aimed, G502 only: the true plan ranks 1 of 201 from the west and 2 from the front (simulated, one house).
+Source named: docs/debate/agents/ant/plan_tests_output.txt; docs/debate/agents/bee/aim_rerun.txt; OPEN.md
+
+## P5.5.13
+Problem: Plan type of the developer
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". That developer villas repeat one plan is likely but not shown in what we found (13 real plans held).
+Source named: docs/debate/mass/BRIEF.md and docs/handover/parts/simulator_and_realism.md
+
+## P3.10.14
+Problem: Drones that share a map
+Answer (solved): Drones share a map easily but cannot listen while hovering (5 to 50 mm, mostly search summaries) and cannot carry the wall band, which is for radars within 1 m of the wall (TDRA rules). Count only landed drones.
+Source named: evidence: docs/handover/parts/people.md, docs/hardware.md, docs/materials.md
+
+## P2.1.5
+Problem: Garden gate made of steel
+Answer (solved): 20 m: behind the steel gates the garden copy at 1.82 m is 4 dB stronger than behind block (median -25.2 against -29.2 dB, over -32 dB in 100 against 71 % of wall-free lanes); other depths were not checked (simulated, G502 front, aimed, one house).
+Source named: sim/lab/otter_mass.py (docs/debate/agents/otter/mass_out.txt)
+
+## P7.10.18
+Problem: Metres wrong after the match
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec: "for the drawing no need". At 1 m, method test: the pick has 22.4, 0.0, 44.1, 27.6, 36.8 m wrong. At 20 m, G502, true plan taken out of the list: 27.7 m drawn wrong from the west, 32.3 m from the front, of 28.1 m inner wall (simulated).
+Source named: docs/debate/agents/ant/plan_tests_output.txt; docs/debate/agents/bee/aim_rerun.txt; OPEN.md
+
+## P3.6.20
+Problem: Calibration of each antenna
+Answer (ruled out): Fixed errors of 5 degrees and 0.5 dB per antenna pair do not hurt walls: shown 0.36 and 0.30 against 0.35 and 0.30, wrong 0.24 and 0.23 against 0.21 and 0.23 (simulated, G502, 20 m). No per antenna calibration needed at that size. Rule failed on unseen G501, G504.
+Source named: evidence: docs/research/audit/06_antenna-array.md, docs/debate/agents/crow/items.md
+
+## P4.3.5
+Problem: Wall end hidden by furniture
+Answer (ruled out): 20 m, aimed G502 west and front: wall ends are not placed to 0.3 m; 16 of 22 ends of walls with 0.8 m or more drawn fall short by 0.3 m or more, worst 8.9 m. Whether furniture hides those ends was not tested (simulated, one house).
+Source named: docs/debate/agents/crane/far_sums.txt
+
+## P1.1.5
+Problem: Corner echo where two walls meet
+Answer (solved): 20 m: a corner of two block walls, against one wall face seen square on, is 0.3 to 2.4 dB weaker with a vertical antenna and 1.6 to 23 dB weaker with a horizontal one, for 2 to 20 degrees off square (calculated, two reflections, same lit area, smooth walls).
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P2.4.4
+Problem: House, ground, house
+Answer (ruled out): A flat house face and flat ground give no house, ground, house echo at any antenna height: after the face the ray travels away from the house, and the ground bounce keeps it going away (geometry). Recessed or slanted walls are not covered.
+Source named: geometry; sim/villa_hard.py (what the G502 scene holds)
+
+## P7.10.8
+Problem: 100 rivals from another generator
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: Against 200 plans from the second generator the true plan ranks 10, 1, 134, 12 and 54, so changing the generator does not rescue it (simulated).
+Source named: OPEN.md
+
+## P2.5.19
+Problem: Too sharp for something behind a wall
+Answer (ruled out): 20 m: width in depth does not hold as a mark: it parted walls from the garden copy on G502 (1.00) but on the unseen G501 front only at 0.69, under the 0.80 line set before the run (simulated, copy 27 cm wide against walls 33 cm).
+Source named: sim/lab/otter_more.py (docs/debate/agents/otter/more_out.txt)
+
+## P7.10.7
+Problem: 100 rivals from the same generator
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: With only 100 rivals from the same generator (20 draws), the median rank is 12, 1, 65, 10 and 50. Only G502 comes first (simulated).
+Source named: OPEN.md
+
+## P7.9.3
+Problem: Wall from a plan
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: A wall taken from a picked plan is often wrong: with the true plan in a list of 202, the radar picked it in 1 of 5 villas, and the other picks had 0 to 8 m right against 22 to 44 m wrong (simulated).
+Source named: OPEN.md
+
+## P8.9.8
+Problem: Reuse of the outside between villas
+Answer (ruled out): Stored outside paths cannot be reused from villa to villa: the front yard of five generated villas runs from 1.82 to 3.70 m, many times the 6 cm wavelength, so garden wall and ground echoes change (read from the generator; dB change not traced)
+Source named: evidence: sim/lab/seal_mass.py, docs/debate/agents/seal/mass_out.txt
+
+## P4.2.12
+Problem: Shift between bands
+Answer (ruled out): No depth shift between half bands: median 0.0 cm, 9 in 10 within 9 cm west, 6 cm front (224 and 93 pairs within 0.3 m; 0.5 m widens front to 42 cm; G502 only, simulated). West half bands draw far more false wall (0.59, 0.49).
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, sim/lab/lynx_far_rows.py, docs/debate/agents/crow/items.md
+
+## P1.9.20
+Problem: Which limit bites first
+Answer (solved): 20 m: for walls the outside copy bites first: at the garden depth it is over -32 dB in 100 % of wall-free lanes west and 57 to 88 % front, by how wide a slice is read (simulated, aimed, G502). A person through the garden wall from pole height is -8 to +4 dB over noise at 1 microwatt (calculated), so noise bites first.
+Source named: sim/lab/otter_far_strip.py (docs/debate/agents/otter/far_strip_out.txt); sim/lab/claude_far_sums.py
+
+## P3.10.10
+Problem: Budget of 5, 10, 20 minutes
+Answer (solved): Time budgets from 20 m: 2, 8, 16 minutes give standing found 0.10, 0.15, 0.19 for one unit and 0.16, 0.23, 0.29 for two opposite (calculated). 5, 10, 20 minutes lie on that flat curve. Calculated from a 1 m sim; no traced 20 m confirmation.
+Source named: evidence: docs/debate/agents/wolf/far.out, docs/debate/agents/heron/items.md, (P11.9.1)
+
+## P10.4.7
+Problem: Several tests at once
+Answer (solved): Requiring every part to pass cannot raise the chance of a false 99 % claim: for all to pass, the truly failing part must itself pass, so the risk is at most that one test's (logic). Picking the best of several rules does raise it, so one rule per part is to be frozen; that file does not exist yet.
+Source named: evidence: docs/research/one-side/test_protocol_99.md
+
+## P1.10.17
+Problem: If not, what is the highest honest number
+Answer (solved): 20 m, inner walls, simulated: on unseen houses the frozen rule shows 18 % (G501 front) and nothing (G504 front). On the practice house it was tuned on, its best front run is 39 % at 18 % wrong. So no higher number holds today.
+Source named: docs/debate/claude_unseen_G501_front.txt; docs/debate/claude_unseen_G504_front.txt; docs/debate/claude_there_and_back.txt
+
+## P4.2.1
+Problem: Delay in the outer wall
+Answer (solved): Aimed 20 m scans read marks 2 to 6 cm near after the extra 15 cm shift, so the block face draws 9 to 13 cm deep (simulated, G502); the echo chain sum gave 10.5 cm. Two routes agree. Other block types need their own number. Rule failed on unseen G501, G504.
+Source named: evidence: docs/debate/agents/otter/otter_delay_out.txt, docs/debate/agents/otter/real_yard.md
+
+## P4.10.11
+Problem: Score per villa
+Answer (ruled out): The rule does not carry to other houses at 20 m: street side G501 0.18 shown, 0.24 wrong; G504 nothing drawn; G505 0.24 shown, 0.25 wrong, against 0.30 needed. The 0.76 of G502 is at 1 m, method test (simulated).
+Source named: docs/debate/NIGHT.md
