@@ -1,0 +1,4 @@
+sum over 1 places: west 0.36/0.30, front 0.40/0.24, both 0.37/0.28 shown/wrong
+sum over 3 places: west 0.31/0.28, front 0.38/0.23, both 0.34/0.26 shown/wrong
+sum over 5 places: west 0.35/0.21, front 0.30/0.23, both 0.33/0.21 shown/wrong
+G502 ground rooms closed by west plus front (each inner side drawn over half its length, outer walls given): 1 of 5; inner room sides drawn 9 of 13

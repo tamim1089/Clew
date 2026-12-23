@@ -1,0 +1,41 @@
+# Sheet R66: 8 rows
+
+## P2.5.16
+Problem: Seen from one side only at a place both sides should see
+Answer (ruled out): No: a line seen from one side only is not thereby false. Few walls show from both faces (1.7, 4.4 and 0.0 m of 41.0, 23.7 and 37.4 m on G501, G502, G504), and keeping only agreeing lines shows 8, 23 and 0 % (simulated, 20 m, street and back, antennas over the garden wall, seen houses).
+Source named: docs/debate/NIGHT.md (11:03 facing pair); docs/debate/agents/crane/r56.txt
+
+## P6.5.7
+Problem: Loss of each inner wall
+Answer (solved): Each inner block wall costs about 22 to 30 dB there and back, dry (calculated: twice the one-way 10.9 to 14.9 dB at 1.6 to 4.8 GHz measured by others on 203 mm hollow block, NIST, Stone 1997). Our villa walls are not measured, and a damp wall costs more.
+Source named: evidence: docs/research/problems/2_weak_signal.md
+
+## P6.5.20
+Problem: Losses in the detection rule itself
+Answer (solved): The detection rule itself loses up to 3.4 dB (calculated, noise only, 32 places): today's rule finds half at a summed echo of 82 (calculated), an ideal detector searching 40,000 cells needs 37 (calculated). No clutter or walls are in it, and no such detector is built.
+Source named: evidence: sim/lab/wolf_budget.py, docs/debate/agents/wolf/budget.out
+
+## P9.10.8
+Problem: Genome assembly
+Answer (solved): No: trusting only walls confirmed from two opposite sides does not save them from 20 m. Street and back sides, antennas over the garden wall (simulated): shown 0.08, 0.23, 0.00 and wrong 0.30, 0.00, none drawn on G501, G502, G504; 0 of 3 seen houses pass.
+Source named: evidence: docs/debate/NIGHT.md (11:03 Facing pair), sim/lab/claude_far_pair.py
+
+## P5.9.1
+Problem: Metal frame
+Answer (ruled out): No: from 20 m the metal front of a fridge, washer or chair does not stand out in our wall map: 1 of 14 pieces beat 95 % of empty places at the same depth (simulated, ground floor of G501 to G505, street side, antennas about 2.5 to 3.6 m up, 22 to 24 m out, sparse 316-record scans, one map rule). Other processing was not tried.
+Source named: evidence: sim/lab/bat_unpaired.py, docs/debate/agents/bat/unpaired_out.txt
+
+## P2.2.18
+Problem: Pets in the garden
+Answer (solved): A cat draws no false inner line: its own echo (-17 dB) reads in front of the house face, and its copy inside is -55 dB because it is below the garden wall's shadow line (calculated), under the -32 dB drawing limit (20 m, G502 garden (wall 1.96 m), 2.3 and 2.8 m poles; drones not covered).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt); height at the wall 2.8 - 1.6 x 20 / 23.82 = 1.46 m < 1.96
+
+## P2.5.12
+Problem: Does not change at a window
+Answer (ruled out): No: change at a window does not tell the garden wall copy from a wall. Behind windows the copy is 11.2 and 8.7 dB stronger on G502 west and front but only 0.7 dB on G501 front, where true walls change by 3.0 and 8.5 dB (simulated, 20 m; G502 poles 2.3 and 2.8 m, G501 antennas over the wall).
+Source named: sim/lab/otter_win.py (docs/debate/agents/otter/win_out.txt)
+
+## P2.2.10
+Problem: Air conditioner units on the ground
+Answer (solved): They draw no false inner line: an outside unit under 1.2 m high is below the garden wall's shadow line anywhere in the garden, and its copy inside is -42 dB (calculated, about 6 dB either way), under the -32 dB drawing limit (20 m, G502 garden (wall 1.96 m), 2.3 and 2.8 m poles; drones not covered).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt); height at the wall 2.8 - 1.6 x 20 / 23.82 = 1.46 m < 1.96

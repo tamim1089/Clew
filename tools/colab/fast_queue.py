@@ -17,7 +17,7 @@ def parts(job):
 out = lambda job: "results/neon/raw_hollow_{2}_far20_pole_back10{3}.npz".format(*parts(job))
 def start(job, k):
     go, e, a, tag = parts(job); w = [str(i) for i in range(k, NWIN + (5 if k + PIECE >= NWIN else 0)) if i < k + PIECE or k + PIECE >= NWIN]
-    run[s.Popen(go + w, env=e, stdout=open(f"log/{a}{tag}_{k}.txt", "w"), stderr=s.STDOUT)] = (job, k); left[job][1] += 1
+    run[s.Popen(["nice", "-n", "12"] + go + w, env=e, stdout=open(f"log/{a}{tag}_{k}.txt", "w"), stderr=s.STDOUT)] = (job, k); left[job][1] += 1
 while True:
     for p in [p for p in run if p.poll() is not None]:
         job, k = run.pop(p); left[job][1] -= 1

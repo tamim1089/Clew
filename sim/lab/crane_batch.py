@@ -160,6 +160,7 @@ def candidates(h):
     return np.array(X), pos
 Cd = {h: candidates(h) for h in Q}; Y = {h: np.array([isright(Q[h], k, p) for k, p in Cd[h][1]]) for h in Q}
 short = {h: np.array([3. if any(abs(w["at"] - p) <= .3 and w["b"] - w["a"] < 2.5 for w in walls(Q[h], k)) else 1. for k, p in Cd[h][1]]) for h in Q}
+DRAWN = []
 def learned(make, weights=False):
     res = {}; cal = []
     for held in Q:
@@ -168,7 +169,7 @@ def learned(make, weights=False):
         for t in np.arange(.3, .96, .05):
             r = [sc(Q[h], draw(h, t)) for h in tr]; wr = sum(a[3] for a in r) / max(sum(a[3] + a[4] for a in r), 1e-9)
             if wr <= .25: best = max(best, (sum(a[2] for a in r), t))
-        res[held] = sc(Q[held], draw(held, best[1])); cal += list(Y[held][pr[held] >= .9])
+        DRAWN.append(draw(held, best[1])); res[held] = sc(Q[held], DRAWN[-1]); cal += list(Y[held][pr[held] >= .9])
     return res, cal
 fmt = lambda r: ", ".join(f"{h} {a[0]:.2f}/{a[1]:.2f}" for h, a in r.items()) + " shown/wrong"
 lg, cal = learned(lambda: LogisticRegression(C=1., max_iter=2000)); tr_, cal2 = learned(lambda: HistGradientBoostingClassifier(max_depth=3, max_iter=60, random_state=0)); sw, _ = learned(lambda: HistGradientBoostingClassifier(max_depth=3, max_iter=60, random_state=0), True)
@@ -176,6 +177,15 @@ bad = lambda r: max(a[1] for a in r.values()) > .30
 out("P4.9.2", "new six-input logistic rule, house left out: wrong over 0.30", bad(lg), fmt(lg))
 out("P4.9.3", "boosted trees on the same six inputs, house left out: wrong over 0.30", bad(tr_), fmt(tr_))
 out("P4.8.13", "pieces called 90 percent sure are right under 8 in 10", not cal2 or np.mean(cal2) < .8, f"boosted trees, house left out: {np.mean(cal2) if cal2 else 0:.2f} of {len(cal2)} 90-percent peaks are on a wall")
+def short_score(n):          # DRAWN holds, in order, logistic, trees, trees weighted: four houses each
+    hit = tot = 0
+    for h, Mx in zip(Q, DRAWN[n * 4: n * 4 + 4]):
+        q = Q[h]; P_ = R.places(q)
+        for k, m in enumerate(P_):
+            for z in m:
+                if any(abs(w["at"] - z) <= .2 and w["b"] - w["a"] < 2.5 for w in walls(q, k)): tot += 1; hit += any(j == k and abs(p - z) <= .2 for j, p in Mx)
+    return hit / max(tot, 1), tot * .1
+print(f"P4.9.11 short walls under 2.5 m: shown {short_score(1)[0]:.3f} plain, {short_score(2)[0]:.3f} weighted, of {short_score(1)[1]:.1f} m")
 w0, w1 = sum(a[3] for a in tr_.values()), sum(a[3] for a in sw.values())
 out("P4.9.11", "weighting short walls up adds wrong metres", w1 > w0, f"wrong metres {w0:.1f} to {w1:.1f}, shown places {sum(a[2] for a in tr_.values()):.0f} to {sum(a[2] for a in sw.values()):.0f} (boosted trees, house left out)")
 

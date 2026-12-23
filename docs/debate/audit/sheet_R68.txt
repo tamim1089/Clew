@@ -1,0 +1,16 @@
+# Sheet R68: 3 rows
+
+## P2.2.18
+Problem: Pets in the garden
+Answer (solved): A cat draws no false inner line: its own echo (-17 dB) reads in front of the house face, and its copy inside is -55 dB in the garden wall's shadow, at most -40 dB after up to 15 dB focusing over a 12 m walk, still 8 dB under the -32 dB drawing limit (calculated, 20 m, G502 garden, wall 1.96 m, 2.3 and 2.8 m poles; drones not covered).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt); height at the wall 2.8 - 1.6 x 20 / 23.82 = 1.46 m < 1.96
+
+## P6.5.20
+Problem: Losses in the detection rule itself
+Answer (solved): Today's rule is 3.4 to 11.0 dB worse than an ideal detector (calculated, noise only): house searched, 3.4 dB with 32 places and 6.2 dB with 4; spot known, 7.4 dB with 32 places and 11.0 dB with 4. No clutter or walls are in it, and no such detector is built.
+Source named: evidence: sim/lab/wolf_budget.py, docs/debate/agents/wolf/budget.out
+
+## P10.5.12
+Problem: Show the worst case
+Answer (solved): 20 m: worst walls, two men, antennas over the garden wall, both floors. G501 32 % of walls shown and 38 % of drawn line wrong, G504 26 % and 23 %, against G502 57 % and 18 % (simulated, seen houses), so 1 of 3 passes. Ground-floor doorways look like wall. Finding people is not shown: the test disagreed with itself in all three settings (simulated).
+Source named: evidence: docs/debate/agents/crane/over.txt; docs/debate/NIGHT.md 11:09 and 11:22; results/neon/wolf_people/seedtest.txt

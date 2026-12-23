@@ -1,0 +1,6 @@
+# Sheet R69: 1 rows
+
+## P4.7.1
+Problem: Steep view from the ground
+Answer (solved): From 20 m the view up is not steep, at most about 12 degrees (calculated: antennas 2.3 to 3.6 m, walls up to 7 m, 22 m or more away), and little upstairs wall is seen by any line: street alone 0.12, 0.10, 0.06, 0.00, 0.00 on G501 to G505; street plus back 0.32, 0.25, 0.46 on G501, G502, G504 (simulated, antennas over the garden wall).
+Source named: docs/debate/agents/crane/over.txt

@@ -30,6 +30,20 @@ def draw(kind, villa, damp):
     return L(p["extra"]), p
 
 
+def layers_many(L, f, period, angles, N):
+    """block_shape.layers for all tones f and angles (degrees) in one go: the same formulas on stacks of matrices. Returns r0, t0, each (tone, angle). Checked against it by sim/lab/test_hollow_many.py"""
+    f = np.asarray(f, float); s = np.sin(np.radians(np.asarray(angles, float))); k0 = (2 * np.pi * f / C0)[:, None, None]; m = np.arange(-N, N + 1); M = len(m); I = np.eye(M)
+    K = 2 * np.pi * m / period + k0 * s[None, :, None]; kz = np.sqrt(k0 ** 2 - K ** 2 + 0j); kz = np.where(kz.imag < 0, -kz, kz); shape = (len(f), len(s), M, M)
+    dg = lambda v: v[..., None] * I; V0 = dg(kz / k0); Z = np.zeros(shape, complex); J = np.broadcast_to(I + 0j, shape); S = [Z, J, J, Z]; inv, solve = np.linalg.inv, np.linalg.solve
+    def star(A, B): X = solve(I - A[3] @ B[0], np.concatenate([A[2], A[3] @ B[1]], -1)); Y = B[0] @ X[..., :M]; return [A[0] + A[1] @ Y, A[1] @ (B[1] + B[0] @ X[..., M:]), B[2] @ X[..., :M], B[3] + B[2] @ X[..., M:]]
+    for t, cells in L:
+        d = np.arange(-2 * N, 2 * N + 1); c = np.zeros((len(f), len(d)), complex); a = 0.
+        for w, e in cells: c += np.broadcast_to(np.asarray(e(f)), f.shape)[:, None] * w * np.sinc(d * w) * np.exp(-2j * np.pi * d * (a + w / 2)); a += w
+        E = c[:, (m[:, None] - m[None]) + 2 * N][:, None]; q2, W = np.linalg.eig(E - dg((K / k0) ** 2)); q = np.sqrt(q2 + 0j); q = np.where(q.imag < 0, -q, q); V = W * q[..., None, :]; X = dg(np.exp(1j * k0 * q * t))
+        P, Q = inv(W), solve(V, V0); A = P + Q; B_ = P - Q; Ai = inv(A); G = X @ B_ @ Ai @ X; D = inv(A - G @ B_); r = D @ (G @ A - B_); tr = D @ X @ (A - B_ @ Ai @ B_); S = star(S, [r, tr, tr, r])
+    return S[0][..., N, N], S[2][..., N, N]
+
+
 def ratios(W):
     """kind -> (reflection, passage) ratio, each (tone, angle); W = the walk module"""
     villa = os.environ["VILLA"].split("_")[0]; key = (villa, MODE)
@@ -38,7 +52,8 @@ def ratios(W):
     # one shared folder for all processes and changed houses, the name holds every number the table depends on, so two houses never read each other's table
     store = os.environ.get("TABLE_DIR") or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "hollow_tables"); os.makedirs(store, exist_ok=True)
     num = repr((villa, MODE, same, float(f[0]), float(f[-1]), float(fc), ANG.tolist(), V.HB_EPS, [float(x) for x in W.PERT], float(V.hb_sigma(fc)), open(B.__file__).read()) + (() if WAVES == 6 else (("HB_WAVES", WAVES),))); file = os.path.join(store, f"hollow_{villa}_{MODE}_{hashlib.sha256(num.encode()).hexdigest()[:16]}.npz")
-    if os.path.exists(file):                                        # solved once per villa, 50 s
+    import fcntl; lock = open(file[:-4] + ".lock", "w"); fcntl.flock(lock, fcntl.LOCK_EX)      # one process solves the table, the others wait here and then read it (five at once took 10 minutes on a small machine); let go when this function ends
+    if os.path.exists(file):                                        # solved once per villa, about 30 s
         z = np.load(file)
         if str(z["same"]) == same: _T[key] = {k: tuple(z[f"{k}{i}"] for i in range(6)) for k in KINDS}; _T["info"] = json.loads(str(z["info"])); return _T[key]
     f2 = f[::2] if len(f) % 2 else f; out, info = {}, dict(range=RANGE, **({} if WAVES == 6 else dict(waves=WAVES)))      # the range goes into the scan file: scans without "range" have the older, lighter blocks
@@ -49,7 +64,7 @@ def ratios(W):
         else:
             if MODE == "slab": L, per, tt = [(t, [(1., lambda q: es + 1j * sg * (V.hb_sigma(q) / V.hb_sigma(fc)) / (2 * np.pi * q * B.E0))])], .2, t
             else: L, info[k] = draw(k, villa, V.HARD_INFO.get("damp_db", 0.)); per = info[k]["period"]; tt = t + 2 * info[k]["plaster"]
-            v = np.array([[B.layers([(d, [(w, e(q)) for w, e in cc]) for d, cc in L], q, per, a, N=WAVES if MODE != "slab" else 1) for a in ANG] for q in f2]).conj(); v[..., 1] *= np.exp(2j * np.pi * (f2 - fc)[:, None] * tt * c / C0)      # the way through the air is in the path already
+            v = np.concatenate([np.stack(layers_many(L, f2[i:i + 10], per, ANG, WAVES if MODE != "slab" else 1), -1) for i in range(0, len(f2), 10)]).conj(); v[..., 1] *= np.exp(2j * np.pi * (f2 - fc)[:, None] * tt * c / C0)      # the way through the air is in the path already
             v = np.stack([[np.interp(f, f2, v[:, a, q].real) + 1j * np.interp(f, f2, v[:, a, q].imag) for a in range(len(ANG))] for q in (0, 1)]); R, T = v[0].T, v[1].T
         out[k] = ((R / R0).astype(np.complex64), (T / T0).astype(np.complex64), R, T, R0, T0)
     tmp = f"{file}.{os.getpid()}.tmp.npz"; np.savez(tmp, same=same, info=json.dumps(info), **{f"{k}{i}": x for k, v in out.items() for i, x in enumerate(v)}); os.replace(tmp, file)

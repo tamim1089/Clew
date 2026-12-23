@@ -1,0 +1,6 @@
+# Sheet R64: 1 rows
+
+## P1.10.17
+Problem: If not, what is the highest honest number
+Answer (solved): 20 m inner walls, simulated. Street side at pole height, unseen houses: 18 % (24 % wrong), 0 %, 24 % (25 % wrong) on G501, G504, G505. Practice house G502: 40 % at 17 % wrong from there; with antennas over the garden wall, street plus back, 57 % at 18 % (back alone 43 % at 13 %).
+Source named: docs/debate/NIGHT.md (07:18, 07:21, 07:23); docs/debate/agents/crane/r56.txt; docs/debate/agents/crane/over.txt

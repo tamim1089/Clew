@@ -55,3 +55,5 @@ Take the rows in groups that share a cause, and walk the group through these. Wr
 10. **Induction**: does it hold for the other rows of the group and for a second house? If only one house was tried, say "one house".
 11. **System**: what else changes when this is true (doors, people, upstairs, time, price)? Tell the helper who owns it.
 12. **Scenario**: rain, night, wind, parked car, a neighbour walking past, a locked gate. Which one breaks it?
+
+Unseen exam houses since 2026-12-23 11:38: G901, G902, G903. Don't open, draw, build or pool them in any statistic; loops over house numbers leave these three out. G401 to G440 stay sealed too.

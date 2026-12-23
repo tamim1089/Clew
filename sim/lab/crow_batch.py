@@ -5,7 +5,7 @@ V, T = V4.V, V4.T; S, R = T.S, T.R; both = ("ground", "up"); H = ("G501", "G502"
 def auc(p, n):
     n = np.sort(n); return float(((np.searchsorted(n, p, "left") + np.searchsorted(n, p, "right")) / 2).mean() / len(n))
 train = []
-for i in range(506, 541):
+for i in range(509, 541):
     try: train.append(S.walls_of(f"G{i}", "front") + S.walls_of(f"G{i}", "front", True))
     except Exception as e: pass
 print("habit houses", len(train))

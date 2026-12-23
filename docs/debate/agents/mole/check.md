@@ -121,3 +121,7 @@ P5.4.18: same measure with the drop = row 2.8 minus row 1.2 m (and minus 1.5 m).
 P5.4.12: rule C's lines on the aimed west and front files; share of drawn length lying only on an upstairs wall (would be read as ground). The idea "a line can be read as a ground wall" dies if that share is over 0.10.
 
 Results 04:56: run 1 AUC 0.87, above all shifted placements (kill not met; doors all shut; depth from the plan). Run 2: P5.4.18 not run, no far low-row scan; P5.4.12 upstairs-only share 0.37 west, over 0.10, so a line cannot be read as ground.
+
+## Last pass, written before running (sim/lab/mole_last.py, stored 20 m files only)
+P5.4.14: share of wall places with a rule C line, in the last 0.3 m of each wall against the rest. "Ends are drawn early" dies if the end share is 0.8 of the middle share or more.
+P5.4.15: the row 2.8 minus 2.3 m door score on G502 with the wall depth moved -0.2, -0.1, 0.1, 0.2 m. The cue survives a 0.1 m error only if it stays 0.70 or more at both signs.

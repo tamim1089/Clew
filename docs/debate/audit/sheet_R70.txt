@@ -1,0 +1,6 @@
+# Sheet R70: 1 rows
+
+## P10.5.12
+Problem: Show the worst case
+Answer (solved): 20 m: worst walls, two men, antennas over the garden wall, both floors. G503 36 % of walls shown and 52 % of drawn line wrong, G501 32 and 38 %, G504 26 and 23 %, against G502 57 and 18 % (simulated, seen houses), so 1 of 4 passes. Ground-floor doorways look like wall. Finding people is not shown: the test disagreed with itself in all three settings (simulated).
+Source named: evidence: docs/debate/agents/crane/over.txt; docs/debate/NIGHT.md 11:09 and 11:22; results/neon/wolf_people/seedtest.txt

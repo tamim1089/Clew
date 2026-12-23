@@ -1,0 +1,41 @@
+# Sheet R65: 8 rows
+
+## P6.10.11
+Problem: Error of the height in deep rooms
+Answer (solved): Height error grows with distance: from 22 to 34 m it is 0.62 to 0.96 m with rows 0.5 m apart on one pole, and 0.08 to 0.13 m with pole and mast 3.7 m apart sharing phase (calculated, 1 cm distance error assumed; 4.7 cm gives 4.7 times more; no walls or bounces in the sum).
+Source named: evidence: sim/lab/wolf_height.py, docs/debate/agents/wolf/height_out.txt
+
+## P8.3.5
+Problem: Hollow block reduced to layers
+Answer (solved): The layer table holds the straight-through and straight-back wave of a hollow block to 0.2 dB per 0.8 GHz band with 10 waves (calculated, 2D, 5 shapes, 0 to 40 deg, against a 1 mm grid). Single tones miss by up to 5 dB at nulls. Scans made with 6 waves miss by up to 2.6 dB per band. Side beams are left out, not tested.
+Source named: sim/lab/ant_waves.py; docs/debate/agents/ant/waves_output.txt
+
+## P5.4.14
+Problem: Wall end drawn too early
+Answer (solved): Yes, wall ends are lost: the last 0.3 m is drawn half as often as the rest, 0.22 against 0.44 (west) and 0.13 against 0.29 (front), so a gap at a corner must not be called an opening. G502, the tuning house, from 20 m (simulated, 51 end lanes); unseen houses draw too little to test it.
+Source named: sim/lab/mole_last.py and docs/debate/agents/mole/last_out.txt
+
+## P6.1.2
+Problem: Heart beat
+Answer (ruled out): Heartbeat moves 0.01 to 0.5 mm against 1 to 12 mm for breathing (quoted by the paper). Against 5 mm breathing that is 20 dB weaker at 0.5 mm and 34 dB at 0.1 mm (20 log of the ratio, calculated), and even breathing is not shown from 20 m, so the heart is out.
+Source named: evidence: https://arxiv.org/abs/2509.11767 (pages 1 and 3 to 10)
+
+## P10.5.12
+Problem: Show the worst case
+Answer (solved): 20 m: a failure to show: the frozen street-side wall rule drew nothing on unseen house G504, 0.00 of 37.4 m (simulated, one house). Lower cases may exist.
+Source named: evidence: docs/debate/claude_unseen_G504_front.txt
+
+## P9.10.11
+Problem: Brain imaging from the scalp
+Answer (ruled out): A prior from where walls sit in 32 other made-up houses, added to the echo map, changes AUC from 0.75 to 0.76, 0.82 to 0.83, 0.68 to 0.69 and 0.64 to 0.73 on four fronts: a real gain on only one (simulated, weight 1, not tuned).
+Source named: evidence: sim/lab/crow_batch.py, docs/debate/agents/crow/batch_out.txt
+
+## P2.2.11
+Problem: Gas bottles
+Answer (solved): They draw no false inner line: a gas bottle under 1.2 m high is below the garden wall's shadow line anywhere in the garden, and its copy inside is -51 dB (calculated), under the -32 dB drawing limit (20 m, G502 garden (wall 1.96 m), 2.3 and 2.8 m poles; drones not covered).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt); height at the wall 2.8 - 1.6 x 20 / 23.82 = 1.46 m < 1.96
+
+## P2.2.17
+Problem: Toys and bicycles
+Answer (solved): They draw no false inner line: a toy or bicycle part under 1.2 m high and 30 cm thick is below the garden wall's shadow line, and its copy inside is -51 dB (calculated, as the 30 cm cylinder), under the -32 dB drawing limit (20 m, G502 garden (wall 1.96 m), 2.3 and 2.8 m poles; drones not covered).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt); height at the wall 2.8 - 1.6 x 20 / 23.82 = 1.46 m < 1.96

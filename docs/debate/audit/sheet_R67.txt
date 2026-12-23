@@ -1,0 +1,36 @@
+# Sheet R67: 7 rows
+
+## P4.3.13
+Problem: Missing piece near a facade
+Answer (solved): From 20 m, walls in the first 1.2 m behind a facade cannot be shown and must be drawn as not seen. The frozen rule draws nothing nearer than 1.2 m and nothing within 0.25 m of 1 and 2 garden depths (simulated 20 m set-up).
+Source named: docs/debate/agents/crane/far_rules.md
+
+## P10.3.12
+Problem: Lines at the most common depths
+Answer (solved): 20 m: a guess with no radar, using the commonest wall places of G509 to G540 and the same drawn metres, shows 0.00 of G502 walls; 300 draws by how common show 0.05, against the rule's 0.33 (simulated; one house, the one the limit was set on, scan file lacks 4 repair marks). Unseen G501 front: 0.18, G504: none.
+Source named: evidence: sim/lab/crow_now.py, docs/debate/agents/crow/now_out.txt
+
+## P4.9.11
+Problem: Weight for rare walls
+Answer (ruled out): Weighting short walls up does not help them: walls under 2.5 m are shown 0.35 plain and 0.33 weighted, wrong lines 50.7 to 49.4 m (simulated, boosted trees, each house left out, G501, G502, G504, G505 street; the base rule itself fails).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P4.4.14
+Problem: Coherence across the places
+Answer (solved): Keep the 0.5 m sum: at the frozen limit, sums over 0.1, 0.3 and 0.5 m of walk give 0.37/0.28, 0.34/0.26 and 0.33/0.21 shown/wrong, so the longest has the fewest wrong lines (simulated, aimed G502 west and front; limit not retuned per length).
+Source named: docs/debate/agents/crane/last.txt
+
+## P4.4.11
+Problem: Phase along the wall
+Answer (ruled out): Summing over 0.5 m of walk is not what makes walls show: one place alone shows 0.37 against 0.33 for the 0.5 m sum, though with 0.28 wrong against 0.21 (simulated, aimed G502 west and front, 20 m, limit unchanged).
+Source named: docs/debate/agents/crane/last.txt
+
+## P4.8.2
+Problem: Rooms from closed loops
+Answer (ruled out): Rooms mostly do not close from two adjacent sides: aimed G502 west plus front close 1 of 5 ground rooms (each inner side drawn over half its length, outer walls given), with 9 of 13 inner room sides drawn (simulated, pole height, 20 m).
+Source named: docs/debate/agents/crane/last.txt
+
+## P4.7.1
+Problem: Steep view from the ground
+Answer (solved): The floor cannot be reliably told from pole-height rows. Aimed G502 west calls 8.2 m of lines upstairs, 0.82 of them on an upstairs wall but only 0.17 of upstairs places; the front calls 0.2 m upstairs, none on a wall (simulated, one house, 20 m).
+Source named: docs/debate/agents/crane/auto/raw_hollow_G502_west_far20_pole_aim.txt; docs/debate/agents/crane/auto/raw_hollow_G502_front_far20_pole_aim.txt

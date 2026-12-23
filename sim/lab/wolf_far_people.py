@@ -2,6 +2,7 @@
   python3 -u sim/lab/wolf_far_people.py run 6     card, from the repo root: traces 24 pieces with 6 processes (own file each, a stopped run goes on), then scores and prints
   python3 -u sim/lab/wolf_far_people.py more       card, after run: extra bodies on the stored paths (things that move, two people at once, other strengths), no new trace
   python3 -u sim/lab/wolf_far_people.py seedtest   card: why two seeds differ, ground floor, one place, one process
+  python3 -u sim/lab/wolf_far_people.py strength   card (T4 is enough): the strength-only reading, one process at a time, writes strength.txt as it goes; laptop check: drystrength
   python3 sim/lab/wolf_far_people.py dry          laptop: builds the house, runs the scoring on made-up straight paths, no trace
 Bodies are POINTS with a set echo strength on traced one-way paths (no body mesh in the scene, so no flat facet acts as a mirror). Movement is computed on the kept
 paths, so the moved and the still look of a pair share one trace exactly. Seed test: the same places traced again with seed 43; the two echoes of a standing person must
@@ -426,6 +427,69 @@ def seedtest():
         for seed in got: shutil.rmtree(os.path.dirname(got[seed]))
 
 
+# ---------------------------------------------------------------- strength: the reading that uses only how strong the echo is (changed question, 2026-12-23, after the wave failed the seed test twice)
+CSET = dict(WOLF_RAYS="32000000", WOLF_SPEC_TABLE="268435456", WOLF_MAX_PATHS="9000000", WOLF_ANTS="1", WOLF_TOP="1000000")          # setting C of seedtest (12.3 GiB of card memory there)
+SROWS = (2.3, 4.5); SPL = (1, 4)          # antenna row on a pole and on a mast; front middle and back middle
+SIG1 = float(np.sqrt(1.380649e-23 * 290 * 10 ** .6 / ((120 / 2 / 32 / 13) * 1e-6 * 10 ** .6)))          # noise per tone at 1 microwatt, as in wolf_people_far.py (from sim/oneside.add_noise)
+HEARD = 82.0          # summed echo at which today's rule finds half (sim/lab/wolf_far.py, noise only)
+
+
+def levels(full):
+    """[place 2, row 2, body point, tone]: power of the one-way field of antenna 1, weighted as in load()."""
+    Z = np.load(full); I = Z["I"].astype(int); a, tau, fac, tones = Z["a"], Z["tau"].astype(np.complex128), Z["fac"], Z["tones"]; w = ((F - 2.4e9) / .2e9)[None]; npt = 2 * len(Z["P"])
+    f0, f1 = fac[:, int(np.argmin(abs(tones - 2.4e9))), None], fac[:, int(np.argmin(abs(tones - 2.6e9))), None]
+    G = np.zeros((2, 2, npt, len(F)), complex)
+    for k in np.array_split(np.arange(len(a)), max(len(a) // 100000, 1)):
+        np.add.at(G, (I[k, 0], I[k, 1] // 8, I[k, 2]), a[k, None] * np.exp(-2j * np.pi * tau[k, None] * (F - FC)[None]) * (f0[k] * (1 - w) + f1[k] * w) * (FC / F)[None])
+    return np.abs(G) ** 2
+
+
+def strengthpiece(fl, seed):
+    """One process: one floor, one seed, two places, two antenna rows, one antenna."""
+    global ROWS
+    ROWS = SROWS; fl, seed = int(fl), int(seed); PP, stops = house(fl, seed); import sionna.rt, aim_rays, walk as K, wolf_far_aim, resource
+    path = f"{WORK}/rw_{os.getpid()}.py"; open(path, "w").write(wolf_far_aim.patched(inspect.getsource(K.run_window))); exec(compile(open(path).read(), path, "exec"), K.__dict__); PP.fits = lambda *a: None
+    PP.STOPS = [stops[p] for p in SPL]; PP.OUTDIR = f"{WORK}/strength/full_{fl}_{seed}"; os.environ["VILLA"] = f"{VILLA}_wfq{fl}{seed}"; PP.main(); os.remove(path)
+    full = f"{PP.OUTDIR}/paths_{VILLA}_{fl}.npz" if os.path.exists(f"{PP.OUTDIR}/paths_{VILLA}_{fl}.npz") else f"{PP.OUTDIR}/smoke.npz"
+    np.savez(f"{WORK}/strength/lev_{fl}_{seed}.npz", L=levels(full), P=np.load(full)["P"], main_gib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 2 ** 20); os.remove(full)
+
+
+def strength_report(folder, fl, say):
+    """Gate, then for each spot: summed echo over the line, for two units 8 minutes each at 25 mW."""
+    A, B = (np.load(f"{folder}/lev_{fl}_{seed}.npz") for seed in (42, 43)); P = A["P"]; ns = len(P)
+    two = lambda Z: (Z["L"] ** 2).sum(0)          # [row, point, tone]: there and back, both places added
+    x, y = two(A), two(B); lx, ly = x.sum(-1), y.sum(-1); seen = (lx > 0) & (ly > 0); d = np.abs(10 * np.log10(lx[seen] / ly[seen])); share = float((d <= 3).sum() / max(((lx > 0) | (ly > 0)).sum(), 1)); ok = share >= .9
+    say(f"floor {fl} GATE level within 3 dB between seeds 42 and 43: {share:.2f} of {int(((lx > 0) | (ly > 0)).sum())} body points and rows (need 0.90), middle {np.median(d) if len(d) else 0:.1f} dB, no path at all {int((~(lx > 0) & ~(ly > 0)).sum())}: {'PASS' if ok else 'STOP, quote nothing of this floor'}")
+    s2 = (SIG1 * np.sqrt(2) * np.sqrt(1e-6 / .025) * np.sqrt(120 / (8 * 60))) ** 2          # 25 mW, 8 minutes at one place
+    am2 = (10 ** (-14 / 20) * np.sqrt(4 * np.pi) * F / C0) ** 2
+    change = lambda pp_mm: (4 * np.pi * pp_mm / 2 * 1e-3 / (C0 / 2.44e9)) ** 2 / 2          # share of the echo that changes, for breathing with this peak to peak depth
+    def summed(row, point, dbsm, m):          # 16 antenna pairs and two rows (the second taken equal to the traced one), 4 = the look sum of people_v4 (2 / sqrt(n) squared times n)
+        return (x[row, point] * am2).sum() * 10 ** (dbsm / 10) * 4 * m * 16 * 2 / s2
+    CASES = (("person moving", 0, -11, 1.0), ("person only breathing", 0, -11, change(3.1)), ("lying person only breathing", 1, -11, change(9.0)), ("cat moving", 1, -15, 1.0), ("cat only breathing", 1, -15, change(2.0)))
+    for r, row in enumerate(("2.3 m pole", "4.5 m mast")):
+        for spot in range(ns):
+            say(f"floor {fl} {row} spot {spot} at ({P[spot, 0]:.1f}, {P[spot, 1]:.1f}) dB over the line: " + ", ".join(f"{nm} {10 * np.log10(summed(r, spot + ns * low, db, m) / HEARD + 1e-30):.0f}" for nm, low, db, m in CASES))
+        for nm, low, db, m in CASES:
+            v = np.array([summed(r, spot + ns * low, db, m) for spot in range(ns)]); say(f"floor {fl} {row} HEARD {nm}: {np.mean(v >= HEARD):.2f} of {ns} spots, middle {10 * np.log10(np.median(v) / HEARD + 1e-30):.0f} dB over the line")
+        q = [10 * np.log10(summed(r, sp, -11, 1.0) / summed(r, sp + ns, -15, 1.0)) for sp in range(ns) if summed(r, sp + ns, -15, 1.0) > 0 and summed(r, sp, -11, 1.0) > 0]
+        say(f"floor {fl} {row} PERSON OVER CAT, both moving, same spot: middle {np.median(q):.1f} dB, 9 in 10 spots above {np.quantile(q, .1):.1f} dB (4 dB of it is the assumed body size)" if q else f"floor {fl} {row} PERSON OVER CAT: no spot with both")
+
+
+def strength():
+    d = f"{WORK}/strength"; os.makedirs(d, exist_ok=True); log = open(f"{WORK}/strength.txt", "w"); t0 = time.time()
+    def say(x): print(x, flush=True); log.write(x + "\n"); log.flush()
+    say("SIMULATED, G501 (a seen house), one house. Strength only: how strong each body point echoes, no wave compared between traces. 25 mW, two units 20 m outside the garden wall, front and back middle, 8 minutes each.")
+    say("This is no detector: no walls echo, leak, clutter or false mark is in it, no place in the house is found, and it names nothing person or cat. 'Heard' = summed echo over the line 82 (noise only).")
+    for fl in (0, 1):
+        for seed in (42, 43):
+            f = f"{d}/lev_{fl}_{seed}.npz"
+            if not os.path.exists(f):
+                r = subprocess.run([sys.executable, "-u", "-W", "ignore", __file__, "strengthpiece", str(fl), str(seed)], env=dict(os.environ, **CSET), stdout=open(f"{d}/log_{fl}_{seed}.txt", "w"), stderr=subprocess.STDOUT)
+                if r.returncode or not os.path.exists(f): say(f"floor {fl} seed {seed} FAILED: " + open(f"{d}/log_{fl}_{seed}.txt").read().strip()[-300:]); continue
+            say(f"floor {fl} seed {seed} traced, peak main memory {float(np.load(f)['main_gib']):.1f} GiB, {time.time() - t0:.0f} s")
+        if all(os.path.exists(f"{d}/lev_{fl}_{s_}.npz") for s_ in (42, 43)): strength_report(d, fl, say)
+
+
 def score(folder=WORK, dry=False, more=False, hook=None):
     import torch
     dev = "cuda" if torch.cuda.is_available() else "cpu"; T = lambda x, ty=torch.float32: torch.as_tensor(np.ascontiguousarray(x), dtype=ty, device=dev); Ft = T(F); kf = T(2 * np.pi * F / C0)
@@ -602,6 +666,21 @@ def dry():
     assert two_traces(fz, fz)[0][0] == 1.0; print("seed comparison: same file against itself passes"); import shutil; shutil.rmtree(w)
 
 
+def drystrength():
+    """Laptop: made-up straight paths through levels() and the report. No house, no trace."""
+    import tempfile, shutil
+    w = tempfile.mkdtemp(dir=os.environ.get("TMPDIR", "/tmp")); P = np.array([(2.0 + 1.5 * k, 3.0) for k in range(8)]); pts = np.r_[np.c_[P, np.full(8, 1.2)], np.c_[P, np.full(8, .2)]]
+    for fl in (0, 1):
+        for seed in (42, 43):
+            I, a, tau = [], [], []
+            for st, y in enumerate((-22.0, 34.0)):
+                for r_, z in enumerate(SROWS):
+                    for b_, q in enumerate(pts): r = np.linalg.norm(q - (7.5, y, z)); I.append((st, 8 * r_ + 1, b_)); a.append(C0 / FC / (4 * np.pi * r) * np.exp(-2j * np.pi * FC * r / C0)); tau.append(r / C0)
+            np.savez(f"{w}/full.npz", I=np.array(I), a=np.array(a), tau=np.array(tau), fac=np.ones((len(I), 17)), tones=np.linspace(1.6e9, 4.8e9, 17), P=P); np.savez(f"{w}/lev_{fl}_{seed}.npz", L=levels(f"{w}/full.npz"), P=P, main_gib=0.0)
+        strength_report(w, fl, lambda x: print(x) if ("GATE" in x or "HEARD" in x or "OVER" in x or "spot 0 " in x) else None)
+    shutil.rmtree(w)
+
+
 if __name__ == "__main__":
     mode = sys.argv[1]
     if mode == "trace": trace(*sys.argv[2:])
@@ -614,4 +693,7 @@ if __name__ == "__main__":
     elif mode == "score2": walls_of_house(); score(hook=part2)
     elif mode == "seedtest": os.makedirs(WORK, exist_ok=True); seedtest()
     elif mode == "seedpiece": seedpiece(*sys.argv[2:])
+    elif mode == "strength": os.makedirs(WORK, exist_ok=True); strength()
+    elif mode == "strengthpiece": strengthpiece(*sys.argv[2:])
+    elif mode == "drystrength": drystrength()
     elif mode == "dry": dry()

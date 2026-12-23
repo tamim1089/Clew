@@ -1,0 +1,31 @@
+# Sheet R59: 6 rows
+
+## P11.4.15
+Problem: When each person was last seen
+Answer (solved): A person turns red 5 s after a unit last covered the spot, walls and doors after 60 s, and the top line says red parts are old and a unit must walk again; the age shows only when a block is tapped (the limits are our choice, no officer asked). Live picture with stale parts red is what was asked for.
+Source named: app/live.html; docs/debate/mass/BRIEF.md
+
+## P6.8.16
+Problem: Voice
+Answer (solved): Decided by us as a default the owner can change: no phones, routers, microphones or lasers aimed at the home in version one, for privacy law risk. This gives up a possible gain: a router inside was our only idea near the missing 12 to 17 dB for people (hand estimate, never run). That shortfall is already there at close range (simulated); from 20 m it is worse.
+Source named: docs/debate/mass/hex_sort.txt; docs/handover/parts/people.md
+
+## P4.5.17
+Problem: Correlated errors between sides
+Answer (ruled out): Errors can repeat on both sides: of the agreeing line pieces 2.2 of 6.0 m on G501 and 0 of 5.5 m on G502 lie on no wall; G504 has no agreeing pieces, so it says nothing. Agreement does not prove a wall (simulated, antennas over the garden wall, houses seen).
+Source named: docs/debate/agents/crane/over.txt
+
+## P7.2.18
+Problem: Compound villas in repeated types
+Answer (ruled out): Our default, the owner can change it: every house is scanned itself; a twin's radar scan is not reused, because a twin may have been altered. A 2000 government project in a Dubai area of over 500 villas used a standard type (source); how often scanned houses repeat was not found.
+Source named: https://cogitatiopress.com/urbanplanning/article/download/7775/3670
+
+## P5.8.18
+Problem: Chance of its type
+Answer (solved): Decided by us as a default the owner can change: no furniture names on the page. On all boxes, wrong ones too, a confident fridge was right 5 of 9 and a small metal thing 12 of 24 (close up, faulty edges, simulated); from 20 m no furniture is shown.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/doors_and_furniture.md
+
+## P4.7.20
+Problem: No valid test yet
+Answer (ruled out): No. Frozen wall rule, street side, upstairs walls shown: G501 0.10, G504 0.00, G505 0.14 on houses not used for tuning, G502 (tuned) 0.25, all under 0.35 (simulated). With antennas over the garden wall a later look on seen houses gave union 0.32, 0.25, 0.46; that is not a blind test.
+Source named: docs/debate/agents/fox/batch_out.txt; docs/debate/agents/crane/over.txt

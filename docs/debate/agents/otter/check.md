@@ -242,3 +242,6 @@ Result: no kill number triggered against the garden copy (0.94/0.98 band, 1.00 w
 - P2.4.5 fold: the 4 MHz west file against itself with every other tone (8 MHz), same trace. Folding "adds nothing from the ground" dies if the frozen rule's drawn lines differ by more than 0.5 m in total.
 - P2.3.18 corners: wrong lines in the lanes within 1.5 m of either house corner (west and front aimed). The corner row is not a problem if their wrong share is no higher than in the middle lanes.
 - P2.5.5 and P2.5.19 on G501 front (316 places, unseen by these two features, already scored once by the frozen rule): same feature code, same kill lines as the 04:54 run (under 0.80 dies).
+
+## 11:36, P2.5.12, written before the run (sim/lab/otter_win.py; G502 west and front aimed, G501 front over)
+The mark "the garden copy changes at a window and a wall does not" dies unless, on all three files, the copy's level behind ground floor windows minus beside them is at least 3 dB above the same figure for every true wall depth with 0.3 m or more of lanes on each side.

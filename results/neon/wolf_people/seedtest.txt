@@ -1,0 +1,12 @@
+SEED TEST causes. G501 ground floor, front middle, 4.5 m row, one antenna, 16 body points, still echo. Gate for reading it: difference 15 dB under the echo in 0.90 of points. SIMULATED.
+A as now | seed 42 | paths wanted 2,302,039 in 2 calls, list full in 0, kept 29,053 | card memory 4331 MiB | 26 s
+A as now | seed 43 | paths wanted 2,303,313 in 2 calls, list full in 0, kept 29,110 | card memory 4331 MiB | 11 s
+A as now | seed 42 again | paths wanted 2,302,039 in 2 calls, list full in 0, kept 29,056 | card memory 4331 MiB | 11 s
+A as now | 42 against 43 | 300 paths a link: 0.00 of points pass, middle -0.5 dB, level 3.97 dB | all paths: 0.00 pass, -0.5 dB, level 3.55 dB
+A as now | 42 against 42 again | 300 paths a link: 1.00 of points pass, middle -153.9 dB, level 0.00 dB | all paths: 1.00 pass, -140.1 dB, level 0.00 dB
+B 32M rays, table 268M, path room as now and not grown | seed 42 | paths wanted 5,931,034 in 2 calls, list full in 2, kept 42,119 | card memory 6571 MiB | 40 s
+B 32M rays, table 268M, path room as now and not grown | seed 43 | paths wanted 5,927,945 in 2 calls, list full in 2, kept 44,200 | card memory 6571 MiB | 31 s
+B 32M rays, table 268M, path room as now and not grown | 42 against 43 | 300 paths a link: 0.00 of points pass, middle -5.4 dB, level 1.33 dB | all paths: 0.00 pass, -5.4 dB, level 1.48 dB
+C 32M rays, table 268M, path room 9M | seed 42 | paths wanted 5,931,034 in 2 calls, list full in 0, kept 52,487 | card memory 12331 MiB | 37 s
+C 32M rays, table 268M, path room 9M | seed 43 | paths wanted 5,927,945 in 2 calls, list full in 0, kept 52,638 | card memory 12331 MiB | 33 s
+C 32M rays, table 268M, path room 9M | 42 against 43 | 300 paths a link: 0.06 of points pass, middle -5.2 dB, level 1.39 dB | all paths: 0.06 pass, -4.6 dB, level 1.49 dB

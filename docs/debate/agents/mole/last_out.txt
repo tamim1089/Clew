@@ -1,0 +1,10 @@
+P5.4.14 rule C: end = lane within 0.3 m of a wall's end, mid = the other lanes (all walls, both floors)
+  G502_west_far20_pole_aim: end 0.22 of 36, mid 0.44 of 380
+  G502_front_far20_pole_aim: end 0.13 of 15, mid 0.29 of 231
+  G501_front_far20_pole_back10_over: end 0.00 of 18, mid 0.07 of 392
+  G502_front_far20_pole_back10_over: end 0.07 of 15, mid 0.33 of 231
+  G503_front_far20_pole_back10_over: end 0.00 of 27, mid 0.02 of 320
+  G504_front_far20_pole_back10_over: end 0.00 of 23, mid 0.00 of 351
+  G505_front_far20_pole_back10_over: end 0.00 of 12, mid 0.00 of 300
+  ALL: end 0.08 (146 lanes), mid 0.16 (2205 lanes)
+P5.4.15 G502 door score (shut doorways against blank wall) by wall depth error: -2.0 m 0.52  -1.0 m 0.52  -0.5 m 0.51  -0.3 m 0.46  -0.2 m 0.86  -0.1 m 0.87  +0.0 m 0.87  +0.1 m 0.87  +0.2 m 0.87  +0.3 m 0.85  +0.5 m 0.87  +1.0 m 0.71  +2.0 m 0.33

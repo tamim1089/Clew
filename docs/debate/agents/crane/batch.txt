@@ -16,6 +16,7 @@ P4.8.14 | 'sure' lines set on G502 are over 0.15 wrong on another house | PASSED
 P4.9.2 | new six-input logistic rule, house left out: wrong over 0.30 | KILLED | G501 0.12/0.29, G502 0.42/0.29, G504 0.02/0.45, G505 0.00/1.00 shown/wrong
 P4.9.3 | boosted trees on the same six inputs, house left out: wrong over 0.30 | KILLED | G501 0.23/0.47, G502 0.66/0.28, G504 0.33/0.69, G505 0.27/0.31 shown/wrong
 P4.8.13 | pieces called 90 percent sure are right under 8 in 10 | KILLED | boosted trees, house left out: 0.00 of 1 90-percent peaks are on a wall
+P4.9.11 short walls under 2.5 m: shown 0.347 plain, 0.333 weighted, of 7.5 m
 P4.9.11 | weighting short walls up adds wrong metres | PASSED | wrong metres 50.7 to 49.4, shown places 458 to 537 (boosted trees, house left out)
 P4.10.4 | shuffled place and depth reach half the shown share | KILLED | shuffled 30 times: G501 0.11 against 0.18, G502 0.15 against 0.40, G505 0.09 against 0.24
 P4.10.5 | a plan drawn without radar reaches the radar's shown share with 0.2 wrong or less | PASSED | average of the other four houses' plans: G501 0.12/0.78 (radar 0.18/0.24), G502 0.02/0.99 (radar 0.40/0.17), G505 0.24/0.53 (radar 0.24/0.25)

@@ -28,3 +28,4 @@ INSIDE 10.6 10.9 10.12 10.18 11.15: stairs found under 0.30; bed and seat height
 GROUND 9.2: ground off removes under half of the false marks: ground is not their source
 MORE also 7.2 12.9 (cat_many, 160 pictures, one house): a sleeping cat marked in more than 0.01 of pictures misses the goal of 1 in 100
 seedtest (card, python3 -u sim/lab/wolf_far_people.py seedtest; one process; my guess 6 to 7 minutes) | gate 1 (complex difference, the old rule) stays. GATE 2 written 2026-12-23 11:10 after result.txt, before any such number: same found or not found with seed 42 and 43 in 0.90 of pictures, and 0.80 of those found by either found by both
+strength (card, python3 -u sim/lab/wolf_far_people.py strength; T4, my guess 7 to 10 minutes) | G501 | P6.11.11 P6.12.12 P6.5.1 P6.5.2 | gate: level within 3 dB between seeds in 0.90 of body points; kill: a moving person heard in under 0.50 of spots from the mast

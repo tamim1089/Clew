@@ -1,0 +1,26 @@
+# mirror: 5 paths, 5 s
+# plate02: 5 paths, 4 s
+P8.8.2 | plate02 22 m, traced against textbook: +25.9 dB (kill over 3 dB) | KILLED
+# trihedral: 10 paths, 1 s
+P8.8.3 | trihedral 22 m, traced against textbook: +22.9 dB (kill over 3 dB) | KILLED
+# cylinder: 10 paths, 0 s
+P8.8.4 | cylinder 22 m, traced against textbook: +16.0 dB (kill over 3 dB) | KILLED
+Traceback (most recent call last):
+  File "/content/clew/sim/lab/seal_card.py", line 51, in <module>
+    line(row, f"{name} 22 m, traced against textbook", against(echo(name, M(quads)), sig(s)), 3)
+                                                               ~~~~^^^^^^^^^^^^^^^^
+  File "/content/clew/sim/lab/seal_card.py", line 39, in echo
+    W.SEED = seed; H, n = W.run_split(xml, objs, [(*tx, "a")], [(*rx, "a")], 6, RAYS); h = H[0, 0]; print(f"# {name}: {n} paths, {time.time() - t0:.0f} s", flush=True)
+                          ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/clew/sim/walk.py", line 366, in run_split
+    q.append(patient(run_window, scene_xml, objs, txw[i:i + k], rxw, depth, rays)); gc.collect(); dr.flush_malloc_cache()      # give the card's memory back, other scans run beside this one
+             ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/clew/sim/walk.py", line 328, in patient
+    try: return f(*k)
+                ~^^^^
+  File "/content/clew/sim/hollow_rims.py", line 148, in window
+    t, r = (np.array([q[:3] for q in x], float) for x in (txw, rxw)); same = np.array([q[3] for q in rxw])[:, None] == np.array([q[3] for q in txw])[None]; i, j = np.nonzero((abs(r[:, None, 0] - t[None, :, 0]) <= W.PANEL_W) & same); _S["rx"] = r[i]; _S["geo_key"] = _S["sc"] = None; _H.update(tx=t[j], xml=xml); return old(xml, objs, txw, rxw, *k, **o)
+                                                                                                                                                                                                                                                                                                                               ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/clew/sim/walk.py", line 421, in run_window
+    inter = np.asarray(paths.interactions.numpy()).reshape(-1, nrx, ntx, tau.shape[-1])
+ValueError: cannot reshape array of size 0 into shape (1,1,0)

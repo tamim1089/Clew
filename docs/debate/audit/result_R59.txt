@@ -1,0 +1,6 @@
+P11.4.15 | WRONG | read app/live.html: LIMIT 60/60/5 s and top line match; tap text (describe()) gives wall "looked N ago" but for people only "People: not heard. Someone may be here.", and the page says people can't be shown from 20 m | say: no person is marked from 20 m, so no last-seen time exists or is shown; only wall blocks show an age on tap; the 5 s person rule is in code only, untried
+P6.8.16 | RIGHT | hex_sort: (b) our default, "privacy law risk"; people.md 3.17/router 3.20 and line 321: "only idea near the missing 12 to 17 dB", by-hand estimate, script never run |
+P4.5.17 | RIGHT | read over.txt: 2.2 of 6.0 m (G501), 0.0 of 5.5 m (G502), 0.0 agreeing on G504 (the lower-limit reading; at the frozen limit 1.6 of 4.5); script header says look on seen houses | 
+P7.2.18 | RIGHT | pdftotext of the named article: "government project in 2000 ... over 500 villas. This is a standard two-story, three-bedroom ... villa"; our default is labelled as such |
+P5.8.18 | RIGHT | doors_and_furniture.md 3.9: fridge 5 of 9, small metal thing 12 of 24 on all boxes; hex_sort marks it a default |
+P4.7.20 | RIGHT | batch_out P1.2.13: upstairs 0.10/0.25/0.00/0.14; over.txt union upstairs 0.32/0.25/0.46 | note that the frozen scorer with floor labels gave G501 upstairs 0.01 (NIGHT.md 07:18), and say whose mark 0.35 is

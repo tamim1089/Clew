@@ -1,0 +1,31 @@
+# Sheet R60: 6 rows
+
+## P11.9.20
+Problem: Price of training
+Answer (solved): The 2012 survey lists training as included with the commercial units (source). Ours, in time: half a day for a team of two, about 8 person-hours (our target, calculated, not tried). No money price: that needs a pay rate and a trainer.
+Source named: https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf
+
+## P3.3.12
+Problem: Random walk against straight walk
+Answer (solved): 20 m, average-over-places removal (the only method the wobble was run with), unknown wobble toward the house, west side, true / false wall length: none 12.9 / 3.8 m, 3 mm 13.4 / 4.4 m, 30 mm 12.4 / 4.0 m with the copy at -35 dB against -42. On the plain picture 20 to 30 mm errors raise west false lines from 3.8 up to 9.8 m (P3.4.18). Simulated, G502 only, one try each at 3 and 30 mm.
+Source named: sim/lab/raven_p1.py; docs/debate/agents/raven/p1_out.txt
+
+## P10.7.4
+Problem: Units left
+Answer (solved): 131.08 Colab units were left after the machine ended about 08:27 on 23 Dec (135.18 at the start; the laptop slept at 08:08). A card start was running at 11:06. Read the balance again after it and stop the card when the queue ends.
+Source named: docs/debate/NIGHT.md
+
+## P7.7.5
+Problem: Real plan data sets from other countries
+Answer (ruled out): Not built, our choice (the owner can change it): no plan from any country is put on the picture. Habits were counted on 29 plans: 21 UAE, 7 Saudi, 1 Bahrain.
+Source named: docs/debate/agents/bee/plans.csv; docs/debate/agents/bee/plans_habits.md
+
+## P1.10.16
+Problem: Is 99 % possible from outside with radar alone
+Answer (solved): Not shown possible. From 20 m (simulated), ground floor shown: 0.76 on G502 as the union of both men over the garden wall, a look on a seen house made after the scans, not a pass. Below the wall, street side: 0.48 shown, 0.20 wrong on G502; unseen houses 0.28, 0.00, 0.31. We go on; a screen that says not reached is planned, not built.
+Source named: docs/debate/agents/crane/over.txt; docs/debate/claude_there_and_back.txt; docs/debate/agents/fox/batch_out.txt
+
+## P1.8.19
+Problem: Whether other villas have such a deaf side
+Answer (solved): 20 m: one street face in four was not heard (G504 draws 0.00). Back sides of G501, G502, G504, antennas over the garden wall, were all heard (0.21, 0.43, 0.26 of walls), so none of those is deaf; G503 street over the wall gives only 0.04 (simulated, houses seen).
+Source named: docs/debate/agents/fox/batch_out.txt; docs/debate/agents/crane/over.txt

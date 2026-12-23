@@ -1,0 +1,25 @@
+count, same places, strips and files for all three: wall 170.9 m | drawn within 0.3 m 0.22, within 0.2 m 0.18
+count, same places, strips and files for all three: shut  33.2 m | drawn within 0.3 m 0.20, within 0.2 m 0.20
+count, same places, strips and files for all three: open  10.4 m | drawn within 0.3 m 0.39, within 0.2 m 0.28
+doorway G501 front g_x_hall1     at x   4.4 shut: wall beside minus doorway  +2.6 dB; lanes over the limit: doorway 1.00, beside 1.00
+doorway G501 front f_x_hall1     at x   4.0 open: wall beside minus doorway  +3.4 dB; lanes over the limit: doorway 1.00, beside 1.00
+doorway G501 front f_x_bath0b    at x   0.2 shut: wall beside minus doorway  +1.6 dB; lanes over the limit: doorway 1.00, beside 1.00
+doorway G501 front f_x_closet2   at x   2.0 open: wall beside minus doorway  -2.5 dB; lanes over the limit: doorway 0.00, beside 0.00
+doorway G501 back  g_x_hall1     at x   4.4 shut: wall beside minus doorway  -0.0 dB; lanes over the limit: doorway 1.00, beside 1.00
+doorway G501 back  f_x_hall1     at x   4.0 open: wall beside minus doorway  -2.4 dB; lanes over the limit: doorway 1.00, beside 1.00
+doorway G501 back  f_x_hall2     at x  11.9 shut: wall beside minus doorway  -0.7 dB; lanes over the limit: doorway 1.00, beside 1.00
+doorway G501 back  f_x_bath0b    at x   0.2 shut: wall beside minus doorway  -1.2 dB; lanes over the limit: doorway 0.00, beside 0.00
+doorway G501 back  f_x_closet2   at x   2.0 open: wall beside minus doorway  +0.9 dB; lanes over the limit: doorway 1.00, beside 1.00
+doorway G502 front g_x_cross2    at x   9.1 shut: wall beside minus doorway  +3.1 dB; lanes over the limit: doorway 0.33, beside 0.90
+doorway G502 front g_x_cross2    at x  13.7 shut: wall beside minus doorway  -5.2 dB; lanes over the limit: doorway 1.00, beside 1.00
+doorway G502 front f_x_cross     at x   9.6 shut: wall beside minus doorway  +1.9 dB; lanes over the limit: doorway 0.12, beside 0.47
+doorway G502 front f_x_cross     at x  13.3 shut: wall beside minus doorway  +0.6 dB; lanes over the limit: doorway 0.22, beside 0.33
+doorway G502 back  f_x_cross     at x   9.6 shut: wall beside minus doorway  -3.8 dB; lanes over the limit: doorway 1.00, beside 0.74
+doorway G502 back  f_x_cross     at x  13.3 shut: wall beside minus doorway -19.0 dB; lanes over the limit: doorway 0.78, beside 0.17
+shut: 11 doorway views, median +0.0 dB, range -19.0 to +3.1, 0 of 11 at 6 dB or more
+open: 4 doorway views, median -0.8 dB, range -2.5 to +3.4, 0 of 4 at 6 dB or more
+level against the wall beside, by distance from the jamb (m, + is into the doorway): -0.75:-0.1 -0.60:-0.1 -0.45:+0.0 -0.30:+0.1 -0.15:+0.2 +0.00:+0.7 +0.15:+0.2 +0.30:+0.7
+map's own blur on a perfect wall end: -3 dB reached -0.10 m past the true end
+map's own blur on a perfect wall end: -6 dB reached +0.00 m past the true end
+map's own blur on a perfect wall end: -10 dB reached +0.10 m past the true end
+true wall ends with open space beyond and a loud wall (5 views), level against the wall by distance past the end: -0.4:-0.0 -0.2:-1.5 +0.0:-5.1 +0.2:-6.7 +0.4:-6.8 +0.6:-7.2 +0.8:-7.2 +1.0:-6.8 +1.2:-6.6 +1.4:-6.5

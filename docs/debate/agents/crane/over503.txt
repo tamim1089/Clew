@@ -1,0 +1,6 @@
+G503 front: type read solid, margin 0.89 dB (hollow 4.44, solid 3.55), limit -44.6 dB, face -1.8 dB
+G503 back: type read solid, margin 1.08 dB (hollow 4.63, solid 3.55), limit -44.6 dB, face -1.8 dB
+  street alone  shown 0.04 of 34.6 m, wrong 0.69 of 16.4 m, moved 1 m 0.00 | ground 0.00 of 14.4 m, upstairs 0.06 of 20.3 m
+  back alone    shown 0.32 of 34.6 m, wrong 0.45 of 23.4 m, moved 1 m 0.04 | ground 0.67 of 14.4 m, upstairs 0.08 of 20.3 m
+  BOTH          shown 0.36 of 34.6 m, wrong 0.52 of 37.3 m, moved 1 m 0.04 | ground 0.67 of 14.4 m, upstairs 0.14 of 20.3 m
+marks: shown 0.358 (0.30), wrong 0.520 (0.30), moved 1 m 0.043 (under 0.05): NOT MET

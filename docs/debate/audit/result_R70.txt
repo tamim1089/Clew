@@ -1,0 +1,1 @@
+P10.5.12 | RIGHT | Matched all four unions with over.txt, over503.txt and NIGHT 11:42; 1 of 4 passes the 0.30/0.30 mark; NIGHT 11:19-11:20 backs the doorway line; seedtest.txt shows all three settings fail (0.00, 0.00, 0.06). | None needed. Optional: say G505's back side is not in yet (street alone 0.18 shown, 0.30 wrong).

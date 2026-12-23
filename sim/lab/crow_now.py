@@ -1,5 +1,5 @@
 """Crow: three controls on the aimed G502 20 m scans with the frozen crane_far_v4 rule. Simulated, one house. Truth only scores.
-P10.3.8 tones shuffled per sweep (copies in RAM), P10.3.2 other houses' walls, P10.3.12 habit guess from G506-G540."""
+P10.3.8 tones shuffled per sweep (copies in RAM), P10.3.2 other houses' walls, P10.3.12 habit guess from G509-G540."""
 import sys, os, importlib, tempfile, shutil; sys.path[:0] = ["sim", "sim/lab"]
 os.environ.update(HARD="1", VILLA="G502", SIDE="west")
 import numpy as np, collections
@@ -40,7 +40,7 @@ else:
     rows, draws = [], []
     for q, M in got:
         u = q["u"]; hist = collections.Counter()
-        for n in range(506, 541):
+        for n in range(509, 541):
             for w in walls(f"G{n}", q["side"]):
                 for k in np.nonzero((u > w["a"]) & (u < w["b"]))[0]: hist[int(k), round(round(w["at"] / .2) * .2, 1)] += 1
         picks = []

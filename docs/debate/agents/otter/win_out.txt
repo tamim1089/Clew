@@ -1,0 +1,6 @@
+G502 west aim: garden depth 2.49 m, copy behind windows minus beside +11.2 dB (7 and 98 lanes)
+   true walls, same figure: 11.5 m -1.2
+G502 front aim: garden depth 1.82 m, copy behind windows minus beside +8.7 dB (49 and 91 lanes)
+   true walls, same figure: 5.7 m -16.5, 8.2 m -0.1, 10.6 m -2.4
+G501 front back10_over: garden depth 3.11 m, copy behind windows minus beside +0.7 dB (44 and 96 lanes)
+   true walls, same figure: 5.2 m +3.0, 6.4 m +8.5

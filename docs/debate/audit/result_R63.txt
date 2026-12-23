@@ -1,0 +1,2 @@
+P3.7.17 | RIGHT | Checked walls.md 13:13 and 13:30: -9.4/-18.6/-24.1 dB, spreads 6.3/4.3/6.5 match; 9.2/6.3=1.5, 5.5/6.5=0.8; cross6.py is a 2D field, G502 ground floor. | none needed; small: the G502 antenna distances are 1.6 to 3.3 m, and the 14:10 judge test (kept 0.15, limit 0.50) also closed it
+P5.5.11 | RIGHT | Recounted plans.csv small_door_hall: 27 yes, 1 no, 1 unread; read bee_habit_dots.py (5 of 12 vs 41 %) and villa_gen.py door placing (random). | none needed; small: it covers the ground floor small room only, upstairs bathrooms were not counted

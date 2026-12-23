@@ -16,6 +16,6 @@ for h in ("G501", "G502", "G504"):
     qa, qb = O.load(h, "front"), O.load(h, "back"); a, b = O.union([(qa, O.lines(qa))]), O.union([(qb, O.lines(qb))]); u = O.union([(qa, O.lines(qa)), (qb, O.lines(qb))])
     print(f"P4.5.3 {h} wall places seen from both faces (same limit): {(a[0] + b[0] - u[0]) * .1:.1f} of {u[1] * .1:.1f} m")
 for s in ("west", "front"):
-    d = np.load(f"results/neon/raw_hollow_G502_{s}_far20_pole_aim.npz"); t, r = d["tx"], d["rx"]; ax = 1 if s == "west" else 0
+    d = np.load(f"results/neon/raw_hollow_G502_{s}_far20_pole_aim.npz"); t, r = d["tx"], d["rx"]; ax = 0
     mid = np.round(np.c_[(t[:, ax] + r[:, ax]) / 2, (t[:, 2] + r[:, 2]) / 2] / .025).astype(int); close = np.abs(r[:, ax] - t[:, ax]) <= .1
     print(f"P3.7.19 G502 {s}: {len(mid)} pairs, {close.sum()} close; different midpoints (2.5 cm cells): all {len(set(map(tuple, mid)))}, close only {len(set(map(tuple, mid[close])))}")

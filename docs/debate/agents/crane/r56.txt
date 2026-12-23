@@ -9,5 +9,5 @@ P4.5.3 G501 agreeing back-side lines: 6.4 m, shown 0.10, wrong 0.31
 P4.5.3 G501 wall places seen from both faces (same limit): 1.7 of 41.0 m
 P4.5.3 G502 wall places seen from both faces (same limit): 4.4 of 23.7 m
 P4.5.3 G504 wall places seen from both faces (same limit): 0.0 of 37.4 m
-P3.7.19 G502 west: 2232 pairs, 2232 close; different midpoints (2.5 cm cells): all 3, close only 3
+P3.7.19 G502 west: 2232 pairs, 500 close; different midpoints (2.5 cm cells): all 948, close only 303
 P3.7.19 G502 front: 2836 pairs, 632 close; different midpoints (2.5 cm cells): all 1188, close only 378

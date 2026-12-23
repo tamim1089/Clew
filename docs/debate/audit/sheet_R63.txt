@@ -1,0 +1,11 @@
+# Sheet R63: 2 rows
+
+## P3.7.17
+Problem: Loss map through the house
+Answer (ruled out): A loss map from through-house sending failed its test on G502, doors shut: loss for 1, 2, 3 inner walls was -9.4, -18.6, -24.1 dB with spreads of 4.3 to 6.5 dB, 1.5 and 0.8 spreads apart where over 2 were needed (simulated, full field from above, one house). It needs no shared clock and two men could stand opposite, but is not in the plan. Tried with both units at the garden wall, about 2 to 3 m from the house, not from 20 m.
+Source named: evidence: docs/agents/2026-12-22/walls.md (METHOD 6, step 1, 13:13)
+
+## P5.5.11
+Problem: Bathroom doors on corridors
+Answer (solved): Decided by us as a default the owner can change: the small-room door habit is not used, because nothing yet supports drawing it. In 27 of 28 plans the small ground room or guest toilet opens off a hall. Our test (5 of 12 doors right against 41 % at random) cannot judge the habit: the made-up houses place doors at random.
+Source named: docs/debate/agents/bee/plans_habits.md

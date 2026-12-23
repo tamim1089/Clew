@@ -1,0 +1,41 @@
+# Sheet R62: 8 rows
+
+## P5.5.15
+Problem: Swing direction rules
+Answer (solved): Decided by us as a default the owner can change: swing direction is not used. In 5 Dubai government ground floors the kitchen, maid and majlis doors also swing into their room (by eye), so an inward swing does not mark a bedroom or bathroom, against the US source that says it often does.
+Source named: docs/debate/agents/gecko/desk.md; docs/debate/agents/mole/sources.md
+
+## P4.5.8
+Problem: False echoes that agree by chance
+Answer (solved): Some agreement is chance: 6.0, 5.5 and 0.0 m of line agree on G501, G502, G504 (limit 8 dB lower), of which 2.2, 0.0 and 0.0 m lie on no wall; with the back file moved 1 or 2 m, up to 3.3, 2.8 and 1.0 m still agree by chance (simulated, seen houses, over the garden wall).
+Source named: docs/debate/agents/crane/over.txt
+
+## P4.5.3
+Problem: Same wall seen from both faces
+Answer (solved): Few walls are seen from both faces: 1.7, 4.4 and 0.0 m of 41.0, 23.7 and 37.4 m on G501, G502, G504. Making them agree (limit 8 dB lower) leaves G501 0.09 shown, 0.37 wrong (front-side lines), G502 0.23, 0.00, G504 nothing (simulated, seen houses).
+Source named: docs/debate/agents/crane/r56.txt, docs/debate/agents/crane/over.txt
+
+## P5.5.11
+Problem: Bathroom doors on corridors
+Answer (solved): Decided by us as a default the owner can change: the small-room door habit is not used. Scored with true walls given (simulated best case), it put 5 of 12 doors right (42 %) against 41 % for a random place, with 7 false marks in 4 houses, although 27 of 28 small rooms open off a hall.
+Source named: docs/debate/agents/bee/plans_habits.md
+
+## P3.7.19
+Problem: Number of pairs that give new facts
+Answer (solved): Counting different sender-receiver midpoints (2.5 cm cells, a first-order count of new facts): G502 west 948 from all 2232 pairs, 303 from the 500 close ones; front 1188 from 2836, 378 from the 632 close ones (simulated wide row, not the two-antenna pole).
+Source named: docs/debate/agents/crane/r56.txt, docs/debate/agents/lynx/rows_runs.txt
+
+## P4.5.18
+Problem: Missing side
+Answer (solved): A side that cannot be scanned costs the walls only it shows: without the back 7.1, 5.7 and 9.7 m on G501, G502, G504; without the street 4.3, 3.3 and 0.0 m (simulated, seen houses, over the garden wall). The plan is to mark that side 'not seen'; this is not built.
+Source named: docs/debate/agents/crane/over.txt
+
+## P1.10.17
+Problem: If not, what is the highest honest number
+Answer (solved): 20 m inner walls, simulated. Street side at pole height, unseen houses: 18 % (24 % wrong), 0 %, 24 % (25 % wrong) on G501, G504, G505. Practice house G502: 42 % at 20 % wrong from there; with antennas over the garden wall, street plus back, 57 % at 18 % (back alone 43 % at 13 %).
+Source named: docs/debate/NIGHT.md (07:18, 07:21, 07:23); docs/debate/agents/crane/over.txt
+
+## P9.8.2
+Problem: Radar and laser scan of the outside
+Answer (solved): Use a tape or laser reading of wall-to-house distance. The same rule C with the radar's own depth instead: G505 unchanged (0.24 shown, 0.25 wrong), but G501 wrong rises 0.24 to 0.58, and G502 (own depth 1.25 m off) 0.40/0.17 to 0.29/0.67 shown/wrong (simulated, seen street scans).
+Source named: docs/debate/agents/crane/r56.txt, sim/lab/crane_r56.py

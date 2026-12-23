@@ -1,9 +1,7 @@
-habit houses 35
-   face is -10.6 dB against the mirror law: colour not trusted
+habit houses 32
 G501: rule shown 0.18, with own garden depth 0.19 | P9.8.2 own depth 3.16 m, tape 3.11 m | P9.10.24 wall places in copy strips 62/410 = 0.15 | P10.2.12 walls half shown 0/7, places 0.18 | P9.10.11 AUC echo 0.75, echo+habit 0.76, habit 0.73
-G502: rule shown 0.40, with own garden depth 0.30 | P9.8.2 own depth 3.07 m, tape 1.82 m | P9.10.24 wall places in copy strips 0/237 = 0.00 | P10.2.12 walls half shown 1/5, places 0.40 | P9.10.11 AUC echo 0.82, echo+habit 0.82, habit 0.68
-   face is -12.9 dB against the mirror law: colour not trusted
-G504: rule shown 0.00, with own garden depth 0.00 | P9.8.2 own depth 3.76 m, tape 3.70 m | P9.10.24 wall places in copy strips 0/374 = 0.00 | P10.2.12 walls half shown 0/8, places 0.00 | P9.10.11 AUC echo 0.68, echo+habit 0.69, habit 0.62
+G502: rule shown 0.40, with own garden depth 0.30 | P9.8.2 own depth 3.07 m, tape 1.82 m | P9.10.24 wall places in copy strips 0/237 = 0.00 | P10.2.12 walls half shown 1/5, places 0.40 | P9.10.11 AUC echo 0.82, echo+habit 0.83, habit 0.69
+G504: rule shown 0.00, with own garden depth 0.00 | P9.8.2 own depth 3.76 m, tape 3.70 m | P9.10.24 wall places in copy strips 0/374 = 0.00 | P10.2.12 walls half shown 0/8, places 0.00 | P9.10.11 AUC echo 0.68, echo+habit 0.69, habit 0.63
 G505: rule shown 0.24, with own garden depth 0.00 | P9.8.2 own depth 2.80 m, tape 2.92 m | P9.10.24 wall places in copy strips 12/312 = 0.04 | P10.2.12 walls half shown 1/4, places 0.24 | P9.10.11 AUC echo 0.64, echo+habit 0.73, habit 0.66
 P10.4.4 shown per house [0.18, 0.4, 0.0, 0.24], mean 0.20, 95 % 0.06 to 0.34
 P10.4.6 tape minus own depth per house [-0.01, 0.1, 0.0, 0.24]

@@ -1,0 +1,26 @@
+# Sheet R61: 5 rows
+
+## P2.1.8
+Problem: Neighbour house front
+Answer (solved): Answered: no, a neighbour house front cannot be counted on. In the G502 practice scene neighbours stand 4.2 to 5.9 m from three sides; across the street the garden wall is 13.8 m and the house front 16.9 m from our face, nearer than the 21.8 m stand (far scans removed them). So no side gives 20 m in that model unless the street house is assumed away.
+Source named: sim/villa_hard.py; docs/debate/mass/hex_sort.txt
+
+## P1.6.15
+Problem: Bits lost by keeping only the strength
+Answer (ruled out): 20 m, two pole rows (2.3 and 2.8 m): keeping phase can gain at most 1.5 dB against noise (calculated). On stored scans, adding the height rows with phase showed 0.23 of walls against 0.24 on G502 and nothing on G503 (simulated, wall rule). So no gain seen; clutter alone was not separated.
+Source named: this sum; docs/debate/agents/crane/wallrules.md
+
+## P9.5.16
+Problem: Water flow in the meter
+Answer (solved): Radar only in version one; meter data is not put on the picture. A water flow may mean someone used a tap or toilet, but it is weak alone because water use is sparse: usually little flow, now and then a spike (measured by others).
+Source named: docs/debate/mass/hex_sort.txt; https://escholarship.org/content/qt6rf7x5x9/qt6rf7x5x9.pdf
+
+## P3.7.17
+Problem: Loss map through the house
+Answer (ruled out): A loss map from through-house sending failed its test on G502, doors shut: loss for 1, 2, 3 inner walls was -9.4, -18.6, -24.1 dB with spreads of 4.3 to 6.5 dB, 1.5 and 0.8 spreads apart where over 2 were needed (simulated, full field from above, one house). It needs no shared clock and two men could stand opposite, but is not in the plan.
+Source named: evidence: docs/agents/2026-12-22/walls.md (METHOD 6, step 1, 13:13)
+
+## P5.1.12
+Problem: Front door
+Answer (solved): Decided by us as a default the owner can change: the front door is not drawn as a radar finding; an officer notes it by eye once someone can see it. The radar was not tried on this door from 20 m behind the 2 m garden wall. A 1.1 m steel door on its own echoes strongly (8 dB in our table, simulated), so this choice is not proof the radar misses it.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/mole/mole_things.txt
