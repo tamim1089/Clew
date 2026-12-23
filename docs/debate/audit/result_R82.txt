@@ -1,0 +1,4 @@
+P4.5.20 | RIGHT | reran claude_order_swap.py: ground 255 and up 174 lines, same both ways; NIGHT.md 12:44 and helpers.md 12:42 and 13:40 hold the old join's use of the truth and Astra's order example; shown for G503 only, as the answer says
+P8.9.13 | RIGHT | own sum: 110 x 0.000999 = 0.110, 20 log10(0.890) = -1.01 dB; dropped sum under 0.109 keeps within 1 dB (limit 0.1087)
+P11.2.20 | RIGHT | app/live.html lines 310 and 292 hold both quoted lines word for word; what_the_screen_may_say.md: the screen must not show a room as empty
+P5.11.6 | TOO STRONG | own sum: 0.21/0.99 = 21 %, 0.81/1.59 = 51 %; things_score.py lines 362 to 376 has two tests, not one. Corrected: Our furniture scorer doesn't use 50 % overlap; it asks for the box middle within 0.4 m, or in a second count the near face within 0.4 m of the footprint. Against the middle test, the 50 % rule is stricter for equal squares under about 1.2 m moved along one side (calculated).

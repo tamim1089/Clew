@@ -1,0 +1,59 @@
+## P11.8.11
+Drone permit
+Answer (solved): UAE civil aviation: an organisation needs an operator authorisation, a permission for each flight in a red zone, and security clearance if the drone records. The page says nothing about police exemption.
+Source named: https://www.gcaa.gov.ae/en/uas-registration
+
+## P11.9.3
+Antennas
+Answer (solved): The current list has 4 Sevskiy AN220207-001 antennas, one to send and one to listen per man, USD 224.96 with shipping (data sheet 8 to 11 dBi above 1.5 GHz; shop price, nothing bought or bench tested).
+Source named: docs/hardware.md
+
+## P10.5.12
+Show the worst case
+Answer (solved): 20 m, two men, rule C, shown/wrong: G501 0.32/0.38, G502 0.57/0.18, G503 0.36/0.52, G504 0.26/0.23 (simulated, seen houses). G503 is worst by wrong lines, G504 by walls shown; 1 of 4 meets 0.30/0.30. The merge uses the true wall, so it is a little kind.
+Source named: docs/debate/NIGHT.md
+
+## P10.2.16
+Same house counted many times
+Answer (solved): The stored people runs hold 324 people at only 32 distinct places on 4 villa floors. By place, the 109 standing trials weigh about 54 independent ones (calculated, echo strength standing in for being found).
+Source named: -
+
+## P11.9.18
+Price per set
+Answer (solved): Listed parts: about USD 1,645 now and USD 798 plus AED 805 later, before VAT, duties, some shipping and unpriced items such as long cables and a second computer. A full price per set is therefore higher.
+Source named: docs/hardware.md
+
+## P10.5.7
+What does theory allow
+Answer (solved): Near 4.7 cm in depth (3.2 GHz of band), 8.4 cm sideways at 27 m after a 15 m walk. Noise allows 3 inner walls at 25 mW (39 dB over, far wall); at 1 microwatt 2 (15 dB), not 3 (-5 dB). Clutter not in the sum (calculated, 20 m; 3 dB less if the outer wall takes 27 dB, not 24).
+Source named: sim/lab/fox_far_rows.py
+
+## P10.8.6
+Sleep on battery
+Answer (solved): On battery the laptop sleeps after 15 idle minutes and once lost 19:33 to 22:07 of fetching; the charger was seen plugged in at 22:58 on 22 December. Keep it plugged in.
+Source named: OPEN.md
+
+## P10.5.18
+What does it cost
+Answer (solved): 20 m list: about USD 1,645 now, USD 798 plus AED 805 later (shop prices, nothing bought, not all items priced). Hand units on sale cost USD 6,000 to 47,500 in NIJ's 2012 survey (measured by others).
+Source named: https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf
+
+## P9.9.14
+Works with foam cladding
+Answer (solved): A plain 200 mm foam layer costs about 0.4 dB there and back (calculated, permittivity 1.1 assumed). Aluminium foil facing costs about 116 dB once at 1.6 GHz (calculated): mark it as cannot see. Foam and block stacked were not run.
+Source named: -
+
+## P10.4.10
+Loss of a test after one look
+Answer (solved): Reusing a test set to change a method, with no guard, can overfit it (Dwork and others, who give methods for safe reuse). We use none of them, so a test house counts for one look only.
+Source named: -
+
+## P9.8.8
+Radar and plan
+Answer (ruled out): The radar is not checked against a house plan, because no plan is used. The owner, 23 December, on house drawings: "for the drawing no need".
+Source named: ROUND.md
+
+## P10.2.17
+Small number of doors
+Answer (solved): G501 to G540 have 249 open inner doorways, clustered by villa; even 249 independent ones with no miss show only 98.8 % at 95 % confidence, and 99 % needs about 298 (calculated). G501 to G505 have only 22, 11 on the ground floor.
+Source named: sim/lab/otter_fix.py (docs/debate/agents/otter/fix_out.txt); docs/debate/audit/repair_B.txt count

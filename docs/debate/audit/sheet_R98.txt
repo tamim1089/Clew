@@ -1,0 +1,29 @@
+## P5.5.14
+Fire rules for exits
+Answer (ruled out): Fire rules cannot tell us where doors are inside a villa: a text search of the UAE Fire and Life Safety Code (2011 edition) for villa, dwelling and one-and-two family finds no rule on inside door places. It lets a dwelling have a single exit straight to street or yard (chapter 3, 12.1, apartment buildings).
+Source named: https://fire-matrix.org/wp-content/uploads/2021/12/UAE-FIRE-CODE-EN.pdf
+
+## P4.3.9
+Line that runs through the whole house
+Answer (ruled out): 20 m, frozen reader with the garden-wall strip dropped: 36 drawn lines on the street side of G501, G502, G505 and the west side of G502 are at most 4.1 m long, so none runs through the house (simulated, seen houses; G504 drew nothing; other sides not counted).
+Source named: sim/lab/ant_wave2.py
+
+## P8.2.1
+Flat facet returned a mirror echo at any size
+Answer (ruled out): The flat-piece mirror fault is not gone: a 0.2 m square plate comes out 25.9 dB too strong at 22 m, and 8 dB too strong in the earlier plate test (both simulated). Echoes of small flat things in the scans cannot be trusted.
+Source named: results/neon/seal_card.txt; docs/handover/parts/simulator_and_realism.md
+
+## P5.1.16
+Curtain instead of a door
+Answer (solved): A 2 mm cloth curtain with permittivity 2 assumed echoes -23 dB, 17 dB under a block wall, and lets nearly all through (calculated, flat sheet). So radar should read a curtained doorway like an open one, which is right for a way through; it can't report the curtain.
+Source named: docs/debate/agents/mole/mole_things.txt:68
+
+## P8.2.15
+Two looks that cannot be subtracted
+Answer (solved): Two looks to be subtracted must be traced in one batch: two separate runs of the same scene with the same seed find other paths, up to 100 % change on single antennas (simulated, not repaired). Whether two changed houses can share one batch has not been shown.
+Source named: docs/handover/parts/simulator_and_realism.md
+
+## P5.2.20
+State we cannot tell, shown as unknown
+Answer (solved): The live screen does this: every line is labelled "wall or door, open or shut", and it says that from 2.3 to 2.8 m a door, open or shut, is drawn as wall. It reports no door state.
+Source named: app/live.html:57,293-294

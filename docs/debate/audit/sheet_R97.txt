@@ -1,0 +1,44 @@
+## P3.9.20
+What happens when one unit fails
+Answer (solved): Walls, 20 m, G501 to G504 seen: two men show 36 % with 38 % of drawn line wrong; one left shows 11 % (50 % wrong) from the street or 27 % (32 % wrong) from the back (simulated, strict count). On the practice screen parts turn red after 60 s and it says that unit "must walk again". People are not settled at 20 m.
+Source named: docs/debate/agents/otter/recount.md
+
+## P11.7.14
+Print
+Answer (solved): app/live.html prints to a 2-page PDF; in grey, old marks stay darker than "not looked at". Faults: the key and small map land on page 2 and the map's letters are stretched. Screen: simulated G502. No paper print was tried.
+Source named: sim/lab/heron_wave2.sh
+
+## P3.10.11
+Same places for people and walls
+Answer (solved): The spots may be shared but one pass cannot serve both: a wall stop is 0.5 s, the people stop we plan is 120 s, 240 times longer, and movement could be taken out of the echoes only up to about 1 mm (simulated, made-up house, near range). So people need separate still listening; the stop length needed is not measured.
+Source named: docs/handover/parts/people.md:127, docs/debate/agents/lynx/batch_out.txt:2
+
+## P4.2.8
+Error of the outline
+Answer (solved): 20 m, seen G502: a typed wall distance 5 cm off, or 20 cm short, leaves the score unchanged. 20 cm long raises the wrong share of drawn line from 21 to 49 % west and 23 to 67 % front, with the same wall shown (simulated, one house).
+Source named: docs/debate/agents/lynx/redo_runs.txt
+
+## P11.1.2
+Second officer with the radar
+Answer (solved): On stored 20 m scans a second man adds walls. Strict shown/wrong, two men against street man: G501 0.25/0.38 vs 0.14/0.48, G502 0.55/0.21 vs 0.32/0.16, G503 0.45/0.47 vs 0.04/0.69, G504 0.26/0.32 vs nothing drawn (simulated, seen houses). Only G502 reaches 0.30/0.30. Time saved was not tested.
+Source named: docs/debate/agents/otter/recount.md
+
+## P4.2.20
+Tolerance used in the score
+Answer (solved): The far scorer counts a wall as shown within 0.20 m and a drawn line as wrong beyond 0.30 m (our code). Our default on file, which the owner can change, says 0.35 m with 0.2 m printed beside it; the far scores do not follow that yet.
+Source named: sim/lab/crane_far_c.py
+
+## P3.10.1
+Map of what is still unknown
+Answer (solved): The practice screen has a map of the unknown: "nothing seen here, not proof it is empty", "not looked at: a wall here would be missed", "not searched", red for old parts, and "People: not looked for. Someone may be here." (our code, simulated house). Whether officers read it right is not tested.
+Source named: app/live.html
+
+## P11.5.14
+Alarm sounds in the dark
+Answer (solved): The tool makes no alarm: app/live.html and app/villa.html hold no sound or vibration code, so nothing can ring in the dark. Whether the lit screen can be seen from the house was not tested.
+Source named: app/live.html
+
+## P11.7.12
+Laptop in the car
+Answer (solved): In a 1440 x 900 pixel window the page is 916 pixels tall, so it scrolls by 16 pixels (rendered in headless Chrome, simulated G502). A laptop with browser bars leaves less height; no real laptop or car was tried.
+Source named: sim/lab/heron_wave2.sh

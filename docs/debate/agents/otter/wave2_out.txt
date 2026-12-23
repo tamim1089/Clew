@@ -1,0 +1,9 @@
+P2.4.19 strongest sidelobe at 0.2 m or more from the echo, out to 9 m: -59 dB
+P2.4.19 strongest sidelobe at 0.3 m or more from the echo, out to 9 m: -67 dB
+P2.4.19 strongest sidelobe at 0.6 m or more from the echo, out to 9 m: -85 dB
+P2.4.19 strongest sidelobe at 1.2 m or more from the echo, out to 9 m: -103 dB
+P2.5.3 antenna 2.3 m: garden wall copy reads 2.49 m behind the face; blanked strip ends at 2.74 m
+P2.5.3 antenna 2.8 m: garden wall copy reads 2.50 m behind the face; blanked strip ends at 2.74 m
+P2.5.3 antenna 4.1 m: garden wall copy reads 2.58 m behind the face; blanked strip ends at 2.74 m
+P2.5.3 antenna 4.5 m: garden wall copy reads 2.62 m behind the face; blanked strip ends at 2.74 m
+P2.5.3 antenna 6.0 m: garden wall copy reads 2.81 m behind the face; blanked strip ends at 2.74 m

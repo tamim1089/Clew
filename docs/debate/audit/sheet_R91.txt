@@ -1,0 +1,64 @@
+## P7.9.1
+Measured wall
+Answer (solved): No wall may be called measured: everything is simulated and no real wall has been measured. On the first unseen house 0.27 of drawn wall length was wrong (two men, 20 m, simulated).
+Source named: docs/what_the_screen_may_say.md
+
+## P4.8.11
+Shortest description that explains the echoes
+Answer (ruled out): Picking a whole plan does not give a new house's walls. With the true plan left out, the best of 1,000 gets 6.7 of 28.1 m right and 32.1 m wrong from the west, 9.7 right and 32.3 wrong from the street (20 m, simulated, G502).
+Source named: docs/debate/agents/bee/aim_rerun.txt
+
+## P5.1.10
+Steel doors
+Answer (ruled out): A bright-stretch rule cannot find a shut steel door from over the garden wall: it is at most 2.7 dB louder than block wall at rows 2.46 to 3.57 m (calculated, flat leaf, 27 m), and 1 in 10 blank wall lanes is already 6 dB or more above its wall's median (simulated, G501 to G505).
+Source named: sim/lab/mole_wave2.py (docs/debate/agents/mole/wave2_out.txt)
+
+## P5.3.7
+Difference between low row and a row above the door
+Answer (ruled out): The difference between the upper and lower row does not find shut doorways from 20 m: 0.31 pooled (0.50 is a coin), per house 0.29, 0.71, 0.17, 0.36, 0.36; seen houses G501 to G505, both rows above the 2.1 m door head, depth from the plan (simulated). The earlier 0.87 on G502 did not carry over.
+Source named: sim/lab/mole_wave2.py (docs/debate/agents/mole/wave2_out.txt)
+
+## P7.1.20
+Setback from the plot line
+Answer (solved): The setback is not used. The wall scorer takes the antenna-to-house distance stored with the scan and refines it from the house face echo, within 0.45 m of depth (fact in our code, simulated scans). On a real site that distance must be measured; this was not tried.
+Source named: sim/lab/crane_far_score.py
+
+## P4.8.12
+Several possible plans at once
+Answer (ruled out): Voting over many plans, weighted by the radar, gets 3.5, 0.0, 0.0 and 4.0 m right of 10 m drawn on G501, G502, G504, G505, true plan left out (20 m, street side, simulated).
+Source named: docs/debate/agents/bee/vote20.txt
+
+## P4.7.15
+Pole or drone height
+Answer (solved): 4.1 m reaches the upstairs walls: unseen G901 0.48 shown, 0.20 wrong (20 m, two men, simulated; mark 0.30 and 0.30). A 4.1 m mast, no drone.
+Source named: results/oneside/r901_unseen.txt
+
+## P5.2.12
+Sliding door half way
+Answer (ruled out): From over the garden wall a half open slider does not show: the open half and the glass half differ at most 3.8 dB at rows 2.46 to 3.57 m (calculated, flat, 27 m), inside the -9 to +6 dB spread of blank wall lanes (simulated, G501 to G505).
+Source named: sim/lab/mole_wave2.py (docs/debate/agents/mole/wave2_out.txt)
+
+## P4.3.3
+Wall cut at a doorway
+Answer (ruled out): 20 m: the doorway does not show as a cut. Median level against the wall beside is 0.0 dB shut, -0.8 dB open, and none of 15 views reaches the 6 dB mark (simulated, seen G501, G502).
+Source named: docs/debate/NIGHT.md
+
+## P5.1.5
+Sliding doors
+Answer (ruled out): From over the garden wall a shut glass slider cannot be told from wall or metal: it is within 1.8 dB of block wall and within 1.9 dB of a steel leaf at rows 2.46 to 3.57 m (calculated, flat leaves, 27 m), while blank wall lanes spread -9 to +6 dB (simulated, G501 to G505).
+Source named: sim/lab/mole_wave2.py (docs/debate/agents/mole/wave2_out.txt)
+
+## P5.3.1
+Gap in the wall echo
+Answer (ruled out): From 20 m over the garden wall a gap is too weak: an open doorway differs 0.6 to 2.0 dB from whole wall at rows 2.46 to 3.57 m (calculated, flat wall, 27 m), while blank wall lanes spread -9 to +6 dB (10th to 90th percentile; simulated, seen houses G501 to G505). Low rows through the wall untried.
+Source named: sim/lab/mole_wave2.py (docs/debate/agents/mole/wave2_out.txt)
+
+## P5.3.17
+Threshold strip on the floor
+Answer (ruled out): A floor threshold is no mark from 20 m: a 13 mm metal strip echoes 23 to 31 dB under block wall at antenna heights 2.46 to 3.57 m (calculated, flat face, 27 m, no noise), far below the -9 dB that 9 in 10 blank wall lanes stay above (simulated, G501 to G505).
+Source named: sim/lab/mole_wave2.py (docs/debate/agents/mole/wave2_out.txt)
+
+## P7.8.1
+Walls and doors
+Answer (ruled out): 20 m, upstairs, 4.1 m row: a blind doorway-gap finder (a dip of 6 dB or more in a drawn line) found 0 of 4 doorways with 5 of 5 marks wrong on the unseen house G901, and 4 of 10 with 10 of 14 wrong on two seen houses (simulated). So it gives no jambs to support walls. Other gap rules were not tried blind.
+Source named: results/oneside/r901_unseen.txt

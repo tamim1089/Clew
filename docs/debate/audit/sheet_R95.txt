@@ -1,0 +1,19 @@
+## P6.9.19
+Two marks for one person
+Answer (ruled out): Dropping a mark near one 20 times stronger is no safe way to remove doubles: among people the radar did find on G501 it would delete the weaker of two put side by side in 31 % of pairs, 5 to 40 % in three sets (simulated, near range, short-range shadows not modelled).
+Source named: docs/debate/agents/wolf/near.out; sim/lab/wolf_near.py
+
+## P1.6.20
+Information that repeats and adds nothing
+Answer (solved): Most of one side's data repeats: 99 % of its energy sits in 3 to 13 patterns (singular values) out of 158, 316 or 401 possible, and at most 148 stand over an assumed 1 microwatt noise (simulated, 20 m, seen G501 to G505). Energy is not the same as facts about inner walls.
+Source named: sim/lab/fox_wave2.py
+
+## P10.5.5
+Why this frequency
+Answer (solved): 1.6 to 4.8 GHz resolves 4.7 cm in depth, 0.5 to 1.5 GHz only 15 cm (calculated). Low waves gain only about 3 dB net (calculated), and the first low scan from the street, seen house G503, showed 0.12 of walls with 0.61 of lines wrong (simulated), so it failed that look.
+Source named: docs/debate/NIGHT.md
+
+## P1.3.11
+Inner block walls, each crossed twice
+Answer (solved): A 20 cm hollow block wall costs 11 to 15 dB one way from 1 to 5 GHz (measured by others, little data from 2 to 3 GHz), so 22 to 30 dB crossed twice. A 13 cm plastered inner block costs about 10 dB one way, 20 dB crossed twice (calculated, straight on, dry).
+Source named: docs/research/one-side/A_hardware.md; docs/debate/agents/fox/pile1_out.txt

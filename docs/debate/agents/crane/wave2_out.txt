@@ -1,0 +1,22 @@
+raw_hollow_G501_back_far20_pole_back10_over.npz G501 104 lines
+raw_hollow_G501_front_far20_pole_back10_over.npz G501 128 lines
+raw_hollow_G502_back_far20_pole_back10_over.npz G502 112 lines
+raw_hollow_G502_front_far20_pole_back10_over.npz G502 92 lines
+raw_hollow_G503_back_far20_pole_back10_over.npz G503 240 lines
+raw_hollow_G503_front_far20_pole_back10_over.npz G503 238 lines
+raw_hollow_G504_back_far20_pole_back10_over.npz G504 144 lines
+raw_hollow_G504_front_far20_pole_back10_over.npz G504 0 lines
+raw_hollow_G505_front_far20_pole_back10_over.npz G505 81 lines
+bed: a line on its face in 0/163 = 0.00 of places; 0.6 m aside 0/286 = 0.00
+cabinet: a line on its face in 0/130 = 0.00 of places; 0.6 m aside 9/277 = 0.03
+car: a line on its face in 0/405 = 0.00 of places; 0.6 m aside 0/810 = 0.00
+chair: a line on its face in 0/72 = 0.00 of places; 0.6 m aside 0/128 = 0.00
+door: a line on its face in 0/131 = 0.00 of places; 0.6 m aside 8/848 = 0.01
+gate: a line on its face in 0/478 = 0.00 of places; 0.6 m aside 0/956 = 0.00
+kitchen: a line on its face in 0/154 = 0.00 of places; 0.6 m aside 5/438 = 0.01
+metal: a line on its face in 1/153 = 0.01 of places; 0.6 m aside 0/413 = 0.00
+sofa: a line on its face in 0/265 = 0.00 of places; 0.6 m aside 14/608 = 0.02
+table: a line on its face in 5/248 = 0.02 of places; 0.6 m aside 10/454 = 0.02
+unit: a line on its face in 0/178 = 0.00 of places; 0.6 m aside 0/356 = 0.00
+wardrobe: a line on its face in 0/40 = 0.00 of places; 0.6 m aside 0/160 = 0.00
+two walls 0.15 to 1.7 m apart: 430 places, both shown 0.00, at least one 0.25

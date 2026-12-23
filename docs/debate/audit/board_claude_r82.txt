@@ -1,0 +1,1 @@
+P5.11.6 | solved | Our furniture scorer doesn't use 50 % overlap; it asks for the box middle within 0.4 m or, in a second count, the near face within 0.4 m. Against the middle test the 50 % rule (shared area over the area of both together) is stricter for equal squares under about 1.2 m moved along one side (calculated). | sim/lab/things_score.py; sim/lab/claude_check_astra25.py

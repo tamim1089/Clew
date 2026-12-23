@@ -1,0 +1,6 @@
+P10.5.18 | WRONG | NIJ PDF opened: 6,000, 9,000, 47,500 (table 4-1) and uncertified SuperVision 1600 just under 100,000 are right. USD 1,645, 798 and AED 805 are not in that source; they are in docs/hardware.md:26 and :41. Fix: same answer, add docs/hardware.md as source and say "before shipping and duty".
+P1.1.16 | RIGHT | fox_geometry.py redone: 16.3+1.2=17.5, 2x5.8+1.2=12.8, otter 8.5+1.2=9.7. Even concrete walls, not hollow, as "smooth, lossless" says.
+P10.5.7 | RIGHT | fox_far_rows.py run: 15 and 39 dB with its 24 dB wall, so 12 and 36 with 27. c/2B=4.7 cm, lambda R/2L=8.4 cm (cell sizes are not printed by the script).
+P4.10.7 | RIGHT | strip_out.txt: 92.9 of 129.8 m at g or 2g (chance 13.5); NIGHT 12:27: 0.431/0.653 kept, 0.380/0.364 dropped; recount.md strict 0.356/0.382. "Repeats" rests on the depth match.
+Counts: RIGHT 3, WRONG 1, others 0.
+META: a source list should name the file that holds every number, not only the outside link.

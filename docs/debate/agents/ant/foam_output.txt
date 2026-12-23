@@ -1,0 +1,12 @@
+concrete 5.0, foam 1.05: passage 1.6-4.8 GHz +0.0 dB, by band [ 0.   0.7 -0.4  0.4], worst tone 14.9 dB
+concrete 5.0, foam 1.05: echo    1.6-4.8 GHz -0.1 dB, by band [-0.  -0.  -0.2 -0.3], worst tone 2.5 dB
+concrete 5.0, foam 1.1: passage 1.6-4.8 GHz +0.0 dB, by band [ 0.1  1.5 -0.9  0.9], worst tone 14.5 dB
+concrete 5.0, foam 1.1: echo    1.6-4.8 GHz -0.2 dB, by band [-0.1 -0.1 -0.4 -0.6], worst tone 4.4 dB
+concrete 5.0, foam 1.5: passage 1.6-4.8 GHz -0.8 dB, by band [-0.8  5.  -6.   0.8], worst tone 20.5 dB
+concrete 5.0, foam 1.5: echo    1.6-4.8 GHz -0.4 dB, by band [-1.4 -0.8  0.3 -0.2], worst tone 8.8 dB
+concrete 6.0, foam 1.05: passage 1.6-4.8 GHz +0.1 dB, by band [ 0.2 -0.6  0.4  0. ], worst tone 5.1 dB
+concrete 6.0, foam 1.05: echo    1.6-4.8 GHz -0.0 dB, by band [-0.  -0.1 -0.1 -0. ], worst tone 1.4 dB
+concrete 6.0, foam 1.1: passage 1.6-4.8 GHz +0.3 dB, by band [ 0.4 -0.8  0.7 -0.2], worst tone 7.1 dB
+concrete 6.0, foam 1.1: echo    1.6-4.8 GHz -0.1 dB, by band [-0.  -0.2 -0.1  0. ], worst tone 2.3 dB
+concrete 6.0, foam 1.5: passage 1.6-4.8 GHz +0.7 dB, by band [ 1.4 -1.3 -0.2  1.5], worst tone 20.2 dB
+concrete 6.0, foam 1.5: echo    1.6-4.8 GHz -0.2 dB, by band [-0.4 -0.4  0.9 -0.3], worst tone 4.3 dB

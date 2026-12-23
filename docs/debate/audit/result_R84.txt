@@ -1,0 +1,12 @@
+P11.8.11 | OWN | I repaired this row (list C); not judged.
+P11.9.3 | RIGHT | hardware.md:32: 4 x 48.99 + 29 = 224.96; one to send and one to listen per man, 8 to 11 dBi matches.
+P10.5.12 | TOO STRONG | numbers match NIGHT.md 11:42 and recount.md, but the worst case leaves out the unseen houses; and "G504 worst by shown" flips in the strict count (G501 0.25). Corrected: From 20 m the worst is on unseen houses: 18, 0 and 24 percent of wall shown on 22 December (simulated, commit f5e065c); on seen houses, strict count, G503 has most wrong (0.47) and G501 least shown (0.25).
+P10.2.16 | RIGHT | ran sim/lab/crow_stats.py: 324 people, 32 places, 4 villa floors, 109 standing trials worth 54. Source to name: sim/lab/crow_stats.py.
+P11.9.18 | OWN | I repaired this row (list C); not judged.
+P10.5.7 | TOO STRONG | fox_far_rows.py leaves out the garden wall and takes 24 dB where its header says 27. With 27 and 21.8 dB of garden wall (calculated): Cells 4.7 cm in depth, 8.4 cm sideways at 27 m; at 1 microwatt the far wall is 10 dB over noise behind 1 inner wall and -10 behind 2; at 25 mW 14 dB behind 3; clutter left out.
+P10.8.6 | RIGHT | OPEN.md:8 has 15 idle minutes, 19:33 to 22:07, charger seen 22:58. Note: OPEN.md:16 records a second loss on 23 December.
+P10.5.18 | OWN | I repaired this row (list C); not judged.
+P9.9.14 | TOO STRONG | materials_output.txt: foil 115.6 dB at 1.6 GHz, foam 0.2 dB once, both match. "Foam and block stacked were not run" is wrong: thermal block with foam inside was run (items P8.4.4). Corrected: A plain 200 mm foam layer costs about 0.4 dB there and back and foil facing about 116 dB once at 1.6 GHz (calculated); foam cladding on the outside of a block wall was not run.
+P10.4.10 | RIGHT | arXiv 1506.02629 abstract opened: reuse of a test set overfits, and the authors give a method for safe reuse. Source to name on the row.
+P9.8.8 | RIGHT | quote checked letter for letter in docs/debate/NIGHT.md:225 and mass/BRIEF.md:17. Fix the source: blueprints/ROUND.md does not hold the quote (its line 32 still allows a plan track).
+P10.2.17 | RIGHT | 0.05^(1/249) = 0.988 and ln(0.05)/ln(0.99) = 298 redone; 249, 22 and 11 taken from the repair_B.txt count, not recounted by me.

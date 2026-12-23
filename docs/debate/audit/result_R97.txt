@@ -1,0 +1,11 @@
+P3.9.20 | RIGHT | recount.md strict row: 0.356/0.382, street 0.109/0.495, back 0.274/0.324; app/live.html lines 71 and 163 hold the 60 s and "must walk again" |
+P11.7.14 | RIGHT | ran heron_wave2.sh and looked at both grey pages: 2 pages, key and small map on page 2, letters stretched |
+P3.10.11 | TOO STRONG | people.md 127 and lynx batch_out.txt match; 120 s is a planned stop, the needed length is not measured, so it does not show one pass cannot serve both | The spots may be shared, but today's 0.5 s wall stop is not the planned 120 s people stop (240 times longer); whether one pass can serve both is open until the needed stop is measured (simulated).
+P4.2.8 | RIGHT | redo_runs.txt: outline +5 and -20 cm unchanged, +20 cm gives 0.49 and 0.67 wrong from 0.21 and 0.23, shown the same |
+P11.1.2 | RIGHT | recount.md strict rows match for all four houses |
+P4.2.20 | TOO STRONG | crane_far_c.py holds only 0.20 and 0.30 m; 0.35 m is in mass/hex_sort.txt; test_protocol_99.md says 0.25 m, which the answer leaves out | The far scorer uses 0.20 m shown and 0.30 m wrong; the test protocol says 0.25 m and our changeable default says 0.35 m, so the tolerance is not yet one number.
+P3.10.1 | RIGHT | the four quotes match app/live.html letter for letter (lines 292, 298, 299, 310) |
+P11.5.14 | RIGHT | searched live.html and villa.html for audio, vibrate, beep, speech, notification, sound: none |
+P11.7.12 | WRONG | ran heron_wave2.sh on the current page (app/live.html changed 13:44): it prints H=840, view 1440x813, not 916 | In headless Chrome with a 1440 x 900 window (view 1440 x 813) the current page is 840 px tall, so it scrolls by 27 px; no real laptop or car was tried.
+COUNTS: RIGHT 6, WRONG 1, TOO STRONG 2, NOT ANSWERED 0, CANNOT SAY 0, OWN 0
+META: I took for granted that a measured screen number stays true; rerun it whenever the page file is newer than the answer.

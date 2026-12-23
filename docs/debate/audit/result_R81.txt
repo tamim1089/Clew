@@ -1,0 +1,13 @@
+P8.9.13 | TOO STRONG | redid: 110 x 0.000999 = 0.110 gives -1.01 dB; 1 - 10^(-1/20) = 0.109 | Corrected: a fixed cut at 60 dB under the strongest path can move an echo by 1 dB (110 paths, worst phase); to stay within 1 dB, the dropped sizes must sum to under 0.109 of what is kept. The 1 dB limit has to be said.
+P5.11.6 | TOO STRONG | redid: at 0.39 m the shared area is 35 % (0.6 m square) and 68 % (1.2 m); 21 % and 51 % are intersection over union; things_score.py:375 and furniture.py:52 use 0.4 m | Corrected: say "intersection over union" for 21 % and 51 %; by shared area the 50 % rule is stricter only under about 0.8 m.
+P1.6.1 | RIGHT | redid: c/(2 x 8 MHz) = 18.74 m, /401 = 4.67 cm, 15 m holds 321 cells | none
+P11.2.20 | WRONG | searched app/live.html: "Someone may be anywhere" is not in it; it has "Nothing has been searched. Anyone may be anywhere." (line 160, only before any walk), "Someone may be on any floor." and "Someone may be here." | Corrected: quote "Someone may be on any floor" in place of "Someone may be anywhere"; the rest holds.
+P4.2.6 | RIGHT | redid 20 cm x (sqrt 5.24 - sqrt 3.5) = 8.4 cm and 25.8 - 21.4 = 4.4 cm; the 21.4 is in lynx P4.2.1, not in the named script | none
+P1.6.19 | RIGHT | redid lambda/(4 sin): 3.94, 2.62, 6.75, 4.5 cm; assumes no antenna beam, "direct path" | none
+P4.5.20 | TOO STRONG | ran claude_order_swap.py (G503 ground and up: True); redid the three-line order example by hand; NIGHT.md 12:44 drops the old count because it keeps the line nearer the TRUE wall, not for order | Corrected: the frozen join gave the same lines either way on G503; the older one depended on order and also used the true wall to merge, which is why the strict count replaced it.
+P9.5.9 | TOO STRONG | redid: 1.79 pT (10 m) and 0.37 pT (2 m); opened WHO sheet: 0.07 uT is the average field INSIDE European homes; a lone 1 A wire with no return beside it gives about 9,000 pT at 22 m | Corrected: a paired 1 A run gives under 2 pT at 22 m, far below ordinary mains fields, so it is unlikely to be mappable; the background at our stand-off was not measured, and unpaired currents are much stronger.
+P2.1.3 | RIGHT | redid sqrt(20^2 + 2.8^2) = 20.20 m, 1.6 to 2.3 m before the faces | none
+P1.9.11 | RIGHT | redid 2 sqrt(R lambda / 2): 2.0, 2.5, 1.7, 2.0 m | none
+P10.4.1 | RIGHT | redid 0.99^299 = 0.0495; 473 with one; ln 0.05 / ln 0.995 = 598; assumes houses independent | none
+P11.5.3 | RIGHT | app/live.html: one view button (#man), one summary, one Close; no radio or limit control | none
+P2.4.5 | RIGHT | redid 0.18 m and 0.60 m; rule in crane_far_v4.py draws nothing under 1.2 m behind the face | none

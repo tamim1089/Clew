@@ -1,0 +1,9 @@
+P5.2.5 | RIGHT | wave2_out.txt: pooled 0.34 low row, 0.46 high row, heights 2.46 to 3.64 m; 24 doorways recounted from villa.py (5+2+6+6+5). The 18 shut / 6 open split is not printed by the script and I did not check it.
+P2.3.10 | TOO STRONG | 0.67 m and the 1.2 m blank match (sqrt(22.08^2+5.5^2)-22.08 = 0.67), but only the direct echo was checked; parapet paths with ground bounces land 1.34 to 2.08 m deep from 2.3 m (items P1.4.9), past the blank. Corrected (test): From 20 m the direct roof edge echo reads 0.67 m behind the face and is blanked; its ground-bounce copies land past 1.2 m and their level is not computed.
+P4.7.15 | RIGHT | r901_unseen.txt: upstairs 0.48 shown, 0.20 wrong; raven_house.py uses the 4.1 m row alone upstairs; one unseen house, as the answer says.
+P7.8.19 | RIGHT | r901_unseen.txt: house 0.27 wrong, ground 0.33, upstairs 0.20; no window or stair score in it.
+P2.2.18 | TOO STRONG | ran neon_p2_sums.py: ground cat -39.6 dB (behind the wall), wall cat -18.5 focused at depth 1.82 m; raven_reader.py masks only 2.08 +-0.25 m (1.83 to 2.33) and the 1.2 m blank does not reach 1.82. Corrected: A ground cat copies at about -40 dB, under the line; a cat on the garden wall copies at about -19 dB at 1.82 m, which the frozen blank is not shown to remove (calculated, G502).
+P7.9.1 | RIGHT | what_the_screen_may_say.md:5 says no real wall has been measured; r901 house wrong 0.27.
+P5.3.7 | RIGHT | wave2_out.txt: 0.31 pooled; per house 0.29, 0.71, 0.17, 0.36, 0.36; the 0.87 is in mole/last_out.txt:10.
+P4.3.3 | RIGHT | NIGHT.md:270 and 273: 0.0 and -0.8 dB, none of 15 views reaches 6 dB, rows 2.46 to 3.64 m.
+P2.4.3 | RIGHT | g503_break_out.txt: strip 0.25 m against none, G502 west 3.8 to 14.3 m wrong, front 2.1 to 14.1 m.

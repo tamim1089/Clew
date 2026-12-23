@@ -1,0 +1,26 @@
+== G902   missing: nothing
+   frozen       ground   one line one wall (MARK)   shown 0.00, wrong 1.00, moved 0.00  not met
+   frozen       ground   old count                  shown 0.00, wrong 1.00, moved 0.00
+   frozen       ground   random depths, same lines  shown 0.08, wrong 0.94, moved 0.08
+   frozen       upstairs one line one wall (MARK)   shown 0.66, wrong 0.37, moved 0.01  not met
+   frozen       upstairs old count                  shown 0.66, wrong 0.32, moved 0.01
+   frozen       upstairs random depths, same lines  shown 0.07, wrong 0.90, moved 0.07
+   frozen       HOUSE    one line one wall (MARK)   shown 0.41, wrong 0.70, moved 0.01  not met
+   unseen houses: 1 of 2 met -> open
+   frozen       HOUSE    old count                  shown 0.41, wrong 0.67, moved 0.01
+   frozen       HOUSE    random depths, same lines  shown 0.07, wrong 0.92, moved 0.07
+== G902   missing: nothing
+   2 man/men, 9 drawn lines (25.2 m) | first-wall doorways in view 7, found 2 (all doorways 8, found 3)
+   marks 14, wrong 11 | random marks on the same lines: found 1.6 first-wall doorways, wrong 11.9
+   look only: wrong wall metres 8.2; cut at right marks 0.0 m, at all marks 0.5 m (true wall lost 1.4 m)
+POOL seen houses, 2 house(s): found 4 of 10 (0.40), marks wrong 10 of 14 (0.71), luck finds 2.8 -> NOT MET (a look, not the mark)
+POOL UNSEEN, the mark, 2 house(s): found 2 of 11 (0.18), marks wrong 16 of 19 (0.84), luck finds 1.9 -> not decided
+== G902  SOLID (wall or shut door)   missing: nothing
+   ground   lines                      shown 0.00 of 15.0 m, wrong 1.00 of 27.3 m, moved 0.00 | open doorway drawn as solid 0.0 of 1.9 m = 0.00  not met
+   ground   random depths              shown 0.08 of 15.0 m, wrong 0.94 of 27.3 m, moved 0.08 | open doorway drawn as solid 0.2 of 1.9 m = 0.12
+   upstairs lines                      shown 0.64 of 29.5 m, wrong 0.25 of 25.2 m, moved 0.01 | open doorway drawn as solid 0.3 of 1.5 m = 0.20  met
+   upstairs random depths              shown 0.07 of 29.5 m, wrong 0.88 of 25.2 m, moved 0.06 | open doorway drawn as solid 0.3 of 1.5 m = 0.20
+   HOUSE    lines                      shown 0.42 of 44.5 m, wrong 0.64 of 52.5 m, moved 0.01 | open doorway drawn as solid 0.3 of 3.4 m = 0.09  not met
+   HOUSE    random depths              shown 0.07 of 44.5 m, wrong 0.91 of 52.5 m, moved 0.07 | open doorway drawn as solid 0.5 of 3.4 m = 0.16
+   unseen houses: 1 of 2 met -> open
+exit

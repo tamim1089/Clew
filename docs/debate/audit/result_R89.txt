@@ -1,0 +1,22 @@
+P2.3.10 | WRONG | otter_far_rows.py:50 computes 5 + 3 - 2.5 = 5.5 m above the antenna; sqrt(22.08^2+5.5^2)-22.08 = 0.67, for 5 m it is 0.56 | 20 m: a roof edge 8 m up (5.5 m above a 2.5 m antenna) reads 0.67 m behind the face, nearer than the 1.2 m where the frozen rule starts, so its direct echo is not drawn (calculated).
+P2.4.19 | NOT ANSWERED | reran otter_wave2.py: -85 dB, but it is the range sidelobe over tones, not the sidelobe in angle | Range sidelobes 0.6 m or more past the face are at least 85 dB down (calculated); sidelobes in angle of the outer wall were not computed.
+P5.8.1 | NOT ANSWERED | wave2_out.txt: 15 of 87, 11 not judged; one loudness test does not settle placing furniture | open: by loudness alone 15 of 87 pieces stood out (simulated, 20 m, seen houses); no other processing tried.
+P2.3.9 | RIGHT | otter_far_rows_out.txt: -0.48 m; 2 x geometry puts the bounce about 0.5 m behind; NEAR = 1.2
+P2.3.12 | RIGHT | far_rows: at most 0.67 m for a ledge up to 8 m; NEAR = 1.2
+P2.3.14 | RIGHT | reran fox_materials.py: steel 1 mm 121.1 dB
+P2.4.3 | WRONG | named far_strip_out.txt holds levels only; 3.8, 14.3, 2.1, 14.1 m are in g503_break_out.txt lines 54-63 | same answer, source: docs/debate/agents/otter/g503_break_out.txt
+P1.10.17 | RIGHT | r901_unseen.txt 0.65/0.27, ground 0.33 not met; recount.md 1 of 4
+P2.2.13 | RIGHT | far_rows: pipe and hose 0.14 m behind, dish in front
+P5.10.20 | RIGHT | wave2_out.txt: 12 of 63, 3 of 24
+P2.1.2 | NOT ANSWERED | now_out.txt: 100, 85, 85, 70 %, control 0 %; the problem asks about the top edge, which was not traced | test: the garden-wall copy shows in 70 to 100 % of wall-free lanes (simulated, seen G502); the top edge alone is not traced.
+P10.1.13 | RIGHT | claude_unseen_G501_front.txt 0.18 of 41.0, 0.22 of 34.8; read the strip lines in the three scripts
+P2.5.3 | RIGHT | reran otter_wave2.py: 2.49 2.50 2.58 2.62 2.81, strip to 2.74 m
+P10.2.9 | RIGHT | recount.md: 0.410/0.285 2 of 4, 0.363/0.393 0 of 4
+P2.3.16 | RIGHT | recomputed: -0.25 m from 2.5 m; dish 0.3 m out from 10 m reads +0.5 m
+P10.2.18 | RIGHT | reran crow_wave2.py: 36-64, 4-21, 2-16 %
+P5.11.3 | RIGHT | doors6_wall.py:62 cannot-tell list; signal_doors_log.md:55: 0 of 32
+P2.2.18 | WRONG | neither named source computes -40 or -19 dB (items.md is the row itself); sim/lab/neon_p2_sums.py rerun gives -39.6 (ground, behind the wall's shadow, focused) and -18.5 (on the wall) | same answer, source: sim/lab/neon_p2_sums.py
+P5.8.20 | RIGHT | reran things_physics.py: 6.3, 3.2, 3.1 dB, metal and mattress block
+
+Counts: RIGHT 13, WRONG 3, TOO STRONG 0, NOT ANSWERED 3, CANNOT SAY 0, OWN 0.
+META: two of three WRONG rows are a right number under the wrong source; the third (P2.3.10) is a height label that the script's own arithmetic contradicts, so read the script line and not only its printout.

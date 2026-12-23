@@ -5,7 +5,7 @@ Q = dict(re.findall(r"^- (P\d+\.\d+\.\d+)[ \t]+(.*)$", open("docs/debate/PROBLEM
 I = [re.search(r"P\d+\.\d+\.\d+", l)[0] for f in sys.argv[3:] for l in open(H + f) if re.match(r"\W*P\d", l)]
 import glob
 E = {}
-for f in glob.glob("docs/debate/agents/*/items.md"):
+for f in [f"docs/debate/agents/{n.lower()}/items.md" for n in json.load(open("docs/debate/agents/split.json"))]:      # owners only: the old folders people, proof, things hold outdated copies
     for l in open(f):
         x = [y.strip() for y in l.strip().strip("|").split(" | ")]
         if re.fullmatch(r"P\d+\.\d+\.\d+", x[0]) and len(x) > 3: E[x[0]] = x[-1]

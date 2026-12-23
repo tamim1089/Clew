@@ -1,0 +1,9 @@
+G501 joined lines in 147 lane places
+G502 joined lines in 198 lane places
+G503 joined lines in 255 lane places
+G504 joined lines in 124 lane places
+table: on the face 0 of 112 places (0.000), from 0 pieces; 0.6 m aside 0 of 203 (0.000), from 0 pieces
+sofa: on the face 0 of 125 places (0.000), from 0 pieces; 0.6 m aside 8 of 289 (0.028), from 1 pieces
+kitchen: on the face 0 of 76 places (0.000), from 0 pieces; 0.6 m aside 0 of 218 (0.000), from 0 pieces
+metal: on the face 1 of 69 places (0.014), from 1 pieces; 0.6 m aside 0 of 181 (0.000), from 0 pieces
+two walls 0.15 to 1.7 m apart: 183 places; both drawn 0 (0.000), at least one 97 (0.530); wall pairs with any hit 4, with both 0

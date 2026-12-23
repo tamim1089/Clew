@@ -1,0 +1,469 @@
+## P1.1.16
+Problem: Resonance of the room the wall closes
+Now (solved, Fox): 20 m: one repeat between block walls 4 m apart is weaker than the first echo by about 9.7 dB for 10 cm walls (8.5 dB from two more reflections plus 1.2 dB spread) and 17.5 dB for thick ones, one room width deeper (calculated, flat smooth lossless walls).
+What the checkers said: WRONG: Recomputed fox_geometry.py in Python: thick wall is 16.27+1.20=17.47 dB, but 10 cm lossless slab is wrong by >3 dB (squared mean R ^2 instead of E[ R ^6]/E[ R ^2]=9.66 dB or IFFT peak 9.38 dB). Fix 10 cm lossless slab attenuation from 13 dB to 9.4 dB (IFFT peak) / 9.7 dB (mean power ratio including 1.2 dB spread), state 1.2 dB spread, and note lossy hollow blocks differ.
+
+## P1.2.2
+Problem: Walls hidden behind two or more other walls
+Now (solved, Fox): 20 m, street side: walls behind another wall were not drawn, 0.00 of 241 and 0.00 of 47 places against 0.38 of 478 with none in front (simulated, frozen rule). The G502 west side does draw about 8.3 m of line behind another line.
+What the checkers said: NOT ANSWERED: reran fox_far_rows.py: person numbers match, but the problem is hidden WALLS; the script prints walls (15 dB at 1 uW behind 2 inner walls, -5 behind 3) and none is quoted answer with the wall figures and what the maps actually show // TOO STRONG: fox/batch_out.txt gives 0.38/0.00/0.00 for the street side only; crane/far_sums.txt shows G502 west drawing 7.2 m of line behind 1 drawn line and 1.1 m behind 2, none of it wrong (simulated). From the street walls behind another wall were not drawn (0.00 of 241 and 47 places); the G502 west side does draw 8.3 m of line behind another line. // TOO STRONG: batch_out.txt gives 0.38/478, 0.00/241, 0.00/47; the 8.3 m is not in far_sums.txt, it is in crane/items.md row P4.5.7 Cite crane row P4.5.7 for the 8.3 m, or drop that sentence.
+
+## P1.2.10
+Problem: Glass partitions
+Now (solved, Fox): A 10 mm glass sheet reflects -3.5 dB and costs 2.8 dB each way, about 5.5 dB there and back (calculated, flat sheet, coefficients only). Whether a person behind glass is found from 20 m was not tried.
+What the checkers said: WRONG: fox_materials.py lines 3–29 give calculated −3.45 dB reflection and 2.77 dB one-way loss by independent slab sum. This still costs roughly 5.5 dB round trip. There is no person detection test. Give the glass coefficients only. A marginal echo can be lost through uncoated glass too.
+
+## P1.3.17
+Problem: Loss that rises with frequency
+Now (solved, Fox): 20 cm concrete loses 12.6 dB at 1.6 to 2.4 GHz and 22.4 dB at 4.0 to 4.8 (calculated, material model). A hollow block fit is nearly flat, 14.7 to 14.9 dB from 3.2 to 4.8 GHz (from others' measurements), with no low band value, so a low-tone gain is shown only for concrete.
+What the checkers said: no objection on file
+
+## P1.4.16
+Problem: Receiver noise
+Now (solved, Fox): 20 m, 1 microwatt: outer wall level echo is about 63 dB over noise at one antenna place after 401 tones, plus 10 log of the places added (20 places: 76 dB) (calculated: 8 dB receive gain, 10 dB noise figure, 1 kHz a tone, garden wall left out). Weak targets meet noise first.
+What the checkers said: TOO STRONG: Recomputed fox_far_rows.py vs claude_far_sums.py: -186 dBm coherently sums all 400 walk places (+8-14 dB over one Fresnel zone), omits 8 dBi/10 dB NF/1 kHz/clear-garden assumptions, and 3rd wall is +15 dB. Recompute per Fresnel zone or 10 cm step (~68-74 dB, not 83 dB), state all link-budget assumptions and garden-wall clearance, and distinguish 3rd vs 4th wall.
+
+## P1.6.1
+Problem: Independent range cells in 3.2 GHz of bandwidth
+Now (solved, Fox): 1.6 to 4.8 GHz gives a 4.7 cm resolution width, so 400 widths in the 18.74 m repeat and about 320 across 15 m (calculated). One sweep holds 401 complex samples.
+What the checkers said: WRONG: fox_sums.py 3–4 divides repeat by physical range resolution. Calculated bandwidth divided by step is 3200/8 or 400. There are 400 nominal 4.68 cm resolution widths per 18.74 m repeat and 401 complex samples or discrete transform bins. About 320 widths in 15 m.
+
+## P1.6.19
+Problem: Overlap between neighbouring places
+Now (solved, Fox): 20 m walk, wall 27 m off: a target level with the walk end needs antennas every 3.9 cm at 3.2 GHz and 2.6 cm at 4.8 GHz to avoid aliases (calculated, wavelength / (4 x 0.595)). Wider spacing of 6 and 4 cm covers only targets near the middle.
+What the checkers said: WRONG: fox_geometry.py 28 uses a central target. For a target at the edge of a 20 m walk at 27 m the largest sine is 20 divided by the hypotenuse of 20 and 27, about 0.595. Calculated two-way sampling limit for that local slope is wavelength divided by four times 0.595, about 3.94 and 2.62 cm. Denser samples can retain wider angles.
+
+## P1.8.3
+Problem: Height of the garden wall on each side
+Now (ruled out, Fox): In our simulated G502 the garden wall is 1.96 m high on all sides (one model setting), so height cannot explain the weak east side there. Real garden walls may differ.
+What the checkers said: TOO STRONG: villa BOUNDARY_H = 1.959 m is one value for G502 by construction; answer does not say it is the model, and its named source is the tick log itself. In our simulated G502 the garden wall is 1.96 m on all sides, so height cannot explain the east side; real walls may differ. // WRONG: sim/villa.py has BOUNDARY_H 2.5 m; 1.959 m is set by sim/villa_hard.py (run with HARD=1 VILLA=G502) source: sim/villa_hard.py
+
+## P1.8.17
+Problem: Noise level per side
+Now (solved, Fox): 20 m: receiver noise at one stop is the same on every side and comes from the radio, not the garden (calculated). Walk length differs by side, so noise after adding up can differ.
+What the checkers said: TOO STRONG: fox_far_rows.py lines 1-2 compute one noise level and nothing per side; walk lengths differ by side Receiver noise at one stop is the same on every side and comes from the radio, not the garden (calculated). // TOO STRONG: fox_far_rows.py adds noise after summing; it computes nothing per side and leaves out outside radio noise say the receiver's own noise is assumed the same on every side
+
+## P1.9.11
+Problem: Mirror walls show only the piece that faces us
+Now (solved, Otter): 20 m: a flat wall sends most of its echo from a patch about 2.0 m across at 22 m and 2.5 m at 33 m (calculated, first Fresnel zone; a typical width, not a hard limit), so walls square to one side are mainly seen from the next side.
+What the checkers said: WRONG: otter_far_rows.py line 11 gives a calculated first Fresnel diameter, 2.03 and 2.49 m at 3.2 GHz. The field integral does not vanish outside that diameter. Call these characteristic widths for the dominant return, not strict limits. A second orientation helps with perpendicular walls.
+
+## P1.9.20
+Problem: Which limit bites first
+Now (solved, Otter): 20 m: for walls the outside copy limits before noise: at the garden depth it is over -32 dB in 100 % of wall-free lanes on the west and 57 to 88 % on the front, by slice width (simulated, aimed G502). Person levels through the garden wall are not covered by this row.
+What the checkers said: TOO STRONG: far_strip_out: front aim over -32 in 57 % at the garden depth, 80 % only within +-0.12 m (88 % +-0.15); person -8 to +4 dB needs the garden-wall loss taken off claude_far_sums' 17 dB write "front 57 to 88 %" and "through the garden wall from pole height"
+
+## P1.10.19
+Problem: What would a professor attack first here
+Now (solved, Otter): 20 m: first attack: the frozen wall rule failed on all three unseen houses from 20 m, with 18, 0 and 24 percent of wall shown against a mark of 30 (simulated, 22 December). G502 is the house it was tuned on. Nothing measured.
+What the checkers said: TOO STRONG: NIGHT.md 04:26 and claude_g503_count.txt: 0.18/0.73 is from the older faulty scan, the 0.18 is no proof of the wall (strict count 0.00/1.00); named sources do not hold the numbers say "older scan", cite claude_g503_count.txt // NOT ANSWERED: NIGHT.md 04:26 numbers match, but GATES_FAR.md lists G503 as a practice house, and the newer result (3 unseen houses fail from 20 m, commit f5e065c: 18, 0, 24 percent shown) is the first thing a professor would attack; it is missing. First attack: the frozen rule failed on all three unseen houses from 20 m (simulated). // WRONG: commit f5e065c has 18, 0, 24 and mark 30 but is dated 23 December 07:30, not 22 December 23 December
+
+## P2.1.3
+Problem: Our own garden wall, foot and ground corner
+Now (solved, Otter): 20 m: our garden wall foot and ground corner are about 20.1 m from the antenna against 21.8 to 22.5 m for the house face, so they read 1.7 to 2.4 m in front of the house, outside the map, which starts 0.6 m behind the face (calculated, G502).
+What the checkers said: WRONG: own sum 1.7 to 2.3 m in front agrees; map start differs: crane_far_v4.py line NEAR = 1.2, text says 0.6 m; check.md not opened Garden wall foot reads 1.7 to 2.4 m in front of the house, and the rule draws nothing nearer than 1.2 m behind the face.
+
+## P2.4.5
+Problem: Ground only, seen under a slant
+Now (solved, Otter): 20 m: ground before the face reads at most 0.18 m behind it from a 2.8 m antenna, inside the 1.2 m blank (calculated, flat ground, sqrt(21.82^2+2.8^2)-21.82). 8 MHz against 4 MHz tone steps changed 0.3 m of 16.5 m of lines, west trace (simulated).
+What the checkers said: NOT ANSWERED: more_out 16.4/16.5 m, 0.1/0.2 m match; it tests only folding between tone steps (a separate row), not whether ground seen on a slant draws a line test or calculate the direct slant ground echo // WRONG: sum 0.18 m holds; more_out.txt: 8 MHz steps draw 0.2 m that 4 MHz does not (and lose 0.1 m), text says "added no lines" write "changed 0.3 m of 16.5 m of lines"
+
+## P2.4.15
+Problem: Inner wall copied by the ground
+Now (solved, Otter): 20 m: ground copies of inner walls pass through the garden wall and lose about 21.8 dB two ways, the same wall the straight path crosses (calculated).
+What the checkers said: TOO STRONG: otter_far_rows_out.txt:8-11: a ground path goes through the garden wall and pays 21.8 dB two ways; nothing says this comes on top of the straight path's own crossing, which is the same wall Ground copies of inner walls pass through the garden wall, about 21.8 dB two ways (calculated). // TOO STRONG: otter_far_rows_out.txt lines 8-11 are for a 1 m target; FAR.md line 11: from 2.3 to 2.8 m the straight path passes over the wall into the upper ground floor For points about 1 m high the ground copy crosses the garden wall and loses about 21.8 dB two ways, and from low poles the straight path crosses that wall too (calculated).
+
+## P2.5.11
+Problem: Appears where the house has no inside
+Now (solved, Otter): 20 m: the far map starts 0.6 m behind the face and stops 0.6 m short of the far outline, so nothing deeper than the house is drawn; this needs the outline depth, 11.4 m on G502 (read in the code, simulated).
+What the checkers said: WRONG: crane_far_score.py line 20 starts the map at -4.0 m, not 0.6 m behind the face; end 0.55 short is right The scan map starts 4 m in front; the frozen rule keeps lines from 1.2 m behind the face and nothing past about 0.55 m short of the far outline // WRONG: crane_far_score.py line 20 changes the map start from 0.45 to -4.0 m, not 0.6 m; only the far end stops 0.55 m short; crane_far_v4.py NEAR = 1.2 m Nothing nearer than 1.2 m behind the face is drawn and the map stops 0.55 m short of the far outline (read in the code).
+
+## P2.8.17
+Problem: Each filter was tuned on the same scans
+Now (solved, Raven): Yes, in part: about 12 garden variants were tried on G501, so its score is tuned. The frozen rule was then run on unseen G504 and missed the lead's mark at plain wall (19 dB against 20, simulated). Only frozen rules on new villas count.
+What the checkers said: WRONG: upper_floor_and_false_echoes.md lines 114–118 record about 12 G501 variants and a separate frozen prediction on G504, missing the target there. G501 is tuning evidence. Some variants had separate scoring on G504. Keep new-house testing.
+
+## P3.4.4
+Problem: Radar echo of the outer wall as a ruler
+Now (solved, Raven): 20 m: the echo of the house front follows a change of distance from one sweep to the next to about 0.6 mm (middle; 95 of 100 sweeps within 1.5 mm), with 10 cm errors put in and the noise of a 1 microwatt radio. Against the true distance it is 2 to 2.5 mm off in the middle, within 10 mm in 95 of 100, worst 5 cm (simulated, G502 aimed scans, one house). Good for lining sweeps up; people and phase between units are not judged.
+What the checkers said: TOO STRONG: read claude_face_ruler.py: 0.6 mm is the change against the same sweep's own noiseless reading, with the common offset removed; computed the unshaken face reading against the true distance write "follows a change to about 0.6 mm"; against the true distance it is 2 to 2.5 mm middle, 95 of 100 within 4 mm west and 10 mm front, worst 5 cm front; same wording in docs/hardware.md // TOO STRONG: claude_face_ruler.txt lines 1 and 4 give 0.60/0.57 mm and 1.50 mm; the figures against true distance (2 to 2.5 mm, 10 mm, 5 cm) are not in either named file The front echo follows a sweep-to-sweep change to about 0.6 mm, 95 of 100 within 1.5 mm (simulated, G502); the error against the true distance is not shown in the named files.
+
+## P3.6.20
+Problem: Calibration of each antenna
+Now (solved, Lynx): Errors of 5 degrees and 0.5 dB per antenna pair cost little: shown 0.36 and 0.30 against 0.35 and 0.30, wrong 0.24 and 0.23 against 0.21 and 0.23, so some extra wrong line on the west (simulated, G502 only, 20 m, one random draw).
+What the checkers said: WRONG: lynx/redo_runs.txt channel error rows show simulated west wrong share rising from 0.21 to 0.24, drawn length from 18.4 to 19.2 m, hence roughly 0.74 m more wrong. One simulated G502 draw kept shown shares but increased west false length. It cannot rule out calibration effects. // WRONG: numbers match lynx/redo_runs.txt (0.36/0.24, 0.30/0.23), but neither named source (audit/06, crow/items.md) holds them; one draw, one house name lynx/redo_runs.txt
+
+## P3.9.2
+Problem: 10 milliwatt with a permit
+Now (solved, Lynx): No permit needed for 25 mW radiated at 2400 to 2483.5 MHz as radiodetermination: class authorisation, no protection (UAE rules version 5.0, 30 October 2023, page 12). 10 mW is the lower non specific line. This covers the 2400 to 2483.5 MHz band only; our 1.6 to 4.8 GHz signal still needs temporary authorization (docs/hardware.md).
+What the checkers said: CANNOT SAY: TDRA web file not opened; lynx and raven sources.md record 25 mW at page 12 of V5.0. It covers the 83 MHz band only; our 1.6 to 4.8 GHz signal still needs the temporary authorization (hardware.md:55) none
+
+## P3.9.3
+Problem: 100 milliwatt with a permit
+Now (solved, Lynx): 100 mW in the UAE: 2400 to 2483.5 MHz only as Wi-Fi style data link (EN 300 328), 24.05 to 24.25 GHz as radiodetermination (EN 300 440), 10.5 GHz allows 500 mW. None of the high bands passes block usefully
+What the checkers said: CANNOT SAY: TDRA regulation is an outside file, not on this laptop. none
+
+## P3.9.7
+Problem: Averaging while walking
+Now (solved, Lynx): Walls: with 10 to 30 mm position error per stop, shown is 0.30 to 0.38 and wrong 0.20 to 0.30 (simulated, G502, 20 m). People: movement is taken out only to about 1 mm, so stand still to listen.
+What the checkers said: TOO STRONG: read hand_held.md: 0.70 at 10 cm strength only, G502 at 1.0 m wall part is from 1 m, one wall scan; say so // TOO STRONG: read people.md 3.6 and hand_held.md: numbers match, but the wall figure is 1.0 m, one scan, the breathing test is slow sway on a made-up house, neither at 20 m; "ruled out" covers breathing only, walls survive rule out breathing while moving; leave walls from 20 m open // TOO STRONG: read people.md 3.6 and hand_held.md: 1 mm / 2 mm and 0.70 at 10 cm hold, but no evidence at 20 m for the ruling out mark as failed on a made-up house, not ruled out for the 20 m stand // TOO STRONG: pos20_out.txt walls match (0.30 to 0.38, 0.20 to 0.30); the 1 mm people line is from a made-up house test on a moving radar (people.md 3.6), not the 20 m stand People: tested only on a made-up house, not from 20 m; up to about 1 mm movement could be taken out, losing about a third of the person's power
+
+## P3.10.17
+Problem: Place to look through an open door
+Now (solved, Lynx): Stand facing an open window, plain glass or a wood door: it skips up to 11 to 15 dB of dry block each way (measured by others, PROBLEMS P1.3.1). Coated glass or a metal door is worse than the wall. From 20 m the garden wall stays in the way, and the gain in found share is not measured.
+What the checkers said: TOO STRONG: PROBLEMS.md P1.3.1 gives 11 to 15 dB for block, but "window" also covers coated glass, which fox_materials.py puts at 17 to 35 dB one way, more than the block. Facing an open window, plain glass or a wood door skips up to 11 to 15 dB; coated glass or a metal door is worse than the wall. // TOO STRONG: read all of people/paper.md: nothing on doors, windows, NIST or 15 dB; 15 dB is only in other files (PROBLEMS.md P1.3.1, 11 to 15 dB one way) cite that source; the garden wall still stays in the way from 20 m // TOO STRONG: PROBLEMS.md line 61 and fox/items.md lines 52 and 169 give block, coated window and steel; no plain glass or wood door figure is in the named files (ant/materials_output.txt has them: 0.6 to 8.6 and 0.7 to 1.4 dB) Same advice, citing ant/materials_output.txt, and saying plain double glass still costs up to 8.6 dB at 4 to 4.8 GHz (calculated).
+
+## P4.2.1
+Problem: Delay in the outer wall
+Now (solved, Lynx): The outer wall adds 21.4 cm over air; the program takes off 15.3, leaving 6.1 cm of depth, and each inner wall crossed adds 12.3 cm more, not removed (calculated, G502 block recipe). Measured offsets of first inner walls in the simulation are 11 to 20 cm, about 5 cm more than explained.
+What the checkers said: WRONG: lynx results 17.4 cm ok; done.txt and ant/wall_delay.md: code removes 15.3 cm, not about 20; simulator block adds 21.4 cm written "scorer takes off about 20 cm"; right 15.3 cm, walls still about 12 cm too deep // WRONG: Checked rows_runs.txt, lynx_far_rows.py, otter_delay.py, otter_delay_out.txt: 9-13 and 10.5 cm are inner-wall residuals after focusing already removed 15.3 cm using true EXT_T; misnames inner walls as block face; west lacks short_edges. State inner walls land 9-13 cm deep (10.5 cm chain) on top of 15.3 cm already removed (21.4 cm total one-way outer delay), fix block-face wording, note failure on G501/G503/G504/G505. // WRONG: read otter_delay_out, real_yard.md, wall_delay.md: 6.1 cm (separate peaks added) was withdrawn; the whole chain gives 25.8 cm for the outer block, i.e. 10.5 cm left over write: the block explains 10.5 cm of the 12.0 cm read too deep, about 1.5 cm unexplained (simulated, 1.0 m, G502); drop "explains only 6 cm" and "about 5 cm not explained" // TOO STRONG: read otter_delay_out.txt and real_yard.md: 10.5 and 12.0 cm hold, but from 1.0 m and G502 only; G503 leaves 25 cm, so 15 cm nearer is not enough there say it is one house from 1 m; not shown for the 20 m stand // TOO STRONG: numbers match otter files (15.3, 10.5, 12.0, G503 25); evidence is 1.0 m, and the 12.0 cm image reading is from 2M-ray scans carrying no repair marks (proof_scan_check on G502 d100 files) mark 10.5/25 cm as calculated, 12.0 as an old 1 m scan; set test until reread on a repaired 20 m scan // WRONG: 2-6 cm near matches lynx/rows_runs.txt (-2.3 to -5.8 cm); neither named otter file holds any aimed 20 m number (only the 10.5 cm sum) add lynx/rows_runs.txt
+
+## P4.2.6
+Problem: Hollow block taken as solid
+Now (solved, Lynx): It depends on the block. Taking hollow block (er 3.5) as solid concrete (5.24) moves depth 8.4 cm on a 20 cm wall (calculated). The block drawn in G502 delays 21.4 cm, solid concrete 25.8, so the gap there is about 4 cm. Other block types are not on file.
+What the checkers said: TOO STRONG: results.txt has 8.4 cm only "loss differs far more than the depth" is not in the source and compares dB with cm; drop it or give the dB // TOO STRONG: 8.4 cm matches results.txt (even slabs 3.5 against 5.24, one 20 cm wall), but the project's drawn hollow block delays 21.4 to 25.8 cm, about what solid concrete does (25.8) say it holds only for the even-slab stand-in; with the drawn hollow block the solid-concrete error can be near 0 or differ // TOO STRONG: read results.txt (8.4, 25.8) and real_yard.md: 21.4 to 25.8 is the G502 block only; the same chain on G503 gives 40 cm (15.3 + 25), far from solid concrete say G502 block, and that other drawn blocks differ by up to about 15 cm
+
+## P4.3.11
+Problem: Wall drawn through a room
+Now (ruled out, Crane): 'No line crosses a room' fails on another house: 1.4 m of G501 street lines lie on no wall line at all; G502 and G505 street have 0.0 m (houses already seen, simulated).
+What the checkers said: NOT ANSWERED: far_sums: 3.8 m wrong, 2.1 m in doorway lanes, so 1.7 m of west lines are walls drawn where none is; that shows the problem is present, not ruled out mark open (or solved as a measured fault), not ruled out // TOO STRONG: crane_batch.py: "wall line" = any wall's depth at any position along the house; same output P4.10.7: G505 2.6 of 10.6 m on no wall G505's 0.0 m does not mean no line crosses a room. Give G501 2.8 m and G505 2.6 m on no wall
+
+## P4.3.14
+Problem: Missing last metre at a corner
+Now (ruled out, Crane): The owner's set-up is 20 m out and "1.0 m results only method test", so extending the 1.0 m walk past the corners is dropped. From 20 m wall ends still fall short (P4.3.5).
+What the checkers said: CANNOT SAY: BRIEF.md supports dropping the 1 m extension as a field design. It contains no P4.3.5 measurement. The remaining 20 m end error is not established by that source. none // NOT ANSWERED: BRIEF.md:18 and far_sums.txt; ends still fall short from 20 m, so dropping the 1.0 m walk does not solve the corner mark open
+
+## P4.4.12
+Problem: Coherence across the band
+Now (ruled out, Crane): On G502 west, with a limit set on one half of the walk and scored on the other, the full band shows 0.41 with 0.17 wrong; neither half band has a usable limit (0.00 shown). One house, seen, simulated.
+What the checkers said: NOT ANSWERED: batch.txt and crane_batch.py: numbers match, but only each half band alone was run; no rule using agreement across the band was tried Say half bands alone fail; coherence rule not tried
+
+## P4.4.16
+Problem: Shadow edges as anchors
+Now (ruled out, Crane): The deeper wall's echo steps a median +0.5 dB across a near wall end over 12 ends on G501, G502 and G505, under the 3 dB kill line (houses already seen, simulated).
+What the checkers said: TOO STRONG: batch.txt and crane_batch.py (20 m front scans): median +0.5 dB, but the same line says over 3 dB at 0.42 of the 12 ends Add "5 of 12 ends step over 3 dB", or test whether those can anchor
+
+## P4.5.2
+Problem: Front and back for the other
+Now (solved, Crane): Walls along the facades from street plus back: G502 0.55 shown with 0.21 wrong; G501 0.25/0.38 and G504 0.26/0.32 miss the 0.30/0.30 mark (recounted 23 December, strict count). Walls in the other direction are not seen by either (simulated, antennas over the garden wall, houses seen, not written down before the scans).
+What the checkers said: TOO STRONG: NIGHT: G502 front 0.30 shown is the tuning house; G503 front from 20 m is 0.18 shown, 0.73 wrong (fail); back side from 20 m not addressed; BRIEF has no 0.30 "heard weakly on G502 only, G503 fails, back not tried"
+
+## P4.6.7
+Problem: Stairs
+Now (ruled out, Crane): Peaks at the 14 stair riser depths over the stair lanes: 0.20, 0.02, 0.25 of them on G501, G502, G505 against 0.11 to 0.17 beside it: no step pattern to draw (houses already seen, simulated).
+What the checkers said: NOT ANSWERED: far_sums.txt: 0.0 m over stair, front only; raw map never searched for steps search the raw map // TOO STRONG: batch.txt: stair 0.20 and 0.25 are above beside (0.11, 0.14) on G501 and G505; kill needed an extra 0.15 margin in crane_batch.py; half-step-off values omitted say a weak excess on two houses, too few risers hit to draw steps
+
+## P4.8.1
+Problem: Lines from marks
+Now (ruled out, Crane): A depth peak above -32 dB held 0.8 m is not a solved way to draw walls: it failed on G501, G504 and G505 from the street side (simulated).
+What the checkers said: WRONG: batch.txt: G505 used limit -44.6 dB (solid), not -32; failures otherwise match write "-32 dB (G505 -44.6)"
+
+## P4.8.14
+Problem: Threshold for sure, likely, unknown
+Now (solved, Crane): A 'sure' limit set on G502 (8 dB above the frozen one) stays clean elsewhere: G501 0.12 shown, 0.00 wrong; G505 draws nothing. Sure lines are few (houses already seen, simulated).
+What the checkers said: TOO STRONG: crane_batch.py: sure = -24 dB picked on G502 aimed, tried on G501 and G505 only only one other house drew anything (G501 0.12/0.00), so say "clean on the one other house that drew"; 'likely' (-32 dB, wrong 0.24-0.25) and 'unknown' are not given
+
+## P4.8.17
+Problem: Plan changes when new data comes
+Now (solved, Crane): By construction no line is lost when a second side is added: each face's lines are drawn from that face's scan alone and the plan only adds them (code, calculated).
+What the checkers said: NOT ANSWERED: read crane_far_two.py: adding a face adds lines, true; a rescan of the same side drops lines (heron/page_rows: 16.3 of 16.5 m kept) and the page does not mark changes answer for rescans too, or set to test
+
+## P4.9.1
+Problem: Hand made rule
+Now (ruled out, Crane): The hand rule does not carry to other houses: street side G501 0.18 shown, G504 0.00, G505 0.24, mark 0.30 (simulated).
+What the checkers said: NOT ANSWERED: batch.txt: 0.18/0.00/0.24 against mark 0.30 hold; this confirms the hand rule fails elsewhere, so the problem is not ruled out Mark open: rule does not carry and no replacement passes.
+
+## P4.9.13
+Problem: Noise in the training scans
+Now (solved, Crane): A slow along-walk position drift of 5, 20 or 50 mm leaves the G502 street scan at 0.39 to 0.41 shown; wrong rises from 0.17 to 0.22 only at 50 mm. One house, seen, simulated.
+What the checkers said: NOT ANSWERED: batch.txt numbers match; code adds a linear position ramp to one scan under a fixed rule, no training and no noise Test noise in the scans the rule or learner is fitted on, or leave open
+
+## P4.9.17
+Problem: Change of threshold between houses
+Now (ruled out, Crane): A limit tied to each scan's noise floor does not hold wrong at 0.2: G505 0.23 wrong (G501 0.00 at 0.11 shown, G502 0.22 wrong) (houses already seen, simulated).
+What the checkers said: TOO STRONG: crane_batch.py: numbers match, but the "noise floor" is the map's median (no noise in these scans); pass mark elsewhere is 0.30 wrong say "tied to the map's median level"; 0.22 and 0.23 wrong miss only the stricter 0.2 and are no worse than the fixed limit (0.24, 0.25 on G501, G505)
+
+## P4.10.7
+Problem: Lines at the depth of the garden wall
+Now (ruled out, Crane): Blanking 1 and 2 garden depths does not remove the wrong lines: 2.8 of 11.8 m on G501 and 2.6 of 10.6 m on G505 lie on no wall (houses already seen, simulated).
+What the checkers said: NOT ANSWERED: batch.txt and crane_batch.py: 2.8/11.8 and 2.6/10.6 hold; they are wrong lines left outside the blanked strips, which says nothing on how many lines sit at garden-wall depth or what blanking them costs State lines at those depths with and without blanking, with the true wall lost (15 % G501).
+
+## P4.10.12
+Problem: Score per side
+Now (solved, Crane): Report each side by itself. Back side alone, shown/wrong: G501 0.17/0.24, G502 0.41/0.13, G503 0.32/0.45, G504 0.26/0.32. Street side alone: 0.14/0.48, 0.32/0.16, 0.04/0.69, 0.00/0.00 (simulated, seen houses, recounted 23 December). No separate east file.
+What the checkers said: WRONG: Checked results/neon/ and NIGHT.md (11:03, 11:41): G501-G504 back scans exist with scores (G502 back 0.43/0.13), G501/G503-G505 fronts score 0.00-0.24, and G502 west has the unfixed gate fault. Report existing G501-G504 back scores and G501/G503-G505 front scores (0.00-0.24), note only east lacks a 20 m file, and disclose G502 west still has the gate fault.
+
+## P4.10.18
+Problem: Threshold set before the test
+Now (ruled out, Crane): With the limit frozen on G502, wrong is 0.24 on G501 and 0.25 on G505, over the 0.2 kill line; G504 draws nothing (simulated).
+What the checkers said: WRONG: Reran crane_batch loading (one core): G505 0.24/0.25 uses its own solid limit -44.6 dB; at G502's frozen -32 dB it shows 0.00 with 0.00 wrong "Frozen -32: G501 0.24 wrong, G505 draws nothing; with its own -44.6 dB limit 0.25"; still killed by G501
+
+## P5.2.3
+Problem: Half open
+Now (ruled out, Mole): A leaf at 45 degrees mirrors back only about 27 m along the row at 27 m depth; a 20 m walk gets at most 20 m from the door along the row, so its flash does not reach us (calculated, flat leaf; weak edge echoes not counted).
+What the checkers said: WRONG: mole_far_rows.py: 15.6 m is R tan 30 deg, not the span of a 20 m walk A 20 m walk gives at most 20 m from the door along the row, still under 27 m // TOO STRONG: mole_far_rows.py line 74: 27 x tan(45) = 27 m, but 10, 20 and 30 degrees give 4.8, 9.8 and 15.6 m, inside the walk; only one angle of a half open leaf is ruled out, one antenna for send and listen A leaf at 45 degrees does not mirror back to one man's walk; leaves at smaller angles can.
+
+## P5.3.5
+Problem: Frame of aluminium
+Now (ruled out, Mole): A steel frame strip was calculated; aluminium was not run. Both metals reflect almost all at these frequencies, so the echo cannot say which metal a frame is.
+What the checkers said: TOO STRONG: mole_things.txt line 24 has a steel strip only (-9.4 to -10.0 dB); no aluminium in the named file; physics core is sound A steel frame strip was calculated; aluminium was not run, though both metals reflect almost all. // NOT ANSWERED: mole_things.txt has a steel strip only; the row sits under marks of a doorway and does not say whether an aluminium frame marks one Say what a metal frame does to the doorway mark, with the steel strip level
+
+## P5.5.20
+Problem: Known plan
+Now (ruled out, Mole): No house plan or drawing is used in the tool. The owner, 23 December, on house drawings: "for the drawing no need".
+What the checkers said: WRONG: OPEN.md:15 and DECISIONS_FOR_HEX.md exclude plans and warn they can be old. They do not guarantee that every present opening is on a drawing. No plans are used. A drawing may show intended openings and cannot establish their current state.
+
+## P5.9.15
+Problem: Corner with the floor
+Now (solved, Bat): 20 m: at the 1.2 m row the floor corner adds 8 dB to a 0.85 m washer and 3 dB to a 2.2 m wardrobe; at 2.3 to 4.5 m it adds 15 to 24 dB (washer) and 3 to 17 dB (wardrobe). The face echo there is weaker than at 1.2 m but not zero (calculated, 25 m, no walls between).
+What the checkers said: TOO STRONG: far_rows.out gains hold (8.2/2.7; 15 to 24; 3 to 17 dB), but the face alone is not near zero: with things_physics the wardrobe face at 2.3 m is only 9 dB under its 1.2 m value, the washer 15 dB (calculated). Drop "near zero": at 2.3 m the wardrobe face echo is about 9 dB below its 1.2 m level. // TOO STRONG: far_rows.out 25 m: washer 15.1 to 23.7, wardrobe 2.8 to 17.4 dB match; the script prints no face echo level Drop the sentence that the face echo is weaker but not zero, or print it
+
+## P6.5.16
+Problem: Noise figure
+Now (ruled out, Wolf): A 4 dB better front end (6 to 2 dB noise figure) does not close the 12 dB that sitting people lack in the close-range simulation (calculated, before the leak is counted). The 20 m gap is not given.
+What the checkers said: TOO STRONG: wolf_batch.py: 10^((12-4)/10) = 6.3, but the 12 dB lack is from TEAM.md counts at about 1 to 3 m and 1 microwatt, not the 20 m stand. A 4 dB better front end does not close a 12 dB gap measured in the close-range simulation; the 20 m gap is not given. // NOT ANSWERED: sim/oneside.py (named) has 6 dB noise figure and no 12 dB (that is TEAM.md:36); close range only, 20 m not given mark open for 20 m; add TEAM.md:36 as source
+
+## P6.8.6
+Problem: Heart rate
+Now (ruled out, Wolf): Heart rate is not usable from 20 m: the heart echo is 20 dB or more under breathing (calculated), and breathing from 20 m is already too weak.
+What the checkers said: TOO STRONG: wolf batch_out.txt line 2 and wolf_batch.py line 5 say 20 dB or more; 34 dB and half of sitting people are in neither Heart echo is 20 dB or more under breathing (calculated), and breathing from 20 m is already too weak. // WRONG: claude_P6.md:35 says heart moves 20 to 25 dB less than breathing "(my estimate)"; that file says nothing on breathing from 20 m "(calculated)" -> "(estimate)"; name the 20 m breathing source
+
+## P6.8.20
+Problem: Unknown shown as unknown
+Now (solved, Wolf): Decided by us as a default the owner can change: Yes: show it as "moving, kind unknown" with its own shape, kept on screen and not counted as a person (not built). Reason: follows the owner's human versus cat requirement without inventing.
+What the checkers said: TOO STRONG: The default is in hex_sort.txt but villa.html has no "moving, kind unknown" mark (it has "Moves, height unclear"); the answer does not say it is not built. Add "(not built)". // TOO STRONG: docs/debate/blueprints/Owl.md has no 'moving, kind unknown'; hex_sort line 77 has it cite docs/debate/mass/hex_sort.txt:77
+
+## P7.1.8
+Problem: Kitchen near the service door
+Now (ruled out, Bee): On file: 17 of 21 read plans (81 %, range 60 to 92) have a kitchen or service area door to the side or rear. Version one draws only what the radar found (the plan in docs/prompt-99.md, not the owner's own sentence), so the habit is not put on the picture.
+What the checkers said: WRONG: bee/plans_habits.md 10 counts a kitchen OR service area with a side OR rear door. plans.csv service_door has 17 yes, 4 no and 8 blanks. The counted 17 of 21 refer to that broader category. The kitchen-side-door count alone is unknown.
+
+## P7.1.19
+Problem: Fire exits
+Now (ruled out, Bee): By eye, 5 of 16 plans where outside doors could be counted show 1 to 3 (31 %, range 14 to 56). Which of those doors count as fire exits is not known, so the habit is not used.
+What the checkers said: WRONG: plans_habits.md:13,34 counts ground outside doors including glass garden doors, with no evacuation or fire-exit label. 5 of 16 plans have 1–3 outside doors by eye. The fire exits remain unknown.
+
+## P7.2.2
+Problem: Separate entrance for guests
+Now (solved, Bee): General rule, not this house: a separate guest entrance into the majlis is shown in government plans from 1974 and 2000 and in folk houses with two entrances (two papers). So a second front door is expected, not a mistake.
+What the checkers said: CANNOT SAY: no saved copy of either paper; C_layout.md line 155 cites the first URL only as a search summary on a different point none // TOO STRONG: article 7775 (downloaded): 1974 plan has the majlis's own entrance; the 2000 plan caption says 'a separate entrance from the foyer' 'a second front door is expected' is wider: in the 2000 plan the entrance is from the foyer; say 'a second front door may exist'
+
+## P7.2.20
+Problem: Villas split into flats
+Now (ruled out, Bee): Ras Al Khaimah rules forbid splitting a villa into flats or independent units (clause 6.16.1, opened; one emirate). How often people do it anyway was not found, so this habit is not put on the picture.
+What the checkers said: WRONG: fetched Khaleej Times: partitions in multi-storey buildings; no evictions from split villas (only villa-sharing ban and a sublet headline) Use the RAK rule that forbids splitting (things/items.md), share unknown // TOO STRONG: pdftotext of RAK rules: 6.16 item 1 bans splitting; a ban does not show it is not done, and frequency was not found "not put on the picture" -> "open: how often it happens is not known"
+
+## P7.3.19
+Problem: Cars and shoes at the door
+Now (ruled out, Bee): 20 m: cars and shoes at the door are hidden from sight by the garden wall: from antennas at 2.8 m the house face is seen only above about 1.9 to 2.5 m, by wall height (calculated). Radio through the wall is not covered by this.
+What the checkers said: WRONG: bee_far_rows.py uses an eye at 1.7 m; the antennas are at 2.8 to 3.3 m Sight from 2.8 m reaches the face above about 1.9 to 2.5 m by wall height (calculated); cars and shoes stay hidden from sight, radio through the wall not addressed // NOT ANSWERED: own sum wall + (wall - 2.8) x g / 20 gives 1.84 to 2.48 m; the answer itself leaves radio through the wall open, so the ruled out does not close the radar question Cars and shoes are hidden from sight from 2.8 m (calculated); whether radio through the garden wall picks them up is open.
+
+## P7.4.17
+Problem: 3D city model
+Now (ruled out, Bee): A municipality copy of the engineering drawings is not asked for: no house drawing in the tool (hex 2026-12-23: "for the drawing no need"). A city digital twin of the house would be its drawing; what it holds was not checked.
+What the checkers said: TOO STRONG: says a city digital twin "would be its drawing" and also that its contents were not checked A city model was not checked; if it holds the house's drawing, the same order applies
+
+## P7.5.5
+Problem: Door added
+Now (ruled out, Bee): No house drawing in the tool (the owner, 23 December: "for the drawing no need"). Old side result: closing plan gaps one at a time, without checking each door's state, raised the score in 4 of 4 cases by 0.02 to 0.41 dB (simulated, G502).
+What the checkers said: WRONG: listed G502 door leaves: all 4 tested doorways hold a shut wooden door, so closing them in the plan moves toward the truth and the score rose 4 of 4 (aim_rerun 0.02-0.41 dB ok) drop "A closed door also cannot be seen"; say the score rose slightly toward the true shut state, 4 cases, too small to rely on
+
+## P7.5.10
+Problem: Partition of gypsum
+Now (ruled out, Bee): No house drawing in the tool, so no plan check. For the record: a two-board gypsum partition echoes -5.6 dB against -6.9 for the G502 block wall (calculated, flat sheets), so a new partition is not expected to be silent.
+What the checkers said: no objection on file
+
+## P7.5.14
+Problem: Drawing without furniture
+Now (ruled out, Bee): 20 m: no house drawing goes into the tool (hex 2026-12-23: "for the drawing no need"), so no plan is used as evidence of what furniture stands there. Furniture has no valid 20 m radar score (not measured).
+What the checkers said: no objection on file
+
+## P7.7.4
+Problem: Diffusion model on plans
+Now (ruled out, Bee): Version one draws only what the radar found (the plan file, not the owner's own sentence), so plan-making and guessed walls are not built. A published wireless diffusion model rebuilt outdoor building footprints with mean F1 0.66 (simulated, not rooms).
+What the checkers said: TOO STRONG: prompt-99.md:38 and :66 allow guesses if marked; F1 0.663 outdoor per saved quote drop "and guessed walls are not built" -> "guessed marks are drawn differently"
+
+## P7.7.14
+Problem: Weight between both
+Now (ruled out, Bee): 20 m: mixing habit with echo does not reliably help: of 10 m drawn, half and half got 4.5, 5.5, 8.0, 5.0 m right, habit alone 0.0, 0.0, 0.5, 5.5 m, echo alone 2.0, 3.0, 0.0, 0.0 m (G501, G502, G504, G505, simulated, street side).
+What the checkers said: TOO STRONG: bee/vote20.txt: half and half also gave 4.5 m on G501 and 5.5 m on G502 where habit alone gave 0.0; only G504 and G505 are quoted. Half and half beat habit alone on G501, G502 and G504 and lost 0.5 m on G505; echo alone gave 2.0, 3.0, 0.0, 0.0 m of 10 (simulated). // TOO STRONG: vote20.txt numbers match, but half and half beat habit alone in 3 of 4 houses and echo alone in 4 of 4 say so, and that the 0.5 weight was picked looking at the truth
+
+## P7.8.10
+Problem: Scene as a graph
+Now (ruled out, Bee): Not built, our choice (the owner can change it): version one adds no plan-made or guessed walls. A graph over observed walls only would add no guess; it was not tried.
+What the checkers said: CANNOT SAY: prompt-99.md 38,66 allows marked guesses but cannot establish whether a graph was built. A graph can represent observed walls without adding guesses. none // WRONG: Read prompt-99; fetched arXiv 2612.01873 (HouseBench, a generator benchmark): no statement that a room graph is only a check on a built plan Drop that sentence and source; keep the "not built" reason // NOT ANSWERED: prompt-99.md forbids invented walls; the text itself says a graph over observed walls adds no guess, so that reason does not rule out a scene graph keep open, or say why an observed-wall graph is not wanted
+
+## P7.9.1
+Problem: Measured wall
+Now (ruled out, Ant): 20 m: no wall may be called 'measured' today: the aimed G502 pair draws 0.21 (west) and 0.23 (front) of its drawn length wrong, above the 0.05 kill line (simulated, practice house).
+What the checkers said: WRONG: far_c_practice.txt C uses both floors for simulated 0.12. far_west_pole.txt B uses ground alone for 0.63. These are superseded practice files and unequal counts. Use the aimed pair in far_rules.md 92. Simulated wrong fractions 0.21 west and 0.23 front both exceed 0.05.
+
+## P7.9.3
+Problem: Wall from a plan
+Now (ruled out, Ant): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: A wall taken from a picked plan is often wrong: with the true plan in a list of 202, the radar picked it in 1 of 5 villas, and the other picks had 0 to 8 m right against 22 to 44 m wrong (simulated).
+What the checkers said: WRONG: 1 of 5, 0-8 right, 22-44 wrong match ant output, but named source OPEN.md does not hold them name ant/plan_tests_output.txt
+
+## P7.9.17
+Problem: Time to get a plan at night
+Now (ruled out, Ant): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+What the checkers said: TOO STRONG: OPEN.md line 15 holds the order "for the drawing no need" but nothing on two searches for night access; grep of docs and helpers.md finds no record of them. Keep the ruling; drop "two searches found no night access" or name where the searches are recorded. // CAN'T TELL: source field is '-' cite OPEN.md:15, which has the owner's words
+
+## P7.10.7
+Problem: 100 rivals from the same generator
+Now (ruled out, Ant): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: With only 100 rivals from the same generator (20 draws), the median rank is 12, 1, 65, 10 and 50. Only G502 comes first (simulated).
+What the checkers said: WRONG: medians 12,1,65,10,50 match ant output, but named source OPEN.md does not hold them name ant/plan_tests_output.txt
+
+## P7.10.8
+Problem: 100 rivals from another generator
+Now (ruled out, Ant): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: Against 200 plans from the second generator the true plan ranks 10, 1, 134, 12 and 54, so changing the generator does not rescue it (simulated).
+What the checkers said: WRONG: ranks 10,1,134,12,54 match ant/plan_tests_output.txt, but the named source OPEN.md (15 lines) has none of them name ant/plan_tests_output.txt
+
+## P7.10.10
+Problem: Radar data of another house
+Now (ruled out, Ant): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: Another house's radar data does not point to that house: in the 5 by 5 table the plans rank 6 to 198 on other houses' data, and in 3 of 5 houses some other house's plan ranks better than the own one (simulated).
+What the checkers said: WRONG: OPEN.md has no 5 by 5 table; numbers (6 to 198, 3 of 5) match the table in ant output name ant/plan_tests_output.txt
+
+## P7.10.11
+Problem: Noise only
+Now (ruled out, Ant): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: On noise only the G502 true plan came first in 1 of 40 draws, median rank 118, winners fit 2.3 dB against 6.6 to 8.9 dB on the simulated scans. The match does not invent a fit from noise.
+What the checkers said: WRONG: OPEN.md has no noise test; numbers (1/40, 118, 2.3 dB) match ant output name ant/plan_tests_output.txt
+
+## P7.10.20
+Problem: Failure shown as a failure
+Now (ruled out, Ant): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: No simple limit shows a failed match: the right winner fit 8.3 dB, wrong winners fit 6.6 to 8.9 dB (simulated). The screen should say 'no plan accepted' until a test finds a working limit.
+What the checkers said: WRONG: OPEN.md (15 lines) has none of 8.3 or 6.6 to 8.9 dB; ant plan_tests_output does (8.27; 6.61 to 8.88) name docs/debate/agents/ant/plan_tests_output.txt
+
+## P8.4.3
+Problem: Block filled with foam
+Now (solved, Ant): Foam in the cores hardly matters: a bare 194 mm block with foam cores (permittivity 1.1 assumed) against empty cores differs by 0.1 dB in passage and 0.3 dB in reflection, power means 1.6 to 4.8 GHz (calculated, one material guess, straight on).
+What the checkers said: WRONG: ant_materials.py line 29 models a plain foam slab only. materials_output.txt line 15 gives 0.2 dB calculated loss. A different core permittivity changes internal reflections even with negligible absorption. Only the isolated foam loss is established. Compare filled and unfilled blocks with the same shell.
+
+## P8.4.25
+Problem: Human tissue
+Now (solved, Ant): At 3.2 GHz the field falls to 1/e in 1.7 cm of muscle and 8.7 cm of fat, and a muscle surface echoes 2.4 dB under a mirror (calculated from Gabriel's values). What gets through a whole body depends on the path and tissue mix and was not calculated.
+What the checkers said: no objection on file
+
+## P8.8.17
+Problem: Comparison with published measurements
+Now (solved, Seal): Block through loss against NIST (measured by others, their time gate): the middle of nine frequencies, none from 2 to 3 GHz, is within 1 dB for 3 of 5 value pairs and 2.6 dB for all five; single frequencies off by up to about 8 dB (calculated). Reflection has no measurement to compare.
+What the checkers said: CANNOT SAY: block_nist.py samples nine frequencies, omits the gap from 2 to 3 GHz and prints signed mean differences. No saved gated model output named to verify the five numerical comparisons. none // TOO STRONG: reran block_nist.py: mean differences 0.4, 1.9, -0.9, 0.5, -2.6 dB match, but these are averages over 9 frequencies; single frequencies differ by up to 1.6 dB in the best pair and about 8 dB in the worst write "average over 1.6 to 4.8 GHz within 1 dB for 3 of 5; single frequencies off by up to 8 dB" // WRONG: reran block_nist.py: differences +0.4 +1.9 -0.9 +0.5 -2.6, worst single 8.2 dB; frequency list includes 2.0 and 3.0 GHz "none from 2 to 3 GHz" -> "none between 2 and 3 GHz"
+
+## P8.9.6
+Problem: Interpolation between places
+Now (ruled out, Seal): Filling the raw echo between places 40 cm apart cannot be done for arbitrary echoes: places must be about 1.6 cm apart at 4.8 GHz, or 2.7 cm if nothing arrives more than 35 degrees off the beam (calculated). The stored fill tests dropped tones, not places, so no spatial fill was tried.
+What the checkers said: TOO STRONG: c/4.8 GHz/4 = 1.56 cm, 40/1.56 = 26 quarter wavelength is the worst case (echoes along the row). At most 35 deg off the beam from 20 m it is 1.56/sin35 = 2.7 cm, about 15 times closer. Still ruled out; also the fill tests in lynx rows_runs failed
+
+## P8.9.18
+Problem: Start up time
+Now (solved, Seal): Start-up is about 2.5 minutes once on each new machine; the first house took 248 s in all, and later windows 17 to 19 s with six processes at once (measured on the card).
+What the checkers said: WRONG: Read docs/debate/mass/LEVERS.md, fast_scan.py, fast_queue.py: 248 s is total first-house time (start-up ~150 s + tracing), not start-up alone; compares house time to window time; GPU compile is per machine, not per process. Report ~150 s (2.5 min) GPU compile start-up per new machine vs ~120 s per subsequent house (17-19 s/window across 6 processes), and separate cached table build from per-process start-up.
+
+## P8.9.19
+Problem: Download time
+Now (ruled out, Seal): Download time does not matter for the 2-row pole files: raw sides are 6.7 to 8.4 MB (measured on disk), about 30 MB a villa, 3 minutes needs over 1.34 Mbit/s. A finer 4 MHz scan is about 13.3 MB a side, 60 MB a villa, over 2.7 Mbit/s (calculated).
+What the checkers said: TOO STRONG: Checked results/neon/ file sizes and math: G502 8 MHz aimed sides are 6.65 and 8.45 MB (~30.2 MB/villa -> needs >1.34 Mbit/s, not 1.3), while 4 MHz fine scan is 13.27 MB/side (~60 MB/villa). Specify 8 MHz 2-row pole files only (4 MHz fine is 13.3 MB/side, ~60 MB/villa; back10 is 0.93 MB/side) and fix the rate bound from 1.3 to >1.34 Mbit/s (or >2.7 Mbit/s for 4 MHz).
+
+## P8.10.19
+Problem: Price of the kit
+Now (solved, Seal): Shop-page estimates of 23 December: USD 1,645 now, about USD 495 plus AED 805 later. A 4.1 m pole, the long cables and the second computer are not priced.
+What the checkers said: WRONG: hardware.md:114,123 remove positioning receivers. The summary at line 3 retains the old second-unit cost. Recorded estimates for walls are USD 1645 initially, USD 176 plus AED 805 for B and USD 446 plus a pole for the second unit. Computer, long cable, Nuand shipping and duties extra.
+
+## P9.2.6
+Problem: Airport radar
+Now (ruled out, Seal): 20 m: a passing airport radar gives 0.08 to 0.25 looks a second, under the 0.4 to 1.0 needed to read a breathing rate; its pulse of about 1 MHz gives 150 m range cells, too coarse for walls (calculated; pass time and bandwidth assumed). Sensing a moving person with it was not assessed.
+What the checkers said: TOO STRONG: searched seal_sums.py and other seal scripts: no radar-pass sum, though marked calculated; own sum: one look per 4-12 s samples 0.08-0.25 Hz, under twice the breathing rate, so the conclusion holds add the sum to the script or cite it as hand reasoning // TOO STRONG: Checked seal_sums.py and Nyquist math (1/12..1/4=0.08..0.25 Hz < 0.4..1.0 Hz); breathing Nyquist alone does not rule out static walls, moving people, or aliased change detection. Limit claim to reading breathing rate; to rule out airport radar for walls/people add ASR pulse bandwidth (~1 MHz -> ~150 m range cell) and dwell limits.
+
+## P9.3.10
+Problem: Loudspeaker with a sweep
+Now (ruled out, Seal): To hear a room behind a shut block wall the sound crosses it twice, about 90 dB of loss (45 each way, assumed, calculated). Whether people inside would hear the sweep was not tested.
+What the checkers said: no objection on file
+
+## P9.3.20
+Problem: Silence as evidence
+Now (solved, Seal): 20 m: with assumed levels, breathing at 15 dB SPL inside comes out about -30 dB SPL just outside a 45 dB wall, under a 40 to 50 dB SPL street at night. At 22 m it is 21 dB weaker than at 1 m, garden wall not counted (calculated).
+What the checkers said: WRONG: Recomputed seal_senses.py part 5 and seal_far20.py: -30 dB omits unit (dB SPL) and street noise floor; 21 dB drop is 1 m to 22 m, not wall face to 22 m. Write -30 dB SPL (15 dB SPL breathing minus 45 dB wall) vs 40-50 dB SPL street noise, and state 21 dB is 1 m to 22 m (22-25 dB from face, garden wall omitted).
+
+## P9.5.7
+Problem: Metal detector for rebar
+Now (ruled out, Seal): 20 m: no near-wall detector is used: the team stays about 22 m from the house and may not touch it. No range figure for a rebar detector is on file.
+What the checkers said: no objection on file
+
+## P9.8.8
+Problem: Radar and plan
+Now (ruled out, Crow): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+What the checkers said: TOO STRONG: owner's words in OPEN.md; the sentence 'does not check them against a plan' is in neither OPEN.md nor ROUND.md Cite crow/items.md source or drop the sentence // TOO STRONG: docs/debate/blueprints/ROUND.md lacks the owner's words; it says a known plan stays a separate track cite OPEN.md:15
+
+## P9.9.14
+Problem: Works with foam cladding
+Now (solved, Crow): A plain 200 mm foam layer costs 0.2 dB once, about 0.4 dB there and back (calculated, permittivity 1.1 assumed). Aluminium foil facing costs about 116 dB once at 1.6 GHz (calculated): mark it can't see. The layers stacked on a block were not run.
+What the checkers said: no objection on file
+
+## P10.2.16
+Problem: Same house counted many times
+Now (solved, Crow): The stored people runs hold 324 people at only 32 distinct villa-floor-spot places on 4 villa floors. By spot, 109 standing trials weigh about 54 independent ones (calculated, design effect 2.0, echo strength as a stand-in for being found).
+What the checkers said: WRONG: crow_stats.py:14–28 defines a spot by villa, floor and position. A set of 32 such keys cannot cover 108 occupied floors. Report distinct villa-floor-position keys per posture. The assumed rate proxy and bootstrap require their own output to support an effective sample size.
+
+## P10.2.17
+Problem: Small number of doors
+Now (solved, Crow): G501 to G540 have 249 open inner doorways, clustered by villa, and even 249 independent ones with no miss would show only 98.8 % at 95 % confidence; 99 % needs about 298 (calculated). G501 to G505 have only 22, 11 of them on the ground floor.
+What the checkers said: WRONG: test_protocol_99.md line 15; loaded G502-G505 door states written "40 test villas give 720 doorways"; right: the practice set (G501-G540) has 720. Also open doors: all four have some (G502 2, G503 8, G504 6, G505 1); only G503 and G504 on the ground floor // TOO STRONG: Verified G501-G540 counts in Python (720 doors, 249 open, 38/40 ground, 22 in G501-G505); cited test_protocol_99.md warns doors cluster by villa, and 249 independent open doors still give <=98.8% lower bound at 0 misses. Drop "Not small": note 249 open doors across 40 villas are villa-clustered (test_protocol_99.md) and even if independent cannot prove 99% at 95% confidence; also only 11 of 22 in G501-G505 are ground floor. // WRONG: reran crow_doors.py, then the same count on G501: 17 inner doors, 5 open, 2 on the ground floor; 720 doorways matches protocol written: ground-floor open doors only in G503 and G504; right: G501 (a practice villa, left out) has 5 open, 2 on the ground floor, so G501, G503, G504 // WRONG: reran crow_doors.py (counts match) and ran the same code on all of G501-G540: 720 inner doors, 249 open, 38 villas with an open ground-floor door written "few open doors in the practice villas" (G501-G505 only: 22); right: the 40-villa practice set with 720 doorways has 249 open
+
+## P10.4.10
+Problem: Loss of a test after one look
+Now (solved, Crow): Reusing a test set to change a method, with no guard, overfits it (Dwork and others, shown by others); they give a noise method that allows reuse, which we do not use, so we take fresh villas after 1 look.
+What the checkers said: CANNOT SAY: arXiv 1506.02629 is not on this laptop. none // TOO STRONG: opened arXiv 1506.02629 abstract: reuse of a holdout can overfit and they give an algorithm; 'noise' is not in the abstract or the quote; source field is '-' drop 'noise' (or cite the section) and name arXiv 1506.02629
+
+## P10.5.7
+Problem: What does theory allow
+Now (solved, Gecko): With 27 dB two ways in the outer wall and 20 per inner wall: at 25 mW the far outer wall behind 3 inner walls is 36 dB over noise; at 1 microwatt 12 dB behind 2 and 8 dB under behind 3 (calculated). Garden wall loss and clutter are not in the sum.
+What the checkers said: WRONG: fox_far_rows.py lines 2, 10 use inconsistent two-way block losses. Calculated base margin 54.96 dB uses 24 dB loss against 27 stated. No garden transmission term. Calculated at the stated 27 dB, clear above garden, 12 and -8 dB through two and three inner walls at one microwatt, 36 dB through three at 25 mW. Add any garden loss separately. // TOO STRONG: ran claude_far_sums.py: 44 and 19 dB match, one wall only; fox_far_rows gives -5 dB behind 3 inner walls at 1 uW, and no theory limit is given say noise does not cap a first inner wall; limit for deeper walls open
+
+## P10.5.12
+Problem: Show the worst case
+Now (solved, Gecko): Simulated seen houses, two men, rule C, shown/wrong: G501 0.32/0.38, G502 0.57/0.18, G503 0.36/0.52, G504 0.26/0.23. G503 is worst by wrong lines, G504 by walls shown; 1 of 4 meets 0.30/0.30, none unseen. This count uses the true wall to merge two men's lines, so it is a little kind.
+What the checkers said: WRONG: over.txt and NIGHT.md 11:42 support the four scores. Seen houses cannot pass and NIGHT.md 12:13 distinguishes pole height from low scans. Simulated development houses only. One met the numerical wall limits. G503 was worst by wrong share, G504 by shown share. The original seed test failed for the complex echo. // TOO STRONG: reran gecko_far: 0.06, 0.00, 0.00 hold at 120 s; -26 dB is without the garden wall (through it about -51 dB), so it is not the worst case say "over the wall, 120 s"; through the wall is worse // TOO STRONG: 0.35/0.11/0.00 match the table, but it is not the worst case: far.out one unit/1 uW is lower, and G503 front walls show 0.00 of 34.6 m say "worst row of this people table", add the G503 wall failure // NOT ANSWERED: G504 file gives 0.00 of 37.4 m. But 0.00 shown cannot go lower, so "lower cases may exist" is empty; worse harm is left out: wrong walls on unseen G501 (0.24 of 11.8 m) and G505 (0.25 of 10.6 m), and people missed. Worst case: G504 blank; on G501 and G505 about a quarter of drawn line is wrong; a walking adult noticed 0 of 16 times from the 2.8 m pole (simulated, journey.md via START_HERE). // TOO STRONG: older text, replaced on R70 see R70
+
+## P10.5.18
+Problem: What does it cost
+Now (solved, Gecko): The 12 December one-bench lists were USD 1,471 to 3,219. The current 20 m list is about USD 1,645 now (shop prices, nothing bought). NIJ listed hand units at USD 6,000 to 47,500 (survey dated 2012).
+What the checkers said: TOO STRONG: opened G_buy_list.md (1,471 and 3,219) and NIJ 245746 table (6,000 to 47,500); docs/hardware.md has a newer 20 m list say these are the 12 Dec one-bench lists; the current 20 m two-man list is USD 1,645 now (docs/hardware.md:26) // WRONG: USD 1,645 (hardware.md:26) and 1,471 to 3,219 (G_buy_list lines 45-46) match; the prices 6,000 to 47,500 come from NIJ 240729 (hardware_physics.md), the named 245746 is the best practices guide Same text with the NIJ link changed to ojp.gov/pdffiles1/nij/nlectc/240729.pdf.
+
+## P10.6.14
+Problem: Simulated, calculated, measured marked
+Now (solved, Gecko): The rule is written: each number carries simulated, calculated or measured. Nothing checks that every number follows it, and we have measured nothing ourselves.
+What the checkers said: TOO STRONG: TEAM.md line 66 states the rule; nothing enforces it and answers on this sheet lack a status (e.g. P10.10.7). No 'measured column' file was found. The rule is written; nothing checks that every number follows it, and we have measured nothing ourselves. // TOO STRONG: TEAM.md:66 rule; 'we have measured nothing ourselves' is false as worded (card memory and run times are marked measured) no radar or wall has been measured by us
+
+## P10.8.6
+Problem: Sleep on battery
+Now (solved, Gecko): On battery the laptop sleeps after 15 idle minutes and once lost 19:33 to 22:07 of fetching on 22 December; the charger was seen at 22:58. Keep it plugged in.
+What the checkers said: WRONG: OPEN.md:8 says 15 idle minutes, 19:33–22:07 lost and charger seen at 22:58. The 20:20 reference concerns another computer. The recorded loss was about 2.5 hours. Charger last recorded on that row at 22:58 on Dec 22.
+
+## P11.1.13
+Problem: Judge after the event
+Now (ruled out, Gecko): Today's scan files cannot serve a judge. A flipped byte changes the sha256 (measured, in memory), but the G503 west archive's nine arrays name no operator, authority, date or software version (file keys read).
+What the checkers said: CANNOT SAY: G503 west archive has nine array names including elapsed_s but no acquisition date, operator or authority. raw.sha256 lists files. Neither source records the claimed altered-copy check. none // NOT ANSWERED: npz has the nine arrays named; "cannot serve a judge" leaves the problem open; raw.sha256 (named) does not list this archive mark open: hash, operator, date, version still to record
+
+## P11.2.20
+Problem: Empty house, to be sure
+Now (ruled out, Gecko): It cannot prove a house empty. From 20 m people are not looked for (our people counts were made at 1 to 3 m, simulated), and the screen must say so with the unchecked areas.
+What the checkers said: TOO STRONG: TEAM.md line 36 people counts (73/109, 12/107, 3/108) are from about 1 to 3 m, not 20 m; at 20 m people are not looked for, so 'nobody detected' would mislead (live.html now says so). It cannot prove a house empty; from 20 m people are not looked for, and the screen should say that. // CAN'T TELL: TEAM.md:36 says "old distances", not 1 to 3 m; live.html:310 says people not looked for name where 1 to 3 m comes from, or say "close range"
+
+## P11.5.3
+Problem: Settings
+Now (solved, Heron): 20 m: app/live.html has one button (street unit only, or add the side unit), one fold of explanations and a close button in the tap box. No radio setting appears.
+What the checkers said: TOO STRONG: read villa.html: listed controls match that page only the 20 m page app/live.html has other controls (one button "Show the street unit only" and a fold); name which page
+
+## P11.8.11
+Problem: Drone permit
+Now (solved, Heron): GCAA: organisations need an operator authorisation, plus a permission per flight in the red zone and clearance for cameras. Whether police are exempt was not checked.
+What the checkers said: TOO STRONG: opened gcaa.gov.ae uas-registration: organisations need an operator authorisation plus a permission per flight in the red zone and security clearance for cameras; police are not named say 'organisations need...; whether police are exempt was not checked' // CANNOT SAY: heron/sources.md line 16 records only the 5 km airport and daylight rules from that GCAA page; operator authorisation, red zone and camera clearance are not saved none
+
+## P11.9.3
+Problem: Antennas
+Now (solved, Heron): Ettus LP0965 antenna: USD 116 on the maker's page (source: 23 December). The Vivaldi price in our note was not rechecked.
+What the checkers said: CANNOT SAY: Only an external shop page is cited. No locally named price record. none // NOT ANSWERED: saved Ettus quote USD 116; one price does not say which antennas, how many, or the total point to docs/hardware.md antenna lines or mark open
+
+## P11.9.18
+Problem: Price per set
+Now (solved, Heron): Current list: about USD 1,645 now and USD 798 plus AED 805 later (shop prices), before the mast's and Nuand's shipping, duties and the unpriced items.
+What the checkers said: WRONG: docs/hardware.md lines 26-44 (state 23 Dec 12:45): step A USD 1,645; later about USD 798 plus AED 805; 2 antennas per man and 2 poles; line 50 says no third antenna. Answer's two units, 3 antennas each, 3 poles, USD 2,267 plus AED 1,207 is the older list in hardware_details.md lines 116-125. Current list: about USD 1,645 now and USD 798 plus AED 805 later (shop prices), before the mast's and Nuand's shipping, duties and the unpriced items. // WRONG: docs/hardware.md: USD 1,645, 446, AED 402.45 match, but the list leaves out the first unit's wall-test antennas (USD 127 with shipping), 10 m cable (not priced), third antenna USD 49 and the first unit's pole add them to the price per set // WRONG: sum of hardware.md: 1,645, 446, 176, 127 ok, but it lists 2 poles (AED 805) for the first unit PLUS 1 pole (AED 402.45) for the second, which the 446 excludes written "about USD 2,267 plus AED 805"; source gives plus AED 1,207 // TOO STRONG: Nuand USD 540, Thomann AED 402.68 before VAT, mast 139 + 45 and tripod 119 fetched and match; 1,645.16 and 797.70 add up; DigiKey rows are older readings and VAT is left out About USD 1,645 now and USD 798 plus AED 805 later, before VAT, duties, two shipments and unpriced items; DigiKey prices are older readings.

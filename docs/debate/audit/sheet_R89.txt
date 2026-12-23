@@ -1,0 +1,94 @@
+## P2.3.10
+Roof edge and parapet
+Answer (ruled out): 20 m: a roof edge 5 m above a 2.5 m antenna reads 0.67 m behind the face, and the frozen wall rule draws nothing nearer than 1.2 m, so its direct echo is not drawn as an inside wall (calculated geometry).
+Source named: docs/debate/agents/otter/otter_far_rows_out.txt; sim/lab/crane_far_v4.py
+
+## P2.4.19
+Sidelobe of the outer wall in angle
+Answer (solved): An ideal flat blank wall makes no side lines deeper in: with our Blackman taper, everything 0.6 m or more past its echo is at least 85 dB down, far under the -32 dB line (calculated). Windows and wall edges are not covered by this.
+Source named: sim/lab/otter_wave2.py
+
+## P5.8.1
+Place
+Answer (ruled out): From 20 m our wall map does not place furniture: 15 of 87 ground-floor pieces were louder than 95 % of empty places at the same depth, under half (simulated, seen houses G501 to G505, street side, antennas about 2.5 to 3.6 m up, outer and garden walls in the way). 11 more were not judged. Loudness only; no other processing tried.
+Source named: docs/debate/agents/bat/wave2_out.txt
+
+## P2.3.9
+Balcony rail
+Answer (ruled out): 20 m: a balcony rail 0.5 m out reads 0.48 m in front of the face; its bounce off the wall lands about 0.5 m behind, and the frozen rule draws nothing nearer than 1.2 m (calculated geometry). So a rail that close is not drawn as an inside wall.
+Source named: docs/debate/agents/otter/otter_far_rows_out.txt; sim/lab/crane_far_v4.py
+
+## P2.3.12
+Cornices and decoration
+Answer (ruled out): 20 m: a ledge up to 8 m high reads at most 0.67 m behind the face from 2.5 m, and the frozen wall rule draws nothing nearer than 1.2 m, so its direct echo is not drawn (calculated geometry).
+Source named: docs/debate/agents/otter/otter_far_rows_out.txt; sim/lab/crane_far_v4.py
+
+## P2.3.14
+Garage door
+Answer (ruled out): A closed metal garage door cannot be seen through: a flat 1 mm steel skin loses about 121 dB once through (calculated). Gaps round a real door were not tried; other sides of the house may still see behind it.
+Source named: sim/lab/fox_materials.py
+
+## P2.4.3
+House, garden wall, house
+Answer (solved): 20 m, pole heights: yes, the house, garden wall, house copy draws false lines. With no blank, wrong lines go from 3.8 to 14.3 m west and 2.1 to 14.1 m front (simulated, seen G502). The frozen rule blanks that depth and loses any real wall in the strip.
+Source named: docs/debate/agents/otter/far_strip_out.txt
+
+## P1.10.17
+If not, what is the highest honest number
+Answer (solved): As of 23 December 13:35, the one unseen-house number from 20 m: whole house 65 % of wall shown, 27 % of drawn line wrong (G901, simulated, two men); its ground floor alone 33 % wrong, not met. On four seen houses the strict count passed 1 of 4. Nothing is measured.
+Source named: results/oneside/r901_unseen.txt; docs/debate/agents/otter/recount.md
+
+## P2.2.13
+Satellite dish cable
+Answer (ruled out): 20 m: a cable or hose on the face reads about 0.14 m behind it and the frozen wall rule draws nothing nearer than 1.2 m, so it is not drawn as an inside wall. A dish 4 m up reads in front of the face from a 2.5 m antenna (calculated, direct echoes only).
+Source named: docs/debate/agents/otter/otter_far_rows_out.txt; sim/lab/crane_far_v4.py
+
+## P5.10.20
+Object in the middle of the room
+Answer (solved): From 20 m: pieces within 0.3 m of a wall stood out in 12 of 63 cases, pieces farther from any wall in 3 of 24 (simulated, seen houses G501 to G505, street side, loudness against empty places at the same depth, chance 1 in 20). Both are low, and the second group is small.
+Source named: docs/debate/agents/bat/wave2_out.txt
+
+## P2.1.2
+Our own garden wall, top edge
+Answer (solved): 20 m: the garden-wall copy does show: over -32 dB in 100 and 85 % of wall-free lanes west, 85 and 70 % front, from 2.3 and 2.8 m, 0 % at a wrong depth (simulated, seen G502). So the frozen rule blanks that depth, which also hides any real wall there. The wall's top edge alone was not traced.
+Source named: docs/debate/agents/otter/now_out.txt
+
+## P10.1.13
+Unknown areas
+Answer (solved): Checked in code: today's two-man scorers count garden-depth strips the radar does not look at in the wall total; the older crane_far_two scorer drops them. On the unseen G501 street front that is 0.18 of 41.0 m against 0.22 of 34.8 m shown (simulated, 20 m). Lines near hidden walls are not counted as wrong.
+Source named: sim/lab/crane_over.py, sim/lab/claude_honest_lines.py, sim/lab/crane_far_two.py, docs/debate/claude_unseen_G501_front.txt
+
+## P2.5.3
+Delay that changes with our height
+Answer (solved): 20 m: the garden-wall copy reads 2.49 and 2.50 m deep from 2.3 and 2.8 m, 2.58 from 4.1 m, 2.62 from 4.5 m and 2.81 from 6 m (calculated, G502 west). The blanked strip ends at 2.74 m, so it covers the copy up to 4.5 m, not at 6 m.
+Source named: sim/lab/otter_wave2.py
+
+## P10.2.9
+Scorer changed after the result
+Answer (solved): Yes, a changed scorer changes the result. Same stored 20 m two-man lines, four seen houses (simulated): Raven's reader gives 0.410 shown / 0.285 wrong and passes 2 of 4 under the old count, 0.363 / 0.393 and 0 of 4 under the strict count. Quote the strict one and name the scorer.
+Source named: docs/debate/agents/otter/recount.md
+
+## P2.3.16
+Satellite dish
+Answer (ruled out): 20 m: a dish 4 m up reads 0.25 m in front of the face from 2.5 m and at most about 0.5 m behind it from 8 to 10 m, under the 1.2 m where the frozen wall rule starts, so its direct echo is not drawn as an inside wall (calculated).
+Source named: docs/debate/agents/otter/items.md; sim/lab/crane_far_v4.py
+
+## P10.2.18
+Small number of people
+Answer (solved): The number is small: standing 22 of 44 found is 36 to 64 %, sitting 5 of 50 is 4 to 21 %, lying 3 of 50 is 2 to 16 % (95 % ranges, calculated). Counts are simulated, near range with older distances, one villa design (G501), seen. Ranges leave out house-to-house spread, so the real ones are wider.
+Source named: sim/lab/crow_wave2.py, docs/debate/agents/crow/two_sides.md
+
+## P5.11.3
+Unknown counted fairly
+Answer (solved): A doorway on a wall that no low antenna row shows is put in its own "cannot tell" list and not scored as open or shut (our code). In the one run, near range, 0 of 32 doorways fell there (simulated), so it changed no score.
+Source named: results/neon/signal_doors_log.md
+
+## P2.2.18
+Pets in the garden
+Answer (ruled out): 20 m, walls only: a cat on the ground copies at most -40 dB inside, under the -32 dB line. A cat on the garden wall copies about -19 dB, but at the garden depth, which the frozen wall rule blanks (calculated, G502). Seeing or naming pets is not claimed.
+Source named: docs/debate/agents/otter/items.md; sim/lab/raven_reader.py
+
+## P5.8.20
+What it hides
+Answer (solved): A piece hides by material. Straight through, two ways: metal blocks everything, chipboard costs 6.3 dB, wood 3.2 dB, sofa 3.1 dB; the model's mattress lets nothing through (calculated, flat pieces; bending round edges not counted).
+Source named: sim/lab/things_physics.py

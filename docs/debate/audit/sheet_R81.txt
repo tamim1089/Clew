@@ -1,0 +1,64 @@
+## P8.9.13
+Only the paths that matter
+Answer (ruled out): A fixed cut at 60 dB under the strongest path is not safe: 110 dropped paths, each just under the cut, can add up and move an echo by 1.0 dB (calculated example). Safe is to drop paths only while the sum of their sizes stays under 0.109 of what is kept in that echo.
+Source named: sim/lab/claude_check_astra25.py
+
+## P5.11.6
+Object counted when 50 % overlaps
+Answer (solved): Our scorers don't use 50 % overlap; they ask for the middle within 0.4 m. The two differ for small things: 0.39 m off, a 0.6 m square overlaps only 21 % and a 1.2 m square 51 %, so 50 % overlap is the stricter rule for anything under about 1.2 m (calculated, equal squares moved along one side).
+Source named: sim/lab/claude_check_astra25.py
+
+## P1.6.1
+Independent range cells in 3.2 GHz of bandwidth
+Answer (solved): 1.6 to 4.8 GHz in 401 tones 8 MHz apart gives 401 independent range cells, 4.67 cm apart, before the picture repeats at 18.74 m; about 320 of them lie across a 15 m house (calculated, equal weight on every tone, no noise).
+Source named: sim/lab/claude_check_astra25.py
+
+## P11.2.20
+Empty house, to be sure
+Answer (ruled out): A blank map can't show that a house is empty: an unseen person and an empty room look the same, and from 20 m the tool doesn't look for people at all. The live page says so: "Someone may be anywhere", and an area without marks is "not proof it is empty".
+Source named: app/live.html; docs/what_the_screen_may_say.md
+
+## P4.2.6
+Hollow block taken as solid
+Answer (solved): Taking a hollow block wall (permittivity 3.5) as solid concrete (5.24) puts things behind a 20 cm wall 8.4 cm too near (calculated, straight on, each wall as one even slab). With the block drawn in G502, which delays 21.4 cm against 25.8 for solid, it is 4.4 cm.
+Source named: sim/lab/claude_check_astra25.py
+
+## P1.6.19
+Overlap between neighbouring places
+Answer (solved): 20 m walk, wall 27 m off: antennas must stand at most 3.9 cm apart at 3.2 GHz and 2.6 cm at 4.8 GHz to avoid aliases for a target level with the walk's end, 6.7 and 4.5 cm for one level with its middle (calculated, direct path there and back). Our 10 cm stops are coarser than that.
+Source named: sim/lab/claude_check_astra25.py
+
+## P4.5.20
+Order of adding sides
+Answer (solved): In the 20 m reader that is frozen now the order does not matter: joining front then back or back then front gave the same lines on both floors of G503 (simulated, seen house). The older join script did depend on it: the same three lines counted once or twice (calculated example by Astra), so it is no longer used for scores.
+Source named: sim/lab/claude_order_swap.py; sim/lab/crane_over.py
+
+## P9.5.9
+Wiring map from the mains hum
+Answer (ruled out): From 20 m outside, the mains hum can't map the wiring: 1 A in a 10 m run with its return wire 1 cm beside it makes 1.8 pT at 22 m, a 2 m run 0.4 pT (calculated), while the average field inside European homes is about 0.07 microtesla, 70,000 pT (WHO), so the hum of nearby homes and street cables can hide it.
+Source named: sim/lab/claude_check_astra25.py; https://www.bpa.gov/-/media/Aep/lands/EMF_WHO_EMF-Fact-Sheet-2007a1.pdf
+
+## P2.1.3
+Our own garden wall, foot and ground corner
+Answer (solved): 20 m: the foot of our own garden wall is 20.2 m from a 2.8 m antenna, 1.6 to 2.3 m nearer than house faces at 21.8 to 22.5 m, so its direct echo falls in front of the house and outside the map (calculated, G502 distances; side lobes and echoes with more than one bounce not included).
+Source named: sim/lab/claude_check_astra25.py
+
+## P1.9.11
+Mirror walls show only the piece that faces us
+Answer (solved): 20 m: a flat wall square to us sends most of its mirror echo from a patch about 2.0 m across at 22 m and 2.5 m at 33 m at 3.2 GHz, 1.7 and 2.0 m at 4.8 GHz (calculated, first Fresnel zone). So we see only the piece straight ahead, and a wall is shown by walking along it or from the side it faces.
+Source named: sim/lab/claude_check_astra25.py
+
+## P10.4.1
+Number of houses needed
+Answer (solved): It depends on the claim. For "at most 1 house in 100 has any false mark": 299 houses with none, or 473 with one (calculated, 95 %). For "at most 1 false mark per 100 houses" on average that holds only if marks don't come in pairs; with up to two in a house it takes 598 clean houses.
+Source named: sim/lab/proof_stats.py
+
+## P11.5.3
+Settings
+Answer (solved): app/live.html has one view setting: show the street unit only, or add the side unit. The rest opens explanations or closes a box. No radio setting or detection limit can be changed there. Whether officers find it easy is not tested.
+Source named: app/live.html
+
+## P2.4.5
+Ground only, seen under a slant
+Answer (solved): 20 m: ground just before a face 21.82 m away reads 0.18 m behind it straight on and 0.60 m behind it from 4.3 m to the side, for a 2.8 m antenna; both lie inside the 1.2 m behind the face where the 20 m rule draws nothing (calculated, flat ground).
+Source named: sim/lab/claude_check_astra25.py; sim/lab/crane_far_v4.py

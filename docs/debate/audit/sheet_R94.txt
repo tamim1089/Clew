@@ -1,0 +1,44 @@
+## P5.2.5
+Shut
+Answer (ruled out): From 20 m with antennas above the garden wall (2.5 to 3.6 m) a doorway, 18 shut and 6 open together, is not told from blank wall by its level: it ranks first 0.34 of the time on the low row and 0.46 on the high row (0.50 is a coin; simulated, seen G501 to G505, depth from the plan). Rows through the garden wall untried.
+Source named: docs/debate/agents/mole/wave2_out.txt; sim/lab/mole_wave2.py
+
+## P2.3.10
+Roof edge and parapet
+Answer (ruled out): 20 m: a roof edge 8 m up, 5.5 m above a 2.5 m antenna, reads 0.67 m behind the face, nearer than the 1.2 m where the frozen wall rule starts, so its direct echo is not drawn as an inside wall (calculated geometry).
+Source named: docs/debate/agents/otter/otter_far_rows_out.txt; sim/lab/crane_far_v4.py
+
+## P4.7.15
+Pole or drone height
+Answer (solved): Yes, partly: from a 4.1 m antenna row the upstairs of the unseen house G901 is 0.48 shown, 0.20 wrong (20 m, two men, simulated, marks 0.30 and 0.30). A 4.1 m mast is enough for that; other heights were not compared on it.
+Source named: results/oneside/r901_unseen.txt; sim/lab/raven_house.py
+
+## P7.8.19
+Parts that can be frozen
+Answer (solved): Nothing may be frozen today. Walls: 0.27 of drawn length wrong on the first unseen house G901 (ground 0.33, upstairs 0.20; two men, 20 m, simulated), too much. Windows and stairs were not scored at all, so they may not be frozen either.
+Source named: results/oneside/r901_unseen.txt
+
+## P2.2.18
+Pets in the garden
+Answer (ruled out): 20 m, walls only: a cat on the ground copies at about -40 dB inside, under the -32 dB line. A cat on the garden wall copies at about -19 dB, but at the garden depth, which the frozen wall rule blanks (calculated, G502). Seeing or naming pets is not claimed.
+Source named: sim/lab/neon_p2_sums.py; sim/lab/raven_reader.py
+
+## P7.9.1
+Measured wall
+Answer (solved): No wall may be called measured: everything is simulated and no real wall has been measured by us. On the first unseen house 0.27 of the drawn wall length was wrong (two men, 20 m, simulated).
+Source named: docs/what_the_screen_may_say.md; results/oneside/r901_unseen.txt
+
+## P5.3.7
+Difference between low row and a row above the door
+Answer (ruled out): From 20 m over the garden wall the difference between upper and lower row does not pick out doorways, open and shut together (18 shut, 6 open): 0.31 pooled where 0.50 is a coin; per house 0.29, 0.71, 0.17, 0.36, 0.36 (simulated, seen G501 to G505, wall depth from the plan). The earlier 0.87 on G502 did not carry over.
+Source named: docs/debate/agents/mole/wave2_out.txt; sim/lab/mole_wave2.py
+
+## P4.3.3
+Wall cut at a doorway
+Answer (ruled out): From antenna rows at 2.46 to 3.64 m, above the 2.1 m door head, a doorway does not show as a cut: 0.0 dB shut and -0.8 dB open against the wall beside, none of 15 views reaches the 6 dB mark (20 m, simulated, seen G501, G502). Lower rows are not covered by this.
+Source named: docs/debate/NIGHT.md
+
+## P2.4.3
+House, garden wall, house
+Answer (solved): 20 m, pole heights: yes, the house, garden wall, house copy draws false lines. With no blank, wrong lines go from 3.8 to 14.3 m west and 2.1 to 14.1 m front (simulated, seen G502). The frozen rule blanks that depth and loses any real wall in the strip.
+Source named: docs/debate/agents/otter/g503_break_out.txt

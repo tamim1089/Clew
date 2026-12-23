@@ -1,0 +1,89 @@
+## P1.4.16
+Receiver noise
+Answer (solved): 20 m, 1 microwatt: a perfect-mirror outer wall is 63 dB over receiver noise at one antenna place, 76 dB with 20 places (calculated; 8 dB gain, 10 dB noise figure, 1 kHz a tone, no garden wall loss). A real block face is about 7 to 9 dB weaker, and inner walls and people far weaker still.
+Source named: docs/debate/agents/otter/fix_out.txt; sim/lab/otter_fix.py
+
+## P1.1.16
+Resonance of the room the wall closes
+Answer (solved): 20 m: one repeat between block walls 4 m apart shows one room width deeper, weaker than the first echo by about 9.7 dB for 10 cm walls and 17.5 dB for thick ones (calculated; flat, smooth, lossless walls, garden wall not involved).
+Source named: docs/debate/agents/otter/fix_out.txt; docs/debate/agents/fox/geometry_out.txt
+
+## P5.5.20
+Known plan
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 December, on house drawings: "for the drawing no need".
+Source named: docs/debate/mass/BRIEF.md
+
+## P1.2.2
+Walls hidden behind two or more other walls
+Answer (solved): 20 m, street side, frozen wall rule: walls behind another wall were not drawn, 0.00 of 241 and 0.00 of 47 wall places, against 0.38 of 478 with none in front (simulated). On the west side of one house 8.3 m of line was drawn behind other drawn lines.
+Source named: docs/debate/agents/fox/batch_out.txt; docs/debate/agents/crane/far_sums.txt
+
+## P1.9.20
+Which limit bites first
+Answer (solved): 20 m, walls only: the garden-wall copy limits before noise. At the garden depth it is over the -32 dB line in 100 % of wall-free lanes on the west and 57 to 88 % on the front, by slice width (simulated, aimed scans of G502).
+Source named: docs/debate/agents/otter/far_strip_out.txt
+
+## P4.10.7
+Lines at the depth of the garden wall
+Answer (solved): Echoes at 1 and 2 garden depths are real: kept, they give 92.9 of 129.8 m of wrong lines (each man counted). Dropping them moves four houses from 0.43 shown, 0.65 wrong to 0.38, 0.36 (20 m, two men, simulated, seen). Where both men lose a depth, say not seen.
+Source named: docs/debate/NIGHT.md
+
+## P2.4.15
+Inner wall copied by the ground
+Answer (solved): 20 m: the ground copy of a point 1 m high on an inner wall passes through the garden wall and loses about 21.8 dB two ways (calculated). The straight path to that height crosses the same wall; only wall parts above about 1.7 to 1.9 m are seen over it from 2.3 to 2.8 m poles.
+Source named: docs/debate/agents/otter/otter_far_rows_out.txt
+
+## P2.5.11
+Appears where the house has no inside
+Answer (solved): 20 m: the frozen wall rule draws nothing nearer than 1.2 m behind the face, and its map stops 0.55 m short of the far outline, so nothing deeper than the house is drawn. It needs the outline depth (11.4 m front to back on G502). Read in the code.
+Source named: sim/lab/crane_far_v4.py; sim/lab/crane_far_score.py
+
+## P1.2.10
+Glass partitions
+Answer (solved): A 10 mm glass sheet reflects at -3.5 dB and costs 2.8 dB each way, about 5.5 dB there and back (calculated, flat sheet, coefficients only). Whether the map draws a glass partition, or finds a person behind it, was not tried.
+Source named: sim/lab/fox_materials.py
+
+## P4.5.2
+Front and back for the other
+Answer (solved): The back side adds walls: four houses together, street man alone 0.11 shown, 0.50 wrong; street plus back 0.36 shown, 0.38 wrong; only G502 of 4 passes 0.30/0.30 (20 m, simulated, seen houses, strict count).
+Source named: docs/debate/agents/otter/recount.md
+
+## P3.10.17
+Place to look through an open door
+Answer (solved): By loss: face an open window, plain glass or a wood door rather than block, which loses 11 to 15 dB each way (measured by others). Coated window glass is worse, about 24 to 26 dB, and metal is shut. The gain in what is found from 20 m, behind the garden wall, is not measured.
+Source named: docs/debate/agents/fox/items.md
+
+## P1.10.19
+What would a professor attack first here
+Answer (solved): First attack: nothing is measured, and unseen proof is thin. The first frozen rule failed all three unseen houses from 20 m (23 December, 07:18 to 07:30). The newer whole-house rule met its mark on the first unseen house, G901 (65 % shown, 27 % wrong), but not on its ground floor, and found 0 of 4 upstairs doorways (simulated).
+Source named: docs/debate/NIGHT.md (07:18 and 13:35)
+
+## P4.10.12
+Score per side
+Answer (solved): Shown/wrong by side. Back alone: G501 0.17/0.24, G502 0.41/0.13, G503 0.32/0.45, G504 0.26/0.32. Street alone: 0.14/0.48, 0.32/0.16, 0.04/0.69, 0.00/0.00 (20 m, simulated, seen houses, strict count).
+Source named: docs/debate/agents/otter/recount.md
+
+## P5.9.15
+Corner with the floor
+Answer (solved): 20 m stand, no walls between, 25 m: at the 1.2 m antenna row the floor corner adds 8 dB to a 0.85 m washer and 3 dB to a 2.2 m wardrobe; at 2.3 to 4.5 m it adds 15 to 24 dB (washer) and 3 to 17 dB (wardrobe) (calculated).
+Source named: docs/debate/agents/bat/far_rows.out
+
+## P6.8.20
+Unknown shown as unknown
+Answer (solved): Our default, which the owner can change: show it as "moving, kind unknown" with its own shape, kept on screen, not counted as a person. Not built; the page has "Moves, height unclear".
+Source named: docs/debate/mass/hex_sort.txt
+
+## P4.10.18
+Threshold set before the test
+Answer (solved): Yes, once: the whole-house rule was frozen before the first unseen house's scans. That house scored 0.65 shown, 0.27 wrong against 0.30/0.30; its ground floor alone missed, 0.33 wrong (20 m, two men, simulated).
+Source named: results/oneside/r901_unseen.txt
+
+## P1.3.17
+Loss that rises with frequency
+Answer (solved): Higher tones lose more. 20 cm concrete: 12.6 dB at 1.6 to 2.4 GHz, 22.4 dB at 4.0 to 4.8 (calculated). Dry US hollow block, once through: 10.9 dB at 1.6 GHz, 14.9 at 3.2, 14.8 at 4.8 (measured by others, none from 2 to 3 GHz).
+Source named: docs/research/one-side/simulation_realism_2026-12-22.md (Stone 1997 row); sim/lab/fox_materials.py
+
+## P1.8.3
+Height of the garden wall on each side
+Answer (ruled out): In the simulated G502 the garden wall is 1.96 m high on every side (one setting for the whole house), so height cannot be why the east side is weak there. Real walls may differ from side to side; measure each with a tape.
+Source named: sim/villa_hard.py

@@ -1,0 +1,19 @@
+## P10.5.18
+What does it cost
+Answer (solved): 20 m list: about USD 1,645 now, USD 798 plus AED 805 later (shop prices, nothing bought, not all items priced). FCC-certified hand-held wall radars cost USD 6,000 to 47,500 in NIJ's 2012 survey; the same report lists one uncertified hand-held at just under USD 100,000 (from others).
+Source named: https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf
+
+## P1.1.16
+Resonance of the room the wall closes
+Answer (solved): 20 m: one repeat between block walls 4 m apart shows one room width deeper, weaker than the first echo by about 10 to 13 dB for 10 cm walls (two ways of averaging the band) and 17.5 dB for thick ones (calculated; flat, smooth, lossless walls).
+Source named: docs/debate/agents/fox/geometry_out.txt; docs/debate/agents/otter/fix_out.txt
+
+## P10.5.7
+What does theory allow
+Answer (solved): Cells 4.7 cm deep and 8.4 cm sideways at 27 m after a 15 m walk. Seen over the garden wall, the far wall is 12 dB over noise behind 2 inner walls at 1 microwatt and 36 dB behind 3 at 25 mW (calculated, outer wall 27 dB where the script has 24, clutter left out). Through a garden wall it is lower by that wall's own loss.
+Source named: sim/lab/fox_far_rows.py
+
+## P4.10.7
+Lines at the depth of the garden wall
+Answer (solved): They are repeats of the house front one and two garden depths later: kept, they make 92.9 of 129.8 m of wrong lines (each man counted), so the rule drops them. Four houses then go from 0.43 shown, 0.65 wrong to 0.38, 0.36 (20 m, two men, simulated, seen, old count that joined lines with the true wall; strict count of the rule: 0.36, 0.38).
+Source named: docs/debate/NIGHT.md; docs/debate/agents/otter/recount.md

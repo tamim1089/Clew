@@ -1,0 +1,196 @@
+G501: antennas [3.07, 3.57] m, 23.1 m from the house, 316 records
+  kitchen_base: not judged (6 empty places)
+  kitchen_wall_units: not judged (6 empty places)
+ROW G501 wardrobe itu_chipboard gap 0.11 seen 0
+  wardrobe     depth  9.0 m: -45.8 dB, limit -39.1 dB, no
+ROW G501 bed_down mattress gap 0.12 seen 0
+  bed_down     depth  0.7 m: -37.5 dB, limit -36.8 dB, no
+  sofa_long: not judged (3 empty places)
+ROW G501 sofa_side sofa gap 0.08 seen 0
+  sofa_side    depth  7.0 m: -45.2 dB, limit -36.1 dB, no
+ROW G501 bookshelf itu_wood gap 0.08 seen 0
+  bookshelf    depth  3.0 m: -30.3 dB, limit -24.2 dB, no
+ROW G501 dining_table itu_wood gap 1.23 seen 1
+  dining_table depth  8.3 m: -45.2 dB, limit -48.5 dB, seen
+ROW G501 chair_0 itu_wood gap 2.47 seen 1
+  chair_0      depth  8.0 m: -45.2 dB, limit -48.5 dB, seen
+ROW G501 chair_1 itu_wood gap 1.58 seen 1
+  chair_1      depth  8.0 m: -45.2 dB, limit -48.5 dB, seen
+  tv_unit: not judged (12 empty places)
+ROW G501 low_table itu_wood gap 0.70 seen 0
+  low_table    depth  0.7 m: -37.3 dB, limit -36.7 dB, no
+ROW G501 fridge itu_metal gap 0.17 seen 0
+  fridge       depth  0.2 m: -37.1 dB, limit -36.7 dB, no
+ROW G501 washer itu_metal gap 0.08 seen 0
+  washer       depth  7.1 m: -53.7 dB, limit -36.1 dB, no
+ROW G501 oven itu_metal gap 0.09 seen 1
+  oven         depth  5.6 m: -26.5 dB, limit -27.5 dB, seen
+ROW G501 shoe_cabinet itu_chipboard gap 0.13 seen 0
+  shoe_cabinet depth 11.7 m: -56.7 dB, limit -50.0 dB, no
+ROW G501 chair_metal itu_metal gap 1.45 seen 0
+  chair_metal  depth  3.0 m: -30.7 dB, limit -24.2 dB, no
+ROW G501 tv_2 itu_metal gap 0.06 seen 0
+  tv_2         depth  2.4 m: -30.9 dB, limit -24.2 dB, no
+ROW G501 split_ac_3 itu_metal gap 0.06 seen 0
+  split_ac_3   depth  2.3 m: -30.4 dB, limit -24.2 dB, no
+ROW G501 tv_5 itu_metal gap 0.06 seen 1
+  tv_5         depth  4.1 m: -28.2 dB, limit -31.9 dB, seen
+ROW G501 mirror_7 itu_metal gap 0.06 seen 0
+  mirror_7     depth  1.9 m: -30.9 dB, limit -24.2 dB, no
+COUNT G501 5 17
+G502: antennas [2.46, 2.96] m, 21.8 m from the house, 316 records
+  kitchen_base: not judged (16 empty places)
+  kitchen_wall_units: not judged (16 empty places)
+ROW G502 wardrobe itu_chipboard gap 0.15 seen 0
+  wardrobe     depth  1.6 m: -23.8 dB, limit -13.0 dB, no
+ROW G502 bed_down mattress gap 0.19 seen 0
+  bed_down     depth  3.1 m: -51.8 dB, limit -39.9 dB, no
+  sofa_long: not judged (16 empty places)
+ROW G502 sofa_side sofa gap 0.07 seen 1
+  sofa_side    depth  7.0 m: -26.6 dB, limit -44.7 dB, seen
+ROW G502 bookshelf itu_wood gap 0.12 seen 0
+  bookshelf    depth  5.1 m: -24.7 dB, limit -24.0 dB, no
+ROW G502 dining_table itu_wood gap 1.39 seen 0
+  dining_table depth  1.4 m: -30.6 dB, limit -13.0 dB, no
+ROW G502 chair_0 itu_wood gap 1.14 seen 0
+  chair_0      depth  1.1 m: -30.7 dB, limit -13.0 dB, no
+ROW G502 chair_1 itu_wood gap 1.14 seen 0
+  chair_1      depth  1.1 m: -30.6 dB, limit -13.0 dB, no
+ROW G502 tv_unit itu_wood gap 0.13 seen 0
+  tv_unit      depth  9.2 m: -55.2 dB, limit -47.2 dB, no
+ROW G502 low_table itu_wood gap 0.56 seen 0
+  low_table    depth  9.5 m: -52.7 dB, limit -47.0 dB, no
+ROW G502 fridge itu_metal gap 0.10 seen 0
+  fridge       depth  1.9 m: -23.8 dB, limit -13.0 dB, no
+ROW G502 washer itu_metal gap 0.13 seen 1
+  washer       depth 10.7 m: -44.4 dB, limit -47.1 dB, seen
+ROW G502 oven itu_metal gap 0.09 seen 1
+  oven         depth  4.9 m: -22.7 dB, limit -24.8 dB, seen
+ROW G502 shoe_cabinet itu_chipboard gap 0.17 seen 1
+  shoe_cabinet depth  6.5 m: -27.3 dB, limit -27.8 dB, seen
+ROW G502 chair_metal itu_metal gap 0.76 seen 0
+  chair_metal  depth  6.3 m: -32.1 dB, limit -27.7 dB, no
+ROW G502 mirror_4 itu_metal gap 0.06 seen 0
+  mirror_4     depth  6.1 m: -30.7 dB, limit -26.3 dB, no
+COUNT G502 4 15
+G503: antennas [2.77, 3.27] m, 22.4 m from the house, 316 records
+ROW G503 kitchen_base itu_chipboard gap 0.08 seen 1
+  kitchen_base depth  0.7 m: -24.0 dB, limit -24.4 dB, seen
+ROW G503 kitchen_wall_units itu_chipboard gap 0.08 seen 1
+  kitchen_wall_units depth  0.7 m: -24.0 dB, limit -24.4 dB, seen
+ROW G503 wardrobe itu_chipboard gap 0.14 seen 0
+  wardrobe     depth  5.1 m: -32.6 dB, limit -25.5 dB, no
+  bed_down: not judged (7 empty places)
+ROW G503 sofa_long sofa gap 1.03 seen 0
+  sofa_long    depth  1.7 m: -32.7 dB, limit -31.0 dB, no
+  sofa_side: not judged (0 empty places)
+ROW G503 bookshelf itu_wood gap 0.20 seen 0
+  bookshelf    depth  1.3 m: -31.2 dB, limit -24.4 dB, no
+  dining_table: not judged (10 empty places)
+ROW G503 chair_2 itu_wood gap 1.00 seen 0
+  chair_2      depth  8.2 m: -52.8 dB, limit -47.4 dB, no
+ROW G503 chair_3 itu_wood gap 1.00 seen 0
+  chair_3      depth  7.3 m: -53.0 dB, limit -47.4 dB, no
+ROW G503 tv_unit itu_wood gap 0.20 seen 0
+  tv_unit      depth 10.2 m: -53.2 dB, limit -49.1 dB, no
+ROW G503 low_table itu_wood gap 0.34 seen 0
+  low_table    depth  5.9 m: -37.5 dB, limit -34.7 dB, no
+  fridge: not judged (19 empty places)
+ROW G503 washer itu_metal gap 0.17 seen 0
+  washer       depth  8.5 m: -54.1 dB, limit -48.5 dB, no
+ROW G503 oven itu_metal gap 0.12 seen 0
+  oven         depth 10.1 m: -55.1 dB, limit -49.1 dB, no
+ROW G503 shoe_cabinet itu_chipboard gap 0.13 seen 0
+  shoe_cabinet depth  9.7 m: -52.9 dB, limit -49.1 dB, no
+ROW G503 chair_metal itu_metal gap 0.83 seen 0
+  chair_metal  depth  3.6 m: -58.0 dB, limit -36.6 dB, no
+ROW G503 tv_2 itu_metal gap 0.06 seen 0
+  tv_2         depth  5.4 m: -31.8 dB, limit -25.5 dB, no
+ROW G503 split_ac_3 itu_metal gap 0.06 seen 1
+  split_ac_3   depth  2.0 m: -24.0 dB, limit -24.4 dB, seen
+ROW G503 tv_5 itu_metal gap 0.06 seen 1
+  tv_5         depth  7.1 m: -50.7 dB, limit -50.7 dB, seen
+COUNT G503 4 16
+G504: antennas [3.14, 3.64] m, 23.7 m from the house, 316 records
+ROW G504 kitchen_base itu_chipboard gap 0.13 seen 0
+  kitchen_base depth  2.1 m: -25.1 dB, limit -22.5 dB, no
+ROW G504 kitchen_wall_units itu_chipboard gap 0.13 seen 0
+  kitchen_wall_units depth  2.1 m: -27.7 dB, limit -22.5 dB, no
+ROW G504 wardrobe itu_chipboard gap 0.09 seen 0
+  wardrobe     depth  8.7 m: -50.8 dB, limit -39.0 dB, no
+ROW G504 bed_down mattress gap 0.08 seen 0
+  bed_down     depth 10.2 m: -56.0 dB, limit -53.7 dB, no
+ROW G504 sofa_long sofa gap 0.18 seen 0
+  sofa_long    depth  2.4 m: -30.0 dB, limit -22.5 dB, no
+ROW G504 sofa_side sofa gap 0.18 seen 0
+  sofa_side    depth  2.0 m: -29.0 dB, limit -22.5 dB, no
+ROW G504 bookshelf itu_wood gap 0.11 seen 1
+  bookshelf    depth  6.7 m: -35.0 dB, limit -38.0 dB, seen
+ROW G504 dining_table itu_wood gap 0.80 seen 0
+  dining_table depth  9.2 m: -55.9 dB, limit -55.3 dB, no
+ROW G504 chair_0 itu_wood gap 0.89 seen 0
+  chair_0      depth  8.9 m: -55.9 dB, limit -45.5 dB, no
+ROW G504 chair_1 itu_wood gap 0.89 seen 0
+  chair_1      depth  8.9 m: -56.8 dB, limit -45.5 dB, no
+ROW G504 tv_unit itu_wood gap 0.12 seen 0
+  tv_unit      depth  2.7 m: -29.8 dB, limit -22.5 dB, no
+ROW G504 low_table itu_wood gap 1.23 seen 0
+  low_table    depth  2.7 m: -28.7 dB, limit -22.5 dB, no
+ROW G504 fridge itu_metal gap 0.14 seen 0
+  fridge       depth  0.1 m: -36.9 dB, limit -36.1 dB, no
+ROW G504 washer itu_metal gap 0.07 seen 0
+  washer       depth 11.2 m: -56.4 dB, limit -53.7 dB, no
+ROW G504 oven itu_metal gap 0.12 seen 0
+  oven         depth 10.4 m: -55.6 dB, limit -54.1 dB, no
+ROW G504 shoe_cabinet itu_chipboard gap 0.16 seen 0
+  shoe_cabinet depth  0.2 m: -38.1 dB, limit -37.0 dB, no
+ROW G504 chair_metal itu_metal gap 0.19 seen 0
+  chair_metal  depth  5.7 m: -39.9 dB, limit -37.8 dB, no
+ROW G504 mirror_4 itu_metal gap 0.06 seen 1
+  mirror_4     depth  9.3 m: -52.2 dB, limit -52.3 dB, seen
+ROW G504 split_ac_6 itu_metal gap 0.06 seen 0
+  split_ac_6   depth 10.1 m: -56.3 dB, limit -54.1 dB, no
+COUNT G504 2 19
+G505: antennas [2.58, 3.08] m, 22.9 m from the house, 316 records
+ROW G505 kitchen_base itu_chipboard gap 0.13 seen 0
+  kitchen_base depth  1.5 m: -32.1 dB, limit -10.0 dB, no
+ROW G505 kitchen_wall_units itu_chipboard gap 0.13 seen 0
+  kitchen_wall_units depth  1.5 m: -32.3 dB, limit -10.0 dB, no
+ROW G505 wardrobe itu_chipboard gap 0.10 seen 0
+  wardrobe     depth  6.7 m: -49.6 dB, limit -45.7 dB, no
+ROW G505 bed_down mattress gap 0.14 seen 0
+  bed_down     depth  7.0 m: -44.1 dB, limit -43.7 dB, no
+ROW G505 sofa_long sofa gap 0.19 seen 0
+  sofa_long    depth  1.2 m: -10.4 dB, limit -10.0 dB, no
+ROW G505 sofa_side sofa gap 0.94 seen 0
+  sofa_side    depth  0.9 m: -31.1 dB, limit -10.0 dB, no
+ROW G505 bookshelf itu_wood gap 0.12 seen 0
+  bookshelf    depth  0.1 m: -44.9 dB, limit -38.6 dB, no
+ROW G505 dining_table itu_wood gap 0.13 seen 0
+  dining_table depth  1.8 m: -21.6 dB, limit -10.0 dB, no
+ROW G505 chair_0 itu_wood gap 1.10 seen 0
+  chair_0      depth  3.1 m: -19.2 dB, limit -10.0 dB, no
+ROW G505 chair_1 itu_wood gap 1.10 seen 0
+  chair_1      depth  2.2 m: -18.0 dB, limit -10.0 dB, no
+ROW G505 tv_unit itu_wood gap 0.08 seen 0
+  tv_unit      depth  5.1 m: -42.5 dB, limit -38.9 dB, no
+ROW G505 low_table itu_wood gap 1.25 seen 0
+  low_table    depth  9.1 m: -55.2 dB, limit -53.5 dB, no
+ROW G505 fridge itu_metal gap 0.10 seen 0
+  fridge       depth  5.7 m: -47.0 dB, limit -44.6 dB, no
+ROW G505 washer itu_metal gap 0.13 seen 0
+  washer       depth  9.1 m: -56.3 dB, limit -53.5 dB, no
+ROW G505 oven itu_metal gap 0.12 seen 0
+  oven         depth 10.1 m: -56.1 dB, limit -53.3 dB, no
+ROW G505 shoe_cabinet itu_chipboard gap 0.20 seen 0
+  shoe_cabinet depth  5.8 m: -50.7 dB, limit -45.8 dB, no
+ROW G505 chair_metal itu_metal gap 0.89 seen 0
+  chair_metal  depth  1.5 m: -49.6 dB, limit -45.0 dB, no
+ROW G505 split_ac_0 itu_metal gap 0.06 seen 0
+  split_ac_0   depth  1.6 m: -26.4 dB, limit -10.0 dB, no
+ROW G505 split_ac_6 itu_metal gap 0.06 seen 0
+  split_ac_6   depth  3.4 m: -45.3 dB, limit -40.8 dB, no
+ROW G505 mirror_7 itu_metal gap 0.06 seen 0
+  mirror_7     depth  6.5 m: -55.6 dB, limit -46.3 dB, no
+COUNT G505 0 20
+ALL 15 of 87 | within 0.3 m of a wall 12 of 63 | farther 3 of 24 | over 1 m 3 of 12 | not judged 11

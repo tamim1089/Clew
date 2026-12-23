@@ -1,0 +1,1 @@
+P11.7.12 | solved | In headless Chrome with a 1440 x 900 window (813 pixels of page view) the live page is 813 pixels tall and does not scroll, after the small map was made 290 pixels wide (rendered, simulated G502). On a lower window it scrolls; no real laptop or car was tried. | sim/lab/heron_wave2.sh; app/live.html

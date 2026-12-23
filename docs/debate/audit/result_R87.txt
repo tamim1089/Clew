@@ -1,0 +1,18 @@
+P1.4.16 | RIGHT | redid: wall -97 dBm; noise -134 dBm a tone; 401 tones give 63 dB, 20 places 76 dB (otter_fix_out prints 89 and 81 for 400 and 66 places; same sum). Assumes all 401 tones are added up | none
+P1.1.16 | TOO STRONG | redid 8.5 + 1.2 = 9.7 and 16.3 + 1.2 = 17.5; fox/geometry_out.txt:14, one of the named sources, gives 12.8 dB for the same 10 cm walls | Corrected: weaker than the first echo by about 10 to 13 dB for 10 cm walls (two ways of averaging the band) and 17.5 dB for thick ones.
+P5.5.20 | RIGHT | BRIEF.md:17 and NIGHT.md:225 hold the owner's words | none
+P1.2.2 | RIGHT | batch_out.txt:3; fox_batch.py reads street scans; far_sums.txt west 7.2 + 1.1 = 8.3 m behind drawn lines (those were right, 0.00 wrong) | none
+P1.9.20 | RIGHT | far_strip_out.txt aimed rows: 100 % west, 57, 80, 88 % front | none
+P4.10.7 | TOO STRONG | NIGHT.md 12:27: numbers match, but 0.38/0.36 is the old union count that NIGHT.md 12:44 says used the true wall | Corrected: add "old count, merged with the true wall; strict count of the same four houses is 0.36 shown, 0.38 wrong".
+P2.4.15 | NOT ANSWERED | otter_far_rows_out.txt lines 2, 8, 11: 21.8 dB and 1.7 to 1.9 m match; the straight path pays the same wall, and line 8 gives 23 cm extra path each way, which the answer leaves out | Corrected: the ground copy of an inner wall pays the same garden wall as the direct echo and arrives about 23 cm later each way (2.5 m antenna, 1 m target); whether the map draws it was not tested.
+P2.5.11 | RIGHT | crane_far_v4 NEAR 1.2; crane_far_score.py:20 stops 0.55 m short; G502 depth printed 11.427 m | none
+P1.2.10 | RIGHT | reran fox_materials.py: 2.8 dB, -3.5 dB | none
+P4.5.2 | RIGHT | recount.md strict rows: 0.11/0.50 street, 0.36/0.38 two men, G502 only passes | none
+P3.10.17 | NOT ANSWERED | fox items P1.3.8 and P1.1.13 numbers match; the answer ranks outside openings by loss and says nothing on an open door | Corrected: the outer openings to prefer are open window, then glass or wood door; where to stand to see through an open inner doorway was not worked out or measured.
+P1.10.19 | RIGHT | NIGHT.md 07:18 to 07:23 three fails; 13:35 G901 0.65/0.27, ground 0.33, 0 of 4 doorways | none
+P4.10.12 | RIGHT | recount.md strict rows, all eight pairs match | none
+P5.9.15 | RIGHT | bat/far_rows.out lines 16 and 18: 8.2, 2.7, 15.1 to 23.7, 2.8 to 17.4 dB at 25 m | none
+P6.8.20 | RIGHT | hex_sort.txt:77; app/villa.html:205 has "Moves, height unclear" | none
+P4.10.18 | RIGHT | r901_unseen.txt: house 0.65/0.27, ground 1.00/0.33; NIGHT.md 13:35 frozen 12:51, first scan 13:07 | none
+P1.3.17 | RIGHT | reran fox_materials.py 12.6 and 22.4 dB; Stone row 10.9, 14.9, 14.8 dB | none
+P1.8.3 | RIGHT | ran villa G502: one wall height 1.959 m; villa_real.py:229 uses it on every side | none

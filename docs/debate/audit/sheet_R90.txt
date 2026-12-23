@@ -1,0 +1,64 @@
+## P5.1.1
+Opening in a block wall
+Answer (ruled out): From 20 m the street-side picture does not tell an opening from block wall: it marks 0.31 of 183 inner doorway places and 0.23 of 766 solid places (simulated, seen houses G501, G502, G504, G505, frozen wall rule, doors in mixed states).
+Source named: docs/debate/agents/fox/batch_out.txt
+
+## P5.2.17
+Broken door
+Answer (ruled out): A leaf with its lower 0.5 m broken out does not show from over the garden wall: at antenna height 2.46 m it differs 0.1 dB from a whole leaf (calculated, flat leaf, 27 m, no noise), because the row sends its echo from its own height, above the hole. Edge echoes not counted.
+Source named: sim/lab/mole_wave2.py (docs/debate/agents/mole/wave2_out.txt)
+
+## P4.3.18
+Line caused by a table edge
+Answer (ruled out): 20 m, antennas over the garden wall, seen G501-G505 (simulated): a drawn line sits on a table face in 0.02 of places, the same 0.02 as 0.6 m aside. No sign table edges cause lines. Tables at wall depth could not be judged.
+Source named: docs/debate/agents/crane/wave2_out.txt
+
+## P4.8.7
+Doors to every room
+Answer (ruled out): 'Every room has a door' cannot be used from 20 m: the rule needs seen doorways, and on the ground floor 5.5 of 5.5 m of open doorway in view are drawn as solid (simulated, seen houses).
+Source named: docs/debate/NIGHT.md
+
+## P4.6.6
+Maid room
+Answer (ruled out): 20 m, seen G501-G505 (simulated): where two walls stand 0.15 to 1.7 m apart behind each other, both are drawn at 0.00 of 430 places and at least one at 0.25. A small room cannot be drawn from two facing sides.
+Source named: docs/debate/agents/crane/wave2_out.txt
+
+## P4.3.20
+Line caused by a kitchen block
+Answer (ruled out): 20 m, seen G501-G505 (simulated): a line sits on a kitchen unit face in 0 of 154 places, against 5 of 438 at 0.6 m aside. Metal pieces such as the fridge: 1 of 153, against 0 of 413. Pieces at wall depth could not be judged.
+Source named: docs/debate/agents/crane/wave2_out.txt
+
+## P4.8.13
+Chance for each wall
+Answer (ruled out): A learned '90 percent sure' is not usable: with a house left out, only 1 wall piece reached 90 percent and it was not on a wall (20 m, simulated, seen houses).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P5.2.5
+Shut
+Answer (ruled out): At 20 m, antennas above the garden wall (2.5 to 3.6 m), shut doorways are not found: a doorway lane outranks blank wall of the same wall 0.34 of the time on the low row and 0.46 on the high row (0.50 is a coin). 24 doorways, seen houses G501 to G505, wall depth from the plan (simulated). Rows through the wall untried.
+Source named: sim/lab/mole_wave2.py (docs/debate/agents/mole/wave2_out.txt)
+
+## P4.11.6
+Walls guessed from doors and furniture
+Answer (ruled out): From 20 m there are no door marks to hint walls from: the picture marks 0.31 of 183 doorway places against 0.23 of 766 solid ones, so a doorway is not told from wall (simulated, seen houses G501, G502, G504, G505). Furniture as a wall hint was not tried.
+Source named: docs/debate/agents/fox/batch_out.txt
+
+## P4.3.19
+Line caused by a sofa back
+Answer (ruled out): 20 m, seen G501-G505 (simulated): a line sits on a sofa face in 0 of 265 places, against 14 of 608 just 0.6 m aside. No sign of sofa-back lines. Sofas at wall depth could not be judged.
+Source named: docs/debate/agents/crane/wave2_out.txt
+
+## P5.2.4
+Open by a hand width
+Answer (ruled out): A hand-wide gap (10 cm) beside a shut leaf changes the focused level by at most 4.6 dB from 20 m (calculated, 12 m walk, no noise), inside the -9 to +6 dB that blank wall lanes spread (simulated, G501 to G505). One look cannot tell it from shut.
+Source named: sim/lab/mole_wave2.py (docs/debate/agents/mole/wave2_out.txt)
+
+## P7.8.19
+Parts that can be frozen
+Answer (solved): None may be frozen today. Drawn wall that is wrong: 0.27 for the whole of the first unseen house G901 (ground 0.33, upstairs 0.20; two men, simulated), at or above 1 in 5. Windows and stairs are not judged by the scorer, so there is nothing to freeze for them.
+Source named: results/oneside/r901_unseen.txt
+
+## P4.8.8
+No room without access
+Answer (ruled out): A 'room with no way in' flag cannot work from 20 m: ground open doorways are drawn as solid (5.5 of 5.5 m, simulated, seen houses), so a drawn closed room says nothing about a missed door.
+Source named: docs/debate/NIGHT.md

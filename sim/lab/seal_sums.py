@@ -60,3 +60,5 @@ print(f"aircraft or street noise at 50 Hz: wall {20 * np.log10(250 * 50) - 47:.0
 print(f"phone mast 100 MHz: distance cell {C / (2 * 100e6):.1f} m")
 for T in (4, 12):
     print(f"radar pass every {T} s: {1 / T:.2f} looks a second; breathing needs over {2 * 0.2:.1f} to {2 * 0.5:.1f}")
+# P9.2.6 an airport radar pulse about 1 MHz wide (assumed)
+print(f"airport radar, 1 MHz pulse: distance cell {C / (2 * 1e6):.0f} m")

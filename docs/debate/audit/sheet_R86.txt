@@ -1,0 +1,49 @@
+## P7.10.8
+100 rivals from another generator
+Answer (ruled out): The owner, 23 Dec: "for the drawing no need", so no house plan is used. Near range, method test: among 200 plans from a second generator the true plan ranked 10, 1, 134, 12 and 54 (simulated).
+Source named: docs/debate/mass/BRIEF.md:17; docs/debate/agents/ant/plan_tests_output.txt
+
+## P10.5.12
+Show the worst case
+Answer (solved): Worst so far, 20 m: one man in the street showed none of G504's walls, and on G503 69 % of the line he drew was wrong. Two men, strict count: worst are G503 with 47 % wrong and G501 with 25 % shown; 1 of 4 houses meets 30/30 (simulated, seen houses).
+Source named: docs/debate/agents/otter/recount.md
+
+## P11.8.11
+Drone permit
+Answer (solved): UAE civil aviation: an organisation needs an operator authorisation, a permission for each flight in a red zone, and security clearance if the drone records. The page says nothing about police exemption.
+Source named: https://www.gcaa.gov.ae/en/uas-registration
+
+## P7.2.2
+Separate entrance for guests
+Answer (solved): A separate majlis entrance is in house plans: the majlis has its own entry in a 1974 plan and one from the foyer in a 2000 plan (measured by others, paper read in part). So a second entrance for guests may exist; how often was not counted.
+Source named: docs/debate/audit/sources_E.txt
+
+## P11.9.18
+Price per set
+Answer (solved): Listed parts: about USD 1,645 now and USD 798 plus AED 805 later, before VAT, duties, some shipping and unpriced items such as long cables and a second computer. A full price per set is therefore higher.
+Source named: docs/hardware.md
+
+## P9.9.14
+Works with foam cladding
+Answer (solved): A plain 200 mm foam layer costs about 0.4 dB there and back (calculated, permittivity 1.1 assumed). Foil facing costs about 116 dB once at 1.6 GHz (calculated): mark it as cannot see. Foam cladding on the outside of a block wall was not run.
+Source named: docs/debate/agents/ant/materials_output.txt
+
+## P10.5.7
+What does theory allow
+Answer (solved): Cells 4.7 cm deep and 8.4 cm sideways at 27 m after a 15 m walk. Seen over the garden wall, the far wall is 12 dB over noise behind 2 inner walls at 1 microwatt and 36 dB behind 3 at 25 mW; through a garden wall about 22 dB less (calculated, outer wall 27 dB where the script has 24, clutter left out).
+Source named: sim/lab/fox_far_rows.py
+
+## P5.11.6
+Object counted when 50 % overlaps
+Answer (solved): Our furniture scorer doesn't use 50 % overlap; it asks for the box middle within 0.4 m or, in a second count, the near face within 0.4 m. Against the middle test the 50 % rule (shared area over the area of both together) is stricter for equal squares under about 1.2 m moved along one side (calculated).
+Source named: sim/lab/things_score.py; sim/lab/claude_check_astra25.py
+
+## P9.3.20
+Silence as evidence
+Answer (ruled out): Silence can't show a house is empty. Breathing (15 dB SPL inside) is about -30 dB SPL just outside a 45 dB block wall and talking (60) about 15, both under a 40 to 50 dB night street, and farther away it is quieter still (calculated, assumed levels, windows not covered).
+Source named: sim/lab/seal_senses.py
+
+## P10.5.18
+What does it cost
+Answer (solved): 20 m list: about USD 1,645 now, USD 798 plus AED 805 later (shop prices, nothing bought, not all items priced). Hand units on sale cost USD 6,000 to 47,500 in NIJ's 2012 survey (measured by others).
+Source named: https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf

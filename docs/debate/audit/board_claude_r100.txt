@@ -1,0 +1,1 @@
+P8.9.1 | solved | The two-man plan (front and back, four scan files) took 29.5 minutes for the whole of house G902 on the slower T4 card, from the last file of the house before to its own last file (measured, one house). So a villa fits in 55 minutes with this plan. All four sides, or more antenna heights, were not timed; no L4 was free today. | docs/debate/NIGHT.md, 14:04 line

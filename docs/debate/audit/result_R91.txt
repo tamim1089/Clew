@@ -1,0 +1,15 @@
+P7.9.1 | WRONG | opened docs/what_the_screen_may_say.md: it holds "no real wall has been measured" but not 0.27 | Same text; name results/oneside/r901_unseen.txt for 0.27 (HOUSE, one line one wall, one unseen house).
+P4.8.11 | NOT ANSWERED | aim_rerun.txt numbers match; but plans were picked by best fit, with no preference for a short plan, on G502 only | Best-fit plan picking fails on G502 (6.7 and 9.7 of 28.1 m right, 32 m wrong; 20 m, simulated); shortest description itself was not tried.
+P5.1.10 | RIGHT | wave2_out: steel -2.7 to 2.8 dB against block; blank lanes -9 to +6 dB |
+P5.3.7 | WRONG | ran a count: front-facing ground doorways are 24, of which 6 are open (G501 2, G503 2, G504 2); mole_wave2.py scores all of them, not shut ones | The upper-minus-lower row difference does not pick out doorways (open and shut together) from 20 m: 0.31 pooled, per house 0.29, 0.71, 0.17, 0.36, 0.36 (simulated, seen G501 to G505).
+P7.1.20 | RIGHT | read face_delay in crane_far_score.py: path search of 0.9 m, halved, is 0.45 m of depth |
+P4.8.12 | TOO STRONG | vote20.txt: 3.5, 0, 0, 4.0 match; the same file gives 4.5, 5.5, 8.0, 5.0 of 10 m at half radar weight and habit alone 5.5 on G505 | The radar-weighted vote gets 3.5, 0, 0, 4.0 of 10 m right; other weights reach up to 8.0 on one house (chosen after seeing), so weighting is not settled (20 m, simulated).
+P4.7.15 | TOO STRONG | r901_unseen.txt: 0.48 and 0.20 match, but no height is in it; one unseen house, under half the upstairs walls | From a 4.1 m row (docs/debate/NIGHT.md, raven_house.py) G901 upstairs: 0.48 shown, 0.20 wrong, one unseen house (20 m, two men, simulated); other heights were not compared on it.
+P5.2.12 | RIGHT | open minus glass from wave2_out: at most 3.8 dB |
+P4.3.3 | TOO STRONG | NIGHT.md 11:20 numbers match; same entry says both rows were above the 2.1 m door head, which the answer leaves out | From rows 2.46 to 3.64 m, above the door head, the doorway does not show as a cut (0.0 dB shut, -0.8 dB open, 0 of 15 views reach 6 dB; simulated, G501, G502); lower rows are not covered by this.
+P5.1.5 | RIGHT | glass against block at most 1.8 dB, against steel 1.9 dB |
+P5.3.1 | RIGHT | open doorway 0.6 to 2.0 dB in wave2_out; limit of low rows is stated |
+P5.3.17 | RIGHT | strip 23 to 31 dB under block in wave2_out |
+P7.8.1 | NOT ANSWERED | r901_unseen.txt: 0 of 4, 5 of 5 wrong, and 4 of 10, 10 of 14 match; the file itself says "not decided" on the unseen house | One doorway-gap finder is weak (seen 4 of 10, unseen 0 of 4, too few to decide); whether gaps can support walls is open.
+COUNTS: RIGHT 6, WRONG 2, TOO STRONG 3, NOT ANSWERED 2, CANNOT SAY 0, OWN 0
+META: I took for granted that a row's label (shut, open) matches what its script selects; check the mask in the code first. NIGHT.md 13:58 has the same "24 shut doorways" slip.

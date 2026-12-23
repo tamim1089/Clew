@@ -1,0 +1,19 @@
+## P4.5.20
+Order of adding sides
+Answer (solved): In the 20 m reader frozen now the order does not matter: front then back and back then front gave the same lines on both floors of G503 (simulated, seen house). In the older join script the order could change the count (calculated example by Astra); that script was replaced because it also used the true wall to join lines.
+Source named: sim/lab/claude_order_swap.py; docs/debate/NIGHT.md
+
+## P8.9.13
+Only the paths that matter
+Answer (ruled out): A fixed cut at 60 dB under the strongest path can move an echo by 1 dB: 110 dropped paths, each just under the cut and all pulling the same way, do it (calculated worst case). To stay within 1 dB, drop paths only while their sizes add up to less than 0.109 of what is kept in that echo.
+Source named: sim/lab/claude_check_astra25.py
+
+## P11.2.20
+Empty house, to be sure
+Answer (ruled out): A blank map can't show that a house is empty: an unseen person and an empty room look the same, and from 20 m the tool doesn't look for people at all. The live page says "People: not looked for. Someone may be here." and calls a blank area "nothing seen here, not proof it is empty".
+Source named: app/live.html; docs/what_the_screen_may_say.md
+
+## P5.11.6
+Object counted when 50 % overlaps
+Answer (solved): Our scorers don't use 50 % overlap; they ask for the middle within 0.4 m. Counted as shared area over the area of both together, a thing 0.39 m off scores 21 % if it is a 0.6 m square and 51 % if it is 1.2 m, so the 50 % rule is the stricter one for anything under about 1.2 m (calculated, equal squares moved along one side).
+Source named: sim/lab/claude_check_astra25.py; sim/lab/things_score.py

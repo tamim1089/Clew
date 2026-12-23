@@ -1,0 +1,1 @@
+P10.5.18 | solved | 20 m list: about USD 1,645 now, USD 798 plus AED 805 later (shop prices, nothing bought, not all items priced). FCC-certified hand-held wall radars cost USD 6,000 to 47,500 in NIJ's 2012 survey; the same report lists one uncertified hand-held at just under USD 100,000 (from others). | docs/hardware.md; https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf

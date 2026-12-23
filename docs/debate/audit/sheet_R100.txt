@@ -1,0 +1,24 @@
+## P5.5.14
+Fire rules for exits
+Answer (solved): Do not use fire rules to place doors: a text search of the UAE Fire and Life Safety Code, 2011 edition, for villa, dwelling and one-and-two family finds no rule on inside door places. Later editions and local rules were not read, so the tool takes no hint from them.
+Source named: https://fire-matrix.org/wp-content/uploads/2021/12/UAE-FIRE-CODE-EN.pdf
+
+## P5.1.16
+Curtain instead of a door
+Answer (solved): A 2 mm cloth curtain with permittivity 2 assumed echoes at -23 dB, 17 dB under a block wall, and lets nearly all of the wave through (calculated, flat sheet). So a curtain makes no wall echo of its own and the radar cannot report it; from 20 m the tool does not tell open doorways from wall anyway.
+Source named: docs/debate/agents/mole/mole_things.txt:68
+
+## P11.7.12
+Laptop in the car
+Answer (solved): In headless Chrome with a 1440 x 900 window (813 pixels of page view) the live page is 813 pixels tall and does not scroll, after the small map was made 290 pixels wide (rendered, simulated G502). On a lower window it scrolls; no real laptop or car was tried.
+Source named: sim/lab/heron_wave2.sh; app/live.html
+
+## P5.2.20
+State we cannot tell, shown as unknown
+Answer (solved): The live screen does this: every solid line is labelled "wall or door, open or shut", and it says that from 2.3 to 2.8 m a door, open or shut, is drawn as wall. It reports no door state.
+Source named: app/live.html
+
+## P8.9.1
+55 minutes per villa on an L4
+Answer (solved): The two-man plan (front and back, four scan files) took 29.5 minutes for the whole of house G902 on the slower T4 card, from the last file of the house before to its own last file (measured, one house). So a villa fits in 55 minutes with this plan. All four sides, or more antenna heights, were not timed; no L4 was free today.
+Source named: docs/debate/NIGHT.md, 14:04 line

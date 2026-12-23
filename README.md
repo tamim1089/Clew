@@ -12,6 +12,21 @@ Two people, or two drones, stay about 20 m outside the garden wall. They send we
 
 **A normal street gives less than 20 m.** From garden wall to the opposite garden wall an access lane is about 9 to 12 m and a residential street about 12 to 17 m (our sum from the Abu Dhabi street design manual; Dubai and Sharjah widths were not found). Use 20 m only on a wide road or an empty plot ([where to stand](docs/debate/agents/bee/where_to_stand.md)). Everything there is simulated or calculated, **nothing is tested on a real villa**, and **people are not covered**.
 
+### Two houses nobody had looked at, scored once
+
+The rules were fixed before the scans and nothing was changed afterwards. Two men, street side and back, about 20 m outside the garden wall, simulated, 2026-12-23. A house passes with at least 30 % of its walls shown and at most 30 % of the drawn line wrong.
+
+| House | Part | Walls shown | Drawn line that is wrong | Passes |
+|---|---|---|---|---|
+| G901 | Ground floor | 100 % | 33 % | no |
+| G901 | Upstairs, from a 4.1 m mast | 48 % | 20 % | yes |
+| G901 | Whole house | 65 % | 27 % | **yes** |
+| G902 | Ground floor | 0 % | 100 % | no |
+| G902 | Upstairs, from a 4.1 m mast | 66 % | 37 % | no |
+| G902 | Whole house | 41 % | 70 % | **no** |
+
+An earlier rule, also fixed beforehand, failed on all three houses it had not seen (G501, G504, G505). Lines put at random depths show only 4 to 8 % of the walls, so the walls found upstairs, and on G901's ground floor, are real finds. On G902's ground floor nothing was found. One house in two is not a method you can trust. A doorway finder on the same scans found 2 of 11 doorways and 16 of its 19 marks were wrong, no better than luck. Sources: [G901](results/oneside/r901_unseen.txt), [G902](results/oneside/r902_unseen.txt). A third house decides (2 of 3 must pass).
+
 ### From 20 m, walls work in part and the rest mostly fails
 
 Made-up practice houses, ground floor. Figures marked "old scan" come from scans that are being repeated because the simulator had faults.

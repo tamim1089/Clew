@@ -1,0 +1,15 @@
+G501 rows 3.07 and 3.57 m, 5 doorways in front-facing ground walls: row difference 0.29, weak on low row 0.43, weak on high row 0.63
+G502 rows 2.46 and 2.96 m, 2 doorways in front-facing ground walls: row difference 0.71, weak on low row 0.60, weak on high row 0.44
+G503 rows 2.77 and 3.27 m, 6 doorways in front-facing ground walls: row difference 0.17, weak on low row 0.10, weak on high row 0.31
+G504 rows 3.14 and 3.64 m, 6 doorways in front-facing ground walls: row difference 0.36, weak on low row 0.38, weak on high row 0.39
+G505 rows 2.58 and 3.08 m, 5 doorways in front-facing ground walls: row difference 0.36, weak on low row 0.42, weak on high row 0.52
+doorway lane against blank lane of the same wall, chance it ranks first (0.50 is a coin), five houses pooled: 0.31 0.34 0.46 (difference, low row, high row)
+blank wall lanes, level against the wall's median: 10th to 90th percentile -9 to +6 dB, 778 lanes
+first and last 2 m of the walk: wall places with a line 50/556; the rest 61/1133
+sum shut steel leaf: dB weaker than whole wall by antenna height (2.46, 2.77, 2.96, 3.14, 3.57): -2.7 0.1 2.6 2.8 -2.2
+sum shut glass leaf: dB weaker than whole wall by antenna height (2.46, 2.77, 2.96, 3.14, 3.57): -1.8 -0.4 0.7 1.2 -0.7
+sum open doorway: dB weaker than whole wall by antenna height (2.46, 2.77, 2.96, 3.14, 3.57): 2.0 -0.6 -1.4 -1.5 1.2
+sum shut wood leaf: dB weaker than whole wall by antenna height (2.46, 2.77, 2.96, 3.14, 3.57): 1.0 -1.6 -2.2 -1.7 2.6
+sum at 2.46 m: a leaf with its lower 0.5 m gone differs from a whole leaf by 0.1 dB
+sum: a 10 cm full-height gap beside a shut leaf changes the focused level by at most 4.6 dB
+sum: a 13 mm metal strip on the floor, dB under block wall, by height: 31 30 29 27 23

@@ -1,0 +1,59 @@
+## P7.5.5
+Door added
+Answer (ruled out): No house drawing in the tool ("for the drawing no need"). Old side result: closing each of 4 plan doorways raised the score by 0.02 to 0.41 dB (simulated, G502, 20 m). The checker found shut wooden doors in all 4, so that leans to the truth; too small to rely on.
+Source named: docs/debate/agents/bee/aim_rerun.txt
+
+## P7.5.10
+Partition of gypsum
+Answer (ruled out): No house drawing in the tool, so no plan check. A two-board gypsum wall echoes -5.6 dB against -6.9 dB for the G502 block wall (calculated, flat sheets, straight on, 1.6 to 4.8 GHz), so it is not expected to be silent.
+Source named: docs/debate/agents/things/layers_out.txt
+
+## P8.9.6
+Interpolation between places
+Answer (ruled out): Arbitrary raw echoes cannot be filled in between places 40 cm apart: at 4.8 GHz places must be 1.6 cm apart, or 2.7 cm if nothing arrives over 35 degrees off the beam (calculated). The stored fill tests dropped tones, not places; no spatial fill was tried.
+Source named: sim/lab/seal_batch.py
+
+## P9.3.20
+Silence as evidence
+Answer (ruled out): 20 m: silence cannot show a house is empty. Breathing (15 dB SPL inside) comes out about -30 dB SPL at 1 m outside a 45 dB wall and -51 at 22 m; even talking (60) is about -6 at 22 m, under a 40 to 50 dB SPL night street (calculated, assumed levels, block wall, windows not covered).
+Source named: sim/lab/seal_senses.py
+
+## P7.5.14
+Drawing without furniture
+Answer (ruled out): No house drawing goes into the tool ("for the drawing no need"), so no plan says what furniture stands there. Furniture has no valid 20 m radar score (not measured).
+Source named: docs/debate/NIGHT.md
+
+## P8.8.17
+Comparison with published measurements
+Answer (solved): Block loss against NISTIR 6055 (measured by others), their time gate on the calculated side: mean difference over nine frequencies from 1.6 to 4.8 GHz (none between 2 and 3 GHz) is within 1 dB for 3 of 5 value pairs and 2.6 dB for all; single frequencies differ by up to about 8 dB (calculated). Reflection is not compared.
+Source named: sim/lab/block_nist.py
+
+## P8.9.19
+Download time
+Answer (ruled out): Download is not a limit for the 8 MHz two-row pole files: 6.65 and 8.45 MB a side (measured on disk), about 30 MB a villa, 3 minutes needs over 1.34 Mbit/s. At 4 MHz the west file is 13.3 MB, about 60 MB a villa, over 2.7 Mbit/s (estimated). Field link speed not measured.
+Source named: sim/lab/seal_mass.py
+
+## P8.9.18
+Start up time
+Answer (solved): Start-up is about 2.5 minutes on each new machine. The first house took 248 s in all, later windows 17 to 19 s each with six processes at once (measured on the rented card).
+Source named: docs/debate/mass/LEVERS.md
+
+## P9.2.6
+Airport radar
+Answer (ruled out): Airport radar: one pass every 4 to 12 s gives 0.08 to 0.25 looks a second, under the 0.4 to 1.0 needed for a breathing rate; a pulse about 1 MHz wide gives 150 m distance cells, so it cannot place walls or people in a villa (calculated; pass time and pulse width assumed).
+Source named: sim/lab/seal_sums.py
+
+## P7.2.2
+Separate entrance for guests
+Answer (solved): A separate majlis entrance is in government house plans: its own entry in 1974, one from the foyer in 2000 (measured by others, paper read in part). So a second entrance door may exist; how often was not counted.
+Source named: docs/debate/audit/sources_E.txt
+
+## P8.10.19
+Price of the kit
+Answer (solved): Shop-page prices read or carried on 23 December: USD 1,645 for the lab test now, about USD 798 plus AED 805 later. Not in these: long cables, second computer, crossbar and tape, some shipping and any duty. Several shop pages refused us, so those are older readings.
+Source named: docs/hardware.md
+
+## P9.5.7
+Metal detector for rebar
+Answer (ruled out): 20 m: a 0.3 m coil metal detector loses about 255 dB at 20 m against touching, there and back (calculated, near-field coil), so it cannot find rebar from the stand. Near the wall was not looked at; the team stays about 20 m outside the garden wall and does not touch the house.
+Source named: sim/lab/seal_sums.py

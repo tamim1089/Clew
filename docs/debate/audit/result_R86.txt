@@ -1,0 +1,12 @@
+P7.10.8 | RIGHT | Opened plan_tests_output.txt: ranks among the 200 second-generator plans are 10, 1, 134, 12, 54 (G501 to G505). BRIEF.md carries the owner's words on drawings.
+P10.5.12 | RIGHT | recount.md: street man strict G504 0.00 shown, G503 0.69 wrong; two men strict G503 0.47 wrong, G501 0.25 shown, 1 of 4 passes.
+P11.8.11 | RIGHT | Opened the GCAA page: operator authorisation, permission per flight in a red zone, security clearance for capturing devices in any zone, no police exemption stated.
+P7.2.2 | RIGHT | sources_E.txt: majlis own entry (1974 plan), separate entrance from the foyer (2000 plan); frequency not counted.
+P11.9.18 | RIGHT | hardware.md: 1,080+151.68+253.48+85+75 = 1,645; 224.96+269.74+303 = 798, plus AED 805.36 before VAT; long cables and second computer unpriced.
+P9.9.14 | RIGHT | materials_output.txt: foam 0.2 dB once, foil 115.6 dB once at 1.6 GHz. The newer ant_foam run fills block cores with foam, so it is not outside cladding.
+P10.5.7 | CANNOT SAY | Reran fox_far_rows.py with outer wall 27: 12 dB (2 walls) and 36 dB (3 walls, 25 mW) hold; cells 4.7 and 8.5 cm hold. The named script has no garden wall, so "about 22 dB less" cannot be checked there. Corrected: "...through a garden wall less again: 22 to 27 dB if it costs 11 to 13.5 dB one way (assumed, not run by this script)".
+P5.11.6 | RIGHT | things_score.py match(): box middles within 0.4 m, or face point within 0.4 m of the footprint. Equal squares: overlap/union >= 0.5 means shift <= side/3, under 0.4 m for side under 1.2 m.
+P9.3.20 | RIGHT | seal_senses.py lines 40-42: 15-45 = -30 dB, 60-45 = 15 dB, street 40 to 50 dB (assumed levels).
+P10.5.18 | TOO STRONG | NIJ 2012 text: USD 6,000 to 47,500 is its table of three hand units; it also lists the handheld SuperVision 1600 at just under USD 100,000 (not FCC certified). Parts totals match hardware.md. Corrected: "...FCC-certified hand units cost USD 6,000 to 47,500 in NIJ's 2012 survey (measured by others)."
+Counts: RIGHT 8, TOO STRONG 1, CANNOT SAY 1, WRONG 0, NOT ANSWERED 0, OWN 0.
+META: the sheet has 10 rows; the two misses are a figure the named source does not hold (garden wall) and a price range that holds only for certified units.

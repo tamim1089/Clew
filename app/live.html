@@ -22,7 +22,7 @@
   .k-side { background: repeating-linear-gradient(90deg, #fff 0 4px, #777 4px 5.5px); }
   .key .k-two { background: #111; }
   .key .k-one { border-width: 2.5px 0; border-style: dashed; background: #d9d9d9; }
-  .key .k-blind { background: #b4b4b4; }
+  .key .k-blind { background: #949494; }
   .key .k-gap { border-width: 2px 0 0; border-style: dotted; height: 2px; }
   .key .k-dot { background: radial-gradient(circle, #111 2px, #fff 2.5px); }
   #tap { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; border-top: 2px solid #111; padding: 10px 12px; }
@@ -34,6 +34,7 @@
   @media (min-width: 900px) {
     body { padding: 20px 28px; }
     main { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 0 28px; align-items: start; }
+    #map { width: 290px; }
     #tap { left: 28px; right: auto; bottom: 20px; width: 360px; border: 2px solid #111; }
   }
 </style>
@@ -178,7 +179,7 @@ function pattern(size, back, ink, draw) {
 }
 const HATCH = pattern(7, "#dcdcdc", "#555", x => { x.moveTo(0, 7); x.lineTo(7, 0); x.moveTo(-1, 1); x.lineTo(1, -1); x.moveTo(6, 8); x.lineTo(8, 6); });
 const STRIPE = pattern(8, "#fff", "#777", x => { x.moveTo(4, 0); x.lineTo(4, 8); });
-const RED = "#b3001b", BLIND = "#b4b4b4";
+const RED = "#b3001b", BLIND = "#949494";      // 3.03 to 1 on white
 const blindOn = f => (D.floors[f].blind || []).filter(r => r.across || sideOn);      // strips the wall rule cannot read
 let hits = [];
 function poly(pts, fill, stroke, width) {
@@ -204,7 +205,7 @@ function draw() {
   const c4 = [[0, 0], [W, 0], [W, H], [0, H]].map(p => rot(...p));
   const g4 = [[-G.west, -G.front], [W + G.east, -G.front], [W + G.east, H + G.back], [-G.west, H + G.back]].map(p => rot(...p));
   const half = Math.max(...g4.map(p => Math.abs(p[0]))), tall = Math.max(...g4.map(p => p[1] * sp)) - Math.min(...g4.map(p => p[1] * sp));
-  const room = innerWidth < 900 ? 1e9 : (innerHeight - cv.getBoundingClientRect().top - scrollY - 16 - 70) / shownFloors.length;     // fill the screen's height
+  const room = innerWidth < 900 ? 1e9 : (innerHeight - cv.getBoundingClientRect().top - scrollY - 16 - 100) / shownFloors.length;     // fill the screen's height
   const s = Math.min((cw - 8) / (2 * half), Math.max(14, (room - 30) / tall)), one = tall * s + 30, ch = one * shownFloors.length + 82, mid = cw / 2;
   sizeTo(cv, g, cw, ch);
   const oy = f => (shownFloors.length - 1 - shownFloors.indexOf(f)) * one + 52 + tall * s / 2;
@@ -221,7 +222,7 @@ function draw() {
       poly(pts, fill, "#999", .6); hits.push({ pts, c });
       if (fill !== HATCH) { const p = P(f, (c.x0 + c.x1) / 2, (c.y0 + c.y1) / 2); g.fillStyle = fill === RED ? "#fff" : "#111"; const d = s < 18 ? 1.6 : 3; g.fillRect(p[0] - d / 2, p[1] - d / 2, d, d); }
     }
-    for (const r of blindOn(f)) poly(quad(f, r.x, r.y, r.x + r.w, r.y + r.d), BLIND, null);      // a wall here would be thrown away
+    for (const r of blindOn(f)) poly(quad(f, r.x, r.y, r.x + r.w, r.y + r.d), BLIND, null);      // a wall here would be thrown away; no edge, a line would look like a wall
     poly(quad(f, 0, 0, W, H), null, "#111", 1.2);
     g.beginPath(); g.moveTo(...P(f, 0, 0)); g.lineTo(...P(f, W, 0)); g.lineWidth = 5; g.strokeStyle = "#111"; g.stroke();   // the front face is measured
     const depth = t => rot(...(t.at || [(t.a[0] + t.b[0]) / 2, (t.a[1] + t.b[1]) / 2]))[1];

@@ -40,7 +40,7 @@ Ask the lab first for: a network analyser (it can do the wall loss test alone), 
 
 **Later: about USD 798 plus AED 805**, plus shipping of the mast and the lines not priced.
 
-**Where the antenna was.** Reading doors with 8 m of walk needs 10 to 20 mm (calculated; not proven). Cheapest way: stop at tape marks for the place along the house (class II tape: 1.9 mm over 8 m, [rule](https://www.legislation.gov.uk/eudr/2014/32/annex/X/chapter/I/data.pdf)), and take the distance to the house from the front wall's own echo (0.6 mm from sweep to sweep, about 2 mm against the true distance, simulated, walls only). It breaks when a window or door sits in front of the doorway being read (calculated: the doorway drops to 7 to 10 dB), when a sweep takes over half a second, or if the pole leans more than about 4 cm along the house. Never tried on a real wall.
+**Where the antenna was.** Reading doors with 8 m of walk needs 10 to 20 mm (calculated; not proven). Cheapest way: stop at tape marks for the place along the house (class II tape: 1.9 mm over 8 m, [rule](https://www.legislation.gov.uk/eudr/2014/32/annex/X/chapter/I/data.pdf)), and take the distance to the house from the front wall's own echo (0.6 mm from sweep to sweep, simulated, walls only; the error against the true distance is not known yet). It breaks when a window or door sits in front of the doorway being read (calculated: the doorway drops to 7 to 10 dB), when a sweep takes over half a second, or if the pole leans more than about 4 cm along the house. Never tried on a real wall.
 
 The mast moves 5 mm: at 4.8 GHz that turns the echo's phase by 58 degrees (calculated). Lined up on the front echo it drops out; without that the doorway falls from 38 to 18 dB (calculated).
 

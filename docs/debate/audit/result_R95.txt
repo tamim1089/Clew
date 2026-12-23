@@ -1,0 +1,6 @@
+P6.9.19 | NOT ANSWERED | near.out numbers 40, 5, 31 % match; the same file also tests a same-rhythm rule (made-up: deletes a true copy 84 to 100 %, a second person 2 %; real data 7 of 41 pairs share a rate, false marks 14 of 20), which the answer leaves out | The 20x-strength rule would delete the weaker of two people in 5 to 40 % of pairs (simulated, near range); a same-rhythm rule was only tried on made-up signals, so removing doubles is still open.
+P1.6.20 | RIGHT | reran the SVD loop of fox_wave2.py: 99 % in 3 to 13 patterns, at most 148 over noise |
+P10.5.5 | RIGHT | NIGHT.md 12:30, 12:34; 4.7 and 15 cm recomputed; 12:36 entry (0.26 shown, 0.52 wrong, no result) keeps the failed look |
+P1.3.11 | RIGHT | A_hardware.md: NIST 11.3 to 15.0 dB, no NIST data 2 to 3 GHz; pile1_out.txt: 10.0 dB at 13 cm, 0 deg |
+COUNTS: RIGHT 3, NOT ANSWERED 1, WRONG 0, TOO STRONG 0, CANNOT SAY 0, OWN 0
+META: I took for granted that the rule named in an answer is the only one its source tried; read the whole output first.

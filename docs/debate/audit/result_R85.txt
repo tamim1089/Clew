@@ -1,0 +1,12 @@
+P7.5.5 | RIGHT | aim_rerun.txt +0.02 to +0.41 dB; HARD=1 G502 has a wood door box in all four ground inner doorways
+P7.5.10 | RIGHT | layers_out.txt -5.6 and -6.9 dB
+P8.9.6 | RIGHT | c/4f at 4.8 GHz 1.56 cm; /sin 35 = 2.72 cm
+P9.3.20 | TOO STRONG | seal_senses.py prints only inside minus 45 dB outside; no 22 m figure is computed, and spreading from 1 m would give -57, not -51 | Breathing (15 dB SPL) is about -30 dB SPL just outside a 45 dB wall and talking (60) about 15, under a 40 to 50 dB street; farther out is lower (calculated, assumed levels)
+P7.5.14 | RIGHT | owner's words in NIGHT.md 06:50 line; no furniture score claimed
+P8.8.17 | RIGHT | block_nist.py rerun: gated differences 0.4, 1.9, -0.9, 0.5, -2.6 dB; largest single about 8 dB
+P8.9.19 | RIGHT | file sizes on disk 6.65, 8.45, 13.3 MB; 30.2 MB x 8 / 180 = 1.34 Mbit/s
+P8.9.18 | RIGHT | LEVERS.md lines 3 and 15
+P9.2.6 | RIGHT | 1/12 to 1/4 looks a second; c/2 MHz = 150 m
+P7.2.2 | TOO STRONG | sources_E.txt quotes give the 1974 and 2000 plans but never say government; the article page abstract does not either | A separate majlis entrance is in the 1974 and 2000 Emirati house plans of one paper (read in part); how often was not counted
+P8.10.19 | RIGHT | hardware.md resummed: 1645.16, 797.70 USD, AED 805.36
+P9.5.7 | RIGHT | 40 x 1.5 log10(0.0225/400.0225) = -255 dB

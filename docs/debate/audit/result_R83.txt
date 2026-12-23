@@ -1,0 +1,13 @@
+P7.10.11 | RIGHT | plan_tests_output.txt: 1/40, median rank 118, max winner fit 2.39 dB
+P7.10.7 | RIGHT | plan_tests_output.txt: median ranks 12, 1, 65, 10, 50
+P8.4.3 | RIGHT | foam_output.txt for foam 1.05 and 1.1: passage up to 0.3, echo 0.2, band 1.5, worst tone 14.9 dB; read ant_foam.py
+P7.9.17 | RIGHT | follows from the owner's sentence
+P8.4.25 | RIGHT | materials_output.txt: 1.7 cm (line 27), 8.7 cm, echo -2.4 dB (line 20); recomputed echo -2.37 dB from eps 51.8, sigma 2.30
+P7.10.10 | RIGHT | cross table: other houses' data 6 to 198; another plan above the own one for G501, G503, G505
+P7.10.8 | WRONG | numbers 10, 1, 134, 12, 54 are in plan_tests_output.txt; the named helpers.md 20:35:13 is about a plan vote and has none of them | same answer, source: docs/debate/agents/ant/plan_tests_output.txt, "rivals from the other generator" lines
+P7.10.20 | RIGHT | plan_tests_output.txt: right winner 8.27, wrong winners 6.61 to 8.88 dB
+P7.9.3 | RIGHT | rank-1 picks: 1 of 5 true; others 0 to 7.8 m right, 22.4 to 44.1 m wrong
+P5.11.6 | RIGHT | things_score.py match(): mid and foot within 0.4 m, no overlap rule; (s-d)/(s+d)=0.5 gives d=s/3, so stricter for s under 1.2 m
+
+Counts: RIGHT 9, WRONG 1, TOO STRONG 0, NOT ANSWERED 0, CANNOT SAY 0, OWN 0.
+META: the one fault is again a named source that does not hold the number; search each named source for its numbers before ticking.

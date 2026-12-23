@@ -1,0 +1,74 @@
+## P10.7.13
+Card used for work a laptop can do
+Answer (solved): Yes, by choice: the owner wants no heavy work on the laptop, so runs over 20 seconds go to the rented card even where a laptop could do them. Laptop runs are kept under 20 seconds, one at a time, under 1 GB of memory.
+Source named: docs/debate/mass/BRIEF.md
+
+## P6.9.19
+Two marks for one person
+Answer (ruled out): Dropping a mark near one 20 times stronger fails: beside a standing person it would delete a sitter in 64 % and a lying person in 79 % of pairs (body echoes alone, simulated, G501, near range, short-range shadows not modelled).
+Source named: docs/debate/agents/wolf/near.out, sim/lab/wolf_near.py
+
+## P6.5.4
+Direction of the chest movement
+Answer (solved): Direction matters: under a ceiling radar, a person lying seen from the side gives an echo 9 dB weaker with 20 % less movement; from the back it is 7 dB stronger with half the movement (measured by others, Kiriazi 2021, lying only, part of the paper read).
+Source named: docs/debate/claude_P6.md:31
+
+## P6.5.11
+Best place against average place
+Answer (solved): 20 m, six places on two opposite sides: the best place is 4.7 dB over the average place, middle value over 600 body spots (calculated from G501 to G505 geometry, chest facing and an assumed 14 dB per inner wall; garden wall, clutter and noise left out).
+Source named: sim/lab/wolf_wave2.py
+
+## P10.5.5
+Why this frequency
+Answer (solved): 1.6 to 4.8 GHz resolves 4.7 cm in depth, 0.5 to 1.5 GHz 15 cm (calculated). Low waves lose less (garden plus house wall, two ways: 23 to 30 dB against 58 to 74, calculated), but the first low scan from the street, seen house G503, showed 0.12 of walls with 0.61 of lines wrong (simulated), so it failed that look.
+Source named: docs/debate/NIGHT.md
+
+## P10.8.16
+Memory of scoring runs
+Answer (solved): The two-man wall scorer (Raven's reader, seen houses) peaked at 0.19 GB and ran 6 s on this laptop (measured once), under the 1 GB limit for laptop runs. People and imaging scoring runs were not measured.
+Source named: sim/lab/gecko_wave2.py
+
+## P6.5.7
+Loss of each inner wall
+Answer (solved): One drawn 13 cm plastered inner block costs about 20 dB there and back, straight on, mean of 1.6 to 4.8 GHz (17 to 23 dB in the low and high bands), and about 26 dB at 45 degrees (calculated, dry, no measurement of a real wall).
+Source named: docs/debate/agents/fox/pile1_out.txt:32-33 (one way; doubled here)
+
+## P6.8.1
+Height above the floor
+Answer (ruled out): 20 m, two antenna rows 0.5 m apart: height is wrong by about 0.76 m with 1 cm distance error and 3.6 m with 4.7 cm (calculated, no bounces), too coarse to part a cat from a person by height. A drone span of 3.7 m gives 0.10 to 0.48 m and was not tried.
+Source named: docs/debate/agents/wolf/far.out:26, sim/lab/wolf_far.py
+
+## P10.5.18
+What does it cost
+Answer (solved): 20 m list: about USD 1,645 now, USD 798 plus AED 805 later (shop prices, nothing bought, not all items priced). FCC-certified hand-held wall radars cost USD 6,000 to 47,500 in NIJ's 2012 survey; the same report lists one uncertified hand-held at just under USD 100,000 (from others).
+Source named: docs/hardware.md; https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf
+
+## P10.6.3
+Closest earlier work
+Answer (solved): Closest on walls: Lagunas, Amin, Ahmad and Najar, Journal of Electronic Imaging 2013: radar finds walls with a dictionary of wall places and of corner reflectors where two walls meet. We opened the abstract only (from others).
+Source named: https://upcommons.upc.edu/entities/publication/60efb1df-2e1d-469b-9cf2-71d285c4a641
+
+## P6.9.20
+One mark for two people
+Answer (solved): Yes, it happens: a 1 m merge rule keeps only the stronger of two marks within 1 m, so a mother with a child that close shows as one. The screen therefore gives no count; a mark on it reads "something moves here".
+Source named: sim/lab/people_owl_ghost.py:14-19, app/live.html:151
+
+## P6.10.1
+Two antenna heights
+Answer (solved): 20 m: two antenna rows 0.5 m apart give a height error of 0.76 to 3.58 m, rows 3.7 m apart 0.10 to 0.48 m, for 1 to 4.7 cm distance error (calculated at 27 m, no bounces, no garden wall).
+Source named: docs/debate/agents/wolf/far.out:26, sim/lab/wolf_far.py
+
+## P6.5.10
+Number of places
+Answer (solved): 20 m, three places a side on two opposite sides: the best 2 of 6 places hold 85 % of the summed echo, middle value over 600 body spots (calculated from G501 to G505 geometry, chest facing and an assumed 14 dB per inner wall; garden wall, clutter and noise left out).
+Source named: sim/lab/wolf_wave2.py
+
+## P10.5.4
+What is new
+Answer (solved): Nothing single is clearly new: posture is in the Xaver 1000 and walls from corner echoes are published. Among products our 11 December note searched, none builds a whole-house model while walked around. Parts of it rest on search summaries (from others).
+Source named: docs/research/one-side/F_product.md
+
+## P10.6.7
+Controls
+Answer (solved): 20 m, aimed G502 scans: moved walls score 0.00 to 0.01; shuffled depths keep 0.31 of 0.57 shown (west), 0.24 of 0.48 (front), so half is not tied to place. On an older G503 front scan shuffled does as well, 0.49 against 0.44 (simulated, seen houses). Without inner walls was not scored here.
+Source named: docs/debate/agents/crow/far_ctrl.txt

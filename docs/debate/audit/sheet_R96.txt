@@ -1,0 +1,39 @@
+## P8.2.15
+Two looks that cannot be subtracted
+Answer (ruled out): Subtracting two separately traced looks is ruled out: two runs with the same scene and seed find other paths, up to 100 % change on single antennas (simulated, not repaired). Both looks must be traced in one batch, which two changed houses cannot be.
+Source named: docs/handover/parts/simulator_and_realism.md, fault 0c
+
+## P8.9.1
+55 minutes per villa on an L4
+Answer (solved): A villa side with two antenna rows takes about 9 minutes on the T4, so four sides are about 36 to 44 minutes plus start-up, under 55 (estimate from measured side times, one scan process). No whole villa has been timed end to end, and more antenna heights cost more.
+Source named: docs/debate/NIGHT.md, 11:34 line
+
+## P8.1.4
+Diffraction by thick edges
+Answer (ruled out): Thick edges do not all pass against our own full-wave code: the end of a 10 cm wall is within 1.3 dB, but a wooden box corner seen from the front is 10 dB too strong, and wooden corners 6 to 16 dB (simulated, 2D, near range, not repaired).
+Source named: docs/research/one-side/simulation_realism_2026-12-22.md, solver check table and line 391
+
+## P8.2.1
+Flat facet returned a mirror echo at any size
+Answer (ruled out): The flat-piece mirror fault is not gone: at 22 m a 0.2 m square plate is still 25.9 dB too strong (simulated), and at near range 8 dB. Echoes of small flat things in the scans cannot be trusted. Ellipsoid bodies are a separate model.
+Source named: results/neon/seal_card.txt
+
+## P8.8.2
+Finite plate
+Answer (ruled out): A 0.2 m square metal plate at 22 m comes out 25.9 dB stronger in the tracer than the textbook value, over the 3 dB line (simulated, mean of 2.9 to 3.5 GHz, read against a large plate). Flat pieces this small cannot be trusted.
+Source named: results/neon/seal_card.txt
+
+## P8.6.3
+Range of sizes
+Answer (ruled out): Our test villas do not cover real sizes: they are 15 m wide and 10.5 to 12.3 m deep, while 13 published plans run 11.8 to 33.7 m wide and 15.1 to 34 m deep (read off drawings by eye; recent designs of two developers near Abu Dhabi only).
+Source named: docs/research/one-side/simulation_realism_2026-12-22.md, lines 525 to 527
+
+## P8.8.3
+Corner reflector
+Answer (ruled out): A three-face corner reflector with 0.3 m square sides at 22 m comes out 22.9 dB stronger in the tracer than the textbook value, over the 3 dB line (simulated, one size, 2.9 to 3.5 GHz).
+Source named: results/neon/seal_card.txt
+
+## P8.8.4
+Cylinder
+Answer (ruled out): A 16-face metal cylinder, radius 0.15 m and 1 m long, at 22 m comes out 16.0 dB stronger in the tracer than the textbook value, over the 3 dB line (simulated, one size, one face toward the antenna).
+Source named: results/neon/seal_card.txt
