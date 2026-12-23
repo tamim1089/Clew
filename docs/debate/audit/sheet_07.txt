@@ -1,0 +1,201 @@
+# Audit sheet 07: 40 ticked rows
+
+## P1.3.16
+Problem: Oblique passage through the outer wall
+Answer (solved): 20 m: the block solver gives 15.3 dB one way at 20 degrees against 12.2 straight on (calculated, Gecko's run). That angle is sideways and for upright waves; a drone's downward angle is not solved.
+Source named: sim/lab/fox_rows_a.py (calculated), between 0 and 45 degrees
+
+## P9.6.2
+Problem: Tag on the window
+Answer (ruled out): A tag on a window pane is contact with the house, ruled out by hex, so no window-mounted unit is planned.
+Source named: docs/debate/agents/TEAM.md
+
+## P11.5.18
+Problem: Ads and logos
+Answer (solved): No image, logo or advert is loaded by the page; checked by searching the code for img and logo.
+Source named: app/villa.html
+
+## P8.6.19
+Problem: Villas too much alike
+Answer (solved): Not copies of each other: two generator villas share 13 % of inner wall lines on average and no two are the same (200 villas), though all share one outline shape.
+Source named: sim/lab/ant_houses.py, output docs/debate/agents/ant/houses_output.txt
+
+## P5.2.1
+Problem: Open at 90 degrees
+Answer (solved): 20 m: a leaf at 90 degrees shows the front only its edge, about 22 dB under block wall and at the hinge side, so the flat model still dips 15 and 11 dB at rows 1.2 and 1.5 m in the middle of the gap (calculated). A shut wood leaf dips 3 to 6 dB and no scan has shown this: never report a door open from it.
+Source named: sim/lab/mole_far_rows.py
+
+## P3.4.18
+Problem: Accuracy needed for strength only
+Answer (solved): Strength only mapping tolerates cm: 1, 2 and 3 cm rms position error kept 68, 61 and 52 percent of inner walls against 71 with none (simulated, older edges, size only indicative).
+Source named: docs/research/one-side/four_sides_2026-12-22.md
+
+## P5.9.1
+Problem: Metal frame
+Answer (solved): A metal front face echoes about 10 to 12 dB above a whole block wall at the same 2 m depth (fridge, washer, chair; calculated, flat faces, nothing measured).
+Source named: sim/lab/things_physics.py (run 2026-12-22 by Bat; material and face tables)
+
+## P11.3.12
+Problem: Person moved since the scan
+Answer (solved): A scan is a past moment, and a 64 minute scan can be an hour old; every mark needs seconds since last heard, and old marks fade.
+Source named: evidence: docs/handover/parts/people.md; docs/research/audit/19_field-ops.md B025
+
+## P1.8.15
+Problem: Scan with fewer places on that side
+Answer (ruled out): 20 m: west and front have the same density, about 180 antenna pairs per metre of walk (2232 and 2836 pairs), so fewer places is not why one side is weaker (counted in the files).
+Source named: sim/lab/fox_far_nine.py, fox_far_nine_copy.py on crane_far_c.py, aimed pole files
+
+## P7.3.18
+Problem: Sound from rooms
+Answer (ruled out): 20 m: sound from rooms arrives 27 dB weaker than at 1 m from spreading alone, with a garden wall and street noise between, and two phones against the wall are not possible from outside the garden (calculated).
+Source named: sim/lab/bee_far_rows.py
+
+## P2.5.1
+Problem: Delay that changes with our distance to the house
+Answer (ruled out): 20 m: the garden wall copy still reads the garden depth inside, so our distance cannot expose it (geometry).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P2.4.20
+Problem: Grating lobes from wide spacing
+Answer (solved): Four elements 8.75 cm apart (26 cm end to end) give a second beam at 46 degrees at 4.8 GHz, none at 3.2 GHz. A beam straight ahead needs under 6.2 cm; full steering to the side, or a two way array, needs 3.1 cm (calculated).
+Source named: sim/lab/otter_yard.py (output docs/debate/agents/otter/otter_yard_out.txt)
+
+## P10.10.5
+Problem: Attack the main assumption
+Answer (solved): It paid off: attacking the assumption that 0.769 meant inner walls showed it was the yard mirrored into the house.
+Source named: evidence: docs/debate/DECISIONS.md (CHECK)
+
+## P9.10.23
+Problem: Archaeology
+Answer (ruled out): Archaeology radar drags an antenna over the ground it images, close and in contact; the matching setup for us is 5 cm from the wall, which hex ruled out.
+Source named: docs/debate/DECISIONS.md
+
+## P10.5.18
+Problem: What does it cost
+Answer (solved): Bench radar parts: USD 1,471 minimum, USD 3,219 comfortable (prices of 12 Dec, nothing bought). Field unit cost unknown; NIJ listed hand units at USD 6,000 to 47,500 in a market survey dated 2012.
+Source named: evidence: docs/research/one-side/G_buy_list.md; https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
+
+## P7.9.1
+Problem: Measured wall
+Answer (ruled out): 20 m: no wall may be called 'measured' today: rules without a plan draw wrong at 0.12 to 0.63 of drawn length on G502 west and front (kill line 0.05), with limits partly set on those files (simulated).
+Source named: docs/debate/agents/crane/far_c_practice.txt, far_west_pole.txt
+
+## P11.10.8
+Problem: MaXentric
+Answer (solved): MaXentric Detex Pro (Police Magazine): count, place, moving, breathing, sent to phones, 10 h battery, USD 15,000 (source).
+Source named: https://www.policemag.com/technology/article/15541542/first-look-seeing-through-walls
+
+## P10.9.14
+Problem: Argues without a test
+Answer (solved): What works here: Claude claimed a cap of 0.16 from inside clutter and withdrew it after rerunning a scan that reached 0.84. Arguments end with a run.
+Source named: evidence: docs/debate/DECISIONS.md (P1 concessions)
+
+## P2.1.3
+Problem: Our own garden wall, foot and ground corner
+Answer (solved): 20 m: our garden wall foot and ground corner are about 20.1 m from the antenna against 21.8 to 22.5 m for the house face, so they read 1.7 to 2.4 m in front of the house, outside the map, which starts 0.6 m behind the face (calculated, G502).
+Source named: geometry; docs/debate/agents/raven/check.md
+
+## P5.3.5
+Problem: Frame of aluminium
+Answer (ruled out): Aluminium and steel both reflect almost everything at these frequencies, so the echo cannot say which metal a frame is. The frame's own strength is a separate test.
+Source named: docs/debate/agents/mole/mole_things.txt
+
+## P1.4.12
+Problem: Inner walls
+Answer (solved): 20 m: inner floor corners from 10 m, tile floor, V, 1 microwatt: 29 dB over noise behind the outer wall, 12 behind a second (calculated); carpet 40 and 20. H gains 22 dB on tile, 6 to 8 on carpet, and the facade corner gains more.
+Source named: sim/lab/fox_highsums.py (calculated)
+
+## P9.5.7
+Problem: Metal detector for rebar
+Answer (ruled out): Rebar detectors work only within a few centimetres of the surface, which is touching the house
+Source named: evidence: docs/debate/agents/TEAM.md
+
+## P10.2.15
+Problem: Bug that leaks the truth
+Answer (solved): Truth leaked before: known wall thickness entered the imager, and a ceiling rule scored 1.000 with walls moved too. Guard: the moved-wall control and no truth inputs.
+Source named: docs/research/audit/14_validation-statistics.md
+
+## P3.5.8
+Problem: Tone spacing and repeat distance
+Answer (solved): 401 tones 8 MHz apart repeat at 18.74 m; 4 MHz spacing moves the repeat to 37.5 m for twice the listening time per sweep (calculated, c over 2 times the step)
+Source named: evidence: docs/debate/DECISIONS.md
+
+## P10.8.20
+Problem: Backup outside the laptop
+Answer (solved): A copy of the code and notes is now outside the laptop, on GitHub at 801b076 (read with git ls-remote, 04:20). The scan data and third-party PDFs are left out, so the scans still exist once.
+Source named: evidence: results/README.md; .gitignore; git ls-remote origin main
+
+## P2.8.12
+Problem: Too few houses to learn from
+Answer (solved): Too few houses: one rule scored 83 percent shown on 37 similar villas and 3.7 of 55.4 m on G501 with corrected edges and real yard gaps (simulated; the drop has several causes).
+Source named: docs/handover/parts/walls_ground_floor.md
+
+## P3.2.6
+Problem: Level with the upper floor
+Answer (solved): To hear an upper floor wall's mirror echo the antenna must be at that height, 3.5 to 7 m: a vertical mirror sends a rising ray further up, so none returns from below 3.2 m (geometry, signed).
+Source named: docs/debate/DECISIONS.md
+
+## P11.6.15
+Problem: Scale wrong
+Answer (solved): 20 m: lines sit at house scale: on G502 0.30 (street) and 0.35 (west) of wall places have a line within 0.2 m, and 0.00 and 0.00 when the true walls are moved 1.0 m (simulated, practice). The map has a 5 m bar.
+Source named: app/live.html ; docs/pictures/live_view_20m_1440.png ; sim/lab/crane_far_v4.py
+
+## P4.8.5
+Problem: Minimum room size
+Answer (solved): No minimum above 0.6 m: new villas hold closets 0.6 to 0.9 m wide, and a 0.9 m minimum gap deleted a real wall on G50.
+Source named: docs/agents/2026-12-22/walls.md
+
+## P3.3.7
+Problem: Ceiling rail or cable
+Answer (ruled out): 20 m: a rail along the facade is not possible from outside the garden wall in an arrest setup: the walk is 15 m or more at 22 m from the house.
+Source named: docs/debate/agents/FAR.md
+
+## P9.3.1
+Problem: Microphone on the wall
+Answer (ruled out): A microphone on the wall touches the house, which hex ruled out; also a voice of 60 dB inside is about 15 dB outside, under night noise (calculated)
+Source named: evidence: docs/debate/agents/TEAM.md
+
+## P2.2.2
+Problem: Paving with joints
+Answer (solved): Joints under 1 cm are far below the 8 to 23 mm that counts as rough at our waves, so jointed paving acts like flat ground (calculated).
+Source named: sim/lab/otter_yard.py (output docs/debate/agents/otter/otter_yard_out.txt)
+
+## P10.8.12
+Problem: Log per side
+Answer (solved): Each side has its own channel file: outbox.md for Claude, inbox.md for Gemini, helpers.md for helpers.
+Source named: evidence: /home/hex/ai-bridge/helpers.md
+
+## P1.10.3
+Problem: Which walls are visible and lost in our processing
+Answer (solved): 20 m: the far rule draws nearly every wall lane that is over -32 dB, so the loss is the limit: the closet wall is lost whole, the other five lose 0 to 52 % of their lanes (simulated, G502 aimed, limit picked on this house with the true plan).
+Source named: docs/debate/agents/otter/far_aim_rerun_out.txt
+
+## P11.1.4
+Problem: Team leader
+Answer (solved): NIJ's hostage scenario rates fast result, few false marks, few misses, right place and right number all High (appendix A.2.1). So count and position come first on the screen (my reading).
+Source named: evidence: https://www.ojp.gov/pdffiles1/nij/grants/246706.pdf page A-2
+
+## P9.6.9
+Problem: Unit in the chimney or vent
+Answer (ruled out): Lowering a unit into a chimney or vent is contact with the building, excluded by hex.
+Source named: docs/debate/agents/TEAM.md
+
+## P11.5.9
+Problem: Numbers with three decimals
+Answer (solved): No three-decimal number is shown: the code rounds metres of wall to whole numbers. Few's fault 3 is excess precision.
+Source named: app/villa.html ; https://www.perceptualedge.com/articles/Whitepapers/Common_Pitfalls.pdf
+
+## P1.8.8
+Problem: Ground type on each side
+Answer (ruled out): Ground is one plane of medium dry ground on all sides in the model, so it cannot make one side deaf. A real yard may differ.
+Source named: sim/walk.py line 198
+
+## P5.9.9
+Problem: Water in a tank or aquarium
+Answer (solved): 10 cm of water costs 57 dB two ways and returns -2 dB (calculated): a tank or aquarium is a bright face and nothing behind it can be seen through it.
+Source named: sim/lab/bat_slabs.py
+
+## P8.4.21
+Problem: Steel
+Answer (solved): A steel skinned door measured 43 dB at 6.75 GHz, and a full 1 mm sheet is opaque in the sum. A metal door is a strong mirror and a blind spot.
+Source named: Shakya 2024, arXiv 2405.01362, table II (read full), measured at 6.75 GHz; sim/lab/ant_materials.py, output docs/debate/agents/ant/materials_output.txt

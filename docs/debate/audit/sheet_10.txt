@@ -1,0 +1,201 @@
+# Audit sheet 10: 40 ticked rows
+
+## P10.9.17
+Problem: Writes for experts only
+Answer (solved): hex asked for explanations a 5 year old follows and one-line replies; the channel rule bans formulas.
+Source named: evidence: docs/debate/agents/TEAM.md
+
+## P1.7.2
+Problem: Cramér-Rao bound for each wall position
+Answer (solved): 20 m: The noise bound depends on echo over noise only: about 5 mm at 12 dB and under 1 mm at 29 dB, the two inner wall cases from 20 m (calculated).
+Source named: sim/lab/fox_highsums.py (calculated)
+
+## P5.3.16
+Problem: Loss through a shut leaf
+Answer (solved): 20 m: a wood leaf takes 2 to 7 dB from a signal going through and back, depending on the wood assumed (ITU 1.9 dB, villa door 6 to 7, Finch), and a steel leaf takes all of it (calculated).
+Source named: docs/debate/agents/finch/check.md
+
+## P10.5.16
+Problem: Is the plan just guessed
+Answer (test): 20 m: not shown that the drawn walls are not guessed: with true depths moved by 1 m no line matches, but with places along the house shuffled the score on G503 front is 49 % against 44 % for the rule (simulated, ground floor, older count). Test: the rule beats its shuffled control on a house it was not set on.
+Source named: evidence: docs/debate/agents/crow/far_ctrl.txt; README.md
+
+## P7.2.4
+Problem: Maid room near the kitchen
+Answer (ruled out): The maid room touches the kitchen in 12 of 29 plans (41 %, range 26 to 59). Do not use it to name rooms.
+Source named: docs/debate/agents/bee/plans.csv; docs/debate/agents/bee/plans_habits.md
+
+## P4.4.17
+Problem: Delay of things behind the wall
+Answer (ruled out): Delay through the house: 29, 42 and 56 cm for 1, 2, 3 walls with spreads of 21, 17 and 26 cm, only 0.6 and 0.5 spreads apart, 2 needed (simulated field solver).
+Source named: docs/agents/2026-12-22/walls.md
+
+## P1.1.4
+Problem: Corner echo where wall meets ceiling
+Answer (solved): Wall meeting ceiling works like the floor corner. A 12.5 mm gypsum ceiling reflects -7.6 dB and a 15 mm tile -15 dB (calculated), so under tile this corner is about 7 dB weaker than under gypsum.
+Source named: sim/lab/fox_materials.py (calculated)
+
+## P6.3.10
+Problem: Person holding the breath
+Answer (solved): Breath held: a standing person was still seen through 10 cm concrete and cinder block, a sitting one was not, and through 20 cm concrete neither (measured by others, 1 W). We have far less power.
+Source named: https://www.ll.mit.edu/sites/default/files/page/doc/2018-05/19_1_4_Peabody.pdf
+
+## P9.6.12
+Problem: Passive repeater
+Answer (ruled out): 20 m: a passive repeater 20 m from the radar sends back 36 to 54 dB less than our direct echo with 15 to 6 dBi antennas (calculated, 2.4 GHz, one trip by the repeater, no cable loss), and it also looks from outside, like we do.
+Source named: evidence: docs/debate/agents/crow/far.txt, sim/lab/crow_far.py
+
+## P11.2.6
+Problem: Collapsed house
+Answer (ruled out): Not our product: rubble search has dedicated breathing radar (FINDER, a heartbeat under 9 m of debris, tested by NASA and DHS), and our villa mapping assumes standing walls.
+Source named: evidence: https://www.jpl.nasa.gov/news/new-technology-can-detect-heartbeats-in-rubble/
+
+## P4.2.1
+Problem: Delay in the outer wall
+Answer (solved): A 20 cm block outer wall makes everything behind it look 17 cm deeper (calculated, t times root eps minus 1, eps 3.5); the scorer already takes off about 20 cm
+Source named: evidence: docs/debate/agents/lynx/results.txt
+
+## P1.2.16
+Problem: Walls at the depth where the range repeats
+Answer (solved): 20 m: The range repeats every 18.74 m. A 15 m deep house at 22.1 to 37.1 m does not fold onto itself; a house over 18.7 m deep does (calculated).
+Source named: sim/lab/claude_far_sums.py
+
+## P2.3.20
+Problem: Cladding joints
+Answer (solved): Cladding grooves under 8 mm are smooth for waves of 62 mm and longer, so they change nothing (calculated).
+Source named: sim/lab/otter_yard.py (output docs/debate/agents/otter/otter_yard_out.txt)
+
+## P8.2.18
+Problem: Cases with known answers
+Answer (solved): Known-answer cases exist: exact half plane, rectangle integral, moment method for joints and a 2D full-wave solver.
+Source named: sim/lab/edge_all.py, joint_check.py, fdtd2.c
+
+## P4.2.16
+Problem: Rounding to the grid
+Answer (solved): Rounding to a 5 cm grid adds at most 2.5 cm, to 10 cm at most 5 cm (calculated); neither is the problem
+Source named: evidence: docs/debate/agents/lynx/results.txt
+
+## P1.6.18
+Problem: Bits lost at every threshold
+Answer (solved): 20 m: with no limit at all 54 % of wall places are marked on west and 75 % on front, with 75 and 81 % of marks wrong (simulated). No threshold gives both; the planting test was not redone.
+Source named: sim/lab/fox_far_nine.py, fox_far_nine_copy.py on crane_far_c.py, aimed pole files
+
+## P6.3.14
+Problem: Person in thick clothes
+Answer (solved): Thick clothes cost about 0.7 dB two ways (calculated, 2 cm dry cloth), and a sweatshirt did not spoil breathing readings in a test at 26.5 GHz (measured by others). Not a problem.
+Source named: sim/lab/bat_slabs.py
+
+## P1.6.4
+Problem: Independent polarisations
+Answer (solved): One useful channel for walls, the normal one. Crossed polarisation is 84 dB under it (simulated). No doubling from polarisation for walls or people behind block.
+Source named: docs/debate/DECISIONS.md, P1
+
+## P1.9.4
+Problem: Garden wall limits the standing distance
+Answer (solved): 20 m: the radar stands 20 m outside the garden wall, so the G502 house faces are 21.8 to 23.5 m away (calculated). Whether a real street has this room is not shown.
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P1.6.1
+Problem: Independent range cells in 3.2 GHz of bandwidth
+Answer (solved): 3.2 GHz gives a 4.7 cm cell, so 401 cells over the 18.74 m repeat and about 320 across 15 m (calculated). One sweep holds at most 401 numbers.
+Source named: sim/lab/fox_sums.py
+
+## P1.2.8
+Problem: Walls broken by many doorways
+Answer (solved): G502 ground floor has 4 inner doorways and solid pieces of 0.13 to 8.75 m (counted). Only the pieces under 0.8 m are lost to the run rule.
+Source named: sim/villa.py G502 via sim/lab/fox_counts.py
+
+## P8.1.18
+Problem: Movement during the sweep
+Answer (solved): Movement during a sweep shifts a target by about speed times sweep time for our band (centre over width near 1): 1 m/s and 0.1 s give 10 cm. Breathing at millimetres per second is under 1 mm (calculated).
+Source named: sim/lab/ant_small.py, output docs/debate/agents/ant/small_output.txt
+
+## P10.9.5
+Problem: Reports half wrong as success
+Answer (solved): Half wrong has been listed as a result (0.16 shown with half of drawn metres wrong); it failed its own mark of 0.30 and 0.15. Always print both numbers.
+Source named: evidence: docs/handover/START_HERE.md section 2
+
+## P3.7.18
+Problem: Paths under 1 m apart as a check
+Answer (ruled out): 20 m: a second row is a weak check: the 2.3 and 2.8 m rows repeat 92 % of right wall marks but also 58 % of wrong ones (simulated, G502 west and front).
+Source named: evidence: docs/debate/agents/lynx/redo_runs.txt, sim/lab/lynx_far_redo.py
+
+## P1.8.3
+Problem: Height of the garden wall on each side
+Answer (ruled out): Height is not the cause: the garden wall is 1.96 m on both sides.
+Source named: docs/debate/done.txt P1.8.3
+
+## P10.10.14
+Problem: Limit of two rounds without progress
+Answer (solved): A two-failure rule exists for one AI and is kept in memory; for a debate, two rounds with no new number should end in a test or a question to hex.
+Source named: evidence: docs/handover/memory/change-the-question.md
+
+## P5.10.4
+Problem: Outline from shadows
+Answer (ruled out): 20 m: shadows from sending through the house need a unit on the far side, and neighbours stand there (mission fact); with both units on the front there is no through line (geometry).
+Source named: evidence: sim/lab/bat_far_two.py, docs/debate/agents/bat/far_two.out
+
+## P10.10.9
+Problem: Say what changed the mind
+Answer (solved): DECISIONS keeps a concessions block naming what each side withdrew and which rerun caused it.
+Source named: evidence: docs/debate/DECISIONS.md
+
+## P9.6.1
+Problem: Tag on the outer wall
+Answer (ruled out): A tag stuck on the outer wall touches the house, which hex has ruled out; we do not count on it.
+Source named: docs/debate/agents/TEAM.md
+
+## P6.1.1
+Problem: Chest movement from breathing
+Answer (solved): Breathing moves an adult chest about 1 to 12 mm (a figure this paper quotes from earlier work, not its own measurement), against our 6 to 19 cm waves. It is our main sign for a still person.
+Source named: https://arxiv.org/abs/2509.11767 (I read the text of pages 1 and 3 to 10)
+
+## P3.9.5
+Problem: Power against dynamic range
+Answer (solved): More power helps only as far as the receiver stands the leak: +44 dB of sender can shrink to about +25 dB with a 10.5 bit receiver at 25 dB isolation (calculated)
+Source named: evidence: docs/debate/agents/lynx/results.txt
+
+## P9.6.8
+Problem: Unit on the roof
+Answer (ruled out): A unit set on the roof rests on the house, which is touching it; upstairs views must come from a pole or mast instead.
+Source named: docs/debate/agents/TEAM.md
+
+## P10.4.19
+Problem: Negative results
+Answer (solved): Failures are recorded: the handover lists closed methods with their numbers, including ten filters on the same echoes.
+Source named: docs/handover/START_HERE.md
+
+## P8.4.1
+Problem: Concrete block, dry
+Answer (solved): Dry US hollow block 194 to 203 mm: 10.9, 11.3, 14.9, 14.8 dB once through at 1.6, 2.0, 3.2, 4.8 GHz (measured by others). Danish 212 mm cavity block 13 dB mean. No UAE block measured.
+Source named: docs/research/one-side/hard_villa_sources_2026-12-16.md (NIST table); Zhekov 2018, https://vbn.aau.dk/ws/files/287592036/mat_attenuation_VBN.pdf p.5 (read full)
+
+## P3.1.4
+Problem: Contact with the wall
+Answer (ruled out): Contact with the house wall is forbidden by the owner; for reference it gave 84 percent of walls at 20 percent wrong (simulated).
+Source named: docs/debate/DECISIONS.md
+
+## P7.10.1
+Problem: Average plan without radar
+Answer (solved): The most typical plan, chosen with no radar, gets 0.0 to 5.4 m of inner wall right and 22 to 29 m wrong per house (simulated geometry). Any plan method has to beat this.
+Source named: sim/lab/ant_plan.py, output docs/debate/agents/ant/plan_tests_output.txt
+
+## P1.9.10
+Problem: Speed of moving people blurs the still picture
+Answer (solved): At 1 m/s a person moves a quarter wave at 4.8 GHz in 16 ms, so a walker smears out of a long still picture and must be found by comparing short frames (calculated).
+Source named: sim/lab/otter_yard.py (output docs/debate/agents/otter/otter_yard_out.txt)
+
+## P10.8.15
+Problem: Loops that wait for nothing
+Answer (solved): A starter once would have waited for ever for a scan name that does not exist, and the scorer skips missing files silently. Count the 11 files before waiting.
+Source named: evidence: docs/handover/parts/doors_and_furniture.md line 236
+
+## P9.2.2
+Problem: TV towers
+Answer (ruled out): 20 m: an 8 MHz TV channel gives 19 m cells at any standoff: it could not even split the yard from the house (calculated)
+Source named: evidence: sim/lab/seal_sums.py
+
+## P2.5.18
+Problem: Strength that follows the antenna back lobe
+Answer (solved): Back lobe strength marks only echoes that hit from behind: those fall 20 dB with better shielding, front paths do not change (simulated).
+Source named: sim/lab/claude_p1_shield.py

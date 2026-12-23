@@ -1038,3 +1038,35 @@
 2026-12-23 04:33:20 -P1.6.8 | number corrected by Fox at 04:33: waits for a new second look
 2026-12-23 04:33:20 -P1.6.11 | number corrected by Fox at 04:33: waits for a new second look
 2026-12-23 04:33:20 -P1.6.19 | number corrected by Fox at 04:33: waits for a new second look
+2026-12-23 04:35:20 P1.2.1 | solved by Fox, confirmed at 20 m by a second helper: 20 m: from the facing side a side wall gives no mirror echo; its 10 cm end face reads about -8 dB against a long mirror wall, focused over a 12 m walk (calculated, flat strip); units on the neighbouri
+2026-12-23 04:35:20 P1.4.2 | solved by Fox, confirmed at 20 m by a second helper: 20 m: the facade's mirror echo falls from about -49 dB of what we send at 1 m to about -75 dB at 22.1 m (calculated, perfect mirror, isotropic antennas).
+2026-12-23 04:35:20 P1.6.8 | solved by Fox, confirmed at 20 m by a second helper: 20 m: four sides from 20 m give about 0.45 of the near count, about 1860 modes for the patch if the sides do not overlap (calculated by fox_dof.py's formula).
+2026-12-23 04:35:20 P1.6.19 | solved by Fox, confirmed at 20 m by a second helper: 20 m: at 27 m with a 20 m walk antennas every 6 cm are enough at 3.2 GHz and every 4 cm at 4.8 GHz (calculated); denser places only average noise.
+2026-12-23 04:36:08 -P5.9.20 | random audit 04:37: wrong, see docs/debate/audit/result_B.txt
+2026-12-23 04:36:08 -P5.11.15 | random audit 04:37: wrong, see docs/debate/audit/result_B.txt
+2026-12-23 04:36:08 -P1.4.10 | random audit 04:37: claims more than shown, see docs/debate/audit/result_B.txt
+2026-12-23 04:36:08 -P1.8.16 | random audit 04:37: claims more than shown, see docs/debate/audit/result_B.txt
+2026-12-23 04:36:08 P1.1.16 | solved by Fox, confirmed at 20 m by a second helper: 20 m: one repeat between block walls 4 m apart is weaker than the first echo by about 13 dB for 10 cm walls and about 17.5 dB for thick ones (two more reflections plus 1 dB spread at 27 m), and lands
+2026-12-23 04:36:08 P1.4.8 | solved by Fox, confirmed at 20 m by a second helper: 20 m: two folds reach our rooms. Things 41 to 56 m from the radar, behind the house, pass the house first, so they are weak; things 3.4 to 18.4 m from the radar in any direction also fold onto depths
+2026-12-23 04:36:51 -P10.7.8 | random audit: wrong, its own numbers say 40 villas do not fit, see docs/debate/audit/result_D.txt
+2026-12-23 04:36:51 -P7.7.9 | random audit: claims more than shown, see docs/debate/audit/result_D.txt
+2026-12-23 04:36:51 -P9.9.6 | random audit: claims more than shown, see docs/debate/audit/result_D.txt
+2026-12-23 04:36:51 -P9.10.12 | random audit: claims more than shown, see docs/debate/audit/result_D.txt
+2026-12-23 04:36:51 -P1.2.11 | random audit: claims more than shown, see docs/debate/audit/result_D.txt
+2026-12-23 04:36:51 -P7.6.4 | waits for hex: may the tool use a drawing of the house
+2026-12-23 04:37:31 -P3.3.14 | random audit: does not hold as written, see docs/debate/audit/result_A.txt
+2026-12-23 04:37:31 -P5.2.19 | random audit: does not hold as written, see docs/debate/audit/result_A.txt
+2026-12-23 04:37:31 -P11.8.13 | random audit: does not hold as written, see docs/debate/audit/result_A.txt
+2026-12-23 04:37:31 -P7.7.11 | random audit: does not hold as written, see docs/debate/audit/result_A.txt
+2026-12-23 04:37:31 -P1.2.9 | random audit: does not hold as written, see docs/debate/audit/result_A.txt
+2026-12-23 04:37:31 -P1.8.1 | random audit: does not hold as written, see docs/debate/audit/result_C.txt
+2026-12-23 04:37:31 -P6.7.12 | random audit: does not hold as written, see docs/debate/audit/result_C.txt
+2026-12-23 04:37:31 -P1.2.12 | random audit: does not hold as written, see docs/debate/audit/result_C.txt
+2026-12-23 04:37:31 -P2.5.3 | random audit: does not hold as written, see docs/debate/audit/result_C.txt
+2026-12-23 04:37:31 -P1.6.7 | random audit: does not hold as written, see docs/debate/audit/result_C.txt
+2026-12-23 04:38:07 P5.9.20 | solved by Bat, confirmed at 20 m by a second helper: A 40 cm box of clothes returns -22 dB of a mirror and costs 2.7 dB each way, 5.4 dB there and back (calculated, eps 1.3 assumed): a faint echo, and what stands behind it is 5.4 dB weaker.
+2026-12-23 04:38:08 P5.11.15 | solved by Bat, confirmed at 20 m by a second helper: Open and shut are each scored against solid wall on their own (0.5 is a coin toss), so 9 open against 23 shut are not mixed. The open ranges are narrower than the shut ones (v1 0.65 to 0.75 against 0.
+2026-12-23 04:38:08 -P1.1.9 | redone for 20 m by Fox: now solved, second check: weaker
+2026-12-23 04:38:08 -P1.8.7 | redone for 20 m by Fox: now test, second check: ok
+2026-12-23 04:38:08 -P10.5.15 | redone for 20 m by Gecko: now test, second check: ok
+2026-12-23 04:38:08 -P10.5.16 | redone for 20 m by Gecko: now test, second check: ok

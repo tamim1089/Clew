@@ -146,3 +146,8 @@ P4.10.15 | ok | recheck: 20 m, far_break.txt: 0.21 and 0.23 strict, 0.09 and 0.0
 P4.10.17 | ok | recheck: 20 m, raven_rank3.py imports crane_far_v3, so it is not an independent scorer
 P4.10.19 | ok | recheck: 20 m, claude_pos_error.txt holds position draws only, no ray trace seeds
 P4.10.20 | weaker | recheck: 20 m, opened far_walls_vs_truth.png and far_break.txt: west misses THREE upstairs walls entirely (9.4, 12.0 and 12.9 m behind the face), the row says two
+
+## Gecko's three rows (04:37)
+P10.7.8 | ok | recheck: 20 m, listed data/oneside/colab_home: raw501 to raw505 are 1.17 GB, rawfoot 0.33 GB, so 1.50 GB for 5 villas and 12 GB for 40; df shows 1.1 GiB (1.2 GB) free
+P10.5.15 | ok | recheck: 20 m, git: HEAD and origin/main are 87b50e3, 1060 files under sim at dea16c0, data/ ignored (.gitignore line 8); no fresh clone was run, as the row says
+P10.5.16 | ok | recheck: 20 m, crow/far_ctrl.txt: G503 front shuffled 0.49 against 0.44; the 1 m move giving no match is in README.md, not in far_ctrl.txt

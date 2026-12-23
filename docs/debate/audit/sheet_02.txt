@@ -1,0 +1,201 @@
+# Audit sheet 02: 40 ticked rows
+
+## P3.3.6
+Problem: Drone against the wall with a bumper
+Answer (ruled out): 20 m: a drone bumper on the wall touches the house and is far from the 20 m setup.
+Source named: docs/debate/agents/FAR.md
+
+## P4.11.4
+Problem: Walls guessed from rules of building
+Answer (ruled out): Guessing walls from house habits alone showed 0.0003 of wall metres at both 5 % and 1 % wrong (made-up villas); 0.03 and 0.01 were only predictions. A guess cannot fill the gap.
+Source named: docs/handover/parts/simulator_and_realism.md row 14:31, sim/lab/guess_walls.py
+
+## P10.10.15
+Problem: Ask the user only for choices of value
+Answer (solved): Choices only hex can make are listed apart (house plans, contact, commit, buying), and TEAM.md gives them their own answer kind.
+Source named: evidence: docs/handover/START_HERE.md section 9
+
+## P8.1.3
+Problem: Near field at contact
+Answer (ruled out): Near field at contact does not arise because hex ruled out touching the house.
+Source named: docs/debate/agents/TEAM.md, list of ruled out ideas
+
+## P11.3.15
+Problem: One unit dead
+Answer (solved): 20 m: losing one side, 25 mW through the garden wall, standing falls from 0.53 to 0.37 to 0.48; seen over the wall, sitting falls from 0.86 to 0.74 to 0.78 (calculated, simulated echoes). Draw that side unknown.
+Source named: evidence: sim/lab/gecko_far.py; sim/lab/claude_far_sums.py
+
+## P11.7.2
+Problem: Light from one side
+Answer (solved): One directional sun from one side and a soft sky light are set in the code, and shadows fall one way on the screenshot.
+Source named: app/villa.html
+
+## P5.5.6
+Problem: Heat on the facade
+Answer (ruled out): A thermal camera shows surface temperature only, so it cannot show an inner door (FLIR). Seal calculated that outer walls may still show which rooms are cooled.
+Source named: https://www.flir.com/discover/home-outdoor/can-thermal-imaging-see-through-walls/ and docs/debate/agents/seal/items.md
+
+## P1.6.19
+Problem: Overlap between neighbouring places
+Answer (solved): 20 m: at 27 m with a 20 m walk antennas every 6 cm are enough at 3.2 GHz and every 4 cm at 4.8 GHz (calculated); denser places only average noise.
+Source named: sim/lab/fox_geometry.py, docs/debate/agents/fox/geometry_out.txt
+
+## P1.2.18
+Problem: Walls behind mirrors or metal wardrobes
+Answer (solved): A mirror or metal wardrobe is opaque (calculated), so the wall and anyone behind it vanish from that side and must be seen from another. Wooden wardrobes pass.
+Source named: sim/lab/fox_materials.py (calculated)
+
+## P10.6.10
+Problem: Failures
+Answer (solved): Failures to print: two villas drew nothing, the house plan test once dropped 200 of 201 rivals by a bug, and the ghost wall script lists 8 false marks on its test house (simulated).
+Source named: evidence: docs/handover/START_HERE.md section 4; sim/lab/claude_ghost_wall.py
+
+## P10.7.11
+Problem: Memory per worker
+Answer (solved): Measured on the L4: front scan up to 12.5 GB, side scan 5.2 GB, people test 2.6 GB. Overflow shows up as an OptiX or CUDA launch error that does not say memory.
+Source named: evidence: docs/handover/memory/colab-scan-runner.md
+
+## P5.8.13
+Problem: Can it burn
+Answer (ruled out): Can it burn is chemistry. A radio echo carries shape and reflectivity only, and wood, chipboard and foam overlap within a few dB (calculated). Not reported.
+Source named: sim/lab/things_physics.py (run 2026-12-22 by Bat; material and face tables)
+
+## P5.5.9
+Problem: Door width standards
+Answer (solved): The UAE fire code of 2011 sets exit door openings at 915 mm clear or more. Our villa doors run 0.65 to 2.0 m. A width helps check a mark, not place it.
+Source named: https://fire-matrix.org/wp-content/uploads/2021/12/UAE-FIRE-CODE-EN.pdf
+
+## P10.6.14
+Problem: Simulated, calculated, measured marked
+Answer (solved): Rule already in force: each number carries simulated, calculated or measured, and today the measured column is empty.
+Source named: evidence: docs/debate/agents/TEAM.md; docs/handover/START_HERE.md
+
+## P10.6.2
+Problem: Physics with equations
+Answer (solved): Depth cell, two-way wall loss, mirror depth and block delay are written as equations with numbers. The 4.7 cm depth cell is for a radio covering 3.2 GHz of band; a 2.4 GHz radio, 83 MHz wide, gets about 1.8 m (calculated).
+Source named: evidence: docs/debate/agents/gecko/equations.md; sim/lab/claude_p1_noise.py
+
+## P4.7.18
+Problem: Range to the far side
+Answer (solved): 20 m: from 22 m the extra spreading to 3, 7.5 and 11.4 m deep is only 1, 3 and 4 dB (calculated); the price moved to noise: 44 dB margin at 5 m deep, 19 dB through the garden wall (claude_far_sums.py, calculated).
+Source named: sim/lab/crane_far_rows.py
+
+## P11.5.1
+Problem: Radar plots
+Answer (solved): The officer page holds no range plot or echo picture: its code draws only walls, objects, people, labels and a key (read in full).
+Source named: app/villa.html
+
+## P10.3.7
+Problem: Shuffled places
+Answer (solved): 20 m: with each lane's depths given to another lane, shown falls from 0.60 to 0.29 and 0.50 to 0.25 on G502, but on the unseen G503 front it is 0.49 against the rule's 0.44, so there the place along the wall adds nothing (simulated, ground walls, 1000 draws).
+Source named: evidence: sim/lab/crow_far_ctrl.py, docs/debate/agents/crow/far_ctrl.txt
+
+## P1.10.2
+Problem: Which walls are buried, and by how many dB
+Answer (solved): 20 m: against the face the inner walls stand at -25 (g_y_step), -24 (g_y_back0), -28 (g_y_street0, g_x_cross2), -35 (g_x_cross1) and -47 dB (g_x_closet0, 15 dB under the -32 limit) (simulated medians, G502, aimed).
+Source named: docs/debate/agents/otter/far_aim_rerun_out.txt
+
+## P3.6.9
+Problem: Array along a pole
+Answer (solved): 20 m: with one position error of 10 mm shared by each stop, walls shown are 0.31 to 0.35 and wrong lines 0.20 to 0.28, against 0.35/0.21 and 0.30/0.23 with none (simulated, Ibis's run). Aim under 5 mm (hardware.md).
+Source named: evidence: sim/lab/ibis_pos.py, docs/debate/agents/ibis/check.md
+
+## P6.3.12
+Problem: Sleeping person, slow breathing
+Answer (solved): 20 m: a sleeper at 0.15 to 0.18 Hz reads 8 to 11 dB weak in our search band at any distance; a 0.12 to 0.90 Hz search gets it back. Calculated; not yet changed in the frozen rule.
+Source named: evidence: docs/debate/agents/bat/batch1.out, sim/lab/bat_batch1.py
+
+## P5.7.28
+Problem: Carpet
+Answer (ruled out): A carpet lies flat, so its mirror echo goes away from antennas at the side (geometry: horizontal surface, seen at a shallow angle). It is not reported.
+Source named: docs/debate/agents/mole/mole_things.txt
+
+## P7.9.12
+Problem: Score of the plan alone without radar
+Answer (solved): A correct plan alone is right without any radar, so a score 'with plan' says nothing about the radar. With no radar, the most typical plan of the generator gives 0.0 to 5.4 m right of 28 to 51 m (simulated).
+Source named: sim/lab/ant_plan.py, output docs/debate/agents/ant/plan_tests_output.txt
+
+## P6.1.11
+Problem: Body as a shadow
+Answer (ruled out): 20 m: a body shadow needs a link through the house to a unit on the far side; neighbours stand there and both units are on the street front (mission fact, geometry).
+Source named: evidence: sim/lab/bat_far_two.py, docs/debate/agents/bat/far_two.out
+
+## P7.1.13
+Problem: Every bedroom has a window
+Answer (solved): All 28 readable plans give every bedroom a window (range 88 to 100 %). The stricter 95 % line is not proven (about 73 plans with no exception needed), so it may not guide room finding yet.
+Source named: docs/debate/agents/bee/plans.csv; docs/debate/agents/bee/plans_habits.md
+
+## P2.8.8
+Problem: Window edges were mistaken for walls
+Answer (solved): Window echoes were stronger copies, not walls: a coated neighbour window made the copy 8 dB stronger and was at first taken for furniture or a column (simulated).
+Source named: docs/handover/parts/upper_floor_and_false_echoes.md 3.5
+
+## P1.8.6
+Problem: A long wall close to the east facade that hides the rest
+Answer (solved): 20 m: from 10 m over a tile floor a second inner wall behind the first is 17 dB weaker, 29 against 12 dB over noise (calculated, tile only).
+Source named: sim/lab/fox_highsums.py (calculated)
+
+## P10.5.3
+Problem: Who did this before
+Answer (solved): MIT Lincoln Lab imaged a moving person behind 10 cm solid concrete at video rate (their paper, abstract and results opened), and NIJ lists hand units on sale. Xaver 1000 and DARPA VisiBuilding are known here only from summaries.
+Source named: evidence: https://archive.ll.mit.edu/mission/space/Real-time%20Through-wall%20Imaging.pdf; https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf table 1 p.6
+
+## P10.3.5
+Problem: No radar
+Answer (solved): Run for walls: without radar data the frozen method draws nothing, and the no-radar guess reaches 0.0003 at 1 % wrong.
+Source named: docs/handover/parts/simulator_and_realism.md
+
+## P11.7.14
+Problem: Print
+Answer (solved): 20 m: printed in grey (2 pages), 'not looked at', 'not searched' and dotted floor stay apart and old parts print near black (print to PDF, 04:11; no paper printer tried).
+Source named: app/live.html
+
+## P11.2.7
+Problem: Person who fell and can't open
+Answer (ruled out): 20 m: finding half of lying people in 10 minutes a place: 0.04 today, 0.23 with 9 dB more gain (not built). Near-house simulated echoes rescaled to 25 mW through the garden wall (calculated, best case), false marks not counted.
+Source named: evidence: sim/lab/gecko_far.py, found(600, -5) and found(600, 4)
+
+## P6.5.12
+Problem: Aperture of the receiver
+Answer (solved): All 8 receivers listening at once give 9 dB more than sharing one receiver, at the same sent power (calculated). Needs 8 receive chains.
+Source named: evidence: docs/debate/agents/people/paper.md
+
+## P10.2.20
+Problem: Number without its spread
+Answer (solved): A number without its spread misled: the frozen wall rule's 0.072 wrong became 0.100 shown with 0.479 wrong on refits. Guard: quote a range with every number.
+Source named: docs/handover/START_HERE.md
+
+## P4.2.9
+Problem: Tilt of the row
+Answer (solved): A row tilted 0.5, 1, 2 degrees to the wall gives 4, 9, 17 cm depth error 5 m along the walk (calculated); measure the two end distances to the wall with a laser
+Source named: evidence: docs/debate/agents/lynx/results.txt
+
+## P7.7.16
+Problem: Speed of the sampling
+Answer (solved): General rule, not this house: the cheap depth score costs 0.5 to 0.8 ms a plan on one laptop core (measured), so 100,000 plans take about 1 to 2 minutes (calculated).
+Source named: sim/lab/bee_plan.py; docs/debate/agents/bee/plan_edits_G501_2.txt, plan_edits_G503_5.txt
+
+## P1.10.19
+Problem: What would a professor attack first here
+Answer (solved): 20 m: first attack: the frozen rule failed on the unseen G503 front, shown 0.18, wrong 0.73, and G502 is the house it was tuned on, with neighbours and car taken out (simulated). Nothing measured.
+Source named: docs/debate/GATES_FAR.md, sim/lab/claude_far_card.py, sim/lab/crane_far_c.py
+
+## P10.7.17
+Problem: Results sent home at once
+Answer (solved): A watcher asks the card every minute and downloads the files of each finished job, and refuses when laptop disk is under 1.05 GB. Jobs missing from its file table are not fetched.
+Source named: evidence: tools/colab/claude_queue/watch.py
+
+## P5.8.14
+Problem: Can it fall
+Answer (ruled out): Can it fall depends on weight and fixing, which no echo carries. Not reported.
+Source named: sim/lab/things_physics.py (run 2026-12-22 by Bat; material and face tables)
+
+## P8.4.26
+Problem: Sand
+Answer (solved): Very dry sand echoes 11.4 dB under a mirror, about 7 dB less than paving, so a sand yard gives a weaker ground bounce (calculated from ITU values).
+Source named: sim/lab/ant_materials.py, output docs/debate/agents/ant/materials_output.txt; ITU-R P.2040-3 table 3, https://www.mathworks.com/help/antenna/ref/buildingmaterialpermittivity.html
+
+## P11.2.19
+Problem: Block of flats
+Answer (ruled out): Out of scope: hex's goal is a two-floor villa. NIJ says houses are easier than apartments, which often use rebar and metal doors.
+Source named: evidence: docs/debate/agents/TEAM.md; https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf

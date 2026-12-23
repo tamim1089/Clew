@@ -1,0 +1,201 @@
+# Audit sheet 06: 40 ticked rows
+
+## P10.9.7
+Problem: Runs six agents for one card
+Answer (solved): Seen here: six agents waited for one graphics card. Guard: helpers only add to a test queue and one owner starts jobs.
+Source named: evidence: docs/handover/START_HERE.md; /home/hex/ai-bridge/test_queue.py
+
+## P10.5.17
+Problem: How long does it take
+Answer (ruled out): 20 m: 8 receive chains (9 dB) don't win back the distance: at 1 microwatt and 120 s a place, standing 0.13, sitting and lying 0.00 (simulated echoes changed by -17 dB, calculated).
+Source named: evidence: sim/lab/gecko_far.py; sim/lab/claude_far_sums.py
+
+## P5.9.8
+Problem: Books and paper
+Answer (solved): 25 cm of packed books returns about -12 dB and costs about 12 dB two ways (calculated, assumed eps 2.6 and loss 0.05): a full bookcase weakens what stands behind it.
+Source named: sim/lab/bat_slabs.py
+
+## P7.1.10
+Problem: Stairs need a fixed length
+Answer (solved): General rule, not this house: a Dubai villa stair needs riser 100 to 180 mm, going at least 280 mm, width at least 1.0 m, so a 3.5 m floor height takes at least 20 risers and about 5.3 m of going (calculated from a summary of Part K). Our test villas use 14 risers of 250 mm, which that rule forbids, so a stair prior cannot be scored on them.
+Source named: https://caworks.co/building-code
+
+## P1.9.2
+Problem: Cross range grows with distance
+Answer (solved): 20 m: at 5 m inside (27 m) the sideways blur at 3.2 GHz is 11 cm with a 12 m walk, 7 cm with 20 m, 4 cm with 40 m (calculated, best case).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P10.8.5
+Problem: Python environments cleared by a clean up
+Answer (solved): A clean-up command emptied the Python environment at 07:47 today; rebuilding from the line in the requirements file took 22 s.
+Source named: evidence: docs/handover/memory/disk-cleanup-clears-venv.md; tools/requirements.txt
+
+## P5.3.12
+Problem: Two faces of the leaf, 4 cm apart
+Answer (solved): The two faces of a 4 cm leaf are 6 cm apart in path, 1.2 depth cells, so they do not separate as two echoes; they only shape the echo over frequency (calculated).
+Source named: sim/lab/mole_stairs_doors.py and docs/debate/agents/mole/stairs_doors.txt
+
+## P7.2.12
+Problem: Outdoor kitchen
+Answer (solved): General rule, not this house: an outside dirty kitchen is shown in a 1974 government plan and described by an interviewee for present homes (paper read in part). So a person cooking may be in an annex, not in the house.
+Source named: https://cogitatiopress.com/urbanplanning/article/download/7775/3670
+
+## P8.4.27
+Problem: Wet soil
+Answer (solved): Wet soil echoes 3.7 to 4.2 dB under a mirror (calculated), about 1 dB more than medium ground.
+Source named: sim/lab/ant_materials.py, output docs/debate/agents/ant/materials_output.txt; ITU-R P.2040-3 table 3, https://www.mathworks.com/help/antenna/ref/buildingmaterialpermittivity.html
+
+## P1.10.10
+Problem: Does contact with the wall change it
+Answer (ruled out): Contact lifts G502 from 0 % to 84 % at 20 % wrong (simulated), but hex forbids touching the house.
+Source named: docs/debate/DECISIONS.md
+
+## P6.9.7
+Problem: Noise peak from many cells
+Answer (solved): The limit was set on 300 empty houses of noise only (highest 4.8, limit 6.0), showing at most 1 in 100 empty houses by noise alone. Says nothing about furniture or fans.
+Source named: evidence: docs/handover/parts/people.md
+
+## P2.2.20
+Problem: Dust and sand in the air
+Answer (solved): Dust costs under 0.7 dB there and back over 30 m: a Khartoum link measured up to 11.5 dB per km at 21 GHz in 83 m visibility, and our frequencies are lower (measured by others).
+Source named: https://zenodo.org/records/4171633/files/32%201528.pdf sections 5 and 6
+
+## P2.8.10
+Problem: A learned rule learned the depth and not the wall
+Answer (solved): All early villas had the garden wall 2.0 m out and the antenna 1.8 m out, so a learned rule could learn that fixed copy depth; villas with other gaps then failed (simulated).
+Source named: docs/handover/parts/walls_ground_floor.md
+
+## P10.10.8
+Problem: Accept the result
+Answer (solved): Practised: results were accepted against the proposer, the 0.16 cap and the four-band repair filter were both dropped.
+Source named: evidence: docs/debate/DECISIONS.md; docs/debate/claude_P2_items.md
+
+## P4.2.5
+Problem: Wrong permittivity
+Answer (solved): Permittivity 2.5 or 4.5 in place of 3.5 moves depth by -6 or +5 cm for a 20 cm wall (calculated), against a 20 cm hit window.
+Source named: evidence: docs/debate/agents/lynx/results.txt
+
+## P2.5.14
+Problem: Changes when we put a screen behind us
+Answer (ruled out): 20 m: no screen is used at 20 m (geometry).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P10.2.9
+Problem: Scorer changed after the result
+Answer (solved): A changed scorer changes the number; guard: hash scorer and rules together and keep the old output when a scorer is replaced.
+Source named: docs/research/one-side/test_protocol_99.md
+
+## P10.3.6
+Problem: Noise only
+Answer (solved): Run for people: 300 empty houses of receiver noise only, highest total 4.8 against a limit of 6.0; this covers noise, not mirror copies.
+Source named: docs/handover/parts/people.md
+
+## P1.1.11
+Problem: Diffuse echo from plaster roughness
+Answer (solved): Roughness of 1 to 2 mm scatters 0.4 to 15 percent of the power into all directions (calculated), so straight back it is far under the mirror echo. The tracer has scattering off and loses little by it.
+Source named: sim/lab/fox_echoes.py (calculated)
+
+## P6.11.18
+Problem: Knock, then watch what moves
+Answer (ruled out): Knocking on the house touches it, which hex has ruled out for our kit; officers doing it is their own tactic.
+Source named: evidence: docs/debate/agents/TEAM.md
+
+## P1.3.10
+Problem: Steel front doors
+Answer (solved): A steel leaf is opaque (calculated, over 100 dB) and echoes about 8 dB louder than the wall beside it (Mole, calculated). Only gaps round it leak. Easy to find as a door; it hides whoever stands behind it.
+Source named: sim/lab/fox_materials.py (calculated)
+
+## P1.9.1
+Problem: Range cell of 4.7 cm
+Answer (solved): Band 1.6 to 4.8 GHz gives a 4.7 cm depth cell; with the taper that kills side echoes the peak is 8.9 cm wide (calculated).
+Source named: sim/lab/otter_yard.py (output docs/debate/agents/otter/otter_yard_out.txt)
+
+## P10.4.9
+Problem: Prediction before the test
+Answer (solved): Predictions before tests are the standing practice and have caught failures, for example version 3 walls predicted 0.08 wrong and got 0.105.
+Source named: docs/handover/parts/walls_ground_floor.md
+
+## P10.7.5
+Problem: Machine that stops by itself
+Answer (solved): It happened today: the card finished a 23 minute batch at 18:17 while idle, shut itself down and the result files were lost. Fetch after each job.
+Source named: evidence: /home/hex/ai-bridge/inbox.md (Gemini, 18:41 to 18:46)
+
+## P9.6.11
+Problem: Reflector behind the house
+Answer (ruled out): 20 m: one line through the house to a far reflector cannot count walls: five block walls at 8.3 to 15 dB each add about 7.5 dB of spread, as much as one inner wall, and furniture counts like a wall (calculated by Beaver, not measured).
+Source named: evidence: docs/debate/blueprints/attack_Beaver_on_Badger.md
+
+## P9.3.7
+Problem: Voices
+Answer (ruled out): 20 m: speech through block is about 17 dB at 125 Hz just outside (calculated, mass law) and about 21 dB weaker again at 22 m (calculated), so nothing is heard
+Source named: evidence: sim/lab/seal_far20.py and sim/lab/seal_sums.py
+
+## P11.6.11
+Problem: Open door that is shut
+Answer (ruled out): 20 m: open or shut can't be shown: a shut wood door reads 2.7 dB under a block wall in the mean, so it can't be told from wall, and pole rows at 2.3 to 2.8 m look over an open door (calculated, Mole). The mark says state unknown.
+Source named: sim/lab/mole_far_calc.py; docs/debate/agents/mole/far_calc.txt
+
+## P4.10.6
+Problem: Lines at fixed depths
+Answer (solved): Run today: full lines at fixed depths every 2.5 m show 0.00 of G502 walls.
+Source named: docs/debate/agents/crane/runs.txt, sim/lab/crane_controls.py
+
+## P1.4.3
+Problem: Outer wall back face
+Answer (solved): The back face is 25 to 45 cm later and -10 to -33 dB under the front for smooth slabs (calculated). It sets the floor for anything just inside the facade.
+Source named: sim/lab/fox_materials.py (calculated)
+
+## P11.2.3
+Problem: Drug raid
+Answer (ruled out): No update under 2 s for a still person: one breath takes 3 to 6 s, so no rule can confirm breathing sooner (source read by the team). A walker may update faster; not tested.
+Source named: evidence: docs/debate/done.txt P3.3.3; docs/handover/parts/people.md
+
+## P11.10.13
+Problem: Drones with cameras
+Answer (solved): DJI Mavic 3 Enterprise specs list visible and thermal cameras and no through-wall sensing, so a drone camera shows the outside only.
+Source named: https://enterprise.dji.com/mavic-3-enterprise/specs
+
+## P2.5.4
+Problem: Curvature along the row
+Answer (ruled out): 20 m: a flat wall mirrored by a flat wall is still flat, so it curves like a real wall (geometry).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P6.1.18
+Problem: Clothes with metal
+Answer (solved): Metal on clothes adds little: even a 5 cm square plate face on is -20 dBsm, 16 dB under an adult body at about -4 dBsm (calculated), and it says nothing about who wears it.
+Source named: sim/lab/bat_small.py
+
+## P9.5.18
+Problem: Magnetic induction
+Answer (ruled out): 20 m: a 0.3 m induction coil loses 255 dB at 20 m against touching, two ways, so it cannot find a person from our stand (calculated, geometry only)
+Source named: evidence: sim/lab/seal_sums.py
+
+## P9.10.19
+Problem: Room acoustics
+Answer (ruled out): Room acoustics shape estimation puts source and microphones inside the room; we are outside and may not enter, so its condition fails.
+Source named: docs/debate/agents/TEAM.md
+
+## P8.4.4
+Problem: Thermal block
+Answer (solved): 250 mm thermal block with 60 to 110 mm foam: 12.9 to 16.2 dB once through, depending on slits (calculated, dry). Walls behind it lose 2 to 6 dB more than behind hollow block, except 110 mm foam with solid leaves, which gains 1 dB.
+Source named: docs/research/one-side/simulation_realism_2026-12-22.md, 'The outer wall' table; sim/lab/wall_outer.py
+
+## P8.1.20
+Problem: Temperature layers in hot air
+Answer (ruled out): 20 m: hot or damp air does not hide anything in one look: a 15 C change moves a 54 m there-and-back path 3.3 mm, 20 to 80 % humidity 7.1 mm (27 deg at 3.2 GHz, 41 deg at 4.8). Two looks hours apart can't be subtracted without correcting this (calculated).
+Source named: sim/lab/ant_far_rows.py, output docs/debate/agents/ant/far_rows_output.txt
+
+## P11.2.15
+Problem: Search with a warrant
+Answer (solved): For area searches such as a warrant NIJ rates speed Low to High, false marks Medium and misses Medium to High (section 5.4), so a slower multi-place scan may be acceptable here first.
+Source named: evidence: https://www.ojp.gov/pdffiles1/nij/grants/246706.pdf page 10
+
+## P3.3.3
+Problem: Stop and go
+Answer (solved): Stop and go is what people need: walls come from the walk, still people need the radar at rest for seconds to minutes because breathing is one cycle in 3 to 6 s (source read by the team).
+Source named: docs/research/one-side/E_people.md
+
+## P10.9.10
+Problem: Quotes numbers it did not check
+Answer (solved): Seen here: 0.879 was quoted without its two conditions (antennas at 5 cm, doorways forgiven) and the signed rule now forbids that.
+Source named: evidence: docs/debate/DECISIONS.md (P1)

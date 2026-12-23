@@ -1,6 +1,13 @@
 """Writes docs/debate/morning.html: the night's result from 20 m in plain words. Numbers: README.md table, claude_g503_count.txt, things/furniture_20m_officer.md, ant/journey.md."""
-import json
+import glob, json, re
 n = len(json.load(open("/home/hex/ai-bridge/problems_done.json")))
+v = {}  # second audit: one verdict per row, sheets 01 to 15
+for f in glob.glob("docs/debate/audit/result_[0-9]*.txt"):
+    for l in open(f, encoding="utf-8"):
+        m = re.match(r"\W*(P\d+\.\d+\.\d+)\W*\|\W*([A-Z]+)", l)
+        if m: v[m[1]] = m[2]
+good = sum(x == "RIGHT" for x in v.values())
+again = f"Then we checked {len(v)} of the other 599 the same way, and {good} held. " if v else ""
 page = f'''<!doctype html>
 <html lang="en">
 <head>
@@ -50,7 +57,7 @@ page = f'''<!doctype html>
 <p>Nothing yet. The list is ready: two small radios and cables, about USD 1,645 before the shop's shipping and duties. Order it only after our rule works on a new pretend house. <a href="../hardware.md">The full list.</a></p>
 
 <h2>The problems page</h2>
-<p>All 2,330 problems have an answer. {n} are settled and were checked twice. The rest need a test, a real radio, or a word from you.</p>
+<p>All 2,330 problems have an answer. {n} have a tick. Tonight we picked 48 ticks at random and checked them again: 29 held, 4 were wrong, and 15 said too much or missed the question. {again}Every one that failed lost its tick. The rest of the list needs a fix, a test, a real radio, or a word from you.</p>
 
 <h2>Your turn</h2>
 <p><a href="DECISIONS_FOR_HEX.md">Questions only you can answer.</a> The first one is the rented computer.</p>

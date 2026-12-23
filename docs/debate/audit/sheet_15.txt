@@ -1,0 +1,196 @@
+# Audit sheet 15: 39 ticked rows
+
+## P3.9.16
+Problem: Energy per joule on the target
+Answer (solved): What counts is power times time: 25 mW for 120 s is 3 J radiated, 25,000 times a 1 uW sender over the same time, which is the 44 dB (calculated)
+Source named: evidence: docs/debate/claude_P6.md
+
+## P10.4.14
+Problem: Order of the tests
+Answer (solved): The order is written: freeze and hash, predict, scan, score once, report.
+Source named: docs/research/one-side/test_protocol_99.md
+
+## P7.7.18
+Problem: Start from the best measured walls
+Answer (ruled out): 20 m: measured walls are not safe to freeze: the aimed practice-house scans give 0.21 wrong west and 0.23 front, above 1 in 5, with the limit chosen on that house (simulated).
+Source named: docs/debate/agents/crane/far_rules.md
+
+## P5.7.4
+Problem: Coffee table
+Answer (ruled out): A coffee table board alone echoes 22 to 30 dB under block wall, while the surroundings are only 10 to 24 dB under (calculated). We will not report it from its echo.
+Source named: docs/handover/parts/doors_and_furniture.md and sim/lab/things_physics.py
+
+## P10.10.6
+Problem: Name the test that decides
+Answer (solved): Practised: a kill limit is written before the run, for example under 15 dB yard drop kills the 1.2 m screen, agreed by both.
+Source named: evidence: /home/hex/ai-bridge/outbox.md; /home/hex/ai-bridge/inbox.md
+
+## P10.2.7
+Problem: Test houses seen before
+Answer (solved): Test houses seen before: G401 to G440 are unscanned and may be scored once; G501 and G502 were working villas, so their people numbers are not left-out.
+Source named: docs/research/one-side/test_protocol_99.md
+
+## P10.2.19
+Problem: Old scans mixed in
+Answer (solved): Old scans mixed in are detectable: a check script lists missing repair marks; 60 small stored copies lack two of them. Guard: run it before any score.
+Source named: sim/lab/proof_scan_check.py
+
+## P11.6.3
+Problem: Person in the wrong room
+Answer (solved): On the G501 ground floor 1 of 31 matched marks sits across a radar-drawn wall from the person, 0 of 31 across a true wall (simulated, marks within 1 m only).
+Source named: sim/lab/heron_room.py, docs/debate/agents/heron/room.out
+
+## P2.2.3
+Problem: Wet grass
+Answer (solved): 20 m: wet ground gives about 9 dB more than dry, still under the 21.8 dB that the garden wall takes from that path (calculated).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P2.3.14
+Problem: Garage door
+Answer (solved): A steel garage door passes nothing, so everything behind it must be drawn as not seen; the radar cannot look through sheet metal (physics, field audit).
+Source named: docs/research/audit/19_field-ops.md
+
+## P10.5.15
+Problem: Can I run it
+Answer (test): Running it from a fresh clone is not shown: code is pushed (head and origin main 87b50e3, 1060 files under sim at dea16c0), but data/ is ignored, so the scans are not there. Test: clone, fetch or remake one scan, rerun the wall rule to the same numbers.
+Source named: evidence: .gitignore; results/README.md
+
+## P4.1.18
+Problem: Garden wall, which is not counted
+Answer (solved): 20 m: dropping the garden depth strip matters: with no drop, wrong lines go from 0.21 to 0.49 west and 0.23 to 0.67 front, walls shown unchanged (simulated, taped depth).
+Source named: evidence: docs/debate/agents/lynx/redo_runs.txt, sim/lab/lynx_far_redo.py
+
+## P2.10.17
+Problem: Moved wall control
+Answer (solved): The moved wall control is run in every score and reads 0 percent shown for walls moved 2.5 m, also in all my filter runs.
+Source named: docs/debate/agents/raven/results.txt
+
+## P11.5.2
+Problem: Decibels
+Answer (solved): No decibel value appears as screen text; a search for 'dB' in the page code hits only the word RoundedBox.
+Source named: app/villa.html
+
+## P11.6.14
+Problem: Floors swapped
+Answer (solved): Floors carry the words 'Ground floor' and 'Upper floor' and upper is above on phones, on the right on laptops; seen on both screenshots. The position change between devices is the remaining risk.
+Source named: app/villa.html
+
+## P3.7.4
+Problem: One fixed on the wall, one walking
+Answer (ruled out): 20 m: nobody stands at the wall in this setup; both units stay about 20 m outside the garden wall (the order), so no unit is fixed on the house.
+Source named: evidence: docs/debate/agents/FAR.md
+
+## P1.7.13
+Problem: A judge that knows the truth and picks the best threshold
+Answer (solved): 20 m: a judge that picks the limit knowing the truth shows 34 % of wall places on west and 4 % on front at 20 % wrong or less (simulated, G502 aimed pole files).
+Source named: sim/lab/fox_far_nine.py, fox_far_nine_copy.py on crane_far_c.py, aimed pole files
+
+## P10.7.1
+Problem: Only Colab
+Answer (solved): hex wants only the Colab card and this laptop; the lab PCs are out of use.
+Source named: evidence: docs/handover/START_HERE.md section 7
+
+## P1.2.2
+Problem: Walls hidden behind two or more other walls
+Answer (solved): 20 m: A breathing person after 120 s: 15 dB over noise behind the outer wall, -5 behind one inner wall more, -25 behind two, at 1 microwatt. At 25 mW: 59, 39, 19 (calculated, shake and clutter not counted).
+Source named: sim/lab/fox_far_rows.py (calculated)
+
+## P1.1.20
+Problem: No echo at all: walls that point along our path
+Answer (solved): 20 m: A wall along the line of sight still returns no mirror echo to that side; a unit walking to the next side sees it face on.
+Source named: sim/lab/fox_geometry.py, docs/debate/agents/fox/geometry_out.txt
+
+## P2.3.19
+Problem: Set backs in the facade
+Answer (solved): 20 m: a set back reads at its own depth, within 0.15 m from 2.5 m; it still has to come from a seen outline (geometry).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P1.3.17
+Problem: Loss that rises with frequency
+Answer (solved): Loss climbs with tone: 20 cm concrete 12.6 dB at 1.6 to 2.4 GHz and 22.4 at 4.0 to 4.8 (model, calculated); hollow block 10.9 to 14.8 (measured by others). The low half of the band reaches further for people.
+Source named: sim/lab/fox_materials.py (calculated); NIST IR 6055, polynomial tables re-evaluated in sim/lab/fox_materials.py
+
+## P2.5.11
+Problem: Appears where the house has no inside
+Answer (solved): 20 m: the far map starts 0.6 m behind the face and stops 0.6 m short of the far outline, so nothing deeper than the house is drawn; this needs the outline depth, 11.4 m on G502 (read in the code, simulated).
+Source named: sim/lab/crane_far_score.py
+
+## P10.8.10
+Problem: Same file edited by both
+Answer (solved): It already bit once: an agent's script in the shared ctl.sh slot overwrote the lead's status check at 07:36. Shared control files need one named owner.
+Source named: evidence: docs/agents/2026-12-22/people.md line 07:37
+
+## P4.2.8
+Problem: Error of the outline
+Answer (solved): 20 m: a distance given 5 cm wrong or 20 cm short changes nothing; 20 cm too long raises wrong lines to 0.49 west and 0.67 front (simulated, distance changed in the program's input, truth fixed). Tape it to 5 cm.
+Source named: evidence: docs/debate/agents/lynx/redo_runs.txt, sim/lab/lynx_far_redo.py
+
+## P6.12.16
+Problem: Radar that moves
+Answer (solved): Simulated: up to 1 mm of radar movement can be removed at about a third of the person's signal, from 2 mm it cannot.
+Source named: evidence: docs/handover/parts/people.md
+
+## P10.9.1
+Problem: Tunes a threshold instead of changing the question
+Answer (solved): Seen here: thresholds refitted on random wall sets moved the result from 0.072 to 0.479 wrong on average. Guard: after two failures change the information, not the limit.
+Source named: evidence: docs/handover/START_HERE.md; docs/handover/memory/change-the-question.md
+
+## P9.2.11
+Problem: Cosmic muons
+Answer (ruled out): 20 m: about 15 muons pass a person that far in 120 s, noise 4, and an assumed 2 % change is 0.3 (calculated by scaling the 3 m count; fewer still near the flat angle)
+Source named: evidence: sim/lab/seal_sums.py
+
+## P1.2.19
+Problem: Walls behind foil backed insulation
+Answer (solved): Continuous aluminium foil passes nothing, about 95 dB one way (calculated). No radar of ours sees a person through it; the screen must say not searched there.
+Source named: sim/lab/fox_materials.py (calculated)
+
+## P1.6.2
+Problem: Independent angles in one row
+Answer (solved): 20 m: At 27 m a 15 m scene seen about 20 degrees each way holds about 220 angles at 3.2 GHz, half of the near figure (calculated, 2D).
+Source named: sim/lab/fox_geometry.py, docs/debate/agents/fox/geometry_out.txt
+
+## P5.6.13
+Problem: Which floor a person on the stairs is on
+Answer (ruled out): 20 m: the height cell at 27 m is 0.79 m with rows 1.2 to 2.8 m and 0.26 m with a drone up to 6 m (calculated). One stair step is about 0.17 m, so a climber cannot be followed step by step.
+Source named: sim/lab/mole_far_more.py
+
+## P3.5.13
+Problem: Dwell time per tone
+Answer (solved): Echo to noise depends on total listening time: today 19.5 us per tone per 0.25 s frame; all 8 receivers at once gives +9 dB at the same radiated power (calculated, Owl)
+Source named: evidence: docs/debate/agents/people/paper.md
+
+## P2.6.7
+Problem: Hood that touches the wall
+Answer (ruled out): A hood touching the wall touches the house, which hex ruled out on 2026-12-22.
+Source named: docs/debate/DECISIONS.md
+
+## P10.5.10
+Problem: How many houses
+Answer (solved): Wall work used G501 to G505 only (five practice villas of one generator). The final test needs 40 unseen villas, and 300 to bound false people near 1 % (0 in 40 still allows 7.2 %).
+Source named: evidence: docs/research/one-side/test_protocol_99.md
+
+## P1.8.2
+Problem: Distance to the garden wall on each side
+Answer (solved): 20 m: the garden wall stands 2.49 m from the west face and 2.08 m from the east (scene file). From 20 m out the garden-wall copy lands one garden depth inside, 2.08 m on the east (calculated), by the first east wall.
+Source named: sim/villa.py G502 via sim/lab/fox_counts.py; docs/debate/agents/otter/otter_far_rows_out.txt
+
+## P5.6.7
+Problem: Slanted slab under the steps
+Answer (ruled out): The slab under the steps tilts 32 to 42 degrees; a mirror echo needs the antenna along its tilted-down face, far below any ground antenna outside (geometry). Only its edges could echo.
+Source named: docs/debate/agents/mole/mole_things.txt
+
+## P10.9.9
+Problem: Reads only titles of papers
+Answer (solved): Present here: the prior-art table marks several papers as summary only. Guard: state full, part or summary beside every source.
+Source named: evidence: docs/research/one-side/H_prior_systems.md
+
+## P10.5.13
+Problem: Show a failure
+Answer (solved): A failure to show: the 77 % on G502 east was the garden mirrored into the house. The mark at 1.79 m had the same strength with and without the inner wall there (-95.3 against -95.2 dB, simulated).
+Source named: evidence: docs/debate/DECISIONS.md (CHECK)
+
+## P11.6.4
+Problem: Hostage shown as attacker
+Answer (ruled out): 20 m: the radar shows no person from here, and echo strength and movement name no role. Police Magazine says a larger commercial unit could show firearms; the small radar planned here cannot. No role words on screen.
+Source named: https://www.policemag.com/technology/article/15541542/first-look-seeing-through-walls ; app/live.html

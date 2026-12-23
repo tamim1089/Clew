@@ -1,0 +1,201 @@
+# Audit sheet 04: 40 ticked rows
+
+## P1.1.19
+Problem: Echo that exists only for a separated sender and receiver
+Answer (solved): 20 m: A side wall's mirror point stays outside the house for any two antennas on one street line, at any distance: only units on two neighbouring sides see it.
+Source named: sim/lab/fox_geometry.py, docs/debate/agents/fox/geometry_out.txt
+
+## P1.3.5
+Problem: Stone cladding
+Answer (solved): 3 cm marble cladding costs 1 to 3 dB one way and reflects -5 dB, stronger than block (calculated, dry, no steel hanging frame).
+Source named: sim/lab/fox_materials.py (calculated)
+
+## P9.4.9
+Problem: Window glass blocks heat rays
+Answer (solved): Yes, ordinary window glass is opaque to the 8 to 14 micrometre band of thermal cameras, so nothing behind a shut window is seen directly
+Source named: evidence: https://www.flir.com/discover/home-outdoor/can-thermal-imaging-see-through-walls/
+
+## P5.4.3
+Problem: Mirror on the wall
+Answer (solved): 20 m: a 1.2 m wall mirror echoes 5 and 6 dB over block wall and a 0.6 m one 4 and 5 dB at rows 1.2 and 1.5 m; on rows 2.3 and 2.8 m, over the mirror, both are 2 to 9 dB under (calculated).
+Source named: sim/lab/mole_far_rows.py
+
+## P5.4.8
+Problem: Fridge
+Answer (solved): A fridge echoes about 10 dB over block wall at 2 m depth (9.3 to 10.3 dB by row) and passes nothing (calculated, from near). It never looks like a gap but can hide one; that stretch is marked unseen.
+Source named: sim/lab/things_physics.py furniture_table()
+
+## P2.3.16
+Problem: Satellite dish
+Answer (solved): 20 m: a dish at 4 m reads 0.25 m in front of the face from 2.5 m, so its flash cannot be an inside mark (geometry).
+Source named: sim/lab/otter_far_rows.py and sim/lab/lynx_recheck_otter.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P11.5.16
+Problem: Small buttons
+Answer (solved): Buttons have 44 px minimum height, the WCAG 2.5.5 size. That covers bare fingers; gloves are item P11.7.8.
+Source named: app/villa.html ; https://www.w3.org/WAI/WCAG22/Understanding/target-size-enhanced.html
+
+## P3.8.1
+Problem: Noise figure
+Answer (solved): With a loud sender beside it the noise figure is set by the leak, not the amplifier: 10.5 effective bits give 35, 25, 16, 6 dB at 15, 25, 35, 55 dB isolation; 14 bits give 15, 8, 6, 6 dB (calculated)
+Source named: evidence: docs/debate/agents/lynx/results.txt
+
+## P7.1.19
+Problem: Fire exits
+Answer (ruled out): Only 5 of 16 plans where outside doors could be counted have 1 to 3 (31 %, range 14 to 56).
+Source named: docs/debate/agents/bee/plans.csv; docs/debate/agents/bee/plans_habits.md
+
+## P5.9.7
+Problem: Foam that is nearly transparent
+Answer (solved): 20 cm of foam returns -35 dB and costs 0.1 dB to pass (calculated, eps 1.05 assumed): 28 dB under an inner block face, so we will not see it and it hides nothing.
+Source named: sim/lab/bat_slabs.py
+
+## P7.2.1
+Problem: Majlis near the entrance
+Answer (solved): General rule, not this house: the majlis has its own entrance from outside or from the foyer in the 1974 and 2000 government plans shown in a UAE study (paper read in part). Which side of the house it is on was not found. A habit, not a proof for one house.
+Source named: https://cogitatiopress.com/urbanplanning/article/download/7775/3670
+
+## P8.8.1
+Problem: Infinite plane with a known answer
+Answer (solved): Simulated against a separate 2D full-field solver: the plain wall agrees within 0.1 dB, the wall and ground corner within 0.3 to 0.8 dB
+Source named: evidence: docs/handover/parts/simulator_and_realism.md
+
+## P9.10.5
+Problem: Spiders on a web
+Answer (ruled out): A spider feels vibration through a web it touches; ours would need pickups on the house, which hex excluded.
+Source named: docs/debate/agents/TEAM.md
+
+## P10.8.1
+Problem: Three cores at most
+Answer (solved): slot.sh runs a calculation on 3 cores at low priority with about 6 GB of memory and a 90 s default stop that SLOT_S can raise. Programs started outside it are not pinned.
+Source named: evidence: /home/hex/ai-bridge/slot.sh; docs/debate/agents/TEAM.md
+
+## P6.9.8
+Problem: Threshold per cell or per house
+Answer (solved): The threshold in use is one per house: the highest total of each empty house is kept and the limit set above those.
+Source named: evidence: sim/lab/people_v4_sum.py
+
+## P5.11.12
+Problem: Objects per house
+Answer (solved): About 11 pieces per villa in the old 27 villas (293 in all) and 18 on the G502 ground floor (simulated houses, not real counts).
+Source named: docs/handover/parts/doors_and_furniture.md
+
+## P1.6.14
+Problem: Bits lost to position error
+Answer (solved): Position error of 5 mm costs 1.9 dB of coherent gain, 1 cm 7.8 dB, 2 cm nearly all (calculated at 3.2 GHz). Keep positions within 5 mm or autofocus.
+Source named: sim/lab/fox_sums.py
+
+## P2.6.11
+Problem: Beam tilted up to miss the ground
+Answer (ruled out): 20 m: the target is 3.9 degrees down and the ground path 9 degrees, so a 20 degree tilt separates them by only 0.8 dB one way (calculated).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P5.9.18
+Problem: Delay of the wall behind
+Answer (solved): The wall behind a sofa looks 5 cm deeper and behind a mattress 23 cm deeper (calculated from eps 1.6 and 2.5). A sofa shift is at our 4.7 cm cell, so it is a weak cue.
+Source named: sim/lab/things_physics.py (run 2026-12-22 by Bat; material and face tables)
+
+## P11.10.19
+Problem: Their permit
+Answer (solved): In the US these need FCC certification for police use (NIJ 2012 survey); Xaver 800 was not sought. No UAE approval of any of them was found.
+Source named: https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf
+
+## P10.9.18
+Problem: Shows numbers and no picture
+Answer (solved): 20 m: a plan picture beside the true house exists for the practice villa: 29 % found and 26 % wrong counted by floor, 33 % and 21 % in the table (simulated, one practice house; the west scan still has the gate fault).
+Source named: evidence: docs/pictures/scan_vs_truth_20m.png; README.md
+
+## P8.9.17
+Problem: Memory of the card
+Answer (solved): Measured: front scan 12.5 GB, side scan 5.2 GB, people test 2.6 GB on a 22.5 GB card; OPTIX and CUDA launch errors mean the card is full
+Source named: evidence: docs/handover/parts/simulator_and_realism.md 2.1
+
+## P1.8.14
+Problem: A wrong coordinate flip for that side
+Answer (ruled out): No flip: east walls show at their mirrored depths with -37 and -38 dB of their own, which a flipped coordinate would not give (simulated).
+Source named: sim/lab/claude_p1_window.py, rerun by Fox 20:20
+
+## P1.6.3
+Problem: Independent heights
+Answer (solved): 20 m: Height cell at 27 m is lambda R over twice the height span: 63 cm for rows 8 and 10 m, 23 cm for rows from 4.5 to 10 m (calculated).
+Source named: sim/lab/fox_geometry.py, docs/debate/agents/fox/geometry_out.txt
+
+## P6.12.11
+Problem: Cases needed to prove 1 in 100
+Answer (solved): To show under 1 in 100 with 95 % confidence takes 299 independent cases with no failure, 473 with one, 773 with three (calculated).
+Source named: evidence: sim/lab/wolf_budget.py, docs/debate/agents/wolf/budget.out
+
+## P5.5.14
+Problem: Fire rules for exits
+Answer (solved): The code gives exit widths (915 mm) and stair limits (rise 100 to 180 mm, tread at least 280 mm), not where inside a villa a door goes. So it cannot locate doors.
+Source named: https://fire-matrix.org/wp-content/uploads/2021/12/UAE-FIRE-CODE-EN.pdf
+
+## P2.6.14
+Problem: Narrow beam by an array
+Answer (ruled out): 20 m: a copy and a wall that arrive from the same direction look the same to any array, and the curtain it might help is gone at 20 m (geometry).
+Source named: sim/lab/otter_far_rows.py and sim/lab/lynx_recheck_otter.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P10.9.6
+Problem: Hides a failure in a long text
+Answer (solved): Seen here: the user got long messages with partial numbers and hardly any picture. Guard: failure in the first line, then one picture.
+Source named: evidence: docs/handover/START_HERE.md section 4
+
+## P1.4.8
+Problem: Street wall further than the repeat distance
+Answer (solved): 20 m: two folds reach our rooms. Things 41 to 56 m from the radar, behind the house, pass the house first, so they are weak; things 3.4 to 18.4 m from the radar in any direction also fold onto depths 0 to 15 m, and those behind us come in by the back lobe with no house to pass (calculated, level not computed).
+Source named: sim/lab/fox_geometry.py, docs/debate/agents/fox/geometry_out.txt
+
+## P1.7.1
+Problem: Fisher information for each wall position
+Answer (solved): Noise only: what a place knows about a wall's depth is 1/sigma^2 with sigma = c/(4 pi 0.92 GHz sqrt(2 SNR)); it grows with signal ratio and bandwidth squared (calculated). Clutter is left out.
+Source named: SNR from sim/lab/claude_p1_noise.py, rerun by Fox 20:20
+
+## P8.2.9
+Problem: Equal antenna heights lost ground echoes
+Answer (solved): Equal antenna heights get the ground echo back because senders sit 2 mm lower and receivers 2 mm higher in the trace.
+Source named: docs/research/one-side/simulation_realism_2026-12-22.md, 'Twelfth fault', repair line
+
+## P11.3.6
+Problem: First picture
+Answer (ruled out): 20 m: no useful first picture at 15 s a place through the garden wall: standing 0.19 with 25 mW, 0.03 with 1 microwatt (simulated echoes rescaled, calculated).
+Source named: evidence: sim/lab/gecko_far.py; sim/lab/claude_far_sums.py
+
+## P2.6.1
+Problem: Antenna with a stronger front to back ratio
+Answer (solved): 20 m: 20 dB more front to back lowers what comes from behind by 20 dB; it does not vanish (a car 3 m behind is still -35 dB at 40 dB), and the garden wall copy does not change (calculated).
+Source named: sim/lab/otter_far_rows.py and sim/lab/lynx_recheck_otter.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P11.8.11
+Problem: Drone permit
+Answer (solved): GCAA: organisations need operational permission separate from hobby rules, so a police drone needs its own approval before any flight.
+Source named: https://www.gcaa.gov.ae/en/uas-registration
+
+## P11.1.6
+Problem: Sniper
+Answer (ruled out): Not a use. Commercial through-wall sensors are extremely limited in spatial detail (NIJ) and ours cannot tell who a mark is, so it must never aim a shot.
+Source named: evidence: https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
+
+## P9.3.14
+Problem: Ultrasound contact on block
+Answer (ruled out): Measured by others through a 4.3 cm wooden door with transducers on it: still persons at 2 m with marginal signal. Contact is ruled out and block is far heavier
+Source named: evidence: https://www.alphaxiv.org/abs/1507.01479
+
+## P5.6.5
+Problem: Concrete steps with tiles
+Answer (solved): 20 m: a 1 or 2 cm marble tile on concrete echoes 2.0 and 0.8 dB over bare concrete, thick marble 1.2 dB (calculated, two layers, flat face). A tile does not change what a step or floor corner gives by more than a few dB.
+Source named: sim/lab/mole_far_more.py
+
+## P11.10.2
+Problem: Camero Xaver 400
+Answer (solved): Same test: Xaver 400 detected 93 % against the wall (still 90 %) but 47 % standing off (still 41 %). About USD 47,500 in 2012.
+Source named: https://www.ojp.gov/pdffiles1/nij/grants/245944.pdf
+
+## P10.4.8
+Problem: Stop rule before the start
+Answer (solved): The stop rule is written: each frozen rule is scored once on a test villa, a failure is reported as not reached, and a retry needs 40 new villas.
+Source named: docs/research/one-side/test_protocol_99.md
+
+## P9.3.9
+Problem: Knock on a pipe
+Answer (ruled out): Knocking a pipe is contact with the house and alerts the people in it, both unacceptable for a raid
+Source named: evidence: docs/debate/agents/TEAM.md

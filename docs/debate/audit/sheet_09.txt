@@ -1,0 +1,201 @@
+# Audit sheet 09: 40 ticked rows
+
+## P1.10.20
+Problem: What result would make us give up a route for good
+Answer (solved): 20 m: kill lines are written before files are opened: walls are dead under 0.25 shown or over 0.60 wrong (simulated scans, GATES_FAR.md, fixed 23:00 before the first far file). The curtain lines are moot.
+Source named: docs/debate/GATES_FAR.md
+
+## P2.6.20
+Problem: Antenna height where the ground cancels
+Answer (ruled out): 20 m: the ground path is 23 cm longer from 2.5 m and 54 cm from 6 m, so no height cancels it across the band; it is also 21.8 dB down behind the garden wall (calculated).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P3.6.10
+Problem: Foldable reflector
+Answer (ruled out): 20 m: a reflector behind the antenna does not help with the loudest echoes: the garden wall, 89 dB over a person 5 m inside (calculated), arrives from the front.
+Source named: evidence: docs/debate/agents/lynx/radio.md, sim/lab/lynx_far_radio.py
+
+## P5.5.8
+Problem: Building rules: every room needs a door
+Answer (ruled out): Knowing every room has a door gives no place: guessing with no radar finds 0.113 of doors with as many marks as real doors (made-up villas).
+Source named: docs/handover/parts/simulator_and_realism.md row 14:31, sim/lab/guess_things.py
+
+## P2.5.6
+Problem: Order of polarisation after an odd or even number of bounces
+Answer (ruled out): Crossed polarisation from flat walls is 84 dB under the normal channel, so bounce order cannot be read for them (simulated).
+Source named: docs/debate/DECISIONS.md
+
+## P10.10.16
+Problem: Shared list of settled facts
+Answer (solved): The shared list exists: DECISIONS.md for signed facts and done.txt for ticked items, but some early ticks were too generous.
+Source named: evidence: docs/debate/DECISIONS.md; docs/debate/done.txt
+
+## P8.10.19
+Problem: Price of the kit
+Answer (solved): 20 m: first order about USD 1,645; step B about USD 916 plus AED 805; a second unit about USD 816 and one pole (shop pages, 22 December). Not priced: second computer, 10 m cable, Nuand shipping and duties
+Source named: evidence: docs/hardware.md
+
+## P6.11.9
+Problem: Contact with the wall
+Answer (ruled out): Touching the house is forbidden by hex, so no contact unit, whatever it would gain.
+Source named: evidence: docs/debate/agents/TEAM.md
+
+## P10.7.3
+Problem: Which card is given
+Answer (solved): The session seen at 20:18 was a T4 (15 GB), not the L4 (22.5 GB) the handover names. A front scan of 12.5 GB plus a side scan of 5.2 GB does not fit a T4; check before sizing jobs.
+Source named: evidence: /home/hex/Lux/COLAB_AGENT_GUIDE.md; tools/colab/jobs.py; /home/hex/ai-bridge/inbox.md (Gemini: batch live on T4 clew)
+
+## P9.5.19
+Problem: Capacitive sensing at the wall
+Answer (ruled out): Capacitive sensing reaches about the electrode spacing and needs the plate against the wall; contact is ruled out and a person is metres away
+Source named: evidence: docs/debate/agents/TEAM.md
+
+## P5.2.6
+Problem: Shut and locked
+Answer (ruled out): A lock bolt is smaller than the handle, whose echo is already 17 to 23 dB under block wall (calculated). Radar sees shut, never locked; the picture must not say locked.
+Source named: docs/debate/agents/mole/mole_things.txt
+
+## P8.4.13
+Problem: Marble
+Answer (solved): Marble 30 mm: 1.0 to 3.4 dB once through, echo -3 to -8 dB, swinging with frequency (calculated from ITU values, dry).
+Source named: sim/lab/ant_materials.py, output docs/debate/agents/ant/materials_output.txt; ITU-R P.2040-3 table 3, https://www.mathworks.com/help/antenna/ref/buildingmaterialpermittivity.html
+
+## P8.10.20
+Problem: What result would prove us wrong
+Answer (solved): 20 m: each real wall test has a stop line written before any sweep, for example position worse than 10 cm, or a second wall not seen (hardware.md rows 2 to 6, partly our own choice)
+Source named: evidence: docs/hardware.md
+
+## P10.4.2
+Problem: Number of people needed for 99 %
+Answer (solved): To claim 99 % of people: 299 independent people with no miss, 473 with one; if the true rate is 99.5 % it takes 1950 to pass 80 % of the time (calculated).
+Source named: sim/lab/crow_stats.py
+
+## P9.3.10
+Problem: Loudspeaker with a sweep
+Answer (ruled out): A loud sweep tells the people inside that somebody is outside, and the echo of a room must cross the block twice, about 90 dB down (assumed 45 each way)
+Source named: evidence: sim/lab/seal_senses.py part 5
+
+## P4.11.1
+Problem: Walls never heard from any place
+Answer (solved): 20 m: an inner wall 5 m inside is about 44 dB over noise with no garden wall in the way and 19 dB through it, at 1 microwatt (calculated). Noise is not what hides ground floor walls.
+Source named: sim/lab/claude_far_sums.py
+
+## P6.4.1
+Problem: Near the outer wall
+Answer (solved): 20 m: near the outer wall is barely the best case any more: 0.5 m inside beats 5 m inside by 3 dB from distance alone, against 24 dB from 1 m (calculated). Walls and furniture decide, not depth.
+Source named: evidence: sim/lab/bat_far_rows.py, docs/debate/agents/bat/far_rows.out
+
+## P1.1.5
+Problem: Corner echo where two walls meet
+Answer (solved): Two walls at right angles return the wave from their junction, about 8 to 10 dB under a flat face (calculated, large faces). From the facade side it is the only straight-back echo a side wall gives.
+Source named: sim/lab/fox_materials.py (calculated)
+
+## P1.4.6
+Problem: Garden wall behind us
+Answer (solved): 20 m: the garden-wall copy lands one garden depth inside (2.49 m west, 1.82 m front), and rule C drops that strip, 0.25 m either side of one and two garden depths; on G502 0 of 369 west and 0 of 237 front wall places lie in the strips (simulated). A wall that did stand there would be lost.
+Source named: sim/lab/fox_far_three.py, aimed pole files
+
+## P8.4.15
+Problem: Foam insulation
+Answer (solved): Plain foam insulation is nearly invisible: 0.2 dB for 200 mm, echo -29 dB (calculated). Foil faced boards are a different thing, see foil.
+Source named: sim/lab/ant_materials.py, output docs/debate/agents/ant/materials_output.txt
+
+## P9.7.7
+Problem: Negotiator on the phone
+Answer (solved): 20 m: asking someone to walk adds 6.5 dB over breathing for the same listening time (calculated, does not depend on distance), far less than the about 30 dB one inner wall costs there and back (saved near run), so it does not open inner rooms.
+Source named: evidence: docs/debate/agents/ant/walkers.md
+
+## P6.4.11
+Problem: In a lift
+Answer (ruled out): A closed steel lift car passes nothing: 1 mm of steel would absorb over 1000 dB (calculated, skin depth 7 um). Only door gaps could leak. Draw a lift as unknown.
+Source named: sim/lab/bat_small.py
+
+## P1.6.5
+Problem: Independent sides
+Answer (solved): Four sides give four yards and two wall directions. Front and back hear the cross walls, east and west the others, so about 2 looks per wall, not 4 (geometry, G502).
+Source named: sim/lab/claude_p1_window.py, rerun by Fox 20:20
+
+## P9.4.16
+Problem: View round a corner by scattered light
+Answer (ruled out): 20 m: round-the-corner imaging needs a lit surface inside that the camera sees; from 20 m a shut house shows none
+Source named: evidence: https://www.alphaxiv.org/abs/2104.13807 (summary only)
+
+## P1.9.11
+Problem: Mirror walls show only the piece that faces us
+Answer (solved): 20 m: a flat wall sends back only from a patch 2.0 m across at 22 m and 2.5 m at 33 m, so walls square to a side still need the next side (calculated).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P5.3.10
+Problem: Handle and lock
+Answer (ruled out): Handle -22, hinge -27, lock box -17 dB against block wall, all 10 to 20 dB under the wood leaf around them at the same depth (calculated). Not usable marks.
+Source named: sim/lab/mole_stairs_doors.py and docs/debate/agents/mole/stairs_doors.txt
+
+## P2.2.4
+Problem: Pool and its water surface
+Answer (solved): 20 m: pool water in the garden reflects 2 dB down, but the path to it and on to the ground floor crosses the garden wall, 21.8 dB (calculated).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P5.9.11
+Problem: Round side
+Answer (solved): 20 m: a round side (radius 15 cm, 1 m high) stays 11 dB under a flat 30 cm face aimed at us (10 against 21 dBsm, calculated, metal); both are far field at 22 m, so the gap holds, and both fall by the same distance.
+Source named: evidence: sim/lab/bat_small.py
+
+## P2.9.19
+Problem: What remains after the best pair
+Answer (ruled out): 20 m: there is no screen at 20 m; the garden copy it was meant for comes from the front at -39 dB (west, simulated).
+Source named: sim/lab/raven_copy_check.py (docs/debate/agents/raven/copy_check.txt)
+
+## P5.4.11
+Problem: Shut door that is as loud as the wall
+Answer (solved): Yes: steel and glass doors echo louder than block wall, and a shut wood door ranges from about the same to 7 dB weaker (calculated, from near), so a shut door can pass a weak-stretch rule.
+Source named: docs/debate/agents/mole/stairs_doors.txt and mole_things.txt
+
+## P1.9.15
+Problem: Phase needs millimetres of position knowledge
+Answer (solved): Position error at 4.8 GHz costs 0.7 dB at 2 mm, 4.4 dB at 5 mm and 17.6 dB at 10 mm (calculated).
+Source named: sim/lab/otter_yard.py (output docs/debate/agents/otter/otter_yard_out.txt)
+
+## P3.3.11
+Problem: Rotating arm
+Answer (ruled out): 20 m: a 0.5 m arm gives 2.1 degrees at 27 m and a sharpness of 1.3 m, against 0.63 m for a 2 m row and 6 cm for a 20 m walk (calculated).
+Source named: sim/lab/raven_far_p3.py
+
+## P3.9.3
+Problem: 100 milliwatt with a permit
+Answer (solved): 100 mW in the UAE: 2400 to 2483.5 MHz only as Wi-Fi style data link (EN 300 328), 24.05 to 24.25 GHz as radiodetermination (EN 300 440), 10.5 GHz allows 500 mW. None of the high bands passes block usefully
+Source named: evidence: https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/UWB-and-SRD-Regulations-50.ashx
+
+## P8.4.3
+Problem: Block filled with foam
+Answer (solved): Foam in the cores barely matters by itself: 200 mm of plain foam costs 0.2 dB (calculated, permittivity 1.1 assumed), so a foam-filled block behaves like its concrete.
+Source named: sim/lab/ant_materials.py, output docs/debate/agents/ant/materials_output.txt
+
+## P9.8.7
+Problem: Radar and knock
+Answer (ruled out): Knock tomography needs a knock and pickups on the wall, which is touching the house, excluded by hex.
+Source named: docs/debate/agents/TEAM.md
+
+## P8.1.7
+Problem: Scatter from rough plaster
+Answer (solved): Plaster roughness of 1 to 3 mm takes 0.0 to 1.6 dB off a wall's mirror echo straight on, 5 mm takes up to 4.4 dB at 4.8 GHz, and at a slant of cos 0.3 even 5 mm takes only 0.4 dB (calculated).
+Source named: sim/lab/ant_small.py, output docs/debate/agents/ant/small_output.txt
+
+## P11.1.11
+Problem: Trainer
+Answer (solved): NIJ says every operator needs instruction from vendor or experienced user and should practise in the environment of real use (FAQ, printed p.13). A replay with known truth is my proposal for that.
+Source named: evidence: https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf page 13
+
+## P3.3.17
+Problem: Vibration of the carrier
+Answer (solved): Echo-only correction keeps people up to about 1 mm of sway at a cost of a third of their power and degrades from 2 mm (simulated, older edges), so a parked unit needs a solid base.
+Source named: docs/handover/parts/people.md
+
+## P11.6.5
+Problem: Attacker shown as hostage
+Answer (ruled out): 20 m: nothing in a breathing echo names who is armed, so a sitting gunman and a sitting captive look alike; the screen may only ever say 'person', and from 20 m it shows none.
+Source named: https://www.policemag.com/technology/article/15541542/first-look-seeing-through-walls ; app/live.html
+
+## P1.3.13
+Problem: False ceilings with ducts
+Answer (solved): A 12.5 mm gypsum ceiling costs 1.2 dB and a 15 mm tile 0.2 dB (calculated). Metal ducts are opaque where they run (G502 has 4), which matters only looking up or down.
+Source named: sim/lab/fox_materials.py (calculated); sim/villa.py G502 via sim/lab/fox_counts.py

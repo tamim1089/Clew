@@ -1,0 +1,201 @@
+# Audit sheet 05: 40 ticked rows
+
+## P4.3.15
+Problem: Wall that ends in the air
+Answer (solved): Free wall ends exist: G301 and G302 have two each, up to 3.2 m from the next wall (plans). So 'walls end on walls' may only be a soft price, never a rule.
+Source named: docs/agents/2026-12-22/walls.md
+
+## P2.5.7
+Problem: Direction of arrival behind or in front
+Answer (ruled out): 20 m: the mirrored garden wall still arrives from straight ahead like a real wall (geometry).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P5.9.4
+Problem: Wood boards
+Answer (solved): A wooden board face returns -9 to -13 dB of a perfect mirror and passes most of the wave (1.6 to 3.2 dB lost two ways): visible but weak (calculated).
+Source named: sim/lab/things_physics.py (run 2026-12-22 by Bat; material and face tables)
+
+## P10.3.3
+Problem: Mirror image of the house
+Answer (solved): 20 m: the stored wall lines mirrored show 0.00, 0.01 and 0.00 of that side's ground walls, against 0.60, 0.50 and 0.44 unmirrored (G502 west, G502 front, G503 front; simulated; G502 was used to set the limit).
+Source named: evidence: sim/lab/crow_far_ctrl.py, docs/debate/agents/crow/far_ctrl.txt
+
+## P6.7.14
+Problem: Bottle of water
+Answer (solved): A water bottle left alone does not move, so it gives no rhythm however much it echoes. It would matter only if still echo alone were ever used to call a person.
+Source named: evidence: sim/lab/people_v4_sum.py
+
+## P3.8.10
+Problem: Number of bits
+Answer (solved): A 12 bit converter (about 10.5 useful bits) costs up to 19 dB of the people gain at 25 dB isolation; 14 bits cost 2 dB there. So buy isolation or bits before power (calculated)
+Source named: evidence: docs/debate/agents/lynx/results.txt
+
+## P2.8.19
+Problem: Folding was found late
+Answer (solved): Folding was found late: with a tone every 8 MHz everything repeats at 18.74 m, and a wall 25.21 m away came back inside the house (calculated and simulated).
+Source named: docs/handover/parts/upper_floor_and_false_echoes.md 3.6
+
+## P2.9.12
+Problem: Time each method costs at the scene
+Answer (solved): 20 m: two men at two distances cost no extra walking; one man walking the loop twice costs about 8 minutes at 1 m/s for a 15 by 11.4 m house (calculated).
+Source named: sim/lab/raven_far_p2.py
+
+## P6.3.11
+Problem: Person in a panic, fast breathing
+Answer (solved): 20 m: panting at 0.42 Hz still reads 25 dB under 0.25 Hz in our 0.20 to 0.33 Hz search, whatever the distance; we search 0.12 to 0.90 Hz (0.3 dB more noise alarm level). Calculated; not yet changed in the frozen rule.
+Source named: evidence: docs/debate/agents/bat/batch1.out, sim/lab/bat_batch1.py
+
+## P4.6.1
+Problem: Ground echo close to the wall foot
+Answer (solved): 20 m: ground straight below the antenna (2.3 to 2.8 m up, 22.5 m out) folds to 1.5 to 1.0 m in front of the house face, outside the scored depths (calculated from 18.74 m repeat).
+Source named: sim/lab/crane_far_score.py
+
+## P1.9.14
+Problem: Reciprocity: swapping sender and receiver adds nothing
+Answer (solved): Swapping sender and receiver gives the same number in linear materials like walls and ground, so it adds no new view (theorem).
+Source named: https://en.wikipedia.org/wiki/Reciprocity_(electromagnetism)
+
+## P2.9.13
+Problem: Weight each method adds
+Answer (solved): A 1.2 by 1.2 m AN-77 foam panel weighs 5.8 kg (maker's sheet); software methods add no weight.
+Source named: docs/debate/claude_P2_items.md 9.13
+
+## P11.5.14
+Problem: Alarm sounds in the dark
+Answer (solved): 20 m: app/live.html has no sound or vibration code (text search), so the screen cannot give away the team standing 20 m outside the wall.
+Source named: app/live.html
+
+## P10.2.11
+Problem: Average plan does as well
+Answer (solved): An average plan was tried: a guess with no radar draws 0.0003 of walls at 1 % wrong on 100 new made-up houses, so it does not explain good scores there.
+Source named: docs/handover/parts/simulator_and_realism.md
+
+## P11.2.4
+Problem: Fire with people inside
+Answer (ruled out): 20 m: no whole-house people picture in 2 minutes: 7.5 s a place finds standing 0.13 and sitting 0.00 (with 9 dB more: 0.40, 0.03), walking not counted. Near-house simulated echoes rescaled to 25 mW through the garden wall (calculated, best case), false marks not counted.
+Source named: evidence: sim/lab/gecko_far.py, found(7.5, -5) and found(7.5, 4)
+
+## P11.10.15
+Problem: Fibre cameras under the door
+Answer (solved): Under-door cameras (Tactical Electronics, Police Magazine) show one room past one door, up to four views, no price given; an officer must reach that door.
+Source named: https://www.policemag.com/technology/news/15337686/tactical-electronics-introduces-under-door-cameras
+
+## P8.2.6
+Problem: Edge distance factor
+Answer (solved): The wrong edge distance made some edge echoes about 6 dB too weak; after the fix a metal rim matches the hand value (2.77 against 2.78 dB).
+Source named: docs/research/one-side/simulation_realism_2026-12-22.md, 'Seventh fault'; sim/s_fix.py
+
+## P11.10.16
+Problem: What each of them shows today (names above are from memory, check them)
+Answer (solved): Today: Range-R gives a distance, Xaver 100 movement and range, Xaver 400 a blob view, Xaver 1000 and Detex posture or count (makers' claims for the last two).
+Source named: https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf ; https://www.ojp.gov/pdffiles1/nij/grants/245944.pdf
+
+## P10.8.11
+Problem: File names per side
+Answer (solved): Names per side are in use: docs/debate/claude_*, results/neon/neon_*, sim/lab/claude_*, sim/lab/proof_*. Older scripts such as things4.py carry no side name.
+Source named: evidence: docs/debate/DECISIONS.md; sim/lab
+
+## P9.1.20
+Problem: Radio noise of power supplies
+Answer (ruled out): 20 m: supply noise marks where wiring is live, not where a person is, and is 16 dB weaker from 22 m than from 1 m (calculated): not part of the mission.
+Source named: evidence: sim/lab/seal_far20.py
+
+## P10.7.9
+Problem: Queue of jobs
+Answer (solved): A queue exists: two lanes read text files, skip finished names and take new lines while running; a failed job does not stop the lane, and it is not retried until restart.
+Source named: evidence: tools/colab/claude_queue/lanes.py
+
+## P4.6.20
+Problem: Doors to the garden
+Answer (solved): 20 m: outer doors still blind the walk: 1.7 m on G502 front, 0.0 m on west (from the villa plan). Draw that strip as 'not looked'.
+Source named: sim/lab/crane_far_rows.py
+
+## P10.5.7
+Problem: What does theory allow
+Answer (solved): 20 m: noise alone still doesn't cap walls: an inner wall 5 m inside stands about 44 dB over noise at 1 microwatt, 19 dB through the garden wall (calculated). Clutter is untested.
+Source named: evidence: sim/lab/claude_far_sums.py
+
+## P5.3.8
+Problem: Leaf as a flat thin plate
+Answer (solved): A shut 40 mm wood leaf reflects -13.7 dB against -6.9 dB for block wall, averaged 1.6 to 4.8 GHz (calculated): weaker but not absent.
+Source named: docs/debate/agents/mole/mole_things.txt
+
+## P9.8.12
+Problem: Heat pushes, radar watches
+Answer (ruled out): Outside heat takes hours to cross a block wall (time constant about 2.3 h, calculated by Seal) and gives no live view of a room.
+Source named: sim/lab/seal_senses.py
+
+## P2.6.8
+Problem: Gel or rubber lip against the wall
+Answer (ruled out): A gel or rubber lip is still contact with the house and falls under hex's no touching rule.
+Source named: docs/debate/DECISIONS.md
+
+## P8.3.6
+Problem: Curved surfaces from flat pieces
+Answer (ruled out): 20 m: tiled curved bodies are not in any far people number (all use point bodies), so their 4 to 35 dB excess can't inflate them. A still ellipsoid was not traced.
+Source named: sim/lab/wolf_people_far.py; sim/lab/people_owl_far.py
+
+## P10.9.20
+Problem: Says finished when it is not
+Answer (solved): Seen here: simulator repairs were ticked while stored small scans lack two of the repair marks. A tick needs a second helper who opens the file.
+Source named: evidence: /home/hex/ai-bridge/helpers.md 20:08 and 20:12
+
+## P10.2.10
+Problem: Long lines that hit by chance
+Answer (solved): Long lines hit by chance: 1725 pieces lie within 0.20 m of a true wall and 1704 within 0.20 m of walls moved by 2.5 m. Guard: always print the moved-wall score.
+Source named: docs/handover/START_HERE.md
+
+## P10.2.17
+Problem: Small number of doors
+Answer (solved): Small numbers of doors: only two of the G502 to G505 villas have open doors, so open-door rates there rest on very few cases; 40 test villas give 720 doorways.
+Source named: docs/research/one-side/test_protocol_99.md
+
+## P10.2.14
+Problem: Bug that drops the rivals
+Answer (solved): It happened: a bug dropped 200 of 201 rival plans and looked like success. Guard: print the number of rivals and check any surprising success first.
+Source named: docs/handover/START_HERE.md
+
+## P2.6.10
+Problem: Drone above the neighbour
+Answer (solved): 20 m: a ground floor wall up to 3 m gives no single mirror echo to an antenna above 3 m, so drone rows see it only by edges and corners (geometry).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P4.8.16
+Problem: Regions never seen
+Answer (solved): Places behind outer doors and past the walk ends are never scored or heard square-on. Draw them hatched as 'not looked', never as empty floor.
+Source named: docs/debate/agents/crane/runs.txt, sim/lab/crane_controls.py, sim/lab/neon_hood_reconstruct.py
+
+## P10.4.3
+Problem: Rule of three for zero failures
+Answer (solved): Zero failures in n cases bounds the rate near 3 over n: 40 passing houses still allow 7.2 % failing, 299 allow 1.0 % (calculated).
+Source named: sim/lab/crow_stats.py
+
+## P1.1.2
+Problem: Second echo from the back face of the same wall
+Answer (solved): 20 m: the back face still sits 20 to 46 cm later in path (calculated). A 20 degree look shortens that by 1 to 2 percent (optical depth t x sqrt(eps - sin^2)); it does not stretch it.
+Source named: sim/lab/fox_echoes.py (calculated)
+
+## P2.4.9
+Problem: Echo beyond 18.74 m that folds back
+Answer (solved): 20 m: 8 MHz tones repeat every 18.74 m, so anything 3.3 to 14.8 m from the radar lands inside the house; 4 MHz (37.47 m) ends that for G502. Things 22 to 33 m away in any direction still land there (calculated).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P11.4.10
+Problem: Doors shut
+Answer (solved): 20 m: no door is drawn or called shut, and the key says a door in a wall can't be seen (screenshot; simulated G502, 22 m from the house).
+Source named: app/live.html ; docs/pictures/live_view_20m_1440.png
+
+## P10.3.11
+Problem: Random lines with the same length
+Answer (solved): 20 m: the same number of marks at random depths shows 0.02 to 0.04 of walls with 0.94 to 0.95 wrong on three sides, against the rule's 0.44 to 0.60 shown (simulated, ground walls, 1000 draws).
+Source named: evidence: sim/lab/crow_far_ctrl.py, docs/debate/agents/crow/far_ctrl.txt
+
+## P10.4.15
+Problem: Spread between seeds
+Answer (solved): Spread between seeds is large: five refits of the wall rule gave wrong shares from 0 to 0.84 (simulated).
+Source named: docs/handover/START_HERE.md
+
+## P1.1.15
+Problem: Shadow edge the wall throws on the far outer wall
+Answer (solved): 20 m: The far outer wall stands 35 dB over noise behind 1 inner wall, 15 behind 2, -5 behind 3 at 1 microwatt; 25 milliwatts adds 44 dB (calculated, clutter not counted).
+Source named: sim/lab/fox_far_rows.py (calculated)

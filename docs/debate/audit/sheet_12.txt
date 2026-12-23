@@ -1,0 +1,201 @@
+# Audit sheet 12: 40 ticked rows
+
+## P10.4.13
+Problem: Sealed houses
+Answer (solved): Sealed houses G401 to G440 are unscanned; they support only new villas of this one 15 m wide type and too few houses for the false people line.
+Source named: docs/research/one-side/test_protocol_99.md
+
+## P5.11.16
+Problem: Chance level written next to each score
+Answer (solved): Chance is written for the door test: 0.5 means no better than a solid piece of wall, and a no-radar guess finds 0.113 of doorways with 0.86 wrong (simulated).
+Source named: docs/handover/parts/doors_and_furniture.md
+
+## P9.4.18
+Problem: Terahertz
+Answer (ruled out): 20 m: two 3.4 cm block shells cost 82 dB one way at 100 GHz and 356 dB at 300 GHz (calculated); 20 m only adds to it
+Source named: evidence: sim/lab/seal_senses.py part 10
+
+## P5.9.15
+Problem: Corner with the floor
+Answer (solved): 20 m: at the 1.2 m row the floor corner adds 8 dB to a 0.85 m washer and 3 dB to a 2.2 m wardrobe. At 2.3 to 4.5 m it is 15 to 24 dB (washer) and 3 to 17 dB (wardrobe), against a face echo that is near zero there (calculated, 25 m, no walls between).
+Source named: evidence: sim/lab/bat_far_rows.py, docs/debate/agents/bat/far_rows.out
+
+## P5.8.7
+Problem: Material
+Answer (ruled out): Material cannot be read from echo strength: chipboard -9.3 dB, shut wood door -9.6 dB, mattress -9.9 dB are the same number (calculated). Marble (-5 dB) and metal (0 dB) sit higher, but a smaller or turned face overlaps them.
+Source named: sim/lab/things_physics.py (run 2026-12-22 by Bat; material and face tables)
+
+## P7.2.3
+Problem: Family living room
+Answer (ruled out): A family space at the back or upstairs: 23 of 28 plans, but only 11 of 16 ordinary houses (69 %), under the 80 % line. No hint for a normal house.
+Source named: docs/debate/agents/bee/plans.csv; docs/debate/agents/bee/plans_habits.md
+
+## P11.5.17
+Problem: Pop ups
+Answer (solved): The code calls no alert, confirm or dialog, so nothing pops over the picture.
+Source named: app/villa.html
+
+## P10.8.13
+Problem: Clock in the logs
+Answer (solved): Typed times drifted ahead before, the card clock runs 4 hours behind, and one report said running when the job had ended. Take times from date, never type them.
+Source named: evidence: docs/handover/memory/read-clock-before-logging.md; /home/hex/ai-bridge/inbox.md
+
+## P9.10.18
+Problem: Radio telescopes
+Answer (solved): Radio telescopes combine many spacings and clean sidelobes; our image already sums all antenna pairs, and cleaning cannot remove the yard echo because it is a real path, not a sidelobe (simulated, signed decision).
+Source named: docs/debate/DECISIONS.md
+
+## P3.1.10
+Problem: Inside the garden against the street
+Answer (ruled out): 20 m: standing inside the garden wall is not the setup; the order is 20 m outside it.
+Source named: docs/debate/agents/FAR.md
+
+## P9.2.6
+Problem: Airport radar
+Answer (ruled out): 20 m: a radar passing every 4 to 12 s (assumed) is too slow for breathing from any standoff (calculated)
+Source named: evidence: sim/lab/seal_sums.py
+
+## P8.3.15
+Problem: Bodies as few shapes
+Answer (ruled out): 20 m: the 27 dB too-loud box body reaches no far people number, because Wolf, Owl and Gecko use point bodies of about -11 to -14 dB (code read).
+Source named: sim/lab/wolf_people_far.py; sim/lab/people_owl_far.py; sim/lab/gecko_far.py
+
+## P8.4.22
+Problem: Aluminium
+Answer (solved): Aluminium in any thickness we meet (frames, shutters, cladding) reflects all and passes nothing through its area (calculated); only gaps pass.
+Source named: sim/lab/ant_materials.py, output docs/debate/agents/ant/materials_output.txt
+
+## P10.9.15
+Problem: Forgets the user goal
+Answer (solved): Seen here: hex complained that a week went into walls while people, doors and furniture had no number. Order of work is now people first.
+Source named: evidence: docs/debate/agents/TEAM.md
+
+## P1.9.19
+Problem: Which of these are laws and which are habits
+Answer (solved): 20 m: my own sorting, no script. Laws: depth cell (4.7 cm at 1.6 to 4.8 GHz, calculated), sideways blur, reciprocity, noise, wall loss, mirror walls. Our choices: the band, 1 microwatt, 20 m, two sides scanned, rows at 2.3 and 2.8 m.
+Source named: judgement; sim/lab/otter_far_rows.py
+
+## P8.4.25
+Problem: Human tissue
+Answer (solved): Tissue (Gabriel values): muscle permittivity 52, 2.3 S/m at 3.2 GHz; field falls to 1/e in 1.7 cm, fat in 8.7 cm. A body surface echoes 2.4 dB under a mirror, and our simulated body value matches to 0.1 dB. Waves do not cross a body.
+Source named: https://webnir.eu/04-Dosimetry/04-Gabriel.php?lang=gb (parameters read); sim/lab/ant_materials.py, output docs/debate/agents/ant/materials_output.txt
+
+## P2.7.5
+Problem: Scan with and without the screen
+Answer (ruled out): 20 m: a screen is not needed with nobody in the garden; subtracting two passes would still need positions repeated to about 1.3 mm, which a man walking 20 m away will not do (calculated).
+Source named: sim/lab/raven_far_p2.py; sim/lab/raven_far.py
+
+## P9.3.20
+Problem: Silence as evidence
+Answer (solved): 20 m: silence is never empty: with assumed levels breathing is about -30 dB just outside the wall and about 21 dB lower again at 22 m (calculated)
+Source named: evidence: sim/lab/seal_far20.py and sim/lab/seal_senses.py part 5
+
+## P10.7.20
+Problem: Hours needed for 40 villas
+Answer (solved): 40 villas at 55 minutes each (measured on L4) is about 37 card hours, about 100 units at 2.73 per hour (guide rate, calculated). Today's T4 is probably slower.
+Source named: evidence: docs/handover/START_HERE.md; /home/hex/Lux/COLAB_AGENT_GUIDE.md
+
+## P11.10.6
+Problem: Retia
+Answer (solved): Retia ReTwis 5+ (maker page): 40 m, 2 mW, finds still people by breathing behind non-metal walls, people or animals, no price; no independent test seen.
+Source named: https://csg.com/en/innovations/retwis-5-retia
+
+## P11.8.14
+Problem: Radiation safety
+Answer (solved): Calculated at 0.3 m: 1 microwatt gives 0.0000009 W per m2 and 25 mW gives 0.022. ICNIRP 2020 Table 5 (opened) allows the public 10 W per m2 above 2 GHz: 450 times or more below.
+Source named: https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf
+
+## P10.6.11
+Problem: Limits
+Answer (solved): Limits to state: simulated only, one villa type, 10 cm inner walls. The wall pass covers ground floor front to back walls only, garden removed, outer wall read from the house file. Side walls failed; upstairs is unscored.
+Source named: evidence: sim/lab/claude_wall_rule.py; docs/debate/claude_wall_rule_G501_G505.txt
+
+## P4.2.3
+Problem: Bending at the wall
+Answer (solved): Bending moves a point sideways 2.5, 5, 8, 12 cm when the wall is crossed at 15, 30, 45, 60 degrees (calculated, 20 cm block), so it matters for slant views only
+Source named: evidence: docs/debate/agents/lynx/results.txt
+
+## P1.4.4
+Problem: Ringing inside the outer wall
+Answer (solved): 20 m: Hollow block rings at -12, -30, -34 and -47 dB at 0.25, 0.5, 0.75 and 1 m behind its own echo (calculated); this ratio is the same from 20 m.
+Source named: sim/lab/fox_rows_a.py (calculated)
+
+## P3.2.12
+Problem: Tilt up from the ground to the upper floor
+Answer (ruled out): 20 m: a tilt from the ground does not help at 20 m: the upper floor at 5 m height is only 8 degrees above a 2 m antenna (calculated).
+Source named: sim/lab/raven_far_p3.py
+
+## P4.7.2
+Problem: Slab between floors
+Answer (solved): A 20 cm concrete slab costs about 18 dB straight through, 36 dB there and back, 44 dB at 60 degrees (calculated from ITU P.2040 values). So looking up from the ground is very weak.
+Source named: docs/debate/agents/crane/upper_sums.txt, sim/lab/crane_upper.py
+
+## P10.5.11
+Problem: Who chose the threshold
+Answer (solved): hex set the 99 % pass mark. The 0.25 m wall tolerance is ours. Rules and limits are to be frozen and hashed before the 40 test villas are scanned, and that freeze has not happened yet.
+Source named: evidence: docs/research/one-side/test_protocol_99.md
+
+## P1.3.18
+Problem: Loss that differs from block to block
+Answer (solved): 24 drawn hollow blocks give 10.8 dB on average, 7.8 to 13.8 (calculated); at the higher concrete share 10.0 to 17.1. So the same person behind two walls of the same kind can differ by more than 10 dB.
+Source named: docs/research/one-side/simulation_realism_2026-12-22.md line 181
+
+## P11.10.18
+Problem: Their price
+Answer (solved): Prices opened: Range-R about USD 6,000, Xaver 100 USD 9,000, Xaver 400 USD 47,500 (2012 survey), Detex Pro USD 15,000 (Police Magazine). No Xaver 1000 or ReTwis price found.
+Source named: https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf ; https://www.policemag.com/technology/article/15541542/first-look-seeing-through-walls
+
+## P8.2.19
+Problem: Check script for each scan
+Answer (solved): sim/lab/scan_check.py checks each scan, all 8 repair marks included (code read); proof_scan_check.py lists missing marks as a second look.
+Source named: sim/lab/scan_check.py, sim/lab/proof_scan_check.py
+
+## P11.7.3
+Problem: Cut walls with thickness
+Answer (solved): Walls are cut at 1.5 m (0.35 m nearest the viewer) with a dark cap. The 0.14 m thickness is drawn, not measured, and should not be read as construction.
+Source named: app/villa.html
+
+## P11.7.6
+Problem: Labels on doors
+Answer (ruled out): 20 m: no door can be drawn (the door rule found 0.15 of doors, simulated, and failed its test), so there is nothing to letter.
+Source named: docs/debate/agents/mole/far_doors.md ; app/live.html
+
+## P8.4.19
+Problem: Coated glass
+Answer (solved): Coated windows: 23.6 to 26.3 dB mean, up to about 50 dB (measured by others, 0.4 to 2.7 GHz). Windows are not an easy way in, and a metal coated pane hides people behind it.
+Source named: Zhekov 2018, https://vbn.aau.dk/ws/files/287592036/mat_attenuation_VBN.pdf p.5 (read full)
+
+## P7.8.4
+Problem: People and furniture
+Answer (ruled out): General rule, not this house: forbidding walls and tall furniture cannot filter false people: it covers a median 3.8 % of floor (simulated, 200 villas).
+Source named: sim/lab/bee_rules.py; docs/debate/agents/bee/rules_stats.txt
+
+## P11.10.12
+Problem: Wi-Fi sensing start ups
+Answer (solved): Waving (Amsterdam, March 2026) claims Wi-Fi detection of people through walls, with pilots and no published accuracy or false alarm rate.
+Source named: https://bits-chips.com/?p=231892
+
+## P1.7.9
+Problem: Infinite power as an upper limit
+Answer (solved): 20 m: more power does help walls from 20 m: behind a second wall there is 12 dB on tile and 20 on carpet at 1 microwatt, and 25 mW adds 44 dB (calculated). Power does not remove other echoes.
+Source named: sim/lab/fox_highsums.py (calculated)
+
+## P7.2.6
+Problem: Prayer room
+Answer (ruled out): No prayer room is drawn in any of 29 plans (0 %, range 0 to 12). It is no hint; the generator need not add one.
+Source named: docs/debate/agents/bee/plans.csv; docs/debate/agents/bee/plans_habits.md
+
+## P1.4.2
+Problem: Outer wall front face
+Answer (solved): 20 m: the facade's mirror echo falls from about -49 dB of what we send at 1 m to about -75 dB at 22.1 m (calculated, perfect mirror, isotropic antennas).
+Source named: sim/lab/fox_geometry.py, docs/debate/agents/fox/geometry_out.txt
+
+## P8.2.4
+Problem: Path cap dropped paths in silence
+Answer (solved): The 1 million path cap is repaired: room for 5 million and more, and each scan stores how many paths it wanted.
+Source named: docs/research/one-side/simulation_realism_2026-12-22.md, 'Fifth fault'
+
+## P8.1.8
+Problem: Scatter from rebar mesh
+Answer (solved): A bare bar grid (19 mm bars, 140 mm spacing) costs 2.8 dB at 3.2 GHz and 0.9 dB at 4.8 GHz once through, inside concrete about 2 dB more (measured by others). People upstairs lose twice that.
+Source named: docs/research/one-side/hard_villa_sources_2026-12-16.md (grid and concrete figures, from NISTIR 6055)

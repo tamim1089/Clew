@@ -41,3 +41,5 @@ P11.1.17 | ok | recheck: 20 m, materials_output.txt: foil 115.6 dB and up, once 
 P5.8.19 | ok | recheck: 20 m, things4_house.py: sides=[f["side"] for f in g]; the row no longer claims antenna rows.
 P6.3.20 | ok | recheck: 20 m, handover/parts/people.md line 34: 0.39 a house; fig_officer_view.py writes the sentence.
 P5.8.15 | ok | recheck: 20 m, batch2.out line 19: 1 mm -17.1 dB, 10 mm +2.0 dB; row is now test.
+P5.9.20 | ok | recheck: 20 m, reran bat_small.py: echo -22.5 dB, once through -2.7 dB, so 5.4 dB there and back.
+P5.11.15 | ok | recheck: 20 m, signal_doors_log.md lines 65-72: 9 open, 23 shut, ranges as written, open doors in two villas only.

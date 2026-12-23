@@ -1,6 +1,6 @@
 """Fox: narrow things against a long mirror wall in a picture focused over a 12 m walk. CALCULATED, 27 m, 1.6-4.8 GHz, flat strips; pipe taken as a strip of width sqrt(r lambda/2)."""
 import numpy as np
-C = 299792458.0; R = 27.0; x = np.arange(-6, 6, .005); ants = np.arange(-6, 6.01, .1); fr = np.linspace(1.6e9, 4.8e9, 51); tap = np.cos(np.pi / 2 * np.abs(ants) / 6) ** 2
+C = 299792458.0; R = 27.0; x = np.arange(-6, 6, .0005); ants = np.arange(-6, 6.01, .1); fr = np.linspace(1.6e9, 4.8e9, 51); tap = np.cos(np.pi / 2 * np.abs(ants) / 6) ** 2
 def narrow(a):
     out = []
     for wid in (a, 12.0):

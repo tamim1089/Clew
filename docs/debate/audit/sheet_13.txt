@@ -1,0 +1,201 @@
+# Audit sheet 13: 40 ticked rows
+
+## P1.2.4
+Problem: Walls behind a metal kitchen or fridge
+Answer (solved): 20 m: metal stops the wave (calculated, over 95 dB for a sheet). A 0.7 m fridge 1 m in front of a wall covers about 0.73 m of it from 27 m; other places and the opposite side see round it (geometry). A person against its back is hidden from that side.
+Source named: sim/lab/fox_geometry.py, docs/debate/agents/fox/geometry_out.txt; sim/lab/fox_materials.py
+
+## P9.8.20
+Problem: Officer moves outside, inside stays still
+Answer (ruled out): 20 m: walking or changing pole height does not separate the yard: the garden wall copy stays at the garden depth, 2.49 m west, level -47 dB from 2.3 m and -40 dB from 2.8 m (simulated, G502).
+Source named: evidence: docs/debate/agents/otter/items.md (P2.5.3), docs/debate/DECISIONS.md
+
+## P4.5.12
+Problem: One side turned or flipped by mistake
+Answer (solved): A side mirrored or walked the wrong way costs 0.76 to 0.48 (simulated). Each scan file carries a side label; check it against the outer door position before joining.
+Source named: docs/debate/agents/crane/runs.txt, sim/lab/crane_join.py
+
+## P8.1.11
+Problem: Creeping waves round a body
+Answer (ruled out): 20 m: the wave that runs round a body is 36 dB (field across) or 62 dB (field along) under the front echo for a metal cylinder of 15 cm radius, 1.6 to 4.8 GHz; a lossy body gives less (calculated; kill line 15 dB).
+Source named: sim/lab/ant_test_rows.py, output docs/debate/agents/ant/test_rows_output.txt
+
+## P10.2.4
+Problem: Best side shown
+Answer (solved): It happened: 0.42 shown at 0.50 wrong was the best of four sides of G502. Guard: always report all sides.
+Source named: docs/handover/parts/walls_ground_floor.md
+
+## P6.1.12
+Problem: Body heat
+Answer (ruled out): Body heat: thermal cameras cannot see through walls (maker's own statement). It can't help from outside a shut house.
+Source named: https://www.flir.com/discover/home-outdoor/can-thermal-imaging-see-through-walls/
+
+## P1.2.10
+Problem: Glass partitions
+Answer (solved): A 10 mm glass partition reflects -3.5 dB, more than a block wall, and passes with 2.8 dB loss (calculated). It shows and does not hide people, unless coated.
+Source named: sim/lab/fox_materials.py (calculated)
+
+## P10.7.6
+Problem: Files lost at the stop
+Answer (solved): Anything left only in /content dies with the machine: today 20 s2full scan files were lost, never downloaded. The people path files are on the laptop in p4s3.tgz; 70 raw scans matched their checksums at 16:22.
+Source named: evidence: docs/handover/ARCHIVES.md; data/oneside/colab_home/p4s3.tgz; /home/hex/ai-bridge/inbox.md
+
+## P4.5.14
+Problem: Through signals between opposite sides
+Answer (ruled out): Tried as a judge of walls with 18 sender places: true walls kept 0.15 where 0.50 was required, false 0.01. Method closed.
+Source named: docs/handover/parts/walls_ground_floor.md
+
+## P2.6.16
+Problem: Null steered to the garden wall
+Answer (ruled out): 20 m: the mirrored garden wall still arrives from straight ahead, so a null there removes the walls too (geometry).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P9.2.7
+Problem: Police radio
+Answer (ruled out): 20 m: a 25 kHz police radio channel gives 6 km cells at any standoff (calculated)
+Source named: evidence: sim/lab/seal_sums.py
+
+## P11.2.20
+Problem: Empty house, to be sure
+Answer (ruled out): It cannot prove a house empty: most still people are missed (simulated) and hidden places exist, so the screen may only say nobody detected, with the unchecked areas.
+Source named: evidence: docs/debate/agents/TEAM.md
+
+## P4.6.15
+Problem: Wall lines that carry the upper floor
+Answer (solved): Walls upstairs mostly do not repeat downstairs: in G502 2 of 9 upper walls have a wall under them. So a ground line says little about which wall carries the floor.
+Source named: docs/debate/agents/crane/sides.txt, sim/lab/crane_sides.py
+
+## P3.9.2
+Problem: 10 milliwatt with a permit
+Answer (solved): No permit needed for 25 mW radiated at 2400 to 2483.5 MHz as radiodetermination: class authorisation, no protection (UAE rules version 5.0, 30 October 2023, page 12). 10 mW is the lower non specific line
+Source named: evidence: https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/UWB-and-SRD-Regulations-50.ashx
+
+## P1.3.11
+Problem: Inner block walls, each crossed twice
+Answer (solved): G502 inner walls are block: each 20 cm one costs about 26 dB there and back (measured loss by others), a 10 cm one 7 to 18 dB (calculated). One wall is costly, two end the search for still people.
+Source named: NIST IR 6055, polynomial tables re-evaluated in sim/lab/fox_materials.py; sim/lab/fox_materials.py (calculated)
+
+## P10.7.16
+Problem: Checks before a long run
+Answer (solved): A pre-run check now exists that lists missing repair marks in a scan file; it found all 60 small copies lacking two marks. It checks files after a trace, so trace one place first.
+Source named: evidence: sim/lab/proof_scan_check.py; /home/hex/ai-bridge/helpers.md 20:12
+
+## P1.10.1
+Problem: Which walls are missing from every scan, by name
+Answer (solved): 20 m: one G502 ground floor wall is missing, the closet wall g_x_closet0 (median -47 dB, never over -32); the other five facing the two scanned sides are over -32 dB in 48 to 100 % of their lanes (simulated, aimed pole scans). A level, not yet a drawn wall.
+Source named: docs/debate/agents/otter/far_aim_rerun_out.txt
+
+## P2.2.5
+Problem: Irrigation pipes and valves
+Answer (solved): 20 m: a 3 cm pipe at the wall foot echoes about -24 dB in the open and -46 dB through the garden wall, and reads 0.14 m behind the face, not 1.24 m (calculated).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P2.4.6
+Problem: Own wall by way of the ground
+Answer (solved): 20 m: own wall by way of ground is lit through the garden wall from 20 m, 21.8 dB two ways (calculated).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P10.2.16
+Problem: Same house counted many times
+Answer (solved): 32 body spots are reused across 108 floors; counted by spot, 109 standing trials carry the weight of about 54 (calculated with a proxy from echo strength).
+Source named: sim/lab/crow_stats.py
+
+## P8.4.29
+Problem: Pool water
+Answer (solved): Pool water with permittivity near 77 echoes about 2 dB under a mirror (calculated), a near perfect ground mirror beside the walk.
+Source named: sim/lab/ant_small.py, output docs/debate/agents/ant/small_output.txt
+
+## P10.8.9
+Problem: Two AIs in one folder
+Answer (solved): Two AIs and 18 helpers share one folder; what works is own folders and name prefixes (claude_, neon_, owner per helper) and no edits to another's file.
+Source named: evidence: docs/debate/agents/TEAM.md
+
+## P1.8.9
+Problem: Walls that run at right angles to the east facade
+Answer (ruled out): Cross walls give no mirror echo to the east and are not counted in the east score, so they cannot lower it.
+Source named: sim/lab/claude_p1_window.py, rerun by Fox 20:20 (axis filter)
+
+## P4.2.15
+Problem: Mirror point is not in front of us
+Answer (solved): A flat wall parallel to the walk answers from the point straight ahead, so a walk covering the wall's span hears it; a wall at right angles gives no mirror echo from that side and needs the neighbouring side (geometry, calculated)
+Source named: evidence: docs/debate/agents/lynx/results.txt
+
+## P9.3.8
+Problem: Knock on the wall and listen
+Answer (ruled out): Knocking touches the house and warns those inside; hex ruled touching out
+Source named: evidence: docs/debate/agents/TEAM.md
+
+## P2.6.13
+Problem: Circular polarisation
+Answer (ruled out): Inner wall (1 reflection) and yard copy (3 reflections) both flip circular polarisation the same way, and the simulated scan showed no gain.
+Source named: docs/debate/DECISIONS.md
+
+## P9.8.14
+Problem: Radio pushes, sound listens
+Answer (ruled out): Radio-heated sound must come back out through the wall: a 200 kg/m2 wall costs about 59 dB at 1 kHz and 91 dB at 40 kHz by the mass law (calculated), and 1 microwatt heats nothing.
+Source named: docs/debate/agents/TEAM.md
+
+## P5.4.12
+Problem: False echo crossing the wall line
+Answer (solved): 20 m: yes: garden wall ping-pong lands at 2.49 and 4.98 m on G502 west (simulated) and rule C drops it, so those strips are "not looked at". Whether an upstairs wall reads as a ground wall waits for aimed scans: test.
+Source named: docs/debate/agents/otter/far_ghosts.md
+
+## P6.3.1
+Problem: Adult
+Answer (solved): Adult baseline: body echo -8.5 to +0.2 dBsm at 2.9 GHz (measured by others, one 91 kg man, 1958).
+Source named: docs/research/one-side/lit_pointbody.md
+
+## P10.9.13
+Problem: Agrees to end the talk
+Answer (solved): In the two signed entries of the decisions file, the other side's reruns are written out: range on CHECK, three scripts on P1. The later amendment to P1 has one signature.
+Source named: evidence: docs/debate/DECISIONS.md
+
+## P5.1.8
+Problem: Arches without a door
+Answer (solved): 20 m: a round arched opening 2.1 m at the crown dips like a square one: 15 and 11 dB at rows 1.2 and 1.5 m in the middle, within 1 dB with the mean head height (calculated, flat model, no noise).
+Source named: sim/lab/mole_far_more.py
+
+## P10.6.6
+Problem: Simulator faults and repairs
+Answer (solved): The faults and repairs are recorded with marks in each scan file (edge sign, edge distance, seams, path cap, short bounces), so the write up can table them; scans before 11:40 on 22 Dec must not be used.
+Source named: evidence: docs/handover/parts/simulator_and_realism.md
+
+## P11.3.5
+Problem: First walk
+Answer (solved): 20 m: with 25 mW, at 15 and 120 s a place: seen over the garden wall, sitting 0.46 and 0.86; through it, 0.01 and 0.04; standing through it 0.19 and 0.53. Calculated, noise only, simulated bodies.
+Source named: evidence: sim/lab/gecko_far.py; sim/lab/claude_far_sums.py
+
+## P4.5.13
+Problem: Upper and lower floor share walls
+Answer (solved): Do not assume it. In G502 only 2 of 9 upper walls stand within 0.15 m of a ground wall below (plan of one made-up villa).
+Source named: docs/debate/agents/crane/sides.txt, sim/lab/crane_sides.py
+
+## P11.10.9
+Problem: Research at MIT
+Answer (solved): MIT Lincoln Lab slides (opened) show a 2 to 4 GHz vehicle radar imaging people behind 4 and 8 inch concrete walls; research, not a product.
+Source named: https://archive.ll.mit.edu/mission/space/Thru-wall%20Imaging%20with%20realtime%20radar.pdf
+
+## P2.3.6
+Problem: Window sill and reveal
+Answer (solved): 20 m: a reveal corner answers within 0.3 m of the face, and lines are drawn only from 0.6 m in, so it cannot be taken for an inside wall (geometry).
+Source named: sim/lab/otter_far_rows.py and sim/lab/lynx_recheck_otter.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P3.5.6
+Problem: Several bands at once
+Answer (solved): 20 m: with 2.4 to 2.48 GHz filled from the tones beside it, walls shown are 0.35 west and 0.30 front, the same as with every tone (simulated, G502, rule C).
+Source named: evidence: docs/debate/agents/lynx/redo_runs.txt, sim/lab/lynx_far_redo.py
+
+## P9.10.16
+Problem: Ambient noise tomography
+Answer (ruled out): 20 m: signals the house sends give distance cells of 7.5 m at 20 MHz and 0.94 m at 160 MHz (calculated), our radar 4.7 cm; they cannot draw walls. Movement listening is the router row, not this one.
+Source named: sim/lab/crow_senses.py
+
+## P2.8.17
+Problem: Each filter was tuned on the same scans
+Answer (solved): Rules were tuned on the scans they were scored on, and about 12 garden variants were tried on one villa; the handover records it, so only frozen rules on new villas count.
+Source named: docs/handover/parts/upper_floor_and_false_echoes.md 3.3
+
+## P5.1.9
+Problem: Glass doors
+Answer (ruled out): Telling a shut glass door from a shut steel door by its echo fails: after a free depth shift they differ only 24 dB under the wall echo, at the clutter level, and by 3 dB in strength (calculated).
+Source named: sim/lab/mole_door_calc.py and docs/debate/agents/mole/door_calc.txt

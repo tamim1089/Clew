@@ -1,0 +1,201 @@
+# Audit sheet 11: 40 ticked rows
+
+## P9.10.25
+Problem: Weld testing
+Answer (solved): Weld testing fires every element and focuses on every point from the full record; our imager already does this delay-and-sum over antenna pairs, so there is no new gain to take from it.
+Source named: sim/oneside.py
+
+## P2.8.5
+Problem: Masking the known copy depths hides real walls there
+Answer (solved): Masking copy depths hides real walls there: the repeat filter deleted a real wall at 3.57 m in villa G106, about 300 of 300 columns, and it showed again without the filter (simulated, older simulator).
+Source named: docs/research/one-side/four_sides_2026-12-22.md
+
+## P7.7.2
+Problem: Random villa generator
+Answer (solved): General rule, not this house: we have a random villa generator: furnished two-floor villas with closed rooms, windows and neighbours. Its shares are mostly assumptions, and upper walls line up with lower ones in only 9 % of metres.
+Source named: sim/villa_gen.py, sim/villa_real.py, docs/debate/agents/bee/rules_stats.txt
+
+## P6.7.16
+Problem: Doll or mannequin
+Answer (solved): A doll or mannequin does not breathe, so the movement method gives no mark. A still body method (before and after echoes) could not tell it from a person, so never claim a human from still echo.
+Source named: evidence: sim/lab/people_v4_sum.py
+
+## P1.2.1
+Problem: Walls at right angles to the nearest facade
+Answer (solved): 20 m: from the facing side a side wall gives no mirror echo; its 10 cm end face reads about -8 dB against a long mirror wall, focused over a 12 m walk (calculated, flat strip); units on the neighbouring side see it face on (geometry).
+Source named: sim/lab/fox_geometry.py, docs/debate/agents/fox/geometry_out.txt
+
+## P8.2.3
+Problem: False edges at seams
+Answer (solved): Seams between wall tiles no longer echo like free edges: within 1 dB to 0.3 m from a seam, 3 dB at 1 m, up to 10 dB at 3 m where the seam is 41 dB under a mirror.
+Source named: docs/research/one-side/simulation_realism_2026-12-22.md, 'Two more faults'; sim/seam_rays.py
+
+## P9.2.1
+Problem: Mobile masts
+Answer (ruled out): 20 m: a phone mast still has 7 m distance cells wherever we stand, and the echo stays far under the direct signal (calculated, mast level assumed)
+Source named: evidence: sim/lab/seal_sums.py
+
+## P8.2.7
+Problem: Edges of thin sheets
+Answer (solved): The jump behind thin sheet edges fell from 0.92 to 0.01 of the free field. The edge strength itself stays 0.5 to 7.5 dB too strong, which hurts doors.
+Source named: docs/research/one-side/simulation_realism_2026-12-22.md, 'Eighth fault' and solver check
+
+## P11.9.2
+Problem: Analyser for the first tests
+Answer (solved): LibreVNA lists at USD 529 on its maker's Tindie page, shipping not shown (opened 12-22).
+Source named: https://www.tindie.com/products/ryanyu/librevna/
+
+## P2.6.6
+Problem: Antenna pressed to the wall
+Answer (ruled out): Forbidden by hex: antennas pressed on the wall, although simulated it gives 84 % at 20 % wrong.
+Source named: docs/debate/DECISIONS.md
+
+## P9.2.3
+Problem: Digital radio
+Answer (ruled out): 20 m: a 1.5 MHz digital radio block gives 98 m cells at any standoff (calculated)
+Source named: evidence: sim/lab/seal_sums.py
+
+## P6.3.15
+Problem: Person under a blanket
+Answer (solved): Dry 4 cm blanket: 0.6 dB two ways (calculated); breathing under a thick blanket matched the reference in a lying test at 26.5 GHz (measured by others). A sweat-soaked one could cost about 12 dB.
+Source named: https://arxiv.org/abs/2509.11767
+
+## P1.4.20
+Problem: Echoes that cross the whole house and return
+Answer (solved): 20 m: Far outer wall from 20 m: 35 dB over noise through 1 inner wall, 15 through 2, -5 through 3 at 1 microwatt (calculated).
+Source named: sim/lab/fox_far_rows.py (calculated)
+
+## P2.4.2
+Problem: Garden wall by way of the ground
+Answer (solved): 20 m: an echo of our garden wall by way of the ground is at most 20.6 m long one way from 2.3 or 2.8 m, so it reads at least 1.2 m in front of the house face and is not drawn (calculated, G502). Copies by way of the house are P2.4.3.
+Source named: geometry; docs/debate/agents/raven/check.md
+
+## P2.4.18
+Problem: Sidelobe of the outer wall in range
+Answer (solved): Full band Blackman-Harris taper gives side echoes at -92 dB against -31 for Hann and -13 for none; the price is a peak 8.9 cm wide (calculated).
+Source named: sim/lab/otter_yard.py (output docs/debate/agents/otter/otter_yard_out.txt)
+
+## P10.8.8
+Problem: No commit since the first
+Answer (solved): The code and notes are saved in git and pushed: head and origin main are both 801b076 (read with git log and git ls-remote, 04:20). Left out on purpose: scan data in data/ and third-party PDFs.
+Source named: evidence: results/README.md; .gitignore; git ls-remote origin main
+
+## P3.2.1
+Problem: Foot row at 0.2 m
+Answer (ruled out): 20 m: a 0.2 m row from 20 m is behind the garden wall: the line to anything low must go through it (two way loss over the wall 47 dB, through about 25 dB assumed) (calculated).
+Source named: sim/lab/raven_far_p3.py; sim/lab/raven_far.py
+
+## P11.9.3
+Problem: Antennas
+Answer (solved): Ettus LP0965 antenna: USD 116 on the maker's page (opened 12-22). The Vivaldi price in our note was not rechecked.
+Source named: https://www.ettus.com/all-products/lp0965/
+
+## P4.9.9
+Problem: Labels by position only
+Answer (ruled out): Position-only labels carry nothing: a labelled echo appeared 1725 times at true places and 1704 at wrong ones. Always move the walls and count again.
+Source named: docs/handover/parts/walls_ground_floor.md
+
+## P5.3.4
+Problem: Frame of wood
+Answer (ruled out): A 5 cm wood frame echoes 29 dB under block wall, under the clutter, and 23 dB under the wood leaf beside it (calculated). Not a mark.
+Source named: sim/lab/mole_door_calc.py and docs/debate/agents/mole/door_calc.txt
+
+## P8.9.4
+Problem: Number of tones traced
+Answer (solved): The paths are traced at one tone, 3.2 GHz, and all 401 tones are summed from the delays, so tracing fewer tones saves no ray work
+Source named: evidence: sim/walk.py
+
+## P11.9.19
+Problem: Price of the Xaver 1000
+Answer (solved): Our search found no public Xaver 1000 price; public Camero prices seen are from 2012: Xaver 400 about USD 47,500, Xaver 100 USD 9,000 (source).
+Source named: https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf
+
+## P4.4.18
+Problem: Loss of things behind the wall
+Answer (ruled out): Loss through the house: -9.4, -18.6, -24.1 dB for 1, 2, 3 walls with spreads 4.3 to 6.5 dB, 1.5 and 0.8 spreads apart, 2 needed. As a judge it kept 0.15 of true walls.
+Source named: docs/handover/parts/walls_ground_floor.md
+
+## P11.1.17
+Problem: Attacker who learns about it
+Answer (ruled out): The radar cannot see a person behind whole aluminium foil: foil costs 115 dB once through, about 230 dB there and back (calculated, slab). Gaps and other sides can still let waves by.
+Source named: evidence: sim/lab/ant_materials.py; docs/debate/agents/ant/materials_output.txt
+
+## P8.4.16
+Problem: Foil
+Answer (solved): Any whole aluminium foil blocks the radio: over 100 dB in the slab sum (calculated), only gaps and seams let waves by. A foil faced room must show as 'can't see', never as empty.
+Source named: sim/lab/ant_materials.py, output docs/debate/agents/ant/materials_output.txt
+
+## P11.5.19
+Problem: Loading screens
+Answer (solved): 20 m: the page holds its data in one 27 KB file, shows 'Loading' until the script runs, and fired its load event at 37 ms in headless Chrome on this laptop (measured; no phone timed).
+Source named: app/live.html
+
+## P4.8.6
+Problem: Corridor width
+Answer (solved): Do not assume a width: corridors in the new villas are 1.0 to 1.5 m, so a corridor rule must allow 1.0 m. A 1.5 m rule would delete real ones.
+Source named: docs/agents/2026-12-22/walls.md
+
+## P10.9.4
+Problem: Calls a lead a breakthrough
+Answer (solved): Seen here: a plan test that looked like success had dropped 200 of its 201 rivals by a bug. Guard: check a surprising success first.
+Source named: evidence: docs/handover/START_HERE.md section 4
+
+## P1.9.6
+Problem: Wall crossing twice for every echo
+Answer (solved): Every inside echo crosses the outer block wall twice: 11.3 to 15 dB one way at 2 to 5 GHz (NIST figures as written into the simulator, not reopened by me).
+Source named: sim/villa.py
+
+## P10.2.6
+Problem: Wrong share at 50 % quoted as success
+Answer (solved): A share shown at 50 % wrong was quoted with walls mostly false; guard: every shown figure carries its wrong share beside it.
+Source named: docs/handover/parts/walls_ground_floor.md
+
+## P10.8.2
+Problem: Fan noise and heat
+Answer (solved): The processor package was seen at up to 84 C with 18 helpers working (single readings, limit 100 C). Keep to 3 cores; hex dislikes a maxed machine.
+Source named: evidence: docs/handover/memory/cpu-cap-three-cores.md; sensors reading
+
+## P3.4.5
+Problem: Ultra-wideband beacons
+Answer (ruled out): UWB ranging on phones and a DW3000 kit had mean absolute errors under 20 cm with spread up to 25 cm (measured by others), over thirty times the 3.6 mm needed.
+Source named: https://arxiv.org/pdf/2303.11220
+
+## P5.3.15
+Problem: Louder things behind the opening
+Answer (solved): 20 m: a chair or washer 0.5 or 1 m behind an open doorway leaves the dip at 13 to 15 dB at row 1.2 m and 11 at 1.5 (calculated). Tall or nearer metal not run. No dip must not read as shut, nor a dip as open.
+Source named: sim/lab/mole_far_rows.py
+
+## P9.10.6
+Problem: Ants and slime mould
+Answer (ruled out): 20 m: ant and slime mould methods only search data we already have and add no signal; at 1 microwatt a person 5 m inside, through the garden wall from pole height, is -8 to +4 dB over noise (calculated).
+Source named: evidence: docs/debate/agents/otter/items.md (P1.9.7)
+
+## P2.7.20
+Problem: Closure quantities that cancel the common part
+Answer (ruled out): Closure products cancel errors that multiply each antenna; the yard echo is added on top of the house echo, so it does not cancel (algebra: a sum does not factor per antenna).
+Source named: docs/debate/DECISIONS.md
+
+## P3.4.20
+Problem: Accuracy needed for subtraction
+Answer (solved): Subtraction needs about 1.3 mm for 15 dB and 0.75 mm for 20 dB at 3.2 GHz (calculated); my average removal kept 0.79 at 3 mm because it averages many places (simulated).
+Source named: sim/lab/raven_calc.py; docs/debate/agents/raven/results.txt
+
+## P9.10.3
+Problem: Electric fish
+Answer (ruled out): 20 m: electric fish sense near fields; a field falling as r to the minus 3 out and again back loses 120 dB of power per tenfold distance against 40 dB for radar (calculated), so it cannot cross 22 m and a house.
+Source named: evidence: sim/lab/crow_senses.py
+
+## P11.9.5
+Problem: Computer
+Answer (solved): Jetson Orin Nano Super developer kit: USD 399 at SparkFun, in stock (opened 12-22), above the USD 249 list figure in our note.
+Source named: https://www.sparkfun.com/nvidia-jetson-orin-nano-developer-kit.html
+
+## P11.2.10
+Problem: Burglar inside
+Answer (ruled out): A person behind a metal cabinet or fridge cannot be found from that side: metal stops the wave (calculated, over 95 dB a sheet). Another side may see round it. Draw it unseen.
+Source named: evidence: sim/lab/ant_materials.py; docs/debate/agents/ant/materials_output.txt
+
+## P8.4.18
+Problem: Double glass
+Answer (solved): Plain double glass 6-12-6 swings from 0.6 dB at 1.6 to 2.4 GHz to 8.6 dB at 4 to 4.8 GHz (calculated, ITU), so low tones pass windows better.
+Source named: sim/lab/ant_materials.py, output docs/debate/agents/ant/materials_output.txt

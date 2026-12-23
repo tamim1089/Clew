@@ -11,3 +11,8 @@ P1.6.7 465 1288 modes one side far and near (sector 41 and 113 degrees)
 P1.6.8 1860 0.45 modes four sides far (no overlap between sides), and share of the near four-side count
 P1.6.11 217262 bits a side at the same assumed 8 dB a number (angle factor sin20/sin45)
 P1.6.19 6.3 4.2 cm antenna spacing for a 20 m walk at 3.2 and 4.8 GHz
+P1.1.16 12.8 dB more for one repeat between 10 cm block walls (each bounce -5.8, band mean, lossless)
+P1.4.8 3.4 18.4 m from the radar, any direction: also folds onto depths 0 to 15 m
+P1.4.10 25.1 24.1 dB a 5 cm bar is under a 1 x 3 m wall at 22.1 and 27 m, one antenna place; focused over 12 m -13.5 dB against a long wall
+P1.1.9 -34.2 -35.2 dB a 16 mm bar against a mirror at 22.1 and 27 m, one place; focused over 12 m -21.5
+P1.2.4 0.73 m of wall a 0.7 m fridge covers, 1 m in front of the wall, antenna 27 m from the fridge

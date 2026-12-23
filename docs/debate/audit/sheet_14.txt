@@ -1,0 +1,201 @@
+# Audit sheet 14: 40 ticked rows
+
+## P2.6.18
+Problem: Coded pulse that is quiet at one delay
+Answer (ruled out): A coded pulse can be quiet at a chosen delay only for everything at that delay, the real wall included (same delay, geometry).
+Source named: docs/debate/DECISIONS.md
+
+## P9.3.16
+Problem: Impact echo of the wall thickness
+Answer (ruled out): Impact echo measures thickness by striking and touching the wall; hex ruled that out, and thickness can be read at a window reveal
+Source named: evidence: docs/debate/agents/TEAM.md
+
+## P8.2.8
+Problem: Short corner bounces dropped
+Answer (solved): Corner double bounces under 1 cm are kept now: the wall plus ground echo went from -62 to -25 dB under the outer wall.
+Source named: docs/research/one-side/simulation_realism_2026-12-22.md, 'Twelfth fault'
+
+## P6.11.3
+Problem: Router switched off or no power
+Answer (solved): With the router off there is nothing to receive; a measured Wi-Fi study fell to 69 % at 1 packet a second. A router plan can only be an extra, never the base.
+Source named: evidence: https://arxiv.org/pdf/1810.10109
+
+## P1.4.1
+Problem: Direct leak from sender to receiver
+Answer (solved): 20 m: The leak at zero distance folds to 18.74 and 37.48 m: the second copy lands 0.4 m behind the back wall of a 15 m house seen from 22.1 m (calculated).
+Source named: sim/lab/fox_geometry.py, docs/debate/agents/fox/geometry_out.txt
+
+## P10.4.1
+Problem: Number of houses needed
+Answer (solved): Houses needed depends on the claim: 300 houses with no false mark for 1 in 100; 475 if one is allowed, 776 if three (calculated, 95 %).
+Source named: sim/lab/crow_stats.py
+
+## P8.8.6
+Problem: Half plane edge
+Answer (solved): Simulated against the exact half plane: mean field error fell from 0.110 and 0.126 (library) to 0.039 and 0.004 after the repair
+Source named: evidence: sim/lab/edge_exact.py
+
+## P9.10.26
+Problem: Mine clearing
+Answer (ruled out): 20 m: mine clearing confirms a hit with a second physics; from 22 m none reaches a still person or a shoe (thermal stops at glass and block, lasers see outside or sound only, geophone needs footsteps). A shoe or cat call rests on radio alone.
+Source named: docs/debate/agents/crow/senses.md
+
+## P11.10.3
+Problem: Camero Xaver 1000
+Answer (solved): Xaver 1000 (maker, 2022): 3D live view, sitting, standing or lying even when still, static objects, 10.1 inch screen. I found no independent test of it, so these are claims.
+Source named: https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2022/eurosatory-2022-camero-tech-launches-xaver-1000-new-generation-of-3d-see-through-walls-systems
+
+## P10.4.11
+Problem: Practice houses
+Answer (solved): Practice houses are G501 to G540 and older ones; nothing scored there is a final number.
+Source named: docs/research/one-side/test_protocol_99.md
+
+## P4.11.8
+Problem: Walls proven by signals through the house
+Answer (ruled out): Counting walls by sending through the house failed: 1, 2 and 3 walls give -9, -19 and -24 dB with spreads of 4 to 6 dB, not the 2 spreads needed (full field from above, simulated).
+Source named: docs/agents/2026-12-22/walls.md METHOD 6 STEP 1
+
+## P9.8.1
+Problem: Radar and thermal camera
+Answer (ruled out): Thermal shows wall surface temperature and glass reflects infrared: it sees no people or objects through walls, though it may show which rooms are cooled (8 K apart gives about a 1.4 K step, calculated by Seal).
+Source named: sim/lab/seal_senses.py
+
+## P5.3.9
+Problem: Leaf seen along its edge
+Answer (solved): 20 m: a flat 4 cm table edge is 37 to 38 dB under block wall and a standing wood door edge 5 cm wide 22 dB under (calculated, focused, no noise). Neither looks like the edge of a doorway.
+Source named: sim/lab/mole_far_rows.py
+
+## P6.1.7
+Problem: Walking
+Answer (solved): Walking is the easiest sign: through 10 and 20 cm solid concrete a walking person was still detected (measured by others, 1 W radar, far above our power).
+Source named: https://www.ll.mit.edu/sites/default/files/page/doc/2018-05/19_1_4_Peabody.pdf
+
+## P10.9.8
+Problem: Waits for a file that never comes
+Answer (solved): Seen here: a job asked for twelve scans when only eleven exist. Guard: list the expected files and fail at once if one is missing.
+Source named: evidence: docs/agents/2026-12-22/doors_furniture.md line 199
+
+## P6.3.16
+Problem: Person in water or a bath
+Answer (solved): Under water the body is gone: 10 cm of water costs 57 dB two ways (calculated). Only a head and shoulders above the water could echo, and a ripple on the surface.
+Source named: sim/lab/bat_slabs.py
+
+## P5.4.18
+Problem: Angled view that never sees the gap
+Answer (solved): 20 m: none are missed for doors in walls facing a side: the far walk runs from 0.5 m before one corner to past the other, so every such door has an antenna position level with it (geometry). Doors in crossing walls belong to the next side.
+Source named: sim/lab/claude_far_card.py and the far20 pole files (antenna positions)
+
+## P11.7.12
+Problem: Laptop in the car
+Answer (solved): 20 m: at 1440 x 900 both floors, the top line, the button and the key fit without scrolling (screenshot taken 04:11, headless Chrome).
+Source named: app/live.html
+
+## P10.2.3
+Problem: Best seed shown
+Answer (solved): One seed can flatter: a second ray seed on G503 back found 0.85 then 0.79 of 78 places, and 0 of 12 missed ones. Guard: report two seeds.
+Source named: docs/handover/parts/walls_ground_floor.md
+
+## P11.2.8
+Problem: Suicide threat
+Answer (ruled out): 20 m: finding 9 of 10 still sitting people with 10 minutes a place: 0.12 today, 0.46 with 9 dB more gain (not built). Near-house simulated echoes rescaled to 25 mW through the garden wall (calculated, best case), false marks not counted.
+Source named: evidence: sim/lab/gecko_far.py, found(600, -5) and found(600, 4)
+
+## P1.1.17
+Problem: Change of polarisation at the wall
+Answer (ruled out): A flat wall gives no usable change of polarisation: the crossed channel lives 84 dB under the normal one and a -45 dB leak takes it to 0 (simulated).
+Source named: docs/debate/DECISIONS.md, P1
+
+## P2.3.1
+Problem: Outer wall front face
+Answer (solved): 20 m: the face echo is read from the scan itself and used as zero depth; on G502 west and front it falls within 0.01 m of the given distance (simulated).
+Source named: sim/lab/otter_far_lost.py (docs/debate/agents/otter/far_lost_out.txt)
+
+## P6.2.20
+Problem: Two people close together
+Answer (solved): 20 m: two close people 0.5 m apart in depth differ by 0.3 dB from distance (1.5 dB from 1 m), so a strong-beside-weak cleanup still deletes by posture: we do not use it (64 and 79 % of sitting or lying neighbours lost, simulated from near).
+Source named: evidence: sim/lab/bat_far_rows.py, docs/debate/agents/bat/far_rows.out, sim/lab/wolf_near.py
+
+## P4.1.17
+Problem: Curtain in front of a wall
+Answer (solved): A dry 1 cm curtain costs 0.5 dB there and back, a damp one 11.7 dB, and aluminium foil blocks everything, so a lined curtain hides what is behind it (calculated, flat layers)
+Source named: evidence: docs/debate/agents/lynx/results_tests.txt, sim/lab/lynx_calc.py
+
+## P9.3.19
+Problem: Fan and compressor sound as a source
+Answer (ruled out): 20 m: a compressor echo from inside is 86 dB or more under its direct sound through block (calculated by mass law); 22 m of distance does not help
+Source named: evidence: sim/lab/seal_sums.py
+
+## P2.8.13
+Problem: Garden wall height differs between houses
+Answer (solved): Garden wall height matters: with the older street pole scans, walls under 2.53 m gave 0.53 of inner walls shown and higher ones 0.03, ten villas each (simulated, older simulator, size indicative only).
+Source named: docs/handover/parts/history_before_2026-12-22.md
+
+## P1.8.12
+Problem: Doorways that line up and open a path
+Answer (ruled out): No path lines up: the east steel door spans 6.3 to 7.3 m along the wall, the doorway behind it 4.3 to 5.7 m, and the door is opaque.
+Source named: sim/villa.py G502 via sim/lab/fox_counts.py
+
+## P10.6.5
+Problem: Data and houses
+Answer (solved): Data to list: practice villas G501 to G505, unscanned G506 to G540, sealed final villas G401 to G440, all from one generator of a 15 m wide villa type.
+Source named: evidence: docs/handover/START_HERE.md section 7; docs/research/one-side/test_protocol_99.md
+
+## P5.11.13
+Problem: Villas with open doors in the test
+Answer (solved): The frozen door test used G502 to G505: open doorways exist only in G503 (4) and G504 (5) (simulated, scored once).
+Source named: results/neon/signal_doors_log.md
+
+## P3.9.7
+Problem: Averaging while walking
+Answer (ruled out): Averaging while walking kills breathing: echoes alone correct movement only up to about 1 mm and from 2 mm on they cannot (simulated). Walls need 2 mm only if phase is added along the walk (0.3 dB loss, calculated); strength only keeps them at 10 cm (simulated, lynx/hand_held.md)
+Source named: evidence: docs/handover/parts/people.md
+
+## P6.10.19
+Problem: Upper floor from the roof
+Answer (ruled out): A unit on the roof touches the house, which is forbidden; a hovering one shakes too much. Looking down through the roof is not available to us.
+Source named: evidence: docs/handover/parts/people.md
+
+## P11.7.10
+Problem: Phone
+Answer (solved): 20 m: on a 390 px wide Chrome window the one button, the map and the key are whole (screenshot, simulated data; no real phone tried).
+Source named: docs/pictures/live_view_20m_390.png
+
+## P2.3.11
+Problem: Rain spouts
+Answer (solved): 20 m: a rain spout 6 m up reads at the face depth (-0.02 m from 2.5 m), so it cannot make an inside wall (geometry).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P9.10.28
+Problem: Safe cracking
+Answer (ruled out): Safe cracking listens with a contact pickup on the door, which is touching the house, excluded by hex.
+Source named: docs/debate/agents/TEAM.md
+
+## P4.2.4
+Problem: Wrong thickness
+Answer (solved): 2 cm error in wall thickness moves depth by 1.7 cm (calculated), small against the 20 cm hit window.
+Source named: evidence: docs/debate/agents/lynx/results.txt
+
+## P8.4.6
+Problem: Red brick
+Answer (solved): Red brick 65 mm costs 5.2 to 5.5 dB mean over 0.4 to 2.7 GHz (measured by others); the ITU value for 100 mm solid brick gives only 3.2 to 3.5 dB, so expect 3 to 6 dB.
+Source named: Zhekov 2018, https://vbn.aau.dk/ws/files/287592036/mat_attenuation_VBN.pdf p.2-4 of the text (read full); sim/lab/ant_materials.py, output docs/debate/agents/ant/materials_output.txt
+
+## P8.4.9
+Problem: Gypsum board
+Answer (solved): Gypsum board 12.5 mm costs 0.9 to 1.4 dB and echoes 7 to 9 dB under a mirror (calculated from ITU values); a measured 12.5 mm board was negligible.
+Source named: sim/lab/ant_materials.py, output docs/debate/agents/ant/materials_output.txt; Zhekov 2018, https://vbn.aau.dk/ws/files/287592036/mat_attenuation_VBN.pdf p.2-4 of the text (read full)
+
+## P3.2.10
+Problem: Height that cancels the ground
+Answer (ruled out): 20 m: no single height cancels the ground: the extra ground path for a 0.5 m target at 25 m is 5 cm from 1.2 m, 9 cm from 2.3 m and 24 cm from 6 m, all different (calculated).
+Source named: sim/lab/raven_far_p3.py
+
+## P2.8.2
+Problem: Phase subtraction needs about 1 mm at 2.8 GHz
+Answer (solved): At 3.2 GHz 1 mm of depth is 7.7 degrees of phase; cancelling by 20 dB needs 0.75 mm and by 40 dB 0.075 mm, so about 1 mm is right for a 20 dB aim (calculated).
+Source named: sim/lab/raven_calc.py
+
+## P10.3.1
+Problem: Walls moved by 2.5 m
+Answer (solved): Run: with walls moved to wrong depths the ceiling rule still scored 0.999, which exposed it; with the echo moved, a real rule showed 0.000 of true walls.
+Source named: docs/handover/parts/walls_ground_floor.md

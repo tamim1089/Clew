@@ -1,0 +1,201 @@
+# Audit sheet 01: 40 ticked rows
+
+## P9.4.6
+Problem: Heat of a person at a window
+Answer (solved): Glass stops the body's long-wave heat, so a camera sees the pane and its reflection, not the person behind a shut window; an open window or gap is different
+Source named: evidence: https://www.flir.com/discover/home-outdoor/can-thermal-imaging-see-through-walls/
+
+## P1.8.11
+Problem: Depth of the first inner wall
+Answer (ruled out): 20 m: moot: the mirrored yard that covered the front 6 to 9 m belonged to the 1 m scan.
+Source named: sim/lab/claude_far_card.py
+
+## P11.1.13
+Problem: Judge after the event
+Answer (ruled out): Today's scan files cannot serve a judge. A changed byte is caught by sha256 (measured on a copy), but a file holds no operator, authority, date or software version (file keys read).
+Source named: evidence: data/oneside/colab_home/raw.sha256; results/neon/raw_hollow_G503_west_d100_noext_fb40.npz
+
+## P1.4.15
+Problem: People, a tiny part of the total
+Answer (solved): 20 m: A person behind the outer wall returns about -56, -62 and -66 dB against the outer wall's level echo for 1, 0.3 and 0.1 square metre (calculated).
+Source named: sim/lab/fox_far_rows.py (calculated)
+
+## P1.7.11
+Problem: Antennas on the wall as an upper limit
+Answer (solved): 5 cm from the wall, as the upper limit: 84 percent shown at 20 percent wrong, 82 at 1 percent wrong with doorways forgiven (simulated). Contact itself is ruled out by hex.
+Source named: docs/debate/DECISIONS.md, P1
+
+## P1.6.8
+Problem: Rank for all four sides
+Answer (solved): 20 m: four sides from 20 m give about 0.45 of the near count, about 1860 modes for the patch if the sides do not overlap (calculated by fox_dof.py's formula).
+Source named: sim/lab/fox_geometry.py, docs/debate/agents/fox/geometry_out.txt
+
+## P1.1.16
+Problem: Resonance of the room the wall closes
+Answer (solved): 20 m: one repeat between block walls 4 m apart is weaker than the first echo by about 13 dB for 10 cm walls and about 17.5 dB for thick ones (two more reflections plus 1 dB spread at 27 m), and lands one room width deeper (calculated, smooth lossless walls).
+Source named: sim/lab/fox_geometry.py, docs/debate/agents/fox/geometry_out.txt
+
+## P2.8.14
+Problem: Neighbour is too different to model
+Answer (solved): The neighbour could not be modelled well: knowing his face as wall or window by eye gave -41.5 to -48.6 dB and missed the middle mark, and a wall lost 3.6 dB (simulated).
+Source named: docs/handover/parts/walls_ground_floor.md 3.10
+
+## P1.3.8
+Problem: Low emission glass coating
+Answer (solved): A coated window is a bad way in: ten low-e windows average 23.6 dB (V) and 26.3 dB (H) one way, worst about 50 dB, at 0.4 to 2.7 GHz (Zhekov 2018, measured by others, read by others); 3 GHz and above is not measured. Plain glass 2 to 3 dB (calculated).
+Source named: sim/hard_numbers.json coated_glass_loss_db_3ghz; sim/lab/fox_materials.py
+
+## P2.7.3
+Problem: Scan at two distances and solve for both parts
+Answer (ruled out): 20 m: two distances still cannot split off the garden-wall copy: it sits at the garden depth (front 1.82, west 2.49, east 2.08, back 3.54 m) behind the face from any distance (calculated); they do split off things behind the man, which move by twice the step.
+Source named: sim/lab/raven_far_p2.py; sim/lab/raven_behind.py
+
+## P11.9.13
+Problem: Wall contact pad
+Answer (ruled out): A pad on the wall means touching the house, which hex ruled out (TEAM.md), so it is not priced.
+Source named: docs/debate/agents/TEAM.md
+
+## P2.7.19
+Problem: Angular difference imaging: move so only the false one moves
+Answer (ruled out): 20 m: standing farther does not move the garden-wall copy: it stays at the garden depth behind the face, front 1.82, west 2.49, east 2.08, back 3.54 m on G502 (calculated).
+Source named: sim/lab/raven_far_p2.py; sim/lab/raven_far.py
+
+## P10.10.18
+Problem: Shared list of open tests
+Answer (solved): The open test list exists as a queue with states idea, ready, testing, worked, failed, dropped.
+Source named: evidence: /home/hex/ai-bridge/test_queue.py; /home/hex/ai-bridge/queue.json
+
+## P10.2.8
+Problem: Test houses from the same generator
+Answer (solved): Same generator limit is real and named: a rule scored well only because villas shared a hidden constant (left-out 0.651, then 3.7 of 55.4 m on G501). Guard: change simulator settings between fit and test.
+Source named: docs/handover/parts/walls_ground_floor.md
+
+## P4.8.18
+Problem: Upper floor drawn over the lower
+Answer (solved): Draw the upper floor as its own picture from its own scan and label it 'not scanned' until then. Copying the ground plan up would be wrong for 7 of 9 walls in G502.
+Source named: docs/debate/agents/crane/sides.txt, sim/lab/crane_sides.py
+
+## P10.4.5
+Problem: Bootstrap by house
+Answer (solved): Written and checked on made-up tables: a 95 % range from drawing houses again holds the true share 0.72 to 0.76 of the time with 2 houses, 0.86 to 0.87 with 5, 0.92 with 12, 0.95 with 50 (calculated). Under 12 houses, say the range is too narrow.
+Source named: sim/lab/crow_boot.py, docs/debate/agents/crow/boot.txt
+
+## P5.9.19
+Problem: Wet towels
+Answer (solved): A wet towel (2 mm of water) returns almost like metal (-0.6 dB) and costs 23 dB two ways (calculated): it can pose as a metal object and hide what is behind.
+Source named: sim/lab/bat_slabs.py
+
+## P3.6.7
+Problem: Array on a board
+Answer (solved): A 4 by 4 array in 35 cm has a second beam of -2 dB at 45 degrees at 4.8 GHz (calculated), so a board that size cannot be trusted at the top of the band without closer spacing
+Source named: evidence: docs/debate/done.txt
+
+## P1.8.4
+Problem: Windows on each side
+Answer (ruled out): Windows are not the cause: ground floor west has one small window of 0.4 m2, east has none and one 0.9 m steel door, and the walls' own echoes are equal from both sides.
+Source named: sim/villa.py G502 via sim/lab/fox_counts.py; docs/debate/DECISIONS.md, P1
+
+## P1.7.14
+Problem: A judge that may only rank true against moved walls
+Answer (solved): 20 m: moving all true walls 2.5 m gives 0.06 against 0.35 for the right walls on west and 0.00 against 0.30 on front (simulated).
+Source named: sim/lab/fox_far_nine.py, fox_far_nine_copy.py on crane_far_c.py, aimed pole files
+
+## P8.2.16
+Problem: Old maps mixed with new
+Answer (solved): All 20 side scans of G501 to G505 used for my plan tests carry the late repair marks, so those maps are not mixed with old ones. The rule stays: only scans started after 11:40:40 count.
+Source named: docs/debate/agents/ant/marks_output.txt
+
+## P2.8.6
+Problem: Foam at 2 m did not shield enough
+Answer (ruled out): 20 m: no curtain: nobody stands in the garden in the 20 m setup.
+Source named: docs/debate/agents/FAR.md
+
+## P9.2.12
+Problem: Sunlight heat
+Answer (ruled out): Sun heat moves through 20 cm block with a time constant of about 2.3 hours (calculated) and drowns any trace of a person; it gives no live picture
+Source named: evidence: sim/lab/seal_senses.py part 2
+
+## P6.11.8
+Problem: Unit on the roof looking down
+Answer (ruled out): Resting a unit on the roof touches the house, which hex has forbidden, and a drone holding it above shakes far over the 1 mm limit.
+Source named: evidence: docs/handover/parts/people.md
+
+## P4.5.20
+Problem: Order of adding sides
+Answer (solved): Order does not matter: the sides are joined by taking the stronger value at each cell, which gives the same map in any order. Each side can be drawn as it arrives.
+Source named: docs/debate/agents/crane/runs.txt, sim/lab/crane_join.py
+
+## P5.9.10
+Problem: Flat side that mirrors
+Answer (solved): A flat face mirrors: seen straight on it is strong, turned away it sends the echo elsewhere, so it is only found from places facing it (calculated model; our simulator overstates faces under 0.3 to 0.7 m).
+Source named: docs/handover/parts/doors_and_furniture.md
+
+## P6.4.18
+Problem: In the street behind us
+Answer (solved): 20 m: at 8 MHz steps a walker 8 m in front of the antennas is drawn 5 m inside, about 45 dB over our person. At 4 MHz nothing in front folds in, but walkers 0.4 to 15 m behind still do, up to 20 dB over: finer steps and a camera watching behind (calculated).
+Source named: evidence: sim/lab/bat_far_block1.py, docs/debate/agents/bat/far_block1.out
+
+## P5.3.17
+Problem: Threshold strip on the floor
+Answer (ruled out): A floor threshold is at most 13 mm high by code and a 1 cm metal strip echoes 18 to 37 dB under wall (calculated). Not a usable mark.
+Source named: https://fire-matrix.org/wp-content/uploads/2021/12/UAE-FIRE-CODE-EN.pdf and docs/debate/agents/mole/mole_things.txt
+
+## P1.1.3
+Problem: Corner echo where wall meets floor
+Answer (solved): Wall meeting floor sends the wave straight back like a flat face at the corner distance, weakened by both reflections, about 8 to 10 dB under one face (image method, calculated). The tracer's corner paths can be 6 to 9 dB too strong (measured by others).
+Source named: sim/lab/fox_materials.py (calculated); Dogaru 2010 table 2 as quoted in docs/research/one-side/simulation_realism_2026-12-22.md
+
+## P5.1.16
+Problem: Curtain instead of a door
+Answer (solved): A thin cloth curtain echoes about 17 dB under block wall and lets nearly all through (calculated), so it reads as an open doorway. We therefore write 'opening', never 'door open', when nothing else shows.
+Source named: docs/debate/agents/mole/mole_things.txt
+
+## P1.4.16
+Problem: Receiver noise
+Answer (solved): 20 m: At 1 microwatt the noise after one walk sits about 83 dB under the outer wall's level echo (calculated); it limits people and third walls, not the first walls.
+Source named: sim/lab/fox_far_rows.py (calculated)
+
+## P4.2.18
+Problem: Error that grows with depth
+Answer (solved): Error grows with depth: about 8.7 cm more apparent depth per inner wall crossed, plus tilt error growing 1.7 cm per metre at 1 degree (calculated)
+Source named: evidence: docs/debate/agents/lynx/results.txt
+
+## P1.6.6
+Problem: Independent times
+Answer (solved): A still house gives the same numbers every time; repeats add only signal, 3 dB per doubling. New numbers over time come from what moves: people, fans, doors.
+Source named: docs/debate/claude_P1.md; averaging rule
+
+## P4.7.13
+Problem: Echo of the lower floor at the same delay
+Answer (solved): A ground floor wall is square-on only to antennas at ground floor height, so it cannot send a direct echo at the same delay to upper antennas; the slab lies between (geometry).
+Source named: docs/debate/agents/crane/upper_sums.txt, sim/lab/crane_upper.py
+
+## P4.3.6
+Problem: Wall end hidden by the row end
+Answer (solved): A flat wall end is heard only from the spot square in front of it, and the scorer skips the first and last 0.5 m of walk. So walk corner to corner and a little past; ends outside the walk count as not looked.
+Source named: docs/debate/agents/crane/runs.txt, sim/lab/crane_controls.py
+
+## P2.6.19
+Problem: Finer tone spacing against folding
+Answer (solved): Tone step 4 MHz in place of 8 MHz moves the fold from 18.74 to 37.47 m and doubles the sweep time (arithmetic).
+Source named: sim/lab/otter_yard.py (output docs/debate/agents/otter/otter_yard_out.txt)
+
+## P9.6.10
+Problem: Sticker with a reflector
+Answer (ruled out): A reflective sticker must be fixed to the house, so it is excluded; a reflector on the ground is the only form left.
+Source named: docs/debate/agents/TEAM.md
+
+## P1.3.19
+Problem: Bending and delay inside the wall
+Answer (solved): Delay makes things behind a 20 cm wall look 12 to 25 cm deeper. Sideways shift at 45 degrees is 7 to 9 cm for er 2.5 to 5 (calculated). Both are under a person's width and can be corrected.
+Source named: sim/lab/fox_sums.py; docs/research/one-side/simulation_realism_2026-12-22.md line 578
+
+## P1.3.6
+Problem: Foam insulation with foil
+Answer (solved): A continuous foil face lets through about nothing (95 dB, calculated). UAE thermal block holds foam without foil in the data sheets read earlier. Where foil exists the answer goes from weak to none.
+Source named: sim/lab/fox_materials.py (calculated); docs/research/one-side/simulation_realism_2026-12-22.md line 572
+
+## P1.9.12
+Problem: Total size of the outer wall echo against the inner ones
+Answer (solved): 20 m: aimed pole scans: ground floor inner walls stand at medians -24 to -28 dB against the face on the west and -28 to -47 dB on the front (simulated, G502).
+Source named: docs/debate/agents/otter/far_aim_rerun_out.txt

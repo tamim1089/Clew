@@ -1,0 +1,201 @@
+# Audit sheet 03: 40 ticked rows
+
+## P1.9.3
+Problem: Aperture cannot be longer than the facade
+Answer (solved): 20 m: a flat wall answers from a patch 2.0 m wide at 22 m and 2.5 m at 33 m, so walking more than about 1 m past a corner adds nothing for walls facing us (calculated).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P2.2.14
+Problem: Drain pipes on the facade
+Answer (solved): 20 m: a pipe on the facade reads within 0.15 m of the face from 2.5 m, because the slant adds little at 22 m (geometry).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P8.2.13
+Problem: Reflection fixed at 3.2 GHz
+Answer (solved): Reflection at one tone is fixed only in the hollow block answer, where each sheet has its value at each tone. The plain answer is up to 10 dB off for a door leaf, so judge doors on the hollow answer.
+Source named: docs/research/one-side/simulation_realism_2026-12-22.md, 'reflection at one frequency'; sim/hollow.py header
+
+## P11.5.3
+Problem: Settings
+Answer (solved): The only controls are villa, Radar/Real/Both and 3D/Top. None is a radar setting. The villa list and Real are development tools, see P11.5.20.
+Source named: app/villa.html
+
+## P4.5.9
+Problem: Common grid in house coordinates
+Answer (solved): Both sides are written in metres from the west wall, the east map mirrored. Forgetting to mirror drops shown from 0.76 to 0.48 (simulated), so the step is needed and works.
+Source named: docs/debate/agents/crane/runs.txt, sim/lab/crane_join.py
+
+## P10.4.10
+Problem: Loss of a test after one look
+Answer (solved): Reusing a test set to change a method, with no guard, overfits it (Dwork and others, shown by others); they give a noise method that allows reuse, which we do not use, so we take fresh villas after 1 look.
+Source named: evidence: https://arxiv.org/abs/1506.02629
+
+## P4.3.10
+Problem: Line beyond the outline
+Answer (solved): 20 m: the opposite outer wall's false echo at -3.69 m is -0.8 dB against the face with 8 MHz tones and -104 dB with 4 MHz (simulated, G502 west). Sweep at 4 MHz; other folds still need the 37 m range.
+Source named: sim/lab/crane_far_bee.py (docs/debate/agents/crane/far_bee.txt)
+
+## P11.10.14
+Problem: Robots that enter
+Answer (solved): Throwbot 2 (maker page): live video and audio from inside, 0.6 kg, 110 min, no price listed. It sees with more detail than radar but must be thrown in, so it announces the police.
+Source named: https://www.reconrobotics.com/products/throwbot-2-robot/
+
+## P7.1.20
+Problem: Setback from the plot line
+Answer (ruled out): 20 m: standing inside the fence is ruled out: hex's order is about 20 m outside the garden wall. For the record, Abu Dhabi cut the front setback to 1.5 m in 2025 (search summary).
+Source named: docs/debate/NIGHT.md; docs/research/one-side/F_product.md sec. 69 and 70 (search summaries)
+
+## P5.9.3
+Problem: Screws and hinges
+Answer (ruled out): Screws and hinges are no cue: a 3 to 5 cm piece is -29 to -20 dBsm even face on, 16 to 25 dB under a person (calculated).
+Source named: sim/lab/bat_small.py
+
+## P11.4.3
+Problem: Switch between floors
+Answer (solved): No switch is needed: both floors fit one screen, and Few lists 'exceeding the boundaries of a single screen' as his first dashboard fault.
+Source named: https://www.perceptualedge.com/articles/Whitepapers/Common_Pitfalls.pdf ; app/villa.html
+
+## P6.1.2
+Problem: Heart beat
+Answer (ruled out): Heartbeat moves 0.01 to 0.5 mm against 1 to 12 mm for breathing (quoted by the paper), typically about 20 dB weaker. At 1 microwatt most sitting people's breathing is already missed, so the heart is out at this power.
+Source named: https://arxiv.org/abs/2509.11767 (I read the text of pages 1 and 3 to 10)
+
+## P11.7.11
+Problem: Tablet
+Answer (solved): 20 m: at 1024 x 768 nothing is clipped and no label covers a control (screenshot taken 04:11 on the 20 m page, headless Chrome).
+Source named: app/live.html
+
+## P1.1.9
+Problem: Echo from reinforcement in columns
+Answer (solved): 20 m: one 16 mm bar is about -34 to -35 dB against a flat face at one antenna place, -24 focused over a 12 m walk (calculated). Inside 20 cm concrete, 1 and 2 percent steel changed the passage by about 2 dB at 3.2 GHz (measured by others).
+Source named: sim/lab/fox_geometry.py, docs/debate/agents/fox/geometry_out.txt; NIST IR 6055
+
+## P8.1.12
+Problem: Cavity modes in a small room
+Answer (solved): Ringing in a small room is cut at a fixed number of bounces. Going from 8 to 12 touches changes only parts 22 dB or more under the echo, 0.5 to 10 m deep (simulated, two places).
+Source named: docs/research/one-side/simulation_realism_2026-12-22.md, 'Largest number of touches'
+
+## P6.9.9
+Problem: Number of cells tested
+Answer (solved): Searching 40 000 cells in place of one known spot raises the echo an ideal detector needs from 15 to 37 over 32 places, about 4 dB (calculated).
+Source named: evidence: sim/lab/wolf_budget.py, docs/debate/agents/wolf/budget.out
+
+## P8.8.13
+Problem: Same result with another seed
+Answer (solved): Simulated: with 134 million or more table slots two seeds differ by -67 dB at an echo of -39 dB; with 64 million they differed by -45 dB
+Source named: evidence: docs/handover/parts/simulator_and_realism.md fault 6
+
+## P10.10.7
+Problem: Run the smallest test
+Answer (solved): Practised: a small coarse 3D model on the laptop showed the leak goes under the screen (9 dB against 25 dB with the screen to the ground) before the full run.
+Source named: evidence: sim/lab/claude_p2_fdtd3d.py; /home/hex/ai-bridge/outbox.md
+
+## P1.1.18
+Problem: Change with frequency from the wall thickness
+Answer (solved): A wall of 10 to 20 cm ripples the echo every 330 to 760 MHz (calculated), 4 to 10 ripples across our 3.2 GHz. Our 4.7 cm cells already show the two faces, so the ripple adds no new fact.
+Source named: sim/lab/fox_echoes.py (calculated)
+
+## P3.6.17
+Problem: Cross polarisation purity
+Answer (ruled out): Crossed polarisation for flat walls sits 84 dB under the normal channel and a -45 dB leak takes it to 0.00 (simulated), so buying antenna purity for this is pointless
+Source named: evidence: docs/debate/DECISIONS.md
+
+## P1.8.13
+Problem: A coding fault for that side
+Answer (ruled out): No fault seen: rerun today, both sides go through the same code, and the 1 m scans put the outer wall at 1.02 m on east and west.
+Source named: sim/lab/claude_p1_window.py, rerun by Fox 20:20; sim/lab/fox_counts.py
+
+## P2.6.15
+Problem: Null steered to the ground
+Answer (ruled out): 20 m: the ground path is now 9 degrees down, not 63, too close to the walls for a 35 cm array to null (calculated).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P9.5.4
+Problem: Muon picture over hours
+Answer (ruled out): 20 m: with detector and person 22 m apart instead of 3 m the muon rate through both falls about 54 times before counting the flatter angle: 3.2 hours becomes 172 hours or more (calculated)
+Source named: evidence: sim/lab/seal_far20.py
+
+## P2.5.2
+Problem: Delay that changes with our distance to the garden wall
+Answer (ruled out): 20 m: its depth is still the house to garden wall gap; standing outside the wall does not enter it (geometry).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P4.2.2
+Problem: Delay in each inner wall
+Answer (solved): Each 10 cm block inner wall adds 8.7 cm: the error is 17, 26 and 35 cm behind zero, one and two inner walls (calculated). The rules in use draw 15 cm nearer, leaving 2, 11 and 20 cm, so one inner wall still hits (20 cm window) and two is at its edge.
+Source named: evidence: docs/debate/agents/lynx/results.txt, sim/lab/claude_wall_rule.py, sim/lab/crane_far_score.py
+
+## P11.10.17
+Problem: What they can't show
+Answer (solved): Measured limits (NIJ test): still people often missed, lying ones missed in a small trial, reflections read as extra people. None of the pages I opened shows a whole-house plan.
+Source named: https://www.ojp.gov/pdffiles1/nij/grants/245944.pdf
+
+## P4.9.8
+Problem: Training houses against test houses
+Answer (solved): In place: G501 to G505 have been looked at and are practice, G401 to G440 stay sealed for the one final test.
+Source named: docs/handover/parts/walls_ground_floor.md
+
+## P5.4.5
+Problem: Niche
+Answer (solved): 20 m: a 10 cm niche 0.9 by 2.1 m makes no dip at rows 1.2 and 1.5 m because it stays inside the depth gate, but row 2.3 m drops 3.6 dB (calculated). So the low-row rule calls no door there; a pole-only rule at 3 dB would.
+Source named: sim/lab/mole_far_more.py
+
+## P11.9.9
+Problem: Tablet
+Answer (solved): Apple's UAE store lists the base iPad 128 GB Wi-Fi from AED 1,899 (opened 12-22); it is not rugged and its screen in sun is untested by us.
+Source named: https://www.apple.com/ae/shop/buy-ipad/ipad
+
+## P11.9.11
+Problem: Position sensor
+Answer (solved): Adafruit BNO085 motion sensor: USD 29.50, in stock (page opened 12-22). It gives tilt and turn, not position to millimetres; position still needs the wall echo.
+Source named: https://www.adafruit.com/product/4754
+
+## P3.6.19
+Problem: Price per antenna
+Answer (solved): 20 m: a fixed error of 5 degrees and 0.5 dB on each antenna pair, the same at every stop, keeps walls shown at 0.36 west and 0.30 front, wrong 0.24 and 0.23 (simulated, one draw).
+Source named: evidence: docs/debate/agents/lynx/redo_runs.txt, sim/lab/lynx_far_redo.py
+
+## P9.5.5
+Problem: Gravity
+Answer (ruled out): A 70 kg person at 3 m pulls with 5e-10 m/s2 (calculated), half a reading step of a CG-6 field gravimeter and 100 times under its 5 microGal repeatability (maker's figures)
+Source named: evidence: https://microglacoste.com/wp-content/uploads/2019/01/CG-6-Brochure_R5.pdf and sim/lab/seal_senses.py part 10
+
+## P11.10.1
+Problem: Camero Xaver 100
+Answer (solved): NIJ independent test, against the wall: Xaver 100 detected 62 % overall, 91 % moving, 44 % still, in 10 s; 8 m range claimed; USD 9,000 in 2012.
+Source named: https://www.ojp.gov/pdffiles1/nij/grants/245944.pdf
+
+## P8.9.14
+Problem: Rank of the scan matrix
+Answer (solved): 20 m: on the aimed far west scan (from before the gate fix), 128 lines of 11 to 31 places, the middle line needs 3 patterns for 99 % of its energy (range 1 to 11) and 15 for 99.99 % (7 to 29), computed, unfocused. This does not show rays can be saved for weak echoes
+Source named: evidence: sim/lab/seal_rank_aim.py
+
+## P8.4.10
+Problem: Cement plaster
+Answer (solved): Cement plaster 15 to 20 mm on both faces adds 0.5 to 2 dB to a block wall if it holds no metal mesh (calculated).
+Source named: docs/research/one-side/simulation_realism_2026-12-22.md, 'Plaster'; sim/lab/block_plaster.py
+
+## P10.5.20
+Problem: Is it safe to rely on
+Answer (solved): 20 m: No. Even a 25 mW radio through the garden wall finds standing 0.53, sitting 0.04, lying 0.02 at 120 s a place (simulated echoes rescaled, calculated). An empty picture never means empty.
+Source named: evidence: sim/lab/gecko_far.py; sim/lab/claude_far_sums.py
+
+## P4.2.6
+Problem: Hollow block taken as solid
+Answer (solved): Hollow block (3.5) taken as solid concrete (5.24) moves depth 8 cm (calculated); the loss differs far more than the depth
+Source named: evidence: docs/debate/agents/lynx/results.txt
+
+## P10.1.11
+Problem: Tolerance in metres
+Answer (solved): Tolerances in use: walls 0.25 m, people 1 m; a change of either after a result would change the score, so both belong in the frozen file.
+Source named: docs/research/one-side/test_protocol_99.md
+
+## P6.3.18
+Problem: Hostage and taker side by side
+Answer (ruled out): 20 m: two people side by side fall in one mark (cell 1.5 m sideways for a standing unit, 1.9 m in depth at 80 MHz, calculated), and no radio sign says who is who. We report neither role nor count.
+Source named: evidence: sim/lab/bat_far_two.py, docs/debate/agents/bat/far_two.out
+
+## P1.1.1
+Problem: Mirror echo from a wall face parallel to our path
+Answer (solved): 20 m: from spread alone inner faces rise about 14 dB against the outer wall (calculated). From 10 m over a smooth bare tile floor, 10 m antenna, the inner floor corner is 6 to 23 dB under the facade corner; on carpet 11 to 31.
+Source named: sim/lab/fox_highsums.py (calculated); sim/lab/claude_far_sums.py

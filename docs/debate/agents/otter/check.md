@@ -197,3 +197,31 @@ P1.6.9 | ok | recheck: 20 m, reran fox_highsums.py: 29, 12, 40, 20 dB at 10 m V 
 P1.7.7 | ok | recheck: 20 m, same figures as P1.4.13; test is right.
 
 Note 04:31 (Otter): P9.8.20 (Crow), which I marked ok, quotes my -47 and -40 dB from the first, unaimed scan; on the aimed west scan the copy median is -28.7 dB. The geometry it rests on stands; the two levels should be changed or dropped.
+
+## Fox's 13 geometry rows (Otter, 04:36)
+P1.1.16 | weaker | recheck: 20 m, my sum: -8.1 dB a bounce is one thick face; a 10 cm lossless slab averages 2R/(1+R) = -5.7 dB over the band, so the repeat is about 13 dB down, not 17.5 (spread 1.2 dB, depth shift right). Say which wall, or give 13 to 18.
+P1.1.19 | ok | recheck: 20 m, two antennas at the same street line put the mirror point at that line, -22.1 m, outside the house; true for mirror echoes only.
+P1.1.20 | ok | recheck: 20 m, same geometry, -22.1 m.
+P1.2.1 | ok | recheck: 20 m, my sum: 0.1 m x 6 m taper length over (1.13 m)^2 gives -6.6 dB against -7.8; the end face exists only where the side wall stops free, not where it butts into the outer wall.
+P1.4.1 | ok | recheck: 20 m, 37.47 - 37.1 = 0.37 m behind the far wall; first copy 3.4 m in front of the face.
+P1.4.2 | ok | recheck: 20 m, lambda/(8 pi R): -48.5 and -75.4 dB.
+P1.4.8 | weaker | recheck: 20 m, 41 to 56 m folds to 0.2 to 15.2 m depth, but a street wall can be behind us: 3.3 to 18.5 m from the radar in any direction also folds onto the rooms by the back lobe, with no house to pass.
+P1.6.2 | ok | recheck: 20 m, 4 x 15 x sin 20 / 0.094 = 219.
+P1.6.3 | ok | recheck: 20 m, 0.094 x 27 / (2 x 2) = 63 cm; over 5.5 m, 23 cm.
+P1.6.7 | ok | recheck: 20 m, 1312 x half the sector in radians: 465 at 40.6 degrees, 1292 at 113.
+P1.6.8 | ok | recheck: 20 m, 4 x 465 = 1860, 0.45 of 4120.
+P1.6.11 | weaker | recheck: 20 m, 160000 x log2(7) x 0.484 = 217,000 bits, but the question asks bits per second and no time is given, and the 8 dB a number is not shown from 20 m; make it test.
+P1.6.19 | ok | recheck: 20 m, lambda R / (2 x 20 m): 6.3 and 4.2 cm.
+P1.1.16 | ok | recheck: 20 m, 10 cm: 2 x 5.8 + 1.2 = 12.8 dB; thick 17.5; both now stated.
+P1.4.8 | ok | recheck: 20 m, 22.1 - 18.74 = 3.4 and 37.1 - 18.74 = 18.4 m; behind-the-radar fold now stated.
+P1.6.11 | ok | recheck: 20 m, test is right; 217,000 bits a side only if 8 dB holds.
+
+## Fox's audit rows (Otter, 04:38)
+P1.4.10 | ok | recheck: 20 m, bar strip focused -13.5 dB holds with a 10 times finer step; 24 to 25 dB at one place as printed (focused figure is for 27 m).
+P1.8.16 | ok | recheck: 20 m, -24 to -47 dB matches my aimed medians; block figures as rerun by Gecko and Mole; test is right.
+P1.1.9 | weaker | recheck: 20 m, the -24 dB focused comes from 5 mm points across a 1.9 cm strip; at 0.5 mm it is -22 dB (my rerun). Say about -22.
+P1.2.4 | ok | recheck: 20 m, 0.7 x 28 / 27 = 0.73 m.
+P1.2.15 | weaker | recheck: 20 m, the -32 and -39 dB are from my edge loss model, which the trace did not bear out (aimed garden copies are -28 to -27 dB west and front); 2.08 m and 0.45 m are right. Drop the two levels; test stays.
+P1.8.2 | ok | recheck: 20 m, villa file gaps 2.49 west, 2.08 east.
+P1.8.7 | ok | recheck: 20 m, a neighbour at 4.15 to 5.65 m is inside the 20 m; test is right.
+P1.2.11 | ok | recheck: 20 m, reran fox_materials.py: gypsum pair 2.1 dB once, echo -5.8 dB; "a 10 cm wall differs less" carries no number.
