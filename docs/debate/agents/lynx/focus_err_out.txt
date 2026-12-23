@@ -1,0 +1,12 @@
+1.6-4.8 GHz, walk 4 m:
+  white  0 mm: seen 17.9 true 17.9 wall  -7.6 |  2 mm: seen 16.6 true 16.6 wall  -7.8 |  5 mm: seen 14.2 true 13.9 wall  -9.2 | 10 mm: seen  9.7 true 10.0 wall -12.9 | 20 mm: seen  2.9 true  3.8 wall -18.1
+  slow   0 mm: seen 17.9 true 17.9 wall  -7.6 |  2 mm: seen 17.8 true 17.8 wall  -7.5 |  5 mm: seen 17.4 true 17.4 wall  -7.7 | 10 mm: seen 13.9 true 13.8 wall  -9.3 | 20 mm: seen  5.1 true  5.1 wall -13.9
+1.6-4.8 GHz, walk 8 m:
+  white  0 mm: seen 38.3 true 38.3 wall -13.9 |  2 mm: seen 22.7 true 22.9 wall -14.1 |  5 mm: seen 18.2 true 18.1 wall -15.7 | 10 mm: seen  9.8 true  9.8 wall -18.8 | 20 mm: seen  2.1 true  2.9 wall -25.5
+  slow   0 mm: seen 38.3 true 38.3 wall -13.9 |  2 mm: seen 30.3 true 30.3 wall -14.0 |  5 mm: seen 23.6 true 23.6 wall -13.9 | 10 mm: seen 14.3 true 14.3 wall -15.1 | 20 mm: seen  6.4 true  6.4 wall -17.5
+0.5-1.5 GHz, walk 4 m:
+  white  0 mm: seen  5.6 true  6.0 wall  -1.5 |  2 mm: seen  5.6 true  6.0 wall  -1.5 |  5 mm: seen  5.5 true  5.9 wall  -1.7 | 10 mm: seen  5.3 true  5.7 wall  -2.2 | 20 mm: seen  5.1 true  5.3 wall  -4.2
+  slow   0 mm: seen  5.6 true  6.0 wall  -1.5 |  2 mm: seen  5.6 true  6.0 wall  -1.5 |  5 mm: seen  5.5 true  5.9 wall  -1.5 | 10 mm: seen  5.6 true  5.9 wall  -1.7 | 20 mm: seen  5.6 true  5.8 wall  -2.2
+0.5-1.5 GHz, walk 8 m:
+  white  0 mm: seen 21.4 true 21.3 wall  -8.9 |  2 mm: seen 21.5 true 21.4 wall  -8.9 |  5 mm: seen 20.0 true 19.9 wall  -8.9 | 10 mm: seen 19.3 true 19.1 wall  -9.5 | 20 mm: seen 16.4 true 16.2 wall -12.1
+  slow   0 mm: seen 21.4 true 21.3 wall  -8.9 |  2 mm: seen 21.4 true 21.4 wall  -8.9 |  5 mm: seen 24.2 true 23.9 wall  -9.1 | 10 mm: seen 16.7 true 16.3 wall  -9.4 | 20 mm: seen 10.2 true 10.1 wall -10.1

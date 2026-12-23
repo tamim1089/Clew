@@ -136,7 +136,7 @@ P10.1.16 | solved | 40 of 40 villas passing shows only that at least 92.8 % of s
 P10.1.19 | solved | Antenna position errors of 2 to 20 mm keep walls at 0.64 to 0.77 shown at 20 % wrong (simulated, G502). | sim/lab/proof_poserr.py
 P10.2.6 | solved | At 50 % wrong the same scan shows 0.80, at 20 % wrong 0.76, at 1 % 0.19; print the wrong share beside it (simulated). | sim/lab/proof_poserr.py
 P10.2.10 | solved | Walls moved 2.5 m score 0.00 at Crane's frozen limit, so long lines do not hit by chance there (simulated). | sim/lab/proof_q8_verdict.py
-P10.2.17 | solved | 360 doorways per door state would show 99.2 % only if doorways fail independently; a within villa correlation of 0.026 already breaks it (calculated). | sim/lab/proof_stats.py
+| P10.2.17 | solved | G501 to G540 have 249 open inner doorways, but 249 with no miss would show only 98.8 % at 95 % confidence; 99 % needs about 298 independent ones, and doors bunch by villa (calculated). The five scanned villas have only 22. | sim/lab/otter_fix.py (docs/debate/agents/otter/fix_out.txt) |
 P10.2.18 | solved | 99 % of people needs 299 independent people with no miss, 473 with one (calculated). | sim/lab/proof_stats.py
 P10.2.20 | solved | One frozen limit spreads 0.64 to 0.98 shown across halves of one house; quote a range with every number (simulated). | sim/lab/proof_controls.py
 P10.3.2 | solved | Walls of G503 and of G501 used as the truth for G502's scan: 0.00 shown (simulated). | sim/lab/proof_controls.py
@@ -187,7 +187,7 @@ P10.6.20 | test | Next measurement: the one block wall, with its predictions wri
 P10.7.13 | solved | Keep the card for traces: the Q8 verdict, the controls and the statistics all run on the laptop in under a minute each. | sim/lab/proof_q8_verdict.py
 P10.7.14 | solved | A one place trace shows the marks and the ray count before a long run; the 1 m files would have failed that check. | sim/lab/proof_scan_check.py
 P10.7.16 | solved | Before a long run: run the mark check on a one place trace; it now reads every file kind. | sim/lab/proof_scan_check.py
-P10.7.20 | solved | 40 villas need about 37 card hours at today's speed (team figure on the problems page). | docs/debate/problems/p10.txt
+| P10.7.20 | test | 40 villas of 4 sides take about 5 card hours at 2 minutes a side with the fast program, or 56 hours at 21 minutes a side as the slowest aimed scans took (calculated from measured times). Time one villa with the chosen setting. | docs/debate/mass/LEVERS.md, sim/lab/otter_fix.py (docs/debate/agents/otter/fix_out.txt) |
 P10.8.1 | solved | Three cores shared by all helpers; each of my runs used one core at low priority and stayed under 60 s. | docs/debate/agents/BRIEF.md
 P10.8.3 | solved | Disk at 20:53 had 1.6 GB free of 469 GB (df). | docs/debate/agents/proof/paper.md
 P10.8.8 | open | The repository holds one commit; a file lost or overwritten tonight cannot be brought back. | docs/handover/parts/history_before_2026-12-22.md

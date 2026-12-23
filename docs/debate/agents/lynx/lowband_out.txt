@@ -1,0 +1,7 @@
+A full 0.5-1.5: 1002 MHz left of 1000; cut: width 22 cm, false -31 dB; filled: width 22 cm, false -31 dB; 40 echoes cut: worst error -311 dB under strongest; 40 echoes filled: worst error -161 dB under strongest
+B no air, satnav, 1.4 ban: 700 MHz left of 1000; cut: width 19 cm, false -5 dB; filled: width 22 cm, false -31 dB; 40 echoes cut: worst error -7 dB under strongest; 40 echoes filled: worst error -19 dB under strongest
+C drone: nothing sent 0.96-1.427: 538 MHz left of 1000; cut: width 42 cm, false -22 dB; filled: width 22 cm, false -31 dB; 40 echoes cut: worst error -5 dB under strongest; 40 echoes filled: worst error -14 dB under strongest
+D also no phones 0.7-0.96, 1.427-1.5: 368 MHz left of 1000; cut: width 13 cm, false -1 dB; filled: width 22 cm, false -32 dB; 40 echoes cut: worst error -3 dB under strongest; 40 echoes filled: worst error -4 dB under strongest
+E TV also out: 1.24-1.4 only: 162 MHz left of 1000; cut: width 92 cm, false -13 dB; filled: width 25 cm, false -36 dB; 40 echoes cut: worst error -4 dB under strongest; 40 echoes filled: worst error -2 dB under strongest
+F full 1.6-2.4: 802 MHz left of 800; cut: width 27 cm, false -31 dB; filled: width 27 cm, false -31 dB; 40 echoes cut: worst error -311 dB under strongest; 40 echoes filled: worst error -161 dB under strongest
+G 1.6-2.4, phones out: 278 MHz left of 800; cut: width 20 cm, false -4 dB; filled: width 27 cm, false -32 dB; 40 echoes cut: worst error -3 dB under strongest; 40 echoes filled: worst error -6 dB under strongest

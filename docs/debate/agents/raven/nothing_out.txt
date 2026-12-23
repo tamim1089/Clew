@@ -1,0 +1,38 @@
+== G503: nothing there 10.0 m; antenna heights [2.77, 3.27] / [2.77, 3.27]; house depth 10.8 m
+  2.1 m side front: x 7.0 to 9.1, depth y 6.1 to 6.1, +7 dB over limit | 
+  1.4 m side back: x 11.1 to 12.4, depth y 7.4 to 7.4, +3 dB over limit | double bounce: garden wall and inner wall [front] 14/14
+  1.2 m side back: x 9.0 to 10.2, depth y 5.4 to 5.4, +9 dB over limit | 
+  1.2 m side front: x 11.2 to 12.3, depth y 3.3 to 3.3, +4 dB over limit | stairs [flight] 12/12
+  1.0 m side back: x 7.3 to 8.3, depth y 7.2 to 7.3, +0 dB over limit | just past a wall end [g_x_bath0b] 5/10
+  0.9 m side front: x 13.4 to 14.2, depth y 6.1 to 6.1, +8 dB over limit | 
+  0.8 m side front: x 11.5 to 12.2, depth y 2.8 to 2.8, +1 dB over limit | stairs [flight] 8/8; double bounce: garden wall and inner wall [back] 8/8
+  0.6 m side back: x 1.9 to 2.4, depth y 7.7 to 7.7, +7 dB over limit | 
+  0.3 m side back: x 2.9 to 3.1, depth y 7.7 to 7.7, +1 dB over limit | 
+  0.2 m side front: x 6.5 to 6.6, depth y 6.1 to 6.1, +9 dB over limit | 
+  0.1 m side back: x 1.3 to 1.3, depth y 7.7 to 7.7, +4 dB over limit | 
+  0.1 m side front: x 10.2 to 10.2, depth y 6.1 to 6.1, +4 dB over limit | crossing wall (runs in depth) [g_y_back0] 1/1
+  0.1 m side front: x 11.0 to 11.0, depth y 6.1 to 6.1, +2 dB over limit | crossing wall (runs in depth) [f_y_back1] 1/1
+== G501: nothing there 4.1 m; antenna heights [3.07, 3.57] / [3.07, 3.57]; house depth 12.1 m
+  1.7 m side front: x 7.5 to 9.1, depth y 3.6 to 3.6, +2 dB over limit | double bounce: two inner walls [back] 17/17; stairs [flight] 16/17
+  1.4 m side front: x 7.8 to 9.1, depth y 4.1 to 4.1, +1 dB over limit | stairs [flight] 14/14; double bounce: two inner walls [back] 14/14
+  1.0 m side back+front: x 8.4 to 9.3, depth y 10.1 to 10.4, +7 dB over limit | double bounce: face and inner wall [front] 10/10; wardrobe or other furniture [bed_up_2] 7/10
+== G504: nothing there 0.8 m; antenna heights [3.14, 3.64] / [3.14, 3.64]; house depth 12.1 m
+  0.8 m side back: x 5.0 to 5.7, depth y 0.8 to 0.8, +2 dB over limit | wardrobe or other furniture [wardrobe_up] 8/8
+== all three, 14.9 m (a metre can have several) | nothing named: 4.7 m
+  stairs: 5.0 m, chance 2.9 m
+  double bounce: garden wall and inner wall: 3.4 m, chance 2.5 m
+  double bounce: two inner walls: 3.3 m, chance 1.8 m
+  crossing wall (runs in depth): 1.9 m, chance 1.9 m
+  wardrobe or other furniture: 1.5 m, chance 1.6 m
+  double bounce: face and inner wall: 1.0 m, chance 0.8 m
+  metal item: 0.6 m, chance 2.1 m
+  just past a wall end: 0.5 m, chance 0.3 m
+  end of a crossing wall: 0.2 m, chance 0.3 m
+  slab edge: 0.0 m, chance 0.5 m
+  floor and wall corner: 0.0 m, chance 1.4 m
+== nearest wall along the lane, from the drawing side (+ = line lies farther from that man than the wall)
+  0.30 to 0.50 m too deep: 7.0 m, chance 0.7 m | G503 f_x_hall1 doorway lane 3.4, G503 f_x_bath2b 1.4, G503 f_x_hall1 1.2, G503 f_x_closet1 0.6, G503 f_x_closet1 doorway lane 0.4
+  0.50 to 0.80 m too deep: 0.0 m, chance 0.7 m | 
+  0.30 to 0.50 m too shallow: 0.0 m, chance 0.8 m | 
+  0.50 to 0.80 m too shallow: 0.9 m, chance 0.6 m | G503 f_x_closet0 0.9
+  farther than 0.8 m from any wall along the lane: 6.9 m, chance 9.0 m; within 0.3 m (wall of a doorway or another floor): 0.1 m

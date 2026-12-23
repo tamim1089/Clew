@@ -1,0 +1,9 @@
+MEASURED by others. Upright (V-V) against sideways (H-H) through walls. One wall, one way, straight on.
+1. Zhekov, Nazneen, Franek, Pedersen, IEEE AWPL 17(12) 2018. https://vbn.aau.dk/ws/files/287592036/mat_attenuation_VBN.pdf  (PDF page 4, Fig. 3a; text page 3)
+   Cavity concrete block 21.2 cm, two large holes, 0.4 to 2.7 GHz, anechoic. Core direction not stated (upright assumed). Block length and height not stated.
+   GHz: upright / sideways dB, READ FROM THE CURVE, about +-1 dB:  0.5: 3.5/5.5  0.8: 15.5/6  1.0: 12.5/14  1.1: 14/20  1.6: 13/10.5  2.0: 14/23  2.4: 14/12  2.7: 28.5/14
+   Band mean stated in the text: 13.16 upright, 12.37 sideways. Solid concrete block 9.9 cm: 4.32 / 4.36.
+2. NIST IR 6055 (Stone 1997), https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6055.pdf , printed page 14: upright field only (V-V). Block 395 x 194 x 192 mm, page 37. No sideways number.
+3. Wallace, Mehmood, Jensen, https://par.nsf.gov/servlets/purl/10112166 : 4 to 40 GHz, upright only (from search summary).
+4. Hollow clay brick, IEEE TAP 2018: search summary says loss depends on hole direction against the field; page behind a bot check, not read.
+5. Dogaru/Le ARL-TR-5205: download refused (403), not read. Muqaibel 2005: not read.

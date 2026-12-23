@@ -10,7 +10,7 @@ while true; do
     grep -qxF "$t $line" "$W/said.txt" && continue
     if [[ $line == home:\ G* ]]; then
       job=${line#home: }; job=${job%,*}; set -- $job; tag=""
-      for w in "${@:3}"; do case $w in noin|low|drone|seed43|rays16m|over|over2) tag+="_$w";; *) tag+="_v_$w";; esac; done
+      for w in "${@:3}"; do case $w in noin|lf|low|drone|seed43|rays16m|over|over2|z[0-9][0-9]_[0-9][0-9]) tag+="_$w";; *) tag+="_v_$w";; esac; done
       n="raw_hollow_$1_$2_far20_pole_back10$tag.npz"
       if [ ! -s "results/neon/$n" ]; then
         [ "$(df --output=avail -k results | tail -1)" -lt 400000 ] && { echo "$(date +%T) NOT FETCHED, disk under 0.4 GB: $n"; echo "$t $line" >> "$W/said.txt"; continue; }
@@ -18,7 +18,7 @@ while true; do
       fi
       echo "$(date +%T) home: $n"
     else
-      case $line in *strength*) get /content/clew/results/neon/wolf_people/strength.txt results/neon/wolf_people/strength.txt;; *seal_card*) get /content/clew/results/neon/seal_card.txt results/neon/seal_card.txt;; esac
+      case $line in *wolf_height_cat*) get /content/clew/results/neon/wolf_people/height_cat.txt results/neon/wolf_people/height_cat.txt;; *wolf_low*) get /content/clew/results/neon/wolf_people/low.txt results/neon/wolf_people/low.txt;; *wolf_exact*) get /content/clew/results/neon/wolf_people/exact.txt results/neon/wolf_people/exact.txt;; *lynx_window*) get /content/clew/log/alone.txt results/neon/lynx_window.txt;; *strength*) get /content/clew/results/neon/wolf_people/strength.txt results/neon/wolf_people/strength.txt;; *seal_card*) get /content/clew/results/neon/seal_card.txt results/neon/seal_card.txt;; esac
       echo "$(date +%T) on the card: $line"
     fi
     echo "$t $line" >> "$W/said.txt"

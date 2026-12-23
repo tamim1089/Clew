@@ -1,0 +1,30 @@
+Low band 0.5-1.5 GHz: law, gaps, 1.6-2.4, antenna. Lynx, 2026-12-23 12:25. Sources read today; numbers are calculated unless marked source.
+
+1. LAW
+US, 47 CFR 15.510 (https://www.law.cornell.edu/cfr/text/47/15.510), source:
+  (a) through-wall imaging bandwidth "must be below 960 MHz", or centre and peak "between 1990 MHz and 10600 MHz".
+  (b) "limited to through-wall imaging systems operated by law enforcement, emergency rescue or firefighting organizations".
+  Below 960 MHz: emissions at or below 960 MHz "shall not exceed the emission levels in 15.209" (200 uV/m at 3 m, = -49.2 dBm EIRP in the 120 kHz detector, calculated); 960-1610 MHz -65.3 dBm/MHz.
+UAE, TDRA UWB and SRD rules v5.0 (https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/UWB-and-SRD-Regulations-50.ashx), source:
+  4.5 "Ground Penetration Radars (GPR) / Wall Penetration Radars (WPR) imaging systems shall comply with the most recent version of EN 302 066." The table there limits "undesired emissions" (-60 dBm/MHz 230-1000 MHz, -65 at 1000-1600). That class is for a radar at the wall, not one 20 m off.
+UAE, National Frequency Plan 2024 (https://tdra.gov.ae/-/media/About/regulations-and-ruling/Regulations/Spectrum-and-Radiation/National-Frequency-Plan-2024-En.ashx), source:
+  470-694 broadcasting; 614-960 IMT mobile (UAE 15); 960-1164 aeronautical; 1164-1300 satellite navigation and radar; 1300-1400 radar, aeronautical, mobile; 1427-1518 IMT.
+  UAE 4: "all emissions are prohibited in ... 1 400 - 1 427 MHz".
+  Same page: "Aircraft transmissions are prohibited in the following bands: ... 960 - 1 400 MHz ... 1 518 - 1 660.5 MHz". A drone sender falls under this unless TDRA says otherwise.
+Result: no slice of 0.5-1.5 GHz is free for a radar 20 m away. All of it needs TDRA temporary authorization.
+
+2. CUTS AND FILLING (sim/lab/lynx_lowband.py, lowband_out.txt; made-up scene, 40 echoes over 30 dB, 20 draws; not the traced file, which was not home at 12:24)
+  case                                  left MHz  width filled  false peak filled  40-echo worst error filled
+  A full                                1000      22 cm         -31 dB             0
+  B out 0.96-1.24, 1.4-1.427            700       22 cm         -31 dB             -19 dB
+  C drone: out 0.96-1.427               538       22 cm         -31 dB             -14 dB
+  D also phones 0.7-0.96, 1.427-1.5     368       22 cm         -32 dB             -4 dB (junk)
+  E only 1.24-1.4                       162       25 cm         -36 dB             -2 dB (junk)
+  Width and false peak are for ONE echo, where filling is perfect by construction; judge by the last column.
+  When the file is home: python3 sim/lab/lynx_lowband.py <file> (B, C, D on its own echoes).
+
+3. 1.6-2.4 GHz ALONE (claude_two_walls.py, calculated): both walls there and back 42.5/32.9/45.6/42.3 dB (G501-G504), so 45 dB holds for G503 only as the worst. Against 0.5-1.5 the inner wall seen from the street is 26/12/25/19 dB weaker. Depth with the whole band 27 cm. Phones out leaves 278 MHz and filling fails (-6 dB). So no: not without the mobile bands too.
+
+4. ANTENNA
+  WA5VJB 400-1000 MHz PCB log periodic (https://www.wa5vjb.com/pcb-pdfs/LogPerio400.pdf): antenna factor 18.2 dB/m at 500 MHz (source) = 6.0 dBi (calculated); return loss plot good from 418 MHz to about 1 GHz. Sheet gives no size or weight. Price 38-53 USD (source, https://www.wa5vjb.com/products1.html). Covers the 0.5-0.96 part only.
+  Antenna Experts LP-400-6000 (https://www.antennaexperts.co/product/LP-400-6000-Datasheet.pdf): 650 x 380 mm, 4.5 kg, 8 dBi typical (source). A man can carry it; heavy for a small drone.

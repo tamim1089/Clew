@@ -1,0 +1,8 @@
+Calculated lossless energy E 0.9 1.0000000000000002
+Calculated lossless energy E 3.2 0.9999999999999974
+Calculated two walls round trip dB E 0.5 1.5 centre / median / energy [27.02 23.31 20.22]
+Calculated two walls round trip dB E 1.6 4.8 centre / median / energy [64.83 44.11 30.51]
+Calculated lossless energy H 0.9 0.9999999999999988
+Calculated lossless energy H 3.2 1.0000000000000004
+Calculated two walls round trip dB H 0.5 1.5 centre / median / energy [16.   23.52 15.51]
+Calculated two walls round trip dB H 1.6 4.8 centre / median / energy [47.12 45.95 29.34]

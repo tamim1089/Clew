@@ -1,75 +1,30 @@
-# Lynx: can the wall echo, fitted every frame, remove the radio's common flicker? Calculated, toy paths, 2400-2483.5 MHz.
-# H(f,t) = leak + wall + still clutter + person(t); radio gain g(t)=(1+a)(e^{j phi}) common to all paths.
+"""The house front as the ruler (levers 102, 103): each stop's inner-wall data is divided by the phase of that stop's front echo, so the depth error cancels and the place in depth is not needed.
+What is left is the front's own shape. Same 1D mirror-wall sum as sim/lab/lynx_focus_err.py; inner wall 29 m with 1 m doorway, front 25 m. Calculated.
+"per tone": divide tone by tone. "one length": one depth per stop, the middle over the tones.
+  python3 sim/lab/lynx_ruler.py"""
 import numpy as np
-rng = np.random.default_rng(1)
-f = np.linspace(2.402e9, 2.481e9, 40); c = 3e8
-fs = 4.0; N = 480; t = np.arange(N)/fs
-def path(d): return np.exp(-2j*np.pi*f*2*d/c)
-leak = 10**(-30/20)*path(0.08); wall = 10**(-54/20)*path(1.0); back = 10**(-70/20)*path(4.6)
-static = leak + wall + back
-def flicker(level_dbc):           # phase noise, 1/f, level_dbc at 1 Hz (rad^2/Hz, one sided)
-    fr = np.fft.rfftfreq(N, 1/fs); S = np.zeros_like(fr); S[1:] = 10**(level_dbc/10)/fr[1:]
-    z = (rng.standard_normal(len(fr)) + 1j*rng.standard_normal(len(fr)))*np.sqrt(S*fs*N/4)
-    return np.fft.irfft(z, N)
-def band(x):                      # keep 0.15 to 0.6 Hz (breathing)
-    X = np.fft.fft(x, axis=0); fr = np.abs(np.fft.fftfreq(N, 1/fs)); X[(fr < 0.15) | (fr > 0.6)] = 0
-    return np.fft.ifft(X, axis=0)
-def clean(H, K):                  # per frame: fit complex gain (K=1) or gain+delay slope (K=2) against the mean echo
-    H0 = H.mean(0); B = [H0]
-    if K >= 2: B.append(H0*(f - f.mean())/(f.max()-f.min()))
-    if K >= 3: B += [wall*(f - f.mean())/(f.max()-f.min()), leak]
-    B = np.array(B).T; Q, _ = np.linalg.qr(B)
-    return (H - H0) - (H - H0) @ Q.conj() @ Q.T
-def rms(x): return np.sqrt(np.mean(np.abs(x)**2))
-def run(dper, K, common=True, slope=0.0, sway=0.0, theta=0.0):
-    out = []
-    for trial in range(20):
-        br = 0.004*np.sin(2*np.pi*0.28*t + rng.uniform(0, 6.28))     # 4 mm chest
-        sw = sway*band(rng.standard_normal(N)).real/rms(band(rng.standard_normal(N)).real) if sway else 0*t
-        phi = flicker(-100); a = flicker(-100); phi2 = flicker(-100)
-        g = 1 + a[:, None] + 1j*phi[:, None] + 1j*slope*phi2[:, None]*((f-f.mean())/(f.max()-f.min()))[None, :]
-        pa = 10**(-90/20)     # person echo
-        P = pa*np.exp(-2j*np.pi*f*2*(dper + br[:, None] - sw[:, None]*np.cos(theta))/c)
-        W = wall*np.exp(4j*np.pi*f*sw[:, None]/c); B_ = back*np.exp(4j*np.pi*f*sw[:, None]/c)
-        noise = g*(leak + W + B_ + P) - (leak + W + B_ + P)          # only the radio fault
-        sig = P
-        clean_noise = clean((leak + W + B_) + noise, K) if K else (leak+W+B_+noise) - (leak+W+B_+noise).mean(0)
-        clean_sig = clean(static + sig, K) if K else sig - sig.mean(0)
-        raw_noise = noise + (W + B_ - wall - back)
-        out.append((rms(band(raw_noise)), rms(band(clean_noise)), rms(band(sig-sig.mean(0))), rms(band(clean_sig))))
-    m = np.mean(out, 0)
-    return 20*np.log10(m[0]/m[1]), 20*np.log10(m[3]/m[2])
-for d in (2.0, 3.0, 5.0):
-    print(f"person at {d} m")
-    for label, kw in [("common gain noise only", {}), ("noise with 10 % tilt across the band", {"slope": 0.1}),
-                      ("antenna sway 0.1 mm, person 30 deg off", {"sway": 1e-4, "theta": np.pi/6}),
-                      ("antenna sway 1 mm, person 30 deg off", {"sway": 1e-3, "theta": np.pi/6})]:
-        for K in (1, 2, 3):
-            r, s = run(d, K, **kw)
-            print(f"  {label:42s} K={K}: fault removed {r:6.1f} dB, person kept {s:6.1f} dB")
-
-# many still reflectors seen at different angles: sway is then not one common factor
-print("with 20 still reflectors (2 to 8 m, -65 to -85 dB, angles up to 60 deg), sway 0.1 mm")
-for K in (1, 2, 3):
-    res = []
-    for trial in range(20):
-        ds = rng.uniform(2, 8, 20); th = rng.uniform(0, np.pi/3, 20); am = 10**(-rng.uniform(65, 85, 20)/20)
-        x = band(rng.standard_normal(N)).real; sw = 1e-4*x/rms(x)
-        M = wall*np.exp(4j*np.pi*f*sw[:, None]/c) + leak
-        for d_, th_, a_ in zip(ds, th, am): M = M + a_*path(d_)*np.exp(4j*np.pi*f*np.cos(th_)*sw[:, None]/c)
-        br = 0.004*np.sin(2*np.pi*0.28*t); P = 10**(-90/20)*np.exp(-4j*np.pi*f*(3.0 + br[:, None])/c)
-        H0 = M.mean(0)
-        raw = rms(band(M - H0)); left = rms(band(clean(M, K)))
-        sig = rms(band(clean(M + P, K) - clean(M, K))); res.append((raw, left, sig))
-    r, l, s = np.mean(res, 0)
-    print(f"  K={K}: sway fault removed {20*np.log10(r/l):5.1f} dB; what is left vs the person echo {20*np.log10(l/s):5.1f} dB")
-
-# receiver beside a 25 mW e.i.r.p. sender (calculated)
-print("overload budget")
-eirp, G = 14.0, 6.0; pc = eirp - G
-for iso in (15, 25, 35, 55):
-    leak_dbm = pc - iso; FS = leak_dbm + 6            # gain set so the leak sits 6 dB under full scale
-    for bits in (10.5, 14):
-        dens = FS - (6.02*bits + 1.76) - 10*np.log10(20e6)
-        nf = 10*np.log10(10**((dens + 174)/10) + 10**(6/10))
-        print(f"  isolation {iso} dB: leak {leak_dbm:5.1f} dBm, {bits} effective bits at 20 MS/s: noise figure {nf:4.1f} dB")
+C = .299792458; dx = .02; xw = np.arange(-6, 6, dx); door = np.abs(xw) < .5
+def tukey(u): a = np.abs(u) * 2; return np.where(a > 1, 0, np.where(a < .5, 1, .5 + .5 * np.cos(2 * np.pi * (a - .5))))
+def echo(F, xa, R, z, a): return np.array([(np.exp(-2j * np.pi * f / C * ((xa[:, None] - xw[None, :]) ** 2 / R + 2 * z[None, :])) * a[None, :]).sum(1) * dx / np.sqrt(C / f * R / 2) for f in F])
+win = lambda c: np.abs(xw - c) < .6
+rng = np.random.default_rng(1); ripple = np.convolve(rng.standard_normal(len(xw) + 49), np.ones(50) / 50, "valid"); ripple *= .003 / ripple.std()
+FRONT = {"flat": (0 * xw, np.ones_like(xw)), "plaster 3 mm uneven": (ripple, np.ones_like(xw)),
+         "2 windows 15 cm deep": (np.where(win(-2.4) | win(2.1), .15, 0.), np.where(win(-2.4) | win(2.1), .4, 1.)),
+         "window right before the door": (np.where(win(0.), .15, 0.), np.where(win(0.), .4, 1.))}
+for name, F in (("1.6-4.8", np.linspace(1.6, 4.8, 33)), ("0.5-1.5", np.linspace(.5, 1.5, 33))):
+    for L in (4., 8.):
+        xa = np.arange(-L / 2, L / 2 + 1e-9, .1); w = tukey(xa / L); w /= w.sum()
+        back = lambda x0: np.exp(2j * np.pi * F[:, None] / C * xa[None, :] ** 2 / 29.)
+        S = {(x0, n): echo(F, xa + x0, 29., 0 * xw, m) * back(x0) for x0 in (0., 2.) for n, m in (("wall", np.ones_like(xw)), ("door", ~door * 1.))}
+        print(f"{name} GHz, walk {L:.0f} m:")
+        for front, (z, a) in FRONT.items():
+            line = []
+            for how in ("per tone", "one length"):
+                v = {}
+                for (x0, n), s in S.items():
+                    r = echo(F, xa + x0, 25., z, a) / echo(F, xa + x0, 25., 0 * xw, np.ones_like(xw)); ph = np.angle(r)
+                    if how == "one length": ph = 2 * np.pi * F[:, None] / C * np.median(ph / (2 * np.pi * F[:, None] / C), 0)[None, :]
+                    v[x0, n] = np.abs((s * np.exp(-1j * ph) * w).sum(1).mean())
+                db = lambda p, q: 20 * np.log10(p / q)
+                line.append(f"{how}: seen {db(v[2., 'door'], v[0., 'door']):5.1f}, true {db(v[0., 'wall'], v[0., 'door']):5.1f} dB")
+            print(f"  {front:30s} " + " | ".join(line))

@@ -1,0 +1,15 @@
+GHz                                 [0.6  0.8  1.   1.25 1.5 ] | 0.5-1.5 power mean
+Stone measured (his curve), dB      [ -9.3 -11.  -11.5 -11.1 -10.9] | -10.6
+eps 5, tan .03               gate   [-11.   -9.9  -9.1  -8.7  -8.9]
+                             1 tone [ -3.3  -2.9 -14.   -3.4  -5.8] | -4.2  (tones from -14.0 to -1.3)
+eps 5, tan .08               gate   [-12.9 -11.9 -11.2 -10.9 -11.2]
+                             1 tone [ -4.2  -5.  -17.6  -7.1  -7.9] | -6.3  (tones from -24.9 to -3.3)
+eps 6, tan .10               gate   [-14.1 -13.  -12.3 -12.  -12.2]
+                             1 tone [ -4.7  -8.8 -15.4  -8.6  -7. ] | -7.5  (tones from -26.9 to -4.2)
+ITU concrete (conductivity)  gate   [-15.8 -14.8 -14.2 -13.9 -14.2]
+                             1 tone [ -6.1  -9.2 -19.2 -11.5  -9.5] | -9.3  (tones from -21.7 to -5.4)
+Stone one wall, mean: 10.6 dB in 0.5-1.5 GHz; 14.0 dB in 1.6-2.0 and 3.0-4.8 GHz (2 to 3 GHz not measured)
+G501: our solver bnd 6.1 (gated 12.1), out 5.6 (gated 11.1): both walls there and back 23 dB, read with his gate 46 dB | Stone's numbers 43 dB low band, 56 dB high band | low band saves 14 dB if Stone holds
+G502: our solver bnd 5.5 (gated 10.8), out 6.2 (gated 11.8): both walls there and back 24 dB, read with his gate 45 dB | Stone's numbers 43 dB low band, 56 dB high band | low band saves 14 dB if Stone holds
+G503: our solver bnd 7.7 (gated 13.6), out 6.3 (gated 11.6): both walls there and back 28 dB, read with his gate 50 dB | Stone's numbers 43 dB low band, 56 dB high band | low band saves 14 dB if Stone holds
+G504: our solver bnd 6.6 (gated 11.8), out 6.6 (gated 12.0): both walls there and back 26 dB, read with his gate 48 dB | Stone's numbers 43 dB low band, 56 dB high band | low band saves 14 dB if Stone holds

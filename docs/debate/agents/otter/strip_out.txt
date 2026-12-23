@@ -1,0 +1,6 @@
+G501: 19.1 m of ground wall places; gap front 3.11, back 3.04 m | g+-0.40: hidden front 0.0, back 0.0, both sides 0.0 m | g and 2g +-0.40: hidden front 6.2, back 6.2, both sides 6.2 m
+G502: 14.5 m of ground wall places; gap front 1.82, back 3.54 m | g+-0.40: hidden front 0.0, back 6.2, both sides 0.0 m | g and 2g +-0.40: hidden front 0.0, back 6.2, both sides 0.0 m
+G503: 14.4 m of ground wall places; gap front 2.39, back 2.42 m | g+-0.40: hidden front 0.0, back 0.0, both sides 0.0 m | g and 2g +-0.40: hidden front 9.3, back 0.0, both sides 0.0 m
+G504: 24.5 m of ground wall places; gap front 3.70, back 2.03 m | g+-0.40: hidden front 0.0, back 3.2, both sides 0.0 m | g and 2g +-0.40: hidden front 4.5, back 14.5, both sides 0.0 m
+ALL g+-0.40 (with the first 1.2 m): front 0%, back 13%, hidden from both 0% = 0.0 of 72.5 m
+ALL g and 2g +-0.40 (with the first 1.2 m): front 28%, back 37%, hidden from both 9% = 6.2 of 72.5 m

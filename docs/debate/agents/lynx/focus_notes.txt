@@ -1,0 +1,24 @@
+Focusing and antenna position. Lynx, 2026-12-23 12:35. Calculated unless marked source. Pass, written first: best cheap method keeps the doorway 10 dB or more.
+
+(d) 1D mirror-wall sum, 29 m, 1 m doorway (sim/lab/lynx_focus_err.py, focus_err_out.txt). Doorway centre against wall 2 m beside, dB; error rms in depth.
+                    0 mm   2     5     10    20 mm
+  1.6-4.8, 4 m slow 17.9  17.8  17.4  13.9   5.1     shaking 17.9 16.6 14.2  9.7  2.9
+  1.6-4.8, 8 m slow 38.3  30.3  23.6  14.3   6.4     shaking 38.3 22.7 18.2  9.8  2.1
+  0.5-1.5, 4 m      5.6 at every error up to 20 mm (too short to make a hole, fails at 0 mm)
+  0.5-1.5, 8 m slow 21.4  21.4  24.2  16.7  10.2     shaking 21.4 21.5 20.0 19.3 16.4
+  So the need is about 10 mm (old band) or 20 mm (low band, 8 m), not 3 to 4 mm. Agrees with Gemini's 31 and 22 dB at zero error only roughly (38, 21).
+  Focusing also weakens the flat wall itself: 8 m keeps -14 dB (old) / -9 dB (low) of its unfocused level.
+  Real scan (Crane's focus, G503 low band file, sim/lab/lynx_focus_scan.py): only one door can be scored and it is shut, so nothing to conclude.
+
+(a) Front wall as ruler. Noise alone: phase spread gives lambda/(4 pi)/sqrt(2 SNR) per stop: 0.6 mm (low, SNR 29 dB), 1.3 mm (old, 12 dB); garden wall in low band about 0.1 mm. These SNRs rest on Gemini's 21 dB at 1 uW and 0.5 s, which I did not check.
+  A flat wall gives DEPTH only. Position along it and height stay unknown; a second parallel wall adds no new direction.
+  Dividing each stop by the front echo (sim/lab/lynx_ruler.py, ruler_out.txt), 8 m walk, old / low band:
+    flat front 38 / 21 dB; plaster 3 mm uneven 33 / 31; two windows 15 cm deep 15 / 12; a window right before the door 8 / 7 (fail).
+  The garden wall has no windows: try it as the ruler. Not tested.
+
+(b) Published. Kanz et al., UAV L-band radar, arXiv 2507.20792 (https://arxiv.org/abs/2507.20792): RTK plus IMU, "centimeter-level precision"; their own limit is lambda/10, about 2 cm at 1.2 GHz; their simulation shows images at 2, 5, 10 cm error. It does not focus on its own echoes. Li et al., hand-held 77 GHz, arXiv 2405.02023: errors above 0.5 mm spoil the image; tracking cameras are not enough; sub-mm motion capture costs over 40,000 USD. I found no stand-off through-wall radar that autofocused on its echoes with a stated mm error.
+
+(c) Helpers (source = seller page).
+  RTK: SparkFun ZED-F9P board, 259.95 USD, claims 10 mm 3D (https://www.sparkfun.com/sparkfun-gps-rtk2-board-zed-f9p-qwiic-gps-15136.html). Meets 20 mm, borderline for 10 mm, needs open sky; height usually worse than plan.
+  Laser range module: +-1 mm indoor, 0.05 to 1 s per reading, 129.95 AUD (https://core-electronics.com.au/infrared-laser-distance-sensor-50m-80m.html). Too slow for shaking, needs a spot on the wall at 25 m in sunlight (not checked).
+  Camera on the wall: not searched. By sum, one camera and a 20 cm tag at 20 m gives depth to about 6 cm (0.1 pixel on a 33 pixel tag): fails.

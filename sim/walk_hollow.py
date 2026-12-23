@@ -20,9 +20,9 @@ from e3_scene import write_ply, box_quads
 
 ROOT = V.ROOT
 DATA = os.environ.get("SCENE_DIR") or os.path.join(ROOT, "data", "oneside")      # processes that run side by side each need their own folder: they write the wall files again and again and would read each other's house
-F0, F1, NF = 1.6e9, 4.8e9, 401
+F0, F1, NF = *(float(x) * 1e9 for x in os.environ.get("BAND", "1.6,4.8").split(",")), 401      # BAND=0.5,1.5: the low band, which passes two block walls with 30 dB less loss (calculated, sim/lab/claude_two_walls.py)
 FREQS = np.linspace(F0, F1, NF)
-FC = 3.2e9
+FC = (F0 + F1) / 2
 C0 = 299792458.0
 PASSES = {"chest": (1.1, 1.5), "raised": (1.8, 2.2)}
 if os.environ.get("PASSES"):                      # e.g. PASSES="mast3:3.0,3.4;mast5:4.6,5.0" for a raised mount

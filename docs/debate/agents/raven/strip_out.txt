@@ -1,0 +1,44 @@
+G501: g 3.11 street, 3.04 back; ground wall 19.1 m
+  +-0.25 g and 2g: hidden from street 6.2 m, from back 6.2 m, from both 6.2 m
+  +-0.40 g and 2g: hidden from street 6.2 m, from back 6.2 m, from both 6.2 m
+  +-0.40 g only : hidden from street 0.0 m, from back 0.0 m, from both 0.0 m
+  street: 25.6 m drawn with the strip kept, wrong 17.3 m, of it at g or 2g 11.1 m, chance 1.5 m
+  back: 27.0 m drawn with the strip kept, wrong 15.4 m, of it at g or 2g 12.9 m, chance 0.6 m
+  marked maybe: 29.4 m
+  strip cut (today) : shown 0.320, wrong 0.393 of 19.1 m
+  strip kept        : shown 0.410, wrong 0.659 of 47.8 m
+  two-man rule      : shown 0.320, wrong 0.393 of 19.1 m
+G502: g 1.82 street, 3.54 back; ground wall 14.5 m
+  +-0.25 g and 2g: hidden from street 0.0 m, from back 3.1 m, from both 0.0 m
+  +-0.40 g and 2g: hidden from street 0.0 m, from back 3.1 m, from both 0.0 m
+  +-0.40 g only : hidden from street 0.0 m, from back 3.1 m, from both 0.0 m
+  street: 18.6 m drawn with the strip kept, wrong 10.9 m, of it at g or 2g 9.4 m, chance 2.4 m
+  back: 24.2 m drawn with the strip kept, wrong 11.4 m, of it at g or 2g 9.9 m, chance 0.4 m
+  marked maybe: 18.3 m
+  strip cut (today) : shown 0.565, wrong 0.182 of 16.5 m
+  strip kept        : shown 0.582, wrong 0.601 of 34.8 m
+  two-man rule      : shown 0.565, wrong 0.182 of 16.5 m
+G503: g 2.39 street, 2.42 back; ground wall 14.4 m
+  +-0.25 g and 2g: hidden from street 9.3 m, from back 0.0 m, from both 0.0 m
+  +-0.40 g and 2g: hidden from street 9.3 m, from back 0.0 m, from both 0.0 m
+  +-0.40 g only : hidden from street 0.0 m, from back 0.0 m, from both 0.0 m
+  street: 37.2 m drawn with the strip kept, wrong 24.7 m, of it at g or 2g 13.4 m, chance 2.1 m
+  back: 39.9 m drawn with the strip kept, wrong 24.9 m, of it at g or 2g 14.3 m, chance 2.2 m
+  marked maybe: 26.8 m
+  strip cut (today) : shown 0.451, wrong 0.471 of 41.2 m
+  strip kept        : shown 0.451, wrong 0.682 of 68.6 m
+  two-man rule      : shown 0.451, wrong 0.478 of 41.8 m
+G504: g 3.70 street, 2.03 back; ground wall 24.5 m
+  +-0.25 g and 2g: hidden from street 0.0 m, from back 11.3 m, from both 0.0 m
+  +-0.40 g and 2g: hidden from street 4.5 m, from back 11.3 m, from both 0.0 m
+  +-0.40 g only : hidden from street 0.0 m, from back 0.0 m, from both 0.0 m
+  street: 11.8 m drawn with the strip kept, wrong 8.6 m, of it at g or 2g 8.6 m, chance 0.0 m
+  back: 30.1 m drawn with the strip kept, wrong 16.6 m, of it at g or 2g 13.3 m, chance 4.3 m
+  marked maybe: 24.8 m
+  strip cut (today) : shown 0.262, wrong 0.229 of 14.4 m
+  strip kept        : shown 0.340, wrong 0.643 of 39.2 m
+  two-man rule      : shown 0.262, wrong 0.229 of 14.4 m
+all four, both men: wrong 129.8 m, at g or 2g 92.9 m, chance 13.5 m
+all four strip cut (today) : shown 0.380, wrong 0.364 of 91.2 m
+all four strip kept        : shown 0.431, wrong 0.653 of 190.4 m
+all four two-man rule      : shown 0.380, wrong 0.368 of 91.8 m

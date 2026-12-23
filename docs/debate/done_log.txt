@@ -11202,3 +11202,25 @@
 2026-12-23 11:44:37 P4.4.14 | solved by Crane, confirmed at 20 m by a second helper: Keep the 0.5 m sum: at the frozen limit, sums over 0.1, 0.3 and 0.5 m of walk give 0.37/0.28, 0.34/0.26 and 0.33/0.21 shown/wrong, so the longest has the fewest wrong lines (simulated, aimed G502 west
 2026-12-23 11:44:37 P4.4.11 | ruled out by Crane, confirmed at 20 m by a second helper: Summing over 0.5 m of walk is not what makes walls show: one place alone shows 0.37 against 0.33 for the 0.5 m sum, though with 0.28 wrong against 0.21 (simulated, aimed G502 west and front, 20 m, lim
 2026-12-23 11:44:37 P4.7.1 | solved by Crane, confirmed at 20 m by a second helper: From 20 m the view up is not steep, at most about 12 degrees (calculated: antennas 2.3 to 3.6 m, walls up to 7 m, 22 m or more away), and little upstairs wall is seen by any line: street alone 0.12, 0
+2026-12-23 12:21:59 -P1.6.9 | GEM1 judged by Otter: fox_pile1.py takes 8 dB gain, the simulator's G_RX is 6 dBi; rerun at 6
+2026-12-23 12:21:59 -P4.2.1 | GEM1 judged by Otter: otter_delay_out: 21.4 cm one passage, code removes 15.3; the 9 to 13 cm are line marks, not the block face
+2026-12-23 12:21:59 -P8.9.18 | GEM1 judged by Otter: LEVERS.md line 3 and 15: 248 s is the first house, start-up is 2.5 min per new machine
+2026-12-23 12:21:59 -P1.4.9 | GEM1 judged by Otter: 0.14 to 0.60 m is the direct path only; over the ground the parapet lands 1.34 (one leg) to 2.08 m deep from 2.3 m, past the 1.2 m strip
+2026-12-23 12:21:59 -P4.10.12 | GEM1 judged by Otter: NIGHT 11:03 gives back-side scores (0.21/0.24, 0.43/0.13, 0.26/0.23) and the back scan files exist
+2026-12-23 12:21:59 -P5.2.11 | GEM1 judged by Otter: mole_far_redo reruns 0.6 and 1.0 dB, but for a wood leaf only, pole rows only, flat model; P5.3.1 has steel leaves 8 dB apart from wall and drones untried
+2026-12-23 12:21:59 -P11.8.6 | GEM1 judged by Otter: 4 MHz repeats every 37.47 m, so things 59.6 to 74.6 m off still fold in
+2026-12-23 12:21:59 -P3.3.3 | GEM1 judged by Otter: NIGHT 05:12 (claude_walk_sweep, 20 m scans): walls also need a stand per half-second sweep; west misses the mark at 5 and 12 cm walked
+2026-12-23 12:21:59 -P4.2.8 | GEM1 judged by Otter: redo_runs: -20, -5, +5 cm give identical scores and +20 equals "no garden drop"; the program re-measures the face and size and angle were never tried
+2026-12-23 12:21:59 -P1.1.16 | GEM1 judged by Otter: code squares the band-mean |R|^2; repeat over first echo energy is 8.5 dB, plus 1.2 spread
+2026-12-23 12:21:59 -P1.4.8 | GEM1 judged by Otter: omits the 8 MHz step and folds past 59.6 m, and 41 to 56 m from the radar need not be behind the house
+2026-12-23 12:21:59 -P2.5.8 | GEM1 judged by Otter: 21.8 dB is the two-way loss; a path with one ground leg pays about half, and echoes from above the horizon were not addressed (row by Otter, the judge)
+2026-12-23 12:21:59 -P5.6.13 | GEM1 judged by Otter: answers the stair step (0.17 m), the question is the floor (about 3.5 m), which a 0.79 m cell could split
+2026-12-23 12:21:59 -P10.7.20 | GEM1 judged by Otter: 55 min a villa is the old program's time; LEVERS.md: 2 min a side now, 2.5 min start-up per machine
+2026-12-23 12:21:59 -P9.2.6 | GEM1 judged by Otter: ruled out only on breathing rate; the row says nothing on walls, the main use
+2026-12-23 12:21:59 -P11.7.15 | GEM1 judged by Otter: the answer's own pass test (officer reads it outdoors at noon) is not done and nothing is built
+2026-12-23 12:21:59 -P1.4.16 | GEM1 judged by Otter: 83 dB adds all 400 walk places in phase; a flat wall answers from about a 2 m patch, some 66 places, about 8 dB less
+2026-12-23 12:21:59 -P10.2.17 | GEM1 judged by Otter: "Not small": 249 open doors with 0 misses bounds only 98.8 % at 95 % confidence, under the 99 % goal, and doors bunch by villa
+2026-12-23 12:21:59 -P1.3.19 | GEM1 judged by Otter: "can be corrected" is unshown; self-calibration failed and oblique delay reaches 28 cm
+2026-12-23 12:21:59 -P10.6.12 | GEM1 judged by Otter: heron_scan_vs_truth.py drops grey strips from the count; "29 % of walls found" is of the counted walls only (33 % table figure is of 60.6 m on other rules)
+2026-12-23 12:21:59 -P7.4.8 | GEM1 judged by Otter: "a utility file ... no source was found that it holds a layout": the cited 3.8 never mentions utility files
+2026-12-23 12:21:59 -P4.11.1 | GEM1 judged by Otter: the row gives one noise figure and never says which walls are unheard; its 44 and 19 dB assume 2.5 cm stops

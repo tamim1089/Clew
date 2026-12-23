@@ -1,0 +1,301 @@
+# Sheet GEM9: 60 rows
+
+## P4.7.5
+Problem: Parapet
+Answer (solved): A parapet stands above the 7 m roof. A straight ray to a point 4.5 m up, 5 m inside, crosses the facade at 5.5 m or lower even from a 10 m row, under it. To the top of the upper walls (7 m) a row above 7 m looks through the parapet: from 10 m the ray crosses at about 7.6 m. Our rows of 2.3 to 6 m stay under it (calculated).
+Source named: sim/lab/crane_geom.py (docs/debate/agents/crane/geom.txt)
+
+## P10.10.11
+Problem: One writes the scorer, the other the method
+Answer (solved): Written rule: one side writes the method and the other the scorer, with the prediction written down before the run. Nothing enforces it.
+Source named: evidence: docs/debate/PROMPT_DEBATE_GEMINI.md step 5
+
+## P7.10.6
+Problem: True plan with one door closed
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec: "for the drawing no need". Closing one doorway changes the fit by at most 0.25 dB at 1 m (method test, 5 villas) and by +0.02 to +0.41 dB at 20 m (G502, 4 cases; simulated). Plan matching is not shown to tell an open door from a shut one.
+Source named: docs/debate/agents/ant/plan_tests_output.txt; docs/debate/agents/bee/aim_rerun.txt; OPEN.md
+
+## P3.2.9
+Problem: Several heights at once
+Answer (solved): 20 m: the pole heights 2.3 and 2.8 m differ by 1.3 degrees as seen from the house at 22 m, and a 6 m drone differs from them by 9 degrees; several pole heights separate little (calculated).
+Source named: sum checked in docs/debate/agents/raven/paper.md
+
+## P2.1.5
+Problem: Garden gate made of steel
+Answer (solved): 20 m: behind the steel gates the garden copy at 1.82 m is 4 dB stronger than behind block (median -25.2 against -29.2 dB, over -32 dB in 100 against 71 % of wall-free lanes); other depths were not checked (simulated, G502 front, aimed, one house).
+Source named: sim/lab/otter_mass.py (docs/debate/agents/otter/mass_out.txt)
+
+## P2.5.16
+Problem: Seen from one side only at a place both sides should see
+Answer (ruled out): No: a line seen from one side only is not thereby false. Few walls show from both faces (1.7, 4.4 and 0.0 m of 41.0, 23.7 and 37.4 m on G501, G502, G504), and keeping only agreeing lines shows 8, 23 and 0 % (simulated, 20 m, street and back, antennas over the garden wall, seen houses).
+Source named: docs/debate/NIGHT.md (11:03 facing pair); docs/debate/agents/crane/r56.txt
+
+## P10.1.16
+Problem: Share of houses that pass
+Answer (solved): Share of houses that pass: Decided by us as a default the owner can change: 99 % is pooled over all villas; also print best, middle and worst villa and how many villas reach it. Reason: pooling is how the definitions read, and the worst house stays visible.
+Source named: docs/debate/mass/hex_sort.txt; docs/research/one-side/test_protocol_99.md
+
+## P5.9.18
+Problem: Delay of the wall behind
+Answer (solved): The wall behind a sofa looks about 5 cm deeper (two 0.1 m faces, eps 1.6, calculated). That is about our 4.7 cm cell, so a weak cue. Behind a mattress the same model lets nothing through (117 dB per face), so there is no delay to read there.
+Source named: evidence: sim/lab/things_physics.py
+
+## P5.4.5
+Problem: Niche
+Answer (solved): 20 m: a 10 cm niche 0.9 by 2.1 m makes no dip at rows 1.2 and 1.5 m because it stays inside the depth gate, but row 2.3 m drops 3.6 dB (calculated). So the low-row rule calls no door there; a pole-only rule at 3 dB would.
+Source named: sim/lab/mole_far_more.py
+
+## P4.10.4
+Problem: Shuffled places
+Answer (solved): The shuffled control is weak: lines at random places and depths still hit 0.11, 0.15 and 0.09 of walls on G501, G502, G505, against 0.18, 0.40 and 0.24 for the rule (houses already seen, simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P5.3.15
+Problem: Louder things behind the opening
+Answer (solved): 20 m: a chair or washer 0.5 or 1 m behind an open doorway leaves the dip at 13 to 15 dB at row 1.2 m and 11 at 1.5 (calculated). Tall or nearer metal not run. No dip must not read as shut, nor a dip as open.
+Source named: sim/lab/mole_far_rows.py
+
+## P10.2.10
+Problem: Long lines that hit by chance
+Answer (solved): Depth is not chance: with walls moved 1 or 2.5 m the aimed 20 m G502 lines score 0.00 to 0.01. The place along the wall partly is: shuffled lanes still score 0.31 of 0.57 (west) and 0.24 of 0.48 (front), and on the old G503 front scan as much as the rule (simulated). The old near training labels were mostly chance: 1725 true against 1704 moved.
+Source named: evidence: docs/handover/START_HERE.md, sim/lab/crow_far_ctrl.py, docs/debate/agents/crow/far_ctrl.txt
+
+## P11.2.4
+Problem: Fire with people inside
+Answer (test): 20 m: what a whole-house people picture holds after 2 minutes is not settled. No 20 m people number may be quoted: the older far trace had too few rays and the 20 m seed test failed in all three settings (0.00, 0.00, 0.06 of points agree, 0.90 needed; simulated). Test: the same count on a 20 m trace that passes.
+Source named: evidence: results/neon/wolf_people/seedtest.txt
+
+## P3.7.8
+Problem: Unit slid under the door
+Answer (solved): Decided by us as a default the owner can change: Version one sends nothing into the house and asks no officer to. Reason: the set-up keeps our kit outside the garden wall; entry tools are a police decision. What is known: A unit slid under the door goes into the house. hex ruled out touching the wall from outside; whether police tools may go inside was never asked (question 3).
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/debate/DECISIONS.md
+
+## P6.9.8
+Problem: Threshold per cell or per house
+Answer (solved): The threshold in use is one per house: the highest total of each empty house is kept and the limit set above those.
+Source named: evidence: sim/lab/people_v4_sum.py
+
+## P7.1.3
+Problem: Spans of 4 to 6 m
+Answer (ruled out): Our choice (the owner can change it): this habit is not put on the picture. A search summary gives a majlis of 4.6 to 5.9 m, so such spans exist. In our made villas parallel inner walls are 1.6 m apart in the middle and 4.5 m at the 95th percentile.
+Source named: docs/research/one-side/F_product.md; docs/debate/agents/bee/rules_stats.txt
+
+## P2.1.4
+Problem: Corner between two garden walls
+Answer (ruled out): The garden corners echo from where they stand: the side corners are 2.1 to 2.5 m outside the house width and the back corners 3.5 m behind the house, all outside the map (geometry). Longer bounce paths were not summed.
+Source named: geometry; sim/villa_hard.py (what the G502 scene holds)
+
+## P7.10.17
+Problem: Metres right after the match
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: Metres right after the match: 3.4, 28.1, 0.0, 6.9 and 7.8 m for G501 to G505, out of 46.8, 28.1, 49.9, 51.0 and 47.0 m (simulated).
+Source named: OPEN.md (the owner's decision); docs/debate/agents/ant/plan_tests_output.txt (the numbers)
+
+## P4.9.3
+Problem: Small trees
+Answer (ruled out): Boosted trees on six inputs, each house left out, give wrong shares 0.47, 0.28, 0.69 and 0.31 on G501, G502, G504, G505: over 0.30 on three (houses seen, simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P10.2.7
+Problem: Test houses seen before
+Answer (solved): Test houses seen before: G401 to G440 are unscanned and may be scored once; G501 and G502 were working villas, so their people numbers are not left-out.
+Source named: evidence: docs/research/one-side/test_protocol_99.md, docs/handover/parts/people.md
+
+## P4.5.8
+Problem: False echoes that agree by chance
+Answer (solved): Some agreement is chance: 6.0, 5.5 and 0.0 m of line agree on G501, G502, G504 (limit 8 dB lower), of which 2.2, 0.0 and 0.0 m lie on no wall; with the back file moved 1 or 2 m, up to 3.3, 2.8 and 1.0 m still agree by chance (simulated, seen houses, over the garden wall).
+Source named: docs/debate/agents/crane/over.txt
+
+## P7.4.2
+Problem: Developer brochure
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: no source opened on developer brochure plans (status: not checked).
+Source named: docs/debate/NIGHT.md; docs/debate/NIGHT.md
+
+## P6.11.8
+Problem: Unit on the roof looking down
+Answer (ruled out): Resting a unit on the roof touches the house, which hex has forbidden, and a drone holding it above shakes far over the 1 mm limit.
+Source named: evidence: docs/handover/parts/people.md
+
+## P5.1.8
+Problem: Arches without a door
+Answer (solved): 20 m: a round arched opening 2.1 m at the crown dips like a square one: 15 and 11 dB at rows 1.2 and 1.5 m in the middle, within 1 dB with the mean head height (calculated, flat model, no noise).
+Source named: sim/lab/mole_far_more.py
+
+## P3.10.10
+Problem: Budget of 5, 10, 20 minutes
+Answer (solved): Walls: at 10 cm stops and 3 s a stop (assumed) a side takes 12 to 16 minutes, so not one side fits in 5 or 10; 16 stops a side need a 35-place bar, not built. People, standing, 2/8/16 min: one unit 0.10/0.15/0.19, two opposite 0.16/0.23/0.29 (2.4 GHz 25 mW second radio, garden wall guessed 25 dB; calculated).
+Source named: evidence: docs/hardware.md (line 108, line 72); docs/debate/agents/wolf/far.out
+
+## P9.7.14
+Problem: Social media photo
+Answer (solved): Social media photo: Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P9.5.2
+Problem: Gamma backscatter
+Answer (solved): Gamma backscatter: IAEA rules allow human imaging for concealed objects, crime or national security only in exceptional circumstances (slides on GSR Part 3). Our default, the owner can change it: we do not use it.
+Source named: https://www.u-tokai.ac.jp/uploads/2025/04/2025_04_GSR-Part-3.pdf
+
+## P1.2.17
+Problem: Two parallel walls closer than one range cell
+Answer (solved): Two equal flat faces show as two peaks once they are 10.5 cm apart in path, about 4.6 cm of block, with the 1.6 to 4.8 GHz band and a Hann window (calculated, noise-free, faces in or out of phase). So the two faces of a 10 cm wall are separable if both echo.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt
+
+## P2.5.10
+Problem: Continues past the corner of the house
+Answer (ruled out): The garden wall copy needs our house face twice, so it stops at the house corner as real walls do; running past the corner cannot mark it (geometry), and the far map is cut 0.5 m inside both corners anyway.
+Source named: geometry; sim/lab/crane_far_v4.py
+
+## P11.1.15
+Problem: Neighbours
+Answer (solved): Decided by us as a default the owner can change: Only the case team sees the picture, everything outside the warrant plot is cropped, and Clew announces nothing. Reason: least exposure; publicity is the police's call. What is known: The beam also reaches party walls and next villas.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/research/audit/19_field-ops.md B028
+
+## P8.2.19
+Problem: Check script for each scan
+Answer (solved): sim/lab/proof_scan_check.py reads all repair marks of a scan; sim/lab/scan_check.py checks the echoes and most marks but skips edge_fix, seams and ray_share (code read).
+Source named: sim/lab/scan_check.py, sim/lab/proof_scan_check.py
+
+## P11.6.5
+Problem: Attacker shown as hostage
+Answer (ruled out): 20 m: nothing in a breathing echo names who is armed, so a sitting gunman and a sitting captive look alike; the screen may only ever say 'person', and from 20 m it shows none.
+Source named: https://www.policemag.com/technology/article/15541542/first-look-seeing-through-walls ; app/live.html
+
+## P1.8.17
+Problem: Noise level per side
+Answer (solved): 20 m: From 20 m the noise is the same on every side: it depends on the radio and the walk, not the garden (calculated).
+Source named: sim/lab/fox_far_rows.py (calculated)
+
+## P6.3.18
+Problem: Hostage and taker side by side
+Answer (ruled out): 20 m: two people side by side fall in one mark (cell 1.5 m sideways for a standing unit, 1.9 m in depth at 80 MHz, calculated), and no radio sign says who is who. We report neither role nor count.
+Source named: evidence: sim/lab/bat_far_two.py, docs/debate/agents/bat/far_two.out
+
+## P7.4.13
+Problem: Earlier police visit
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: no source on notes from earlier police visits (status: not checked).
+Source named: docs/debate/NIGHT.md; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P10.1.14
+Problem: Average over houses or over metres
+Answer (solved): Average over houses or over metres: Decided by us as a default the owner can change: 99 % is pooled over all villas; also print best, middle and worst villa and how many villas reach it. Reason: pooling is how the definitions read, and the worst house stays visible.
+Source named: docs/debate/mass/hex_sort.txt; docs/research/one-side/test_protocol_99.md
+
+## P7.5.3
+Problem: Wall moved
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: walls moved 0.3 to 1.5 m cost a median 2.7 to 6.8 dB on the west side, but 1 of 6 such moves still wins on the front (simulated, aimed scans, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farplan.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P11.10.19
+Problem: Their permit
+Answer (solved): In the US these need FCC certification for police use (NIJ 2012 survey); Xaver 800 was not sought. No UAE approval of any of them was found.
+Source named: https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf
+
+## P8.7.12
+Problem: Jammer of the police
+Answer (solved): Decided by us as a default the owner can change: Assume no jammer; ask the police partner about jamming before any field day. Reason: cheap to ask later, changes nothing in the simulator. What is known: Do the police run a jammer at the scene during a raid, and on which bands? If it covers 1.6 to 4.8 GHz the radar must scan before it is switched on
+Source named: docs/debate/mass/hex_sort.txt; evidence: none yet
+
+## P5.5.18
+Problem: Officer hears a door
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: An officer may hear a door. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; https://www.fireengineering.com/magazine/residential-primary-search-their-lives-depend-on-it/
+
+## P9.8.20
+Problem: Officer moves outside, inside stays still
+Answer (ruled out): 20 m: walking or changing pole height does not move the garden wall copy from the garden depth (geometry). On the aimed scan it reads -28.7 dB west at 2.49 m and -27.4 dB front at 1.82 m, over the -32 dB limit (simulated, G502; this scan file lacks 4 of the repair marks).
+Source named: evidence: docs/debate/agents/otter/far_aim_rerun_out.txt, docs/debate/DECISIONS.md
+
+## P10.4.12
+Problem: Check houses
+Answer (solved): Decided by us as a default the owner can change: Yes, keep G531 to G540 unused for one rehearsal. Reason: costs nothing. What is known: No check set is named between practice and the sealed villas.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/research/one-side/test_protocol_99.md
+
+## P2.2.20
+Problem: Dust and sand in the air
+Answer (solved): Dust costs under 0.7 dB there and back over 30 m: a Khartoum link measured up to 11.5 dB per km at 21 GHz in 83 m visibility, and our frequencies are lower (measured by others).
+Source named: https://zenodo.org/records/4171633/files/32%201528.pdf sections 5 and 6
+
+## P1.9.14
+Problem: Reciprocity: swapping sender and receiver adds nothing
+Answer (solved): Swapping sender and receiver gives the same number in linear materials like walls and ground, so it adds no new view (theorem).
+Source named: https://en.wikipedia.org/wiki/Reciprocity_(electromagnetism)
+
+## P7.10.1
+Problem: Average plan without radar
+Answer (solved): The most typical plan, chosen with no radar, gets 0.0 to 5.4 m of inner wall right and 22 to 29 m wrong per house (simulated geometry). Any plan method has to beat this.
+Source named: sim/lab/ant_plan.py, output docs/debate/agents/ant/plan_tests_output.txt
+
+## P7.10.12
+Problem: G501 to G505 as they are
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec: "for the drawing no need". At 1 m, method test: G501 to G505 as they are, the true plan came first in one of the five, G502, which is the tuning house (simulated).
+Source named: docs/debate/agents/ant/plan_tests_output.txt; docs/debate/NIGHT.md, line 00:40; OPEN.md
+
+## P11.6.19
+Problem: Late update
+Answer (solved): Decided by us as a default the owner can change: Print scan time and age in the top line and fade old marks (not built). Reason: a picture with no clock reads as live. What is known: needs people: reading_sheet.md, 30 minutes. A mark rests on a 120 s listen. Passes when its age is printed beside it and the officer says how old the picture is.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/heron/reading_sheet.md
+
+## P7.5.9
+Problem: Upper floor changed only
+Answer (ruled out): No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: An upstairs change cannot be judged: the fit uses the ground floor only and no upper wall score exists. Run the same edit test on upper scans after they are retraced.
+Source named: docs/debate/NIGHT.md; sim/lab/bee_plan.py, docs/debate/agents/bee/plan_edits_G503_5.txt, plan_edits_G501_2.txt
+
+## P11.2.15
+Problem: Search with a warrant
+Answer (solved): For area searches such as a warrant NIJ rates speed Low to High, false marks Medium and misses Medium to High (section 5.4), so a slower multi-place scan may be acceptable here first.
+Source named: evidence: https://www.ojp.gov/pdffiles1/nij/grants/246706.pdf page 10
+
+## P8.4.1
+Problem: Concrete block, dry
+Answer (solved): Dry US hollow block 194 to 203 mm: 10.9, 11.3, 14.9, 14.8 dB once through at 1.6, 2.0, 3.2, 4.8 GHz (measured by others). Danish 212 mm cavity block 13 dB mean. No UAE block measured.
+Source named: docs/research/one-side/hard_villa_sources_2026-12-16.md (NIST table); Zhekov 2018, https://vbn.aau.dk/ws/files/287592036/mat_attenuation_VBN.pdf p.5 (read full)
+
+## P11.9.13
+Problem: Wall contact pad
+Answer (ruled out): A pad on the wall means touching the house, which hex ruled out (TEAM.md), so it is not priced.
+Source named: docs/debate/agents/TEAM.md
+
+## P7.8.20
+Problem: Errors that spread from one part to the next
+Answer (solved): General rule, not this house: one missed or invented 10 cm block wall moves marks behind it by about 9 cm (calculated, permittivity 3.5). So a wall rule may rank a person mark but must not delete it (design choice).
+Source named: sim/lab/bee_sums.py
+
+## P11.6.10
+Problem: Door that isn't there
+Answer (solved): Decided by us as a default the owner can change: draw no door marks until they pass a held-out score. The 23 to 33 of 100 real marks is from close range; doors cannot be read from 20 m and app/live.html draws none.
+Source named: results/neon/signal_doors_log.md; app/live.html
+
+## P3.5.9
+Problem: Tone order
+Answer (ruled out): Tone order does not matter for breathing: in a 10 ms sweep a chest moving 5 mm in 2 s moves 0.025 mm, 0.003 rad at 3 GHz (calculated). Walking costs 0.34 dB (modelled).
+Source named: evidence: docs/debate/agents/lynx/sums_out.txt, docs/research/audit/HARDWARE_SPEC.md
+
+## P2.5.1
+Problem: Delay that changes with our distance to the house
+Answer (ruled out): 20 m: the garden wall copy still reads the garden depth inside, so our distance cannot expose it (geometry).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P6.1.17
+Problem: Phone and watch signals
+Answer (solved): Phone and watch signals: Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/debate/agents/FAR.md
+
+## P9.5.18
+Problem: Magnetic induction
+Answer (ruled out): 20 m: a 0.3 m induction coil loses 255 dB at 20 m against touching, two ways, so it cannot find a person from our stand (calculated, geometry only)
+Source named: evidence: sim/lab/seal_sums.py
+
+## P10.10.18
+Problem: Shared list of open tests
+Answer (solved): The open test list exists as a queue with states new, ready, testing, worked, failed, dropped.
+Source named: evidence: /home/hex/ai-bridge/test_queue.py; /home/hex/ai-bridge/queue.json
+
+## P11.9.9
+Problem: Tablet
+Answer (solved): Apple's UAE store lists the base iPad 128 GB Wi-Fi from AED 1,899 (opened 12-22); it is not rugged and its screen in sun is untested by us.
+Source named: https://www.apple.com/ae/shop/buy-ipad/ipad
+
+## P10.8.11
+Problem: File names per side
+Answer (solved): Names per side are in use: docs/debate/claude_*, results/neon/neon_*, sim/lab/claude_*, sim/lab/proof_*. Older scripts such as things4.py carry no side name.
+Source named: evidence: docs/debate/DECISIONS.md; sim/lab

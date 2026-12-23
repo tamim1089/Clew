@@ -1,0 +1,27 @@
+calculated R, h, my dip, Claude 29 1.2 16.4 16.4
+calculated R, h, my dip, Claude 29 1.5 9.04 9.04
+calculated R, h, my dip, Claude 29 2.8 -1.14 -1.14
+calculated R, h, my dip, Claude 29 3.3 -2.92 -2.92
+calculated R, h, my dip, Claude 29 4.1 18.26 18.05
+calculated R, h, my dip, Claude 29 4.3 19.62 19.45
+calculated R, h, my dip, Claude 29 5.9 2.23 2.15
+calculated R, h, my dip, Claude 36 1.2 12.47 12.46
+calculated R, h, my dip, Claude 36 1.5 8.48 8.48
+calculated R, h, my dip, Claude 36 2.8 -0.59 -0.59
+calculated R, h, my dip, Claude 36 3.3 -3.06 -3.06
+calculated R, h, my dip, Claude 36 4.1 19.07 19.03
+calculated R, h, my dip, Claude 36 4.3 18.84 18.95
+calculated R, h, my dip, Claude 36 5.9 2.63 2.54
+max difference dB 0.25786650021471047
+G501 calculated damp 3.51 max dB error bound 3.3288584145421626e-12
+centre, median, energy loss dB [33.18 24.78 20.63]
+centre, median, energy loss dB [69.51 67.56 48.24]
+G502 calculated damp 2.02 max dB error bound 1.0800467625396873e-12
+centre, median, energy loss dB [23.66 23.02 20.41]
+centre, median, energy loss dB [43.11 57.72 38.53]
+G503 calculated damp 3.58 max dB error bound 2.5978981948944492e-12
+centre, median, energy loss dB [44.07 30.2  23.32]
+centre, median, energy loss dB [72.07 74.42 51.35]
+G504 calculated damp 4.93 max dB error bound 2.023159024828781e-12
+centre, median, energy loss dB [39.21 27.75 22.28]
+centre, median, energy loss dB [62.9  68.16 48.1 ]

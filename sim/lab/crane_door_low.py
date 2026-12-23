@@ -14,7 +14,7 @@ def views(f):
     if not heard: print(f"   {os.path.basename(f)}: house face NOT HEARD, no views"); return {}
     import villa; u, v, A = q["u"], q["v"], q["Az"]; L = {}; out = {}
     for x in villa.FURNITURE:
-        if x["name"].startswith("door_"): L.setdefault("_".join(x["name"].split("_")[1:-1]), []).append(x["box"])
+        if x["name"].startswith("door_") and "doors_open" not in f: L.setdefault("_".join(x["name"].split("_")[1:-1]), []).append(x["box"])
     for w in q["W"]:
         if V.unseen_depth(q, V.from_face(q, w["at"])): continue
         j = (v >= w["at"] - .05) & (v <= w["at"] + .35)

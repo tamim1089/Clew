@@ -1,0 +1,9 @@
+calculated spreading dB if 27.39 vs 32.39 m plane mirrors -1.4563783151243104
+G503 calc order 6 garden True dB primary/face, secondary/primary, extra m primary, secondary, departure from twice depth [-11.696  -8.979   0.315   0.409  -0.22 ]
+G503 calc order 6 garden False dB primary/face, secondary/primary, extra m primary, secondary, departure from twice depth [-12.735  -8.57    0.309   0.419  -0.199]
+G501 calc order 6 garden True dB primary/face, secondary/primary, extra m primary, secondary, departure from twice depth [-11.394 -12.21    0.264   0.321  -0.208]
+G501 calc order 6 garden False dB primary/face, secondary/primary, extra m primary, secondary, departure from twice depth [-10.825 -12.762   0.277   0.328  -0.227]
+G502 calc order 6 garden True dB primary/face, secondary/primary, extra m primary, secondary, departure from twice depth [ -7.423 -17.973   0.713   0.443  -0.983]
+G502 calc order 6 garden False dB primary/face, secondary/primary, extra m primary, secondary, departure from twice depth [-10.072 -14.862   0.452   0.44   -0.464]
+G504 calc order 6 garden True dB primary/face, secondary/primary, extra m primary, secondary, departure from twice depth [-11.073 -11.229   0.351   0.425  -0.277]
+G504 calc order 6 garden False dB primary/face, secondary/primary, extra m primary, secondary, departure from twice depth [-10.979 -11.874   0.351   0.415  -0.287]

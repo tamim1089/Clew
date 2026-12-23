@@ -1,5 +1,7 @@
 # Mass solving, 2026-12-23 07:10. One day. Read this whole page first, it is short.
 
+**Read META.md in this folder first (hex, 23 December, 12:28): the stuck rule and the levers 101 to 120. Every report ends with a META line.**
+
 hex, today: "we have a problems checklist so you better start solving them ... mass solve them, we only have one day to finish them ... don't you dare do any mistake from the past".
 568 of 2,330 rows are ticked. 1,279 rows say "test". Your own rows are in `docs/debate/mass/<your name>.txt`. Go through ALL of them, in three piles:
 

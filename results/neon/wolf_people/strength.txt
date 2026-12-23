@@ -1,0 +1,64 @@
+SIMULATED, G501 (a seen house), one house. Strength only: how strong each body point echoes, no wave compared between traces. 25 mW, two units 20 m outside the garden wall, front and back middle, 8 minutes each.
+This is no detector: no walls echo, leak, clutter or false mark is in it, no place in the house is found, and it names nothing person or cat. 'Heard' = summed echo over the line 82 (noise only).
+floor 0 seed 42 traced, peak main memory 1.0 GiB, 139 s
+floor 0 seed 43 traced, peak main memory 0.9 GiB, 255 s
+floor 0 GATE level within 3 dB between seeds 42 and 43: 0.91 of 32 body points and rows (need 0.90), middle 0.9 dB, no path at all 0: PASS
+floor 0 2.3 m pole spot 0 at (0.6, 1.0) dB over the line: person moving 23, person only breathing 4, lying person only breathing 1, cat moving 7, cat only breathing -16
+floor 0 2.3 m pole spot 1 at (8.6, 0.6) dB over the line: person moving 13, person only breathing -6, lying person only breathing -5, cat moving 0, cat only breathing -22
+floor 0 2.3 m pole spot 2 at (12.9, 2.7) dB over the line: person moving 47, person only breathing 28, lying person only breathing 38, cat moving 43, cat only breathing 21
+floor 0 2.3 m pole spot 3 at (0.7, 6.0) dB over the line: person moving 13, person only breathing -6, lying person only breathing 2, cat moving 7, cat only breathing -15
+floor 0 2.3 m pole spot 4 at (5.1, 5.6) dB over the line: person moving 18, person only breathing -1, lying person only breathing -1, cat moving 5, cat only breathing -18
+floor 0 2.3 m pole spot 5 at (13.4, 8.0) dB over the line: person moving 10, person only breathing -9, lying person only breathing 5, cat moving 11, cat only breathing -12
+floor 0 2.3 m pole spot 6 at (3.8, 10.8) dB over the line: person moving 14, person only breathing -5, lying person only breathing -10, cat moving -4, cat only breathing -27
+floor 0 2.3 m pole spot 7 at (9.1, 10.6) dB over the line: person moving 9, person only breathing -10, lying person only breathing 1, cat moving 6, cat only breathing -16
+floor 0 2.3 m pole HEARD person moving: 1.00 of 8 spots, middle 13 dB over the line
+floor 0 2.3 m pole HEARD person only breathing: 0.25 of 8 spots, middle -6 dB over the line
+floor 0 2.3 m pole HEARD lying person only breathing: 0.62 of 8 spots, middle 1 dB over the line
+floor 0 2.3 m pole HEARD cat moving: 0.88 of 8 spots, middle 7 dB over the line
+floor 0 2.3 m pole HEARD cat only breathing: 0.12 of 8 spots, middle -16 dB over the line
+floor 0 2.3 m pole PERSON OVER CAT, both moving, same spot: middle 9.0 dB, 9 in 10 spots above 1.2 dB (4 dB of it is the assumed body size)
+floor 0 4.5 m mast spot 0 at (0.6, 1.0) dB over the line: person moving 16, person only breathing -3, lying person only breathing 1, cat moving 7, cat only breathing -16
+floor 0 4.5 m mast spot 1 at (8.6, 0.6) dB over the line: person moving 20, person only breathing 1, lying person only breathing -22, cat moving -16, cat only breathing -39
+floor 0 4.5 m mast spot 2 at (12.9, 2.7) dB over the line: person moving 26, person only breathing 7, lying person only breathing 33, cat moving 38, cat only breathing 16
+floor 0 4.5 m mast spot 3 at (0.7, 6.0) dB over the line: person moving 17, person only breathing -2, lying person only breathing 6, cat moving 12, cat only breathing -11
+floor 0 4.5 m mast spot 4 at (5.1, 5.6) dB over the line: person moving 10, person only breathing -9, lying person only breathing 9, cat moving 15, cat only breathing -8
+floor 0 4.5 m mast spot 5 at (13.4, 8.0) dB over the line: person moving 16, person only breathing -3, lying person only breathing -0, cat moving 5, cat only breathing -17
+floor 0 4.5 m mast spot 6 at (3.8, 10.8) dB over the line: person moving 20, person only breathing 1, lying person only breathing 7, cat moving 13, cat only breathing -10
+floor 0 4.5 m mast spot 7 at (9.1, 10.6) dB over the line: person moving 21, person only breathing 2, lying person only breathing 7, cat moving 13, cat only breathing -10
+floor 0 4.5 m mast HEARD person moving: 1.00 of 8 spots, middle 19 dB over the line
+floor 0 4.5 m mast HEARD person only breathing: 0.50 of 8 spots, middle -0 dB over the line
+floor 0 4.5 m mast HEARD lying person only breathing: 0.75 of 8 spots, middle 7 dB over the line
+floor 0 4.5 m mast HEARD cat moving: 0.88 of 8 spots, middle 13 dB over the line
+floor 0 4.5 m mast HEARD cat only breathing: 0.12 of 8 spots, middle -10 dB over the line
+floor 0 4.5 m mast PERSON OVER CAT, both moving, same spot: middle 7.5 dB, 9 in 10 spots above -6.7 dB (4 dB of it is the assumed body size)
+floor 1 seed 42 traced, peak main memory 0.9 GiB, 372 s
+floor 1 seed 43 traced, peak main memory 0.9 GiB, 488 s
+floor 1 GATE level within 3 dB between seeds 42 and 43: 1.00 of 32 body points and rows (need 0.90), middle 0.1 dB, no path at all 0: PASS
+floor 1 2.3 m pole spot 0 at (0.6, 1.2) dB over the line: person moving 35, person only breathing 16, lying person only breathing 27, cat moving 33, cat only breathing 10
+floor 1 2.3 m pole spot 1 at (13.4, 0.6) dB over the line: person moving 27, person only breathing 8, lying person only breathing 24, cat moving 30, cat only breathing 7
+floor 1 2.3 m pole spot 2 at (6.5, 3.4) dB over the line: person moving 31, person only breathing 12, lying person only breathing 29, cat moving 34, cat only breathing 12
+floor 1 2.3 m pole spot 3 at (3.1, 7.8) dB over the line: person moving 28, person only breathing 9, lying person only breathing 9, cat moving 15, cat only breathing -8
+floor 1 2.3 m pole spot 4 at (9.2, 7.3) dB over the line: person moving 44, person only breathing 25, lying person only breathing 9, cat moving 15, cat only breathing -8
+floor 1 2.3 m pole spot 5 at (13.9, 7.9) dB over the line: person moving 24, person only breathing 5, lying person only breathing 1, cat moving 7, cat only breathing -16
+floor 1 2.3 m pole spot 6 at (0.6, 11.6) dB over the line: person moving 37, person only breathing 18, lying person only breathing 24, cat moving 30, cat only breathing 7
+floor 1 2.3 m pole spot 7 at (6.8, 10.9) dB over the line: person moving 43, person only breathing 24, lying person only breathing 30, cat moving 36, cat only breathing 13
+floor 1 2.3 m pole HEARD person moving: 1.00 of 8 spots, middle 34 dB over the line
+floor 1 2.3 m pole HEARD person only breathing: 1.00 of 8 spots, middle 15 dB over the line
+floor 1 2.3 m pole HEARD lying person only breathing: 1.00 of 8 spots, middle 24 dB over the line
+floor 1 2.3 m pole HEARD cat moving: 1.00 of 8 spots, middle 30 dB over the line
+floor 1 2.3 m pole HEARD cat only breathing: 0.62 of 8 spots, middle 7 dB over the line
+floor 1 2.3 m pole PERSON OVER CAT, both moving, same spot: middle 6.8 dB, 9 in 10 spots above -2.8 dB (4 dB of it is the assumed body size)
+floor 1 4.5 m mast spot 0 at (0.6, 1.2) dB over the line: person moving 42, person only breathing 23, lying person only breathing 35, cat moving 40, cat only breathing 18
+floor 1 4.5 m mast spot 1 at (13.4, 0.6) dB over the line: person moving 36, person only breathing 17, lying person only breathing 28, cat moving 34, cat only breathing 11
+floor 1 4.5 m mast spot 2 at (6.5, 3.4) dB over the line: person moving 35, person only breathing 16, lying person only breathing 21, cat moving 27, cat only breathing 4
+floor 1 4.5 m mast spot 3 at (3.1, 7.8) dB over the line: person moving 25, person only breathing 6, lying person only breathing 19, cat moving 24, cat only breathing 2
+floor 1 4.5 m mast spot 4 at (9.2, 7.3) dB over the line: person moving 46, person only breathing 27, lying person only breathing 13, cat moving 19, cat only breathing -4
+floor 1 4.5 m mast spot 5 at (13.9, 7.9) dB over the line: person moving 8, person only breathing -11, lying person only breathing 17, cat moving 22, cat only breathing -0
+floor 1 4.5 m mast spot 6 at (0.6, 11.6) dB over the line: person moving 30, person only breathing 11, lying person only breathing 27, cat moving 33, cat only breathing 10
+floor 1 4.5 m mast spot 7 at (6.8, 10.9) dB over the line: person moving 42, person only breathing 23, lying person only breathing 30, cat moving 36, cat only breathing 13
+floor 1 4.5 m mast HEARD person moving: 1.00 of 8 spots, middle 35 dB over the line
+floor 1 4.5 m mast HEARD person only breathing: 0.88 of 8 spots, middle 16 dB over the line
+floor 1 4.5 m mast HEARD lying person only breathing: 1.00 of 8 spots, middle 25 dB over the line
+floor 1 4.5 m mast HEARD cat moving: 1.00 of 8 spots, middle 31 dB over the line
+floor 1 4.5 m mast HEARD cat only breathing: 0.75 of 8 spots, middle 8 dB over the line
+floor 1 4.5 m mast PERSON OVER CAT, both moving, same spot: middle 1.9 dB, 9 in 10 spots above -6.2 dB (4 dB of it is the assumed body size)

@@ -1,0 +1,160 @@
+## P9.2.6
+Airport radar
+Answer (ruled out): 20 m: a radar that passes every 4 to 12 s gives 0.08 to 0.25 looks a second, under the 0.4 to 1.0 needed to read a breathing rate (calculated; pass time and breathing rate assumed)
+
+## P10.10.5
+Attack the main assumption
+Answer (solved): It paid off: attacking the assumption that 0.769 meant inner walls showed it was the yard mirrored into the house.
+
+## P10.7.17
+Results sent home at once
+Answer (solved): A watcher asks the card every minute and downloads the files of each finished job, and refuses when laptop disk is under 1.2 GB. Jobs missing from its file table are not fetched.
+
+## P10.7.10
+Several workers on one card
+Answer (solved): jobs.py adds up memory against a fixed 19.4 GB, sized for the 22.5 GB L4, so on a 15 GB T4 it would start too much; the two lane script has no memory check at all.
+
+## P10.9.2
+Tries a third filter on the same data
+Answer (solved): It happened: about ten filters on the same echoes in one day. The rule that stops it is written down: after two failures, list three ways that use other information and test the cheapest the same hour. Nothing enforces it.
+
+## P11.7.15
+Sun on the screen
+Answer (solved): Decided by us as a default the owner can change: High-contrast top line and hatch for sunlight (not built; check outdoors). Reason: modelled glare hides them. What is known: needs people: reading_sheet.md, 30 minutes. Modelled glare takes text from 15.4 to 3.4 and the hatch to 1.3. Passes when an officer reads the top line and finds unsearched rooms outdoors at noon.
+
+## P3.7.7
+Unit thrown onto the roof
+Answer (ruled out): A unit thrown onto the roof touches the house, and contact is ruled out.
+
+## P9.3.20
+Silence as evidence
+Answer (solved): 20 m: silence is never empty: with assumed levels breathing is about -30 dB just outside the wall and about 21 dB lower again at 22 m (calculated)
+
+## P1.4.16
+Receiver noise
+Answer (solved): 20 m: At 1 microwatt the noise after one walk sits about 83 dB under the outer wall's level echo (calculated); it limits people and third walls, not the first walls.
+
+## P5.11.5
+True walls given or not
+Answer (solved): Every current door number is with the true walls given (simulated). No sound score with found walls exists.
+
+## P1.6.9
+Singular values above the noise
+Answer (solved): 20 m: one aimed side of G502 holds 170 (front) and 149 (west) singular values above 1 microwatt noise at 1 kHz a tone, out of 401; 33 and 30 are over 10 times that edge (simulated, one house, outside echoes included, so not all are about the inside).
+
+## P4.2.1
+Delay in the outer wall
+Answer (solved): Aimed 20 m scans read marks 2 to 6 cm near after the extra 15 cm shift, so the block face draws 9 to 13 cm deep (simulated, G502 only); the echo chain sum gave 10.5 cm. Other block types need their own number. Rule failed on G501, G504.
+
+## P9.2.7
+Police radio
+Answer (ruled out): 20 m: a 25 kHz police radio channel gives 6 km cells at any standoff (calculated)
+
+## P1.5.9
+Position of the stairs
+Answer (solved): Unknowns for the stairs: G502's flight takes 6 numbers in the model (two sides, start, 14 steps, run 0.28 m, rise 0.25 m; counted). This counts what must be found, not that it can be.
+
+## P10.2.20
+Number without its spread
+Answer (solved): A number without its spread misled: the frozen wall rule's 0.072 wrong became 0.100 shown with 0.479 wrong on refits. Guard: quote a range with every number.
+
+## P8.9.18
+Start up time
+Answer (solved): Start-up is known and paid once per process: 248 s for the first house against 17 to 19 s a window after, with six processes at once (measured on the card)
+
+## P9.5.16
+Water flow in the meter
+Answer (solved): Radar only in version one; meter data is not put on the picture. A water flow may mean someone used a tap or toilet, but it is weak alone because water use is sparse: usually little flow, now and then a spike (measured by others).
+
+## P9.4.18
+Terahertz
+Answer (ruled out): 20 m: two 3.4 cm block shells cost 82 dB one way at 100 GHz and 356 dB at 300 GHz (calculated); 20 m only adds to it
+
+## P9.7.13
+Video call from inside
+Answer (solved): Video call from inside: Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+
+## P1.4.9
+Echo of the roof edge and parapet
+Answer (solved): 20 m: the parapet top lands 0.14 to 0.60 m behind the facade's own depth from 10 and 2.3 m, inside the 1.2 m strip the far rule does not draw, and only an antenna at 7.0 to 7.5 m gets its mirror echo (geometry). It cannot pass for an inner wall deeper than that.
+
+## P4.10.12
+Score per side
+Answer (solved): 20 m: by side, west and front each show about a third (simulated, aimed G502); there is no east or back file, so those sides have no number. Report each side by itself.
+
+## P5.2.11
+Double door with one leaf open
+Answer (ruled out): 20 m: from the pole an open and a shut wood half of a double door differ by 0.6 dB at row 2.3 m and 1 dB at 2.8 m (calculated, flat model, no noise). The pole reads the lintel, not the leaf.
+
+## P10.2.17
+Small number of doors
+Answer (solved): Not small in the practice set: villas G501 to G540 have 720 inner doorways, 249 of them open, and 38 of the 40 have an open one on the ground floor (counted in the simulator's plans). The five villas with scans have only 22 open ones, so an open-door score from those five stays weak.
+
+## P11.8.6
+Privacy of neighbours
+Answer (solved): 20 m: our default, not built: crop everything outside the plot from the screen and saved picture. 4 MHz steps stop a neighbour folding into our house (8 MHz folds 40.9 to 51.7 m, calculated) but raw scans still record them at true range; keep those with the case only.
+
+## P3.3.3
+Stop and go
+Answer (solved): Stop and go is what people need: walls come from the walk, still people need the radar at rest for seconds to minutes because breathing is one cycle in 3 to 6 s (source read by the team).
+
+## P7.5.13
+Scale error
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: the outline is taken as known (to be taped, not measured by radar); a plan 5 % small cost 14.9 dB on the front, 5 % large 1.3 dB (simulated, aimed scans, G502).
+
+## P4.2.8
+Error of the outline
+Answer (solved): 20 m: a distance given 5 cm wrong or 20 cm short changes nothing; 20 cm too long raises wrong lines to 0.49 west and 0.67 front (simulated, distance changed in the program's input, truth fixed). Tape it to 5 cm.
+
+## P1.3.19
+Bending and delay inside the wall
+Answer (solved): Delay makes things behind a 20 cm wall look 12 to 25 cm deeper. Sideways shift at 45 degrees is 7 to 9 cm for er 2.5 to 5 (calculated). Both are under a person's width and can be corrected.
+
+## P10.6.12
+Pictures next to the truth
+Answer (solved): A scored far picture stands beside the true plan: 29 % of walls found and 26 % of drawn metres wrong, counted by floor (simulated, one practice house; no other house has a passing picture).
+
+## P8.9.19
+Download time
+Answer (ruled out): Download time does not matter: a raw side file is 6.7 to 8.4 MB (measured on disk), about 30 MB a villa, under 3 minutes on any link above 1.3 Mbit/s (calculated)
+
+## P8.2.15
+Two looks that cannot be subtracted
+Answer (solved): Two looks to be subtracted are traced in one batch, because separate traces do not repeat well enough (up to 100 % change on some antennas, measured on the simulator).
+
+## P1.1.16
+Resonance of the room the wall closes
+Answer (solved): 20 m: one repeat between block walls 4 m apart is weaker than the first echo by about 13 dB for 10 cm walls and about 17.5 dB for thick ones (two more reflections plus 1 dB spread at 27 m), and lands one room width deeper (calculated, smooth lossless walls).
+
+## P1.4.8
+Street wall further than the repeat distance
+Answer (solved): 20 m: two folds reach our rooms. Things 41 to 56 m from the radar, behind the house, pass the house first, so they are weak; things 3.4 to 18.4 m from the radar in any direction also fold onto depths 0 to 15 m, and those behind us come in by the back lobe with no house to pass (calculated, level not computed).
+
+## P7.9.4
+Wall from a plan, confirmed by radar
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: At 1 m, method test: 'Plan wall confirmed by radar' does not work today. At a limit that passes 5 % of wrong walls, only 5 % of the 43 true walls pass; ranking score 0.65 where 0.5 is a coin (simulated, raw scans, 5 villas).
+
+## P2.5.8
+Arrival under or over the horizon
+Answer (ruled out): 20 m: the ground paths now cross the garden wall and sit 21.8 dB down, and they were not the yard mirrors anyway (geometry).
+
+## P5.6.13
+Which floor a person on the stairs is on
+Answer (ruled out): 20 m: the height cell at 27 m is 0.79 m with rows 1.2 to 2.8 m and 0.26 m with a drone up to 6 m (calculated). One stair step is about 0.17 m, so a climber cannot be followed step by step.
+
+## P7.4.8
+Utility company file
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. What is known: A utility file is not a drawing and no source was found that it holds a layout. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+
+## P4.11.1
+Walls never heard from any place
+Answer (solved): 20 m: an inner wall 5 m inside is about 44 dB over noise with no garden wall in the way and 19 dB through it, at 1 microwatt (calculated). Noise is not what hides ground floor walls.
+
+## P3.4.19
+Accuracy needed for phase
+Answer (solved): Phase focusing needs about 2.4 mm rms at 4.8 GHz to 4.7 mm at 2.44 GHz for 1 dB loss (calculated from the random phase error rule).
+
+## P10.7.20
+Hours needed for 40 villas
+Answer (solved): 40 villas at 55 minutes each (measured on L4) is about 37 card hours, about 100 units at 2.73 per hour (guide rate, calculated). Today's T4 is probably slower.
+

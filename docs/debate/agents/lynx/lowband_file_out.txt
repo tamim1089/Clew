@@ -1,0 +1,5 @@
+results/neon/raw_hollow_G503_front_far20_pole_back10_lf_z12_16.npz: 0.50 to 1.50 GHz, 401 tones, 316 rows
+  B cut: worst error in a row, median -8 dB under its strongest echo
+  B filled: worst error in a row, median -20 dB under its strongest echo
+  C cut: worst error in a row, median -7 dB under its strongest echo
+  C filled: worst error in a row, median -16 dB under its strongest echo

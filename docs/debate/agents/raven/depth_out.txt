@@ -1,0 +1,25 @@
+G501: pairs 47, e = +0.00 m
+  old: shown 0.32 of 41.0 m, wrong 0.38 of 19.1 m, moved 1 m 0.05 | ground 0.31, up 0.32
+  new: shown 0.32 of 41.0 m, wrong 0.38 of 19.1 m, moved 1 m 0.05 | ground 0.31, up 0.32
+G502: pairs 47, e = -0.03 m
+  old: shown 0.57 of 23.7 m, wrong 0.18 of 16.5 m, moved 1 m 0.00 | ground 0.76, up 0.25
+  new: shown 0.51 of 23.7 m, wrong 0.18 of 16.5 m, moved 1 m 0.00 | ground 0.76, up 0.21
+G503: pairs 142, e = +0.26 m
+  old: shown 0.36 of 34.6 m, wrong 0.52 of 37.3 m, moved 1 m 0.04 | ground 0.67, up 0.14
+  new: shown 0.58 of 34.6 m, wrong 0.46 of 37.3 m, moved 1 m 0.03 | ground 0.67, up 0.53
+G504: pairs 0, e = +0.00 m
+  old: shown 0.26 of 37.4 m, wrong 0.23 of 14.3 m, moved 1 m 0.00 | ground 0.16, up 0.46
+  new: shown 0.26 of 37.4 m, wrong 0.23 of 14.3 m, moved 1 m 0.00 | ground 0.16, up 0.46
+all four old: shown 0.356, wrong 0.377 of 87.2 m, moved 0.027
+all four new: shown 0.404, wrong 0.351 of 87.2 m, moved 0.024
+signed depth error, + = farther from the man than the wall (lines within 0.6 m of a wall of that lane):
+  G501 ground: median -0.05 m, 12.5 m of line, 0.00 of it over +0.30
+  G501 up    : median +0.05 m, 5.8 m of line, 0.00 of it over +0.30
+  G502 ground: median -0.03 m, 16.3 m of line, 0.00 of it over +0.30
+  G502 up    : median +0.17 m, 4.1 m of line, 0.00 of it over +0.30
+  G503 ground: median +0.11 m, 26.2 m of line, 0.00 of it over +0.30
+  G503 up    : median +0.28 m, 18.6 m of line, 0.38 of it over +0.30
+  G504 ground: median -0.09 m, 7.5 m of line, 0.00 of it over +0.30
+  G504 up    : median +0.09 m, 6.1 m of line, 0.00 of it over +0.30
+  all ground: median +0.04 m, 62.5 m of line, 0.00 of it over +0.30
+  all up    : median +0.18 m, 34.6 m of line, 0.20 of it over +0.30

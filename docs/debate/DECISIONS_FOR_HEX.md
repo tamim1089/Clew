@@ -1,14 +1,14 @@
-# 19 decisions that would settle 257 open problems
+# 19 decisions that would settle 27 open problems
 
 For hex, night of 22 to 23 December 2026. A short yes, no or number is enough. What I suggest stands under each one. Numbers are simulated or calculated unless it says otherwise.
 
 **1. May I start a rented Colab machine to scan three houses the wall rule has never seen?**
 
-My suggestion: Yes. It is the cheapest way to learn whether the rule works on a new house: it found a third of the walls in the house we tuned it on, and in the one other house tried from 20 m three quarters of what it drew was wrong (simulated). It would also scan the practice house without its inner walls, a check we have never made. I expect fewer than 15 of your 135 paid units.
+My suggestion: Answered 23 December: yes, hex started it. Yes. It is the cheapest way to learn whether the rule works on a new house: it found a third of the walls in the house we tuned it on, and in the one other house tried from 20 m three quarters of what it drew was wrong (simulated). It would also scan the practice house without its inner walls, a check we have never made. I expect fewer than 15 of your 135 paid units.
 
 **2. May the tool use a drawing of the house, if the police or the owner have one?**
 
-My suggestion: No. You asked for a live picture, and a drawing can be old. If you say yes, it would be a separate dashed layer marked 'from the drawing, not checked'.
+My suggestion: Answered 23 December: "for the drawing no need". No. You asked for a live picture, and a drawing can be old. If you say yes, it would be a separate dashed layer marked 'from the drawing, not checked'.
 
 Settles 84 rows.
 
@@ -86,25 +86,25 @@ Settles 12 rows.
 
 **15. Who asks the radio office, a lawyer and a police partner?**
 
-My suggestion: You or the university. The question for the radio office is ready in docs/hardware.md, under 'Asking for the permit'.
+My suggestion: Answered 23 December: yes from hex, who makes the contacts. Texts: docs/ask_professor_and_officers.md. Rows stay open until the letters exist. You or the university. The question for the radio office is ready in docs/hardware.md, under 'Asking for the permit'.
 
 Settles 22 rows.
 
 **16. First real test: is there a block house with a garden wall that we may use for a day, with the owner's written yes?**
 
-My suggestion: Start looking now, buy nothing yet. The first kit is about USD 1,645, and it should wait until the wall rule passes on a new simulated house and the radio office says a permit is possible.
+My suggestion: Answered 23 December: hex will ask the professor for a purpose-built room. Text: docs/ask_professor_and_officers.md. Rows stay open until the day has happened. Start looking now, buy nothing yet. The first kit is about USD 1,645, and it should wait until the wall rule passes on a new simulated house and the radio office says a permit is possible.
 
 Settles 5 rows.
 
 **17. Can you find four people who have never seen the screen, half an hour each, best two of them officers?**
 
-My suggestion: Yes, any day before the first field test. They look at the picture and answer the questions on our reading sheet. We only watch and write down what they get wrong.
+My suggestion: Answered 23 December: "yes i can get officers". Rows stay open until they have read the screen. Yes, any day before the first field test. They look at the picture and answer the questions on our reading sheet. We only watch and write down what they get wrong.
 
 Settles 27 rows.
 
 **18. Can you plug a USB disk into the laptop (16 GB or more)?**
 
-My suggestion: Yes. The raw scans, about 9 GB, exist only on this laptop. Code and notes are on GitHub. The laptop is also nearly full, so old scans could move to that disk.
+My suggestion: Answered 23 December: hex chose their Google Drive instead. Yes. The raw scans, about 9 GB, exist only on this laptop. Code and notes are on GitHub. The laptop is also nearly full, so old scans could move to that disk.
 
 Settles 2 rows.
 

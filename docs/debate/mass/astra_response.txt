@@ -1,0 +1,15 @@
+calculated union false-match bound 0.00128173828125
+calculated per-pair miss, whole response success 0.005 0.9955261064328705
+calculated per-pair miss, whole response success 0.01 0.9831406623643482
+calculated per-pair miss, whole response success 0.05 0.7358395249438492
+calculated per-pair miss, whole response success 0.1 0.3917469981251679
+calculated per-pair miss, whole response success 0.2 0.0691752902764109
+calculated R, two-wall loss, noise dBm, moving area for 10 dB m² 24 25 -162.0 0.23409
+calculated R, two-wall loss, noise dBm, moving area for 10 dB m² 24 45.9 -162.0 28.7988
+calculated R, two-wall loss, noise dBm, moving area for 10 dB m² 24 50 -162.0 74.02432
+calculated R, two-wall loss, noise dBm, moving area for 10 dB m² 27 25 -162.0 0.37496
+calculated R, two-wall loss, noise dBm, moving area for 10 dB m² 27 45.9 -162.0 46.13011
+calculated R, two-wall loss, noise dBm, moving area for 10 dB m² 27 50 -162.0 118.57265
+calculated R, two-wall loss, noise dBm, moving area for 10 dB m² 38 25 -162.0 1.47117
+calculated R, two-wall loss, noise dBm, moving area for 10 dB m² 38 45.9 -162.0 180.99386
+calculated R, two-wall loss, noise dBm, moving area for 10 dB m² 38 50 -162.0 465.22586

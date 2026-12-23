@@ -21,7 +21,8 @@ if sys.argv[1:2] == ["tick"]:
     json.dump(same, open(H + "right_again.json", "w"))
     drop = [i for i in s if i in D and i in v and v[i][0] != "RIGHT"]; print("ticked rows that fail now:", drop)
     for i in drop if "--dry" not in sys.argv else []: subprocess.run(["python3", "docs/debate/tick.py", "-" + i, "third look: does not hold as written, see docs/debate/audit"], check=True, capture_output=True)
-    same = [i for i in same if i not in D]
+    g, w = verdicts("result_GEM*.txt"), sheets("sheet_GEM*.txt"); veto = [i for i in same if i in g and g[i][0] != "RIGHT" and w.get(i) == line(i)]; print("kept off: a stricter checker failed the same words:", len(veto))      # 2026-12-23: 22 of 40 random ticks fell in the hard audit
+    same = [i for i in same if i not in D and i not in veto]
     if "--dry" not in sys.argv and same: print(subprocess.run(["python3", "docs/debate/tick_many.py", H + "right_again.json"], capture_output=True, text=True).stdout[-300:])
     sys.exit()
 E = {}
