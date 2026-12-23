@@ -1,0 +1,60 @@
+P3.8.10 | OWN | row is in lynx/items.md | -
+P3.5.4 | OWN | row is in lynx/items.md | -
+P5.11.9 | RIGHT | hex_sort.txt line and prompt-99.md:10,13 | -
+P1.6.18 | RIGHT | reran fox_far_nine.py on both aimed files: 0.54/0.75 shown, 0.75/0.81 wrong | -
+P1.1.10 | RIGHT | side_orders_out.txt: -14.0 -15.3 -14.6 dB | -
+P1.1.3 | RIGHT | corner_far_out.txt: H -0.7 to -2.4, V -3.8 to -23.8 dB | -
+P10.3.7 | RIGHT | far_ctrl.txt: 0.57/0.31, 0.48/0.24, 0.44/0.49 | -
+P11.3.5 | NOT ANSWERED | seedtest.txt: 0.00 0.00 0.06 match; the row itself says not settled | keep status test, no tick
+P1.4.12 | RIGHT | batch_out.txt: 0.28 0.48 0.00 0.31, moved 0.00, 0.00 behind a wall | -
+P4.2.17 | OWN | row is in lynx/items.md | -
+P4.11.9 | WRONG | plan_tests ranks match; aim_rerun.txt (04:34, before the 06:50 order) also ranked at 20 m: 1 and 2 of 201 | "Before that, from 1 m only" -> add the 20 m ranks or drop "only"
+P6.12.15 | RIGHT | people_v4_run.py lines 79, 116-130: 48 people, 0.7/0.6, 3.1+-1.1, 9.0+-2.5, under 0.5 Hz | -
+P9.6.17 | RIGHT | hex_sort.txt line | -
+P7.4.15 | RIGHT | hex_sort.txt line; photo remark says none checked | -
+P9.2.11 | RIGHT | reran seal_sums.py: 15, noise 4, 0.3 | -
+P11.8.17 | RIGHT | hex_sort.txt; Gulf News page: art. 44, Dh150,000-500,000 | -
+P4.4.13 | TOO STRONG | now_out.txt: 0.19 shown 0.19 wrong, shuffled 0.07; this kills only the both-rows-must-draw rule, not coherence across heights | "ruled out" -> "the AND rule does not help; adding the rows with phase not tested here"
+P9.6.1 | RIGHT | TEAM.md:43 ruled out: touching the house | -
+P4.2.11 | OWN | row is in lynx/items.md | -
+P7.10.18 | RIGHT | plan_tests and aim_rerun.txt: 22.4 0.0 44.1 27.6 36.8; 27.7 and 32.3 m | (1 m picks are with the true plan in the list)
+P7.10.3 | RIGHT | ranks 21 1 128 20 98; 20 m 1, 2, both sides 1 | -
+P10.9.1 | RIGHT | START_HERE.md:44 and walls_ground_floor.md:31: 0.072 and 0.479 | -
+P9.2.2 | RIGHT | reran seal_sums.py: TV 8 MHz cell 19 m | -
+P8.2.3 | RIGHT | simulation_realism line 133; the dB values are differences from theory | add "of theory" after "within 1 dB"
+P1.9.6 | RIGHT | villa.py:9-10: 11.3 to 15.0 dB at 2-5 GHz | -
+P6.1.18 | TOO STRONG | reran bat_small.py: -20.5 dBsm for a 5 cm plate; a body-armour-size plate would outshine the body, so "metal adds little" holds for small items only | "Small metal on clothes adds little"; armour plates not computed
+P11.10.16 | RIGHT | NIJ 240729 and 245944 (2014) text, policemag: count, place, movement; "blob" is our word for the 2D display | -
+P11.4.3 | RIGHT | heron row P11.4.2 and villa.html: both floors drawn at once; Few item not reopened | -
+P3.3.13 | RIGHT | p1_out.txt: -30/-10 dB rows, breaks at 0 dB; 54 dB follows from its -80 dB re sent | -
+P11.2.9 | NOT ANSWERED | seedtest.txt; the row itself says not settled | keep status test, no tick
+P7.6.1 | RIGHT | aim_rerun.txt: 9.7 of 16.1 and 5.1 of 12.0 | -
+P1.3.16 | WRONG | gecko_block20.py gives 12.2 and 15.3 dB; the named fox_rows_a.py computes 0 and 45 degrees only | source -> sim/lab/gecko_block20.py
+P5.5.11 | RIGHT | plans_habits.md: 27/28, 5 of 12 against 41 %, random door places | -
+P11.6.12 | RIGHT | live.html: 60 s red, top line; villa.html has no age | -
+P5.5.10 | RIGHT | hex_sort.txt line | -
+P9.3.9 | RIGHT | TEAM.md:43 rules out touching the house | -
+P10.10.16 | RIGHT | DECISIONS.md and done.txt exist | -
+P1.7.13 | RIGHT | reran fox_far_nine.py: 0.34 west, 0.04 front at 0.20 wrong | -
+P11.1.6 | RIGHT | NIJ 245746 pdftotext: "extremely limited in spatial details" | -
+P11.2.17 | RIGHT | NIJ 245746: metal blocks; hex_sort.txt line | -
+P10.7.5 | RIGHT | ai-bridge/inbox.md lines 44 and 50: 23 min batch, finished 18:17, files lost | -
+P1.5.7 | NOT ANSWERED | pile1_out.txt: 4, 8, 2 doors and 2 numbers each; no position is found | mark open
+P4.4.1 | RIGHT | crane/batch.txt: 0.18/0.24, 0.00, 0.24/0.25 | -
+P10.4.1 | RIGHT | reran crow_stats.py: 300, 475, 776 | -
+P9.10.15 | RIGHT | c/4f = 4.7 and 1.6 cm; mass_out.txt 0.01 and 0.17 | -
+P7.5.20 | RIGHT | aim_rerun.txt 0.1 m moves: 0.07 and 0.11 dB | -
+P8.1.7 | RIGHT | ant/small_output.txt: 0.00-1.58, 4.39, 0.40 dB | -
+P10.7.9 | RIGHT | read lanes.py | -
+P2.6.19 | RIGHT | c/2df: 18.74 and 37.47 m | -
+P11.8.13 | RIGHT | GCAA page: 5 km rule, per-flight permit in red zones | -
+P2.2.6 | RIGHT | 2.5 m against 37.47 m fold; otter_far_rows_out.txt FOLD lines (holds with 4 MHz tones only, as written) | -
+P1.2.19 | RIGHT | reran fox_materials.py: 95.4 dB | -
+P9.5.13 | TOO STRONG | hex_sort.txt has the default only; "A dog smells live people through gaps" has no source | drop the sentence or mark it unsourced
+P4.7.18 | WRONG | named crane_far_rows.py holds no spreading or margin sum; numbers follow from 20 log((22+d)/22) and claude_far_sums.py (44, 19 dB at 1 microwatt) | source -> sim/lab/claude_far_sums.py
+P8.4.4 | RIGHT | realism table: 14.2 16.2 12.9 dB; -2.0 -6.5 +1.0 | -
+P3.4.9 | RIGHT | hex_sort.txt line; judgement is marked | -
+P4.1.20 | OWN | row is in lynx/items.md | -
+P7.3.13 | RIGHT | hex_sort.txt line; light remark marked as no source | -
+P9.7.18 | RIGHT | hex_sort.txt line | -
+P1.7.2 | CAN'T TELL | recomputed bound with 3.2 GHz band: 4.6 mm at 12 dB, 0.65 mm at 29 dB; the named fox_highsums.py does not print the bound or 12/29 dB | name the formula c/(4 pi B_rms sqrt(2 SNR)) and where 12 and 29 dB come from

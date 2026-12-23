@@ -1,0 +1,119 @@
+## P11.6.5
+Attacker shown as hostage
+Answer (ruled out): 20 m: nothing in a breathing echo names who is armed, so a sitting gunman and a sitting captive look alike. The screen should name no role, and from 20 m no person is shown.
+Source named: https://www.policemag.com/technology/article/15541542/first-look-seeing-through-walls, app/live.html:151
+
+## P10.5.18
+What does it cost
+Answer (solved): The 12 December one-bench lists were USD 1,471 to 3,219. The current 20 m list is about USD 1,645 now (shop prices, nothing bought). NIJ listed hand units at USD 6,000 to 47,500 (survey dated 2012).
+Source named: docs/hardware.md:26, docs/research/one-side/G_buy_list.md, https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
+
+## P1.4.4
+Ringing inside the outer wall
+Answer (solved): 20 m: the 24 cm outer block of G502, straight on, rings at -12, -30, -34 and -47 dB at 0.25, 0.5, 0.75 and 1 m behind its own echo (calculated); at 45 degrees -24, -29, -31, -42. The inner block differs.
+Source named: docs/debate/agents/fox/pile1_out.txt:30-33
+
+## P5.3.10
+Handle and lock
+Answer (ruled out): From 1 m, handle, hinge and lock box are -22, -27 and -17 dB against block wall, 10 to 20 dB under the wood leaf around them (calculated). From 20 m they are weaker still (roughly 18 dB, a hand sum not in the script). Not usable marks.
+Source named: sim/lab/mole_stairs_doors.py and docs/debate/agents/mole/stairs_doors.txt
+
+## P1.4.14
+Floor and ceiling
+Answer (solved): No mirror echo comes back from level floor or ceiling beside the house (geometry). The floor-wall corner returns about 1 to 5 dB under a face from a 2.3 to 2.8 m pole (calculated).
+Source named: sim/lab/fox_corner_far.py, docs/debate/agents/fox/items.md (P1.1.3)
+
+## P2.5.11
+Appears where the house has no inside
+Answer (solved): 20 m: the far map starts 0.6 m behind the face and stops 0.6 m short of the far outline, so nothing deeper than the house is drawn; this needs the outline depth, 11.4 m on G502 (read in the code, simulated).
+Source named: sim/lab/crane_far_score.py
+
+## P1.3.18
+Loss that differs from block to block
+Answer (solved): Drawn hollow blocks at 60 to 65 % concrete lose 10.0 to 17.1 dB one way (calculated, 24 dry blocks), so two walls of the same kind can differ by up to about 14 dB there and back.
+Source named: docs/research/one-side/simulation_realism_2026-12-22.md:181-186
+
+## P4.11.9
+Walls proven by a known plan
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". Before that: from 1 m our plan matcher ranked the true plan 21st, 1st, 128th, 20th and 98th of 202 on five villas; from 20 m, G502 only, 1st and 2nd of 201 (simulated).
+Source named: docs/debate/mass/BRIEF.md; docs/debate/agents/ant/plan_tests_output.txt; docs/debate/agents/bee/aim_rerun.txt
+
+## P3.10.19
+When more places add nothing
+Answer (solved): No natural stopping point shows up to 16 minutes: with one unit, a 25 mW 2.4 GHz radio (not the wall radio) and a guessed garden wall, standing found rose 0.10 to 0.19 (calculated). Stop at the time limit and never write empty; say not found.
+Source named: evidence: docs/debate/agents/wolf/far.out, docs/debate/agents/heron/items.md, (P11.9.1)
+
+## P11.6.19
+Late update
+Answer (solved): The live page app/live.html already turns old parts red and gives their age on tap. No officer has tried it, so whether they read the age is not known.
+Source named: app/live.html:154-163, docs/debate/agents/heron/reading_sheet.md
+
+## P5.9.10
+Flat side that mirrors
+Answer (solved): Mirror law: a flat face answers strongly only when seen about straight on (textbook). The named file shows only that small faces are too strong in our simulator.
+Source named: docs/handover/parts/doors_and_furniture.md
+
+## P1.3.16
+Oblique passage through the outer wall
+Answer (solved): 20 m: the block solver gives 15.3 dB one way at 20 degrees against 12.2 straight on (calculated, Gecko's run). That angle is sideways and for upright waves; a drone's downward angle is not solved.
+Source named: sim/lab/gecko_block20.py
+
+## P2.7.16
+Predict bounces of the outer wall from its own echo
+Answer (solved): 20 m: predicting the outer wall's bounces from its own echo was run (face echo times a median template). False walls at -40 dB: 19.8 to 1.5 and 9.7 to 1.8 m on G502, 25.0 to 29.9 on G503; G503 at -32: 13.7 to 5.3, at -36: 23.0 to 20.4. Marks under 6 m deep only, and a long wall within 1.5 m is removed too. Mixed on the second house (simulated, old far scans without repair marks).
+Source named: docs/debate/agents/raven/remove_far.md
+
+## P10.8.8
+No commit since the first
+Answer (solved): Code and notes are in git and pushed: at 04:20 head and origin main were 801b076; at 13:10 on 23 December both are 286e029, with unsaved changes in the tree. Scan data and third-party PDFs are left out.
+Source named: results/README.md, .gitignore
+
+## P11.8.11
+Drone permit
+Answer (solved): GCAA: organisations need an operator authorisation, plus a permission per flight in the red zone and clearance for cameras. Whether police are exempt was not checked.
+Source named: https://www.gcaa.gov.ae/en/uas-registration
+
+## P7.5.16
+Plan of the neighbour
+Answer (ruled out): 20 m: No house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: A neighbour's plan is not loaded; without the true plan the winner had 0.0 of 12.0 m of facing wall right among 200 made-up plans and 5.1 of 12.0 m among 1,000, with 19.3 m wrong (simulated, west side, aimed scans, G502, practice house).
+Source named: docs/debate/NIGHT.md; sim/lab/bee_farattack.py; docs/debate/agents/bee/aim_rerun.txt
+
+## P1.2.2
+Walls hidden behind two or more other walls
+Answer (solved): 20 m, street side: walls behind another wall were not drawn, 0.00 of 241 and 0.00 of 47 places against 0.38 of 478 with none in front (simulated, frozen rule). The G502 west side does draw about 8.3 m of line behind another line.
+Source named: docs/debate/agents/fox/batch_out.txt, docs/debate/agents/crane/far_sums.txt
+
+## P1.1.5
+Corner echo where two walls meet
+Answer (solved): 20 m: for a smooth solid concrete corner (er 5.24) against one face square on, the loss is 0.3 to 2.4 dB with a vertical antenna and 1.6 to 23 dB with a horizontal one, 2 to 20 degrees off square (calculated). Block with another er differs by several dB.
+Source named: sim/lab/fox_pile1.py
+
+## P7.4.9
+Security company file
+Answer (solved): Answered: Version one draws only what the radar found. Whether an alarm company file holds door positions was not searched in the named files. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt
+
+## P11.8.14
+Radiation safety
+Answer (solved): Calculated at 0.3 m with 8 dBi antenna gain: 25 mW gives about 0.14 W per m2 against the ICNIRP 2020 public limit of 10 W per m2 above 2 GHz (Table 5), about 70 times below; 1 microwatt is far lower.
+Source named: https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf
+
+## P2.4.15
+Inner wall copied by the ground
+Answer (solved): 20 m: ground copies of inner walls pass through the garden wall and lose about 21.8 dB two ways, the same wall the straight path crosses (calculated).
+Source named: docs/debate/agents/otter/otter_far_rows_out.txt:8-11
+
+## P9.10.16
+Ambient noise tomography
+Answer (ruled out): 20 m: signals the house sends give distance cells of 7.5 m at 20 MHz and 0.94 m at 160 MHz (calculated), far coarser than our 4.7 cm; drawing walls from them was not tried. Movement listening is the router row, not this one.
+Source named: sim/lab/crow_senses.py
+
+## P11.6.4
+Hostage shown as attacker
+Answer (solved): 20 m: the screen holds no word for hostage or attacker; a person mark, if a people file ever gives one, reads "something moves here" (code search). Telling armed from unarmed is not tried.
+Source named: app/live.html:151
+
+## P3.7.2
+Two officers on neighbouring sides
+Answer (solved): From 20 m with a 25 mW 2.4 GHz radio (not the wall radio), garden wall included: standing found at 2, 8, 16 min, neighbouring sides 0.13, 0.20, 0.26, opposite 0.16, 0.23, 0.29, one unit 0.10, 0.15, 0.19 (calculated, wall loss guessed). Opposite beats neighbouring. No traced 20 m confirmation.
+Source named: evidence: docs/debate/agents/wolf/far.out, docs/debate/agents/lynx/split.md

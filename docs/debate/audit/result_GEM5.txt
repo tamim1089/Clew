@@ -1,0 +1,60 @@
+P3.2.8 | OWN | a row in my own list | none
+P9.3.8 | RIGHT | TEAM.md excludes touching; knock sensing by our kit is out | none
+P3.2.20 | OWN | a row in my own list | none
+P2.6.11 | RIGHT | otter_far_rows_out.txt: 3.9, 9 deg, 0.8 dB | none
+P10.5.18 | TOO STRONG | opened G_buy_list.md (1,471 and 3,219) and NIJ 245746 table (6,000 to 47,500); docs/hardware.md has a newer 20 m list | say these are the 12 Dec one-bench lists; the current 20 m two-man list is USD 1,645 now (docs/hardware.md:26)
+P4.7.7 | RIGHT | far_sums.txt:15-16 gives 0.0 m at 10.65 and 0.9 m at 8.91 with a true wall | none
+P9.10.17 | RIGHT | opened arXiv abstract: needs field rotation against static speckle | none
+P7.2.8 | RIGHT | plans_habits.md:39 gives 26/28 | none
+P7.4.12 | RIGHT | NIGHT.md:225 order; rest marked as own reasoning | none
+P1.6.3 | RIGHT | redid lambda R / 2 span: 0.63 and 0.23 m | none
+P8.2.8 | RIGHT | simulation_realism table: G503 west 2.0/2.0 from -62.4 to -24.9 | none
+P11.9.15 | RIGHT | hex_sort.txt:227 | none
+P7.7.13 | TOO STRONG | vote20.txt: three houses as written; G505 (no-radar 5.5 of 10 m, radar-weighted 4.0) is left out | add G505; the conclusion that radar does not beat habit still holds there
+P1.5.11 | RIGHT | pile1_out.txt: slab 0.2 m, 1 number | none
+P8.4.19 | RIGHT | pdftotext of Zhekov: 23.6 and 26.3 dB mean, up to about 50 | none
+P3.4.5 | OWN | a row in my own list | none
+P7.7.9 | TOO STRONG | vote20.txt: G501, G502, G504 as written, but the file has a fourth house, G505, where the radar vote drew 4.0 of 10 m and no-radar 5.5 | add G505 or say why it is left out
+P11.8.10 | RIGHT | hex_sort.txt:217; F_product.md:12 reads 6A008 | none
+P10.6.1 | RIGHT | hex_sort.txt:149; find shows no .tex | none
+P4.3.1 | RIGHT | crane/batch.txt: 0.8, 0.8, 1.0 m | none
+P11.5.9 | RIGHT | app/villa.html Math.round; Few pitfall 3 is excess precision (pdf) | none
+P7.7.6 | RIGHT | C_layout.md:155 no public UAE villa plan set | none
+P9.10.4 | RIGHT | hex_sort.txt P9.6.15 | none
+P6.3.16 | RIGHT | reran bat_slabs.py: 10 cm water -57.3 dB both ways | none
+P3.9.9 | RIGHT | lynx/sums_out.txt +7.4 dB and +9 dB for 0.10 to 0.19 | none
+P7.6.6 | RIGHT | NIGHT.md:225 order | none
+P5.2.1 | RIGHT | reran mole_far_rows.py: 15.0 and 10.6 dB open gap; edge strip -21.9; shut wood 2.6 to 6.1 (-1.8 at 2.8 m, not said) | none
+P7.2.19 | RIGHT | opened Frontiers paper: rooms, majlis, garages added, some approved, roof slept on | none
+P7.5.8 | RIGHT | aim_rerun.txt: true plan cut out still wins at 18.58 dB front | none
+P6.7.4 | WRONG | sim/villa.py:111 cat box is 0.25 m tall, so on a 0.5 m bed it spans 0.5 to 0.75 m, the same as the lying person at :109; far.out:26 gives 0.10 and 0.48 m | write cat on a bed 0.5 to 0.75 m; the conclusion (heights overlap) holds
+P9.7.11 | RIGHT | hex_sort.txt:129 | none
+P5.11.11 | RIGHT | hex_sort.txt:70 | none
+P7.4.11 | RIGHT | hex_sort.txt:93 | none
+P7.1.11 | RIGHT | opened caworks page: 2,300 and 2,032 mm | none
+P3.4.4 | OWN | a row in my own list | none
+P7.5.17 | RIGHT | plan_tests_output.txt: right winner 8.27, wrong winners 6.61 to 8.88 | none
+P4.10.10 | RIGHT | counted far_break.txt: 6 of 15 faces over half | none
+P6.1.19 | RIGHT | bat/far_rows.out: 0.06 and 1.49 m | none
+P5.10.14 | RIGHT | villa_gen.py CATALOGUE sizes are fixed | none
+P10.5.13 | RIGHT | DECISIONS.md CHECK: 1.79 m, -95.3 and -95.2 dB | none
+P1.1.2 | RIGHT | reran fox_echoes.py: 20, 32, 46 cm; refraction sum 1 to 2.4 percent | none
+P9.1.6 | TOO STRONG | hex_sort.txt:109 backs radar-only; the row's own evidence says 'none yet' for the location and legal order sentence | drop that sentence or name a source
+P10.3.9 | RIGHT | crow/mass_out.txt: 0.06/0.90 and 0.00/1.00 | none
+P3.7.20 | RIGHT | README antennas per man; lynx/rows_runs west 0.35/0.21 | none
+P10.4.3 | RIGHT | reran crow_stats.py: 7.2 percent and 299 | none
+P11.8.11 | TOO STRONG | opened gcaa.gov.ae uas-registration: organisations need an operator authorisation plus a permission per flight in the red zone and security clearance for cameras; police are not named | say 'organisations need...; whether police are exempt was not checked'
+P2.8.6 | OWN | a row in my own list | none
+P2.4.2 | RIGHT | redid path: sqrt(400+23)=20.6 m against face about 22 m (check.md not read) | none
+P1.8.19 | RIGHT | crane/over.txt and fox/batch_out.txt numbers match | none
+P11.8.14 | TOO STRONG | ICNIRP 2020 Table 5 public 10 W/m2 and the isotropic sum (0.022 at 25 mW, 0.3 m) confirmed, but antenna gain is left out: at 8 dBi it is 0.14 W/m2, about 72 times below, not 450 | give the figure with antenna gain (about 70 times or more below at 25 mW)
+P8.4.16 | RIGHT | ant/materials_output.txt: foil 116 to 136 dB | none
+P11.2.14 | RIGHT | NIJ 245746: most states want a warrant unless an active situation | none
+P4.8.6 | WRONG | read sim/villa_gen.py:30 and :115: hall=(1.2,2.1) for seeds 311-320 and (1.85,2.15) above 320, so G501 on draw a 1.85 to 2.15 m corridor; nothing assumes 1.0 to 1.5 (hex_sort.txt:41 only proposes it) | generator corridor is 1.85 to 2.15 m for G321 on (1.2 to 2.1 for G311 to G320), assumed not measured
+P10.9.9 | RIGHT | H_prior_systems.md marks read or summary | none
+P2.7.20 | OWN | a row in my own list | none
+P6.11.18 | RIGHT | hex_sort.txt:82 | none
+P7.5.11 | RIGHT | plan_tests_output.txt: right winner 8.27, wrong winners 6.61 to 8.88 dB | none
+P11.1.8 | RIGHT | seedtest.txt: 0.00, 0.00, 0.06 | none
+P1.3.4 | RIGHT | reran fox_materials.py and checked coefficients against NIST table 4.19d: 1% 50.2, 2% 52.9, grids 5.3 and 2.8 | none
+P9.6.9 | RIGHT | TEAM.md excludes contact | none

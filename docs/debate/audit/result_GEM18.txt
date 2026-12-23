@@ -1,0 +1,59 @@
+P9.8.13 | RIGHT | hex_sort.txt line 137 holds the same default and reason; a laser through block walls is ruled out by plain optics (not rerun). | none
+P3.8.1 | RIGHT | lynx/results.txt overload block: 35.0, 25.1, 15.5, 6.3 dB at 10.5 bits and 14.6, 8.1, 6.3, 6.0 dB at 14 bits (calculated); at 55 dB the amplifier's 6 dB is the floor, which the numbers show. | none
+P8.4.22 | RIGHT | ant/materials_output.txt: 0.02 mm foil loses 116 to 136 dB, echo 0.0 dB (calculated). | none
+P6.12.6 | RIGHT | hex_sort.txt line 86 matches; people_v4_run.py line 119 draws standing, sitting, lying one third each. | none
+P11.1.4 | CANNOT SAY | Source is an outside PDF (NIJ 246706 p. A-2); no copy on this laptop, only a team note. | none
+P9.4.6 | CANNOT SAY | Source is an outside FLIR page, not fetched; a team note quotes it as "Glass acts like a mirror for infrared radiation". | none
+P11.4.2 | RIGHT | live.html and live_view_20m_1440.png show both floors named; README line 37 gives west upstairs 17 %; NIGHT.md 00:40 gives street 0.00 (simulated). crane/items.md named as source does not hold the two numbers, and the west 0.17 is from the scan with the gate fault. | Add "west scan has the gate fault" and cite NIGHT.md.
+P1.2.2 | TOO STRONG | fox/batch_out.txt gives 0.38/0.00/0.00 for the street side only; crane/far_sums.txt shows G502 west drawing 7.2 m of line behind 1 drawn line and 1.1 m behind 2, none of it wrong (simulated). | From the street walls behind another wall were not drawn (0.00 of 241 and 47 places); the G502 west side does draw 8.3 m of line behind another line.
+P7.7.12 | RIGHT | bee/aim_rerun.txt lines 30 and 61: 5.1 of 12.0 m west and 9.7 of 16.1 m front (simulated). It leaves out that the west pick also drew 19.3 m wrong. | Add "with 19.3 m wrong on the west".
+P2.7.12 | RIGHT | Geometry redone: the garden copy needs a house face to reflect in, so none exists past the corner. paper.md only names "mirror law" for this row. | none
+P11.9.19 | CANNOT SAY | NIJ 2012 survey PDF (240729) is not on this laptop; only a team note with the same prices. | none
+P3.9.6 | RIGHT | wolf/far.out: below 6 m one unit sitting 0.00, 0.02, 0.03 and above 0.12, 0.23, 0.31 at 2, 8, 16 min (calculated from a 1 m sim). The garden wall's 25 dB two-way loss in the low case is a guess, not said. | Add "garden wall loss guessed at 25 dB there and back".
+P3.6.8 | RIGHT | people.md line 127 gives about 1 mm and a third of the power; the 48 measured standing sway values in people_v4_run.py are all above 1 mm front to back (smallest 1.58 mm rms). | none
+P1.2.18 | RIGHT | fox_materials.py rerun: foil 95 dB and 1 mm steel 121 dB one way; fox/pile1_out.txt: wardrobe boards 6.4 dB there and back (calculated, contents not modelled). | none
+P10.7.19 | RIGHT | grep of tools/colab/claude_queue and tools/colab finds no colab stop call in lanes or watcher; simulator_and_realism.md line 103 leaves the stop to a person. | none
+P8.4.17 | CANNOT SAY | Calculated part holds (1.5 to 3.2 dB, echo -2.9 to -5.6 dB in materials_output.txt); the measured 3.6 dB and the 1 cm / 0.5 cm note are in an outside arXiv paper not on this laptop. | none
+P4.11.15 | RIGHT | mole/lines_off.txt: wrong 0.21 west, 0.23 front; on_at in crane_controls.py only picks peaks and deletes them; G501 and G504 fail in NIGHT.md 07:18 and 07:21. "Measured" means taken from simulated maps. | Say "simulated echo peak".
+P11.7.12 | WRONG | Rendered app/live.html (changed 04:27, after the 04:11 shot) in headless Chrome at 1440 x 900 viewport: scrollHeight 916 px, ground floor drawing reaches about 907 px. The stored 1440 png is 842 px tall. The page was edited again at 12:53 and still measures 916 px. | At 1440 x 900 the page now scrolls 16 px and the bottom edge of the ground floor is cut.
+P10.6.5 | WRONG | START_HERE.md section 7 also lists G901, G902, G903 as the unseen houses; the answer's data list leaves them out. | Data: G501 to G505 used, G506 to G540 unscanned practice, G901 to G903 unseen first look, G401 to G440 sealed final.
+P2.2.5 | RIGHT | otter_far_rows_out.txt line 48: -24 dB open, -46 dB through the garden wall, 0.14 m behind (calculated); 2.5 m height at 22 m gives 0.14 m by hand. | none
+P4.2.13 | RIGHT | Recomputed from the per-row marks in lynx/redo_runs.txt: west median 3 cm, p90 51 cm, 83 % within 20 cm (2.3 row against 2.8); front 0 cm, 3 cm, 92 %. crow/items.md named as source has none of it. | none
+P8.4.27 | RIGHT | materials_output.txt: wet ground -3.7 to -4.2 dB, medium -4.7 to -4.9 dB (calculated). | none
+P10.6.9 | RIGHT | claude_unseen_G501_front.txt 0.18, G504 0.00; NIGHT.md 06:42 G502 0.39 (simulated). | none
+P7.4.4 | RIGHT | hex_sort.txt line 89 matches and docs/prompt-99.md line 4 holds "drawn only from what the radar found". | none
+P7.2.4 | RIGHT | bee/plans.csv recounted: 12 yes, 17 no of 29; table gives 26 to 59 %. The column counts kitchen or its laundry. | none
+P5.10.6 | RIGHT | Mirror symmetry gives no cross polarisation seen square; things_physics.py itself only sets metal to -1 and has no polarisation sum. | none
+P6.5.14 | CANNOT SAY | Arithmetic holds (25 mW is 44 dB above 1 uW, 83.5 MHz gives 1.8 m, calculated); the UAE rule PDF is outside and not on this laptop. | none
+P9.3.16 | RIGHT | agents/TEAM.md "Ruled out": touching the house (hex); impact echo needs a strike on the wall. | none
+P6.3.1 | RIGHT | lit_pointbody.md lines 52 to 58: -8.5 to +0.2 dBsm, one man of about 200 lb, 1958. The range includes bistatic angles up to 90 degrees; straight back it is -7.0 to -1.4 dBsm. | none
+P5.9.7 | RIGHT | bat_slabs.py rerun: -35.1 dB echo, 0.1 dB both ways; 35.1 - 6.9 = 28.2 dB under the inner block (calculated). | none
+P4.5.20 | TOO STRONG | A max of two maps is order free, but crane_join.py is a 1.0 m yard-removed test on G502; the 20 m code (crane_over.union) joins the two sides' lines, not cells. | Taking the stronger value per cell gives the same map in any order; the 20 m plan joins lines instead and order was not tested there.
+P7.4.3 | RIGHT | NIGHT.md 06:50 holds the order "for the drawing no need"; search of docs found no opened source on listing floor plans. | none
+P10.9.20 | RIGHT | ai-bridge/helpers.md lines 11 and 13 (20:08, 20:12): small copies lack edge_fix and diffraction marks. | none
+P9.5.1 | CANNOT SAY | The default stands in hex_sort.txt line 111; the IAEA wording is in outside slides not on this laptop. | none
+P10.4.14 | RIGHT | test_protocol_99.md "Order": frozen and hashed with a prediction, scanned, scored once, reported. | none
+P1.8.2 | RIGHT | villa.py G502 gaps: west 2.49, east 2.08 m. First east inner wall is at 1.63 m depth, so "by" means 0.45 m beyond it (simulated house). | Say "0.45 m behind the first east wall".
+P5.8.7 | RIGHT | things_physics.py rerun: chipboard -9.3, shut door -9.6, mattress -9.9, marble -5.1, metal 0.0 dB (calculated). | none
+P11.10.8 | CANNOT SAY | Police Magazine page is outside and not on this laptop. | none
+P6.9.7 | RIGHT | people.md lines 47 and 161: 300 empty houses, highest 4.8, limit 6.0, at most 1 in 100 (95 % sure), noise only. | none
+P1.3.13 | RIGHT | fox_materials.py rerun: gypsum 1.2 dB, tile 0.2 dB one way; pile1_out.txt line 6: 4 ducts. | none
+P8.4.10 | RIGHT | simulation_realism_2026-12-22.md line 175: bare 12.9 dB, plastered 13.4 to 14.8 dB (calculated, one way). | none
+P7.8.13 | RIGHT | plans.csv: right_angles yes on 29 of 29. | none
+P10.9.14 | RIGHT | DECISIONS.md lines 47 and 58: 0.16 cap withdrawn after a scan reached 0.84. | none
+P10.9.18 | RIGHT | scan_vs_truth_20m.png: 13.2 of 46.0 m is 29 %, 5.1 of 19.6 m is 26 %; footnote states the gate fault; README line 38 gives 33 % and 21 % (simulated). | none
+P4.5.18 | RIGHT | crane/over.txt: back adds 7.1, 5.7, 9.7 m and street adds 4.3, 3.3, 0.0 m (simulated, over the wall). | none
+P11.8.7 | RIGHT | hex_sort.txt line 214 matches; no localStorage, IndexedDB or cookie call in app/villa.html. | none
+P5.9.15 | TOO STRONG | far_rows.out gains hold (8.2/2.7; 15 to 24; 3 to 17 dB), but the face alone is not near zero: with things_physics the wardrobe face at 2.3 m is only 9 dB under its 1.2 m value, the washer 15 dB (calculated). | Drop "near zero": at 2.3 m the wardrobe face echo is about 9 dB below its 1.2 m level.
+P3.10.4 | RIGHT | hex_sort.txt line 22 matches. | none
+P3.10.16 | RIGHT | lynx/batch_out.txt lines 11 and 12: 9.9 of 17.2 m and 1.2 of 1.2 m; lynx_batch.py uses the unaimed drone file (simulated). | none
+P4.2.2 | RIGHT | By hand: 25 - 15.3 - 15 = -5.3, +13 = 7.7, +13 = 20.7 cm; wall_delay.md and lynx/results.txt give the per-wall delays (calculated). | none
+P9.5.3 | CANNOT SAY | The IAEA wording is in outside slides not on this laptop. | none
+P8.2.16 | TOO STRONG | marks_output.txt has the seven marks on all 20 scans, but every npz in results/oneside/around/profile lacks short_edges and small_faces (added 23 Dec) and shows diffraction=ABSENT. | The 20 scans carry the 22 Dec marks only; they lack the 23 Dec short_edges and small_faces repairs, so they must not be mixed with newer scans.
+P6.3.15 | CANNOT SAY | bat_slabs.py rerun supports 0.6 dB and 12.1 dB both ways (water content assumed); the 26.5 GHz lying test is an outside paper not on this laptop. | none
+P10.4.10 | CANNOT SAY | arXiv 1506.02629 is not on this laptop. | none
+P7.9.17 | TOO STRONG | OPEN.md line 15 holds the order "for the drawing no need" but nothing on two searches for night access; grep of docs and helpers.md finds no record of them. | Keep the ruling; drop "two searches found no night access" or name where the searches are recorded.
+P1.1.4 | NOT ANSWERED | pile1_out.txt lines 8 to 11 only show gypsum and tile reflect alike (-0.0 to -0.5 dB, calculated); that means a strong corner under any ceiling, and its echo level was not worked out. | Ceiling type changes the corner by at most 0.2 dB; the wall-ceiling corner echo itself is still open.
+P3.2.10 | RIGHT | raven_ground_band.py rerun: 4.8 cm and 184 degrees at 25 m. The house runs to about 33 m, where it is 3.6 cm and 139 degrees (my sum), still not opposed at every tone. | Say the numbers are for 25 m.
+P1.1.18 | TOO STRONG | c/(2 d sqrt(er)) gives 328 to 758 MHz, but "our cells already show the two faces" is not shown: ant/wall_delay.md says the back face of the computed hollow block does not show as a separate peak. | Ripple spacing is 330 to 760 MHz for even slabs; whether it adds a fact for hollow block is not shown.
+P9.6.15 | RIGHT | hex_sort.txt line 123 matches the default; the "What is known" still carries an open question that the default already answers. | Drop the question.

@@ -1,0 +1,121 @@
+# Sheet R72: 24 rows
+
+## P8.8.17
+Problem: Comparison with published measurements
+Answer (solved): Block through loss against NIST (measured by others, their time gate): the middle of nine frequencies, none from 2 to 3 GHz, is within 1 dB for 3 of 5 value pairs and 2.6 dB for all five; single frequencies off by up to about 8 dB (calculated). Reflection has no measurement to compare.
+Source named: evidence: evidence: sim/lab/block_nist.py, rerun 23 December; docs/debate/agents/raven/repairB_sources.txt
+
+## P7.4.12
+Problem: Neighbour with the same villa
+Answer (ruled out): 20 m: A municipality copy of the engineering drawings is not asked for: no house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: a neighbour's same villa may be mirrored or changed (my reasoning, no source).
+Source named: docs/debate/NIGHT.md; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P6.1.2
+Problem: Heart beat
+Answer (ruled out): A paper gives 0.01 to 0.5 mm for heartbeat and 1 to 12 mm for breathing motion (measured by others). Against 5 mm of breathing that is 20 to 34 dB weaker for 0.5 to 0.1 mm (calculated ratio). Breathing is not shown from 20 m, so heartbeat is left out.
+Source named: https://arxiv.org/abs/2509.11767 (pages 1 and 7)
+
+## P7.3.20
+Problem: Neighbour villa of the same type
+Answer (ruled out): Standard government house plans are not used: no house drawing in the tool (the owner, 23 December: "for the drawing no need").
+Source named: docs/debate/NIGHT.md:225
+
+## P11.1.13
+Problem: Judge after the event
+Answer (ruled out): Today's scan files cannot serve a judge. A flipped byte changes the sha256 (measured, in memory), but the G503 west archive's nine arrays name no operator, authority, date or software version (file keys read).
+Source named: evidence: evidence: data/oneside/colab_home/raw.sha256; results/neon/raw_hollow_G503_west_d100_noext_fb40.npz; docs/debate/agents/raven/repairB_sources.txt
+
+## P8.9.14
+Problem: Rank of the scan matrix
+Answer (solved): 20 m: on the aimed far west scan (before the gate fix), 128 lines of 11 to 31 places, the middle line needs 3 patterns for 99 % of its energy (range 1 to 11) and 15 for 99.99 % (7 to 29) (computed from a simulated scan, unfocused). This does not show rays can be saved for weak echoes.
+Source named: evidence: evidence: sim/lab/seal_rank_aim.py, rerun 23 December; docs/debate/agents/raven/repairB_sources.txt
+
+## P7.4.1
+Problem: Municipality archive
+Answer (ruled out): A municipality copy of the engineering drawings is not asked for: no house drawing in the tool (the owner, 23 December: "for the drawing no need").
+Source named: docs/debate/NIGHT.md:225
+
+## P7.4.13
+Problem: Earlier police visit
+Answer (ruled out): 20 m: A municipality copy of the engineering drawings is not asked for: no house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: no source on notes from earlier police visits (status: not checked).
+Source named: docs/debate/NIGHT.md; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P11.10.3
+Problem: Camero Xaver 1000
+Answer (solved): Xaver 1000 (maker's claims, 2022): 3D live view, sitting, standing or lying even when still, static objects, 10.1 inch screen. I found no independent test of it.
+Source named: https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2022/eurosatory-2022-camero-tech-launches-xaver-1000-new-generation-of-3d-see-through-walls-systems ; opened again 23 December; docs/debate/agents/raven/repairB_sources.txt
+
+## P5.3.6
+Problem: Lintel over the opening
+Answer (solved): 20 m: a lintel echoes like wall. Over an open door the 2.3 m row is only 3.7 dB weaker than over whole wall and the 2.8 m row not weaker at all (calculated, flat model, no floor bounce). So rows over the garden wall mostly read the lintel, not the door below.
+Source named: docs/debate/agents/wolf/mole_far_rows_out.txt:2, sim/lab/mole_far_rows.py
+
+## P7.4.10
+Problem: Owner or relative who draws it
+Answer (ruled out): 20 m: A municipality copy of the engineering drawings is not asked for: no house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: a relative's sketch may be wrong or meant to mislead (my reasoning, no source).
+Source named: docs/debate/NIGHT.md; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P7.2.20
+Problem: Villas split into flats
+Answer (ruled out): Ras Al Khaimah rules forbid splitting a villa into flats or independent units (clause 6.16.1, opened; one emirate). How often people do it anyway was not found, so this habit is not put on the picture.
+Source named: https://mun.rak.ae/wp-content/uploads/Final-Updated-Architectural-Regulation-English-22.05.2026.pdf (p. 35)
+
+## P9.4.9
+Problem: Window glass blocks heat rays
+Answer (solved): Ordinary window glass mirrors thermal infrared, so a thermal camera does not see what is behind a shut window (maker FLIR's statement; the 8 to 14 micrometre band is not named on that page).
+Source named: evidence: evidence: flir.com can-thermal-imaging-see-through-walls; docs/debate/agents/raven/repairB_sources.txt
+
+## P7.7.4
+Problem: Diffusion model on plans
+Answer (ruled out): Version one draws only what the radar found (the plan file, not the owner's own sentence), so plan-making and guessed walls are not built. A published wireless diffusion model rebuilt outdoor building footprints with mean F1 0.66 (simulated, not rooms).
+Source named: docs/prompt-99.md:38 and :66; arXiv 2610.22120 table 1; docs/debate/agents/raven/repairB_sources.txt
+
+## P4.3.14
+Problem: Missing last metre at a corner
+Answer (ruled out): The owner's set-up is 20 m out and "1.0 m results only method test", so extending the 1.0 m walk past the corners is dropped. From 20 m wall ends still fall short (P4.3.5).
+Source named: docs/debate/mass/BRIEF.md, docs/debate/agents/crane/far_sums.txt
+
+## P8.4.21
+Problem: Steel
+Answer (solved): A steel skinned door measured 43.2 dB at 6.75 GHz (measured by others), and a full 1 mm sheet is opaque in the sum (calculated). A metal door is a strong mirror and a blind spot.
+Source named: docs/debate/agents/ant/materials_output.txt:10; arXiv 2405.01362 table II; docs/debate/agents/raven/repairB_sources.txt
+
+## P9.10.12
+Problem: Ultrasound elastography
+Answer (ruled out): 20 m: elastography needs a push and a sight of the wave inside. With an assumed 120 dB speaker and a free door the radar would need 109 dB over noise and has 44 at 1 microwatt, 65 short, or 90 short through the garden wall (calculated). Ultrasound was not run.
+Source named: evidence: evidence: sim/lab/crow_senses.py:4-11
+
+## P5.3.16
+Problem: Loss through a shut leaf
+Answer (solved): A solid 40 mm wood leaf costs the wall behind about 2 dB there and back, a hollow one 0.8, and a steel leaf all of it (calculated, mean 1.6 to 4.8 GHz, straight on). The door material in our simulator is different from real wood.
+Source named: docs/debate/agents/things/layers_out.txt:1-7
+
+## P9.10.13
+Problem: Photoacoustic imaging
+Answer (solved): Decided by us as a default the owner can change: no use of phones, routers, microphones or lasers aimed at the home in version one. Reason: privacy law risk and not needed for the radar picture. The photoacoustic and window-laser physics was not checked against a source.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/debate/agents/bee/check.md
+
+## P5.5.9
+Problem: Door width standards
+Answer (solved): Ras Al Khaimah rules set minimum door widths: main door 1.10 m, bedroom, office and kitchen 1.00 m, bathroom 0.90 m, height 2.20 m (source, one emirate). Door openings in our practice villas G501 to G505 run 0.66 to 1.98 m, so real widths help check a mark, not place it.
+Source named: https://mun.rak.ae/wp-content/uploads/Final-Updated-Architectural-Regulation-English-22.05.2026.pdf (table 49, p. 111-112), sim/villa.py
+
+## P11.2.19
+Problem: Block of flats
+Answer (ruled out): Out of scope: the goal is a two-floor villa. An NIJ report says people in houses are easier to detect than in apartments, which often use rebar and metal doors.
+Source named: evidence: evidence: docs/debate/agents/TEAM.md:4; NIJ 245746; docs/debate/agents/raven/repairB_sources.txt
+
+## P11.9.3
+Problem: Antennas
+Answer (solved): Ettus LP0965 antenna: USD 116 on the maker's page (source: 23 December). The Vivaldi price in our note was not rechecked.
+Source named: https://www.ettus.com/all-products/lp0965/ ; opened again 23 December; docs/debate/agents/raven/repairB_sources.txt
+
+## P11.9.2
+Problem: Analyser for the first tests
+Answer (solved): LibreVNA lists at USD 529 on its maker's Tindie page, shipping not shown (source: shop page, 23 December).
+Source named: https://www.tindie.com/products/ryanyu/librevna/ ; opened again 23 December; docs/debate/agents/raven/repairB_sources.txt
+
+## P11.5.16
+Problem: Small buttons
+Answer (solved): Buttons and summaries set a 44 px minimum height, the figure in WCAG 2.5.5 (level AAA, which asks 44 by 44). Width is not set, and no touch test with fingers or gloves was run.
+Source named: app/villa.html:16 and :24; app/live.html:11 and :32; docs/debate/agents/raven/repairB_sources.txt

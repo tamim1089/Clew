@@ -1,0 +1,25 @@
+P4.11.20 | RIGHT | hex_sort line 49; DECISIONS.md:71 0.76; there_and_back full scans give 0.30 and 0.35, weighted 0.33 shown, about 0.21 wrong | cite README for the both-sides figure
+P8.9.17 | RIGHT | simulator_and_realism.md:102 memory line | none
+P5.5.3 | RIGHT | hex_sort line 51; prompt-99.md:4 | none
+P5.9.15 | TOO STRONG | far_rows.out 25 m: washer 15.1 to 23.7, wardrobe 2.8 to 17.4 dB match; the script prints no face echo level | Drop the sentence that the face echo is weaker but not zero, or print it
+P5.2.3 | OWN | text is the wording I gave in the last audit | none
+P5.3.5 | NOT ANSWERED | mole_things.txt has a steel strip only; the row sits under marks of a doorway and does not say whether an aluminium frame marks one | Say what a metal frame does to the doorway mark, with the steel strip level
+P1.3.20 | RIGHT | pile1_out 24 cm, 0 deg: -30 dB beyond 0.5 m, -47 beyond 1 m | none
+P11.6.8 | RIGHT | live.html dashed once-seen and hatched unknown, footer 4 in 10 | none
+P11.8.8 | RIGHT | hex_sort line 215; live.html age code | none
+P9.3.1 | RIGHT | TEAM.md:43 touching the house | none
+P1.10.19 | WRONG | commit f5e065c has 18, 0, 24 and mark 30 but is dated 23 December 07:30, not 22 December | 23 December
+P10.6.5 | RIGHT | NIGHT.md:281 and START_HERE section 7 | cite sim/villa_gen.py for the 15 m generator
+P10.6.14 | TOO STRONG | TEAM.md:66 rule; 'we have measured nothing ourselves' is false as worded (card memory and run times are marked measured) | no radar or wall has been measured by us
+P8.3.15 | RIGHT | wolf_people_far.py body draw -11 (-17 to -6), cat -15; gecko_far.py reads body -11; owl imports only skimmed | none
+P9.8.8 | TOO STRONG | docs/debate/blueprints/ROUND.md lacks the owner's words; it says a known plan stays a separate track | cite OPEN.md:15
+P1.8.3 | WRONG | sim/villa.py has BOUNDARY_H 2.5 m; 1.959 m is set by sim/villa_hard.py (run with HARD=1 VILLA=G502) | source: sim/villa_hard.py
+P1.8.17 | TOO STRONG | fox_far_rows.py adds noise after summing; it computes nothing per side and leaves out outside radio noise | say the receiver's own noise is assumed the same on every side
+P8.2.16 | RIGHT | marks_output.txt: 60 files, the 22 Dec marks, no 23 Dec ones; NIGHT.md repairs dated the 23rd | none
+P2.2.3 | RIGHT | otter_far_rows.py:49 and out: 9 dB against 21.8 dB | none
+P1.9.9 | RIGHT | hex_sort line 2; 10 log(30/120) = -6 dB; hardware_details.md:110 12 to 16 min | none
+P7.3.19 | OWN | text is the wording I gave in the last audit; the hand sum gives 1.84 to 2.48 m, but it rules out sight only, not the radio problem | none
+P6.8.20 | TOO STRONG | docs/debate/blueprints/Owl.md has no 'moving, kind unknown'; hex_sort line 77 has it | cite docs/debate/mass/hex_sort.txt:77
+P11.8.12 | RIGHT | hex_sort line 218; GCAA page says daytime | none
+P10.8.19 | RIGHT | data/clew_handover.zip opened: 6797 files, 103 MB, 22 Dec 16:25; script removes one link kind | none
+P7.9.17 | CAN'T TELL | source field is '-' | cite OPEN.md:15, which has the owner's words

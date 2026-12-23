@@ -1,0 +1,1 @@
+P2.5.11 | checker wrong | sim/lab/crane_far_score.py line 20 (-4.0 m) is the imaging range; the scored map is dv = np.arange(.6, deep - .6, .03) in one(), and draw() takes lines only from dv, so the row's "starts 0.6 m behind the face and stops 0.6 m short" holds (crane_far_v4 then also blanks under 1.2 m). Row kept.

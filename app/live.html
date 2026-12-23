@@ -54,7 +54,7 @@
       <p>A flat wall sends the echo straight back. So a unit sees a wall only when it faces that wall and is level with that part of it, about 1 m either way. The street unit sees walls that run left to right. Walls that run front to back need the second unit on a side.</p>
       <p>In a block house the echo often gets back from the first wall on each line only. A missing wall does not mean an open room.</p>
       <p>A wall turns red when no unit has covered it for 1 minute: that part is not being watched. Walls themselves do not move. A person turns red after 5 seconds. These limits are our choice. No officer has tried them.</p>
-      <p>From 2.3 to 2.8 m the radar sees the wall above a door, so an open and a shut door look the same.</p>
+      <p>From 2.3 to 2.8 m the radar sees the wall above a door, so a door, open or shut, is drawn as wall. A line never means there is no way through.</p>
       <p>No tested rule reads the garden yet.</p>
       <p>The walking here replays the two paths in the scan files at 1 m a second. The second unit walks its side once, then stands. Drag the house to turn it. Heights are not measured.</p>
       <p id="note"></p>
@@ -148,7 +148,7 @@ for (const floor of shownFloors) {
   const f = D.floors[floor];
   for (const w of f.walls) line(floor, "walls", w, 1.3, w.floor === "upstairs" && floor === 0 ? "upstairs?" : "");
   for (const q of f.doors) line(floor, "doors", q, .7, "door?");
-  for (const q of f.people) things.push({ floor, kind: "people", at: q.at, by: "street", word: "someone here", cell: cellAt(floor, q.at[0], q.at[1]) });
+  for (const q of f.people) things.push({ floor, kind: "people", at: q.at, by: "street", word: "something moves here", cell: cellAt(floor, q.at[0], q.at[1]) });
 }
 const hidden = t => t.by === "side" && !sideOn && t.kind !== "people";
 const age = t => t.cell[t.by] === null ? null : now - t.cell[t.by];
@@ -290,9 +290,9 @@ function keyRow() {
   const shown = things.filter(t => !hidden(t));
   const rows = [
     ["k-dot", "nothing seen here, not proof it is empty"],
-    shown.some(t => t.kind === "walls" && !t.two && !t.gap) && ["k-one", "wall, a door in it can't be seen; seen once"],
-    shown.some(t => t.kind === "walls" && t.two) && ["k-two", "wall, a door in it can't be seen; seen twice"],
-    shown.some(t => t.gap) && ["k-gap", "gap: not seen"],
+    shown.some(t => t.kind === "walls" && !t.two && !t.gap) && ["k-one", "wall or door, open or shut; seen once"],
+    shown.some(t => t.kind === "walls" && t.two) && ["k-two", "wall or door, open or shut; seen twice"],
+    shown.some(t => t.gap) && ["k-gap", "gap: not seen, not a way through"],
     shown.some(old) && ["k-red", "old, not a person"],
     cells.some(c => !unseen(c) && !c.out) && ["k-side", "front-to-back walls can't be seen"],
     shownFloors.some(f => blindOn(f).length) && ["k-blind", "not looked at: a wall here would be missed"],
@@ -307,7 +307,7 @@ function describe(c) {
   const mx = (c.x0 + c.x1) / 2, my = (c.y0 + c.y1) / 2;
   const lost = across => blindOn(c.floor).some(r => r.across === across && (across ? my > r.y && my < r.y + r.d : mx > r.x && mx < r.x + r.w));
   return "<p><b>" + where + "</b></p>" + row("Walls left to right", lost(true) ? null : c.street) + row("Walls front to back", sideOn && !lost(false) ? c.side : null) +
-    "<p>People: not heard. Someone may be here.</p>";
+    "<p>People: not looked for. Someone may be here.</p>";
 }
 let lastText = "", lastLine = "", lastKey = "";
 function refresh() {
@@ -320,7 +320,7 @@ const man = document.getElementById("man"), manText = () => man.textContent = si
 if (!second) man.hidden = true;
 man.onclick = () => { sideOn = !sideOn; see(); manText(); refresh(); };
 manText();
-document.getElementById("source").textContent = "Practice house " + D.name + ", simulated, radar " + D.dist + " m outside the garden wall. Some lines are wrong. People, doors and furniture can't be shown from here." + (D.redo ? " Back half of the house: being recalculated." : "") + " Someone may be anywhere.";
+document.getElementById("source").textContent = "Practice house " + D.name + ", simulated, radar " + D.dist + " m outside the garden wall. Over four practice houses about 4 in 10 metres of line were wrong. People, doors and furniture can't be shown from here." + (D.redo ? " Back half of the house: being recalculated." : "") + " Someone may be anywhere.";
 document.getElementById("note").textContent = D.note || "";
 const inside = (p, pts) => pts.reduce((odd, a, i) => { const b = pts[(i + 1) % pts.length]; return (a[1] > p[1]) !== (b[1] > p[1]) && p[0] < a[0] + (p[1] - a[1]) / (b[1] - a[1]) * (b[0] - a[0]) ? !odd : odd; }, false);
 let down = null;

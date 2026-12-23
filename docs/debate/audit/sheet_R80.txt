@@ -1,0 +1,9 @@
+## P11.6.19
+Late update
+Answer (solved): The live page app/live.html already turns old parts red and gives their age on tap. No officer has tried it, so whether they read the age is not known.
+Source named: app/live.html:154-163, docs/debate/agents/heron/reading_sheet.md
+
+## P11.6.5
+Attacker shown as hostage
+Answer (ruled out): 20 m: nothing in a breathing echo names who is armed, so a sitting gunman and a sitting captive look alike. The screen should name no role, and from 20 m no person is shown.
+Source named: https://www.policemag.com/technology/article/15541542/first-look-seeing-through-walls, app/live.html:151

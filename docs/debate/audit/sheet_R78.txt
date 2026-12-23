@@ -1,0 +1,174 @@
+## P11.1.16
+Press
+Answer (solved): Decided by us as a default the owner can change: only the case team sees the picture and Clew announces nothing; publicity is the police's call. In 2015 PBS reported more than 50 US agencies with a 6,000 dollar through-wall radar (source).
+Source named: https://www.pbs.org/newshour/nation/without-warrant-police-use-radar-device-peer-inside-homes; quote: docs/debate/audit/sources_E.txt
+
+## P8.4.6
+Red brick
+Answer (solved): Red brick 65 mm costs 5.2 to 5.5 dB mean over 0.4 to 2.7 GHz (measured by others); the ITU value for 100 mm solid brick gives only 3.2 to 3.5 dB, so expect 3 to 6 dB.
+Source named: Zhekov 2018, https://vbn.aau.dk/ws/files/287592036/mat_attenuation_VBN.pdf p.2-4 of the text (read full); sim/lab/ant_materials.py, output docs/debate/agents/ant/materials_output.txt; quote: docs/debate/audit/sources_E.txt
+
+## P3.6.5
+Spiral with circular polarisation
+Answer (ruled out): No circular or spiral antenna is in the design: the buy list names one antenna, Sevskiy AN220207. A circular channel also did nothing against the main false walls on a close scan (DECISIONS).
+Source named: evidence: docs/hardware.md, docs/debate/DECISIONS.md
+
+## P11.10.1
+Camero Xaver 100
+Answer (solved): NIJ independent test, against the wall: Xaver 100 detected 62 % overall, 91 % moving, 44 % still, in 10 s; 8 m range claimed; USD 9,000 in 2012.
+Source named: https://www.ojp.gov/pdffiles1/nij/grants/245944.pdf ; https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf (price, range); quote: docs/debate/audit/sources_E.txt
+
+## P10.4.10
+Loss of a test after one look
+Answer (solved): Reusing a test set to change a method, with no guard, overfits it (Dwork and others, shown by others); they give a noise method that allows reuse, which we do not use, so we take fresh villas after 1 look.
+Source named: -
+
+## P11.2.15
+Search with a warrant
+Answer (solved): For area searches such as a warrant NIJ rates speed Low to High, false marks Medium and misses Medium to High (section 5.4), so a slower multi-place scan may be acceptable here first.
+Source named: evidence: https://www.ojp.gov/pdffiles1/nij/grants/246706.pdf page 10; quote: docs/debate/audit/sources_E.txt
+
+## P7.2.12
+Outdoor kitchen
+Answer (solved): General rule, not this house: an outside dirty kitchen is shown in a 1974 government plan and described by an interviewee for present homes (paper read in part). So a person cooking may be in an annex, not in the house.
+Source named: https://cogitatiopress.com/urbanplanning/article/download/7775/3670; quote: docs/debate/audit/sources_E.txt
+
+## P11.10.18
+Their price
+Answer (solved): Prices opened: Range-R about USD 6,000, Xaver 100 USD 9,000, Xaver 400 USD 47,500 (2012 survey), Detex Pro USD 15,000 (Police Magazine). No Xaver 1000 or ReTwis price found.
+Source named: https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf ; https://www.policemag.com/technology/article/15541542/first-look-seeing-through-walls; quote: docs/debate/audit/sources_E.txt
+
+## P11.10.8
+MaXentric
+Answer (solved): MaXentric Detex Pro (Police Magazine): count, place, moving, breathing, sent to phones, 10 h battery, USD 15,000 (source).
+Source named: https://www.policemag.com/technology/article/15541542/first-look-seeing-through-walls; quote: docs/debate/audit/sources_E.txt
+
+## P8.4.17
+Single glass
+Answer (solved): Single 6 mm glass: 1.5 to 3.2 dB once through, echo -3 to -6 dB (calculated, ITU). Clear glass measured 3.6 dB at 6.75 GHz; the paper's table says 1 cm thick, its text 0.5 cm.
+Source named: sim/lab/ant_materials.py, output docs/debate/agents/ant/materials_output.txt; Shakya 2024, arXiv 2405.01362, table II (read full), measured at 6.75 GHz; quote: docs/debate/audit/sources_E.txt
+
+## P11.2.6
+Collapsed house
+Answer (ruled out): Not our product: rubble search has dedicated breathing radar (FINDER, a heartbeat under 9 m of debris, tested by NASA and DHS), and our villa mapping assumes standing walls.
+Source named: evidence: https://www.jpl.nasa.gov/news/new-technology-can-detect-heartbeats-in-rubble/; quote: docs/debate/audit/sources_E.txt
+
+## P11.1.4
+Team leader
+Answer (solved): NIJ's hostage scenario rates fast result, few false marks, few misses, right place and right number all High (appendix A.2.1). So count and position come first on the screen (my reading).
+Source named: evidence: https://www.ojp.gov/pdffiles1/nij/grants/246706.pdf page A-2; quote: docs/debate/audit/sources_E.txt
+
+## P11.10.13
+Drones with cameras
+Answer (solved): DJI Mavic 3 Enterprise specs list visible and thermal cameras and no through-wall sensing, so a drone camera shows the outside only.
+Source named: https://enterprise.dji.com/mavic-3-enterprise/specs; quote: docs/debate/audit/sources_E.txt
+
+## P6.3.15
+Person under a blanket
+Answer (solved): Dry 4 cm blanket: 0.6 dB two ways (calculated); breathing under a thick blanket matched the reference in a lying test at 26.5 GHz (measured by others). A sweat-soaked one could cost about 12 dB.
+Source named: Kiriazi 2021 ref 24
+
+## P7.2.18
+Compound villas in repeated types
+Answer (ruled out): Our default, the owner can change it: every house is scanned itself; a twin's radar scan is not reused, because a twin may have been altered. A 2000 government project in a Dubai area of over 500 villas used a standard type (source); how often scanned houses repeat was not found.
+Source named: https://cogitatiopress.com/urbanplanning/article/download/7775/3670; quote: docs/debate/audit/sources_E.txt
+
+## P11.9.19
+Price of the Xaver 1000
+Answer (solved): Our search found no public Xaver 1000 price; public Camero prices seen are from 2012: Xaver 400 about USD 47,500, Xaver 100 USD 9,000 (source).
+Source named: https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf; quote: docs/debate/audit/sources_E.txt
+
+## P7.2.1
+Majlis near the entrance
+Answer (solved): General rule, not this house: the majlis has its own entrance from outside or from the foyer in the 1974 and 2000 government plans shown in a UAE study (paper read in part). Which side of the house it is on was not found. A habit, not a proof for one house.
+Source named: https://cogitatiopress.com/urbanplanning/article/download/7775/3670; quote: docs/debate/audit/sources_E.txt
+
+## P1.4.3
+Outer wall back face
+Answer (solved): The back face of a 10 to 20 cm slab sits 20 to 46 cm later in path (calculated). Behind a 24 cm hollow block, straight on, echoes beyond 0.25 m are -12 dB (calculated). This sets a floor for things just inside the facade.
+Source named: sim/lab/fox_echoes.py; docs/debate/agents/fox/pile1_out.txt
+
+## P9.5.1
+Neutron backscatter for water
+Answer (solved): Decided by us as a default the owner can change: no X-ray, gamma or neutron method. IAEA rules allow human imaging for concealed objects or criminal threats only in exceptional circumstances (university slides on GSR Part 3, source).
+Source named: https://www.u-tokai.ac.jp/uploads/2025/04/2025_04_GSR-Part-3.pdf; quote: docs/debate/audit/sources_E.txt
+
+## P11.1.11
+Trainer
+Answer (solved): NIJ says every operator needs instruction from vendor or experienced user and should practise in the environment of real use (FAQ, printed p.13). A replay with known truth is my proposal for that.
+Source named: evidence: https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf page 13; quote: docs/debate/audit/sources_E.txt
+
+## P7.2.2
+Separate entrance for guests
+Answer (solved): General rule, not this house: a separate guest entrance into the majlis is shown in government plans from 1974 and 2000 and in folk houses with two entrances (two papers). So a second front door is expected, not a mistake.
+Source named: https://cogitatiopress.com/urbanplanning/article/download/7775/3670 https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2023.1153892/full; quote: docs/debate/audit/sources_E.txt
+
+## P11.10.6
+Retia
+Answer (solved): Retia ReTwis 5+ (maker page): 40 m, 2 mW, finds still people by breathing behind non-metal walls, people or animals, no price; no independent test seen.
+Source named: https://csg.com/en/innovations/retwis-5-retia; quote: docs/debate/audit/sources_E.txt
+
+## P3.9.2
+10 milliwatt with a permit
+Answer (solved): No permit needed for 25 mW radiated at 2400 to 2483.5 MHz as radiodetermination: class authorisation, no protection (UAE rules version 5.0, 30 October 2023, page 12). 10 mW is the lower non specific line. This covers the 2400 to 2483.5 MHz band only; our 1.6 to 4.8 GHz signal still needs temporary authorization (docs/hardware.md).
+Source named: evidence: https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/UWB-and-SRD-Regulations-50.ashx; quote: docs/debate/audit/sources_E.txt
+
+## P7.9.16
+Legal access to plans
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before: For the record: Dubai Law 3 of 2026, art. 5(9), orders a building data platform; nothing we read gives police access to that data.
+Source named: docs/debate/agents/BRIEF.md
+
+## P11.8.15
+Medical devices nearby
+Answer (solved): 20 m: pacemakers above 385 MHz are tested with 120 mW into a dipole standing for 15 cm from the implant (ISO 14117, source). Our 25 mW with 8 dBi radiates less than that; keep the antenna 20 cm from any body (calculated). Above 3 GHz the standard asks no test.
+Source named: https://cdn.standards.iteh.ai/samples/73915/4058bd4cddd74c5ca265bece2ce55588/ISO-14117-2019.pdf; quote: docs/debate/audit/sources_E.txt
+
+## P6.5.14
+Power
+Answer (solved): UAE rules list 25 mW for radiodetermination at 2400 to 2483.5 MHz, 44 dB above our 1 microwatt (V4.0 opened; Heron and Lynx read the same limit in the newer V5.0). That band is 83 MHz wide, so the depth cell is about 1.8 m (calculated): more power, much coarser placing. Approval of a home built unit is unknown.
+Source named: TDRA V5.0; ETSI EN 302 066
+
+## P1.7.2
+Cramér-Rao bound for each wall position
+Answer (solved): 20 m: The noise bound depends on echo over noise only: about 5 mm at 12 dB over noise and under 1 mm at 29 dB (calculated).
+Source named: sigma = c/(4 pi 0.92 GHz sqrt(2 SNR)), the formula in row P1.7.1 of docs/debate/agents/fox/items.md (calculated)
+
+## P2.2.20
+Dust and sand in the air
+Answer (solved): Dust costs under 0.7 dB there and back over 30 m: a Khartoum link measured up to 11.5 dB per km at 21 GHz in 83 m visibility, and our frequencies are lower (measured by others).
+Source named: https://zenodo.org/records/4171633/files/32%201528.pdf sections 5 and 6; quote: docs/debate/audit/sources_E.txt
+
+## P9.5.2
+Gamma backscatter
+Answer (solved): Gamma backscatter: IAEA rules allow human imaging for concealed objects, crime or national security only in exceptional circumstances (slides on GSR Part 3). Our default, the owner can change it: we do not use it.
+Source named: https://www.u-tokai.ac.jp/uploads/2025/04/2025_04_GSR-Part-3.pdf; quote: docs/debate/audit/sources_E.txt
+
+## P11.10.9
+Research at MIT
+Answer (solved): MIT Lincoln Lab slides (opened) show a 2 to 4 GHz vehicle radar imaging people behind 4 and 8 inch concrete walls; research, not a product.
+Source named: https://archive.ll.mit.edu/mission/space/Thru-wall%20Imaging%20with%20realtime%20radar.pdf; quote: docs/debate/audit/sources_E.txt
+
+## P9.4.6
+Heat of a person at a window
+Answer (solved): Glass stops the body's long-wave heat, so a camera sees the pane and its reflection, not the person behind a shut window; an open window or gap is different
+Source named: evidence: https://www.flir.com/discover/home-outdoor/can-thermal-imaging-see-through-walls/; quote: docs/debate/audit/sources_E.txt
+
+## P11.10.17
+What they can't show
+Answer (solved): Measured limits (NIJ test): still people often missed, lying ones missed in a small trial, reflections read as extra people. None of the pages I opened shows a whole-house plan.
+Source named: https://www.ojp.gov/pdffiles1/nij/grants/245944.pdf; quote: docs/debate/audit/sources_E.txt
+
+## P9.5.3
+X-ray backscatter
+Answer (solved): X-ray backscatter: IAEA rules allow human imaging for concealed objects or criminal threats only in exceptional circumstances (slides on GSR Part 3). Our default, the owner can change it: we do not use it.
+Source named: https://www.u-tokai.ac.jp/uploads/2025/04/2025_04_GSR-Part-3.pdf; quote: docs/debate/audit/sources_E.txt
+
+## P11.10.14
+Robots that enter
+Answer (solved): Throwbot 2 (maker page): live video and audio from inside, 0.6 kg, 110 min, no price listed. It sees with more detail than radar but must be thrown in, so it announces the police.
+Source named: https://www.reconrobotics.com/products/throwbot-2-robot/; quote: docs/debate/audit/sources_E.txt
+
+## P3.9.3
+100 milliwatt with a permit
+Answer (solved): 100 mW in the UAE: 2400 to 2483.5 MHz only as Wi-Fi style data link (EN 300 328), 24.05 to 24.25 GHz as radiodetermination (EN 300 440), 10.5 GHz allows 500 mW. None of the high bands passes block usefully
+Source named: evidence: https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/UWB-and-SRD-Regulations-50.ashx; quote: docs/debate/audit/sources_E.txt

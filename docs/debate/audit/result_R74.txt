@@ -1,0 +1,22 @@
+P3.8.10 | RIGHT | lynx/results.txt lines 48-53: 25.1 - 6.0 = 19 dB at 10.5 bits, 8.1 - 6.0 = 2.1 dB at 14 bits (calculated) | none
+P3.5.4 | RIGHT | lynx/sums_out.txt line 13: -8.5 dB, 4.7 cm; TDRA link not opened and not needed for these numbers | none
+P4.2.17 | RIGHT | crane_far_score.py line 16 B_SHIFT 0.15 and crane_far_c.py line 2; no snapping step found | none
+P4.2.11 | RIGHT | rows_runs.txt depth errors -5.1, -2.3, -5.8, -4.6 cm; redo_runs.txt lines 23-26 distance 5 cm wrong changes nothing (simulated, G502 only) | none
+P4.1.20 | RIGHT | choice; hex_sort.txt line 30 | none
+P4.4.11 | RIGHT | crane/last.txt: one place 0.37/0.28 against 0.33/0.21 | none
+P4.10.11 | RIGHT | NIGHT.md lines 230, 234, 236: 0.18/0.24, nothing, 0.24/0.25; 0.76 at 1 m in DECISIONS.md line 71 | none
+P3.2.8 | RIGHT | FAR.md line 6 set-up is 20 m outside the wall; resting on the roof is touching | none
+P3.2.20 | RIGHT | choice; hex_sort.txt line 12 | none
+P3.4.5 | RIGHT | raven/sources.md line 9: under 20 cm, spread under 25 cm; 200/3.6 = 55 times; DW3000 detail not in the saved note | none
+P2.8.6 | RIGHT | FAR.md set-up: units stay 20 m outside the garden wall, so no curtain is placed | none
+P2.7.20 | RIGHT | own algebra: an added echo does not split into one factor per antenna; DECISIONS.md itself does not show it | none
+P1.7.2 | CANNOT SAY | own sum gives 4.6 mm at 12 dB and 0.65 mm at 29 dB, but fox_highsums.py has neither case; fox_far_rows.py gives 35 and 15 dB for one and two inner walls (0.33 and 3.3 mm) | Depth noise bound is about 0.3 mm behind one inner wall and 3 mm behind two (calculated, fox_dof_far.py).
+P8.1.8 | RIGHT | NIST table 4.19d: 2 percent 52.9 and 56.4 dB, plain 50.8 and 54.5 dB, 1 percent 50.2 and 53.2; grid 2.8 and 0.9 dB; the 4.8 GHz gain is 1.9 dB from 4.19d, 2.1 from the decimal fit | The 2 percent steel added 2.1 dB at 3.2 GHz and 1.9 dB at 4.8 GHz.
+P1.10.14 | RIGHT | otter/mass_out.txt: wrong 2.1 to 0.8 m, right 7.0 to 3.6 m | none
+P1.9.4 | RIGHT | own sum 20 + 1.82 to 20 + 3.54 = 21.8 to 23.5 m | none
+P2.2.14 | RIGHT | otter_far_rows_out.txt line 48: 0.14 m from 2.5 m | none
+P1.9.3 | RIGHT | otter_far_rows_out.txt line 1: patch 2.0 m at 22 m, 2.5 m at 33 m | none
+P2.1.3 | WRONG | own sum 1.7 to 2.3 m in front agrees; map start differs: crane_far_v4.py line NEAR = 1.2, text says 0.6 m; check.md not opened | Garden wall foot reads 1.7 to 2.4 m in front of the house, and the rule draws nothing nearer than 1.2 m behind the face.
+P1.10.2 | RIGHT | far_aim_rerun_out.txt lines 2-11: -25, -24, -28, -28, -35, -47 dB (aimed scans lack the path-cap mark) | none
+P1.10.1 | RIGHT | far_aim_rerun_out.txt: other five 84, 63, 100, 48, 97 percent; closet 0 | none
+P3.4.4 | TOO STRONG | claude_face_ruler.txt lines 1 and 4 give 0.60/0.57 mm and 1.50 mm; the figures against true distance (2 to 2.5 mm, 10 mm, 5 cm) are not in either named file | The front echo follows a sweep-to-sweep change to about 0.6 mm, 95 of 100 within 1.5 mm (simulated, G502); the error against the true distance is not shown in the named files.

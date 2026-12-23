@@ -1,0 +1,23 @@
+P10.5.3 | RIGHT | saved MIT quote (10 cm concrete, 9.1 m, video rate); NIJ 245746 Table 1 opened: Range-R, Xaver 100 and 400 listed as commercially available | none
+P7.4.19 | RIGHT | NIGHT.md 06:50 line has the quoted order; section 3.8 text has the Dubai violations news | none
+P8.4.9 | RIGHT | materials_output.txt gypsum: loss 0.9 to 1.4, echo -7.0 to -8.9 dB; Zhekov quote saved | none
+P10.3.12 | RIGHT | crow_now.py habit branch (G509 to G540) and now_out.txt: 0.00, 0.05, rule 0.33 | none
+P2.5.19 | RIGHT | otter more_out.txt:9: 0.33 m against 0.27 m, parted 0.69, G501 far20 scan; G502 gave 1.00 in now_out.txt | none
+P3.9.7 | TOO STRONG | pos20_out.txt walls match (0.30 to 0.38, 0.20 to 0.30); the 1 mm people line is from a made-up house test on a moving radar (people.md 3.6), not the 20 m stand | People: tested only on a made-up house, not from 20 m; up to about 1 mm movement could be taken out, losing about a third of the person's power
+P5.2.15 | RIGHT | mole_far_rows_out.txt: rows 2.3 and 2.8 m unchanged with chair and washer; open against shut wood 0.6 and 1.0 dB | none
+P11.7.13 | RIGHT | no "helmet" in app/live.html or app/villa.html (grep) | none
+P10.6.10 | RIGHT | START_HERE.md: two of four villas drew nothing; 200 of 201 rivals dropped by a bug | none
+P11.10.4 | RIGHT | saved NIJ quote: 74, 100, 58, 33 %, about USD 6,000 | none
+P11.10.15 | RIGHT | saved Police Magazine quote: one and four views, no price | none
+P11.10.12 | RIGHT | page opened: inside and outdoors, pilots, no accuracy or false alarm figure | none
+P6.1.12 | RIGHT | FLIR page opened: walls generally thick and insulated enough to block infrared | none
+P2.3.6 | RIGHT | crane_far_v4.py: NEAR = 1.2 and line 34 keeps only lines at or beyond it | none
+P7.8.10 | NOT ANSWERED | prompt-99.md forbids invented walls; the text itself says a graph over observed walls adds no guess, so that reason does not rule out a scene graph | keep open, or say why an observed-wall graph is not wanted
+P11.10.2 | RIGHT | saved NIJ quote: 93/90, 47/41 %, about USD 47,500 | none
+P10.8.13 | RIGHT | read-clock memory (six times, 2 to 11 min), colab-scan-runner.md:15 (UTC, 4 h), inbox.md:50 (stale running status) | none
+P1.2.8 | RIGHT | fox batch_out.txt: 0.31 of 183, 0.23 of 766, four villas, pole_back10 is the far 20 m scan | none
+P7.7.3 | RIGHT | real_villa_plans.csv holds 13 Abu Dhabi plans; nothing claimed about training | none
+P11.9.5 | RIGHT | saved SparkFun quote: USD 399, in stock; price only, hardware.md still lists a second computer as not priced | none
+P8.4.20 | RIGHT | materials_output.txt wood 0.7 to 1.4 dB; arXiv 2405.01362 Table II opened: 4.5 cm fire rated wood door 5.8 dB co-pol; villa_hard.py sets door loss, drawn 1.69 to 6.03 dB | "are set to" reads better than "give"
+P7.4.17 | TOO STRONG | says a city digital twin "would be its drawing" and also that its contents were not checked | A city model was not checked; if it holds the house's drawing, the same order applies
+P5.4.3 | RIGHT | mole_far_rows_out.txt: 4.5/5.8, 3.6/5.0, and -1.6 to -8.9 dB | none

@@ -1,0 +1,59 @@
+P11.9.18 | WRONG | docs/hardware.md lines 26-44 (state 23 Dec 12:45): step A USD 1,645; later about USD 798 plus AED 805; 2 antennas per man and 2 poles; line 50 says no third antenna. Answer's two units, 3 antennas each, 3 poles, USD 2,267 plus AED 1,207 is the older list in hardware_details.md lines 116-125. | Current list: about USD 1,645 now and USD 798 plus AED 805 later (shop prices), before the mast's and Nuand's shipping, duties and the unpriced items.
+P6.7.3 | RIGHT | far.out height line and wolf_far.py: 27*1.41*0.01/3.7 = 0.10 m, with 0.047 m error 0.48 m; 5 cm difference is below both. The planned kit has rows 0.5 m apart (0.76 to 3.58 m), which only strengthens it. | none
+P3.1.7 | RIGHT | claude_one_pole.txt west and front rows match every number; both-ways 5 and 10 cm give 0.32 shown, 0.23/0.24 wrong. Scan used (G502 aim) lacks paths_wanted and spec_table marks. | none
+P7.5.12 | RIGHT | aim_rerun.txt line 66: one wall removed, 2 of 6 beat the truth (both sides); OPEN.md line 15 has the owner's words. | none
+P7.2.18 | CANNOT SAY | Only the URL; sources.md row says 'part read' and mentions 1974 and 2000 plans; mass/bee.txt gives over 500 villas without the year 2000. No saved copy, web not used. | none
+P11.7.16 | NOT ANSWERED | hex_sort.txt line 204 default, not built; heron_screen.py rerun: person against door Delta E 32.4 to 16.0 (protan), but on the old app/villa.html colours, not the 20 m live.html. No colour blind reader tried. | Open: marks not built or read by anyone; the halving applies to the old page's colours (calculated).
+P1.10.20 | RIGHT | GATES_FAR.md: written 23:00:56, walls dead under 0.25 shown or over 0.60 wrong (both unseen houses). | none
+P8.2.14 | RIGHT | simulation_realism 'Tenth fault' line 283-284: largest jump 0.96 to 0.013 of free field at block walls (simulated). | none
+P1.2.14 | RIGHT | pile1_out.txt 'A out' and 'A in' lines match; they come from fox_rows_a.py, not the named fox_pile1.py, and dB are against the wall's own face echo. | Name sim/lab/fox_rows_a.py and say the dB are under the face echo.
+P1.5.16 | RIGHT | pile1_out.txt and villa.py PEOPLE list: four people and a cat. | none
+P1.10.19 | NOT ANSWERED | NIGHT.md 04:26 numbers match, but GATES_FAR.md lists G503 as a practice house, and the newer result (3 unseen houses fail from 20 m, commit f5e065c: 18, 0, 24 percent shown) is the first thing a professor would attack; it is missing. | First attack: the frozen rule failed on all three unseen houses from 20 m (simulated).
+P11.7.10 | RIGHT | Looked at live_view_20m_390.png: headline, both floors, button, map, six key entries and fold are all there. app/live.html changed at 12:53 today (longer key and footer), so the picture is of the older page. | Retake the 390 px screenshot of the current page.
+P7.4.17 | RIGHT | OPEN.md line 15 has 'for the drawing no need'; the answer claims nothing about what the city model holds. | none
+P11.4.8 | NOT ANSWERED | heron_screen.py rerun gives 1.48 and 1.21, but from app/villa.html colours, not the 20 m live.html; values are calculated, not measured; darker unseen areas are not built. | Open: on the old page unseen hatch is 1.48 to 1 (calculated); the 20 m page has not been checked against 3 to 1.
+P9.3.19 | RIGHT | seal_now.py and now_out.txt: best case 125 Hz -21 dB, -21-25+10log10(60000) = 2 dB, 24 dB under the leak; levels are assumed and the answer says so. Unit is dB sound pressure. | none
+P11.3.15 | TOO STRONG | live.html data summed: side 12 lines 10.1 m, street 5 lines 9.8 m. But the page has no dead-unit state: cells age by walk position, and a unit that stands still keeps cells within 1.1 m of it fresh (see(), REACH). | Walls a unit no longer covers turn red after 60 s; a failed unit is not modelled.
+P1.6.14 | RIGHT | Recomputed -4.343*(4 pi d/0.0937)^2: 2.0, 7.8, 31 dB at 5, 10, 20 mm. | none
+P9.10.11 | RIGHT | crow/batch_out.txt and crow_batch.py: 0.75/0.76, 0.82/0.83, 0.68/0.69, 0.64/0.73 on four street-side 20 m scans, 32 made-up houses. | none
+P8.3.6 | RIGHT | wolf_people_far.py and people_v4_paths.py trace to body points; owl and gecko reuse those. neon_people_standoff_toggle.py uses ellipsoids but no number from it is in docs. | none
+P7.5.16 | TOO STRONG | aim_rerun.txt: winner of 200 plans 0.0 of 12.0 m facing wall right, but the next line, winner of 1,000 plans, 5.1 of 12.0 m right; only the worse one is quoted. | Without the true plan the winner had 0.0 of 12.0 m right among 200 plans and 5.1 of 12.0 m among 1,000, with 19.3 m wrong (simulated).
+P9.10.16 | TOO STRONG | crow_senses.py line 13 only computes c/2B: 7.5 m and 0.94 m (checked), against 4.7 cm. 'Cannot draw walls' was not tested. | Cells of 0.94 to 7.5 m (calculated) are far coarser than our 4.7 cm; drawing walls from them was not tried.
+P9.6.5 | RIGHT | hex_sort.txt line 120 holds the same default and reason. | none
+P6.5.12 | RIGHT | 10 log10(8) = 9.0 dB; people/paper.md line 33 says it needs 8 receive chains. | none
+P4.9.8 | RIGHT | walls_ground_floor.md lines 20 and 200, START_HERE.md line 108. | none
+P3.4.18 | RIGHT | raven p1_out.txt and now_out.txt: 10 to 30 mm west true 11.6 to 12.5 m, false 7.1 to 9.8 m; front false 2.7 to 3.6 m; 1000 mm true 11.4 and 7.2 m. | none
+P4.5.7 | TOO STRONG | crane/far_sums.txt: west 0.17 (10.1 m) against 0.00 (7.2 and 1.1 m); front has 0.00 for the first lines and nothing behind. Counts drawn lines in front, not walls crossed, on one scan. | On one west scan the marks behind drawn lines were no worse (8.3 m of line, simulated); weighting by walls crossed was not tested.
+P1.8.5 | RIGHT | Listed G502 HARD furniture: kitchen_base x 6.2 to 8.9 m on the back wall; east has wardrobe, fridge, washer; no kitchen cabinets or bath there. | none
+P9.8.4 | RIGHT | hex_sort.txt line 123 default on P9.6.15; stated as our default. | none
+P9.10.24 | RIGHT | crow/batch_out.txt: 62 of 410 = 0.15, 12 of 312 = 0.04, 0 and 0. | none
+P1.5.4 | RIGHT | fox/now_out.txt: median end error 0.33 m west, 0.77 m front (3 of 4 pieces each); counts 12 and 18 from pile1_out.txt. | none
+P4.5.14 | RIGHT | walls_ground_floor.md line 122: true kept 0.15, 0.50 required; near-house geometry, stated. | none
+P10.10.7 | RIGHT | outbox.md lines 430-435: small coarse model, yard falls 9 dB against 25 dB with screen to the ground, full run asked afterwards (simulated). | none
+P10.6.14 | TOO STRONG | TEAM.md line 66 states the rule; nothing enforces it and answers on this sheet lack a status (e.g. P10.10.7). No 'measured column' file was found. | The rule is written; nothing checks that every number follows it, and we have measured nothing ourselves.
+P10.6.6 | WRONG | np.load of results/neon/raw_hollow_G502_west and front_far20_pole_aim.npz: no paths_wanted, spec_table or diffraction marks, though the live results use them (9 of 31 far20 G5 files lack these). | Most scans carry the fault marks, but the two aimed G502 scans lack the path cap, duplicate table and diffraction marks.
+P9.3.1 | TOO STRONG | TEAM.md has only 'Touching the house (hex)'; no 60 dB or 15 dB figure in the named source. Mass law gives about 5 to 17 dB outside a block wall at 125 to 500 Hz, much more at windows. | Ruled out because a wall microphone touches the house; the voice level outside is not shown by the named source.
+P2.2.3 | TOO STRONG | otter_far_rows.py line 49 prints typed constants (2 dB and 11 dB) for wet and dry soil; grass is not modelled; 21.8 dB is the garden wall there. | Wet soil reflects about 9 dB more than dry (assumed values); wet grass itself was not modelled.
+P4.2.5 | RIGHT | 0.2*(sqrt(2.5)-sqrt(3.5)) = -5.8 cm, 0.2*(sqrt(4.5)-sqrt(3.5)) = +5.0 cm; lynx/results.txt matches. | none
+P11.7.17 | RIGHT | hex_sort.txt line 205; neither app/villa.html nor app/live.html has Arabic text or dir=rtl. | none
+P3.10.9 | RIGHT | hex_sort.txt line 24; stated as our default, not built, not tested. | none
+P3.1.10 | RIGHT | FAR.md lines 3 and 6: 20 m outside the garden wall. | none
+P2.8.10 | RIGHT | walls_ground_floor.md lines 44, 79, 197: g 2.0 m, a 1.8 m in all villas before G501. | none
+P11.6.9 | NOT ANSWERED | hex_sort.txt line 194 default, not built; the answer itself says missed stretches still show as dotted 'nothing seen' floor; no reader test. | Open: the screen does not yet mark a missed stretch as unsearched.
+P3.1.2 | RIGHT | raven/houses_out.txt: 0.18, 0.40, 0.00, 0.00, 0.24 shown (G504 draws 0.0 m; G503 uses an older scan). | none
+P11.2.20 | TOO STRONG | TEAM.md line 36 people counts (73/109, 12/107, 3/108) are from about 1 to 3 m, not 20 m; at 20 m people are not looked for, so 'nobody detected' would mislead (live.html now says so). | It cannot prove a house empty; from 20 m people are not looked for, and the screen should say that.
+P11.10.9 | CANNOT SAY | heron/sources.md: MIT LL slides, 2 to 4 GHz, people behind concrete, text search only; no saved copy to check 4 and 8 inch or vehicle. | none
+P10.9.12 | RIGHT | docs/prompt-99.md line 43: 10 ideas, 5 fields, pick 3, cheapest within 20 minutes. | none
+P2.10.17 | RIGHT | rank3.txt line 1 of front and west: moved 2.5 m 0.0 of 23.7 and 2.1 of 36.9 m (6 percent) at -32 dB. | none
+P1.7.14 | RIGHT | crow batch_out.txt 'full': west 0.35 against 0.06 moved, front 0.30 against 0.00 at 2.5 m (simulated). | none
+P10.6.13 | RIGHT | No .tex or Clew paper draft found (SPIE_CS_paper.pdf is another group's paper); hex_sort.txt line 150. | none
+P6.3.14 | TOO STRONG | bat_slabs.py rerun: 2 cm clothes -0.7 dB two ways (matches). No sweatshirt in the named script; bat/sources.md row on the 26.5 GHz paper records 'blanket did not spoil it'. | 2 cm dry cloth costs 0.7 dB two ways (calculated); a close-range 26.5 GHz test says a blanket did not spoil breathing (measured by others).
+P7.10.16 | RIGHT | ant/plan_tests_output.txt: wrong winners lead 2.04, 3.34, 2.62, 3.67 dB; G502 true leads 0.16 dB (1 m, simulated). | none
+P1.5.5 | RIGHT | pile1_out.txt: 6 ground and 9 upper pieces. | none
+P5.4.14 | RIGHT | mole/last_out.txt: 0.22/0.44 west, 0.13/0.29 front, 36+15 = 51 end lanes; mole_last.py rule read. | none
+P5.3.4 | RIGHT | mole_far_rows.py R = 27 m and far_rows.txt line 12: -21.9 dB against block wall, no noise. | none
+P5.9.10 | TOO STRONG | Named doors_and_furniture.md has trap 3 (small flat faces too strong) and line 151, but no calculation that a face is found only from places facing it; edges also return echo. | Mirror law says a flat face answers strongly only when seen about straight on (textbook); the named file shows only that small faces are too strong in our simulator.
+P11.1.16 | CANNOT SAY | Default is stated; PBS page not reachable from here. gecko/sources.md (fetch summary) supports 'more than 50 agencies', not the 6,000 dollars. | none
+P10.4.8 | RIGHT | test_protocol_99.md lines 20-21: scored once, under 99 percent is not reached, retry needs 40 new villas. | none
+P7.6.17 | RIGHT | Ruled out by the owner's no-drawing order (OPEN.md line 15); the method is written as a test still to do. | none
+P1.5.14 | RIGHT | pile1_out.txt: 31 pieces, sizes 93. | none

@@ -1,0 +1,59 @@
+P3.9.18 | RIGHT | hex_sort.txt holds the same default, marked "design target, not tested". HARDWARE_SPEC.md, named as evidence, says nothing on charging. | none
+P11.5.17 | RIGHT | grep of app/villa.html and live.html: no alert, confirm, prompt or dialog. live.html has a sheet that opens only on a tap. | none
+P6.1.16 | RIGHT | hex_sort.txt line matches; the quote is in docs/prompt-99.md line 4. | none
+P3.4.10 | RIGHT | claude_depth_shake.txt: aligned at 100 mm west 0.37, 0.37, 0.36 at 0.21 to 0.22, street 0.30 at 0.23; raw up to 0.49 wrong (simulated). | none
+P2.7.18 | RIGHT | raven_face_power.py rerun: -63 dBm face, leak 16 to 56 dB above (calculated). The absolute levels assume 14 dBm radiated, which the answer does not say; our wall band allows about 1 uW. | Add "with 14 dBm radiated"; the 16 to 56 dB gap holds at any power.
+P7.6.2 | RIGHT | NIGHT.md holds the no-drawing order; ant/plan_tests_output.txt ranks 1, 21, 128 match; the rest is written as a test not run. | none
+P9.8.14 | RIGHT | By hand, mass law 20 log10(f m) - 47: 59 dB at 1 kHz, 91 dB at 40 kHz for 200 kg/m2 (calculated). TEAM.md does not hold the sum. | none
+P11.4.5 | RIGHT | hex_sort.txt matches; villa.html has a "Way in" label and no north or compass code. | none
+P3.10.5 | RIGHT | README.md line 83: whole width of the house, a stop every 10 cm. | none
+P7.5.7 | RIGHT | NIGHT.md order holds; the rest is written as a test not run. | none
+P1.9.15 | RIGHT | otter_yard_out.txt lines 31 to 33; by hand at 4.8 GHz two way: 0.70, 4.39, 17.6 dB (calculated, errors as rms). | Say "rms".
+P1.1.5 | TOO STRONG | fox_pile1.py rerun gives 0.3 to 2.4 and 1.6 to 22.9 dB, but it models solid concrete (er 5.24), not block; with er 3.5 my sum gives about 17 dB at 20 degrees, not 23. pile1_out.txt does not hold these lines. | For smooth solid concrete (er 5.24) the losses are 0.3 to 2.4 and 1.6 to 23 dB; block with another er differs by several dB.
+P1.4.14 | WRONG | fox_materials.py has no corner sum and no 8 to 10 dB; fox/items P1.1.3 (fox_corner_far) gives the floor-wall corner 1 to 5 dB under a face from a 2.3 to 2.8 m pole, rerun values H 0.7, V 3.8 to 4.7 dB (calculated). | No mirror echo from level floor or ceiling; the floor-wall corner returns about 1 to 5 dB under a face from pole height.
+P6.11.9 | RIGHT | agents/TEAM.md "Ruled out": touching the house (hex). | none
+P2.4.4 | RIGHT | Redone by geometry: after the face the ray moves away from the house and level ground keeps that direction. | none
+P1.9.19 | RIGHT | Marked as own judgement; 4.7 cm = c/(2 x 3.2 GHz) checks. | none
+P4.3.7 | RIGHT | crane_controls.py on_at takes a maximum over 17 bins of 3 cm (0.24 m each side); far_sums.txt says the same. | none
+P4.5.5 | RIGHT | crane/over.txt: agreeing 4.5, 4.0, 0.0 m; union 19.1, 16.5, 14.3 m (simulated). | none
+P3.9.3 | CANNOT SAY | TDRA regulation is an outside file, not on this laptop. | none
+P11.5.20 | RIGHT | hex_sort.txt matches; a render of live.html shows button, unit map, note and fold all still on screen. | none
+P3.2.6 | RIGHT | DECISIONS.md line 54 says the same, mirror echoes only. It also says edge and corner echoes are not measured, which the answer leaves out. | Add "edges and corners may still be heard".
+P7.2.3 | RIGHT | plans_habits.md table: 23/28 and 11/16 (69 %). | none
+P1.9.10 | RIGHT | By hand: quarter of 62.5 mm is 15.6 mm, 16 ms at 1 m/s; otter_yard_out.txt line 34. | none
+P7.2.7 | RIGHT | plans_habits.md: 16/19; prompt-99.md line 4 holds the quote. | none
+P10.8.8 | TOO STRONG | git rev-parse now gives HEAD and origin/main 286e029, not 801b076, and git status shows many unsaved changes; true only as of 04:20. | At 04:20 both were 801b076; say the time, or give the current 286e029.
+P7.8.4 | RIGHT | bee/rules_stats.txt: median 3.8 % (walls 2.6, furniture 1.2) over 200 villas. "Cannot filter" assumes false marks fall anywhere. | none
+P11.10.14 | CANNOT SAY | Maker page is outside, not fetched. | none
+P11.7.11 | RIGHT | Rendered current live.html at 1024 x 768: width 1009 px, no sideways clipping, no label on the button; the page scrolls down (840 px), and it was edited at 12:53 after the 04:11 shot. | none
+P6.8.20 | TOO STRONG | The default is in hex_sort.txt but villa.html has no "moving, kind unknown" mark (it has "Moves, height unclear"); the answer does not say it is not built. | Add "(not built)".
+P3.10.17 | TOO STRONG | PROBLEMS.md P1.3.1 gives 11 to 15 dB for block, but "window" also covers coated glass, which fox_materials.py puts at 17 to 35 dB one way, more than the block. | Facing an open window, plain glass or a wood door skips up to 11 to 15 dB; coated glass or a metal door is worse than the wall.
+P7.8.15 | RIGHT | bee/vote20.txt lines 13, 26, 39: fit up 17, 14, 25 dB, kept 0.0 m on G501, G502, G504 (simulated). | none
+P10.10.2 | RIGHT | sha256sum of both files equals the SEALED lines in ai-bridge inbox.md 452 and outbox.md 453. | none
+P4.7.20 | RIGHT | fox/batch_out.txt 0.10, 0.25, 0.00, 0.14; over.txt union upstairs 0.32, 0.25, 0.46 (simulated). | none
+P3.9.10 | RIGHT | hex_sort.txt matches; it is a design default. | none
+P7.6.20 | RIGHT | plan_tests_output.txt: true plan first only in G502 (21, 1, 128 and so on). | none
+P11.8.18 | RIGHT | hex_sort.txt matches, "(none built)" stated; no lock in villa.html. | none
+P1.1.12 | RIGHT | fox_materials.py rerun: -6.3 against -9.2 dB, loss 10.1 against 9.4 dB (calculated, on solid 10 cm concrete, tile er 6 assumed). | none
+P4.11.16 | RIGHT | mole/lines_off.txt: 0.38/0.43 and 0.30/0.20 against 0.35/0.30 and 0.21/0.23; on_at only deletes peaks. | none
+P6.12.4 | RIGHT | hex_sort.txt matches; villa_gen.py asserts 5 people; people.md: 3 per floor placement. | none
+P7.6.3 | RIGHT | START_HERE.md line 94 gives 0.1 dB and walls_ground_floor.md line 177 gives 0.2 dB (simulated). | none
+P11.2.6 | CANNOT SAY | NASA JPL page is outside, not fetched. | none
+P11.1.3 | RIGHT | hex_sort.txt matches; helpers.md 20:18 records that the 1 uW class excludes aircraft. | none
+P3.10.19 | TOO STRONG | wolf/far.out: 0.10, 0.15, 0.19 is one unit at 25 mW with a guessed 25 dB garden wall; at our 1 uW it is 0.02 to 0.09, and the answer names no power. | With 25 mW (licensed band) and one unit, standing found rose 0.10 to 0.19 up to 16 min (calculated, garden wall guessed).
+P11.5.13 | RIGHT | hex_sort.txt matches; villa.html line 205 still shows "Wall sure" and "Shut door sure", as the answer says. | none
+P7.5.18 | RIGHT | NIGHT.md order holds; written as a test not run. | none
+P4.7.1 | RIGHT | By hand arctan(4.7/22) = 12.1 degrees; over.txt upstairs values match (simulated, rows 2.3 to 3.6 m only). Later 4.1 m rows show 0.32 to 0.36 upstairs (NIGHT.md 12:52). | none
+P9.10.28 | RIGHT | TEAM.md: touching the house ruled out; a contact pickup touches the door. | none
+P10.10.9 | RIGHT | DECISIONS.md lines 57 to 59: withdrawals named with the rerun. | none
+P5.5.8 | RIGHT | doors_and_furniture.md line 43: 0.113 and 0.864; things/answer.md item 6 proposes ranking. | none
+P2.4.20 | RIGHT | By hand: asin(62.5/87.5) = 46 degrees, limits 6.25 and 3.1 cm; otter_yard_out.txt lines 39 to 40. | none
+P5.3.10 | TOO STRONG | mole_stairs_doors.py puts the antennas 1 m from the wall (parts at 3 m range); small parts fall a further 1/range against a flat wall, about 18 dB at 24 m (my sum). The -22, -27, -17 dB are 1 m numbers. | From 1 m they are 17 to 27 dB under block wall; from 20 m they are weaker still (roughly 18 dB, not computed in the script), so still not usable.
+P1.4.6 | RIGHT | fox_far_three.py rerun: 0 of 369 and 0 of 237 wall places in the strips (simulated); crane_far_score.py B_GHOST 0.25 m. | none
+P3.1.3 | RIGHT | mass/BRIEF.md line 18: two men or two drones about 20 m outside the garden wall. | none
+P4.1.14 | RIGHT | hex_sort.txt holds the default. prompt-99.md, named as evidence, says nothing on parapets. | none
+P10.4.6 | RIGHT | crow/batch_out.txt: -0.01, 0.10, 0.00, 0.24, equal to tape run minus own-depth run (simulated). | none
+P9.2.14 | RIGHT | mass/BRIEF.md puts the set-up 20 m outside; a door pressure step needs a sensor at the house. | none
+P8.9.15 | RIGHT | seal/mass_out.txt: half float spacing at 250 ns is 2^(7-10) = 0.125 ns, 0.6 of 0.208 ns (calculated). | none
+P8.4.6 | CANNOT SAY | ITU 3.2 to 3.5 dB checks in materials_output.txt; Zhekov's 5.2 to 5.5 dB is in an outside PDF not on this laptop. | none
+P4.3.6 | RIGHT | crane_far_score.py line 51 and crane_controls.py: walk places start 0.5 m in from each end. "Only from square in front" is true of the mirror echo, not of the weak edge echo. | none

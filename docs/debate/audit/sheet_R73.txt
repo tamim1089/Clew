@@ -1,0 +1,116 @@
+# Sheet R73: 23 rows
+
+## P10.5.3
+Problem: Who did this before
+Answer (solved): MIT Lincoln Lab imaged a person behind a 10 cm solid concrete wall at video rate from 9.1 m (measured by others), and NIJ lists hand units on sale. Xaver 1000 and DARPA VisiBuilding are known here only from maker and summary pages.
+Source named: evidence: evidence: docs/debate/agents/raven/repairB_sources.txt; https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf table 1 p.6
+
+## P7.4.19
+Problem: Renovation permit
+Answer (ruled out): 20 m: A municipality copy of the engineering drawings is not asked for: no house drawing in the tool (hex 2026-12-23: "for the drawing no need"). For the record: Dubai reported building or altering without permit among violations (news).
+Source named: docs/debate/NIGHT.md; docs/handover/parts/simulator_and_realism.md 3.8
+
+## P8.4.9
+Problem: Gypsum board
+Answer (solved): Gypsum board 12.5 mm costs 0.9 to 1.4 dB and echoes 7 to 9 dB under a mirror (calculated from ITU values); a 12.5 mm board measured by others was called negligible.
+Source named: docs/debate/agents/ant/materials_output.txt:3; docs/debate/agents/raven/repairB_sources.txt (Zhekov 2018 quote)
+
+## P10.3.12
+Problem: Lines at the most common depths
+Answer (solved): 20 m: with no radar, lines at the commonest wall places of G509 to G540 with the same drawn metres show 0.00 of G502 walls, and 300 draws by how common show 0.05, against the rule's 0.33 (simulated; one house, the one the limit was set on).
+Source named: evidence: sim/lab/crow_now.py, docs/debate/agents/crow/now_out.txt
+
+## P2.5.19
+Problem: Too sharp for something behind a wall
+Answer (ruled out): 20 m: width in depth is too weak a mark against the garden copy: on the G501 front, a house not used to pick it, it parted walls from the copy at only 0.69 (1.0 is perfect, 0.5 is chance), walls 0.33 m wide against the copy 0.27 m (simulated).
+Source named: docs/debate/agents/otter/more_out.txt:9, sim/lab/otter_more.py
+
+## P3.9.7
+Problem: Averaging while walking
+Answer (solved): Walls: with 10 to 30 mm position error per stop, shown is 0.30 to 0.38 and wrong 0.20 to 0.30 (simulated, G502, 20 m). People: movement is taken out only to about 1 mm, so stand still to listen.
+Source named: docs/debate/agents/lynx/pos20_out.txt:1-8, docs/handover/parts/people.md:127
+
+## P5.2.15
+Problem: Door with a chair behind it
+Answer (ruled out): 20 m: a chair or washer 0.5 or 1 m behind an open doorway changes the 2.3 and 2.8 m rows by 0 dB, and those rows cannot read the door anyway: open and shut wood differ 0.6 to 1.0 dB (calculated, flat model, no noise).
+Source named: docs/debate/agents/wolf/mole_far_rows_out.txt:2,6,8-11
+
+## P11.7.13
+Problem: Glasses or helmet display
+Answer (solved): Decided by us as a default the owner can change: no helmet view in version one. Neither page has a helmet layout, and we know of no trial on a helmet display.
+Source named: app/live.html; app/villa.html
+
+## P10.6.10
+Problem: Failures
+Answer (solved): Failures to print: in two of four villas nothing was drawn, and the house plan test once dropped 200 of 201 rivals by a bug (both on simulated data).
+Source named: evidence: evidence: docs/handover/START_HERE.md:44 and :70
+
+## P11.10.4
+Problem: Range-R by L3Harris
+Answer (solved): Range-R gives the distance to a person. NIJ test (measured by others): 74 % overall, 100 % moving, 58 % still, and 33 % still through cinder block. About USD 6,000 then.
+Source named: https://www.ojp.gov/pdffiles1/nij/grants/245944.pdf tables 8 and 13; opened again 23 December; docs/debate/agents/raven/repairB_sources.txt
+
+## P11.10.15
+Problem: Fibre cameras under the door
+Answer (solved): Under-door cameras (Tactical Electronics, Police Magazine) show a room past a door, one to four views by model, no price given; an officer must reach that door.
+Source named: https://www.policemag.com/technology/news/15337686/tactical-electronics-introduces-under-door-cameras ; opened again 23 December; docs/debate/agents/raven/repairB_sources.txt
+
+## P11.10.12
+Problem: Wi-Fi sensing start ups
+Answer (solved): Waving (Amsterdam) claims Wi-Fi detection of people inside and outside buildings, with pilots, and the article gives no accuracy or false alarm figure.
+Source named: https://bits-chips.com/?p=231892 ; opened again 23 December; docs/debate/agents/raven/repairB_sources.txt
+
+## P6.1.12
+Problem: Body heat
+Answer (ruled out): A thermal camera maker says thermal cameras cannot see through walls; walls are generally thick and insulated enough to block the infrared (their statement, not tested by us). So body heat does not help from outside a shut house.
+Source named: https://www.flir.com/discover/home-outdoor/can-thermal-imaging-see-through-walls/
+
+## P2.3.6
+Problem: Window sill and reveal
+Answer (solved): 20 m: inside lines are drawn only from 1.2 m behind the face, so anything reading nearer than that, such as a shallow window reveal, is not drawn (by the rule). The reveal's own echo depth was not calculated from a reveal size.
+Source named: sim/lab/crane_far_v4.py:12
+
+## P7.8.10
+Problem: Scene as a graph
+Answer (ruled out): Not built, our choice (the owner can change it): version one adds no plan-made or guessed walls. A graph over observed walls only would add no guess; it was not tried.
+Source named: docs/prompt-99.md:38 and :66
+
+## P11.10.2
+Problem: Camero Xaver 400
+Answer (solved): NIJ test (measured by others): Xaver 400 detected 93 % against the wall (still 90 %) but 47 % standing off (still 41 %). About USD 47,500 then.
+Source named: https://www.ojp.gov/pdffiles1/nij/grants/245944.pdf tables 1, 2, 8; opened again 23 December; docs/debate/agents/raven/repairB_sources.txt
+
+## P10.8.13
+Problem: Clock in the logs
+Answer (solved): Typed times drifted 2 to 11 minutes ahead in six entries (measured), the card machine's clock is UTC, 4 hours behind the laptop, and a status once said running after the job had ended. Take times from date, never type them.
+Source named: evidence: evidence: docs/handover/memory/read-clock-before-logging.md; docs/handover/memory/colab-scan-runner.md:15; /home/hex/ai-bridge/inbox.md:50
+
+## P1.2.8
+Problem: Walls broken by many doorways
+Answer (solved): 20 m, street side: the picture marks 0.31 of 183 places in inner doorways and 0.23 of 766 solid places, so it does not tell a doorway from wall (simulated, G501, G502, G504, G505, frozen rule; doors in mixed states).
+Source named: docs/debate/agents/fox/batch_out.txt:1-5, sim/lab/fox_batch.py
+
+## P7.7.3
+Problem: Learned plan generator
+Answer (ruled out): Not built, our choice (the owner can change it): version one adds no plan-made or guessed walls. No plan generator was trained. 13 real local plans are on file; whether they can train one was not tested.
+Source named: docs/prompt-99.md:38 and :66; docs/handover/parts/simulator_and_realism.md:343
+
+## P11.9.5
+Problem: Computer
+Answer (solved): Jetson Orin Nano Super developer kit: USD 399 at SparkFun, in stock (source: shop page, 23 December).
+Source named: https://www.sparkfun.com/nvidia-jetson-orin-nano-developer-kit.html ; opened again 23 December; docs/debate/agents/raven/repairB_sources.txt
+
+## P8.4.20
+Problem: Wood
+Answer (solved): Wood leaf 40 mm: 0.7 to 1.4 dB from ITU values (calculated); a 45 mm solid fire door measured 5.8 dB at 6.75 GHz (measured by others). Our villas' doors give 1.7 to 6.0 dB (simulated).
+Source named: docs/debate/agents/ant/materials_output.txt:9; docs/debate/agents/ant/houses_output.txt; arXiv 2405.01362 table II; docs/debate/agents/raven/repairB_sources.txt
+
+## P7.4.17
+Problem: 3D city model
+Answer (ruled out): A municipality copy of the engineering drawings is not asked for: no house drawing in the tool (hex 2026-12-23: "for the drawing no need"). A city digital twin of the house would be its drawing; what it holds was not checked.
+Source named: docs/debate/NIGHT.md; https://bonarchdraft.com/dubai-bim-circular-9-1-3/
+
+## P5.4.3
+Problem: Mirror on the wall
+Answer (solved): 20 m: a 1.2 m wide wall mirror at 0.9 to 1.9 m gives 4.5 and 5.8 dB against block wall on rows 1.2 and 1.5 m, a 0.6 m one 3.6 and 5.0; on rows 2.3 and 2.8 m both are 1.6 to 8.9 dB under (calculated, flat metal, no noise).
+Source named: docs/debate/agents/wolf/mole_far_rows_out.txt, sim/lab/mole_far_rows.py

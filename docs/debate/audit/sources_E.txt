@@ -1,0 +1,29 @@
+Quotes of outside pages for the rows in repair_E.txt. Read 23 December, about 13:10. "p." is the PDF page unless it says printed.
+P10.4.10 | arxiv.org/abs/1506.02629 | "Overfitting is the bane of data analysts, even when data are plentiful." The paper proposes a way to reuse a holdout set.
+P11.1.11 | ojp.gov/pdffiles1/nij/nlectc/245746.pdf p.15 | "All operators should receive instructional training from the vendor or from an experienced user ... practicing in the same manner and environment as the device would be used operationally is recommended."
+P11.10.17 | same file p.13 | "a person who is a shallow breather, resting or in a prone position (e.g., sleeping) might not be detected." / "TTWS devices will not penetrate solid metal surfaces"
+P11.10.17 | ojp.gov/pdffiles1/nij/grants/245944.pdf s.9.3.3 and table 8 | "The Range-R did not detect the target when he was lying on his back" / still percent detection 58, 44, 90 (Range-R, Xaver 100, Xaver 400). Tracking mode: "susceptible to detecting reflections of the target".
+P11.10.1 | 245944.pdf tables 8 and text | Xaver 100 62 % overall, 91 % moving, 44 % still; 10 seconds. 240729.pdf: "production Xaver 100 will retail for $9,000"; table range 8 m.
+P11.10.18 | ojp.gov/pdffiles1/nij/nlectc/240729.pdf | "Range-R costs approximately $6,000." / Xaver 100 "$9,000" / Xaver 400 "approximately $47,500". policemag.com article 15541542: "$15,000 per system".
+P11.9.19 | 240729.pdf | the two Camero prices above. camero-tech.com Xaver 1000 brochure: no price found in its text.
+P11.10.8 | policemag.com/technology/article/15541542 | "The small movements of breathing are enough for the radar to discriminate between the couch and the person." Battery 10 hours; $15,000 per system.
+P11.10.6 | csg.com/en/innovations/retwis-5-retia | "capable of detecting living beings behind a wall or other non-metallic obstacle"; "The average transmit power is only 2 mW."; range 40 m.
+P11.10.9 | archive.ll.mit.edu Thru-wall Imaging slides | "S-band, 2-4 GHz"; '8" thick concrete wall'; '4" thick concrete wall'; "Radar vehicle deployed".
+P11.10.13 | enterprise.dji.com/mavic-3-enterprise/specs | wide, tele and thermal cameras are listed; no through-wall sensing is mentioned.
+P11.10.14 | reconrobotics.com Throwbot 2 | 1.3 lbs (0.6 kg), typical run time 110 minutes, colour camera, one-way audio; no price listed.
+P11.1.16 | pbs.org newshour, 20 January 2015 | "More than 50 U.S. law enforcement agencies"; "nearly 200 devices for $6,000 each".
+P11.1.4 | ojp.gov/pdffiles1/nij/grants/246706.pdf A.2.1 (p.18, printed A-2) | Hostage Event: fast time, low false positive, low false negative, accurate location, accurate number: all "High".
+P11.2.15 | 246706.pdf s.5.4 (p.13, printed 10) | Area Search: fast time "Low - High", false positive "Medium", false negative "Medium - High".
+P11.2.6 | jpl.nasa.gov heartbeats in rubble | heartbeat "buried beneath 30 feet (9 meters) of crushed material"; tested by DHS and JPL.
+P11.8.15 | ISO 14117:2019 sample | "testing at 120 mW net power into a dipole antenna to simulate a hand-held wireless transmitter 15 cm from the implant" / "does not require testing of devices above 3 GHz".
+P2.2.20 | zenodo.org/records/4171633 | measured attenuation "approaching 11.5 dB/km ... at visibility 0.083 km".
+P3.9.2 P3.9.3 | TDRA UWB and SRD Regulations V5.0, 30 October 2023 | "Radiodetermination 2400 MHz - 2483.5 MHz 25 mW e.i.r.p EN 300 440"; "WAS 100 mW e.i.r.p. EN 300 328"; "10.5 GHz - 10.6 GHz 500 mW e.i.r.p"; "24.05-24.25 GHz 100 mW e.i.r.p"; "3.2.2 The usage is allowed on a non-interference and non-protection basis."
+P6.5.14 | TDRA regulations V4.0 (ib-lenhardt.com copy) | "Radiodetermination 2400 MHz - 2483.5 MHz 25 mW".
+P6.3.15 | arxiv.org/abs/2509.11767 table II | "Lying with sweatshirt and thick blanket 14 14" (radar against reference, breaths per minute; radar above the bed, no wall).
+P7.2.1 P7.2.2 P7.2.12 P7.2.18 | cogitatiopress.com article 7775 | 1974 plan: "the dirty kitchen outside of the living quarters ... The majlis has its own entry point". 2000 plan: "a large neighbourhood in Dubai, that has over 500 villas"; "the majlis has a separate entrance from the foyer". Figure 8 text: "the dirty kitchen provided outside so that the smell of cooking does not enter the visitors' space".
+P7.2.2 | frontiersin.org fbuil.2023.1153892 | "each individual unit has two entrances: the first leading to the majlis".
+P7.9.16 | dlp.dubai.gov.ae Law 3 of 2026 | art. 5(9): "establish, manage, and operate a digital platform containing all Building data in the Emirate". Art. 20 lets a competent entity ask police for help; no police access to the data was found.
+P8.4.17 | arxiv.org/pdf/2405.01362 | clear glass, co-polar 3.6 dB at 6.75 GHz; text: transparent glass wall "having 0.5 cm thickness".
+P8.4.6 | vbn.aau.dk Zhekov 2018 | solid red brick 6.5 cm; "5.24 dB for V-V and 5.54 dB for H-H".
+P9.4.6 | flir.com can thermal imaging see through walls | "glass acts like a mirror for infrared radiation".
+P9.5.1 P9.5.2 P9.5.3 | u-tokai.ac.jp GSR Part 3 slides | "Only justified in exceptional circumstances: human imaging for occupational, legal or insurance reasons; human imaging for concealed objects (smuggling, criminal acts/national security threat)".

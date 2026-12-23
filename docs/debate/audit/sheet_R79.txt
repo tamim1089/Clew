@@ -1,0 +1,39 @@
+## P7.3.19
+Cars and shoes at the door
+Answer (ruled out): 20 m: cars and shoes at the door are hidden from sight by the garden wall: from antennas at 2.8 m the house face is seen only above about 1.9 to 2.5 m, by wall height (calculated). Radio through the wall is not covered by this.
+Source named: hand sum: wall + (wall - 2.8) x g / 20, wall 2.0 to 2.5 m, house 1.5 to 4 m behind
+
+## P3.10.17
+Place to look through an open door
+Answer (solved): Stand facing an open window, plain glass or a wood door: it skips up to 11 to 15 dB of dry block each way (measured by others, PROBLEMS P1.3.1). Coated glass or a metal door is worse than the wall. From 20 m the garden wall stays in the way, and the gain in found share is not measured.
+Source named: evidence: docs/debate/PROBLEMS.md, docs/debate/agents/fox/items.md
+
+## P11.9.18
+Price per set
+Answer (solved): Current list: about USD 1,645 now and USD 798 plus AED 805 later (shop prices), before the mast's and Nuand's shipping, duties and the unpriced items.
+Source named: docs/hardware.md:26-44
+
+## P5.2.3
+Half open
+Answer (ruled out): A leaf at 45 degrees mirrors back only about 27 m along the row at 27 m depth; a 20 m walk gets at most 20 m from the door along the row, so its flash does not reach us (calculated, flat leaf; weak edge echoes not counted).
+Source named: sim/lab/mole_far_rows.py (R = 27 m, R tan angle)
+
+## P3.7.6
+Units left on the wall
+Answer (ruled out): A unit left 20 m out behind the garden wall, below about 6 m high, finds 0.03 to 0.04 of sitting people at 16 minutes with 25 mW (calculated, wall loss guessed). A ledge or stand at the house is not allowed by the set-up.
+Source named: evidence: docs/debate/agents/wolf/far.out, sim/lab/lynx_places.py
+
+## P11.9.4
+Cables
+Answer (solved): Five 1 m Molex cables at USD 17.00 each are an older price reading. A 10 m LMR-240 lead would lose about 4 dB at 2.5 GHz (maker data) and is not yet in the parts list.
+Source named: docs/hardware.md:22, https://www.fairviewmicrowave.com/images/productPDF/LMR-240.pdf
+
+## P3.5.12
+Noise waveform
+Answer (ruled out): A noise waveform is not needed: stepped tones with one sender at a time have no cross side lobes, and a full pass of 8 pairs takes 0.32 s at an assumed 100 us per tone (calculated; the radio's sweep time is not measured).
+Source named: evidence: docs/debate/agents/lynx/sums_out.txt, sim/lab/lynx_calc.py, docs/debate/agents/lynx/radio.md
+
+## P3.5.13
+Dwell time per tone
+Answer (solved): Echo to noise depends on total listening time. In the people runs each tone gets 19.5 us per 0.25 s frame; 8 receive chains at once would add 9 dB at the same radiated power (calculated). The wall runs already assume 16 receivers at once.
+Source named: evidence: docs/debate/agents/people/paper.md

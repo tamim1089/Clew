@@ -1,0 +1,59 @@
+P6.5.16 | TOO STRONG | wolf_batch.py: 10^((12-4)/10) = 6.3, but the 12 dB lack is from TEAM.md counts at about 1 to 3 m and 1 microwatt, not the 20 m stand. | A 4 dB better front end does not close a 12 dB gap measured in the close-range simulation; the 20 m gap is not given.
+P7.7.14 | TOO STRONG | bee/vote20.txt: half and half also gave 4.5 m on G501 and 5.5 m on G502 where habit alone gave 0.0; only G504 and G505 are quoted. | Half and half beat habit alone on G501, G502 and G504 and lost 0.5 m on G505; echo alone gave 2.0, 3.0, 0.0, 0.0 m of 10 (simulated).
+P3.2.14 | RIGHT | lambda*22.5/(2*0.3) = 3.5 m, 0.6 m gives 1.76 m, rows 0.15 and 0.3 m repeat 7.0 and 3.5 m. The planned rows are 0.5 m apart (repeat 2.1 m). | none
+P7.2.1 | CANNOT SAY | Only a URL; bee/sources.md row (same author) says 1974 and 2000 plans, majlis with own entrance, part read. No saved copy. | none
+P4.3.16 | RIGHT | crane/batch.txt line: 0.1 m right and 0.1 m wrong added on G502 aimed west and front. | none
+P5.11.12 | RIGHT | doors_and_furniture.md lines 151 and 161: 293 pieces, 27 villas = 10.9; 18 on G502 ground counted from villa.py (mirror in); the named file does not give the 18. | none
+P8.1.11 | RIGHT | ant test_rows_output.txt: -35.8 dB field across, -62.3 dB along, a = 0.15 m, metal cylinder. | none
+P2.3.3 | RIGHT | pile1_out 'A out' 0 deg: -30 dB past 0.5 m, -47 dB past 1.0 m (from fox_rows_a.py); crane_far_v4.py NEAR = 1.2. | none
+P3.9.15 | NOT ANSWERED | README line 83 gives the fixed walk; no rule or reason says when the picture is good enough, and hardware.md now says other heights (2.8 and 3.3 m). | Open: the walk is fixed; no rule for stopping or walking again has been set or tested.
+P11.2.8 | NOT ANSWERED | seedtest.txt: 0.00, 0.00, 0.06 of points; the answer itself says not settled, so it should not be ticked. | Keep open until a 20 m trace passes the seed test.
+P3.5.19 | RIGHT | 8 x 401 x 100 us = 0.32 s; lynx/sums_out.txt line 9. 100 us a tone is assumed. | none
+P7.4.10 | RIGHT | OPEN.md line 15 order; the sketch remark is labelled as own reasoning. | none
+P8.4.13 | RIGHT | ant/materials_output.txt marble 30 mm: 1.0 to 3.4 dB once, echo -3.0 to -8.3 dB. | none
+P2.2.2 | RIGHT | lambda/(8 sin 90) = 7.8 mm, at 8 deg 56 mm; atan(2.8/20) = 8 deg. | none
+P3.2.12 | RIGHT | atan(3/22) = 7.8 deg, well inside a wide beam, so no tilt is needed (calculated); no tilt run was made at 20 m. | none
+P4.1.1 | RIGHT | lynx/redo_runs.txt base rows: west 0.32 behind, 0.43 first; front 0.26 behind, 0.33 first. | none
+P2.3.20 | RIGHT | 62.5 mm / 8 = 7.8 mm; otter_yard_out.txt 'smooth if bumps < 8 mm' at 4.8 GHz. | none
+P3.1.11 | RIGHT | villa_hard G502: next_w 3.16 m and next_e 2.07 m past the garden walls; hex_sort.txt line 9. | none
+P7.4.7 | RIGHT | simulator_and_realism.md line 262: Civil Defence Dubai 2008, new buildings, villas not named. | none
+P4.11.3 | RIGHT | far rows and crane_far_score.py line 63: drop within 0.25 m of g and 2g; -28.5 and -26.3 dB also recorded by a rerun in mole items. | none
+P6.12.5 | RIGHT | hex_sort.txt line 85; people_v4_run.py draws postures one third each. | none
+P8.9.5 | RIGHT | seal/now_out.txt: wrong 0.21/0.69/0.86 west and 0.23/1.00/0.66 front. | none
+P4.9.19 | RIGHT | mass/BRIEF.md line 18 lists the 1.0 m method-test line under the owner's words; crane.txt line 116 says inputs were made at 1 m. P4.9.2 and P4.9.3 were run and failed. | none
+P10.8.9 | RIGHT | TEAM.md lines 49-50: own folder and name prefix, 18 share 3 cores, change nothing else. | none
+P4.11.5 | RIGHT | hex_sort.txt line 43 default; stated as ours and prompt-99 marked as not the owner's sentence. | none
+P10.10.3 | RIGHT | PROMPT_DEBATE_GEMINI.md line 25: post only the sha256 seal, full text when both exist. | none
+P9.5.15 | RIGHT | TEAM.md line 43: touching the house is ruled out by the owner; a blower door touches it. | none
+P11.10.17 | CANNOT SAY | NIJ PDF not reachable; heron/sources.md and raven/repairB_sources.txt support low still-person rates, not the lying trial or reflections as people. | none
+P4.8.19 | RIGHT | crane/batch.txt: over stair 0.20, 0.02, 0.25; beside 0.11, 0.17, 0.14. Small counts; G501 and G505 are somewhat higher over the stair. | none
+P11.7.7 | RIGHT | hex_sort.txt line 201; villa.html cream, app/index.html dark; app/live.html is also light only. | none
+P3.7.2 | TOO STRONG | wolf far.out wall lines match, but they are for a 25 mW radio at 2.4 GHz, which the answer leaves out; at 1 microwatt standing is 0.00 to 0.02. | With a 25 mW 2.4 GHz radio (not the wall radio): opposite 0.16, 0.23, 0.29, neighbouring 0.13, 0.20, 0.26 standing at 2, 8, 16 min (calculated).
+P11.5.15 | WRONG | app/live.html line 9: background #fff, ink #111; the officer screen is white, not cream (villa.html is cream #f6f2ea). | The officer screen app/live.html is white with no dark style.
+P3.4.20 | RIGHT | e = lambda*phi/(4 pi): 1.33 mm at 15 dB, 0.75 mm at 20 dB; the 0.79/0.46 part is labelled 1.0 m. | none
+P3.4.8 | RIGHT | claude_field_shake_rows.txt 100 mm 'aligned': 20 runs, only front stiff bar draw 1 (0.24 shown) misses the mark. Scan used (G502 aim) lacks paths_wanted and spec_table. | none
+P11.6.4 | WRONG | app/live.html line 151 (changed 12:53) reads 'something moves here', not 'someone here'; no 'hostage' or 'attacker' found. | A person mark would read 'something moves here'; armed or not is not tried.
+P1.3.5 | RIGHT | fox_materials.py rerun: 3 cm marble 1.0 to 3.0 dB once, echo -5.1 dB; 10 cm brick -8.6 dB. | none
+P1.2.16 | RIGHT | c/(2*8 MHz) = 18.74 m; 37.1-22.1 = 15 m is inside one repeat. | none
+P2.4.14 | RIGHT | otter/mass_out.txt: 0.0 of 3.8 m and 0.0 of 2.1 m at twice depth (shifted control also 0.0). | none
+P4.10.9 | RIGHT | crane/far_break.txt: under 8 m 0.31 of 26.4 m, 8 m or deeper 0.41 of 39.8 m. | none
+P11.2.18 | NOT ANSWERED | seedtest.txt as quoted; the answer says the count is not settled. | Keep open until a 20 m trace passes the seed test.
+P11.7.18 | RIGHT | live.html pointer code: drag turn only (mouse also tips); villa.html uses OrbitControls (zoom) and view buttons. | none
+P1.3.10 | WRONG | fox_materials steel door 121 dB, but mole/far_rows.txt 'shut steel leaf' is -8.8, -7.9, -3.8, +0.5 dB by row 1.2, 1.5, 2.3, 2.8 m: 8 dB louder only at the low rows. | From 20 m a steel leaf is 8 to 9 dB louder than the wall at 1.2 to 1.5 m rows but only 4 dB louder at 2.3 m and about equal at 2.8 m (calculated), so it is not shown to be easy to find.
+P11.6.8 | TOO STRONG | 1 in 5 is the best case; live.html footer now says about 4 in 10 metres of line were wrong over four houses. villa.html dashes are for guessed walls and draws them faint, which the default rejects. | app/live.html draws once-seen walls dashed and unknown areas hatched; over four practice houses about 4 in 10 metres of line were wrong (simulated); no reader has tried it.
+P2.7.16 | TOO STRONG | raven/remove_far.md table matches, but it scores depth under 6 m only and says the removal also erases a real wall covering over half the side within 1.5 m. | Same numbers for marks under 6 m deep, with the risk that a long wall within 1.5 m is removed too.
+P4.4.18 | RIGHT | walls_ground_floor.md line 121: -9.4, -18.6, -24.1 dB, 1.5 and 0.8 spreads apart, 2 needed; hex_sort.txt line 33. | none
+P6.8.9 | RIGHT | 2 x 1 m/s x f/c = 16 to 21 Hz; 4 looks a second reach 2 Hz; wolf/batch_out.txt. | none
+P9.8.12 | RIGHT | seal_senses.py: 0.2^2/(pi^2 x 5e-7) = 8,100 s = 2.3 h. | none
+P1.8.3 | TOO STRONG | villa BOUNDARY_H = 1.959 m is one value for G502 by construction; answer does not say it is the model, and its named source is the tick log itself. | In our simulated G502 the garden wall is 1.96 m on all sides, so height cannot explain the east side; real walls may differ.
+P2.3.1 | RIGHT | otter/far_lost_out.txt: zero shift 0.00 m west, 0.01 m front. | none
+P1.8.8 | RIGHT | sim/walk.py lines 197-198: one medium dry ground plane; stated as the model. | none
+P9.9.10 | RIGHT | hex_sort.txt line 139; stated as our default. | none
+P3.1.5 | RIGHT | 2*atan(7.5/27) = 31 deg, 2*atan(1.5/27) = 6.4 deg; the number is in raven_far_p3.py, not raven/paper.md. | none
+P6.7.13 | RIGHT | people_v4_run.py line 156 subtracts the time mean (the named sum script calls it). | none
+P1.5.17 | RIGHT | 5 bodies x 4 = 20; pile1_out.txt. | none
+P10.4.19 | RIGHT | START_HERE.md lines 45-65: closed methods with numbers, about ten filters. | none
+P11.10.6 | CANNOT SAY | csg.com not reachable; heron/sources.md supports 40 m, 2 mW, still people by breathing, not the rest. | none
+P9.5.14 | RIGHT | mass/BRIEF.md line 18 gives the set-up; the smoke test needs someone at the door. | none
+P8.3.15 | WRONG | people_owl_moves.py line 24 and wolf_people_far.py line 65: bodies are -11 dBsm mean, drawn -17 to -6 (cat -15), not '-11 to -14'; the point-body conclusion holds. | Wolf, Owl and Gecko use point bodies of -11 dBsm on average, so the 27 dB box fault reaches none of them.
+P10.3.3 | RIGHT | crow/far_ctrl.txt: mirrored 0.00, 0.01, 0.00 against 0.60, 0.50, 0.44. The G503 scan also lacks marks, and its shuffled control (0.49) beats the real lines (0.44). | none

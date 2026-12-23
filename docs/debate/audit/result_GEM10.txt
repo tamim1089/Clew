@@ -1,0 +1,60 @@
+P10.10.1 | RIGHT | claude_P6.md line 1 written alone, other file not opened; results/neon/neon_P6.md headed Sealed Answer | none
+P5.3.5 | TOO STRONG | mole_things.txt line 24 has a steel strip only (-9.4 to -10.0 dB); no aluminium in the named file; physics core is sound | A steel frame strip was calculated; aluminium was not run, though both metals reflect almost all.
+P3.6.15 | RIGHT | sums_out.txt line 11: far field of 35 cm at 4.8 GHz from 3.9 m | none
+P8.8.16 | RIGHT | simulator_and_realism.md line 137: wall end 1.0, window 4.7, box corner 10 dB (simulated) | none
+P1.4.5 | RIGHT | pile1_out.txt lines 22-23: -1/-7 dB at 0.28 m and -3/-31 dB at 1.11 m | none
+P7.6.13 | RIGHT | aim_rerun.txt lines 64-66: spread 2.90 dB, one wall removed median 0.86 dB | none
+P4.2.3 | RIGHT | lynx/results.txt lines 63-66: 2.5, 5.2, 8.4, 12.1 cm | none
+P11.8.8 | TOO STRONG | hex_sort.txt line 215 gives the default; app/live.html lines 45 and 154-163 show ages on the screen; the claim rests on the old villa.html | Pictures are planning aids only; no scan log or file hash is kept, though the live screen shows how old each part is.
+P2.4.18 | RIGHT | otter_yard_out.txt lines 43-45: -13, -31, -92 dB; 8.9 cm (calculated) | none
+P7.1.4 | RIGHT | scope choice; rules_stats.txt line 4: 9 % within 0.15 m | none
+P2.6.5 | RIGHT | otter_far_rows_out.txt line 57: -15 dB at 3 m; a car behind the antennas cannot block the path to the house | none
+P11.6.15 | RIGHT | G502 aimed txt files: 0.35 west, 0.30 street, moved 1 m 0.00; live.html line 287 has the 5 m bar | none
+P8.1.14 | NOT ANSWERED | hollow.py top text and crane_far_score.py line 33 (H_hollow) agree; phase after many bounces was never compared with a full-wave room | Every sheet is computed at each tone, but phase after many bounces is untested.
+P7.2.2 | CANNOT SAY | no saved copy of either paper; C_layout.md line 155 cites the first URL only as a search summary on a different point | none
+P5.9.19 | RIGHT | ran bat_slabs.py: echo -0.6 dB, two ways -23.3 dB | none
+P4.10.1 | RIGHT | aimed G502 txt: moved 1.0/2.5 m 0.00/0.06 and 0.00/0.00 against 0.35 and 0.30 (simulated) | none
+P7.5.1 | RIGHT | aim_rerun.txt line 19: G502 west 20 m added wall beats true 8 % of 200 | none
+P10.2.4 | RIGHT | walls_ground_floor.md line 50 | none
+P1.9.12 | RIGHT | far_aim_rerun_out.txt: west -24, -25, -28 dB; front -28, -35, -47 dB | none
+P1.5.8 | NOT ANSWERED | pile1_out.txt line 3: 4+8+2 = 14; a count of unknowns does not find any door state | G502 has 14 door states to find and none is found yet.
+P2.10.10 | RIGHT | p1_out.txt lines 39-41: 13.4 and 13.5 m, 1.9 m false, 0.5 and 0.6 m differ | none
+P2.8.19 | RIGHT | upper_floor_and_false_echoes.md line 177: 25.21 - 18.74 = 6.47 m | none
+P9.9.20 | RIGHT | hex_sort.txt line 140; test_protocol_99.md has no such lines, as stated | none
+P7.8.16 | RIGHT | choice; prompt-99.md line 66 Mark guesses | none
+P9.7.1 | RIGHT | hex_sort.txt line 127 and the prompt-99 quote | none
+P3.4.17 | RIGHT | face_ruler.txt: raw 0.37/0.40, aligned 0.36/0.21; street 0.30/0.23; shake rows 100 mm along keep 0.32 to 0.37 (simulated, aimed scans without path-cap marks) | none
+P2.6.20 | RIGHT | otter_far_rows_out.txt lines 2, 8, 9; lynx_recheck_otter.py: ray at garden wall 1.34 and 2.3 m against wall 1.96 m | none
+P4.10.13 | RIGHT | crane/batch.txt P4.10.13 line: 0.00, 0.30, 0.23 | none
+P10.4.15 | RIGHT | START_HERE.md line 44: wrong from 0 to 0.84 over five refits | none
+P6.4.11 | RIGHT | ran bat_small.py: skin 7.4 um, 1 mm absorbs 1167 dB | none
+P11.8.9 | RIGHT | hex_sort.txt line 216; choice | none
+P9.2.20 | RIGHT | hex_sort.txt line 110; choice | none
+P10.10.4 | RIGHT | PROMPT_DEBATE_GEMINI.md step 4, line 26 | none
+P6.11.16 | RIGHT | hex_sort.txt line 80: radar only; choice | none
+P7.1.7 | RIGHT | scope choice, prompt-99.md | none
+P3.7.19 | RIGHT | crane/r56.txt lines 12-13: 948, 303, 1188, 378 | none
+P2.8.9 | RIGHT | raven/paper.md line 52: copy at depth g for every R | none
+P10.2.2 | RIGHT | 14_validation-statistics.md B036 line 42: four rules scored on one villa | none
+P3.6.6 | RIGHT | DECISIONS.md line 42: contact ruled out by hex | none
+P11.10.18 | CANNOT SAY | hardware_physics.md lines 118-119 give 47,500, 9,000 and 6,000; the Detex Pro 15,000 source is not saved | Range-R USD 6,000, Xaver 100 USD 9,000 and Xaver 400 USD 47,500 (2012 survey); the Detex price is unchecked here.
+P6.8.6 | TOO STRONG | wolf batch_out.txt line 2 and wolf_batch.py line 5 say 20 dB or more; 34 dB and half of sitting people are in neither | Heart echo is 20 dB or more under breathing (calculated), and breathing from 20 m is already too weak.
+P10.3.2 | RIGHT | crow/now_out.txt: 0.33 shown; others 0.01, 0.00, 0.07, 0.05 with 0.62 to 0.88 wrong | none
+P8.1.18 | RIGHT | ant small_output.txt: 10 cm at 1 m/s and 0.1 s | none
+P5.5.17 | RIGHT | hex_sort.txt line 60; choice | none
+P4.4.2 | RIGHT | crane/batch.txt P4.4.2: 4.3 m right and 1.4 m wrong lost | none
+P9.2.12 | RIGHT | 0.04/(9.87 x 5e-7) = 2.3 h from seal_senses.py lines 6-8 | none
+P11.2.7 | NOT ANSWERED | seedtest.txt: 0.00, 0.00, 0.06 against 0.90; answer is a test | none
+P11.4.19 | RIGHT | hex_sort.txt line 179; crow items.md line 109: 0.41 for one suspect against 0.14; choice, not built | none
+P10.4.11 | RIGHT | test_protocol_99.md line 3 | none
+P5.8.18 | RIGHT | doors_and_furniture.md line 132: fridge 5 of 9, metal 12 of 24 | none
+P2.3.13 | RIGHT | geometry: face door is inside the 1.2 m blank; crane batch.txt: G501 0.18/0.24, G504 face not heard | none
+P5.9.9 | RIGHT | ran bat_slabs.py: 10 cm water -57.3 dB two ways, echo -2.0 dB | none
+P5.6.18 | RIGHT | hex_sort.txt line 64; choice | none
+P8.1.2 | RIGHT | slabwave_output.txt -49 to -60 dB at 1 and 3 m; slab20_out.txt -75.3 dB at 20 m (calculated, flat faces only, as said) | none
+P9.3.14 | RIGHT | crow/sources.md line 8: Felber 2015, marginal under 3 m through a 4.3 cm door | none
+P10.3.6 | RIGHT | people.md line 161: 300 empty houses, 4.8 against 6.0 | none
+P4.5.17 | RIGHT | crane/over.txt: 2.2 of 6.0 m, 0.0 of 5.5 m, G504 0.0 m (the 8 dB lower limit) | none
+P10.8.5 | RIGHT | disk-cleanup memory: 07:47, 22 s; the day was 22 Dec, not today | none
+P10.3.11 | RIGHT | crow/far_ctrl.txt: random depth 0.02 to 0.04 shown, 0.94 to 0.95 wrong against 0.60, 0.50, 0.44 | none
+P10.8.19 | TOO STRONG | zip is 103 MB, 6797 files, 22 Dec 16:25; make_handover_zip.py line 19 removes only one private kind of link | The zip of 22 Dec 16:25 has one kind of private link removed, not all links, and is out of date.

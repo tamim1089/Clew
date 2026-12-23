@@ -1,0 +1,60 @@
+P1.1.9 | RIGHT | fox/geometry_out.txt: -34.2 and -35.2 dB, -21.5 dB focused; NIST values in fox/items.md and sources.md: 50.8 plain, 50.2 with 1 %, 52.9 with 2 % steel | none
+P7.7.11 | RIGHT | prompt-99.md is a radar-only plan; no bias-to-common-houses count in ant/plan_tests_output.txt | none
+P7.10.14 | RIGHT | agents/TEAM.md:53 never open G401 to G440 | none
+P10.7.15 | RIGHT | claude_unseen_G501_front.txt:5 0.18 of 41.0 m, 0.24 of 11.8 m wrong; claude_unseen_G504_front.txt:5 0.00, nothing drawn; simulated | none
+P4.5.13 | RIGHT | crane/sides.txt: upper walls 9, over a lower wall within 0.15 m: 2 | none
+P10.2.1 | RIGHT | research/audit/14_validation-statistics.md:14 B008, settings chosen looking at villa A's scored map; the guard is a rule to follow | none
+P4.2.20 | WRONG | answer says keep 0.20 m shown and 0.30 m wrong and ask if 0.20 is close enough; the named hex_sort.txt:31 says "Keep 0.35 m and print the score at 0.2 m beside it"; crane_far_c.py:5 scores 0.20 and 0.30 | The default on file (hex_sort.txt:31) reads keep 0.35 m and print 0.2 m beside it, while the far scorer counts shown within 0.20 m and wrong beyond 0.30 m; the two need to be settled.
+P5.3.9 | RIGHT | mole/far_rows.txt:12 and 14: table edge -37.4 to -38.5 dB, 5 cm wood frame strip -21.9 dB (the "door edge" is that strip) | none
+P4.9.2 | RIGHT | crane/batch.txt:16: wrong 0.29, 0.29, 0.45, 1.00 on G501, G502, G504, G505, simulated | none
+P2.2.7 | RIGHT | geometry: face, step, face copy sits as deep as the step stands out, 0.3 to 1 m, under NEAR = 1.2 in crane_far_v4.py:12 | none
+P2.4.15 | TOO STRONG | otter_far_rows_out.txt:8-11: a ground path goes through the garden wall and pays 21.8 dB two ways; nothing says this comes on top of the straight path's own crossing, which is the same wall | Ground copies of inner walls pass through the garden wall, about 21.8 dB two ways (calculated).
+P2.5.5 | RIGHT | otter/more_out.txt lines 6-20: walls against copy 0.93 (G501), 0.94, 0.98; against other false 0.50, 0.52, 0.57 | none
+P11.5.6 | RIGHT | hex_sort.txt:183 default b; the "Numbers and assumptions" fold is at app/villa.html:48 | none
+P2.3.19 | RIGHT | sqrt((22.1 + s)^2 + 2.5^2) - 22.1 = 0.14 m at s 0 and 3.12 m at s 3 | none
+P3.7.17 | RIGHT | walls.md:213-214: -9.4, -18.6, -24.1 dB, spreads 6.3, 4.3, 6.5, apart 1.5 and 0.8, pass over 2; cross6.py puts units 1.57 to 3.29 m from the house | none
+P3.6.11 | RIGHT | lynx/results_tests.txt:34: 0.6 m lens, 14 cm thick, 19 kg | none
+P4.7.2 | RIGHT | crane/upper_sums.txt: 20 cm slab 18 dB one way, 36 there and back, 44 at 60 degrees (band 11 to 24 dB one way) | none
+P7.7.16 | RIGHT | bee plan_edits files: 0.5 to 0.8 ms per plan; 100,000 plans give 50 to 80 s | none
+P5.8.14 | RIGHT | logic: an echo gives strength and place, not weight or fixing | none
+P2.8.2 | RIGHT | raven_calc.py rerun: 7.69 degrees per mm, 0.75 mm for 20 dB, 0.075 mm for 40 dB | none
+P11.2.1 | RIGHT | results/neon/wolf_people/seedtest.txt 0.00, 0.00, 0.06 of points; no 20 m number claimed (NIGHT.md 12:19 later passes a strength gate, so the test can now be run) | none
+P7.1.13 | RIGHT | bee/plans_habits.md:32: 28/28, 100 % (88-100), about 73 plans needed for 95 % | none
+P2.6.6 | RIGHT | DECISIONS.md:42 and 71: 0.84 at 20 % wrong 5 cm from the walls, limit chosen with the true plan; contact ruled out | none
+P11.6.17 | RIGHT | hex_sort.txt:198 default; heron/screen.md:12 47 % sitting, 49 % lying, from simulated find rates | none
+P5.6.7 | RIGHT | mole_things.txt:67 gives 32 degrees for 0.175 rise; mole_things.py:58 stairs 0.25 rise on 0.28 run give 42 degrees | none
+P7.6.19 | RIGHT | bee/aim_rerun.txt:21 and 52: mirror -17.5 and -15.5 dB; plan_edits_G503_5.txt:10 +2.89 dB | none
+P2.9.12 | RIGHT | raven_far_p2.py:35: 2 x 2 x ((15 + 45) + (11.4 + 45)) m at 1 m/s = 466 s, 7.8 minutes | none
+P10.10.12 | RIGHT | agents/TEAM.md:53 never open G401 to G440; said to be unenforced | none
+P1.4.1 | RIGHT | fox/geometry_out.txt: leak copies at 18.75 and 37.50 m; 37.48 - 22.1 - 15 = 0.4 m | none
+P3.2.17 | RIGHT | 10 mm x sin 5 degrees = 0.87 mm; at 64 degrees 9 mm; 7.7 degrees per mm at 3.2 GHz | none
+P3.3.7 | RIGHT | transmitter places in the G502 far20_pole files span 12.4 m west and 15.6 m front | none
+P1.9.9 | TOO STRONG | hex_sort.txt:2 gives 2 minutes, report 30 s, 6 dB; the wall walk "12 to 16 minutes, 3 s a stop" cites hardware.md line 108, but the file has 55 lines and no such figure | Hold 2 minutes still per side to listen for people and report what 30 s gives; 120 to 480 s adds 6 dB (calculated); wall walk time is not given in the named files.
+P9.1.20 | RIGHT | seal_far20.py:19: 20 log10(25/4) = 15.9 dB, calculated for a source inside the house | none
+P3.9.16 | RIGHT | 25 mW x 120 s = 3 J; 25 mW over 1 uW = 25,000 = 44 dB | none
+P8.3.7 | RIGHT | ant/far_rows_output.txt:1-4: cos 0.14, 0.000 to 0.087 dB lost | none
+P8.3.1 | RIGHT | sim/hollow.py top text gives every sheet its value per tone; crane_far_score.py:33 reads H_hollow | none
+P10.4.7 | RIGHT | logic as stated; test_protocol_99.md:18 wants frozen rules, and results/oneside/around/final99/ does not exist | none
+P1.10.13 | RIGHT | otter/mass_out.txt: 0.35 and 0.30 shown fall to 0.00 when judged 0.5 m off | none
+P4.4.15 | RIGHT | crane/now_out.txt:7: 26 meeting places, meeting wins 0.24 of the time | none
+P2.5.13 | TOO STRONG | neither named script holds a door-move test; "police cannot move doors" leaves doors moved by people inside untried | Police cannot move inside doors on purpose from 20 m; whether doors moved by people inside would help has not been tested.
+P3.5.13 | TOO STRONG | people/paper.md:11: 19.5 us per tone and +9 dB are for the people runs; the same line says the wall runs already assume 16 receivers at once | In the people runs each tone gets 19.5 us per frame; 8 receivers at once would add 9 dB (calculated), which the wall runs already assume in another form.
+P9.6.10 | RIGHT | agents/TEAM.md:43 touching the house ruled out by the owner | none
+P10.2.15 | RIGHT | walls_ground_floor.md:48 1.000 and 0.999 with walls moved; audit 14 B006 known wall thickness fed to the imager | none
+P7.5.6 | RIGHT | bee/aim_rerun.txt: mirrored ranks 15 and 91 (front), 70 and 104 (west) of 200 | none
+P1.10.18 | RIGHT | hex_sort.txt:4; otter_far_rows_out.txt:66: -8 dB (Lynx -10); 17 - 13.4 = +4 dB; +44 dB gives 36 to 48 dB | none
+P1.5.6 | RIGHT | fox/pile1_out.txt: 6 ground and 9 upper inner wall pieces in G502 | none
+P5.8.6 | RIGHT | hex_sort.txt:65; doors_and_furniture.md:181 names right for 30 of 184 | none
+P9.6.3 | RIGHT | hex_sort.txt:118 default b | none
+P5.9.4 | RIGHT | things_physics.py rerun: faces wood -13.3, chipboard -9.3 dB; both ways -1.6 and -3.2 dB | none
+P10.7.4 | RIGHT | NIGHT.md 11:03 and 11:06: 131.08 units left, 135.18 at start, ended about 08:27, slept 08:08 | none
+P2.6.1 | RIGHT | otter_far_rows_out.txt:57: car 3 m -15 dB at 20, -35 dB at 40 dB front to back | none
+P1.6.6 | RIGHT | noise averaging: 10 log10(2) = 3 dB per doubling; a still house repeats its echoes | none
+P9.10.23 | RIGHT | logic; DECISIONS.md:42 contact ruled out | none
+P3.7.15 | RIGHT | lynx/results.txt:86: breathing part forward -12.4, back -9.0 dBsm, 3.4 dB | none
+P3.7.11 | RIGHT | lynx/sums_out.txt:5: -91 dBm echo, 66 dB under direct, -189 dBm noise, 97 dB, 7.5 m cell | none
+P1.2.6 | RIGHT | fox/batch_out.txt:3: 0.00 of 241 and 0.00 of 47 places behind other walls, 288 in all | none
+P10.4.2 | RIGHT | crow_stats.py rerun: 299, 473, 1950 | none
+P10.5.11 | RIGHT | prompt-99.md:8 the 99 % mark; test_protocol_99.md:10 and 18, 0.25 m today's scorer, freeze not done (no final99 folder) | none
+P4.5.3 | RIGHT | crane/r56.txt:7-11: 1.7, 4.4, 0.0 m seen from both faces; G501 0.09/0.37; G502 0.23/0.00 is in NIGHT.md 11:03 | none
+P4.1.11 | RIGHT | lynx/rows_runs.txt:79: 0 wrong of 29 near stairs, 38 of 155 elsewhere (west); front line 86: 0 marks near stairs | none

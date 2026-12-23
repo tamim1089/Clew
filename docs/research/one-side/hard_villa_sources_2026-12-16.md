@@ -19,11 +19,12 @@ I downloaded https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6055.pdf (read in
 | C88H / C88L (table 4.11, same coefficients in table 4.19d) | 203 mm batch 8 | 32.2 | 34.7 | 50.8 | 54.5 |
 | 203 mm, all 8 batches | range | 26.4 to 33.1 | 28.6 to 34.9 | 40.4 to 52.8 | 44.1 to 59.5 (batch 7 lowest, batch 6 highest, a ninth-order fit) |
 | 102 mm, all 8 batches | range | 13.0 to 16.8 | 14.1 to 18.0 | 16.6 to 25.0 | 17.1 to 25.8 |
-| RC881 (203 mm, 1 percent steel, 140 mm grid) | | 33.2 | 36.8 | 52.9 | 56.4 |
+| RC882 (203 mm, 2 percent steel) | | not rechecked | not rechecked | 52.9 | 56.4 |
+| RC881 (203 mm, 1 percent steel, 140 mm grid) | | not rechecked | not rechecked | 50.2 | 53.2 |
 | RE1H (rebar grid alone, 140 mm pitch, 19 mm bar) | | n/a | n/a | 2.8 | 0.9 |
 | CB1 (203 mm hollow block) | | 10.9 | 11.3 | 14.9 | 14.8 |
 
-Checks: C88H at 3.0, 3.2, 4.0, 4.8 GHz gives 50.4, 50.8, 52.2, 54.5 dB, which matches the audit (50.4, 50.8, 54.5). The loss grows in a straight line with thickness (about 23 to 25 dB per 102 mm at 3.2 GHz, 73 dB for 305 mm), so it is absorption, about 2.3 dB per cm. Rebar inside the concrete adds only about 2 dB (RC881H 52.9 against C88H 50.8).
+Checks: C88H at 3.0, 3.2, 4.0, 4.8 GHz gives 50.4, 50.8, 52.2, 54.5 dB, which matches the audit (50.4, 50.8, 54.5). The loss grows in a straight line with thickness (about 23 to 25 dB per 102 mm at 3.2 GHz, 73 dB for 305 mm), so it is absorption, about 2.3 dB per cm. Rebar inside the concrete adds about 2 dB at 2 percent steel (RC882H 52.9 against C88H 50.8 at 3.2 GHz) and nothing at 1 percent (RC881H 50.2). Corrected on 2026-12-23: the 52.9 and 56.4 dB curve was labelled 1 percent here; recomputed from NISTIR 6055 table 4.19d.
 
 The model side: sionna itu.py (/home/hex/Clew/.venv/lib/python3.12/site-packages/sionna/rt/radio_materials/itu.py, read) has concrete eps 5.24, sigma = 0.0462 f^0.7822. My closed-form normal-incidence slab for 203 mm gives 11.0, 13.0, 18.0, 24.3 dB at 1.6, 2.0, 3.2, 4.8 GHz (the audit had 17.8 at 3.2 GHz, same method within 0.2 dB).
 

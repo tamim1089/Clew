@@ -1,0 +1,25 @@
+P3.10.17 | OWN | row is in lynx/items.md | -
+P6.8.6 | WRONG | claude_P6.md:35 says heart moves 20 to 25 dB less than breathing "(my estimate)"; that file says nothing on breathing from 20 m | "(calculated)" -> "(estimate)"; name the 20 m breathing source
+P7.7.13 | RIGHT | vote20.txt: 3.5 0.0 0.0 4.0 and 0.0 0.0 0.5 5.5 | -
+P11.9.18 | RIGHT | hardware.md:26-44: 1,645; 798 plus AED 805 (note: Lynx wrote that page) | -
+P11.9.4 | RIGHT | hardware.md:22 and Fairview PDF: 42.32 dB/100 m at 2.5 GHz, so 4.2 dB for 10 m | -
+P3.7.6 | OWN | row is in lynx/items.md | -
+P11.3.15 | RIGHT | counted app/live.html data: 12 side lines 10.1 m, 5 street lines 9.8 m; LIMIT walls 60 | -
+P6.1.18 | RIGHT | bat_small.py run today: -20.5 dBsm against -4 | name sim/lab/bat_small.py as source
+P11.2.20 | CAN'T TELL | TEAM.md:36 says "old distances", not 1 to 3 m; live.html:310 says people not looked for | name where 1 to 3 m comes from, or say "close range"
+P4.9.9 | RIGHT | walls_ground_floor.md:185: 1725 and 1704 | -
+P6.5.16 | NOT ANSWERED | sim/oneside.py (named) has 6 dB noise figure and no 12 dB (that is TEAM.md:36); close range only, 20 m not given | mark open for 20 m; add TEAM.md:36 as source
+P11.6.14 | RIGHT | villa.html: scenes reversed, upper drawn above or right, both labelled | -
+P7.7.14 | TOO STRONG | vote20.txt numbers match, but half and half beat habit alone in 3 of 4 houses and echo alone in 4 of 4 | say so, and that the 0.5 weight was picked looking at the truth
+P6.3.14 | RIGHT | reran bat_slabs.py: -0.7 dB both ways; bat/sources.md: blanket did not spoil, 26.5 GHz | name both as source
+P7.7.9 | RIGHT | vote20.txt numbers match; weight caveat stated | -
+P3.5.12 | OWN | row is in lynx/items.md | -
+P9.5.13 | RIGHT | hex_sort.txt line | -
+P6.7.4 | RIGHT | wolf/far.out:26: 0.10 and 0.48 m at 27 m, rows 3.7 m apart; the sheet names Owl.md, the row in wolf/items.md names far.out | -
+P9.1.6 | RIGHT | hex_sort.txt line | -
+P11.5.15 | RIGHT | hex_sort.txt; live.html has no dark style | -
+P11.10.19 | RIGHT | F_product.md:25 and NIJ 240729 text: FCC certification before police use | -
+P7.10.17 | RIGHT | ant/plan_tests_output.txt: G502 28.1 and 8.7 m, others 0.0 to 7.8 m | name that file as source
+P4.7.18 | RIGHT | 20 log((22+d)/22) = 1.1 2.5 3.6; claude_far_sums.py 44 and 19 dB | add "at 1 microwatt"
+P3.5.13 | OWN | row is in lynx/items.md | -
+P10.6.6 | RIGHT | loaded both npz key lists: no paths_wanted, spec_table, diffraction; west no short_edges | -

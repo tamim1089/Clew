@@ -1,0 +1,124 @@
+## P3.10.17
+Place to look through an open door
+Answer (solved): Stand facing an open window, plain glass or a wood door: it skips up to 11 to 15 dB of dry block each way (measured by others, PROBLEMS P1.3.1). Coated glass or a metal door is worse than the wall. From 20 m the garden wall stays in the way, and the gain in found share is not measured.
+Source named: evidence: docs/debate/PROBLEMS.md, docs/debate/agents/fox/items.md
+
+## P6.8.6
+Heart rate
+Answer (ruled out): Heart rate is not usable from 20 m: the heart echo is 20 dB or more under breathing (calculated), and breathing from 20 m is already too weak.
+Source named: claude_P6.md
+
+## P7.7.13
+Radar evidence against habit
+Answer (ruled out): 20 m: radar evidence over habit is not enough to draw: of 10 m drawn, the radar-weighted vote got 3.5, 0.0, 0.0, 4.0 m right, the no-radar vote 0.0, 0.0, 0.5, 5.5 m (G501, G502, G504, G505, simulated, street side).
+Source named: sim/lab/bee_vote20.py; docs/debate/agents/bee/vote20.txt
+
+## P11.9.18
+Price per set
+Answer (solved): Current list: about USD 1,645 now and USD 798 plus AED 805 later (shop prices), before the mast's and Nuand's shipping, duties and the unpriced items.
+Source named: docs/hardware.md:26-44
+
+## P11.9.4
+Cables
+Answer (solved): Five 1 m Molex cables at USD 17.00 each are an older price reading. A 10 m LMR-240 lead would lose about 4 dB at 2.5 GHz (maker data) and is not yet in the parts list.
+Source named: docs/hardware.md:22, https://www.fairviewmicrowave.com/images/productPDF/LMR-240.pdf
+
+## P3.7.6
+Units left on the wall
+Answer (ruled out): A unit left 20 m out behind the garden wall, below about 6 m high, finds 0.03 to 0.04 of sitting people at 16 minutes with 25 mW (calculated, wall loss guessed). A ledge or stand at the house is not allowed by the set-up.
+Source named: evidence: docs/debate/agents/wolf/far.out, sim/lab/lynx_places.py
+
+## P11.3.15
+One unit dead
+Answer (solved): On the practice house screen, walls a unit no longer covers turn red after 60 s: the side unit holds 12 wall lines (10.1 m), the street unit 5 (9.8 m). A failed unit that stands still is not modelled; the lines are simulated and partly wrong.
+Source named: app/live.html, sim/lab/gecko_batch.py
+
+## P6.1.18
+Clothes with metal
+Answer (solved): Small metal on clothes adds little: a 5 cm square plate face on is -20 dBsm, 16 dB under an adult body at about -4 dBsm (calculated). Armour plates are not computed.
+Source named: -
+
+## P11.2.20
+Empty house, to be sure
+Answer (ruled out): It cannot prove a house empty. From 20 m people are not looked for (our people counts were made at 1 to 3 m, simulated), and the screen must say so with the unchecked areas.
+Source named: docs/debate/agents/TEAM.md:36, app/live.html
+
+## P4.9.9
+Labels by position only
+Answer (ruled out): In the close-range learned method, position-only labels hit an echo 1725 times at true places and 1704 at wrong ones (simulated). Move the walls and count again.
+Source named: docs/handover/parts/walls_ground_floor.md
+
+## P6.5.16
+Noise figure
+Answer (ruled out): A 4 dB better front end (6 to 2 dB noise figure) does not close the 12 dB that sitting people lack in the close-range simulation (calculated, before the leak is counted). The 20 m gap is not given.
+Source named: sim/oneside.py
+
+## P11.6.14
+Floors swapped
+Answer (solved): Floors carry the words 'Ground floor' and 'Upper floor' and the code puts upper above on narrow screens and on the right on wide ones. The position change between devices is the remaining risk.
+Source named: app/villa.html
+
+## P7.7.14
+Weight between both
+Answer (ruled out): 20 m: mixing habit with echo does not reliably help: of 10 m drawn, half and half got 4.5, 5.5, 8.0, 5.0 m right, habit alone 0.0, 0.0, 0.5, 5.5 m, echo alone 2.0, 3.0, 0.0, 0.0 m (G501, G502, G504, G505, simulated, street side).
+Source named: sim/lab/bee_batch.py; docs/debate/agents/bee/vote20.txt
+
+## P6.3.14
+Person in thick clothes
+Answer (solved): 2 cm of dry cloth costs 0.7 dB two ways (calculated); a close-range 26.5 GHz test says a blanket did not spoil breathing readings (measured by others).
+Source named: -
+
+## P7.7.9
+Keeping several answers
+Answer (ruled out): 20 m: a vote over 1200 echo-weighted plans drew 3.5, 0.0, 0.0, 4.0 m right of 10 m on G501, G502, G504, G505 (no-radar vote 0.0, 0.0, 0.5, 5.5; simulated, street side). At half radar weight it drew 4.5, 5.5, 8.0, 5.0 m, but that weight was picked by looking at the truth.
+Source named: sim/lab/bee_vote20.py; docs/debate/agents/bee/vote20.txt
+
+## P3.5.12
+Noise waveform
+Answer (ruled out): A noise waveform is not needed: stepped tones with one sender at a time have no cross side lobes, and a full pass of 8 pairs takes 0.32 s at an assumed 100 us per tone (calculated; the radio's sweep time is not measured).
+Source named: evidence: docs/debate/agents/lynx/sums_out.txt, sim/lab/lynx_calc.py, docs/debate/agents/lynx/radio.md
+
+## P9.5.13
+Smell
+Answer (solved): Decided by us as a default the owner can change: Radar and a phone screen only; dogs, meters and intercepts are police procedure outside the tool. Reason: one method to prove first.
+Source named: docs/debate/mass/hex_sort.txt
+
+## P6.7.4
+Cat on a bed, high above the floor
+Answer (ruled out): Height alone cannot tell a cat on a bed (0.5 to 0.75 m) from a person lying on it (0.5 to 0.75 m): the heights overlap, and two antenna rows from about 20 m give 0.10 to 0.48 m height error (calculated, rows 3.7 m apart, no bounces). Other marks than height were not tried here.
+Source named: blueprints/Owl.md
+
+## P9.1.6
+Phones on the mobile network
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt
+
+## P11.5.15
+Bright white at night
+Answer (solved): Our default, the owner can change it: light page by day, dark view at night (not built). The officer screen app/live.html is white with no dark style; no officer has read it at night.
+Source named: docs/debate/mass/hex_sort.txt, app/live.html:9
+
+## P11.10.19
+Their permit
+Answer (solved): In the US these need FCC certification for police use (NIJ 2012 survey), and the survey lists Xaver 800 as not FCC certified in 2012. No UAE approval of any of them was found.
+Source named: docs/research/one-side/F_product.md:25, https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf
+
+## P7.10.17
+Metres right after the match
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need". What we had found before, at 1 m with the true plan listed: only G502, the tuning house, picked it (28.1 of 28.1 m right, 8.7 m with the truth absent); the other four got 0.0 to 7.8 m right (simulated).
+Source named: -
+
+## P4.7.18
+Range to the far side
+Answer (solved): 20 m: from 22 m the extra spreading to 3, 7.5 and 11.4 m deep is only 1, 3 and 4 dB (calculated); the price moved to noise: 44 dB margin at 5 m deep, 19 dB through the garden wall (calculated).
+Source named: sim/lab/claude_far_sums.py
+
+## P3.5.13
+Dwell time per tone
+Answer (solved): Echo to noise depends on total listening time. In the people runs each tone gets 19.5 us per 0.25 s frame; 8 receive chains at once would add 9 dB at the same radiated power (calculated). The wall runs already assume 16 receivers at once.
+Source named: evidence: docs/debate/agents/people/paper.md
+
+## P10.6.6
+Simulator faults and repairs
+Answer (solved): Most scans carry marks for the simulator faults and repairs, but the two aimed G502 20 m scans lack the path cap, duplicate table and diffraction marks, and the west one lacks the short edge mark. The write up must say this.
+Source named: results/neon/raw_hollow_G502_west_far20_pole_aim.npz, docs/handover/parts/simulator_and_realism.md

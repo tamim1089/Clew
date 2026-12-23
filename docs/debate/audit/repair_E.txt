@@ -1,0 +1,37 @@
+P1.4.3 | CANNOT SAY | same text | reran fox_materials: prints loss and front echo only, no back-face delay or level | name the script that gives 25 to 45 cm and -10 to -33 dB (fox_echoes gives optical 20 to 46 cm)
+P1.7.2 | CAN'T TELL | same text | recomputed bound with 3.2 GHz band: 4.6 mm at 12 dB, 0.65 mm at 29 dB; the named fox_highsums.py does not print the bound or 12/29 dB | name the formula c/(4 pi B_rms sqrt(2 SNR)) and where 12 and 29 dB come from
+P10.4.10 | CANNOT SAY | same text | arXiv 1506.02629 is not on this laptop. | none
+P11.1.11 | CANNOT SAY | same text | source is the NIJ 245746 web PDF, not opened from here | none
+P11.1.16 | CANNOT SAY | same text | Default is stated; PBS page not reachable from here. gecko/sources.md (fetch summary) supports 'more than 50 agencies', not the 6,000 dollars. | none
+P11.1.4 | CANNOT SAY | same text | Source is an outside PDF (NIJ 246706 p. A-2); no copy on this laptop, only a team note. | none
+P11.10.1 | CANNOT SAY | same text | source is a web PDF on ojp.gov; not opened, no web from here | none
+P11.10.13 | CANNOT SAY | same text | source is a DJI web page, not opened | none
+P11.10.14 | CANNOT SAY | same text | Maker page is outside, not fetched. | none
+P11.10.17 | CANNOT SAY | same text | NIJ PDF not reachable; heron/sources.md and raven/repairB_sources.txt support low still-person rates, not the lying trial or reflections as people. | none
+P11.10.18 | CANNOT SAY | same text | hardware_physics.md lines 118-119 give 47,500, 9,000 and 6,000; the Detex Pro 15,000 source is not saved | Range-R USD 6,000, Xaver 100 USD 9,000 and Xaver 400 USD 47,500 (2012 survey); the Detex price is unchecked here.
+P11.10.6 | CANNOT SAY | same text | csg.com not reachable; heron/sources.md supports 40 m, 2 mW, still people by breathing, not the rest. | none
+P11.10.8 | CANNOT SAY | same text | Police Magazine page is outside and not on this laptop. | none
+P11.10.9 | CANNOT SAY | same text | heron/sources.md: MIT LL slides, 2 to 4 GHz, people behind concrete, text search only; no saved copy to check 4 and 8 inch or vehicle. | none
+P11.2.15 | CANNOT SAY | same text | no saved copy of NIJ 246706 page 10; crow/sources.md line 19 records only that warrant use is rated wall contact | none
+P11.2.6 | CANNOT SAY | same text | NASA JPL page is outside, not fetched. | none
+P11.8.15 | CANNOT SAY | same text | ISO 14117 web sample not opened; 120 mW into a dipole is about 197 mW e.i.r.p., above 25 mW x 8 dBi = 158 mW | none
+P11.9.19 | CANNOT SAY | same text | NIJ 2012 survey PDF (240729) is not on this laptop; only a team note with the same prices. | none
+P2.2.20 | CANNOT SAY | same text | no saved copy of the Khartoum paper; own sum 11.5 x 0.06 km = 0.69 dB | none
+P3.6.5 | CANNOT SAY | same text | hardware.md names AN220207 but no polarisation; DECISIONS: circular did nothing | 'linear' needs the data sheet named; rest holds
+P3.9.2 | CANNOT SAY | same text | TDRA web file not opened; lynx and raven sources.md record 25 mW at page 12 of V5.0. It covers the 83 MHz band only; our 1.6 to 4.8 GHz signal still needs the temporary authorization (hardware.md:55) | none
+P3.9.3 | CANNOT SAY | same text | TDRA regulation is an outside file, not on this laptop. | none
+P5.5.14 | CANNOT SAY | same text | source is a web PDF (fire-matrix), not opened; crane/check.md:42 could not open it either | none
+P6.3.15 | CANNOT SAY | same text | bat_slabs.py rerun supports 0.6 dB and 12.1 dB both ways (water content assumed); the 26.5 GHz lying test is an outside paper not on this laptop. | none
+P6.5.14 | CANNOT SAY | same text | Arithmetic holds (25 mW is 44 dB above 1 uW, 83.5 MHz gives 1.8 m, calculated); the UAE rule PDF is outside and not on this laptop. | none
+P7.2.1 | CANNOT SAY | same text | Only a URL; bee/sources.md row (same author) says 1974 and 2000 plans, majlis with own entrance, part read. No saved copy. | none
+P7.2.12 | CANNOT SAY | same text | no saved copy of the paper; C_layout.md cites the URL only as a search summary on another point | none
+P7.2.18 | CANNOT SAY | same text | Only the URL; sources.md row says 'part read' and mentions 1974 and 2000 plans; mass/bee.txt gives over 500 villas without the year 2000. No saved copy, web not used. | none
+P7.2.2 | CANNOT SAY | same text | no saved copy of either paper; C_layout.md line 155 cites the first URL only as a search summary on a different point | none
+P7.9.16 | CANNOT SAY | same text | neither OPEN.md nor agents/BRIEF.md holds the Law 3 of 2026 sentence; only ant/sources.md:12 has it, from a web page not reopened | none
+P8.4.17 | CANNOT SAY | same text | Calculated part holds (1.5 to 3.2 dB, echo -2.9 to -5.6 dB in materials_output.txt); the measured 3.6 dB and the 1 cm / 0.5 cm note are in an outside arXiv paper not on this laptop. | none
+P8.4.6 | CANNOT SAY | same text | ITU 3.2 to 3.5 dB checks in materials_output.txt; Zhekov's 5.2 to 5.5 dB is in an outside PDF not on this laptop. | none
+P9.1.19 | CANNOT SAY | same text | mass/BRIEF.md has nothing on smart meters | give a source, or say we read no meter data; a utility's consumption record was not examined
+P9.4.6 | CANNOT SAY | same text | Source is an outside FLIR page, not fetched; a team note quotes it as "Glass acts like a mirror for infrared radiation". | none
+P9.5.1 | CANNOT SAY | same text | The default stands in hex_sort.txt line 111; the IAEA wording is in outside slides not on this laptop. | none
+P9.5.2 | CANNOT SAY | same text | seal/sources.md line 20 says human imaging is listed as needing justification; the wording only in exceptional circumstances cannot be checked here | IAEA slides list human imaging for concealed objects as needing justification; by our default we do not use it.
+P9.5.3 | CANNOT SAY | same text | The IAEA wording is in outside slides not on this laptop. | none

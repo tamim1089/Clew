@@ -1,0 +1,35 @@
+P11.1.16 | RIGHT | quote PBS 2015: more than 50 agencies, about 200 devices at 6,000 dollars each; policy part marked as our default | none
+P8.4.6 | RIGHT | quote and Zhekov: brick 6.5 cm, 5.24 and 5.54 dB; materials_output.txt 3.2 to 3.5 dB | none
+P3.6.5 | RIGHT | docs/hardware.md:32 one antenna; DECISIONS.md:17 circular did nothing here | none
+P11.10.1 | RIGHT | NIJ 245944 tables: 62/91/44 %, 10 s; quote: 8 m, USD 9,000 | none
+P10.4.10 | TOO STRONG | opened arXiv 1506.02629 abstract: reuse of a holdout can overfit and they give an algorithm; 'noise' is not in the abstract or the quote; source field is '-' | drop 'noise' (or cite the section) and name arXiv 1506.02629
+P11.2.15 | RIGHT | 246706 s.5.4 and A.4 (downloaded): search warrant is an area search example; ratings match the quote | none
+P7.2.12 | RIGHT | article 7775 lines: 1974 plan dirty kitchen outside; Figure 8 interviewee (industry representative) | none
+P11.10.18 | RIGHT | quotes: 6,000 / 9,000 / 47,500 / 15,000 | none
+P11.10.8 | RIGHT | policemag page (downloaded): count, moving, place, breathing, mobile devices, 10 h, 15,000 | none
+P8.4.17 | RIGHT | materials_output.txt; Shakya table: clear glass 1 cm, 3.6 dB; text 0.5 cm | none
+P11.2.6 | RIGHT | quote: 9 m, DHS and JPL | none
+P11.1.4 | RIGHT | quote 246706 A.2.1: all five High; ordering marked as own reading | none
+P11.10.13 | RIGHT | quote DJI specs | none
+P6.3.15 | RIGHT | reran bat_slabs.py: 0.6 and 12.1 dB; 2509.11767 table II (downloaded) 14/14 at 26.5 GHz. Source label 'Kiriazi 2021 ref 24' should name arXiv 2509.11767 | none
+P7.2.18 | RIGHT | article 7775: 2000 project, over 500 villas, standard type | none
+P11.9.19 | RIGHT | quote: 47,500 and 9,000; no price in brochure | none
+P7.2.1 | RIGHT | article 7775: own entrance (1974 and 2000), from the foyer (2000) | none
+P1.4.3 | RIGHT | fox_echoes.py 20 to 46 cm (reran earlier); pile1_out.txt:30 -12 dB beyond 0.25 m | none
+P9.5.1 | RIGHT | quote GSR Part 3 slides | none
+P11.1.11 | RIGHT | quote 245746: training and practice in the environment of use; own proposal marked | none
+P7.2.2 | TOO STRONG | article 7775 (downloaded): 1974 plan has the majlis's own entrance; the 2000 plan caption says 'a separate entrance from the foyer' | 'a second front door is expected' is wider: in the 2000 plan the entrance is from the foyer; say 'a second front door may exist'
+P11.10.6 | RIGHT | maker page (downloaded): breathing alone, 2 mW, people or animals; quote: 40 m | none
+P3.9.2 | OWN | a row I repaired earlier | none
+P7.9.16 | RIGHT | NIGHT.md:225 owner words; quote Law 3 art. 5(9). Named BRIEF.md does not hold them: name NIGHT.md:225 | none
+P11.8.15 | RIGHT | ISO 14117 sample (downloaded): 385 MHz to 3 GHz, 120 mW, 15 cm, none above 3 GHz | none
+P6.5.14 | RIGHT | TDRA V5.0 p.12: 2400 radiodetermination 25 mW; 44 dB and 1.8 m recomputed | none
+P1.7.2 | RIGHT | redid sigma: 4.6 mm at 12 dB, 0.65 mm at 29 dB | none
+P2.2.20 | RIGHT | zenodo paper (downloaded): 11.5 dB/km at 83 m visibility, the 21 GHz figure; 60 m gives 0.7 dB | none
+P9.5.2 | RIGHT | quote GSR Part 3 slides | none
+P11.10.9 | RIGHT | Lincoln Lab slides (downloaded): 2 to 4 GHz, humans imaged through 4 and 8 inch concrete | none
+P9.4.6 | RIGHT | quote FLIR: glass acts like a mirror | none
+P11.10.17 | RIGHT | quotes 245746 p.13 and 245944 s.9.3.3, table 8 | none
+P9.5.3 | RIGHT | quote GSR Part 3 slides | none
+P11.10.14 | RIGHT | quote Throwbot 2 page | none
+P3.9.3 | OWN | a row I repaired earlier | none

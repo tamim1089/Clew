@@ -1,0 +1,60 @@
+P4.7.5 | RIGHT | geom.txt: 5.50 m from 10 m; own sum 7 + 3 x 5/27 = 7.56 m | none
+P10.10.11 | RIGHT | PROMPT_DEBATE_GEMINI.md step 5, line 27 | none
+P7.10.6 | RIGHT | plan_tests_output.txt door lines: -0.25 to +0.17 dB at 1 m; +0.02 to +0.41 dB, 4 cases, at 20 m | none
+P3.2.9 | RIGHT | own sum atan(0.5/22) = 1.3 deg, atan(3.5/22) = 9 deg; paper.md itself does not show it | none
+P2.1.5 | RIGHT | otter mass_out.txt lines 9-10: -25.2 and -29.2 dB, 100 and 71 % | none
+P2.5.16 | RIGHT | NIGHT.md line 254: 0.08, 0.23, 0.00; r56.txt line 11 and over.txt agree | none
+P10.1.16 | RIGHT | choice; hex_sort.txt has the same default | none
+P5.9.18 | RIGHT | ran things_physics.py: 5 cm deeper, mattress -117 dB | none
+P5.4.5 | RIGHT | ran mole_far_more.py: niche -0.1, 0.0, 3.6, -0.8 dB | none
+P4.10.4 | RIGHT | crane/batch.txt P4.10.4: 0.11/0.18, 0.15/0.40, 0.09/0.24 | none
+P5.3.15 | RIGHT | ran mole_far_rows.py: 12.7 to 15.0 dB at 1.2 m, 10.6 dB at 1.5 m | none
+P10.2.10 | RIGHT | crow/far_ctrl.txt: moved 0.00 to 0.01, shuffled 0.31/0.57, 0.24/0.48, 0.49/0.44; START_HERE.md line 67 | none
+P11.2.4 | NOT ANSWERED | seedtest.txt: 0.00, 0.00, 0.06 against 0.90; answer is a test | none
+P3.7.8 | RIGHT | choice; hex_sort.txt has the same default | none
+P6.9.8 | RIGHT | people_v4_sum.py line 15: one highest total per empty draw | none
+P7.1.3 | RIGHT | F_product.md line 83: majlis 4.6 to 5.9 m, search summary; rules_stats.txt 1.61 and 4.53 m | none
+P2.1.4 | RIGHT | geometry: G502 gaps west 2.49, east 2.08, back 3.54 m | none
+P7.10.17 | TOO STRONG | plan_tests_output.txt: the five numbers are picks with the true plan in the list; G502 28.1 m is the tuning house and falls to 8.7 m with the truth absent | With the true plan listed only G502, the tuning house, picked it; the other four got 0.0 to 7.8 m right.
+P4.9.3 | RIGHT | crane/batch.txt P4.9.3: 0.47, 0.28, 0.69, 0.31 | none
+P10.2.7 | RIGHT | test_protocol_99.md line 3; people.md line 314; no sealed file opened | none
+P4.5.8 | RIGHT | crane/over.txt lines 8, 18, 28 | none
+P7.4.2 | RIGHT | scope choice; OPEN.md drawing decision; no source claimed | none
+P6.11.8 | RIGHT | people.md line 129: hovering drone closed; touching ruled out | none
+P5.1.8 | RIGHT | ran mole_far_more.py: arch 15.0/10.6, mean head 14.2/9.7 dB | none
+P3.10.10 | RIGHT | hardware_details.md lines 74 and 110: 35-place bar, 12 to 16 min; far.out lines 29 and 31 | none
+P9.7.14 | RIGHT | scope choice; hex_sort.txt has the radar-only line and the prompt-99 quote | none
+P9.5.2 | CANNOT SAY | seal/sources.md line 20 says human imaging is listed as needing justification; the wording only in exceptional circumstances cannot be checked here | IAEA slides list human imaging for concealed objects as needing justification; by our default we do not use it.
+P1.2.17 | RIGHT | fox pile1_out.txt line 12: 10.5 cm in path, 4.6 cm of block | none
+P2.5.10 | RIGHT | geometry; app data marks 0.5 m strips at both corners as not searched | none
+P11.1.15 | RIGHT | choice; hex_sort.txt has the same default; 19_field-ops.md B028 | none
+P8.2.19 | RIGHT | scan_check.py lines 14-33 judge no edge_fix, seams, ray_share; proof_scan_check.py lines 16-23 do | none
+P11.6.5 | TOO STRONG | app/live.html line 161 says Someone is marked and never person alone as a rule | Nothing in a breathing echo names who is armed; from 20 m no person is shown.
+P1.8.17 | TOO STRONG | fox_far_rows.py lines 1-2 compute one noise level and nothing per side; walk lengths differ by side | Receiver noise at one stop is the same on every side and comes from the radio, not the garden (calculated).
+P6.3.18 | RIGHT | bat_far_block1.py line 12: 0.094 x 27/1.7 = 1.5 m; far_two.out 1.87 m | none
+P7.4.13 | RIGHT | scope choice; simulator_and_realism.md 3.8 is marked incomplete | none
+P10.1.14 | RIGHT | choice; hex_sort.txt has the same default | none
+P7.5.3 | RIGHT | aim_rerun.txt: west median 2.68 to 6.75 dB; front beats true 17 % = 1 of 6 | none
+P11.10.19 | TOO STRONG | F_product.md line 25 says only Xaver 800 not FCC certified in 2012, not that certification was not sought; the NIJ page is not saved | NIJ (2012) lists Xaver 800 as not FCC certified; no UAE approval of any was found.
+P8.7.12 | RIGHT | choice; hex_sort.txt has the same default | none
+P5.5.18 | RIGHT | scope choice; hex_sort.txt has the radar-only line and the prompt-99 quote | none
+P9.8.20 | RIGHT | far_aim_rerun_out.txt: -28.7 dB at 2.49 m, -27.4 dB (quartiles -30.0 to -21.2) at 1.82 m | none
+P10.4.12 | RIGHT | choice; hex_sort.txt has the same default | none
+P2.2.20 | CANNOT SAY | no saved copy of the Khartoum paper; own sum 11.5 x 0.06 km = 0.69 dB | none
+P1.9.14 | RIGHT | reciprocity theorem for linear passive media; web page not needed | none
+P7.10.1 | RIGHT | plan_tests_output.txt average plan: 0.0 to 5.4 m right, 22.4 to 28.5 m wrong | none
+P7.10.12 | RIGHT | plan_tests_output.txt ranks 21, 1, 128, 20, 98 | none
+P11.6.19 | WRONG | hex_sort.txt line 199 says not built, but app/live.html lines 53-56 and 154-163 age every part, turn it red and give the age on tap | The live page already turns old parts red and gives their age on tap; no officer has tried it.
+P7.5.9 | RIGHT | bee_plan.py line 1: ground floor only | none
+P11.2.15 | CANNOT SAY | no saved copy of NIJ 246706 page 10; crow/sources.md line 19 records only that warrant use is rated wall contact | none
+P8.4.1 | RIGHT | hard_villa_sources line 24 and 33: 10.9, 11.3, 14.9, 14.8 dB; 13.2 and 12.4 dB | none
+P11.9.13 | RIGHT | TEAM.md line 43 | none
+P7.8.20 | RIGHT | bee_sums.py: 0.10 x (sqrt 3.5 - 1) = 8.7 cm | none
+P11.6.10 | RIGHT | signal_doors_log.md line 63: 0.228 and 0.333; live.html data holds no door marks | none
+P3.5.9 | RIGHT | lynx sums_out.txt line 8; HARDWARE_SPEC.md line 15: 0.34 dB is for point targets at 70 deg | none
+P2.5.1 | RIGHT | geometry: copy at depth g for every distance; raven/paper.md line 52 | none
+P6.1.17 | RIGHT | scope choice; hex_sort.txt has the radar-only line and the prompt-99 quote | none
+P9.5.18 | RIGHT | own sum 120 x log10(0.15 / 20.0) = -255 dB; seal_sums.py line 55 | none
+P10.10.18 | RIGHT | test_queue.py and queue.json hold the states | none
+P11.9.9 | RIGHT | heron/sources.md line 23: from AED 1,899 | none
+P10.8.11 | RIGHT | sim/lab has claude_, proof_ prefixes and things4*.py without one | none

@@ -1,0 +1,60 @@
+P7.8.6 | RIGHT | 0.20 x (sqrt4.5 - sqrt3.5) = 5.0 cm, as bee_sums.py | none
+P7.1.10 | RIGHT | caworks page: 100-180 mm, 280 mm, 1.0 m; 3.5/0.18 gives 20 risers, 19 goings 5.32 m | none
+P2.5.9 | RIGHT | remove_far.md table: 100 % share, mean6, -23 to -39 dB (one grep line of raven/check.md showed by accident) | none
+P7.3.19 | WRONG | bee_far_rows.py uses an eye at 1.7 m; the antennas are at 2.8 to 3.3 m | Sight from 2.8 m reaches the face above about 1.9 to 2.5 m by wall height (calculated); cars and shoes stay hidden from sight, radio through the wall not addressed
+P10.9.10 | RIGHT | DECISIONS.md P1: 5 cm and doorways forgiven, signed rule | none
+P8.2.9 | RIGHT | Twelfth fault repair line: 0.1 mm, 2 mm down and up | none
+P1.6.7 | RIGHT | geometry_out 465 and 1288; dof_far_out 512 to 681 | none
+P9.5.6 | RIGHT | mass_out 1.9 nT; 1e-7 x 200 / 22^3 agrees | none
+P11.9.20 | NOT ANSWERED | NIJ 240729 table 4-1 says Included; the price asked is still missing | none
+P3.9.13 | RIGHT | hardware_details.md stops and bar lines; far.out 0.10 and 0.51 | none
+P4.2.19 | RIGHT | rows_runs: halves 2.8 and 1.2 cm; ramp 0.35 to 0.31 west, 0.30 to 0.32 front | none
+P3.7.18 | RIGHT | recomputed from redo_runs marks: 92 % right and 58 % wrong repeat | none
+P4.4.11 | OWN | row is in crane/items.md | none
+P7.1.20 | NOT ANSWERED | sits under rules of building; answers standing inside the fence, not the setback itself | Say how the setback is used or not used as a prior
+P3.3.18 | RIGHT | claude_sway_in_sweep.txt, all six ranges match | none
+P1.3.8 | RIGHT | hard_numbers.json note has 23.6, 26.3, 50, 29.7, 15.4 | none
+P2.3.11 | RIGHT | otter_far_rows_out: -0.02 m | none
+P9.10.3 | RIGHT | crow_senses.py: 120 dB against 40 dB per tenfold | none
+P3.9.19 | RIGHT | hex_sort.txt line | none
+P7.8.18 | RIGHT | follows from no room finding | none
+P5.2.3 | WRONG | mole_far_rows.py: 15.6 m is R tan 30 deg, not the span of a 20 m walk | A 20 m walk gives at most 20 m from the door along the row, still under 27 m
+P2.5.11 | WRONG | crane_far_score.py line 20 starts the map at -4.0 m, not 0.6 m behind the face; end 0.55 short is right | The scan map starts 4 m in front; the frozen rule keeps lines from 1.2 m behind the face and nothing past about 0.55 m short of the far outline
+P7.6.9 | RIGHT | aim_rerun: both sides rank 1 of 201 | none
+P3.2.18 | RIGHT | 45 mm traced to Bat's pole sum; sway file aligned runs; 5 mm in hardware_details.md | none
+P10.6.2 | RIGHT | equations.md has the four; 3e8 / 166 MHz = 1.8 m | none
+P11.8.12 | TOO STRONG | GCAA page: daytime only; tdra.txt GPR/WPR section only says comply with EN 302 066, no word on aircraft | Drop 'the wall-radar class bars aircraft' or cite the line that says it
+P5.2.6 | RIGHT | mole_things.txt handle -17.2 to -22.5 dB | none
+P10.7.6 | RIGHT | ARCHIVES.md 70 scans at 16:22; inbox 20 s2full lost; p4s3.tgz present | none
+P2.6.15 | RIGHT | otter_far_rows_out 9.0 deg | none
+P11.6.20 | RIGHT | DHS line in heron/sources.md: 100 % on invalid targets | none
+P11.4.10 | RIGHT | app/live.html text and door list empty | none
+P5.10.5 | RIGHT | 0.094 x 27 / 1.0 = 2.54 m | none
+P3.6.9 | RIGHT | there_and_back and pole_floors files: every range and count matches | none
+P4.2.4 | RIGHT | 0.02 x (sqrt3.5 - 1) = 1.7 cm | none
+P2.6.8 | RIGHT | DECISIONS_FOR_HEX item 3 | none
+P7.9.11 | RIGHT | plan_tests_output: ranks, 0.0 to 7.8 of 46.8 to 51.0 m | none
+P2.10.9 | RIGHT | path 2R+2g checked in paper.md; thing behind moves 1.0 m against the house | none
+P7.7.17 | RIGHT | aim_rerun: 2 % front, 8 % west | none
+P9.8.8 | TOO STRONG | owner's words in OPEN.md; the sentence 'does not check them against a plan' is in neither OPEN.md nor ROUND.md | Cite crow/items.md source or drop the sentence
+P1.6.13 | RIGHT | pile1_out all five losses | none
+P9.3.2 | RIGHT | touching the house ruled out (DECISIONS_FOR_HEX item 3) | none
+P7.9.8 | RIGHT | hex_sort and README 0.21, 0.23 | none
+P9.7.17 | RIGHT | hex_sort; prompt-99 line 4 | none
+P7.7.8 | RIGHT | no plan making, stated as choice | none
+P1.1.1 | RIGHT | claude_far_sums -1.8 dB; README 35 and 30 % | none
+P7.7.19 | RIGHT | vote20.txt changes per step | none
+P1.2.1 | RIGHT | geometry_out -7.8 dB | none
+P4.11.19 | RIGHT | hex_sort and prompt-99 lines; harm sentence is our reasoning, the fire article has no such line | none
+P2.7.10 | RIGHT | raven p2_out: -57, -55, ranks 20 to 73 | none
+P4.2.7 | RIGHT | pos20_out 0.30 to 0.38 and 0.20 to 0.30 | none
+P9.6.18 | RIGHT | hex_sort line | Say 'sends no object in'; the radar does send waves in
+P11.5.4 | RIGHT | villa.html line 202 prints method and Sionna RT 2.2.1 | none
+P1.2.4 | RIGHT | 0.7 x 28 / 27 = 0.73 m | none
+P4.10.11 | OWN | row is in crane/items.md | none
+P3.5.16 | RIGHT | now_out: 0.42/0.21 front, 0.39/0.59 west | none
+P10.3.5 | RIGHT | crow mass_out 0.0, 108.6, 81.9 m; G504 not heard | none
+P11.7.20 | RIGHT | no zoom or reset in live.html; villa.html refits on 3D and Top | none
+P7.9.14 | RIGHT | plan_tests_output 22.4 to 44.1 m wrong | none
+P9.3.13 | RIGHT | BRIEF owner quote; passive TV bass only | none
+P5.5.16 | RIGHT | hex_sort line | none

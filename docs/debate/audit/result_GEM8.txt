@@ -1,0 +1,60 @@
+P11.7.5 | RIGHT | ran heron_batch.py: 5 true rooms, 0 closed | none
+P9.8.9 | RIGHT | choice; prompt-99.md line 4 quote | none
+P7.4.6 | RIGHT | simulator_and_realism.md line 259: AED 100, 3 working days, page gone | none
+P10.10.6 | RIGHT | outbox.md line 439 kill limit of 15 dB written before the run | none
+P10.2.3 | RIGHT | walls_ground_floor.md line 102: 0.85, 0.79, 0 of 12 | none
+P2.9.9 | RIGHT | raven/p2_out.txt: -28 to -47 and -57 dB west, -22 to -35 and -55 dB front | none
+P1.7.12 | RIGHT | mass/BRIEF.md owner words | none
+P6.9.9 | RIGHT | wolf budget.out: 15 and 37 at 32 places; 10 log10(37/15) = 3.9 dB | none
+P9.7.4 | RIGHT | hex_sort.txt radar-only line; OPEN.md drawing decision | none
+P9.6.8 | RIGHT | geometry: resting on the roof is touching; TEAM.md line 43 | none
+P11.5.11 | RIGHT | app/villa.html line with b[4] ?? 0.7: height unmarked; that is the old page | none
+P8.8.1 | RIGHT | simulator_and_realism.md line 137: 0.1 dB, 0.3 to 0.8 dB | none
+P5.5.15 | RIGHT | gecko/desk.md line 22; mole/sources.md line 6 | none
+P4.3.15 | RIGHT | walls.md line 40: two free ends each, up to 3.2 m | none
+P4.2.16 | RIGHT | lynx/results.txt lines 74-75: 2.5 and 5.0 cm | none
+P8.2.7 | RIGHT | simulation_realism lines 210, 237, 392: 0.92 to 0.01; 0.5 to 7.5 dB | none
+P8.4.18 | RIGHT | ant materials_output.txt line 7: 0.6, 1.1, 5.0, 8.6 dB | none
+P6.3.20 | RIGHT | fig_officer_view.py line 81; people.md line 34: 0.39; that code is not app/live.html | none
+P1.9.2 | RIGHT | otter_far_rows_out.txt line 3: 11, 7, 4 cm | none
+P7.9.18 | RIGHT | scope choice; OPEN.md; law 45 given as not opened | none
+P10.9.4 | RIGHT | START_HERE.md line 70: 200 of 201 dropped | none
+P10.2.19 | RIGHT | helpers.md 20:12: all 60 small copies lack edge_fix and diffraction | none
+P8.1.15 | RIGHT | slabwave_output.txt -49 to -60 dB; slab20_out.txt -75.3 dB (calculated, even slab) | none
+P5.1.9 | RIGHT | mole/door_calc.txt -24.1 dB; far rows: steel and glass 3.4 dB apart at 1.2 m | none
+P11.4.18 | RIGHT | hex_sort.txt line 178; villa.html prints Way in: room N | none
+P2.2.12 | RIGHT | otter_far_rows_out.txt line 49: -28, -49 dB, 0.14 m | none
+P2.10.16 | RIGHT | raven/remove_far.md rank3 row and last lines: 13.7 to 4.2; 19.8, 9.7, 25.0, 21.2 to 1.6, 0.5, 6.8, 2.5 m | none
+P11.8.16 | RIGHT | hex_sort.txt line 220; choice, none built | none
+P5.9.11 | RIGHT | ran bat_small.py: 10.0 against 21.1 dBsm | none
+P2.8.7 | RIGHT | raven/paper.md line 52: same path 2R + 2g | none
+P8.9.8 | RIGHT | seal mass_out.txt line 12: 1.82 to 3.70 m | none
+P7.2.12 | CANNOT SAY | no saved copy of the paper; C_layout.md cites the URL only as a search summary on another point | none
+P7.6.14 | RIGHT | plan_edits files: one wall removed beats true 45, 50, 62, 33, 62 % | none
+P6.4.18 | RIGHT | bat far_block1.out lines 2-3: walker 46 dB over; -10 to 20 dB behind | none
+P4.11.4 | RIGHT | simulator_and_realism.md line 217: 0.0003 at both; 0.03 and 0.01 predicted | none
+P10.1.15 | RIGHT | choice; hex_sort.txt has the same default | none
+P4.8.15 | RIGHT | crane/far_sums.txt: west 0.35, front 0.30 | none
+P5.5.6 | RIGHT | bat/sources.md line 11 FLIR; seal/items.md line 147 treats cooled rooms as untested | none
+P1.6.15 | RIGHT | own sum 10 log10(sqrt 2) = 1.5 dB; crane/wallrules.md line 10: 0.23 against 0.24 | none
+P9.7.16 | RIGHT | choice; hex_sort.txt radar-only line | none
+P9.5.17 | RIGHT | hex_sort.txt line 116; choice | none
+P9.5.10 | RIGHT | seal mass_out.txt line 5: 6.4e-10 % | none
+P4.5.4 | RIGHT | crane/over.txt lines 5, 15, 25: 7.1, 5.7, 9.7 and 4.3, 3.3, 0.0 m | none
+P9.2.9 | RIGHT | logic: lightning cannot be called; choice | none
+P11.5.8 | RIGHT | choice; hex_sort.txt, not built | none
+P10.7.1 | RIGHT | START_HERE.md line 112 | none
+P1.3.1 | RIGHT | simulator_and_realism and NIST table: 10.9 to 14.9 dB; own sum 22 to 34 dB two ways with plaster | none
+P10.9.3 | RIGHT | START_HERE.md line 53 (81.3 %); outbox.md line 428 | none
+P8.2.6 | RIGHT | simulation_realism line 209: 2.77 against 2.78 dB | none
+P8.9.1 | TOO STRONG | LEVERS.md line 3 gives 2 min a side for the new program; no whole villa was timed, and aimed scans so far took 18 min a side | Four sides should take about 25 min with the new program (calculated); no whole villa has been timed.
+P1.2.3 | RIGHT | fox_materials.py line 51 computes tile and mortar against bare wall; choice of rows stated | none
+P11.4.7 | RIGHT | ran heron_batch.py: 0 of 86, 0 of 5, west no overlap (0 of 0) | none
+P9.5.4 | RIGHT | seal_far20.py line 26: (22/3)^2 = 54, 172 h | none
+P7.6.5 | RIGHT | scope choice; bee_plan.py and edit files | none
+P1.1.19 | RIGHT | fox geometry_out.txt: mirror point -22.1 m; own geometry agrees | none
+P1.5.15 | NOT ANSWERED | pile1_out.txt line 6: 31 pieces, 5 kinds; a count does not find any material | 31 pieces have a material to find and none is found.
+P3.3.14 | RIGHT | copy_check_aim.txt line 2: -28 dB west at 2.49 m | none
+P1.3.20 | TOO STRONG | pile1_out.txt line 30 gives -30 and -47 dB; no solid 20 cm figure of -39 dB is in the named file | A 24 cm hollow block stays -30 dB beyond 0.5 m and -47 dB beyond 1 m (calculated), over the -45 dB line near the face.
+P3.5.6 | RIGHT | lynx/redo_runs.txt lines 3 and 14: 0.35 and 0.30 | none
+P11.1.18 | RIGHT | hex_sort.txt line 164; F_product.md section 77 | none

@@ -112,7 +112,7 @@ P8.8.12 | open | 8 million against 16 million rays: 3.0 dB apart one way behind 
 P8.8.13 | solved | Another seed: -67 dB difference at a -39 dB echo with 134 million slots (simulated, team). | docs/handover/parts/simulator_and_realism.md
 P8.8.14 | open | Antennas moved 3 and 15 mm: 4 of 2304 comparisons over the limit, all in one height pair; 1 mm itself was not tried (simulated, team). | docs/handover/parts/simulator_and_realism.md
 P8.8.16 | open | Against the second solver a window front is 4.7 dB and a wooden box corner 10 dB too strong (simulated). | docs/handover/parts/simulator_and_realism.md
-P8.8.17 | solved | Block through loss against NIST's measurement: within 1.5 dB at 1.6 and 2 GHz, 3.4 dB high at 3.2 GHz (calculated). | sim/lab/block_drawn.py
+P8.8.17 | solved | Drawn block against NIST's measurement, middle of 24 drawn blocks: within 1.2 dB at 1.6, 2 and 4.8 GHz, 3.4 dB more loss at 3.2 GHz (calculated). | sim/lab/block_drawn.py, rerun 23 December; docs/debate/agents/raven/repairB_sources.txt
 P8.8.18 | open | No bench of our own exists and nothing has ever been measured by us. | docs/debate/problems/p08.txt
 P8.8.19 | test | Before the first wall, trace that exact set up and write through loss and face echo down with their kill lines. | docs/debate/agents/proof/answer.md
 P8.8.20 | open | No error bar per echo; the team's figure is 10 to 11 dB in the worst window from 4 m deep (simulated). | docs/handover/parts/simulator_and_realism.md
@@ -187,7 +187,7 @@ P10.6.20 | test | Next measurement: the one block wall, with its predictions wri
 P10.7.13 | solved | Keep the card for traces: the Q8 verdict, the controls and the statistics all run on the laptop in under a minute each. | sim/lab/proof_q8_verdict.py
 P10.7.14 | solved | A one place trace shows the marks and the ray count before a long run; the 1 m files would have failed that check. | sim/lab/proof_scan_check.py
 P10.7.16 | solved | Before a long run: run the mark check on a one place trace; it now reads every file kind. | sim/lab/proof_scan_check.py
-| P10.7.20 | test | 40 villas of 4 sides take about 5 card hours at 2 minutes a side with the fast program, or 56 hours at 21 minutes a side as the slowest aimed scans took (calculated from measured times). Time one villa with the chosen setting. | docs/debate/mass/LEVERS.md, sim/lab/otter_fix.py (docs/debate/agents/otter/fix_out.txt) |
+| P10.7.20 | test | 40 villas of 4 sides at 9 minutes a side on the T4 take about 24 card hours, or 56 hours at 21 minutes a side as the slowest aimed scans took (calculated from measured times). Time one villa with the chosen setting. | docs/debate/NIGHT.md:280; sim/lab/otter_fix.py (docs/debate/agents/otter/fix_out.txt) |
 P10.8.1 | solved | Three cores shared by all helpers; each of my runs used one core at low priority and stayed under 60 s. | docs/debate/agents/BRIEF.md
 P10.8.3 | solved | Disk at 20:53 had 1.6 GB free of 469 GB (df). | docs/debate/agents/proof/paper.md
 P10.8.8 | open | The repository holds one commit; a file lost or overwritten tonight cannot be brought back. | docs/handover/parts/history_before_2026-12-22.md
@@ -205,7 +205,7 @@ P10.10.8 | solved | Owl withdrew the two witness rule after the run. | /home/hex
 P10.10.9 | solved | Named: Beaver showed one through loss cannot count walls; I conceded and dropped it. | docs/debate/blueprints/Badger_v2.md
 P10.10.14 | solved | The round allows two exchanges, then a test; my two were closed in one. | docs/debate/blueprints/ROUND.md
 P11.1.6 | ruled out | Not for aiming: the picture cannot say who a mark is, and NIJ says it should not be the only reason for action. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
-P11.1.11 | solved | NIJ: every operator needs practice with the device before use; plan a replay with known truth for that. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
+P11.1.11 | solved | NIJ: every operator needs practice with the device before use; plan a replay with known truth for that. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf; quote: docs/debate/audit/sources_E.txt
 P11.2.1 | open | NIJ names a hostage or standoff as a case where US police use such radar without a warrant; UAE practice not checked. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
 P11.2.15 | open | In the US most states need a warrant for such radar unless there is an active emergency (NIJ); UAE rule not found. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
 P11.2.20 | ruled out | Cannot certify an empty house: NIJ says sleeping, lying or shallow breathers may not be detected. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
@@ -228,8 +228,8 @@ P11.9.19 | open | No Xaver 1000 price in the maker's brochure or the NIJ survey.
 P11.10.1 | solved | Xaver 100: about USD 9,000 in the 2012 NIJ survey. | https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf
 P11.10.2 | solved | Xaver 400: about USD 47,500 in the 2012 NIJ survey. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
 P11.10.4 | solved | Range-R: USD 6,000 in 2012; the maker now sells a 2D version showing moving and still persons in range and bearing. | https://extantaerospace.com/products/through-wall-radar.html
-P11.10.17 | solved | Stated limits: these radars cannot see through solid metal and may miss sleeping or lying people. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
-P11.10.18 | solved | Prices opened: Range-R USD 6,000, Xaver 100 USD 9,000, Xaver 400 USD 47,500, all 2012. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
+P11.10.17 | solved | Stated limits: these radars cannot see through solid metal and may miss sleeping or lying people. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf; quote: docs/debate/audit/sources_E.txt
+P11.10.18 | solved | Prices opened: Range-R USD 6,000, Xaver 100 USD 9,000, Xaver 400 USD 47,500, all 2012. | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf; quote: docs/debate/audit/sources_E.txt
 P11.10.19 | solved | US police use needs FCC certified units and a public safety radio licence (NIJ). | https://www.ojp.gov/pdffiles1/nij/nlectc/245746.pdf
 P11.10.20 | open | What we aim at that the sheets don't claim: a two floor whole house map from outside. Not shown yet, and Camero claims room layouts. | https://camero-tech.com/wp-content/uploads/2022/06/Camero-Xave-1000.pdf
 P11.11.1 | test | Show the page 10 s to an officer, ask him to draw the rooms and people from memory; count right rooms. | app/villa.html

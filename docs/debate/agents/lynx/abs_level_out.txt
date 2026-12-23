@@ -1,0 +1,21 @@
+/home/hex/.local/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3036: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/home/hex/.local/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+ground G501, limit from G503: limit -7.1 dB
+   open   2: under the limit  2 | under in both halves  2 | full AND both halves  2 | levels -9.9 -23.5
+   shut   3: under the limit  2 | under in both halves  3 | full AND both halves  2 | levels -6.5 -9.1 -9.6
+   plain 20: under the limit 10 | under in both halves 10 | full AND both halves  8
+ground G503, limit from G501: limit -27.2 dB
+   open   2: under the limit  0 | under in both halves  0 | full AND both halves  0 | levels -3.7 3.1
+   shut   4: under the limit  0 | under in both halves  0 | full AND both halves  0 | levels 12.6 11.3 4.6 -6.4
+   plain 25: under the limit  0 | under in both halves  0 | full AND both halves  0
+upstairs G503 4.1 m, limit from its own plain (one house only): limit -13.7 dB
+   open   3: under the limit  1 | under in both halves  1 | full AND both halves  1 | levels 1.3 3.2 -23.1
+   shut   3: under the limit  1 | under in both halves  0 | full AND both halves  0 | levels 1.4 4.3 -19.7
+   plain 23: under the limit  3 | under in both halves  3 | full AND both halves  3
+spread G501 1.2 m plain: median -7.7, 10th to 90th -27.2 to 0.4, rms 9.9 dB, inside one wall 4.2 dB, left against right half 6.5 dB | walls g_x_hall1 -5.7, g_x_hall2 -26.5
+   correlation of plain level with: win -0.15, col -0.12, cross +0.27, D -0.91
+spread G503 1.2 m plain: median 13.4, 10th to 90th -7.1 to 25.3, rms 14.1 dB, inside one wall 14.1 dB, left against right half 5.4 dB | walls g_x_hall1 8.9
+   correlation of plain level with: win -0.39, col -0.07, cross -0.86, D +nan
+spread G503 4.1 m plain: median 6.0, 10th to 90th -13.7 to 9.5, rms 9.5 dB, inside one wall 2.5 dB, left against right half 4.3 dB | walls f_x_hall1 6.7, f_x_hall2 -17.7, f_x_closet1 -25.2

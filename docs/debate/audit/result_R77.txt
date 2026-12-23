@@ -1,0 +1,24 @@
+P11.6.5 | OWN | text follows the correction I gave in result_GEM9.txt | none
+P10.5.18 | WRONG | USD 1,645 (hardware.md:26) and 1,471 to 3,219 (G_buy_list lines 45-46) match; the prices 6,000 to 47,500 come from NIJ 240729 (hardware_physics.md), the named 245746 is the best practices guide | Same text with the NIJ link changed to ojp.gov/pdffiles1/nij/nlectc/240729.pdf.
+P1.4.4 | RIGHT | pile1_out.txt lines 30-31 | none
+P5.3.10 | RIGHT | stairs_doors.txt: -22.0, -26.5, -17.0 dB, 10 to 20 dB under the leaf; own sum 20 log10(24/3) = 18 dB, declared as a hand sum | none
+P1.4.14 | RIGHT | ran fox_corner_far.py: H -0.7 to -0.8, V -3.8 to -4.7 dB (reflection factors only) | none
+P2.5.11 | WRONG | crane_far_score.py line 20 changes the map start from 0.45 to -4.0 m, not 0.6 m; only the far end stops 0.55 m short; crane_far_v4.py NEAR = 1.2 m | Nothing nearer than 1.2 m behind the face is drawn and the map stops 0.55 m short of the far outline (read in the code).
+P1.3.18 | RIGHT | simulation_realism lines 181-182: 10.0 to 17.1 dB; (17.1 - 10.0) x 2 = 14.2 dB | none
+P4.11.9 | RIGHT | BRIEF.md line 17; plan_tests ranks 21, 1, 128, 20, 98; aim_rerun.txt 1 and 2 of 201 | none
+P3.10.19 | RIGHT | wolf/far.out added block: 0.10, 0.15, 0.19, still rising | none
+P11.6.19 | OWN | text is the correction I gave in result_GEM9.txt | none
+P5.9.10 | RIGHT | textbook law; doors_and_furniture.md lines 156 and 230 say small faces are too strong | none
+P1.3.16 | RIGHT | ran gecko_block20.py: 12.2 and 15.3 dB | none
+P2.7.16 | RIGHT | remove_far.md table: all seven pairs match | none
+P10.8.8 | RIGHT | git: 801b076 committed 23 Dec 04:16, head and origin/main 286e029, tree modified; .gitignore leaves out data and pdf | none
+P11.8.11 | CANNOT SAY | heron/sources.md line 16 records only the 5 km airport and daylight rules from that GCAA page; operator authorisation, red zone and camera clearance are not saved | none
+P7.5.16 | RIGHT | aim_rerun.txt lines 29-30: 0.0 and 5.1 of 12.0 m, 19.3 m wrong | none
+P1.2.2 | TOO STRONG | batch_out.txt gives 0.38/478, 0.00/241, 0.00/47; the 8.3 m is not in far_sums.txt, it is in crane/items.md row P4.5.7 | Cite crane row P4.5.7 for the 8.3 m, or drop that sentence.
+P1.1.5 | RIGHT | own Fresnel sum er 5.24: 0.29 to 2.4 dB and 1.55 to 22.9 dB | none
+P7.4.9 | RIGHT | hex_sort.txt line 92; scope choice | none
+P11.8.14 | RIGHT | own sum 0.025 x 6.3 / (4 pi 0.09) = 0.14 W/m2; heron/sources.md line 26: 10 W/m2 | none
+P2.4.15 | TOO STRONG | otter_far_rows_out.txt lines 8-11 are for a 1 m target; FAR.md line 11: from 2.3 to 2.8 m the straight path passes over the wall into the upper ground floor | For points about 1 m high the ground copy crosses the garden wall and loses about 21.8 dB two ways, and from low poles the straight path crosses that wall too (calculated).
+P9.10.16 | RIGHT | crow_senses.py line 13: 7.50 and 0.94 m | none
+P11.6.4 | RIGHT | app/live.html line 151; no hostage or attacker word found | none
+P3.7.2 | RIGHT | wolf/far.out added block: all nine numbers match | none

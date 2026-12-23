@@ -435,7 +435,7 @@ P9.10.12 | open | Loudspeaker pushes, radar watches (idea) | -
 P9.10.13 | open | not looked at | -
 P9.10.14 | test | Count a mark only when two views agree, like coincidence counting | blueprints/Owl.md
 P9.10.15 | open | Fit a wall model to the raw signal (idea) | -
-P9.10.16 | ruled out | 20 m: signals the house sends give distance cells of 7.5 m at 20 MHz and 0.94 m at 160 MHz (calculated), our radar 4.7 cm; they cannot draw walls. Movement listening is the router row, not this one. | sim/lab/crow_senses.py
+P9.10.16 | ruled out | 20 m: signals the house sends give distance cells of 7.5 m at 20 MHz and 0.94 m at 160 MHz (calculated), far coarser than our 4.7 cm; drawing walls from them was not tried. Movement listening is the router row, not this one. | sim/lab/crow_senses.py
 P9.10.17 | test | Block the strong near echo with a screen, like a coronagraph | blueprints/Owl.md
 P9.10.18 | open | Closure phase ignores antenna phase errors (idea) | -
 P9.10.19 | open | not looked at | -

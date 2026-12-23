@@ -1,0 +1,124 @@
+## P4.11.20
+Whether 99 % is the right target for every wall
+Answer (solved): Answered: 99 % stays the target for every wall; marks below it are reported as not reached. What is known: at 1 m the best was 0.76 at 20 % wrong on one practice house with the true plan choosing the limit; from 20 m, same tuned house, street side about 0.30 to 0.41 shown, both sides about 0.33 at 0.21 wrong (simulated). Said where: docs/prompt-99.md (not their own sentence).
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/DECISIONS.md; docs/debate/claude_there_and_back.txt
+
+## P8.9.17
+Memory of the card
+Answer (solved): Measured: front scan 12.5 GB, side scan 5.2 GB, people test 2.6 GB on a 22.5 GB card; OPTIX and CUDA launch errors usually mean the card is full
+Source named: evidence: docs/handover/parts/simulator_and_realism.md 2.1
+
+## P5.5.3
+Sound that passes
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/TEAM.md
+
+## P5.9.15
+Corner with the floor
+Answer (solved): 20 m: at the 1.2 m row the floor corner adds 8 dB to a 0.85 m washer and 3 dB to a 2.2 m wardrobe; at 2.3 to 4.5 m it adds 15 to 24 dB (washer) and 3 to 17 dB (wardrobe). The face echo there is weaker than at 1.2 m but not zero (calculated, 25 m, no walls between).
+Source named: evidence: sim/lab/bat_far_rows.py, docs/debate/agents/bat/far_rows.out
+
+## P5.2.3
+Half open
+Answer (ruled out): A leaf at 45 degrees mirrors back only about 27 m along the row at 27 m depth; a 20 m walk gets at most 20 m from the door along the row, so its flash does not reach us (calculated, flat leaf; weak edge echoes not counted).
+Source named: sim/lab/mole_far_rows.py (R = 27 m, R tan angle)
+
+## P5.3.5
+Frame of aluminium
+Answer (ruled out): A steel frame strip was calculated; aluminium was not run. Both metals reflect almost all at these frequencies, so the echo cannot say which metal a frame is.
+Source named: docs/debate/agents/mole/mole_things.txt
+
+## P1.3.20
+Energy trapped inside the hollow cells
+Answer (solved): Hollow blocks ring: a 24 cm hollow block straight on stays -30 dB beyond 0.5 m and -47 dB beyond 1 m behind its face (calculated). The -45 dB line is not met near the face, so the worry stands there.
+Source named: sim/lab/fox_pile1.py, docs/debate/agents/fox/pile1_out.txt:30
+
+## P11.6.8
+Wall that isn't there
+Answer (solved): Our default, the owner can change it: app/live.html draws once-seen walls dashed and unknown areas hatched. Over four practice houses about 4 in 10 metres of drawn line were wrong (simulated). No reader has tried it.
+Source named: app/live.html, docs/debate/agents/heron/reading_sheet.md
+
+## P11.8.8
+Data as evidence
+Answer (solved): Our default: pictures are planning aids only, kept out of evidence. No scan log or file hash is kept, though the live screen shows how old each part is.
+Source named: docs/debate/mass/hex_sort.txt:215, app/live.html:154-163
+
+## P9.3.1
+Microphone on the wall
+Answer (ruled out): A microphone on the wall touches the house, which the owner ruled out. The voice level outside is not shown by the named source.
+Source named: evidence: docs/debate/agents/TEAM.md
+
+## P1.10.19
+What would a professor attack first here
+Answer (solved): 20 m: first attack: the frozen wall rule failed on all three unseen houses from 20 m, with 18, 0 and 24 percent of wall shown against a mark of 30 (simulated, 22 December). G502 is the house it was tuned on. Nothing measured.
+Source named: git commit f5e065c, docs/debate/GATES_FAR.md
+
+## P10.6.5
+Data and houses
+Answer (solved): Data to list: G501 to G505 used, G506 to G540 practice houses, G901 to G903 the unseen houses for a first look, G401 to G440 sealed final exam, all from one generator of a 15 m wide villa type.
+Source named: docs/debate/NIGHT.md:281, docs/handover/START_HERE.md section 7
+
+## P10.6.14
+Simulated, calculated, measured marked
+Answer (solved): The rule is written: each number carries simulated, calculated or measured. Nothing checks that every number follows it, and we have measured nothing ourselves.
+Source named: docs/debate/agents/TEAM.md:66
+
+## P8.3.15
+Bodies as few shapes
+Answer (ruled out): 20 m: the 27 dB too-loud box body reaches no far people number, because Wolf, Owl and Gecko use point bodies of -11 dBsm on average, drawn -17 to -6, cat -15 (code read).
+Source named: sim/lab/wolf_people_far.py; sim/lab/people_owl_far.py; sim/lab/gecko_far.py
+
+## P9.8.8
+Radar and plan
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+Source named: ROUND.md
+
+## P1.8.3
+Height of the garden wall on each side
+Answer (ruled out): In our simulated G502 the garden wall is 1.96 m high on all sides (one model setting), so height cannot explain the weak east side there. Real garden walls may differ.
+Source named: sim/villa.py (BOUNDARY_H)
+
+## P1.8.17
+Noise level per side
+Answer (solved): 20 m: receiver noise at one stop is the same on every side and comes from the radio, not the garden (calculated). Walk length differs by side, so noise after adding up can differ.
+Source named: sim/lab/fox_far_rows.py
+
+## P8.2.16
+Old maps mixed with new
+Answer (solved): The 20 side scans of G501 to G505 used for my plan tests carry the 22 Dec repair marks only; they lack the 23 Dec short_edges and small_faces repairs, so they must not be mixed with newer scans.
+Source named: docs/debate/agents/ant/marks_output.txt
+
+## P2.2.3
+Wet grass
+Answer (solved): 20 m: wet soil reflects about 9 dB more than dry (assumed values), still under the 21.8 dB that the garden wall takes from that path (calculated). Wet grass itself was not modelled.
+Source named: sim/lab/otter_far_rows.py:49, docs/debate/agents/otter/otter_far_rows_out.txt
+
+## P1.9.9
+Time an officer can stay
+Answer (solved): Our default, the owner can change it: listen 2 minutes per side for still people and report what 30 s gives (6 dB less than 120 s, calculated). A wall walk at 10 cm stops takes 12 to 16 minutes a side (3 s a stop, assumed).
+Source named: docs/debate/mass/hex_sort.txt:2, docs/hardware_details.md:110
+
+## P7.3.19
+Cars and shoes at the door
+Answer (ruled out): 20 m: cars and shoes at the door are hidden from sight by the garden wall: from antennas at 2.8 m the house face is seen only above about 1.9 to 2.5 m, by wall height (calculated). Radio through the wall is not covered by this.
+Source named: hand sum: wall + (wall - 2.8) x g / 20, wall 2.0 to 2.5 m, house 1.5 to 4 m behind
+
+## P6.8.20
+Unknown shown as unknown
+Answer (solved): Decided by us as a default the owner can change: Yes: show it as "moving, kind unknown" with its own shape, kept on screen and not counted as a person (not built). Reason: follows the owner's human versus cat requirement without inventing.
+Source named: blueprints/Owl.md
+
+## P11.8.12
+Flight at night
+Answer (solved): Our default, the owner can change it: no night or airport-zone flight without the police partner's own written permission. The GCAA page limits hobby drones to daytime; rules for police drones were not read.
+Source named: docs/debate/mass/hex_sort.txt, https://www.gcaa.gov.ae/en/uas-registration
+
+## P10.8.19
+Zip for a third AI
+Answer (solved): A zip for a third AI exists (103 MB, 6797 files, 22 December 16:25). The script removes one kind of private link, not every link, and the zip is out of date. Rebuild and check before sending.
+Source named: tools/make_handover_zip.py:19
+
+## P7.9.17
+Time to get a plan at night
+Answer (ruled out): No house plan or drawing is used in the tool. The owner, 23 Dec, on house drawings: "for the drawing no need".
+Source named: -

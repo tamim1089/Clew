@@ -1,0 +1,2 @@
+P11.6.19 | RIGHT | live.html:154-163 age and old, tap box prints "looked ... ago", red fill; reading_sheet q6 not yet run | it replays stored walk paths, "live page" is only its file name
+P11.6.5 | RIGHT | article opened: the current device cannot tell who is armed and does not mention telling captive from gunman; live.html:151 names no role | optional: the article says a larger unit could see firearms, so "look alike" holds for the breathing echo only

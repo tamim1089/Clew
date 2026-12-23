@@ -1,0 +1,87 @@
+## P3.8.10
+Number of bits
+Answer (solved): A 12 bit converter (about 10.5 useful bits) costs up to 19 dB of the people gain at 25 dB isolation; 14 bits cost 2 dB there. So buy isolation or bits before power (calculated)
+
+## P3.5.4
+5 to 8 GHz for fine shape
+Answer (ruled out): Adding 5 to 8 GHz is not needed: 1.6 to 4.8 already has a 4.7 cm depth cell against the 20 cm the score allows, and 8 GHz returns 8.5 dB less than 3 GHz at the same antenna gain (calculated).
+
+## P4.2.17
+Snapping to a wrong neighbour wall
+Answer (ruled out): The 20 m program has no snapping step: each mark is drawn where its echo passes the limit, shifted by a fixed 15 cm (read in the code), so nothing can be pulled onto a neighbour wall.
+
+## P4.2.11
+Shift between sides
+Answer (ruled out): A shift per side is not needed: median depth error is 2 to 6 cm on both west and front (simulated, G502), and telling the program a wall distance 5 cm wrong changes nothing, against a 20 cm score. Rule failed on unseen G501, G504.
+
+## P4.1.20
+Door leaf, which is not a wall
+Answer (solved): Decided by us as a default the owner can change: A shut door is scored as a door; a wall line across the leaf counts wrong. Reason: the officer must know it opens.
+
+## P4.4.11
+Phase along the wall
+Answer (ruled out): Summing over 0.5 m of walk is not what makes walls show: one place alone shows 0.37 against 0.33 for the 0.5 m sum, though with 0.28 wrong against 0.21 (simulated, aimed G502 west and front, 20 m, limit unchanged).
+
+## P4.10.11
+Score per villa
+Answer (ruled out): The rule does not carry to other houses at 20 m: street side G501 0.18 shown, 0.24 wrong; G504 nothing drawn; G505 0.24 shown, 0.25 wrong, against 0.30 needed. The 0.76 of G502 is at 1 m, method test (simulated).
+
+## P3.2.8
+Roof contact with a unit put down by a drone
+Answer (ruled out): 20 m: a unit set on the roof touches the house and is not the 20 m setup.
+
+## P3.2.20
+Height limits near a power line
+Answer (solved): Decided by us as a default the owner can change: Officers are told not to raise a mast under or near overhead lines. Reason: cheap safety rule, and no UAE clearance figure was found.
+
+## P3.4.5
+Ultra-wideband beacons
+Answer (ruled out): UWB ranging on phones and a DW3000 kit had mean absolute errors under 20 cm with spread up to 25 cm (measured by others), over thirty times the 3.6 mm needed.
+
+## P2.8.6
+Foam at 2 m did not shield enough
+Answer (ruled out): 20 m: no curtain: nobody stands in the garden in the 20 m setup.
+
+## P2.7.20
+Closure quantities that cancel the common part
+Answer (ruled out): Closure products cancel errors that multiply each antenna; the yard echo is added on top of the house echo, so it does not cancel (algebra: a sum does not factor per antenna).
+
+## P1.7.2
+Cramér-Rao bound for each wall position
+Answer (solved): 20 m: The noise bound depends on echo over noise only: about 5 mm at 12 dB and under 1 mm at 29 dB, the two inner wall cases from 20 m (calculated).
+
+## P8.1.8
+Scatter from rebar mesh
+Answer (solved): A bare bar grid (19 mm bars, 140 mm spacing) costs 2.8 dB at 3.2 GHz and 0.9 at 4.8 once through (measured by others). In 203 mm concrete 2 percent steel added 2.1 dB at 3.2 GHz and 1.9 dB at 4.8 (52.9 against 50.8, 56.4 against 54.5, from NIST's curves); the 1 percent wall measured no more loss than plain.
+
+## P1.10.14
+How much does a known facade add
+Answer (solved): 20 m front: hiding the lanes behind the face windows cuts wrong lines from 2.1 to 0.8 m but right lines from 7.0 to 3.6 m, so the mask does not pay (simulated, G502, one house, window places taken from the plan).
+
+## P1.9.4
+Garden wall limits the standing distance
+Answer (solved): 20 m: the radar stands 20 m outside the garden wall, so the G502 house faces are 21.8 to 23.5 m away (calculated). Whether a real street has this room is not shown.
+
+## P2.2.14
+Drain pipes on the facade
+Answer (solved): 20 m: a pipe on the facade reads within 0.15 m of the face from 2.5 m, because the slant adds little at 22 m (geometry).
+
+## P1.9.3
+Aperture cannot be longer than the facade
+Answer (solved): 20 m: a flat wall answers from a patch 2.0 m wide at 22 m and 2.5 m at 33 m, so walking more than about 1 m past a corner adds nothing for walls facing us (calculated).
+
+## P2.1.3
+Our own garden wall, foot and ground corner
+Answer (solved): 20 m: our garden wall foot and ground corner are about 20.1 m from the antenna against 21.8 to 22.5 m for the house face, so they read 1.7 to 2.4 m in front of the house, outside the map, which starts 0.6 m behind the face (calculated, G502).
+
+## P1.10.2
+Which walls are buried, and by how many dB
+Answer (solved): 20 m: against the face the inner walls stand at -25 (g_y_step), -24 (g_y_back0), -28 (g_y_street0, g_x_cross2), -35 (g_x_cross1) and -47 dB (g_x_closet0, 15 dB under the -32 limit) (simulated medians, G502, aimed).
+
+## P1.10.1
+Which walls are missing from every scan, by name
+Answer (solved): 20 m: one G502 ground floor wall is missing, the closet wall g_x_closet0 (median -47 dB, never over -32); the other five facing the two scanned sides are over -32 dB in 48 to 100 % of their lanes (simulated, aimed pole scans). A level, not yet a drawn wall.
+
+## P3.4.4
+Radar echo of the outer wall as a ruler
+Answer (solved): 20 m: the echo of the house front follows a change of distance from one sweep to the next to about 0.6 mm (middle; 95 of 100 sweeps within 1.5 mm), with 10 cm errors put in and the noise of a 1 microwatt radio. Against the true distance it is 2 to 2.5 mm off in the middle, within 10 mm in 95 of 100, worst 5 cm (simulated, G502 aimed scans, one house). Good for lining sweeps up; people and phase between units are not judged.

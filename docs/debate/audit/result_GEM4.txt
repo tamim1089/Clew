@@ -1,0 +1,60 @@
+P7.6.12 | RIGHT | plan_tests_output: margins with true plan missing 0.26, 0.28, 0.53, 0.81, 1.30 dB; G502 right case +0.16 | none
+P3.5.12 | TOO STRONG | sums_out: 8 x 401 x 100 us = 0.32 s | add: at an assumed 100 us per tone (the radio's sweep time is not measured)
+P9.6.2 | RIGHT | TEAM.md: touching the house is hex's to allow | none
+P5.5.12 | RIGHT | hex_sort line: decision b, no house habits | wording only: 'What is known' repeats the question, not a finding
+P1.10.14 | OWN | Otter wrote the row | none
+P11.5.12 | RIGHT | hex_sort; reading_sheet row 9; villa.html person() draws a standing capsule | none
+P8.8.6 | RIGHT | report line: 0.110/0.126 library, 0.039/0.004 repaired (metal half plane, two polarisations) | none
+P8.1.1 | RIGHT | blockcheck_output: largest band difference 2.24 passage, 0.30 reflection; 5 shapes at 0 and 40 deg | none
+P1.9.4 | OWN | Otter wrote the row | none
+P2.2.14 | OWN | Otter wrote the row | none
+P2.9.19 | RIGHT | now_out: -47/-46 west, -35/-34 front from -28/-22; 8 and 16 %; control -29/-23 | none
+P1.9.3 | OWN | Otter wrote the row | none
+P6.10.20 | RIGHT | hex_sort decision b | people.md: no 'floor unknown' text found by grep; drop it as evidence
+P8.9.17 | TOO STRONG | report line 102: 12.5, 5.2, 2.6 GB; errors 'usually mean' the card is full | write: OPTIX and CUDA launch errors usually mean the card is full
+P7.9.13 | RIGHT | summed 5 villas in plan_tests_output: 26.8 right/168.4 wrong against 14.7/124.6 (13.7 % and 10.6 %) | source to name is ant/plan_tests_output.txt; OPEN.md and helpers 20:35:13 do not hold these numbers
+P6.11.3 | RIGHT | paper text: detection rate 69.29 % at 1 packet/s, one anchor | could say '69 % of movements detected'
+P2.10.15 | RIGHT | houses_out: G501 0.18/0.24, G502 0.40/0.17, G504 nothing (12.9 dB), G505 0.24/0.25 | add G503, the worst: 0.00 shown, 9.1 m drawn all wrong (older scan)
+P5.5.3 | TOO STRONG | hex_sort: radar only; prompt-99 line 4 | drop 'Sound leaks more through an open or thin door than through block' or give a source; neither named file holds it
+P4.1.6 | RIGHT | hex_sort decision b | none
+P8.2.13 | RIGHT | report table: door used -20.0, true -10.2 dB at 1.6 to 2.4 GHz; hollow.py header | none
+P6.1.1 | RIGHT | paper text: 'typical adult, the chest moves about 1 to 12 mm'; 1.6 to 4.8 GHz is 6 to 19 cm | none
+P3.10.13 | RIGHT | lynx results 1.0 and 0.9 %; far.out 0.19/0.26/0.29, 1 uW 0.05 to 0.09 | calculated people numbers from 20 m: hold them back from any page under the no-people-number rule
+P5.11.13 | RIGHT | log table: G502 0/4, G503 4/6, G504 5/5, G505 0/8 open/shut | none
+P7.5.2 | RIGHT | bee/aim_rerun: both sides, one wall removed 2 of 6 beat the truth | none
+P4.2.9 | RIGHT | lynx results: 4, 9, 17 cm at 0.5, 1, 2 deg | none
+P3.9.14 | RIGHT | far.out 0.10 and 0.19; now_out 16 stops 0.30 west, 0.34 front, full 0.35, 0.30 | label west, front; calculated people number from 20 m, same hold as P3.10.13
+P10.9.15 | RIGHT | TEAM.md quote and order of work | none
+P10.10.15 | RIGHT | DECISIONS_FOR_HEX, TEAM.md 'hex' kind, START_HERE section 9 | none
+P11.4.9 | RIGHT | recomputed from both JSON files and villa.py: front 2.1/2.7 door, 7.2/16.0 wall; west 1.6/2.1, 8.6/11.8 | west is barely more (76 against 73 %)
+P2.1.3 | OWN | Otter wrote the row | none
+P11.6.1 | RIGHT | TEAM.md counts 73/109, 12/107, 3/108 give 33, 89, 97 % missed | none
+P1.10.2 | OWN | Otter wrote the row | none
+P6.4.1 | RIGHT | bat far_rows.out: 3.2 dB from 22 m, 24.1 dB from 1 m | none
+P1.4.10 | RIGHT | geometry_out: 25.1, 24.1, -13.5 dB; direct echo only | none
+P5.9.3 | RIGHT | reran bat_small: -29.4 and -20.5 dBsm against -4 | none
+P3.6.5 | CANNOT SAY | hardware.md names AN220207 but no polarisation; DECISIONS: circular did nothing | 'linear' needs the data sheet named; rest holds
+P10.2.6 | RIGHT | walls_ground_floor line 50: 0.42 at 0.50 wrong, G502 west | none
+P4.5.6 | RIGHT | over.txt: street against back 0.2, 0.3, 0.4 dB | none
+P7.10.9 | RIGHT | plan_tests_output: copied plans 2.64 to 5.26 dB; beats true only in G503 | none
+P7.9.9 | RIGHT | README table 30 % of 23.7, 23 % of 9.1; G503 18 %, 73 % | none
+P1.4.4 | TOO STRONG | fox/pile1_out: -12, -30, -34, -47 dB is the 24 cm outer block straight on; at 45 deg -24, -29, -31, -42; inner block differs | write: the 24 cm outer block of G502, straight on, rings at ...
+P9.1.19 | CANNOT SAY | mass/BRIEF.md has nothing on smart meters | give a source, or say we read no meter data; a utility's consumption record was not examined
+P1.1.20 | RIGHT | geometry_out: mirror point -22.1 m, outside the house | none
+P3.3.2 | RIGHT | claude_walk_sweep.txt: 0.3 m west 0.49 to 0.61 wrong; 0.2 m 0.28 to 0.29 shown against 0.37 | 0.28 to 0.29 is the draws without added position error (with it 0.31 to 0.34)
+P10.1.11 | RIGHT | crane_far_c: 0.20 and 0.30 m; protocol 0.25 m | none
+P9.2.3 | RIGHT | c/(2 x 1.536 MHz) = 98 m | none
+P7.2.6 | RIGHT | plans.csv: prayer_room 'n' in 29 of 29; habits table 0 to 12 % | none
+P11.6.16 | RIGHT | villa.html draws guessed walls at 0.3, dashed; live.html dashed and hatched | none
+P11.6.14 | TOO STRONG | villa.html: labels, upper on top (narrow) or right (wide) by code; the source holds no screenshot | drop 'seen on both screenshots' or name the two image files
+P9.5.5 | RIGHT | 5.2e-10 m/s2; brochure: reading 0.1 microGal, 5 microGal | none
+P5.1.15 | RIGHT | reran dips(): pole 2.3, 2.8 m -0.4, -0.3 dB; 4.5, 6.0 m 0.0 dB | none
+P1.2.13 | RIGHT | batch_out: upper 0.10, 0.25, 0.00, 0.14; moved 0.02 or less | none
+P1.1.11 | RIGHT | reran fox_echoes: 0.4 to 14.9 %; walk.py diffuse_reflection=False | none
+P1.10.1 | OWN | Otter wrote the row | none
+P8.6.20 | RIGHT | counted real_villa_plans.csv: 13 plans, 11 and 0 fit, 0 rectangles; density 0.41 against 0.28, 0.26 | none
+P4.11.20 | TOO STRONG | 0.76 at 20 % is in DECISIONS; 0.41 at 0.17 is the best single try on the street side (there_and_back line 6); west 0.35/0.21, both sides 0.33/0.21 | write: from 20 m, one tuned house: street side about 0.30 to 0.41 shown, both sides about 0.33 at 0.21 wrong
+P2.7.3 | RIGHT | raven_far_p2 text and raven_behind (read, p2 not run): copy behind moves twice the step | none
+P11.10.7 | RIGHT | heron/sources.md: Iceni Labs under 'search summaries only (not opened)' | none
+P10.7.16 | RIGHT | helpers 20:12: 60 small copies lack edge_fix and diffraction | none
+P1.4.3 | CANNOT SAY | reran fox_materials: prints loss and front echo only, no back-face delay or level | name the script that gives 25 to 45 cm and -10 to -33 dB (fox_echoes gives optical 20 to 46 cm)

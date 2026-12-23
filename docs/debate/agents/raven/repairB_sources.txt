@@ -1,0 +1,23 @@
+Repair list B, what was opened or rerun by Raven, 23 December about 12:50.
+
+RERUNS (one core)
+sim/lab/block_nist.py, gated, calculated minus measured, middle of nine frequencies: +0.4, +1.9, -0.9, +0.5, -2.6 dB (five value pairs); eps 4 pair at 3.0 GHz calculated -23.2 against measured -15.0.
+sim/lab/block_drawn.py: Stone [-10.9 -11.3 -14.9 -14.8]; 24 drawn blocks, middle [-10.2 -12.4 -18.3 -16.0].
+sim/lab/seal_rank_aim.py: lines 128, places a line 11 to 31, patterns for 99 %: middle 3, range 1 to 11; for 99.99 %: 15, 7 to 29.
+One byte flipped in memory in results/neon/raw_hollow_G503_west_d100_noext_fb40.npz: sha256 7a89c7d4e9a75ae7 -> 92cbfbb3356676f4.
+
+OUTSIDE PAGES (opened today)
+arxiv.org/pdf/2405.01362 table II, co-pol, 6.75 GHz: Wooden door 5.8 dB; Steel door 43.2 dB.
+arxiv.org/pdf/2610.22120 table 1: Diffusion + FM mean F1 0.663; "recover building footprints"; scenes simulated by ray tracing.
+vbn.aau.dk/ws/files/287592036/mat_attenuation_VBN.pdf (Zhekov 2018): "The plasterboard introduces negligible attenuation"; board 1.25 cm.
+tindie.com/products/ryanyu/librevna: $529.00, shipping not shown.
+ettus.com/all-products/lp0965: $116.00.
+sparkfun.com/nvidia-jetson-orin-nano-developer-kit.html: $399, in stock.
+ojp.gov/pdffiles1/nij/grants/245944.pdf: table 1 and 8: Range-R 74 %, moving 100, still 58; Xaver 400 93 %, still 90; table 2 (standoff) Xaver 400 47 %, still 41; table 13 Range-R cinder block still 33 %; text: Range-R about $6,000, Xaver 400 about $47,500.
+ojp.gov/pdffiles1/nij/nlectc/245746.pdf: "Detecting persons in houses is easier than apartments. Apartments ... often use rebar and metal doors."
+archive.ll.mit.edu .../Real-time Through-wall Imaging.pdf: human behind a 10 cm solid concrete wall, stand-off 9.1 m, video rate.
+armyrecognition.com Xaver 1000 (Eurosatory 2022): 3D, sitting/standing/lying even when still, static objects, 10.1 inch screen (maker claims).
+bits-chips.com/?p=231892: Waving, Amsterdam, presence detection through walls, pilots with Schiphol and the justice ministry, no accuracy or false alarm figure.
+policemag.com Tactical Electronics: under-door cameras, UDC 360 four views, UDC one; no price.
+w3.org WCAG 2.2, 2.5.5 Target Size (Enhanced), Level AAA: at least 44 by 44 CSS pixels.
+flir.com can-thermal-imaging-see-through-walls: "Glass acts like a mirror for infrared radiation"; no band stated.

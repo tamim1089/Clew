@@ -1,0 +1,1 @@
+P1.9.9 | partly disputed | the 12 to 16 minute wall walk does exist: docs/hardware_details.md:110 (assumed 3 s a stop). The row's source was wrong (hardware.md), now fixed; figure kept.

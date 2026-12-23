@@ -1,0 +1,24 @@
+P8.8.17 | WRONG | reran block_nist.py: differences +0.4 +1.9 -0.9 +0.5 -2.6, worst single 8.2 dB; frequency list includes 2.0 and 3.0 GHz | "none from 2 to 3 GHz" -> "none between 2 and 3 GHz"
+P7.4.12 | RIGHT | NIGHT.md order "no house plans"; mirrored-villa remark is marked as own reasoning | -
+P6.1.2 | RIGHT | pdftotext of arXiv 2509.11767: p1 gives 1-12 mm and 0.01-0.5 mm; 20log(5/0.5)=20, 20log(5/0.1)=34 | -
+P7.3.20 | RIGHT | NIGHT.md:225 read | -
+P11.1.13 | NOT ANSWERED | npz has the nine arrays named; "cannot serve a judge" leaves the problem open; raw.sha256 (named) does not list this archive | mark open: hash, operator, date, version still to record
+P8.9.14 | RIGHT | reran seal_rank_aim.py: 128, 11-31, 3 (1-11), 15 (7-29) | -
+P7.4.1 | RIGHT | NIGHT.md:225 read | -
+P7.4.13 | RIGHT | NIGHT.md order; missing source is stated | -
+P11.10.3 | RIGHT | opened armyrecognition page: 3D, posture when still, static objects, 10.1 inch | -
+P5.3.6 | RIGHT | mole_far_rows_out.txt and script: 3.7 dB at 2.3 m, -0.8 at 2.8 m, door 0-2.1 m, no floor | -
+P7.4.10 | RIGHT | NIGHT.md order; sketch remark marked as own reasoning | -
+P7.2.20 | TOO STRONG | pdftotext of RAK rules: 6.16 item 1 bans splitting; a ban does not show it is not done, and frequency was not found | "not put on the picture" -> "open: how often it happens is not known"
+P9.4.9 | RIGHT | saved FLIR quote supports the mirror statement; band note is stated (page not reopened) | -
+P7.7.4 | TOO STRONG | prompt-99.md:38 and :66 allow guesses if marked; F1 0.663 outdoor per saved quote | drop "and guessed walls are not built" -> "guessed marks are drawn differently"
+P4.3.14 | NOT ANSWERED | BRIEF.md:18 and far_sums.txt; ends still fall short from 20 m, so dropping the 1.0 m walk does not solve the corner | mark open
+P8.4.21 | RIGHT | saved paper quote 43.2 dB at 6.75 GHz; materials_output 1 mm steel 300 dB | -
+P9.10.12 | RIGHT | ran crow_senses.py: 109 and 44 dB, 109-44=65, 109-19=90 (note: Lynx corrected this row earlier, not blind) | -
+P5.3.16 | RIGHT | layers_out.txt: 2.0, 0.8, steel all, both ways; simulator leaf differs | -
+P9.10.13 | RIGHT | hex_sort.txt line matches; default is stated as ours, physics as unchecked | -
+P5.5.9 | RIGHT | RAK table 49 p111-112: 1.10, 1.00, 0.90, 2.20; G501-G505 doors 0.66-1.98 m (computed) | -
+P11.2.19 | RIGHT | TEAM.md goal two floors; saved NIJ 245746 quote (not reopened) | -
+P11.9.3 | NOT ANSWERED | saved Ettus quote USD 116; one price does not say which antennas, how many, or the total | point to docs/hardware.md antenna lines or mark open
+P11.9.2 | RIGHT | saved Tindie quote USD 529 (not reopened) | -
+P11.5.16 | RIGHT | villa.html:16,24 and live.html:11,32 have min-height 44px; saved WCAG quote 44 by 44 | -

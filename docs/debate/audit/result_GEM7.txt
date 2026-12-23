@@ -1,0 +1,60 @@
+P1.10.10 | RIGHT | DECISIONS.md:42 gives 0.84 at 20 % wrong 5 cm from the walls (84 %), doorways forgiven in one count; line 71 says the true plan picks the limit; contact ruled out | none
+P11.10.1 | CANNOT SAY | source is a web PDF on ojp.gov; not opened, no web from here | none
+P4.7.10 | RIGHT | crane/far_sums.txt "lanes over the stair (x 7.0 to 8.6): 0.0 m drawn, depths []", simulated, one house | none
+P11.5.19 | RIGHT | app/live.html is 27,589 bytes, line 42 shows "Loading"; my headless Chrome run gave load event 37 ms on this laptop | none
+P2.3.2 | RIGHT | real_yard.md:189 gives 0.23 m (G502) and 0.32 m (G503) behind the front; NEAR = 1.2 in crane_far_v4.py:12,34 blanks anything nearer than that to the face | none
+P4.3.5 | RIGHT | crane/far_sums.txt end shortfalls: west 14 walls, 10 at 0.3 m or more; front 8 walls, 6 at 0.3 or more; 16 of 22, worst 8.9 m; furniture not tested | none
+P8.10.1 | RIGHT | hex_sort.txt P8.10.1 and prompt-99.md:68 "Don't buy, publish, commit or push anything"; G_buy_list.md:27-28 LibreVNA USD 650 / EUR 700, LP0965 USD 111 | none
+P10.5.20 | RIGHT | results/neon/wolf_people/seedtest.txt: seed 42 against 43 passes 0.00, 0.00, 0.06 of points in the three settings, simulated; no 20 m people number claimed. NIGHT.md 12:19 says a later strength gate passed (0.91, 1.00), so "still open for hearing people" should be refreshed | none
+P11.9.12 | RIGHT | hex_sort.txt P11.9.12 default b; two men about 20 m outside opposite walls of a house 11 to 15 m plus gardens is 56 to 60 m (calculated) | none
+P7.5.19 | RIGHT | bee/aim_rerun.txt west: walls cut from the map "still a winner: 16.71 dB, gap 0.80 dB", simulated; marked ruled out for no house drawing | none
+P3.7.6 | TOO STRONG | wolf/far.out:29-31 sitting at 16 min: 0.03 one unit, 0.04 two, at 25 mW with a guessed garden wall, antenna below about 6 m; the same file's clear-view table gives 0.31 to 0.48 | A unit 20 m out behind the garden wall, below about 6 m high, finds 0.03 to 0.04 of sitting people at 16 minutes with 25 mW (calculated, wall loss guessed).
+P7.3.3 | RIGHT | bee_sums.py: eye 1.7 m, 20 m out: 2.5 m wall hides below 2.56 to 2.66 m, 2.0 m wall below 2.02 to 2.06 m; this is sight by eye, not radar | none
+P1.9.1 | RIGHT | otter_yard_out.txt: range cell 4.7 cm, half-power width 8.9 cm; c/(2 x 3.2 GHz) = 4.68 cm | none
+P4.10.6 | RIGHT | crane/runs.txt:8 and crane_controls.py:82-85: fixed lines every 2.5 m, 0.00 shown of G502 | none
+P11.2.11 | RIGHT | hex_sort.txt P11.2.11 default b, same reason; the NIJ sentence is a web source not reopened | none
+P7.4.16 | RIGHT | hex_sort.txt P7.4.16 and its quoted line "drawn only from what the radar found"; decision, marked as ours | none
+P1.3.18 | TOO STRONG | simulation_realism line 181 gives 10.8 dB (7.8 to 13.8) "as drawn now" and 10.0 to 17.1, one way; the note of 09:57 below it says the simulator now draws 60 to 65 % concrete, and "more than 10 dB" holds only there and back | Drawn hollow blocks at 60 to 65 % concrete lose 10.0 to 17.1 dB one way, so two walls of the same kind can differ by up to about 14 dB there and back (calculated).
+P4.7.12 | RIGHT | crane/sides.txt: upper walls 9, standing over a lower wall within 0.15 m: 2, so 7 do not; from the plan | none
+P10.4.5 | RIGHT | crow/boot.txt: holds 0.72 to 0.76 (2 houses), 0.86 to 0.87 (5), 0.92 (12), 0.95 (50), made-up tables | none
+P2.4.9 | RIGHT | c/(2 x 8 MHz) = 18.74 m; 22.08 - 18.74 = 3.34 and 37.08 - 18.74 = 18.34 m; 22.08 + 37.47 = 59.6 to 74.6 m; otter_far_rows_out.txt:12 | none
+P8.4.11 | RIGHT | ant/test_rows_output.txt:3-4: -1.1 to +1.1 dB one way, 12.5 and 20 mm both faces | none
+P9.3.18 | RIGHT | mass/BRIEF.md:18 two men or two drones about 20 m outside the garden wall; a pipe sensor is at the house | none
+P7.4.9 | TOO STRONG | hex_sort.txt P7.4.9 gives only the radar-only decision; simulator_and_realism.md 3.8 (line 255, "INCOMPLETE") never mentions alarm companies, so "no source found" shows no search | Version one draws only what the radar found; whether an alarm company file holds door positions was not searched in the named files.
+P10.10.19 | RIGHT | ai-bridge/outbox.md:455 "I stop nothing of yours", line 587 one queue, mine; TEAM.md "No GPU" for helpers | none
+P2.6.16 | RIGHT | geometry: a mirror copy off a wall-parallel garden wall returns along the face normal, as inner wall echoes do; the named otter files say nothing about a null | none
+P7.10.13 | RIGHT | OPEN.md "for the drawing no need"; ant/plan_tests_output.txt: true plan first only for G502 of the houses listed, 1 m data, marked method test | none
+P5.11.8 | RIGHT | hex_sort.txt P5.11.8 default b; guess_things.py:4 both sides within 0.3 m, our choice | none
+P2.10.20 | RIGHT | raven/houses_out.txt: G503 0.00 shown, 1.00 wrong of 9.1 m; G504 face not heard, nothing drawn; G505 0.24 of 31.2 m, 0.25 wrong; front, simulated | none
+P7.4.19 | RIGHT | OPEN.md decision; simulator_and_realism.md:264 Dubai 2,395 violations including building or altering without permit, news link | none
+P6.7.16 | RIGHT | a doll does not move, so a movement detector has no signal; people_v4_sum.py:3 says the same for a still shoe | none
+P11.9.4 | TOO STRONG | hardware.md:22 gives five 1 m Molex at USD 17.00 but marked "refused, older reading", not opened now; it has no LMR-240 and lists long cables of about 5 m, not one of 10 m; 42.3 dB per 100 m x 10 m = 4.2 dB | Five 1 m Molex cables at USD 17.00 each are an older price reading; a 10 m LMR-240 lead would lose about 4 dB at 2.5 GHz (maker data) and is not yet in the parts list.
+P11.1.11 | CANNOT SAY | source is the NIJ 245746 web PDF, not opened from here | none
+P5.5.14 | CANNOT SAY | source is a web PDF (fire-matrix), not opened; crane/check.md:42 could not open it either | none
+P10.2.11 | RIGHT | simulator_and_realism.md:36 0.0003 shown at 1 % wrong, 100 made-up houses, calculated on plans | none
+P7.7.2 | RIGHT | bee/rules_stats.txt: upper inner wall metres over ground walls 9 %; villa_gen.py draws windows, partitions, furniture | none
+P10.8.1 | RIGHT | ai-bridge/slot.sh: 3 slots by taskset, nice 19, ulimit -v 6000000, 90 s default with SLOT_S | none
+P10.9.13 | RIGHT | DECISIONS.md CHECK entry (range rerun, line 14) and P1 line 59 (three scripts); amendment line 69 waits for a signature | none
+P3.5.8 | RIGHT | lynx/now_out.txt: 16 MHz shown 0.66 front, 0.21 west, wrong 0.66 and 0.76; 8 MHz wrong 0.23 and 0.21; c/(2 x 16 MHz) = 9.37 m | none
+P11.5.2 | RIGHT | app/villa.html: the only "dB" hits are RoundedBox, lines 52 and 77 | none
+P7.6.7 | RIGHT | ruled out on the owner's "no need" for drawings; the outline shift text is a proposal, not a result | none
+P1.1.14 | RIGHT | t x (sqrt(er) - 1): 20 cm 11.6 to 24.7 cm, 10 cm 5.8 to 12.4 cm at er 2.5 to 5; table at simulation_realism line 580 gives 25 and 22 to 34 cm | none
+P9.6.7 | RIGHT | hex_sort.txt P9.6.7 default b, marked as ours | none
+P1.5.2 | RIGHT | fox/pile1_out.txt: G502 inner wall pieces ground 6, upper 9 | none
+P2.7.19 | RIGHT | face, garden wall, face adds 2g of path, so the copy sits g behind the face at any stand-off: 1.82, 2.49, 2.08, 3.54 m | none
+P6.7.14 | RIGHT | people_v4_sum.py:3: a still object before a still radar gives no movement | none
+P7.9.16 | CANNOT SAY | neither OPEN.md nor agents/BRIEF.md holds the Law 3 of 2026 sentence; only ant/sources.md:12 has it, from a web page not reopened | none
+P1.7.15 | RIGHT | fox/batch_out.txt:7 ranks G501 5, G502 3, G504 11, G505 28 of 101, median 8; log2(101/rank) = 1.9 to 5.1 bits | none
+P11.10.13 | CANNOT SAY | source is a DJI web page, not opened | none
+P9.6.19 | RIGHT | hex_sort.txt P9.6.19 default b, marked as ours | none
+P10.2.8 | RIGHT | walls_ground_floor.md:77-80: 0.651 left out, G501 3.7 of 55.4 m, shared hidden constant | none
+P5.9.8 | RIGHT | my 25 cm slab sum (eps 2.6, tan 0.05): echo -12.2 dB, through both ways -12.1 dB; bat_slabs.py | none
+P6.8.16 | RIGHT | hex_sort.txt:76; people.md:212 gives 12 and 17 dB (simulated), line 321 the router as a guess never run | none
+P3.9.2 | CANNOT SAY | TDRA web file not opened; lynx and raven sources.md record 25 mW at page 12 of V5.0. It covers the 83 MHz band only; our 1.6 to 4.8 GHz signal still needs the temporary authorization (hardware.md:55) | none
+P10.2.14 | RIGHT | START_HERE.md:70: 200 of 201 rivals dropped by a bug, looked like success | none
+P2.9.13 | TOO STRONG | claude_P2_items.md:60 gives 5.8 kg for 1.2 x 1.2 m AN-77 only; the problem asks for each method and the screen is one of them | A 1.2 by 1.2 m AN-77 foam screen weighs 5.8 kg; the weight of other hardware (poles, antennas, cables) is not added up here.
+P5.6.17 | RIGHT | hex_sort.txt:63 default b, marked as ours | none
+P4.9.9 | TOO STRONG | walls_ground_floor.md:185 counts 1725 against 1704 for one learned method's labels on close-range scans; nothing from 20 m | In the close-range learned method, position-only labels hit an echo 1725 times at true places and 1704 at wrong ones, so move the walls and count again.
+P4.4.14 | RIGHT | crane/last.txt: 1, 3, 5 places give 0.37/0.28, 0.34/0.26, 0.33/0.21 shown/wrong | none
+P7.6.4 | RIGHT | bee/rules_stats.txt: 3.2 GHz, 12 mm turns phase 90 degrees; c/(8 x 3.2 GHz) = 11.7 mm | none
+P11.8.15 | CANNOT SAY | ISO 14117 web sample not opened; 120 mW into a dipole is about 197 mW e.i.r.p., above 25 mW x 8 dBi = 158 mW | none
