@@ -4,11 +4,12 @@ import collections, glob, json, os, random, re, subprocess, sys
 sys.path.insert(0, "docs/debate/agents"); B = "/home/hex/ai-bridge/"; H = "docs/debate/audit/"
 D = json.load(open(B + "problems_done.json")); A = json.load(open(B + "problems_answers.json")); ID = r"P\d+\.\d+\.\d+"
 Q = dict(re.findall(r"^- (P\d+\.\d+\.\d+)[ \t]+(.*)$", open("docs/debate/PROBLEMS.md").read(), re.M))
+order = lambda p: [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", p)]      # R9 before R44 before R101: the newest verdict wins (until 2026-12-23 20:05 the names were sorted as text)
 def sheets(pat):
-    return {i: t for p in sorted(glob.glob(H + pat)) for i, t in re.findall(r"^## (P\S+)\n.*\n(Answer .*)$", open(p, encoding="utf-8").read(), re.M)}
+    return {i: t for p in sorted(glob.glob(H + pat), key=order) for i, t in re.findall(r"^## (P\S+)\n.*\n(Answer .*)$", open(p, encoding="utf-8").read(), re.M)}
 def verdicts(pat):
     out = {}
-    for p in sorted(glob.glob(H + pat)):
+    for p in sorted(glob.glob(H + pat), key=order):
         for l in open(p, encoding="utf-8"):
             x = [y.strip(" *`\n") for y in l.split("|")]
             if re.fullmatch(ID, x[0]) and len(x) > 2: out[x[0]] = (x[1].upper().replace("\u2019", "'"), " | ".join(x[2:]))

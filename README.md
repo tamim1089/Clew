@@ -2,6 +2,8 @@
 
 Clew is a plan for a radar that lets police or rescue teams see inside a villa before they go in: walls, rooms, doors, furniture and people, on both floors. So far it exists only as computer simulation: no radar has been built, bought or tried on a real wall.
 
+**The project is paused since 23 December 2026.** To pick it up again, start with [the restart note](docs/handover/START_HERE.md).
+
 ![Ground floor drawing of a simulated house](docs/figures/ground_floor_1m.png)
 
 *A simulated house, ground floor, scanned from 1 metre away (method test). Black dashed lines are walls the computer drew, dashed boxes are things it marked, grey means it can't tell. People were not listened for in this picture and upstairs was not searched.*

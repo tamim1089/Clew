@@ -2,6 +2,34 @@
 
 Written 22 December 2026, from 16:13 on, by the AI that worked on Clew until then. The user asked to store everything, with the full trial and error record, so that another AI can take over. All paths are inside `/home/hex/Clew` unless they start with `/`.
 
+## Paused, 23 December 2026, 20:16: start here
+
+The owner paused Clew this evening and may continue later. No scan is running and the rented card is off. This section is newer than everything below it.
+
+**Where it stands. All of it is simulated, for two people 20 m outside the garden wall.**
+- Walls: three houses nobody had looked at were scored once. G901 passed, G902 and G903 failed. Two passes were needed, so the wall method is not good enough. Numbers in `README.md`.
+- Walls upstairs are the best part: 48, 66 and 87 % shown, with 20, 37 and 45 % of the drawn line wrong (limit 30 %).
+- Ground floor, doors, furniture and people do not work from 20 m.
+- Checklist: 1,082 of 2,330 answers are ticked. A tick means a second reader checked the answer. It does not mean the radar works. Of the rest, about 700 need a simulation, 490 need real parts and 46 need a person's decision. To read the page: `cd docs/checklist && python3 -m http.server 8787`, then http://127.0.0.1:8787/problems.html
+
+**What is known for sure, in simulation:** the longest false walls are the edge of the roof heard by way of the ground. The geometry gives their depth within 1.2 cm in 12 of 12 rows (`sim/lab/claude_roof_echo.py`).
+
+**The test that was cut off: one tall pole.** Slide the antenna from 3.8 to 6.2 m and add the nine echoes. A wall stays at one distance, the roof echo moves about 46 cm, so it should smear out. The mark was written before the scans (end of `docs/debate/NIGHT.md`). The card was stopped after 14 minutes, before any scan was finished, so there is no result, good or bad.
+To run it: put `c.sh` and `q2.py` from `docs/handover/restart/` in a work folder (correct the lock path inside `c.sh`), write `queue.txt` with the lines below for `G903 front`, `G903 back`, `G902 front` and `G902 back`, run `tools/colab/start_fast.sh <work folder>`, fetch with `tools/colab/fetch_new.sh`, then `python sim/lab/claude_tall_pole.py G903`. It uses paid units, so ask the owner first.
+```
+G903 front z38_44
+G903 front z47_50
+G903 front z53_56
+G903 front z59_62
+```
+After that: compare upright and level waves (number 72 of the list). Bare ground sends level waves back 9 dB or more stronger than upright ones at this angle (calculated), and a flat wall should treat both alike.
+
+**The biggest gap: nothing has been checked on a real wall.** The plan for that is `docs/handover/restart/plan_first_real_measurement.md`. It waits for three answers from the owner. Nobody transmits before the university and the regulator say yes.
+
+**Also here:** `docs/handover/restart/METHODS_294.md`, the list of 294 ideas for finding walls.
+
+**Not on GitHub:** the raw scans (`data/`, 7.4 GB, and part of `results/`) and papers by other people. They are too big or not ours to publish. Villas G401 to G440 are the final exam and stay closed. G901 to G903 have been seen now, so new unseen houses are needed for the next claim.
+
 ## 0. Newest state, 23 December 2026, 05:38: read this before the rest
 
 The sections below were written on the afternoon of 22 December. That evening the user changed the setup: **two men or two drones about 20 m outside the garden wall**, about 22 m from the house. Every result from 1 m away is now only a test of the method.
