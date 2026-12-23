@@ -14,6 +14,10 @@ for p in sorted(glob.glob("docs/debate/audit/result_[0-9]*.txt")):
     for i, (v, w) in got.items():
         c[v] += 1
         if v != "RIGHT": own[A[i]["by"]].append(f"{i} | {v} | {w}"); off += [i] if i in D else []
+for n in "AC":   # first audit: these two sheets go to the owners with this round, B and D went out before
+    for l in open(f"docs/debate/audit/result_{n}.txt", encoding="utf-8"):
+        x = [y.strip() for y in l.split("|")]
+        if x[0] in A and len(x) > 2 and x[1] != "RIGHT": own[A[x[0]]["by"]].append(f"{x[0]} | {x[1]} | " + " | ".join(x[2:]))
 t = sum(c.values()); print(t, "rows in:", dict(c), "| not in yet:", len(miss), "| unreadable verdicts:", bad)
 os.makedirs("docs/debate/audit/fix", exist_ok=True)
 for o, L in own.items(): open(f"docs/debate/audit/fix/{o}.txt", "w").write("\n".join(L) + "\n")

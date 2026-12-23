@@ -1,0 +1,48 @@
+P10.10.18 | WRONG | read test_queue.py STATES and queue.json | written "idea, ready, testing, worked, failed, dropped"; right "new, ready, testing, worked, failed, dropped"
+
+P11.3.15 | TOO STRONG | reran gecko_far.py: numbers match, but they are 1 m echoes from before the edge repair, rescaled to 20 m, noise only | say "rescaled from old 1 m echoes, best case", not "20 m:"
+
+P10.6.10 | WRONG | reran claude_ghost_wall.py: 8 marks are 6 on G501 plus 2 on G502; "two villas drew nothing" is in START_HERE section 2, not 4 | "8 false marks on two test houses", cite sections 2 and 4
+
+P10.7.17 | WRONG | read watch.py: get() refuses below 1.2e9 bytes free | written 1.05 GB; right 1.2 GB
+
+P11.2.7 | TOO STRONG | reran found(600,-5)=0.04 and found(600,4)=0.23; but same script gives lying 0.68 seen over the garden wall at 120 s, and inputs are 1 m echoes from before the edge repair | say "through the garden wall only"; do not rule out for drone or over-wall views
+
+P10.10.15 | WRONG | read START_HERE section 9: lists house plans, three PDFs, uncommitted work; no contact, no buying | written "house plans, contact, commit, buying" in section 9; cite DECISIONS_FOR_HEX.md (17 questions)
+
+P10.8.1 | WRONG | read slot.sh: written "runs a calculation on 3 cores"; the script pins each calculation to ONE of 3 shared cores (taskset -c $c); 6 GB and 90 s hold | "on one of 3 shared cores" (the script's own comment says 2 GB, ulimit gives about 6 GB)
+
+P10.9.6 | TOO STRONG | START_HERE section 4 says long messages, partial numbers, hardly any picture; it shows no hidden failure and does not hold the guard | call the guard a proposed rule
+
+P11.3.6 | WRONG | reran gecko_far.py: 0.19 is 25 mW through the garden wall (gain -5), but 0.03 is gain -26, which is 1 microwatt WITHOUT the garden wall loss | 0.03 at 1 microwatt over the wall; through the wall was not run (lower); echoes are 1 m scans before the edge repair
+
+P10.5.7 | TOO STRONG | ran claude_far_sums.py: 44 and 19 dB match, one wall only; fox_far_rows gives -5 dB behind 3 inner walls at 1 uW, and no theory limit is given | say noise does not cap a first inner wall; limit for deeper walls open
+
+P10.5.17 | NOT ANSWERED | reran gecko_far.py: 0.13/0.00/0.00 at -17 dB correct; but the problem is "How long does it take" and no duration is given | give the scan time (the same table finds standing 1.0 in 15 s with 25 mW)
+
+P11.2.3 | TOO STRONG | E_people.md gives only the 3 to 6 s breath period; no source says no rule can confirm in under 2 s; people.md does not hold it | "no test of ours updates a still person that fast"
+
+P11.3.12 | TOO STRONG | read people.md (64 min), audit 19 B025 (design only), live.html | named sources show a requirement, not a built feature; live.html turns marks red after 60 s (walls) or 5 s (people): say that and cite it
+
+P10.8.20 | WRONG | git ls-files and npz header: sim/lab/people_direct_g501_back75.npz (387 KB, channel array) is tracked and was in 801b076 | written "scan data left out"; right: one scan npz is on GitHub, the rest left out
+
+P11.2.1 | TOO STRONG | reran found(): 0.12, 0.03, 0.46 hold; 0.46^4=0.04 assumes four independent people, so not "at best"; drone rows that clear the garden wall not counted (table +20 dB gives sitting 0.86 at 120 s) | say "about 0.04 if independent, pole rows"
+
+P10.5.12 | TOO STRONG | reran gecko_far: 0.06, 0.00, 0.00 hold at 120 s; -26 dB is without the garden wall (through it about -51 dB), so it is not the worst case | say "over the wall, 120 s"; through the wall is worse
+
+P10.9.17 | TOO STRONG | read TEAM.md: it has "plain words, no formulas" only; 5-year-old and one-line replies are in Claude's memory note, not the named file | add that memory note as source; a rule does not show the writing is now simple
+
+P10.5.16 | NOT ANSWERED | far_ctrl.txt and README match (44 vs 49 shuffled); the test on an unseen house is not run | keep open
+
+P10.8.2 | CAN'T TELL | the named memory file has neither 84 C nor 18 helpers, and no sensors log was found; only done.txt repeats it | save the reading or drop the number
+
+P11.2.10 | TOO STRONG | the 95 dB+ is transmission through a sheet; a cabinet is finite and a 20 m walk or floor and wall bounces can reach a person standing back from it (fox P1.2.4 says only "against its back") | limit to a person close behind it
+
+P10.6.11 | TOO STRONG | read claude_wall_rule.py and its G501/G505 output: the "wall pass" is from 1 m only; from 20 m it failed (NIGHT.md 23:12) and the listed limits do not say so | add "pass is from 1 m; nothing passes from 20 m"
+
+P11.3.5 | TOO STRONG | reran gecko_far.py: all six shares match; they are 1 m echoes made before the edge repair, rescaled by one gain to 20 m, best case | say so; rerun on repaired 20 m echoes
+
+P11.2.8 | TOO STRONG | ran gecko_far found(600,..): 0.12 and 0.46 match, but found(600,20), radio seeing over the garden wall, gives sitting 0.97, lying 0.89 | rule out only the through-the-wall case; over the wall (drone or high pole) is open
+
+P10.5.10 | WRONG | walls_ground_floor.md: wall rules used G41 to G54, G101 to G120, 37 old villas and G501 to G505; 0/40 = 7.2 % and 300 match the protocol | written "Wall work used G501 to G505 only"; right: only the latest work, after the simulator repairs
+

@@ -1,0 +1,12 @@
+P8.8.13 | TOO STRONG | read handover fault 6 (matches) and fault 0c | one near-range window only; fault 0c says same seed and scene still give other paths, not repaired, and later work needed 268 million slots
+
+P9.3.7 | TOO STRONG | reran seal_sums.py and seal_far20.py: 17 dB and 21 dB hold, but block wall only (mass law); windows, doors and gaps not counted | "nothing through solid block; openings not checked"
+
+P9.2.1 | TOO STRONG | reran seal_sums.py: 7 m and 52 dB under direct hold for a 20 MHz carrier only; a 100 MHz 5G carrier gives 1.5 m cells | say "a 20 MHz phone carrier"
+
+P9.2.6 | TOO STRONG | searched seal_sums.py and other seal scripts: no radar-pass sum, though marked calculated; own sum: one look per 4-12 s samples 0.08-0.25 Hz, under twice the breathing rate, so the conclusion holds | add the sum to the script or cite it as hand reasoning
+
+P9.3.16 | TOO STRONG | read TEAM.md: contact is excluded, nothing on impact echo or window reveals | ruling out holds; drop "thickness can be read at a window reveal" (not shown from 20 m)
+
+P9.3.19 | WRONG | ran seal_sums.py: echo 86 dB under only at 125 Hz; its 50 Hz line gives 70 dB (100 Hz by the same law 82 dB) | written "86 dB or more"; right "70 dB or more from 50 Hz up"
+

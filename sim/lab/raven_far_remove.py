@@ -1,4 +1,5 @@
 """OUTREMOVE results into two of my rows."""
+import sys as _s; _s.exit("REFUSED: old row text, would overwrite later fixes in raven/items.md (guard, audit 2)")
 import sys; sys.path[:0] = ["sim/lab"]; from raven_far_lib import emit
 ev = "sim/lab/raven_remove.py (docs/debate/agents/raven/remove_far.md)"
 emit({

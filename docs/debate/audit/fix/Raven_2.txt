@@ -1,0 +1,4 @@
+P2.9.19 | NOT ANSWERED | read copy_check_aim.txt: -28 dB matches, but it is the copy before any removal; no residual after any best pair is given, front side (-22 dB) left out | keep open: compute what is left after the best two methods at 20 m
+P2.9.7 | NOT ANSWERED | -28 and -22 dB match copy_check_aim.txt, but only the front copy is ruled out; the screen's removal of copies from behind the radar (otter_far_rows_out.txt [BEHIND], [BOTH]) is not given | say how many dB the curtain takes off the from-behind copies
+P3.3.17 | TOO STRONG | read people.md 3.6: 1 mm / third of power / 2 mm match, but it is a made-up house run made before the 20 m stand (1 m setup) | say it was not tested at 20 m
+P2.10.17 | TOO STRONG | read raven results.txt (its first line: 1.0 m runs) and the crane auto files; 2.1 of 36.9 m = 6 % matches | the "0 percent in my filter runs" is 1 m evidence; at 20 m quote front aim 0 %, west aim 6 %

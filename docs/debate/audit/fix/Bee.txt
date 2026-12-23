@@ -1,0 +1,5 @@
+P7.7.16 | WRONG | bee_plan outputs 0.5 to 0.8 ms; 100,000 x that = 50 to 80 s | written "about 1 to 2 minutes"; right about 1 minute
+
+P7.3.18 | TOO STRONG | reran bee_far_rows.py: 26.8 dB spreading loss against 1 m; no sound level, microphone or noise sum, so 27 dB alone does not rule out listening from 20 m | give a level against noise at 20 m or mark open
+
+P7.7.11 | NOT ANSWERED | plan_tests_output.txt gives 0.0 to 5.4 m right, 22.4 to 28.5 m wrong. This is a no-radar guess (typical = best of 30 sampled plans against 12); it does not measure whether the radar picture leans to common houses. | Score radar output on common against unusual houses, or with and without the habit prior.

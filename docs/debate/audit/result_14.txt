@@ -1,0 +1,40 @@
+P2.6.18 | WRONG | searched DECISIONS.md for coded, pulse, delay: nothing on coded pulses | written source is DECISIONS.md; it does not hold the claim. The claim itself holds by linearity; name a real source
+P9.3.16 | TOO STRONG | read TEAM.md: contact is excluded, nothing on impact echo or window reveals | ruling out holds; drop "thickness can be read at a window reveal" (not shown from 20 m)
+P8.2.8 | RIGHT | read Twelfth fault table: -62.4 before, -24.9 after (G503 west, 2.0/2.0 m) | -
+P6.11.3 | RIGHT | fetched arXiv 1810.10109: detection 69.29 % at 1 packet/s, one sender | -
+P1.4.1 | RIGHT | reran fox_geometry.py: 18.75 and 37.50 m, 0.40 m behind (rounding only) | -
+P10.4.1 | RIGHT | reran crow_stats.py: 300, 475, 776 | -
+P8.8.6 | RIGHT | reran edge_exact.py with repair: 0.039 and 0.004; library 0.110/0.126 in simulator_and_realism.md | -
+P9.10.26 | RIGHT | read senses.md table: matches | -
+P11.10.3 | RIGHT | fetched the article: 3D, posture when stationary, static objects, 10.1 inch, 2022 | -
+P10.4.11 | RIGHT | read test_protocol_99.md: practice is G501-G540 and older | -
+P4.11.8 | TOO STRONG | read walls.md step 1: numbers match; senders sit at V.DISTS, 1.6 to 3.3 m from the house | say "from 1.6 to 3.3 m, one house"; nothing run from 20 m
+P9.8.1 | WRONG | ran seal_senses.py: 1.36 K matches, but part 12 gives a wardrobe on the inner face 0.83 K on a plain block outer face (0.09 K insulated) | written "sees no people or objects through walls"; thermal can show large furniture on an outer wall (0.83 K, calculated)
+P5.3.9 | TOO STRONG | reran mole_far_rows.py: table -37.4 to -38.5, wood strip -21.9 | numbers hold; no doorway-edge level is computed, drop "neither looks like the edge of a doorway"
+P6.1.7 | TOO STRONG | fetched Lincoln Lab paper: walking seen through 10/20 cm concrete at 1 W, radar 6 m from the wall | say 6 m stand-off; no 20 m evidence
+P10.9.8 | RIGHT | read doors_furniture.md and doors_frozen_test.sh: missing-file check is built (line 13) | -
+P6.3.16 | RIGHT | reran bat_slabs.py: 10 cm water -57.3 dB two ways | -
+P5.4.18 | TOO STRONG | read antenna positions in far20 files: front -0.5 to 15.1, west -0.5 to 11.9 at 2.3/2.8 m | being level with a door is not seeing it: rows are above the 2.1 m door head (P3.2.3 says doorways stay hidden)
+P11.7.12 | RIGHT | viewed live_view_20m_1440.png (1440x840, remade 04:27): floors, top line, button, key all fit | -
+P10.2.3 | RIGHT | read walls_ground_floor.md line 102: 0.85/0.79 of 78, 0 of 12 | -
+P11.2.8 | TOO STRONG | ran gecko_far found(600,..): 0.12 and 0.46 match, but found(600,20), radio seeing over the garden wall, gives sitting 0.97, lying 0.89 | rule out only the through-the-wall case; over the wall (drone or high pole) is open
+P1.1.17 | TOO STRONG | read DECISIONS P1 and claude_leak.py: scans standoff_G502_east at 1.83 m | numbers match but come from under 2 m, one house; no 20 m run
+P2.3.1 | RIGHT | read far_lost_out: zero shift 0.00 and 0.01 m on far20 files | -
+P6.2.20 | NOT ANSWERED | reran bat_far_rows.py and read wolf near.out: 0.32/1.45 dB, 64/79 % match | only says which cleanup not to use; whether two close people are told apart is untested (closest test pair 4.2 m)
+P4.1.17 | RIGHT | read lynx results_tests.txt: -0.5, -11.7 dB, foil -257 dB | -
+P9.3.19 | WRONG | ran seal_sums.py: echo 86 dB under only at 125 Hz; its 50 Hz line gives 70 dB (100 Hz by the same law 82 dB) | written "86 dB or more"; right "70 dB or more from 50 Hz up"
+P2.8.13 | TOO STRONG | read history_before line 151: 0.53/0.03 match; old simulator, from a rule that "fell apart" (false 0.84) | do not conclude garden wall height matters for today's 20 m stand
+P1.8.12 | TOO STRONG | printed G502 doors: east 6.34-7.25, inner 4.31-5.72, steel; front door faces a solid inner wall | holds for G502's two outer doors only; says nothing about other houses or windows
+P10.6.5 | RIGHT | read START_HERE section 7 and protocol | -
+P5.11.13 | RIGHT | read signal_doors_log table: open G503 4, G504 5, none in G502/G505 | -
+P3.9.7 | TOO STRONG | read hand_held.md: 0.70 at 10 cm strength only, G502 at 1.0 m | wall part is from 1 m, one wall scan; say so
+P6.10.19 | TOO STRONG | read people.md 3.6: hovering closed for the breathing method only | strength-only walls stand 10 cm shake (P3.9.7) and walkers need no mm; hovering drone for upstairs is open, not ruled out
+P11.7.10 | WRONG | viewed live_view_20m_390.png (390x1400) | written "key whole"; the last key line "not searched" is cut off at the bottom of the picture
+P2.3.11 | RIGHT | read otter_far_rows_out: spout -0.02 m from 2.5 m | -
+P9.10.28 | RIGHT | TEAM.md line 43: touching the house excluded | -
+P4.2.4 | RIGHT | read lynx results.txt: +-2 cm gives +-1.7 cm | -
+P8.4.6 | RIGHT | fetched Zhekov PDF: 6.5 cm brick 5.24/5.54 dB; ITU 100 mm 3.2-3.5 in materials_output | -
+P8.4.9 | RIGHT | materials_output: 0.9-1.4 dB, echo -7.0 to -8.9; Zhekov: plasterboard negligible | -
+P3.2.10 | TOO STRONG | reran raven_far_p3.py: 5, 9, 24 cm match | different path per height does not show no height cancels; needs band and target-height argument or a run
+P2.8.2 | RIGHT | reran raven_calc.py: 7.69 deg/mm, 0.75 and 0.075 mm | -
+P10.3.1 | RIGHT | read walls_ground_floor lines 48 and 98: 0.999 and 0.000 (method control) | -

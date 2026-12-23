@@ -1,0 +1,76 @@
+# Sheet R04: 15 rows
+
+## P2.3.14
+Problem: Garage door
+Answer (solved): A steel garage door is not seen through (sheet metal passes over 95 dB less, calculated), so what is behind it is not seen through the door; other sides may see behind it.
+Source named: sim/lab/fox_materials.py; docs/research/audit/19_field-ops.md (metal shutters and gates)
+
+## P2.9.19
+Problem: What remains after the best pair
+Answer (ruled out): 20 m: there is no screen at 20 m; the garden copy it was meant for comes from the front at -28 dB in the middle lane (west, aimed scan, simulated).
+Source named: sim/lab/raven_copy_check.py (docs/debate/agents/raven/copy_check_aim.txt)
+
+## P2.2.12
+Problem: Hoses and cables
+Answer (solved): 20 m: a wet 2 cm hose echoes about -28 dB open and -49 dB through the garden wall, 0.14 m behind the face (calculated).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P2.2.2
+Problem: Paving with joints
+Answer (solved): 20 m: joints up to 10 mm are above the straight on roughness limit of 8 mm at 4.8 GHz, but from 2.3 to 2.8 m poles the ray meets ground 20 m out at 8 degrees or less, where the limit is over 50 mm, so it acts flat (calculated, wavelength / (8 sin angle)).
+Source named: docs/debate/agents/otter/otter_yard_out.txt; wavelength / (8 sin angle)
+
+## P2.6.8
+Problem: Gel or rubber lip against the wall
+Answer (ruled out): A gel or rubber lip against the wall still touches the house, and hex ruled out touching the house.
+Source named: docs/debate/DECISIONS_FOR_HEX.md item 3
+
+## P3.2.10
+Problem: Height that cancels the ground
+Answer (ruled out): 20 m: no antenna height from 1.2 to 6 m cancels the ground for targets 0.5 m and higher: the extra ground path is at least 5 cm at 25 m, so its phase turns at least 184 degrees from 1.6 to 4.8 GHz and cannot stay opposed at every tone (calculated).
+Source named: sim/lab/raven_ground_band.py
+
+## P6.3.10
+Problem: Person holding the breath
+Answer (solved): Breath held: a standing person was still seen through 10 cm concrete and cinder block, a sitting one was not, and through 20 cm concrete neither (measured by others at 6 m from the wall, 1 W peak). We have far less power.
+Source named: evidence: https://www.ll.mit.edu/sites/default/files/page/doc/2018-05/19_1_4_Peabody.pdf
+
+## P5.9.18
+Problem: Delay of the wall behind
+Answer (solved): The wall behind a sofa looks about 5 cm deeper (two 0.1 m faces, eps 1.6, calculated). That is about our 4.7 cm cell, so a weak cue. Behind a mattress the same model lets nothing through (117 dB per face), so there is no delay to read there.
+Source named: evidence: sim/lab/things_physics.py
+
+## P3.4.20
+Problem: Accuracy needed for subtraction
+Answer (solved): Subtraction needs positions to about 1.3 mm for 15 dB and 0.75 mm for 20 dB at 3.2 GHz (calculated). Average removal is looser: at 3 mm it kept 0.79 of walls at 20 percent wrong when a screen had first taken 15 dB off the yard, and 0.46 with 10 dB (simulated, G502, 1.0 m).
+Source named: sim/lab/raven_calc.py; docs/debate/agents/raven/results.txt
+
+## P5.9.20
+Problem: Boxes and clothes
+Answer (solved): A 40 cm box of clothes returns -22 dB of a mirror and costs 2.7 dB each way, 5.4 dB there and back (calculated, eps 1.3 assumed): a faint echo, and what stands behind it is 5.4 dB weaker.
+Source named: sim/lab/bat_small.py
+
+## P6.3.12
+Problem: Sleeping person, slow breathing
+Answer (solved): 20 m: a sleeper at 0.15 to 0.18 Hz reads 8 to 11 dB weak in our search band at any distance; a 0.12 to 0.90 Hz search would get it back. Calculated; not built.
+Source named: evidence: docs/debate/agents/bat/batch1.out, sim/lab/bat_batch1.py
+
+## P5.11.15
+Problem: Balance of open and shut
+Answer (solved): Open and shut are each scored against solid wall on their own (0.5 is a coin toss), so 9 open against 23 shut are not mixed. The open ranges are narrower than the shut ones (v1 0.65 to 0.75 against 0.49 to 0.84, v2 0.63 to 0.81 against 0.58 to 0.86), but open doorways come from only two villas, G503 and G504, so a narrow open range says little (simulated).
+Source named: evidence: results/neon/signal_doors_log.md
+
+## P6.1.7
+Problem: Walking
+Answer (solved): Walking is the easiest sign: through 10 and 20 cm solid concrete a walking person was still detected (measured by others at 6 m from the wall, 1 W peak, far above our power).
+Source named: evidence: https://www.ll.mit.edu/sites/default/files/page/doc/2018-05/19_1_4_Peabody.pdf
+
+## P2.6.18
+Problem: Coded pulse that is quiet at one delay
+Answer (ruled out): 20 m: a pulse or time gate that is quiet at the delay of the garden wall copy is quiet for a real wall at that delay too, because the echo adds linearly; a coded pulse cannot tell them apart (geometry).
+Source named: docs/debate/agents/finch/dead.md
+
+## P2.9.7
+Problem: Removal by the screen alone
+Answer (ruled out): 20 m: a curtain behind the antennas cannot remove the garden copy, which arrives from the front (geometry). On the aimed scans it reads -28 dB (west) and -22 dB (front) against the face, middle lane (simulated).
+Source named: sim/lab/raven_copy_check.py (docs/debate/agents/raven/copy_check_aim.txt)

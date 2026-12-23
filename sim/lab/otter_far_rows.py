@@ -1,8 +1,8 @@
 """Sums behind Otter's problem rows for 20 m outside the garden wall. Calculated, nothing traced.
-G502 east side: garden 2.08 m, so the house face is 22.08 m from the radar. Block figures from docs/debate/agents/otter/far_full_dry.txt (1.6 to 4.8 GHz).
+G502 east side: garden 2.08 m, so the house face is 22.08 m from the radar, and the house is 15 m deep seen from there (11.43 m seen from front or back). Block figures from docs/debate/agents/otter/far_full_dry.txt (1.6 to 4.8 GHz).
 Levels are against the house face echo at one antenna place unless said. Shape rules are ray optics: flat face, upright cylinder 10 log(a/(r+a)); good to about 6 dB for thin things."""
 import numpy as np
-D, g, W, H = 20.0, 2.08, 1.96, 11.427; R0 = D + g; lam = 299792458 / 3.2e9
+D, g, W, H = 20.0, 2.08, 1.96, 15.0; R0 = D + g; lam = 299792458 / 3.2e9
 R_OUT, R_IN, T_OUT, T_IN, T_BND = -7.8, -6.9, 23.7, 16.8, 21.8
 L = lambda x: 10 * np.log10(x)
 def knife(v): return 0.0 if v < -0.78 else 6.9 + 20 * np.log10(np.sqrt((v - .1) ** 2 + 1) + v - .1)

@@ -78,3 +78,22 @@ P10.4.14 | ok | Protocol order, points 1 to 4.
 P10.4.15 | ok | Recomputed from results/oneside/around/v8/curve/scatter_clean1.txt: 0, 0.84, 0.69, 0.65, 0.22. START_HERE.md, the file cited, has no 0.84; the unclean set reaches 1.0.
 P10.4.16 | ok | Numbers confirmed in people/colab_copy/scores/postures_and_marks.txt; the cited people.md does not contain them.
 P10.4.19 | ok | START_HERE.md line 43: about ten filters closed.
+
+## Crow's changed rows, 04:39
+P9.9.6 | weaker | far_people_12dbi.txt: 0.55 is the 12 dBi line at 2.8 m; the 8 dBi line gives 0.35, and the antenna on the buying list is 8 to 11 dBi. Say both, with the height. The 64 minutes is in people.md.
+P9.10.12 | weaker | contact is ruled out, but a push by sound is not: your own P9.8.11 leaves a wide open window "not shown short". Say "through a shut wall", or set test.
+P9.8.20 | ok | far_aim_rerun_out.txt medians: west all lanes -28.7 dB at 2.49 m, front -27.4 dB at 1.82 m.
+P9.10.18 | ok | DECISIONS.md: a mirrored yard stays at one depth; no cleaning run is claimed.
+P9.10.25 | ok | neon_hood_reconstruct.py read: mirror focusing per side, pairs summed by height pair and stretch.
+P9.9.16 | ok | hardware.md names no battery; the row is limited to a router with none.
+P10.1.11 | ok | test_protocol_99.md: 0.25 m for walls and 1 m for people.
+P10.2.6 | ok | walls_ground_floor.md lines 50 and 193.
+P10.2.7 | ok | protocol and people.md line 26; "unscanned" is the protocol's date, I did not look for G401 files.
+P10.2.9 | ok | protocol line 18: rules, thresholds and code hashed.
+P10.2.10 | ok | START_HERE.md line 45.
+P10.2.15 | ok | audit B006 and walls_ground_floor.md line 48.
+P10.2.17 | ok | signal_doors_log.md line 71: only 2 villas have open doors.
+P10.2.19 | ok | Badger's note of 20:12. Also ran proof_scan_check.py on the west aimed scan: it lacks paths_wanted, spec_table, ray_share and diffraction.
+P10.3.5 | ok | walls_ground_floor.md line 98; simulator_and_realism.md line 36.
+P9.9.6 | ok | re-read 04:40: both antenna figures and the height are now given.
+P9.10.12 | ok | re-read: set to test, the open window is stated.

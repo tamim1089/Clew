@@ -1,0 +1,40 @@
+P10.9.7 | RIGHT | START_HERE.md line 47 has the six agents; test_queue.py lets helpers only add, only Claude and Gemini move tests | minor: two leads, not "one owner"
+P10.5.17 | NOT ANSWERED | reran gecko_far.py: 0.13/0.00/0.00 at -17 dB correct; but the problem is "How long does it take" and no duration is given | give the scan time (the same table finds standing 1.0 in 15 s with 25 mW)
+P5.9.8 | RIGHT | reran bat_slabs.py: echo -12.2 dB, both ways -12.1 dB |
+P1.9.2 | RIGHT | reran otter_far_rows.py: 11, 7, 4 cm at 27 m |
+P10.8.5 | RIGHT | memory file and first line of requirements.txt give 07:47, 22 s, rebuild line | "today" means 2026-12-22
+P5.3.12 | RIGHT | reran sum: 4 cm x sqrt(2) = 5.7 cm = 1.2 cells of 4.7 cm | wording: 6 cm is apparent depth; there-and-back path is 11 cm
+P8.4.27 | RIGHT | materials_output.txt: wet -3.7 to -4.2, medium -4.7 to -4.9 dB |
+P1.10.10 | TOO STRONG | DECISIONS.md: 0.00 at 1 m, 0.84 at 5 cm; its amendment says 0.84 uses the true plan to pick the drawing limit | add "best case, limit chosen with the true plan, one villa ground floor"
+P6.9.7 | RIGHT | people.md line 161: 300 empty houses, highest 4.8, limit 6.0, noise only |
+P2.8.10 | RIGHT | walls_ground_floor.md lines 44 and 197: g 2.0 m, a 1.8 m, fixed depths learned, failures |
+P10.10.8 | RIGHT | DECISIONS.md lines 47 and 58 drop the 0.16 cap; claude_P2_items.md line 23 drops the repair filter |
+P4.2.5 | RIGHT | lynx results.txt lines 57-58: -5.8 and +5.0 cm for 20 cm block |
+P2.5.14 | NOT ANSWERED | read otter_far_rows.py and output: nothing about a screen at 20 m; "geometry" does not show that; the same output has copies from behind that a screen would change | say what a screen would do to the behind copies, or that leaving it out is a choice
+P10.3.6 | RIGHT | people.md line 161: same 300 houses, 4.8 against 6.0, noise only |
+P1.1.11 | RIGHT | reran fox_echoes.py: diffuse 0.4 to 14.9 % for 1 to 2 mm |
+P6.11.18 | NOT ANSWERED | TEAM.md only rules out touching by us; officers knocking while radar watches from 20 m is neither tested nor ruled out | hex question or test
+P1.9.1 | RIGHT | otter_yard_out.txt: cell 4.7 cm, width 8.9 cm |
+P10.4.9 | RIGHT | walls_ground_floor.md line 62: 0.105 wrong, predicted 0.08 |
+P9.6.11 | RIGHT | attack_Beaver_on_Badger.md: 8.3 to 15 dB, five walls 7.5 dB spread, furniture; sqrt(5) x 3.4 = 7.6 |
+P9.3.7 | TOO STRONG | reran seal_sums.py and seal_far20.py: 17 dB and 21 dB hold, but block wall only (mass law); windows, doors and gaps not counted | "nothing through solid block; openings not checked"
+P9.5.18 | RIGHT | reran seal_sums.py: -255 dB at 20 m relative to a touching coil, two ways |
+P9.10.19 | RIGHT | TEAM.md: from outside, touching ruled out; room shape methods need gear inside | TEAM.md has no words "may not enter"
+P8.1.20 | RIGHT | far_rows_output.txt: 3.3 mm, 7.1 mm, 27 and 41 deg |
+P2.5.4 | RIGHT | own geometry: mirror image of a flat wall in a parallel flat wall is flat at its image depth | named script holds no curvature sum
+P6.1.18 | RIGHT | reran bat_small.py: -20.5 dBsm against -4 | the body -4 dBsm is measured by others, not calculated
+P7.1.10 | RIGHT | fetched caworks: riser 100-180, going 280, width 1.0 m; 3.5/0.18 gives 20 risers, 19 x 0.28 = 5.3 m; villa.py stairs n 14 rise 0.25 |
+P7.2.12 | RIGHT | fetched paper, pdftotext: 1974 plan with outside dirty kitchen, industry interviewee quote | paper also says the 2000 government plan has the kitchen inside
+P2.2.20 | RIGHT | fetched paper: 11.5 dB/km at 21 GHz, 83 m visibility; x 60 m = 0.69 dB |
+P11.2.15 | RIGHT | fetched NIJ, section 5.4 and A.4.1 ratings match | NIJ search warrant assumes wall contact; arrest warrant rates speed High
+P1.4.3 | RIGHT | own sum with fox slab code, 20 cm brick and concrete: -10.4 and -34 dB (mean of dB), 40 and 46 cm later | named script prints no back-face number; "25 to 45 cm" covers thinner or lighter slabs only roughly
+P1.3.10 | RIGHT | reran fox_materials.py: steel 121 dB, echo 0.0 against concrete -8.1 dB | Mole's own file says 7.1 dB, the 8 is from Fox's table
+P3.3.3 | RIGHT | E_people.md lines 7 and 19: breath every 3 to 6 s (WiTrack2.0), stops of 10 s |
+P10.2.9 | TOO STRONG | test_protocol_99.md plans hashing rules and code; results/oneside/around/final99 does not exist; nothing there about keeping old output | "planned: hash rules and code before the test; not done yet"
+P11.2.3 | TOO STRONG | E_people.md gives only the 3 to 6 s breath period; no source says no rule can confirm in under 2 s; people.md does not hold it | "no test of ours updates a still person that fast"
+P11.6.11 | TOO STRONG | reran mole_far_calc.py: -2.7 dB and pole rows hold; far_doors.md says rows under 2 m are needed and they go through the garden wall, so only pole rows are settled; "the mark says state unknown" is a plan unless shown on screen | say "not shown from 20 m; pole rows cannot"
+P10.9.10 | RIGHT | DECISIONS.md P1: 0.879 never quoted without "5 cm, doorways forgiven" |
+P4.10.6 | RIGHT | crane/runs.txt line 8 "fixed lines ... 0.00"; crane_controls.py line 82 uses 2.5 m steps (not rerun) |
+P8.4.4 | RIGHT | wall_outer.txt and table: 12.9 to 16.2 dB, -2.0 to -6.5, +1.0 dB |
+P10.7.5 | RIGHT | inbox.md 18:46: finished 18:17, machine ended, files lost | "today" means 2026-12-22
+P11.10.13 | RIGHT | fetched DJI specs: visible and thermal cameras, infrared obstacle sensor, no through-wall |

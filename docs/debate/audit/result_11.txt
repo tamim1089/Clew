@@ -1,0 +1,40 @@
+P9.10.25 | WRONG | read sim/oneside.py: mirror_map adds pairs along one specular path per plane, it does not focus every pair on every point, and pairs are only inside one 45 cm panel | written "our imager already does this delay-and-sum, no new gain"; source says it does not, gain untried
+P2.8.5 | NOT ANSWERED | the G106 numbers are right, but the answer only confirms that masking hides real walls; it gives no way to keep them | open: how to keep a real wall at a copy depth
+P7.7.2 | RIGHT | villa_real.py header (furnished, closed rooms, windows, neighbours, A = assumed) and rules_stats.txt 9 % |
+P6.7.16 | RIGHT | people_v4_sum.py header: a still object gives no movement (shoe); the doll step is plain physics, no doll was simulated |
+P1.2.1 | RIGHT | reran fox_geometry.py: -7.8 dB at 27 m, 12 m walk; side wall mirror needs a side stand (geometry) |
+P8.2.3 | RIGHT | matches 'Two more faults' lines 133 and sim/seams.py, seam_rays.py |
+P9.2.1 | TOO STRONG | reran seal_sums.py: 7 m and 52 dB under direct hold for a 20 MHz carrier only; a 100 MHz 5G carrier gives 1.5 m cells | say "a 20 MHz phone carrier"
+P8.2.7 | RIGHT | realism doc: eighth fault table 0.92 to 0.01, line 392 free edge 0.5 to 7.5 dB |
+P11.9.2 | RIGHT | fetched Tindie page: USD 529, no shipping shown |
+P2.6.6 | TOO STRONG | DECISIONS.md: 0.84 at 20 % wrong at contact, but its line 71 says the drawing limit was chosen with the true plan (best case) | add "best case, limit chosen with the true plan"
+P9.2.3 | RIGHT | c/(2x1.536 MHz) = 98 m; reran seal_sums.py |
+P6.3.15 | RIGHT | reran bat_slabs.py: 0.6 and 12.1 dB both ways; arXiv 2509.11767 table: breathing 14 against 14 under a thick blanket |
+P1.4.20 | RIGHT | reran fox_far_rows.py: 35, 15, -5 dB at 1 uW |
+P2.4.2 | RIGHT | own sum: near face of the wall 19.9 m, wall top 2.5 m, ground path 20.6 m from 2.8 m; 22.1 - 20.6 = 1.5 m in front | source names a check.md, not opened
+P2.4.18 | RIGHT | reran otter_yard.py: -92, -31, -13 dB, width 8.9 cm |
+P10.8.8 | RIGHT | git log: 801b076 committed 04:16, so head at 04:20; .gitignore leaves out data/ and pdf; origin has since moved to e539f08 |
+P3.2.1 | TOO STRONG | raven_far_p3.py gives 47 and about 25 (assumed) dB, but the same wall loss is left as 'test' for rows 0.5 to 1.2 m (P3.2.2); nothing run shows 25 dB kills the 0.2 m row | make it 'test'
+P11.9.3 | RIGHT | fetched Ettus page: USD 116 |
+P4.9.9 | RIGHT | walls_ground_floor.md line 185 and START_HERE.md: 1725 true, 1704 moved |
+P5.3.4 | WRONG | reran both mole scripts: 29 and 23 dB come from mole_door_calc.py; at 27 m mole_far_rows.py gives the 5 cm wood frame -21.9 dB against block wall | written 29 dB under block wall, 20 m value is 22 dB
+P8.9.4 | RIGHT | sim/walk.py: paths at FC = 3.2 GHz, 401 tones summed from delays |
+P11.9.19 | RIGHT | pdftotext of the OJP PDF (2012): Xaver 400 about USD 47,500, Xaver 100 USD 9,000 |
+P4.4.18 | TOO STRONG | numbers match walls_ground_floor.md 3.9, but senders were at the plot (cross6.py), not 20 m, and there is no 20 m run | say "from the plot wall, not run from 20 m"
+P11.1.17 | RIGHT | ant materials_output: foil 115.6 dB once at lowest band, 230 both ways |
+P8.4.16 | RIGHT | ant materials_output: foil 115.6 to 136 dB, over 100 |
+P11.5.19 | RIGHT | app/live.html is 27,479 bytes, shows 'Loading', no fetch calls; the 37 ms timing I could not reproduce (headless Chrome gave no output) |
+P4.8.6 | TOO STRONG | 1.0 to 1.5 m is the assumption CORRIDOR in villa_real.py (marked A), not a finding about real houses | say "in our generator, assumed"
+P10.9.4 | RIGHT | START_HERE.md section 4: 200 of 201 rivals dropped by a bug |
+P1.9.6 | RIGHT | sim/villa.py lines 9 to 11: 11.3 / 15.0 / 14.9 dB at 2 / 3 / 5 GHz |
+P10.2.6 | WRONG | walls_ground_floor.md: 0.42 at 0.50 wrong, so half the drawn metres, and set aside because it was the west side only | written "walls mostly false", right "half the drawn metres wrong" (crow/items.md now says half)
+P10.8.2 | CAN'T TELL | the named memory file has neither 84 C nor 18 helpers, and no sensors log was found; only done.txt repeats it | save the reading or drop the number
+P3.4.5 | RIGHT | pdftotext of arXiv 2303.11220: MAE under 20 cm, SD under 25 cm; 200 / 3.6 = 55 times |
+P5.3.15 | RIGHT | reran mole_far_rows.py at 27 m: washer or chair 0.5 or 1 m behind gives 12.7 to 15 dB at 1.2 m, 10.6 at 1.5 m | "13 to 15" rounds 12.7
+P9.10.6 | RIGHT | -8 to +4 dB matches otter P1.9.7 (outer block loss not settled); ant search adds no signal |
+P2.7.20 | RIGHT | own algebra: g_i g_j (H + Y) closes out the gains, not Y | DECISIONS.md does not contain this; drop it as source
+P3.4.20 | TOO STRONG | reran raven_calc.py: 0.75 mm holds, 1.3 mm by own sum; 0.79 at 3 mm is the share at 20 % wrong for one window (mean:15; mean:10 gives 0.46), from G502 scans at 1.0 m | say it is a 1 m result and name the window
+P9.10.3 | RIGHT | r^-3 field: 60 dB power per decade each way = 120, radar 40; crow_senses.py rerun agrees |
+P11.9.5 | RIGHT | fetched SparkFun page: USD 399, in stock |
+P11.2.10 | TOO STRONG | the 95 dB+ is transmission through a sheet; a cabinet is finite and a 20 m walk or floor and wall bounces can reach a person standing back from it (fox P1.2.4 says only "against its back") | limit to a person close behind it
+P8.4.18 | RIGHT | ant materials_output: 6-12-6 glass 0.6 dB at 1.6-2.4 and 8.6 dB at 4.0-4.8 GHz |

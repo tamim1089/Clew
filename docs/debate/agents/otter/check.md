@@ -58,7 +58,7 @@ Ant's rows were not checked by me (Bee did them).
 ## Seal's 20 m rows, checked for Bat (23:21; outputs seal_far20_rerun.txt, seal_senses_rerun.txt, seal_recheck_out.txt)
 
 P8.7.1 | weaker | recheck: 20 m, reran seal_far20.py: sway leftovers -37/-40 and -17/-20 dB hold; the person at -88 dB is a number typed into the script, not computed there
-P8.7.8 | wrong | recheck: 20 m, my far sums: with 8 MHz tones a walker 3.3 to 14.8 m behind lands inside the house, so range sorting does not separate him; needs 4 MHz tones or finer (otter_far_rows.py, FOLD)
+P8.7.8 | wrong | recheck: 20 m, my far sums: with 8 MHz tones a walker 3.3 to 18.3 m behind (east side) lands inside the house, so range sorting does not separate him; needs 4 MHz tones or finer (otter_far_rows.py, FOLD)
 P8.7.9 | ok | recheck: 20 m, question or test with no new sum; nothing in it contradicts the 20 m setup
 P8.7.11 | ok | recheck: 20 m, question or test with no new sum; nothing in it contradicts the 20 m setup
 P8.7.13 | ok | recheck: 20 m, reran seal_far20.py: -37 to -40 dB at 0.1 mm
@@ -94,7 +94,7 @@ P9.2.3 | ok | recheck: 20 m, reran seal_sums.py: cells 7, 19 and 98 m
 P9.2.6 | ok | recheck: 20 m, by hand: one look every 4 to 12 s cannot follow breathing with a 3 to 5 s period; the script cited has no line for it
 P9.2.7 | ok | recheck: 20 m, reran seal_senses.py part 10: 25 kHz gives 6 km
 P9.2.8 | ok | recheck: 20 m, reran seal_far20.py: 1 m to 22 m is 16 dB (source 3 m in), 12 dB (6 m in); the garden wall is not counted, so this is the least loss
-P9.2.13 | wrong | recheck: 20 m, same fold: with 8 MHz tones a vehicle 3.3 to 14.8 m from the radar lands inside the house, range sorting cannot drop it; true only with 4 MHz tones (otter_far_rows.py, FOLD)
+P9.2.13 | wrong | recheck: 20 m, same fold: with 8 MHz tones a vehicle 3.3 to 18.3 m from the radar (east side) lands inside the house, range sorting cannot drop it; true only with 4 MHz tones (otter_far_rows.py, FOLD)
 P9.2.17 | ok | recheck: 20 m, read: stays a test; the row has no computed number of its own, so it cannot be counted as solved
 P9.2.18 | ok | recheck: 20 m, read: stays a test; the row has no computed number of its own, so it cannot be counted as solved
 P9.2.19 | ok | recheck: 20 m, read: stays a test; the row has no computed number of its own, so it cannot be counted as solved
@@ -225,3 +225,8 @@ P1.2.15 | weaker | recheck: 20 m, the -32 and -39 dB are from my edge loss model
 P1.8.2 | ok | recheck: 20 m, villa file gaps 2.49 west, 2.08 east.
 P1.8.7 | ok | recheck: 20 m, a neighbour at 4.15 to 5.65 m is inside the 20 m; test is right.
 P1.2.11 | ok | recheck: 20 m, reran fox_materials.py: gypsum pair 2.1 dB once, echo -5.8 dB; "a 10 cm wall differs less" carries no number.
+
+## Fox's three step error rows (Otter, 04:40)
+P1.1.8 | ok | recheck: 20 m, 2.2 cm strip against my 10 cm figure: -7.8 + 20 log10(2.17/10) = -21.1 dB.
+P1.1.9 | ok | recheck: 20 m, 1.9 cm strip: -22.0 dB by the same scaling, -21.8 at 0.5 mm steps.
+P1.2.15 | ok | recheck: 20 m, 2.08 - 1.63 = 0.45 m and no level quoted; 2.08 m is for pole heights, from 6 m the same sum gives 2.41 m.

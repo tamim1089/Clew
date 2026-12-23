@@ -16,5 +16,6 @@ def put(a, b):
     global s; assert s.count(a) == 1, (s.count(a), a); s = s.replace(a, b)
 put('    else:\n        case_name = "A_bnd"\n', '    elif mode == "far":\n        V.BEHIND[:] = [w for w in V.BEHIND if w["name"].startswith("plot_")]; V.FURNITURE[:] = [f for f in V.FURNITURE if f["cls"] != "car"]; case_name = "A_bnd"; print("kept outside:", [w["name"] for w in V.BEHIND], flush=True)\n    else:\n        case_name = "A_bnd"\n')
 put("    from scan_small import profile, EDGES\n", "    EDGES = np.zeros(2); profile = lambda *a: [np.zeros(1)] * 4\n")
+put("**K.rim_marks(), H_hollow=H_arr", "**K.rim_marks(), diffraction=K.DIFFRACTION, spec_table=K.SPEC_TABLE, paths_wanted=np.array(K.PATH_COUNT), ray_pass=os.environ.get('RAY_PASS', ''), H_hollow=H_arr")
 s = s.split('if __name__ == "__main__":')[0]; g = dict(__name__="far", __file__=os.path.join(HERE, "neon_hood_test.py")); exec(compile(s, "neon_hood_test_far", "exec"), g)
 if os.environ.get("DRY") != "1": g["trace_hood_side"](villa, side, dist, 40.0, rays=int(os.environ.get("NEON_RAYS", "8000000")), rows_list=(rows,), tag_extra=tag, mode="far")

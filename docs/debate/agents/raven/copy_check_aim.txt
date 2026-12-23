@@ -1,0 +1,6 @@
+west pole_aim: depth 1.8 m, 10.5 m of wall-free lanes: middle lane -54 dB, loudest lane -27 dB, above -34 dB in 7 %, above -32 dB in 5 %
+west pole_aim: depth 2.49 m, 10.5 m of wall-free lanes: middle lane -28 dB, loudest lane -16 dB, above -34 dB in 100 %, above -32 dB in 100 %
+west pole_aim: depth 3.0 m, 10.5 m of wall-free lanes: middle lane -39 dB, loudest lane -38 dB, above -34 dB in 0 %, above -32 dB in 0 %
+front pole_aim: depth 1.8 m, 12.3 m of wall-free lanes: middle lane -22 dB, loudest lane -13 dB, above -34 dB in 100 %, above -32 dB in 100 %
+front pole_aim: depth 1.82 m, 12.3 m of wall-free lanes: middle lane -22 dB, loudest lane -13 dB, above -34 dB in 100 %, above -32 dB in 100 %
+front pole_aim: depth 3.0 m, 12.3 m of wall-free lanes: middle lane -57 dB, loudest lane -34 dB, above -34 dB in 2 %, above -32 dB in 0 %

@@ -1,0 +1,31 @@
+P5.3.17 | TOO STRONG | fire code 3.6.3: 13 mm confirmed; mole_things.py's 18 to 37 dB is at 2 m depth with low rows, used with no 20 m figure | say "from about 1 m; not redone for 20 m"
+
+P5.1.16 | TOO STRONG | mole_things.txt: -23 dB, 17 dB under block holds; no "opening" label found in app/villa.html | "we should write opening", as a plan
+
+P5.7.28 | WRONG | mole_things.txt searched for carpet, rug: the named source has no carpet row; geometry itself holds | written source mole_things.txt; it does not contain the claim, cite the geometry argument alone
+
+P5.4.8 | TOO STRONG | reran things_physics.py: fridge 9.3 to 10.3 dB, but at 2 m depth from the 1 m stand only; searched app/ for a mark behind a fridge | say 1 m stand, no 20 m number; "that stretch is marked unseen" is not built for furniture as far as found
+
+P5.3.7 | TOO STRONG | reran mole_far_redo: 3.7-(-0.8)=4.5, 3.1-(-1.8)=4.9; "true walls differ 5 dB" is not in that script and rests on an unaimed scan (declared practice only) | drop that clause or redo on aimed scan
+
+P5.5.8 | TOO STRONG | read guess_things.py and the 14:31 row: 0.113 is a no-radar guess of doors, above zero; the door-per-room rule was never tried together with radar walls | "without radar the rule finds about 0.11 of doors; with found walls not tested"
+
+P5.2.6 | TOO STRONG | mole_things and stairs_doors give handle -17 to -22.5 dB (match); "radar sees shut" is not shown: hardware.md says open or shut cannot be told apart, and no door score exists | "radar cannot read locked; open or shut not shown either"
+
+P5.4.11 | TOO STRONG | stairs_doors and mole_things levels match (steel, glass louder; wood 2 to 7 dB weaker), but computed with antennas 1 m from the wall only; at 22 m the wall patch is 2 m, wider than a 0.9 m leaf | mark as not computed for 20 m
+
+P5.3.16 | TOO STRONG | did not open finch/check.md; ITU wood 35 to 45 mm gives 1.8 to 2.1 dB both ways (own run); things/layers_out.txt gives 0.8 dB for a hollow door | say: real wood about 1 to 2 dB (hollow 0.8); the high end is the simulator's door material, not a real wood; change the source
+
+P5.3.4 | WRONG | reran both mole scripts: 29 and 23 dB come from mole_door_calc.py; at 27 m mole_far_rows.py gives the 5 cm wood frame -21.9 dB against block wall | written 29 dB under block wall, 20 m value is 22 dB
+
+P5.4.12 | NOT ANSWERED | far_ghosts.md has 2.49 and 4.98 m; the answer itself leaves the upstairs-wall case as "test" | untick until the aimed scan is read for upstairs walls
+
+P4.11.8 | TOO STRONG | read walls.md step 1: numbers match; senders sit at V.DISTS, 1.6 to 3.3 m from the house | say "from 1.6 to 3.3 m, one house"; nothing run from 20 m
+
+P5.3.9 | TOO STRONG | reran mole_far_rows.py: table -37.4 to -38.5, wood strip -21.9 | numbers hold; no doorway-edge level is computed, drop "neither looks like the edge of a doorway"
+
+P5.4.18 | TOO STRONG | read antenna positions in far20 files: front -0.5 to 15.1, west -0.5 to 11.9 at 2.3/2.8 m | being level with a door is not seeing it: rows are above the 2.1 m door head (P3.2.3 says doorways stay hidden)
+
+P5.7.4 | TOO STRONG | doors_and_furniture 3.13 and doors5_table.py: board computed at 3 to 11 m from the antennas, surroundings from a 1.8 m stand-off; nothing at 20 m | redo at 22 m or say "near scans only"
+
+P5.2.19 | TOO STRONG | mole_things.txt has no shutter row or number; grep of sim/ finds no code that marks a window blocked. A solid metal sheet is opaque (materials_output.txt, steel and foil), but slats and gaps were not calculated. | Cite materials_output.txt; say "solid metal sheet"; say "we would mark" (not built).

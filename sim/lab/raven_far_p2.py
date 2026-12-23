@@ -1,4 +1,5 @@
 """Raven: 20 m rows of part P2 (garden and false walls). Numbers calculated here or quoted from the named script."""
+import sys as _s; _s.exit("REFUSED: this script writes old rows over docs/debate/agents/raven/items.md (guard, audit 2)")
 import sys; sys.path[:0] = ["sim/lab"]
 from raven_far_lib import *
 S = "sim/lab/raven_far_p2.py"; F2 = S + "; sim/lab/raven_far.py"; B = S + "; sim/lab/raven_behind.py"

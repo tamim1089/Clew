@@ -3,8 +3,8 @@
 set -e; cd "$(dirname "$0")/../.."; T=$(mktemp -d); P="$PWD/app/live.html"; mkdir -p docs/pictures
 C=(timeout 40 google-chrome --headless=new --disable-gpu --allow-file-access-from-files --hide-scrollbars --user-data-dir="$T/chr" --virtual-time-budget=1500)
 "${C[@]}" --window-size=1440,900 --screenshot="$T/w.png" "file://$P" 2>/dev/null
-echo "<iframe scrolling=no src='file://$P' style='width:390px;height:1400px;border:0'></iframe>" > "$T/n.html"
-"${C[@]}" --window-size=500,1400 --screenshot="$T/n.png" "file://$T/n.html" 2>/dev/null
+echo "<body style='margin:0'><iframe scrolling=no src='file://$P' style='width:390px;height:1700px;border:0;display:block'></iframe>" > "$T/n.html"
+"${C[@]}" --window-size=500,1700 --screenshot="$T/n.png" "file://$T/n.html" 2>/dev/null
 python3 - "$T" <<'PY'
 import sys
 from PIL import Image, ImageChops

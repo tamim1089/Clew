@@ -1,0 +1,40 @@
+P4.3.15 | RIGHT | read walls.md line 40: G301, G302 two free ends each, up to 3.2 m; plan fact, no distance involved | -
+P2.5.7 | TOO STRONG | read otter_far_rows.py and output: garden copy holds by geometry, but no line about direction of arrival; direction still rejects things behind (P2.9.6, front to back) | say: direction does not help against the garden-wall copy; it can help against echoes from behind
+P5.9.4 | RIGHT | matched physics_out.txt: wood -13.3, chipboard -9.3 dB, two-way loss 1.6 and 3.2 dB; material values, not distance dependent | -
+P10.3.3 | RIGHT | matched far_ctrl.txt: mirrored 0.00/0.01/0.00 against 0.60/0.50/0.44, G502 tuning noted | -
+P6.7.14 | RIGHT | read people_v4_sum.py: says a still shoe gives no movement (bottle not named, same physics) | -
+P3.8.10 | RIGHT | results.txt and formula: noise figure 25.1 and 8.1 against 6.0 dB at 25 dB isolation = 19 and 2 dB | -
+P2.8.19 | RIGHT | handover 3.6: 25.21 - 18.74 = 6.47 m, seen 6.48 m | -
+P2.9.12 | RIGHT | own sum: two loops of the 22 m stand about 466 s = 8 min at 1 m/s | -
+P6.3.11 | TOO STRONG | batch1.out: -25.0 dB at 0.42 Hz, wide search -0.8 dB; "we search 0.12 to 0.90 Hz" is not built (frozen rule still 0.20 to 0.33) | write "we should search 0.12 to 0.90 Hz"
+P4.6.1 | NOT ANSWERED | own sum: answers ground under the antenna, not ground echo at the wall foot; for G502 front (21.8 m) it lands 0.8 to 0.3 m in front, not 1.5 to 1.0 | treat the ground to wall-foot echo at the house face
+P1.9.14 | RIGHT | fetched Wikipedia reciprocity page: linear media, symmetric permittivity, losses allowed | -
+P2.9.13 | RIGHT | own sum 1.44 m2 x 4.03 kg/m2 = 5.80 kg; matches claude_P2_items 9.13 | -
+P11.5.14 | RIGHT | text search of app/live.html: no sound or vibration code | -
+P10.4.15 | RIGHT | START_HERE.md: five refits, wrong 0 to 0.84, mean 0.479 | -
+P10.2.14 | RIGHT | START_HERE.md: 200 of 201 rivals dropped by a bug, looked like success | -
+P10.2.10 | TOO STRONG | START_HERE.md numbers match, but they are training pieces (labels), not long lines; another row says walls moved 2.5 m score 0.00 at the frozen limit | say "labelled pieces near a wall were mostly chance hits"
+P9.8.12 | RIGHT | own sum 0.2^2/(pi^2 x 5e-7) = 2.25 h; matches seal_senses.py | -
+P9.1.20 | RIGHT | seal_far20.py and own sum: 20 log(25/4) = 16 dB | -
+P10.7.9 | RIGHT | read lanes.py: two files, skips done, rereads, failed job not retried until restart | -
+P11.2.4 | RIGHT | ran gecko_far.py: found(7.5,-5) 0.13/0.00, found(7.5,4) 0.40/0.03 | -
+P11.4.10 | RIGHT | read live.html and the 1440 screenshot: no door drawn, key says a door in a wall can't be seen, 22 m | -
+P10.3.11 | RIGHT | far_ctrl.txt: random depths 0.02 to 0.04 shown, 0.94 to 0.95 wrong, rule 0.44 to 0.60 | -
+P1.1.15 | NOT ANSWERED | ran fox_far_rows.py: 35/15/-5 dB and +44 dB match, but these are echo levels; whether the shadow edge can be read is not addressed | test the shadow edge itself
+P2.6.8 | WRONG | grep: DECISIONS.md has no touching rule | written source docs/debate/DECISIONS.md; right source docs/debate/DECISIONS_FOR_HEX.md item 3 (also agents/BRIEF.md)
+P10.5.7 | TOO STRONG | ran claude_far_sums.py: 44 and 19 dB match, one wall only; fox_far_rows gives -5 dB behind 3 inner walls at 1 uW, and no theory limit is given | say noise does not cap a first inner wall; limit for deeper walls open
+P4.6.20 | TOO STRONG | read villa doors: front 1.1 m (+0.6 = 1.7), west none; blindness is assumed from the plan, no 20 m scan shows it; east also has a 0.9 m door | say "from the plan, not checked on a far scan"
+P1.1.2 | RIGHT | own sum t sqrt(eps): 20 to 46 cm; at 20 degrees 1.1 to 2.4 percent shorter | -
+P2.4.9 | TOO STRONG | own sum: 3.3 to 14.8 m right; 4 MHz ends only that band, things about 60 to 71 m away still fold in (script checks no farther folds) | add: things beyond 37.47 m can still fold in with 4 MHz
+P2.6.10 | RIGHT | geometry: vertical wall under 3 m has no mirror point for an antenna above it (named script has no line on this) | -
+P10.4.3 | RIGHT | own sum 1-0.05^(1/n): 7.2 percent at 40, 1.0 percent at 299 | -
+P5.3.8 | RIGHT | mole_things.txt: solid 40 mm wood band mean -13.7 dB; block -6.9 dB in physics_out.txt | -
+P4.8.16 | TOO STRONG | read the named sources: doorway and end work is from the near setup, no 20 m scan shows these places are never heard; hatching is a plan | say "not checked from 20 m; we should hatch them"
+P10.2.11 | RIGHT | simulator_and_realism.md lines 36 and 217: 0.0003 shown at 1 percent wrong, learned on G600-699, scored G700-799 | -
+P11.10.15 | RIGHT | fetched Police Magazine page: up to four views (UDC 360), no price | -
+P8.2.6 | WRONG | simulation_realism line 209: 2.77 and 2.78 dB are how much too weak the library was BEFORE the repair and the hand-computed shortfall, not an after-fix match | written "after the fix a metal rim matches the hand value (2.77 against 2.78 dB)"; right "before the fix the rim was 2.77 dB too weak, as the hand detour predicts (2.78 dB)"
+P11.10.16 | WRONG | fetched both NIJ PDFs and searched the text: Range-R and Xaver 100/400 are there, Xaver 1000 and Detex are in neither | written source: the two NIJ PDFs for all five; right: they cover only Range-R, Xaver 100 and 400 (and 800); cite makers' pages for Xaver 1000 and Detex
+P10.8.11 | RIGHT | listed the files: claude_*, neon_*, proof_* all exist; things4.py has no side name | -
+P10.9.20 | RIGHT | helpers.md 20:08 and 20:12: small copies lack edge_fix and diffraction marks while ticked | -
+P10.2.17 | WRONG | test_protocol_99.md line 15; loaded G502-G505 door states | written "40 test villas give 720 doorways"; right: the practice set (G501-G540) has 720. Also open doors: all four have some (G502 2, G503 8, G504 6, G505 1); only G503 and G504 on the ground floor
+P8.3.6 | RIGHT | read wolf_people_far.py, people_owl_far.py and body model: echo points, no tiled bodies; 4 to 35 dB is the small-face figure in simulation_realism line 104 | -

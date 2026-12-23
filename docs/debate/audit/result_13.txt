@@ -1,0 +1,40 @@
+P1.2.4 | RIGHT | reran fox_materials (foil 95.4 dB one way); 0.7 x 28/27 = 0.73 m matches geometry_out.txt | none
+P9.8.20 | WRONG | far_copy_out.txt has -47/-40 dB, but that is the unaimed map; far_aim_rerun_out.txt (20 m, aimed) gives the yard copy -28.7 dB west at 2.49 m, -27.4 dB front at 1.82 m | write -28.7 west and -27.4 front, over the -32 dB limit (items.md now says this)
+P4.5.12 | TOO STRONG | runs.txt has 0.76 to 0.48, but with antennas 1.0 m from the house only; the label check is a proposal | say "at 1 m, not rerun at 20 m; check not built"
+P8.1.11 | RIGHT | reran ant_test_rows.py: -35.8 dB across, -62.3 dB along | none
+P10.2.4 | RIGHT | walls_ground_floor.md lines 50 and 193: 0.42 at 0.50 wrong, best of four sides (all four 0.16) | none
+P6.1.12 | RIGHT | opened the FLIR page: "thermal cameras cannot see through walls" | none
+P1.2.10 | RIGHT | reran fox_materials: 10 mm glass echo -3.5 dB, loss 2.8 dB; block echoes -6.9 to -8.6 dB | none
+P10.7.6 | RIGHT | ARCHIVES.md (70 raw scans matched at 16:22, p4s3.tgz present) and inbox.md (20 s2full files lost) | none
+P4.5.14 | TOO STRONG | judge.txt: G502 true 0.15, false 0.01, matches; tested only on near-house scans, "closed" says nothing about 20 m | add "near-house geometry only"
+P2.6.16 | RIGHT | own geometry: the yard copy and a wall parallel to the facade both arrive from straight ahead; the named output file does not itself state this | none
+P9.2.7 | RIGHT | own sum c/(2 x 25 kHz) = 6.0 km; seal_sums.py prints no police line | cite the sum, not seal_sums.py
+P11.2.20 | RIGHT | TEAM.md: 88 of 324 people found (sitting 12/107, lying 3/108), 1 m, so from 20 m no better | none
+P4.6.15 | TOO STRONG | crane sides.txt: 2 of 9 upper walls over a lower wall; one made-up villa with no structural design cannot say which real walls carry the floor | keep the 2 of 9, drop the load-bearing conclusion
+P3.9.2 | RIGHT | opened TDRA V5.0, 30 Oct 2023: 25 mW radiodetermination at 2400-2483.5 MHz (page 12), non-specific 10 mW, class authorisation, no protection | none
+P1.3.11 | WRONG | NIST masonry203 fit (fox_materials) is 14.9 dB one way at 3.2 GHz, 14.7-14.8 at 4-4.8, so 30 dB there and back, not 26; A_hardware.md: 23 dB at 1-2 GHz, 30 dB at 3-5 GHz. 10 cm 6.6-18.4 dB matches. "Two end the search" holds at 1 microwatt only (P1.2.2: 19 dB over noise at 25 mW) | write about 30 dB at 3-5 GHz (23 at 1-2)
+P10.7.16 | RIGHT | read proof_scan_check.py and helpers.md 20:12 (all 60 small copies lack edge_fix and diffraction) | none
+P1.10.1 | RIGHT | far_aim_rerun_out.txt: closet0 median -47 dB, 0 % over -32; other five 48 to 100 % | none
+P2.2.5 | RIGHT | otter_far_rows_out.txt: pipe -24 dB open, -46 through, reads 0.14 m | none
+P2.4.6 | RIGHT | otter_far_rows_out.txt: ground path pays garden wall 21.8 dB two ways; far_full_dry.txt same | none
+P10.2.16 | RIGHT | reran crow_stats.py: 32 spots, 109 standing trials worth 54 | none
+P8.4.29 | NOT ANSWERED | reran ant_small.py: -2.0 dB matches; nothing says what the pool does to the map or what we do about it | trace or calculate the pool's false echoes
+P10.8.9 | RIGHT | TEAM.md (own folders, name prefixes, change nothing else, 18 helpers) and file names in sim/lab | none
+P1.8.9 | RIGHT | claude_p1_window.py keeps only walls of the side's own axis | none
+P4.2.15 | RIGHT | mirror geometry; lynx results.txt lines 76-78 say the same | none
+P9.3.8 | RIGHT | TEAM.md "Ruled out: touching the house (hex)" | none
+P2.6.13 | TOO STRONG | DECISIONS.md: no gain in a 1 m scan because VV loses at four bounces; it says "dead as an explanation here, open as a tool"; no 20 m run | say "no gain at 1 m; not tested at 20 m"
+P9.8.14 | RIGHT | own mass law sum: 59 dB at 1 kHz, 91 dB at 40 kHz; TEAM.md does not contain any of it | change the source to this sum
+P5.4.12 | NOT ANSWERED | far_ghosts.md has 2.49 and 4.98 m; the answer itself leaves the upstairs-wall case as "test" | untick until the aimed scan is read for upstairs walls
+P6.3.1 | RIGHT | lit_pointbody.md: -8.5 to +0.2 dBsm at 2890 MHz, man about 200 lb; that range includes bistatic angles, monostatic is -7.0 to -1.4 | optional: give the monostatic range
+P10.9.13 | RIGHT | DECISIONS.md: two signed entries with reruns written out; amendment waits for one signature | none
+P5.1.8 | RIGHT | reran mole_far_more.py: 15.0 and 10.6 dB, mean head height 14.2 and 9.7 | none
+P10.6.6 | RIGHT | simulator_and_realism.md table 3.1 and "started after 11:40:40" rule | none
+P11.3.5 | TOO STRONG | reran gecko_far.py: all six shares match; they are 1 m echoes made before the edge repair, rescaled by one gain to 20 m, best case | say so; rerun on repaired 20 m echoes
+P4.5.13 | RIGHT | crane sides.txt and crane_sides.py: 2 of 9 within 0.15 m | none
+P11.10.9 | RIGHT | opened the Lincoln Lab PDF: 2-4 GHz truck radar, 4 and 8 inch concrete, humans imaged, research | none
+P2.3.6 | RIGHT | own geometry: a reveal is no deeper than the 0.2 m wall, under the 0.6 m start; the named scripts and output contain nothing on reveals | change the source
+P3.5.6 | RIGHT | redo_runs.txt: filled gap shown 0.35 west, 0.30 front, same as base (west wrong 0.23 against 0.21) | none
+P9.10.16 | RIGHT | own sum c/2B: 7.5 m at 20 MHz, 0.94 m at 160 MHz; 4.7 cm for 3.2 GHz | none
+P2.8.17 | RIGHT | upper_floor_and_false_echoes.md 3.3: about 12 variants tried on G501, frozen then checked on G504 | none
+P5.1.9 | RIGHT | mole_door_calc.py: -24.1 dB differing part; own sum 8 mm glass -3.3 dB against metal 0 | none

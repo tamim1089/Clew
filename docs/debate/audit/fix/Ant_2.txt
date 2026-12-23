@@ -1,0 +1,1 @@
+P8.4.26 | WRONG | own Fresnel sum with ITU values at 2.44 GHz, 4 to 10 deg: horizontal 0.52 to 1.28 dB, vertical 2.2 to 7.3 dB, straight down sand -11.4 dB | horizontal is 0.5 to 1.3 dB, not 0.4 to 1.3

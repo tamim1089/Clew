@@ -1,0 +1,39 @@
+P3.9.16 | RIGHT | 25 mW x 120 s = 3 J; 25 mW / 1 uW = 25,000 = 44.0 dB; claude_P6.md gives the 25 mW rule | -
+P10.4.14 | RIGHT | read test_protocol_99.md, Order 1 to 4 (plan is written, not yet run) | -
+P7.7.18 | RIGHT | far_rules.md aimed scans 0.21 west, 0.23 front, limit chosen on G502; fox_far_nine rerun gives the same | west is only just above 1 in 5
+P5.7.4 | TOO STRONG | doors_and_furniture 3.13 and doors5_table.py: board computed at 3 to 11 m from the antennas, surroundings from a 1.8 m stand-off; nothing at 20 m | redo at 22 m or say "near scans only"
+P10.10.6 | RIGHT | inbox line 459 and outbox lines 439 to 461: under 15 dB at 1.2 m wide, both agreed, then failed at 11 dB | -
+P10.2.7 | RIGHT | protocol gives G401 to G440 once; G501/G502 working-villa claim is in docs/handover/parts/people.md line 26, not in the named protocol | cite people.md too
+P10.2.19 | RIGHT | proof_scan_check.py read; helpers.md 20:12 says all 60 small copies lack edge_fix and diffraction | -
+P11.6.3 | TOO STRONG | room.out: 1 of 17 + 0 of 14 = 1 of 31 and 0 of 31; these G501 people runs are the near (1 m era) ones | say "from 1 m, not shown for 20 m"
+P2.2.3 | RIGHT | otter output: wet 9 dB over dry, garden wall 21.8 dB; the soil values are typed into the print line, own Fresnel sum gives about 7 to 9 dB | cite soil values
+P2.3.14 | TOO STRONG | 19_field-ops.md has solid metal, roller shutters and steel gates, no garage door; "everything behind it" is not seen only from that side | "not seen through the door; other sides may see behind it"
+P10.5.15 | RIGHT | .gitignore ignores data/ and results npz; origin/main = 87b50e3; 1060 files under sim at dea16c0 | -
+P4.1.18 | RIGHT | redo_runs.txt: no garden drop 0.21 to 0.49 west, 0.23 to 0.67 front, shown 0.35 and 0.30 unchanged | -
+P2.10.17 | WRONG | counted "walls moved 2.5 m" values in score files and reran fox_far_nine: G502 west aimed rule C reads 0.06, other files up to 0.217; raven's own runs read 0.00 | written "reads 0 percent in every score"; right: 0 in raven's runs, 6 % on G502 west aimed
+P11.5.2 | RIGHT | grep of app/villa.html for dB hits only RoundedBox (lines 52, 77); live.html screen text has none | -
+P11.6.14 | RIGHT | villa.html lines 196 and 224: upper drawn above or right, labels Ground floor / Upper floor; screenshots not reopened | -
+P3.7.4 | RIGHT | FAR.md: units 20 m outside the garden wall, moving round the villa | -
+P1.7.13 | RIGHT | reran fox_far_nine.py on the aimed files: west 0.34, front 0.04 at 0.20 wrong or less | -
+P10.7.1 | RIGHT | START_HERE section 7: only Colab card and laptop, lab PCs out | -
+P1.2.2 | NOT ANSWERED | reran fox_far_rows.py: person numbers match, but the problem is hidden WALLS; the script prints walls (15 dB at 1 uW behind 2 inner walls, -5 behind 3) and none is quoted | answer with the wall figures and what the maps actually show
+P1.1.20 | RIGHT | geometry_out and own mirror sum: antenna and image at the same depth, no mirror point in the house | -
+P2.3.19 | TOO STRONG | otter_far_rows.py and output have no set-back line; only 0.14 m for things at the wall foot, ledges read up to 0.67 m | compute a set back, or cite the line used
+P1.3.17 | RIGHT | reran fox_materials.py: concrete 12.6 and 22.4; block 10.9 to 14.8 is Stone's measured table (simulation_realism line 171) | 10.9 is not what the script prints
+P2.5.11 | RIGHT | crane_far_score.py: depth grid 0.6 to deep-0.6; for west/east views "deep" is the 15 m width, 11.4 m for front/back | -
+P10.8.10 | RIGHT | people.md line 07:37 says exactly this | -
+P4.2.8 | RIGHT | redo_runs.txt: +5, -5, -20 cm unchanged, +20 cm 0.49 and 0.67 | only the stand-off distance was varied, not other outline sizes
+P6.12.16 | TOO STRONG | people.md line 127 (power, made-up house, near scans); nothing for a radar at 20 m | say "from 1 m" and "a third of the power"
+P10.9.1 | RIGHT | START_HERE table: 0.072 frozen, 0.479 mean wrong over five refits on random wall sets | -
+P9.2.11 | RIGHT | reran seal_sums.py: 15, noise 4, 0.3 (3 m count 653 taken as given) | -
+P1.2.19 | RIGHT | reran fox_materials.py: foil 95.4 dB one way; "screen must say" is a requirement | -
+P1.6.2 | RIGHT | geometry_out: 219 at 20 deg against 453 at 45 deg | -
+P5.6.13 | RIGHT | reran mole_far_more.py: 0.79 and 0.26 m; step 0.175 m | -
+P3.5.13 | RIGHT | 0.25 s / (32 x 401) = 19.5 us; 10 log 8 = 9 dB; people/paper.md line 11 | -
+P2.6.7 | RIGHT | DECISIONS.md line 42: hex ruled contact out | -
+P10.5.10 | WRONG | walls_ground_floor.md: wall rules used G41 to G54, G101 to G120, 37 old villas and G501 to G505; 0/40 = 7.2 % and 300 match the protocol | written "Wall work used G501 to G505 only"; right: only the latest work, after the simulator repairs
+P1.8.2 | RIGHT | villa G502: gaps west 2.49, east 2.08; first east inner wall 15 - 13.37 = 1.63 m deep | -
+P5.6.7 | RIGHT | mole_things.txt gives 32 deg (rise 0.175); 42 deg follows from sim/villa.py STAIRS rise 0.25, run 0.28 | name villa.py as source too
+P10.9.9 | RIGHT | H_prior_systems.md marks most entries "summary" | -
+P10.5.13 | RIGHT | DECISIONS.md CHECK section: 1.79 m, -95.3 against -95.2 dB | 1 m example, fine as a failure to show
+P11.6.4 | TOO STRONG | fetched policemag: says a "larger, more powerful version" could show firearms, no "commercial unit"; "shows no person from here" is today's screen, own sums give 59 dB at 25 mW | "no person is shown yet"; quote "larger, more powerful version"

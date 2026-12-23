@@ -23,7 +23,7 @@ items = [("fridge, metal front", 27.1, .9, 1.8, 1.0, None, 27), ("washer, metal"
          ("2nd inner wall", 30.1, 3.0, 3.0, 3.0, 5.2, 47), ("facade with garden floor", 22.1, 11.0, 3.0, 2.1, 5.2, 0)]
 print(f"noise after adding up: {noise:.0f} dBm at 1 microwatt; 25 mW is {q25:.0f} dB better; level outer wall echo of the old table -103 dBm")
 for h in (8.0, 10.0):
-    fac = {(fl, p): echo(h, 22.1, 11.0, 3.0, 2.1, 5.2, e, p, 0)[0] for fl, e in (("tile", 5.5), ("carpet", 1.8)) for p in "VH"}
+    fac = {(fl, p): echo(h, 22.1, 11.0, 3.0, 2.1, 5.2, 5.5, p, 0)[0] for fl in ("tile", "carpet") for p in "VH"}  # the facade stands on the outside ground (tile value) whatever the floor inside is
     print(f"\nantenna {h:.0f} m, look down {np.degrees(np.arctan(h / 27.1)):.0f} deg | floor | pol | echo dBm | over noise 1 uW / 25 mW | against facade corner | dBsm | garden wall")
     for n, x, w, fh, free, eps, walls in items:
         for fl, fe in (("tile", 5.5), ("carpet", 1.8)):

@@ -1,0 +1,40 @@
+P10.4.13 | RIGHT | read test_protocol_99.md; no G401-G440 scan file name found under results/ |
+P5.11.16 | NOT ANSWERED | read doors_and_furniture.md; 0.5, 0.113, 0.864 match, but chance is missing next to other scores there (e.g. 15 of 25 marks, 0.66 of boxes) | put chance next to each score or reopen
+P9.4.18 | RIGHT | redid seal_senses part 10c by hand: 82 and 356 dB through 6.8 cm |
+P5.9.15 | RIGHT | compared far_rows.out (8.2, 2.7, 15-24, 3-17 dB); own run of things_physics: face alone is 9-24 dB under its full value at 2.3-4.5 m | "near zero" is loose for the wardrobe at 2.3 m (-9 dB)
+P5.8.7 | RIGHT | reran things_physics.py: -9.3, -9.6, -9.9, marble -5.1, metal 0 |
+P7.2.3 | RIGHT | plans_habits.md: 23/28, 11/16 = 69 %, 80 % line |
+P11.5.17 | RIGHT | grep of app/villa.html (and live.html): no alert, confirm or dialog |
+P10.8.13 | RIGHT | read memory file and inbox.md line 50 (14:17 UTC = 18:17 local) |
+P9.10.18 | TOO STRONG | searched DECISIONS.md: nothing on telescopes, sidelobe cleaning or summing antenna pairs; its yard finding is about antenna shielding, G502 ground floor at 1 m | name a source that holds the claim and say it is not shown at 20 m
+P3.1.10 | RIGHT | FAR.md line 6: 20 m outside the wall, 1 m no longer the setup |
+P9.2.6 | TOO STRONG | searched seal_sums.py and other seal scripts: no radar-pass sum, though marked calculated; own sum: one look per 4-12 s samples 0.08-0.25 Hz, under twice the breathing rate, so the conclusion holds | add the sum to the script or cite it as hand reasoning
+P8.3.15 | RIGHT | read wolf, owl and gecko far scripts: point bodies, -11 dB (wolf factor -14) |
+P8.4.22 | RIGHT | materials_output.txt: foil 0.02 mm already 116-136 dB, echo 0 dB |
+P10.9.15 | RIGHT | read TEAM.md lines 5 and 22 |
+P1.9.19 | RIGHT | c/(2 x 3.2 GHz) = 4.7 cm; rest is labelled judgement |
+P8.4.25 | RIGHT | materials_output.txt: 51.8, 2.30, 1.7 cm, 8.7 cm, -2.4 dB muscle and sim body (web page not opened) |
+P2.7.5 | TOO STRONG | read raven_far_p2.py and raven_far.py: no 1.3 mm sum (own: 1.3 mm leaves -15 dB); "nobody in the garden" does not remove the screen's job, the garden-wall copy is still there at 20 m (items P2.7.2, -39 dB, simulated) | say the garden-wall copy is unsolved and why a screen or subtraction is not used
+P9.3.20 | RIGHT | redid: 15 - 45 = -30 dB; 10log((484+2.86)/3.86) = 21 dB | these are sound levels; say "sound"
+P10.7.20 | RIGHT | 40 x 55 / 60 = 36.7 h; x 2.73 = 100; guide lists L4 2.73 |
+P11.10.6 | RIGHT | opened maker page: 40 m, 2 mW, breathing, non-metal, people or animals, no price |
+P11.8.14 | RIGHT | redid 8.8e-7 and 0.022 W/m2, ratio 452 (ICNIRP PDF not reopened) | below 2 GHz the limit is 8 W/m2, so about 360 times at 1.6 GHz
+P10.6.11 | TOO STRONG | read claude_wall_rule.py and its G501/G505 output: the "wall pass" is from 1 m only; from 20 m it failed (NIGHT.md 23:12) and the listed limits do not say so | add "pass is from 1 m; nothing passes from 20 m"
+P4.2.3 | RIGHT | lynx results.txt: 2.5, 5.2, 8.4, 12.1 cm, 20 cm block |
+P1.4.4 | RIGHT | reran fox_rows_a.py part A: -12, -30, -34, -47 dB, outer block straight on |
+P3.2.12 | RIGHT | atan(3/22) = 7.8 degrees; raven_far_p3.py row |
+P4.7.2 | RIGHT | crane upper_sums.txt: 20 cm slab 18, 36, 44 dB |
+P10.5.11 | RIGHT | protocol and doors_and_furniture.md quote; no final99/FROZEN.txt exists |
+P1.3.18 | RIGHT | simulation_realism line 181: 10.8 (7.8-13.8), 10.0-17.1; twice for there and back exceeds 10 dB | 10.8 is the older draw; the current one averages 12.9
+P11.10.18 | RIGHT | opened both: 6,000, 9,000, 47,500 (NIJ 2012 text), Detex Pro 15,000 |
+P8.2.19 | TOO STRONG | read both scripts: scan_check.py does not test edge_fix, seams or ray_share (only proof_scan_check.py does), so "all repair marks" is not so | say which marks scan_check.py skips, or add them
+P11.7.3 | RIGHT | app/villa.html: CUT 1.5, LOW 0.35, found walls 0.14 with cap |
+P11.7.6 | WRONG | read mole/far_doors.md and far_score_west.txt: 0.15 is Mole's prediction; the scored result on G502 west pole is found 0.00 (of 3 door cells), solid 0.00, and marked to be redone | write "found 0.00 (0.15 was predicted), one side, to be redone"
+P8.4.19 | RIGHT | opened Zhekov PDF conclusion: 23.6 V, 26.3 H mean, up to 50 dB, 0.4-2.7 GHz |
+P7.8.4 | RIGHT | bee_rules.py and rules_stats.txt: median 3.8 %, 200 villas |
+P11.10.12 | RIGHT | opened article 17 March 2026: Amsterdam, through walls, pilots, no accuracy or false alarm figure |
+P1.7.9 | TOO STRONG | reran fox_highsums.py: 12 and 20 dB are floor-corner echoes from an antenna 10 m up, one polarisation (other: 27-30 dB); the text does not say so | add "drone at 10 m, floor corner, vertical polarisation, calculated"
+P7.2.6 | RIGHT | plans_habits.md: 0/29, 0-12 % |
+P1.4.2 | RIGHT | reran fox_geometry.py: -49 and -75 dB |
+P8.2.4 | RIGHT | simulation_realism "Fifth fault": room for 5 million and more, paths_wanted saved |
+P8.1.8 | RIGHT | hard_villa_sources line 69: 2.8, 0.9, about 2 dB in concrete |

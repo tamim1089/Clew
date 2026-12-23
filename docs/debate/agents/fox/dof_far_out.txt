@@ -1,0 +1,5 @@
+P1.6.7 modes above -10/-20/-30/-40 dB: [512, 580, 632, 681]
+P1.7.1 behind 0 inner walls: 55 dB, depth sigma 0.03 mm
+P1.7.1 behind 1 inner walls: 35 dB, depth sigma 0.33 mm
+P1.7.1 behind 2 inner walls: 15 dB, depth sigma 3.26 mm
+P1.7.1 behind 3 inner walls: -5 dB, depth sigma 32.63 mm

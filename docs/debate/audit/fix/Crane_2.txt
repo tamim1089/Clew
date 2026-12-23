@@ -1,0 +1,2 @@
+P4.7.5 | WRONG | reran crane_geom.py: the ray crosses the face at 5.14 m from an 8 m row and 5.50 m from a 10 m row; still under the 7 m roof | written "5.1 m or lower even from a 10 m row", right "5.5 m or lower even from a 10 m row"
+P4.5.9 | TOO STRONG | runs.txt and crane_join.py: 0.76 as now, 0.48 not mirrored, mirror is 15-v. Number holds but is from 1.0 m only. | Rerun the not-mirrored control on the 20 m scans.

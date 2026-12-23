@@ -1,4 +1,5 @@
 """My 8 rows of redo_20m.txt: one number with its status each."""
+import sys as _s; _s.exit("REFUSED: old row text, would overwrite later fixes in raven/items.md (guard, audit 2)")
 import sys; sys.path[:0] = ["sim/lab"]; from raven_far_lib import emit
 rk = "sim/lab/raven_rank3.py (docs/debate/agents/crane/auto/raw_hollow_G502_west_far20_pole_aim.rank3.txt)"
 cp = "sim/lab/raven_copy_check.py (docs/debate/agents/raven/copy_check.txt)"

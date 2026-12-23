@@ -1,3 +1,5 @@
-G502 west: 7.9 m drawn | rule shown 0.60 wrong 0.15 | mirrored 0.00/1.00 | anywhere shown 0.02 (95 % under 0.04) wrong 0.95 | shuffled shown 0.29 (95 % under 0.34) wrong 0.59
-G502 front: 9.6 m drawn | rule shown 0.50 wrong 0.24 | mirrored 0.01/0.98 | anywhere shown 0.03 (95 % under 0.05) wrong 0.94 | shuffled shown 0.25 (95 % under 0.30) wrong 0.62
-G503 front: 15.4 m drawn | rule shown 0.44 wrong 0.58 | mirrored 0.00/0.99 | anywhere shown 0.04 (95 % under 0.06) wrong 0.95 | shuffled shown 0.49 (95 % under 0.51) wrong 0.54
+G502 west: walls moved 1.0 m 0.00 2.5 m 0.00 | 7.9 m drawn | rule shown 0.60 wrong 0.15 | mirrored 0.00/1.00 | anywhere shown 0.02 (95 % under 0.04) wrong 0.95 | shuffled shown 0.29 (95 % under 0.34) wrong 0.59
+G502 front: walls moved 1.0 m 0.00 2.5 m 0.00 | 9.6 m drawn | rule shown 0.50 wrong 0.24 | mirrored 0.01/0.98 | anywhere shown 0.03 (95 % under 0.05) wrong 0.94 | shuffled shown 0.25 (95 % under 0.30) wrong 0.62
+G503 front: walls moved 1.0 m 0.12 2.5 m 0.00 | 15.4 m drawn | rule shown 0.44 wrong 0.58 | mirrored 0.00/0.99 | anywhere shown 0.04 (95 % under 0.06) wrong 0.95 | shuffled shown 0.49 (95 % under 0.51) wrong 0.54
+G502 west_aim: walls moved 1.0 m 0.00 2.5 m 0.01 | 10.0 m drawn | rule shown 0.57 wrong 0.36 | mirrored 0.00/1.00 | anywhere shown 0.02 (95 % under 0.04) wrong 0.96 | shuffled shown 0.31 (95 % under 0.37) wrong 0.66
+G502 front_aim: walls moved 1.0 m 0.00 2.5 m 0.00 | 8.9 m drawn | rule shown 0.48 wrong 0.21 | mirrored 0.00/1.00 | anywhere shown 0.03 (95 % under 0.05) wrong 0.93 | shuffled shown 0.24 (95 % under 0.28) wrong 0.61

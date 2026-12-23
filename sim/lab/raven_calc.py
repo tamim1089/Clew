@@ -26,3 +26,4 @@ for a in (1.,):
     for z, dd in ((.6, 2.), (.6, 4.), (1.0, 3.)):
         lo, hi = [z + (zz - z) * (a + dd) / dd for zz in (1.0, 2.2)]
         print(f"target {z} m high {dd} m in: window path needs antenna {lo:.1f} to {hi:.1f} m")
+print(f"3.2 GHz: position rms to cancel an echo by 15 dB {299792458 / 3.2e9 / (4 * np.pi) * 10 ** (-15 / 20) * 1e3:.2f} mm")

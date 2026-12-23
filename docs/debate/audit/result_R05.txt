@@ -1,0 +1,15 @@
+P2.4.9 | WRONG | read otter_far_rows.py and its output; took house size from sim/villa.py (11.43 m front to back, 15 m west to east) | written 3.3 to 14.8 m "from the radar"; the script's "east side" wrongly uses 11.43 m depth: east is 3.3 to 18.4 m (front 3.1 to 14.5, west 3.8 to 18.8). The 60 to 75 m figure already uses 15 m depth
+P3.3.7 | RIGHT | loaded the far20 pole npz files: antenna walk 12.4 m west, 15.6 m front; checked FAR.md stand is 20 m from the garden wall |
+P1.10.19 | RIGHT | reran ibis_g503_lanes.py (0.89 without wall, 0.70 with); 0.18 of 34.6 and 0.73 of 24.0 m in the count file; crane_far_c.py says tuned on G502 only |
+P3.3.17 | TOO STRONG | read people.md 3.6: 1 mm / third of power / 2 mm match, but it is a made-up house run made before the 20 m stand (1 m setup) | say it was not tested at 20 m
+P2.7.5 | RIGHT | copy_check_aim.txt gives -28 dB west middle lane (front is -22); reran raven_calc.py: 1.33 mm |
+P2.7.18 | RIGHT | redid the link sum: -63 dBm; leak -7 to -47 dBm as in lynx/results.txt; 16 to 56 dB stronger |
+P3.3.14 | RIGHT | copy_check_aim.txt -28 dB at 2.49 m; copy depth is set by the garden depth, not the stand-off (own geometry); second distance stated as not scanned |
+P2.3.19 | RIGHT | own sum: sqrt((22.1+s)^2+2.5^2)-22.1-s is 0.14 m at s=0 and 0.12 m at s=3 |
+P1.10.10 | WRONG | read DECISIONS.md and compared with the crane auto scores | written "from 0 %": 0.00 is the old 1 m figure with the yard unfiltered; the same file later gives 0.76 at 1 m, and at 20 m G502 shows 0.35 west / 0.30 front at 0.21 / 0.23 wrong. 0.84 at contact (5 cm) matches
+P6.3.11 | NOT ANSWERED | read batch1.out and bat_batch1.py: -25.0, -0.8 dB, level 5.71 to 6.15 match; frozen rule still 0.20 to 0.33 Hz | wider search is not built or run on scans, and it overlaps the cat band (0.33 to 0.6 Hz, people_sep.py), which is not checked: mark as test
+P2.10.17 | TOO STRONG | read raven results.txt (its first line: 1.0 m runs) and the crane auto files; 2.1 of 36.9 m = 6 % matches | the "0 percent in my filter runs" is 1 m evidence; at 20 m quote front aim 0 %, west aim 6 %
+P3.1.4 | RIGHT | DECISIONS.md: 5 cm, 0.84 at 20 % wrong, ground floor G502, contact ruled out, true plan picks the limit |
+P6.1.2 | RIGHT | fetched arXiv 2509.11767, pdftotext: 1 to 12 mm and 0.01 to 0.5 mm; own log ratios -20 and -34 dB; far_people_12dbi.txt sitting 0.11 / 0.26 at 8 dBi |
+P2.6.6 | TOO STRONG | read DECISIONS.md: the simulation had antennas 5 cm from the wall, not pressed on it | say "5 cm from the wall gave 84 %"
+P2.6.20 | TOO STRONG | redid heights: 23 and 54 cm match, but from 6 m the direct ray to a 1 m target at the face is 1.47 m at the garden wall (blocked); 2.36 m holds only for a target about 5 m inside | add "5 m inside"; it clears 1.96 m only for targets about 2.7 m or more inside

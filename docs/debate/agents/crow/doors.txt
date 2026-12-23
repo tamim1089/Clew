@@ -1,0 +1,5 @@
+G501: 17 inner doors, 5 open, 2 of them on the ground floor
+G502: 12 inner doors, 2 open, 0 of them on the ground floor
+G503: 18 inner doors, 8 open, 4 of them on the ground floor
+G504: 17 inner doors, 6 open, 5 of them on the ground floor
+G505: 13 inner doors, 1 open, 0 of them on the ground floor

@@ -1,0 +1,2 @@
+P10.6.11 | WRONG | read claude_wall_rule.py, its G501/G505 result and README; README scores upstairs from 20 m on G502 | written: upstairs is unscored; right: from 20 m it is scored, 17 % of upstairs wall places drawn from the west, 0 % from the street (unscored only for the 1 m pass)
+P10.8.20 | NOT ANSWERED | git: one npz tracked (387 KB), origin/main at e539f08, data/ (8.5 GB) and results npz ignored. Code and notes are backed up, the raw scans are not. | Copy data/ and results/neon to a second disk; uncommitted work also has no copy.

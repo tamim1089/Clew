@@ -1,0 +1,40 @@
+P1.9.3 | RIGHT | reran otter_far_rows.py: patch 2.0/2.2/2.5 m at 22/27/33 m matches |
+P2.2.14 | RIGHT | same rerun: pipe reads 0.14 m behind the face from 2.5 m |
+P8.2.13 | RIGHT | one_tone_error table: door leaf off by up to 9.8 dB; hollow.py header gives every sheet its value per tone |
+P11.5.3 | TOO STRONG | read villa.html: listed controls match that page only | the 20 m page app/live.html has other controls (one button "Show the street unit only" and a fold); name which page
+P4.5.9 | TOO STRONG | read crane_join.py, runs.txt: 0.76 to 0.48 matches, but on 1.0 m scans | say 1.0 m, or rerun on the 20 m scans
+P10.4.10 | RIGHT | fetched arXiv 1506.02629 abstract: reuse overfits, noise method given |
+P4.3.10 | RIGHT | far_bee.txt: -0.8 and -104.0 dB; checked npz tone steps are 8 and 4 MHz |
+P11.10.14 | RIGHT | fetched maker page: video, one-way audio, 0.6 kg, 110 min, no price |
+P7.1.20 | RIGHT | order found in NIGHT.md; F_product sec 70 has the 1.5 m front setback | F_product marks it [read full], not search summary
+P5.9.3 | RIGHT | reran bat_small.py: -29.4 and -20.5 dBsm, 16.5 to 25.4 dB under a person |
+P11.4.3 | RIGHT | pdftotext of Few: pitfall 1 matches; screenshot of live page shows both floors on one screen |
+P6.1.2 | WRONG | read the paper text: mm values match, no dB figure in it; own sum in far_two.out | written "typically about 20 dB weaker"; right: 20 dB only for the strongest heart (0.5 mm), 34 dB at 0.1 mm, against 5 mm breathing
+P11.7.11 | RIGHT | new headless screenshot at 1024x768 of the current live.html: nothing cut, no label on a control | page now scrolls by about 18 px of padding (headline changed after 04:11)
+P1.1.9 | WRONG | reran fox_geometry.py | written "-24 focused over a 12 m walk"; right: -21.5 (Fox's items.md says about -22). NIST steel figure not checked
+P8.1.12 | TOO STRONG | read the source line: 22 dB matches, two places on G501 back, measured before the 20 m order | evidence is near-range only; repeat on a 20 m scan
+P6.9.9 | RIGHT | budget.out: 15 and 37 over 32 places, 40 000 cells; 10log(37/15) = 3.9 dB |
+P8.8.13 | TOO STRONG | read handover fault 6 (matches) and fault 0c | one near-range window only; fault 0c says same seed and scene still give other paths, not repaired, and later work needed 268 million slots
+P10.10.7 | RIGHT | outbox 19:59: 9 dB against 25 dB, small model on laptop |
+P1.1.18 | RIGHT | reran fox_echoes.py: ripple 328 to 759 MHz |
+P3.6.17 | TOO STRONG | read claude_leak.py and its scan: G502 east at 1.83 m | numbers match DECISIONS but are not from 20 m; do not rule out on them alone
+P1.8.13 | TOO STRONG | read claude_p1_window.py and items: check is on 1 m scans | 20 m maps use other code (crane_far_*); check east/west there
+P2.6.15 | RIGHT | rerun: ground path 9.0 deg against 3.9 to target; 5 deg apart is far inside a 35 cm array's beam |
+P9.5.4 | RIGHT | (22/3)^2 = 54; 3.2 h x 53.8 = 172 h |
+P2.5.2 | RIGHT | rerun: copy lands 2.08 m inside, the garden gap, independent of our distance |
+P4.2.2 | RIGHT | results.txt 17.4/26.1/34.8 cm; 15 cm shift in wall rule code; 2/11/20 cm follows |
+P11.10.17 | RIGHT | NIJ report text: still 44 %, lying missed in normal mode in a small trial, reflection ghosts |
+P4.9.8 | RIGHT | walls_ground_floor.md and test_protocol: G401-G440 kept sealed |
+P5.4.5 | RIGHT | reran mole_far_more.py: -0.1, 0.0, 3.6 dB |
+P11.9.9 | RIGHT | fetched Apple UAE page: AED 1,899 for 128 GB Wi-Fi |
+P11.9.11 | NOT ANSWERED | fetched Adafruit: USD 29.50, in stock | a tilt sensor is not a position sensor; which part gives position, and at what price, is open
+P3.6.19 | NOT ANSWERED | redo_runs.txt: 0.36/0.24 and 0.30/0.23 match | the answer has no price per antenna
+P9.5.5 | RIGHT | 6.67e-11*70/9 = 5.2e-10; brochure 0.1 microGal reading, under 5 microGal repeatability |
+P11.10.1 | RIGHT | NIJ report: 62/91/44 %, 10 s, 8 m, USD 9,000 from a 2012 brochure |
+P8.9.14 | RIGHT | reran seal_rank_aim.py: 128 lines, 3 (1-11) and 15 (7-29) |
+P8.4.10 | RIGHT | reran block_plaster.py: bare 12.9, plastered 13.4 to 14.8 dB |
+P10.5.20 | RIGHT | reran gecko_far.py at -5 dB gain, 120 s: 0.53/0.04/0.02 |
+P4.2.6 | TOO STRONG | results.txt has 8.4 cm only | "loss differs far more than the depth" is not in the source and compares dB with cm; drop it or give the dB
+P10.1.11 | WRONG | read protocol line 10 and crane_far_c.py | written "Tolerances in use: walls 0.25 m"; right: the 20 m scorer counts shown within 0.20 m and wrong beyond 0.30 m; 0.25 m is only in the protocol
+P6.3.18 | RIGHT | far_two.out 1.87 m depth; 1.5 m sideways is in far_block1.out | cite far_block1.out too
+P1.1.1 | TOO STRONG | reran fox_highsums.py: 6-23 and 11-31 dB are vertical polarisation only | horizontal gives 14 to 36 dB (tile) and 14 to 35 (carpet); say V only or give both

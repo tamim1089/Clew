@@ -1,3 +1,4 @@
+import sys as _s; _s.exit("REFUSED: this script writes old rows over docs/debate/agents/raven/items.md (guard, audit 2)")
 R = "docs/debate/agents/raven/results.txt"; C = "sim/lab/raven_calc.py"; DEC = "docs/debate/DECISIONS.md"; P2 = "docs/debate/claude_P2_items.md"
 UP = "docs/handover/parts/upper_floor_and_false_echoes.md"; WG = "docs/handover/parts/walls_ground_floor.md"; PE = "docs/handover/parts/people.md"; HB = "docs/handover/parts/history_before_2026-12-22.md"
 FH = "docs/research/one-side/four_sides_2026-12-22.md"; CL = "docs/research/problems/1_clutter.md"; HV = "https://arxiv.org/pdf/1811.11878"; RONG = "https://arxiv.org/pdf/2011.13982"; ISH = "https://par.nsf.gov/servlets/purl/10635477"; QU = "https://arxiv.org/pdf/2407.04746"

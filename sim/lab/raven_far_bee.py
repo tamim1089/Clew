@@ -1,4 +1,5 @@
 """Bee's second look, six rows."""
+import sys as _s; _s.exit("REFUSED: old row text, would overwrite later fixes in raven/items.md (guard, audit 2)")
 import sys; sys.path[:0] = ["sim/lab"]; from raven_far_lib import emit
 copy = "from a 2.3 and 2.8 m pole the garden-wall copy is still in the data: at the garden depth 2.49 m, lanes with no wall read -39 dB against the face (above the -34 limit of rule B in 47 %, west; front -54 dB and 10 %, simulated). Rule C draws none of it only because it does not look within 0.25 m of that depth, so that strip is unseen"
 chk = "sim/lab/raven_copy_check.py (docs/debate/agents/raven/copy_check.txt)"

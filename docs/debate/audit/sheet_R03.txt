@@ -1,0 +1,81 @@
+# Sheet R03: 16 rows
+
+## P1.8.12
+Problem: Doorways that line up and open a path
+Answer (ruled out): For G502's two outer doors only: no path lines up, since the east steel door spans 6.3 to 7.3 m, the doorway behind it 4.3 to 5.7 m, and the front door faces a solid inner wall (scene file). Other houses and windows are not checked.
+Source named: sim/villa.py G502 via sim/lab/fox_counts.py
+
+## P10.8.1
+Problem: Three cores at most
+Answer (solved): slot.sh pins each calculation to one of 3 shared cores at low priority, with about 6 GB of memory and a 90 s default stop that SLOT_S can raise. Programs started outside it are not pinned.
+Source named: evidence: /home/hex/ai-bridge/slot.sh; docs/debate/agents/TEAM.md
+
+## P4.5.9
+Problem: Common grid in house coordinates
+Answer (solved): Both sides are written in metres from the west wall, the east map mirrored. Forgetting to mirror drops shown from about three quarters to about a half in the 1.0 m scans (simulated); not rerun at 20 m.
+Source named: docs/debate/agents/crane/runs.txt, sim/lab/crane_join.py
+
+## P10.2.10
+Problem: Long lines that hit by chance
+Answer (solved): Labelled pieces near a wall were mostly chance hits: 1725 lie within 0.20 m of a true wall and 1704 within 0.20 m of the walls moved by 2.5 m (G501 to G505). Guard: always print the moved-wall score.
+Source named: evidence: docs/handover/START_HERE.md
+
+## P1.2.11
+Problem: Gypsum partitions with metal studs
+Answer (solved): Two gypsum boards with a gap reflect -6 dB and lose 2 dB one way (calculated), against 10.9 to 14.9 dB for a 20 cm hollow block (measured by others, NIST IR 6055), so people are far easier behind gypsum than behind that block; a 10 cm wall differs less. Metal studs at 40 to 60 cm are not simulated.
+Source named: sim/lab/fox_materials.py (calculated); NIST IR 6055, polynomial tables re-evaluated in sim/lab/fox_materials.py
+
+## P1.7.9
+Problem: Infinite power as an upper limit
+Answer (solved): 20 m: more power helps walls against noise: from a 10 m drone, V, the floor corner behind a second wall is 12 dB over noise on tile and 20 on carpet at 1 microwatt, and 25 mW adds 44 dB (calculated). Power does not remove other echoes.
+Source named: sim/lab/fox_highsums.py (calculated)
+
+## P1.1.9
+Problem: Echo from reinforcement in columns
+Answer (solved): 20 m: one 16 mm bar is about -34 to -35 dB against a flat face at one antenna place and -21.5 dB focused over a 12 m walk (calculated; an earlier -24 came from too coarse a 5 mm step). Inside 20 cm concrete, 1 and 2 percent steel changed the passage by about 2 dB at 3.2 GHz (measured by others).
+Source named: sim/lab/fox_geometry.py, docs/debate/agents/fox/geometry_out.txt; NIST IR 6055
+
+## P10.6.10
+Problem: Failures
+Answer (solved): Failures to print: in two of four villas nothing was drawn, the house plan test once dropped 200 of 201 rivals by a bug, and the ghost wall script lists 8 false marks on two test houses, 6 on G501 and 2 on G502 (simulated).
+Source named: evidence: docs/handover/START_HERE.md sections 2 and 4; sim/lab/claude_ghost_wall.py
+
+## P1.1.3
+Problem: Corner echo where wall meets floor
+Answer (solved): Wall meeting floor sends the wave straight back like a flat face at the corner distance, about 8 to 10 dB under one face (image method, calculated). Dogaru and Le 2010 found a ray tracer 6 to 9 dB too strong at a far room corner against an exact wave solver (calculated by others), so tracer corner levels are uncertain.
+Source named: sim/lab/fox_materials.py (calculated); Dogaru 2010 table 2 as quoted in docs/research/one-side/simulation_realism_2026-12-22.md
+
+## P10.8.20
+Problem: Backup outside the laptop
+Answer (solved): A copy of the code and notes is outside the laptop, on GitHub (read with git ls-remote at 801b076). One scan file is on it, sim/lab/people_direct_g501_back75.npz (387 KB); data/ and third-party PDFs are left out, so those scans exist once.
+Source named: evidence: sim/lab/people_direct_g501_back75.npz; .gitignore; results/README.md
+
+## P9.3.19
+Problem: Fan and compressor sound as a source
+Answer (ruled out): 20 m: through solid block, a compressor echo from inside is 70 dB or more under its direct sound from 50 Hz up (calculated by mass law; openings not counted); 22 m of distance does not help
+Source named: evidence: sim/lab/seal_sums.py
+
+## P5.3.7
+Problem: Difference between low row and a row above the door
+Answer (ruled out): 20 m: row 2.3 minus row 2.8 m is 4.5 dB over an open door and 4.9 dB over a shut wood one (calculated), so the two rows do not tell them apart.
+Source named: sim/lab/mole_far_redo.py
+
+## P9.8.20
+Problem: Officer moves outside, inside stays still
+Answer (ruled out): 20 m: walking or changing pole height does not move the garden wall copy from the garden depth (geometry). On the aimed scan it reads -28.7 dB west at 2.49 m and -27.4 dB front at 1.82 m, over the -32 dB limit (simulated, G502; this scan file lacks 4 of the repair marks).
+Source named: evidence: docs/debate/agents/otter/far_aim_rerun_out.txt, docs/debate/DECISIONS.md
+
+## P5.3.9
+Problem: Leaf seen along its edge
+Answer (solved): 20 m: a flat 4 cm table edge is 37 to 38 dB under block wall and a standing 5 cm wood door edge 22 dB under (calculated, focused, no noise).
+Source named: sim/lab/mole_far_rows.py
+
+## P7.7.16
+Problem: Speed of the sampling
+Answer (solved): General rule, not this house: the cheap depth score costs 0.5 to 0.8 ms a plan on one laptop core (measured), so 100,000 plans take 50 to 80 s, about 1 minute (calculated).
+Source named: sim/lab/bee_plan.py; docs/debate/agents/bee/plan_edits_G501_2.txt, plan_edits_G503_5.txt
+
+## P10.3.7
+Problem: Shuffled places
+Answer (solved): 20 m: with each lane's depths given to another lane, shown falls from 0.60 to 0.29 and 0.50 to 0.25 on G502, but on the unseen G503 front it is 0.49 against the rule's 0.44, so there the place along the wall adds nothing (simulated, ground walls, 1000 draws). The stored G502 lines come from the first scan, whose file carries no repair marks.
+Source named: evidence: sim/lab/crow_far_ctrl.py, docs/debate/agents/crow/far_ctrl.txt

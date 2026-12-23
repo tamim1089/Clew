@@ -1,0 +1,40 @@
+P10.9.17 | TOO STRONG | read TEAM.md: it has "plain words, no formulas" only; 5-year-old and one-line replies are in Claude's memory note, not the named file | add that memory note as source; a rule does not show the writing is now simple
+P1.7.2 | RIGHT | own sum of the bound for 3.2 GHz: 4.6 mm at 12 dB, 0.65 mm at 29 dB; reran fox_highsums.py, 10 m rows give 12 and 29 dB | the named script gives the echo levels, not the bound formula
+P5.3.16 | TOO STRONG | did not open finch/check.md; ITU wood 35 to 45 mm gives 1.8 to 2.1 dB both ways (own run); things/layers_out.txt gives 0.8 dB for a hollow door | say: real wood about 1 to 2 dB (hollow 0.8); the high end is the simulator's door material, not a real wood; change the source
+P10.5.16 | NOT ANSWERED | far_ctrl.txt and README match (44 vs 49 shuffled); the test on an unseen house is not run | keep open
+P7.2.4 | RIGHT | counted plans.csv: 12 yes, 17 no of 29 | none
+P4.4.17 | TOO STRONG | walls.md numbers match; it is one house, 1 to 2 GHz, sending through from the far side, not the 20 m stand | say ruled out only for counting walls by sending through G502
+P1.1.4 | TOO STRONG | reran fox_materials.py: -7.6 and -15.3 dB; these are flat sheets straight on, no corner and no 20 m view computed | "a gypsum ceiling reflects about 8 dB more than tile"; the corner echo itself is untested
+P6.3.10 | RIGHT | fetched Peabody and read the text of Performance Summary, 1 W peak | none
+P9.6.12 | RIGHT | crow_far.py / far.txt: 36.1 to 54.1 dB at 20 m for 15 to 6 dBi | none
+P11.2.6 | RIGHT | fetched JPL page: 9 m crushed material, DHS and JPL tests | none
+P4.2.1 | WRONG | lynx results 17.4 cm ok; done.txt and ant/wall_delay.md: code removes 15.3 cm, not about 20; simulator block adds 21.4 cm | written "scorer takes off about 20 cm"; right 15.3 cm, walls still about 12 cm too deep
+P1.2.16 | RIGHT | own sum: c/(2 x 8 MHz) = 18.74 m; 15 m house does not fold onto itself | none
+P2.3.20 | RIGHT | 62 mm / 8 = 7.8 mm; otter_yard_out.txt says smooth under 8 mm at 4.8 GHz | real groove depths not looked up
+P8.2.18 | RIGHT | opened edge_exact.py (half plane), facet_edges.py (rectangle), joint_check.py, fdtd2.c | half plane is in edge_exact.py, not edge_all.py
+P4.2.16 | RIGHT | half a grid step: 2.5 and 5 cm; results.txt matches | none
+P1.6.18 | RIGHT | reran fox_far_nine.py on both aimed pole files: 0.54/0.75 and 0.75/0.81 | none
+P6.3.14 | RIGHT | reran bat_slabs.py: -0.7 dB; fetched arXiv 2509.11767: sweatshirt did not degrade readings much | dry cloth only
+P1.6.4 | TOO STRONG | DECISIONS says 84 dB under for flat walls only; nothing there about people; VV and HH both work | drop "or people behind block"
+P1.9.4 | RIGHT | own sum from scene gaps 1.82 to 3.54 m: 21.8 to 23.5 m | the named output does not list these two numbers
+P1.6.1 | RIGHT | reran fox_sums.py: 4.7 cm cell, 400 cells, 320 across 15 m | none
+P1.2.8 | TOO STRONG | reran fox_counts.py: 4 doorways, pieces 0.13 to 8.75 m; 0.8 m is the 1 m scorer's run rule, the 20 m rule (crane_controls.on_at) passes runs from about 0.4 m; one house, no score | give the counts only; doorway effect untested from 20 m
+P8.1.18 | RIGHT | own sum: 1 m/s x 0.1 s x (3.2/3.2) = 10 cm; breathing under 1 mm | none
+P10.9.5 | RIGHT | START_HERE section 2 row matches | none
+P3.7.18 | RIGHT | recounted marks in redo_runs.txt: right repeat 194/210 = 92 %, wrong 38/65 = 58 % | none
+P1.8.3 | RIGHT | loaded G502: one garden wall height 1.96 m for all sides | equal by construction of the simulator; real sides may differ
+P10.10.14 | RIGHT | memory file has the two-failure rule; PROMPT_DEBATE_GEMINI.md line 28 has two rounds then NEEDS-HEX | add that file as source
+P5.10.4 | TOO STRONG | reran bat_far_two.py; "neighbours stand there" is from the simulated scene, no order of hex found; helpers.md lists open 20 m sides on G501, G503, G504; drones not considered | "no through line while both units are on the front"; open sides and drones untested
+P10.10.9 | RIGHT | DECISIONS has the concessions block with names and reruns | none
+P9.6.1 | RIGHT | TEAM.md: touching the house ruled out by hex | none
+P6.1.1 | RIGHT | fetched arXiv 2509.11767: about 1 to 12 mm; 6 to 19 cm waves by own sum | none
+P3.9.5 | RIGHT | results.txt noise figure 25.1 against 6 dB: 44 - 19 = 25 dB | none
+P9.6.8 | TOO STRONG | TEAM.md only says no touching; nothing there on pole or mast, and hex allows drones | "upstairs views must come from a pole, mast or drone"
+P10.4.19 | RIGHT | START_HERE and walls_ground_floor.md list closed methods with numbers, about ten filters | none
+P8.4.1 | RIGHT | NIST table in hard_villa_sources matches; fetched Zhekov: 13.16 V, 12.37 H dB | Zhekov covers 0.4 to 2.7 GHz only
+P3.1.4 | TOO STRONG | DECISIONS: 0.84 is G502 ground floor at 5 cm, and its amendment says the true plan picks the limit (best case) | add "5 cm, one house, best case with the true plan"
+P7.10.1 | RIGHT | ant plan_tests_output.txt all five houses: 0.0 to 5.4 right, 22.4 to 28.5 wrong | none
+P1.9.10 | RIGHT | own sum: 15.6 mm / 1 m/s = 16 ms | none
+P10.8.15 | RIGHT | parts/doors_and_furniture.md trap 7 says this | none
+P9.2.2 | RIGHT | own sum: c/(2 x 8 MHz) = 18.7 m; seal_sums.py same | none
+P2.5.18 | TOO STRONG | reran claude_p1_shield.py: back path -27 to -47 dB, front same; antennas 1.83 m from the wall only, and the beam changed too | "at 1.8 m, one side"; not shown for 20 m

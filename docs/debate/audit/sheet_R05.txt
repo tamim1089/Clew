@@ -1,0 +1,76 @@
+# Sheet R05: 15 rows
+
+## P2.4.9
+Problem: Echo beyond 18.74 m that folds back
+Answer (solved): 20 m: 8 MHz tones repeat every 18.74 m, so anything 3.3 to 14.8 m from the radar lands inside the house; 4 MHz (37.47 m) ends that band, but things about 60 to 75 m away can still fold in (calculated).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt); 22.1 + 37.47 to 37.1 + 37.47 m
+
+## P3.3.7
+Problem: Ceiling rail or cable
+Answer (ruled out): 20 m: there is no ceiling or facade to hang a rail or cable on from outside the garden wall; the walks in the 20 m scans are 12.4 m (west) and 15.6 m (front).
+Source named: docs/debate/agents/FAR.md; results/neon/raw_hollow_G502_west_far20_pole.npz and _front_
+
+## P1.10.19
+Problem: What would a professor attack first here
+Answer (solved): 20 m: first attack: the frozen rule failed on the unseen G503 front, 0.18 shown and 0.73 wrong on the older scan, and that 0.18 is no proof of the wall (the line runs in 0.89 of lanes without it, 0.70 with it); G502 is the house it was tuned on (simulated). Nothing measured.
+Source named: docs/debate/claude_g503_count.txt; docs/debate/NIGHT.md (04:26)
+
+## P3.3.17
+Problem: Vibration of the carrier
+Answer (solved): Echo-only correction keeps people up to about 1 mm of sway at a cost of about a third of their power and fails from 2 mm (simulated, made-up house, no edges), so a parked unit needs a solid base.
+Source named: docs/handover/parts/people.md
+
+## P2.7.5
+Problem: Scan with and without the screen
+Answer (ruled out): 20 m: a screen at the antennas cannot block the garden-wall copy, which comes from the front, and that copy is unsolved (-28 dB, middle lane, west, simulated). Subtracting a pass with and without would need positions repeated to about 1.3 mm for 15 dB at 3.2 GHz (calculated), which is not shown for men 20 m out.
+Source named: sim/lab/raven_copy_check.py (docs/debate/agents/raven/copy_check_aim.txt); sim/lab/raven_calc.py
+
+## P2.7.18
+Problem: Coronagraph idea: cancel the bright wall in hardware
+Answer (ruled out): 20 m: cancelling the face echo in hardware adds no receiver range: at 22 m it arrives at about -63 dBm, while the sender's own leak is -7 to -47 dBm for 15 to 55 dB antenna isolation, 16 to 56 dB stronger (calculated). It also leaves false walls, which arrive later than the face.
+Source named: sim/lab/raven_face_power.py; docs/debate/agents/lynx/results.txt
+
+## P3.3.14
+Problem: Second pass at another distance
+Answer (ruled out): 20 m: a second distance leaves the garden-wall copy at the same depth behind the face, because that depth is the garden's (calculated; no second distance was scanned). Its level, -28 dB in the middle lane on G502 west, is from one distance (aimed scan, simulated).
+Source named: sim/lab/raven_copy_check.py (docs/debate/agents/raven/copy_check_aim.txt)
+
+## P2.3.19
+Problem: Set backs in the facade
+Answer (solved): 20 m: a wall set back s metres reads s plus at most 0.15 m for heights within 2.5 m of the antenna, for s of 0 to 3 m (calculated); it still has to come from a seen outline.
+Source named: sim/lab/otter_far_rows.py, then sqrt((22.1 + s)^2 + 2.5^2) - 22.1
+
+## P1.10.10
+Problem: Does contact with the wall change it
+Answer (ruled out): Contact lifts G502 from 0 % to 84 % of walls at 20 % wrong (simulated, best case: one villa, ground floor, drawing limit chosen with the true plan), but hex forbids touching the house.
+Source named: docs/debate/DECISIONS.md
+
+## P6.3.11
+Problem: Person in a panic, fast breathing
+Answer (solved): 20 m: panting at 0.42 Hz reads 25 dB under 0.25 Hz in our 0.20 to 0.33 Hz search, at any distance. We should search 0.12 to 0.90 Hz (-0.8 dB at 0.42 Hz, alarm level 0.3 dB higher). Calculated; not built, the frozen rule still searches 0.20 to 0.33 Hz.
+Source named: evidence: docs/debate/agents/bat/batch1.out, sim/lab/bat_batch1.py
+
+## P2.10.17
+Problem: Moved wall control
+Answer (solved): The moved wall control is run in the scorers. It reads 0 percent at 2.5 m in my filter runs, but not in every score: rule C on the aimed G502 west scan reads 6 percent (2.1 of 36.9 m, simulated).
+Source named: docs/debate/agents/raven/results.txt; docs/debate/agents/crane/auto/raw_hollow_G502_west_far20_pole_aim.rank3.txt
+
+## P3.1.4
+Problem: Contact with the wall
+Answer (ruled out): Contact with the house wall is ruled out by the owner; for reference, antennas 5 cm from the wall gave 84 percent of walls at 20 percent wrong on G502 ground floor, the best case with the true plan picking the drawing limit (simulated).
+Source named: docs/debate/DECISIONS.md
+
+## P6.1.2
+Problem: Heart beat
+Answer (ruled out): Heartbeat moves 0.01 to 0.5 mm against 1 to 12 mm for breathing (quoted by the paper). Against 5 mm breathing that is 20 dB weaker at 0.5 mm and 34 dB at 0.1 mm (20 log of the ratio, calculated). Even at 25 milliwatt and 8 dBi most sitting people are missed by their breathing (simulated), so the heart is out.
+Source named: evidence: https://arxiv.org/abs/2509.11767 (pages 1 and 3 to 10), docs/debate/agents/bat/far_people_12dbi.txt
+
+## P2.6.6
+Problem: Antenna pressed to the wall
+Answer (ruled out): Antennas pressed on the wall are forbidden by hex, although in simulation they give 84 % of walls at 20 % wrong (best case: one villa, ground floor, drawing limit chosen with the true plan).
+Source named: docs/debate/DECISIONS.md
+
+## P2.6.20
+Problem: Antenna height where the ground cancels
+Answer (ruled out): 20 m: the ground path is 23 cm longer from 2.5 m and 54 cm from 6 m, so no one height cancels it across the band (calculated). From 2.5 m the garden wall dims the direct ray to a 1 m target too; from 6 m the direct ray clears it (2.36 m at the wall) and the ground path does not.
+Source named: docs/debate/agents/otter/otter_far_rows_out.txt; 6 - 5 x 20 / 27.5

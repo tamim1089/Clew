@@ -1,4 +1,5 @@
 """Raven: 20 m rows its checkers called wrong or weaker, rewritten. Numbers: sim/lab/raven_copy_check.py (copy_check.txt), mole_far_calc.py, otter_far_rows.py, raven_far_lib.py, crane far_c_practice.txt."""
+import sys as _s; _s.exit("REFUSED: old row text, would overwrite later fixes in raven/items.md (guard, audit 2)")
 import sys; sys.path[:0] = ["sim/lab"]
 from raven_far_lib import *
 C = "sim/lab/raven_copy_check.py (docs/debate/agents/raven/copy_check.txt)"; O = "sim/lab/otter_far_rows.py"; S = "sim/lab/raven_far_fix.py"

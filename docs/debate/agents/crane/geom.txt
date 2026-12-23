@@ -1,0 +1,8 @@
+front antenna 2.3 m: ground straight below reads -0.76 m from the face (minus is in front) | wall-foot corner reads 0.12 m behind the face
+front antenna 2.8 m: ground straight below reads -0.26 m from the face (minus is in front) | wall-foot corner reads 0.18 m behind the face
+west antenna 2.3 m: ground straight below reads -1.46 m from the face (minus is in front) | wall-foot corner reads 0.12 m behind the face
+west antenna 2.8 m: ground straight below reads -0.96 m from the face (minus is in front) | wall-foot corner reads 0.17 m behind the face
+antenna 4.5 m: ray to an upper wall 5 m inside, 4.5 m up, crosses the face at 4.50 m (roof 7 m, parapet above it) | ray to 1.0 m up crosses at 1.64 m
+antenna 6.0 m: ray to an upper wall 5 m inside, 4.5 m up, crosses the face at 4.77 m (roof 7 m, parapet above it) | ray to 1.0 m up crosses at 1.91 m
+antenna 8.0 m: ray to an upper wall 5 m inside, 4.5 m up, crosses the face at 5.14 m (roof 7 m, parapet above it) | ray to 1.0 m up crosses at 2.27 m
+antenna 10.0 m: ray to an upper wall 5 m inside, 4.5 m up, crosses the face at 5.50 m (roof 7 m, parapet above it) | ray to 1.0 m up crosses at 2.64 m

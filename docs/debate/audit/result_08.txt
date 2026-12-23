@@ -1,0 +1,40 @@
+P2.3.8 | RIGHT | sum: hypot(21.58,1)-22.08 = -0.48 m, matches otter output; geometry at 20 m |
+P3.7.7 | TOO STRONG | read DECISIONS.md: contact ruled out, nothing on a thrown unit or a pole; 2.3 to 2.8 m poles do not reach the upper floor | drop "upstairs is reached by pole" or name a tested height
+P1.2.13 | TOO STRONG | DECISIONS P1 has the 3.2 m geometry only; crane upper_sums gives square-on heights 3.5 to 7.0 m | "4 to 6 m" is not in the named source; cite upper_sums or drop it
+P3.5.3 | WRONG | sum: 401 tones, 8 MHz step, 4.7 cm and 18.74 m hold; grep: DECISIONS.md holds neither number | source written DECISIONS.md, right docs/debate/agents/TEAM.md "True today"
+P5.3.7 | TOO STRONG | reran mole_far_redo: 3.7-(-0.8)=4.5, 3.1-(-1.8)=4.9; "true walls differ 5 dB" is not in that script and rests on an unaimed scan (declared practice only) | drop that clause or redo on aimed scan
+P8.2.11 | RIGHT | reran joint_check: repaired "one" column is at most about 7 dB off exact, worst at weak angles (2D thin sheets) |
+P9.5.15 | RIGHT | TEAM.md: touching the house ruled out; a door fan is contact |
+P2.7.18 | NOT ANSWERED | source raven_far_p2.py only prints the sentence; no sum for the range gain it says matters more at 20 m | compute receiver range gain from cancelling the face echo
+P8.3.7 | RIGHT | cos (2.8+1)/27=0.14; output 0.087 dB at 5 mm, 4.8 GHz |
+P4.1.13 | RIGHT | reran numbers from results_tests: 1.6 dB, 3.9 dB, 2.2 cm |
+P2.5.15 | TOO STRONG | otter output: +9 dB wet, 21.8 dB wall; no level against noise or clutter computed, so "no usable flag" is not shown (a 9 dB change is still a change) | say weaker than dry open ground; flag not evaluated
+P1.1.14 | RIGHT | sum: t(sqrt(er)-1) = 11.6 to 24.7 cm and 5.8 to 12.4 cm; table gives 25 and 22 to 34 cm |
+P7.10.14 | TOO STRONG | TEAM.md states the rule only; it cannot show that no run opened them; "until practice villas pass" is a plan | say "rule: stay closed"
+P1.8.5 | RIGHT | listed G502 furniture with coordinates: kitchen along y 11.3 (back); east has wardrobe, fridge, washer |
+P2.8.18 | TOO STRONG | DECISIONS P1 has the sentence, but it is from 1 m scans; at 20 m neighbours stand on east and west (P1.8.7) | mark as 1 m result
+P10.2.1 | RIGHT | audit 14 B008, B036: settings chosen looking at villa A; freeze is stated as the guard |
+P6.2.4 | WRONG | read the PDF, table 1: standing holding breath IS detected through 10 cm concrete and cinder block, not through 20 cm only; stand-off 6 m | written "through concrete walls ... not seen", right "through 20 cm concrete not seen (seen through 10 cm and cinder block), at 6 m"
+P4.7.12 | RIGHT | sides.txt: 9 upper walls, 2 over a lower wall, so 7 |
+P2.2.12 | WRONG | otter_far_rows_out [ADD] and own sum 5.8+10log(.01/22.09)-21.8 | written -50 dB, right -49 dB (open -28, 0.14 m hold)
+P8.2.2 | RIGHT | realism doc table: across the edge 0.126 to 0.004 |
+P4.8.4 | RIGHT | walls.md line 40: 34 villas all ends touch; G301, G302 free ends up to 3.2 m |
+P1.3.7 | TOO STRONG | reran fox_materials: 8.9, 2.7, 0.8 dB hold; no corner strip sum in it | drop or compute the corner strip sentence
+P3.6.11 | RIGHT | sum: D/(8(n-1)) = 14.4 cm, 19.3 kg; the "1 kg line" is not in the named source |
+P7.1.11 | RIGHT | opened page: Dubai 2300 mm (K.5.5), Abu Dhabi 2032 mm |
+P1.4.14 | RIGHT | geometry; own sum: corner adds floor or ceiling reflection -8 to -12 dB, fox_materials echo values |
+P3.4.19 | RIGHT | reran raven_calc: 4.7 mm at 2.44, 2.4 mm at 4.8 GHz |
+P9.3.2 | RIGHT | TEAM.md: touching the house ruled out |
+P2.5.9 | RIGHT | remove_far.md: mean6 on a whole-side planted wall loses 23 to 39 dB, G502 west 20 m |
+P10.9.3 | RIGHT | START_HERE line 31 (table99, 81.3 %) and outbox line 428 (untested sections) |
+P8.7.4 | RIGHT | reran seal_sums: 0.0041 dB per 20 m path x 3.7 = under 0.016 dB |
+P1.8.7 | NOT ANSWERED | villa file: neighbours 5.65 m west, 4.15 m east hold; where their false lines land from 20 m is still open (row says test) | run the far scan with neighbours
+P2.2.13 | RIGHT | crane_far_score line 51: map starts 0.6 m; reading 0.14 m from 2.5 m, at most about 0.45 m from 7 m height |
+P11.2.1 | TOO STRONG | reran found(): 0.12, 0.03, 0.46 hold; 0.46^4=0.04 assumes four independent people, so not "at best"; drone rows that clear the garden wall not counted (table +20 dB gives sitting 0.86 at 120 s) | say "about 0.04 if independent, pole rows"
+P10.9.16 | RIGHT | DECISIONS P1: contact number marked reference only |
+P1.8.18 | NOT ANSWERED | claude_far_card.py has nothing on it; the garden yard still exists at 20 m, so "moot" has no 20 m evidence | test which wall from a far scan
+P3.7.17 | TOO STRONG | walls.md METHOD 6: levels hold, spreads 4.3 to 6.5 dB, 2D, 1 to 2 GHz, senders by the garden wall (cross6.py), not 20 m | say not tested from 20 m; spreads 4 to 7 dB
+P2.4.15 | RIGHT | otter output [GROUND]: mirrored ray passes through the garden wall, 21.8 dB; "own crossing" wording is unclear for level rays that clear the wall |
+P4.7.5 | WRONG | grep crane_upper.py and upper_sums.txt: no parapet in either; own geometry agrees with the claim | source written upper_sums/crane_upper, right: no script, own geometry
+P10.5.12 | TOO STRONG | reran gecko_far: 0.06, 0.00, 0.00 hold at 120 s; -26 dB is without the garden wall (through it about -51 dB), so it is not the worst case | say "over the wall, 120 s"; through the wall is worse
+P2.9.7 | WRONG | copy_check.txt is from the unaimed scans; reran raven_copy_check.py on the aimed G502 files | written -39 dB, 47 % (west) and -54 dB, 10 % (front); aimed: -28 dB, 100 % and -22 dB, 100 %

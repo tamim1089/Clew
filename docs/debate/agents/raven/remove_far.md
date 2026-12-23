@@ -46,7 +46,7 @@ So yes, within 1.5 m: a wall or corridor wall running along more than about half
 Use it as a second picture beside the untouched one, never in place of it.
 
 ## Garden-wall copy
-West pole median -39 dB; over rule C's -32 in 10 % of wall-free lanes (Ibis). Rule C draws none of it because it drops the garden depth +- 0.25 m.
+Unaimed west scan: middle lane -39 dB. Aimed scans (copy_check_aim.txt): middle lane -28 dB west, -22 dB front, over -32 dB in 100 % of wall-free lanes (simulated). Rule C draws none of it only because it drops the garden depth +- 0.25 m.
 Agreed with Otter and Ibis: not drawn, and that strip is shown as not looked at.
 
 ## Other methods, depth 0.25 to 6 m

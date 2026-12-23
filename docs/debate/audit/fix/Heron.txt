@@ -1,0 +1,17 @@
+P11.5.3 | TOO STRONG | read villa.html: listed controls match that page only | the 20 m page app/live.html has other controls (one button "Show the street unit only" and a fold); name which page
+
+P11.9.11 | NOT ANSWERED | fetched Adafruit: USD 29.50, in stock | a tilt sensor is not a position sensor; which part gives position, and at what price, is open
+
+P11.10.16 | WRONG | fetched both NIJ PDFs and searched the text: Range-R and Xaver 100/400 are there, Xaver 1000 and Detex are in neither | written source: the two NIJ PDFs for all five; right: they cover only Range-R, Xaver 100 and 400 (and 800); cite makers' pages for Xaver 1000 and Detex
+
+P11.6.11 | TOO STRONG | reran mole_far_calc.py: -2.7 dB and pole rows hold; far_doors.md says rows under 2 m are needed and they go through the garden wall, so only pole rows are settled; "the mark says state unknown" is a plan unless shown on screen | say "not shown from 20 m; pole rows cannot"
+
+P11.7.6 | WRONG | read mole/far_doors.md and far_score_west.txt: 0.15 is Mole's prediction; the scored result on G502 west pole is found 0.00 (of 3 door cells), solid 0.00, and marked to be redone | write "found 0.00 (0.15 was predicted), one side, to be redone"
+
+P11.7.10 | WRONG | viewed live_view_20m_390.png (390x1400) | written "key whole"; the last key line "not searched" is cut off at the bottom of the picture
+
+P11.6.3 | TOO STRONG | room.out: 1 of 17 + 0 of 14 = 1 of 31 and 0 of 31; these G501 people runs are the near (1 m era) ones | say "from 1 m, not shown for 20 m"
+
+P11.6.4 | TOO STRONG | fetched policemag: says a "larger, more powerful version" could show firearms, no "commercial unit"; "shows no person from here" is today's screen, own sums give 59 dB at 25 mW | "no person is shown yet"; quote "larger, more powerful version"
+
+P11.8.13 | TOO STRONG | Fetched the GCAA page: 5 km rule for recreational users is there; organisations need a permit per flight "in red zone" (not defined as the 5 km area) and police are not mentioned. | "organisations need a permit for each flight in a red zone; whether police are covered is not stated on the page".

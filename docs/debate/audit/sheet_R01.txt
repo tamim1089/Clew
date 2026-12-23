@@ -1,0 +1,86 @@
+# Sheet R01: 17 rows
+
+## P1.6.7
+Problem: Rank of the measurement matrix for one side
+Answer (solved): 20 m: for a 20 m walk at 27 m one side holds about 465 modes by formula and about 510 to 680 in the 2D point model (thresholds -10 to -40 dB), against about 1290 near (calculated).
+Source named: sim/lab/fox_geometry.py; sim/lab/fox_dof_far.py, docs/debate/agents/fox/dof_far_out.txt
+
+## P1.3.11
+Problem: Inner block walls, each crossed twice
+Answer (solved): G502 inner walls are block: a 20 cm hollow one costs about 30 dB there and back at 3 to 5 GHz and 23 at 1 to 2 GHz (modelled from measurements by others), a 10 cm one 7 to 18 dB (calculated). At 1 microwatt two walls end the search for still people; at 25 mW a breathing person is still 19 dB over noise there (calculated).
+Source named: docs/research/one-side/A_hardware.md line 48; sim/lab/fox_materials.py (calculated); sim/lab/fox_far_rows.py
+
+## P1.4.10
+Problem: Window frames
+Answer (solved): 20 m: window frames sit at the facade's own depth, so they stripe the outer wall line and not the rooms; a 5 cm metal bar is about 24 to 25 dB under a flat 1 x 3 m wall at one antenna place, and about 13.5 dB under a long wall focused over a 12 m walk (calculated).
+Source named: sim/lab/fox_geometry.py, docs/debate/agents/fox/geometry_out.txt
+
+## P10.2.17
+Problem: Small number of doors
+Answer (solved): Few open doors in the practice villas: inner doors drawn open are 2 in G502, 8 in G503, 6 in G504 and 1 in G505, on the ground floor only in G503 and G504 (simulator plans). The practice set has 720 doorways.
+Source named: evidence: sim/lab/crow_doors.py, docs/debate/agents/crow/doors.txt, docs/research/one-side/test_protocol_99.md
+
+## P1.3.8
+Problem: Low emission glass coating
+Answer (solved): A coated window is a bad way in: ten low-e windows average 23.6 dB (V) and 26.3 dB (H) one way, worst about 50 dB, at 0.4 to 2.7 GHz (Zhekov 2018, measured by others, read by others); 3 GHz itself is not measured, and one low-e window at 6.75 GHz lost 29.7 dB (15.4 cross-polarised). Plain glass 2 to 3 dB (calculated).
+Source named: sim/hard_numbers.json coated_glass_loss_db_3ghz; sim/lab/fox_materials.py
+
+## P5.3.16
+Problem: Loss through a shut leaf
+Answer (solved): A solid 40 mm wood leaf takes about 2 dB there and back (hollow 0.8), and a steel leaf takes all of it (calculated). Our simulator's door material takes more and is not a real wood.
+Source named: docs/debate/agents/things/layers_out.txt and docs/debate/agents/ant/materials_output.txt
+
+## P4.6.1
+Problem: Ground echo close to the wall foot
+Answer (solved): 20 m: the wall-foot ground corner reads 0.12 to 0.18 m behind the house face, inside the face's own echo where no line is drawn; ground straight below the antenna folds to 0.3 to 1.5 m in front of it (calculated, strength not traced).
+Source named: sim/lab/crane_geom.py (docs/debate/agents/crane/geom.txt)
+
+## P10.10.15
+Problem: Ask the user only for choices of value
+Answer (solved): Choices only hex can make are listed apart in DECISIONS_FOR_HEX.md, and TEAM.md gives them their own answer kind; START_HERE section 9 lists house plans, three PDFs and uncommitted work.
+Source named: evidence: docs/debate/DECISIONS_FOR_HEX.md; docs/debate/agents/TEAM.md; docs/handover/START_HERE.md section 9
+
+## P10.2.6
+Problem: Wrong share at 50 % quoted as success
+Answer (solved): A shown share of 0.42 came with half of the drawn metres wrong; guard: every shown figure carries its wrong share beside it.
+Source named: docs/handover/parts/walls_ground_floor.md
+
+## P9.3.16
+Problem: Impact echo of the wall thickness
+Answer (ruled out): Impact echo measures thickness by striking and touching the wall, and contact with the house is ruled out
+Source named: evidence: docs/debate/agents/TEAM.md
+
+## P1.6.14
+Problem: Bits lost to position error
+Answer (solved): Position error of 5 mm costs 2.0 dB of coherent gain, 1 cm 7.8 dB, 2 cm nearly all (calculated at 3.2 GHz). Keep positions within 5 mm or autofocus.
+Source named: sim/lab/fox_sums.py
+
+## P10.6.11
+Problem: Limits
+Answer (solved): Limits to state: simulated only, one villa type, 10 cm inner walls. The wall pass is from 1 m and covers ground floor front to back walls only, garden removed; from 20 m the rule failed on the one other house. Side walls failed; upstairs is unscored.
+Source named: evidence: sim/lab/claude_wall_rule.py; docs/debate/claude_wall_rule_G501_G505.txt; README.md
+
+## P5.2.19
+Problem: Shutter down
+Answer (solved): A solid metal shutter passes nothing (calculated); slats and gaps were not calculated. We would mark that window as blocked (not built) and scan from another side.
+Source named: docs/debate/agents/ant/materials_output.txt
+
+## P11.10.16
+Problem: What each of them shows today (names above are from memory, check them)
+Answer (solved): NIJ tests of 2012 and 2014: Range-R gives a distance, Xaver 100 movement and range, Xaver 400 a blob view. Not in those tests: Xaver 1000 shows sitting, standing or lying (Army Recognition, 2022), Detex Pro count, place and movement (Police Magazine), both untested claims.
+Source named: https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf ; https://www.ojp.gov/pdffiles1/nij/grants/245944.pdf ; https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2022/eurosatory-2022-camero-tech-launches-xaver-1000-new-generation-of-3d-see-through-walls-systems ; https://www.policemag.com/technology/article/15541542/first-look-seeing-through-walls
+
+## P10.5.10
+Problem: How many houses
+Answer (solved): The latest wall work, after the simulator repairs, used G501 to G505; earlier wall rules also used G41 to G54, G101 to G120 and 37 old villas. The final test needs 40 unseen villas, and 300 to bound false people near 1 % (0 in 40 still allows 7.2 %).
+Source named: evidence: docs/handover/parts/walls_ground_floor.md; docs/research/one-side/test_protocol_99.md
+
+## P1.1.1
+Problem: Mirror echo from a wall face parallel to our path
+Answer (solved): 20 m: from spread alone inner faces rise about 14 dB against the outer wall (calculated). From 10 m over a smooth bare floor the inner floor corner is under the facade corner by 6 to 23 dB (V) or 14 to 36 (H) on tile, and 11 to 31 (V) or 14 to 35 (H) on carpet (calculated).
+Source named: sim/lab/fox_highsums.py (calculated); sim/lab/claude_far_sums.py
+
+## P1.2.13
+Problem: Walls on the upper floor seen from below at a steep angle
+Answer (ruled out): No mirror echo from an upper-floor wall reaches antennas below the 3.5 m floor (geometry); antennas at 3.5 to 7.0 m face it square on (calculated). Edges and corners from below are not computed.
+Source named: docs/debate/agents/crane/upper_sums.txt; docs/debate/DECISIONS.md, P1

@@ -9,12 +9,12 @@
 [GROUND] antenna 6.0 m, target 1 m: mirrored ray is at -0.34 m at the garden wall (through the wall); path longer by 54 cm each way
 [GROUND] antenna 10.0 m, target 1 m: mirrored ray is at 0.04 m at the garden wall (through the wall); path longer by 91 cm each way
 [GROUND] a ground path pays the garden wall 21.8 dB two ways (12.5 at 1 to 2 GHz)
-[FOLD] step 8 MHz: repeats every 18.74 m; things 3.3 to 14.8 m from the radar, in front or behind, land inside the house
+[FOLD] step 8 MHz: repeats every 18.74 m; things 3.3 to 18.3 m from the radar, in front or behind, land inside the house
 [FOLD] step 4 MHz: repeats every 37.47 m; things 0.0 to 0.0 m from the radar, in front or behind, land inside the house
 [FOLD] step 2 MHz: repeats every 74.95 m; things 0.0 to 0.0 m from the radar, in front or behind, land inside the house
 [BEHIND] thing b m behind the radar: copy sits b m inside the house; with 8 MHz its own echo also lands (b + 18.74 - 22.08) m inside
 [BEHIND] block wall 3 m           FB 20: copy -30 dB, own echo folds outside the house | FB 40: copy -50 dB, own echo folds outside the house
-[BEHIND] house 15 m               FB 20: copy -33 dB, own echo folds outside the house | FB 40: copy -53 dB, own echo folds outside the house
+[BEHIND] house 15 m               FB 20: copy -33 dB, folded own echo -37 dB at 11.7 m | FB 40: copy -53 dB, folded own echo -77 dB at 11.7 m
 [BEHIND] car side 3 m             FB 20: copy -21 dB, own echo folds outside the house | FB 40: copy -41 dB, own echo folds outside the house
 [BEHIND] car side 12 m            FB 20: copy -24 dB, folded own echo -27 dB at 8.7 m | FB 40: copy -44 dB, folded own echo -67 dB at 8.7 m
 [BEHIND] steel post 8 cm 3 m      FB 20: copy -40 dB, own echo folds outside the house | FB 40: copy -60 dB, own echo folds outside the house
@@ -51,7 +51,7 @@
 [ADD] roof tank 5 m behind the face, 7 m up, from 2.5 m: lands 5.4 m inside, seen 9 deg up
 [ADD] ledge up to 8 m high reads at most 0.67 m behind the face from 2.5 m
 [ADD] second round, wall 4 m in: spread against the first at 1 m -5.1 dB, at 20 m -1.2 dB
-[ADD] rain 0.005 dB per 30 m (ITU-R P.838-3, source in P2.2.19) over 67 m: 0.011 dB
+[ADD] rain 0.005 dB per 30 m (ITU-R P.838-3, source in P2.2.19) over 74 m: 0.012 dB
 [BOTH] block wall / shed 3 m  copy -24 dB (front to back 20), -44 dB (40)
 [BOTH] house 15 m             copy -27 dB (front to back 20), -47 dB (40)
 [BOTH] car 3 m                copy -15 dB (front to back 20), -35 dB (40)

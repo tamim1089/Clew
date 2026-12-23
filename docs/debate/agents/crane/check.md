@@ -125,3 +125,15 @@ Tally: 36 rows. 27 ok, 6 weaker, 3 wrong. The verdicts of Mole's rows stand exce
 | P1.10.3 | ok | recheck: 20 m, my own drawn shares 84, 60, 100, 48, 97, 0 %, so five walls lose 0 to 52 % |
 | P2.5.3 | ok | recheck: 20 m, copy peak on the 2.3 and 2.8 m rows alone: 2.34 m west on both, 1.65 m front on both (0.15 to 0.17 m nearer than the tape depth); height does not move it |
 | P2.6.1 | ok | recheck: 20 m, car 3 m behind -15 dB at 20 dB front to back, so -35 at 40 (calculated); the garden wall stands in front, so front to back does not touch its copy |
+
+## Second look at Otter's strip rows (2026-12-23, 04:40): 4.5 and 6.0 m rows of the west drone file read alone (old trace, no aimed rays)
+
+| item | verdict | what I opened or redid |
+|---|---|---|
+| P2.5.3 | ok | recheck: 20 m, pole rows peak at 2.34 m on both (map reads 0.15 m nearer than tape); drone rows 2.46 m at 4.5 and 2.82 m at 6.0, so the copy does move deeper (simulated). This is the test the row asks for |
+| P2.1.1 | weaker | recheck: 20 m, from 6 m the copy sits at 2.82 m, outside the blank, but at -50 dB with 0 % of lanes over -32, so nothing would be drawn from this file. "The blank does not hide it from a drone" needs: its strength with aimed rays is not known |
+| P2.4.3 | weaker | recheck: 20 m, same drone check and same missing words as P2.1.1; the pole numbers stand |
+| P2.6.9 | weaker | recheck: 20 m, same drone check and same missing words as P2.1.1; the pole numbers stand |
+| P2.1.1 | ok | recheck: 20 m, last look: row now says -50 dB, nothing drawn, aimed strength unknown |
+| P2.4.3 | ok | recheck: 20 m, same words added |
+| P2.6.9 | ok | recheck: 20 m, same words added |

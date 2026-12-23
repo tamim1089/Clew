@@ -1,0 +1,40 @@
+P1.3.16 | RIGHT | ran gecko_block20.py: outer block 12.2 dB at 0 deg, 15.3 at 20 deg | named source fox_rows_a.py only does 0 and 45 deg: cite sim/lab/gecko_block20.py; drone angle stays open, as the row says
+P9.6.2 | RIGHT | TEAM.md: touching the house ruled out (hex) |
+P11.5.18 | RIGHT | searched app/villa.html for img, logo, image, src=, url(: no image loaded |
+P8.6.19 | RIGHT | read ant_houses.py and houses_output.txt: 13 %, 0 identical pairs, 200 generator villas |
+P5.2.1 | RIGHT | reran mole_far_rows.py: frame strip -21.9 dB, open 15.0/10.6 dB, shut wood 2.6/6.1 dB |
+P3.4.18 | TOO STRONG | table in four_sides matches (0.705, 0.678, 0.611, 0.524) but it is a near walk on old edges, nothing at 20 m | say "near walk only; 20 m not tested"
+P5.9.1 | TOO STRONG | reran things_physics.py: fridge 10.3, washer 12.2, chair 10.0 dB are best rows at a 1 m stand (chair 1.9 at another row); mole_far_rows at 27 m gives metal mirror 0.6 m from +5 to -9 dB | say "from 1 m, best row; not shown for 20 m"
+P11.3.12 | TOO STRONG | read people.md (64 min), audit 19 B025 (design only), live.html | named sources show a requirement, not a built feature; live.html turns marks red after 60 s (walls) or 5 s (people): say that and cite it
+P1.8.15 | RIGHT | counted npz: 2232 pairs over 12.4 m, 2836 over 15.6 m, 180 and 182 per metre |
+P7.3.18 | TOO STRONG | reran bee_far_rows.py: 26.8 dB spreading loss against 1 m; no sound level, microphone or noise sum, so 27 dB alone does not rule out listening from 20 m | give a level against noise at 20 m or mark open
+P2.5.1 | RIGHT | reran otter_far_rows logic (output file): copy sits at the garden gap, 2.08 m, independent of stand-off |
+P2.4.20 | RIGHT | own sum: 45.5 deg at 4.8 GHz, none at 3.2 (wavelength 9.4 cm over 8.75); 6.2 and 3.1 cm follow |
+P10.10.5 | RIGHT | DECISIONS.md CHECK section: 0.769 was the mirrored yard |
+P9.10.23 | RIGHT | DECISIONS.md: 5 cm contact ruled out by hex |
+P10.5.18 | RIGHT | G_buy_list 1,471 and 3,219 (12 Dec); NIJ PDF table USD 6,000 to 47,500, survey Oct 2012 |
+P7.9.1 | RIGHT | far_c_practice.txt and far_west_pole.txt: wrong shares 0.12 to 0.63 |
+P11.10.8 | RIGHT | opened Police Magazine page: count, moving, breathing, phones, 10 h, USD 15,000 |
+P10.9.14 | RIGHT | DECISIONS.md P1 concessions: 0.16 cap withdrawn after a run reached 0.84 |
+P2.1.3 | RIGHT | own sum: 20.16 m against 22.08 m; crane_far_score.py map starts 0.6 m behind face (did not open the named check.md) | cite crane_far_score.py, not check.md
+P5.3.5 | RIGHT | ant materials_output: steel and aluminium both echo 0.0 dB | named mole_things.txt has no aluminium line: cite materials_output.txt
+P1.4.12 | TOO STRONG | reran fox_highsums.py: 29/12 dB tile V, 40/20 carpet at 10 m match; assumes 3 m of clear floor and counts noise only, no clutter or yard echo; H gain on the second wall is 18, not 22 dB | say "signal over noise only, clear floor assumed; not shown that inner walls can be drawn"
+P9.5.7 | RIGHT | TEAM.md touching ruled out; a few cm range of rebar detectors is known, not in TEAM.md |
+P10.2.15 | RIGHT | audit 14 B006 (wall thickness leak); walls_ground_floor.md line 48: ceiling 1.000 shown, 0.999 with walls moved | cite walls_ground_floor.md too, moved walls gave 0.999
+P3.5.8 | RIGHT | own sum: c/2/8 MHz = 18.74 m, 4 MHz = 37.47 m | named DECISIONS.md has no such line: cite agents/FAR.md
+P10.8.20 | WRONG | git ls-files and npz header: sim/lab/people_direct_g501_back75.npz (387 KB, channel array) is tracked and was in 801b076 | written "scan data left out"; right: one scan npz is on GitHub, the rest left out
+P2.8.12 | TOO STRONG | walls_ground_floor.md: numbers match, but 83 % was on old edges and one garden distance, and both runs are the near antenna (1.8 m) | say "near-antenna runs, 83 % on old edges; does not show that more houses would fix it at 20 m"
+P3.2.6 | RIGHT | DECISIONS.md line 54: no mirror echo from below 3.2 m |
+P11.6.15 | RIGHT | ran crane_far_v4.py on aimed pole files: shown 0.30 front, 0.35 west, moved 1.0 m 0.00; live.html draws "5 m" | wrong share 0.23 and 0.21 could be added
+P4.8.5 | RIGHT | walls.md log: closets 0.6 to 0.9 m, 0.9 m gap deleted a real G50 wall |
+P3.3.7 | WRONG | searched FAR.md: no rail or 15 m there; counted walks in the 20 m files: 12.4 m west, 15.6 m front | written "walk is 15 m or more"; right: 12.4 to 15.6 m
+P9.3.1 | RIGHT | TEAM.md contact ruled out; 60 - 15 rests on an assumed 45 dB wall (gecko note), not in TEAM.md |
+P2.2.2 | WRONG | otter_yard output: smooth limit 23/12/8 mm at 1.6/3.2/4.8 GHz | written "under 1 cm is far below 8 to 23 mm"; right: up to 10 mm is above 8 mm at 4.8 GHz (straight on); flat-ground conclusion holds only by the low grazing angle from 20 m
+P10.8.12 | RIGHT | ai-bridge has outbox.md (claude), inbox.md (gemini), helpers.md |
+P1.10.3 | RIGHT | far_aim_rerun_out.txt: drawn 84/60/100/48/97/0 %, so 0 to 52 % lanes lost |
+P11.1.4 | RIGHT | NIJ 246706 appendix A.2.1: all five rated High |
+P9.6.9 | RIGHT | TEAM.md touching ruled out |
+P11.5.9 | RIGHT | villa.html rounds wall metres with Math.round, no toFixed | 
+P1.8.8 | RIGHT | sim/walk.py: one itu_medium_dry_ground plane reaching 25 m out |
+P5.9.9 | RIGHT | reran bat_slabs.py: 10 cm water -57.3 dB two ways, echo -2.0 dB |
+P8.4.21 | RIGHT | arXiv 2405.01362 table II: steel door 43.2 dB co-pol at 6.75 GHz; materials_output steel 300 dB |

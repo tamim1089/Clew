@@ -1,0 +1,24 @@
+P10.3.5 | TOO STRONG | "draws nothing" is in walls_ground_floor.md (not the file named) and is about the 1 m wall rule; guess 0.0003 matches | say the control was on the 1 m rule, not the 20 m rule
+
+P10.1.11 | WRONG | read protocol line 10 and crane_far_c.py | written "Tolerances in use: walls 0.25 m"; right: the 20 m scorer counts shown within 0.20 m and wrong beyond 0.30 m; 0.25 m is only in the protocol
+
+P10.2.10 | TOO STRONG | START_HERE.md numbers match, but they are training pieces (labels), not long lines; another row says walls moved 2.5 m score 0.00 at the frozen limit | say "labelled pieces near a wall were mostly chance hits"
+
+P10.2.17 | WRONG | test_protocol_99.md line 15; loaded G502-G505 door states | written "40 test villas give 720 doorways"; right: the practice set (G501-G540) has 720. Also open doors: all four have some (G502 2, G503 8, G504 6, G505 1); only G503 and G504 on the ground floor
+
+P10.2.9 | TOO STRONG | test_protocol_99.md plans hashing rules and code; results/oneside/around/final99 does not exist; nothing there about keeping old output | "planned: hash rules and code before the test; not done yet"
+
+P9.7.7 | TOO STRONG | walkers.md: 6.5 dB matches; the 30 dB per inner wall is from G501 levels saved before the edge repairs at near distances; at 25 mW the far sums leave margin behind one wall, so "does not open inner rooms" is not shown for 20 m | "not shown that walking opens inner rooms from 20 m"
+
+P9.6.8 | TOO STRONG | TEAM.md only says no touching; nothing there on pole or mast, and hex allows drones | "upstairs views must come from a pole, mast or drone"
+
+P9.10.25 | WRONG | read sim/oneside.py: mirror_map adds pairs along one specular path per plane, it does not focus every pair on every point, and pairs are only inside one 45 cm panel | written "our imager already does this delay-and-sum, no new gain"; source says it does not, gain untried
+
+P10.2.6 | WRONG | walls_ground_floor.md: 0.42 at 0.50 wrong, so half the drawn metres, and set aside because it was the west side only | written "walls mostly false", right "half the drawn metres wrong" (crow/items.md now says half)
+
+P9.10.18 | TOO STRONG | searched DECISIONS.md: nothing on telescopes, sidelobe cleaning or summing antenna pairs; its yard finding is about antenna shielding, G502 ground floor at 1 m | name a source that holds the claim and say it is not shown at 20 m
+
+P9.8.20 | WRONG | far_copy_out.txt has -47/-40 dB, but that is the unaimed map; far_aim_rerun_out.txt (20 m, aimed) gives the yard copy -28.7 dB west at 2.49 m, -27.4 dB front at 1.82 m | write -28.7 west and -27.4 front, over the -32 dB limit (items.md now says this)
+
+P9.8.1 | WRONG | ran seal_senses.py: 1.36 K matches, but part 12 gives a wardrobe on the inner face 0.83 K on a plain block outer face (0.09 K insulated) | written "sees no people or objects through walls"; thermal can show large furniture on an outer wall (0.83 K, calculated)
+

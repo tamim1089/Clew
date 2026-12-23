@@ -1,0 +1,20 @@
+P3.6.7 | CAN'T TELL | done.txt only repeats the claim; otter_yard_out.txt gives 46 deg at 4.8 GHz but no level; found no script for -2 dB (array factor alone gives 0 dB) | name the script and element pattern; 4 at 8.75 cm span 26 cm end to end
+
+P3.6.17 | TOO STRONG | read claude_leak.py and its scan: G502 east at 1.83 m | numbers match DECISIONS but are not from 20 m; do not rule out on them alone
+
+P3.6.19 | NOT ANSWERED | redo_runs.txt: 0.36/0.24 and 0.30/0.23 match | the answer has no price per antenna
+
+P4.2.6 | TOO STRONG | results.txt has 8.4 cm only | "loss differs far more than the depth" is not in the source and compares dB with cm; drop it or give the dB
+
+P3.7.7 | TOO STRONG | read DECISIONS.md: contact ruled out, nothing on a thrown unit or a pole; 2.3 to 2.8 m poles do not reach the upper floor | drop "upstairs is reached by pole" or name a tested height
+
+P3.5.3 | WRONG | sum: 401 tones, 8 MHz step, 4.7 cm and 18.74 m hold; grep: DECISIONS.md holds neither number | source written DECISIONS.md, right docs/debate/agents/TEAM.md "True today"
+
+P3.7.17 | TOO STRONG | walls.md METHOD 6: levels hold, spreads 4.3 to 6.5 dB, 2D, 1 to 2 GHz, senders by the garden wall (cross6.py), not 20 m | say not tested from 20 m; spreads 4 to 7 dB
+
+P3.6.10 | WRONG | reran lynx_far_radio.py and read radio.md: wall over person is 88 dB (2.8 m antenna), 66 dB from 6 m; written 89 dB | 88 dB (2.8 m), 66 dB (6 m)
+
+P4.2.1 | WRONG | lynx results 17.4 cm ok; done.txt and ant/wall_delay.md: code removes 15.3 cm, not about 20; simulator block adds 21.4 cm | written "scorer takes off about 20 cm"; right 15.3 cm, walls still about 12 cm too deep
+
+P3.9.7 | TOO STRONG | read hand_held.md: 0.70 at 10 cm strength only, G502 at 1.0 m | wall part is from 1 m, one wall scan; say so
+

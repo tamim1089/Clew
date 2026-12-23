@@ -55,3 +55,8 @@ print("20 m: dust 10 g/m3 over 37 m and back (worst grain case above times 3.7):
 print(f"20 m: coil at 20 m: {2 * 20 * np.log10((.15 ** 2 / (.15 ** 2 + 20 ** 2)) ** 1.5):.0f} dB")
 print(f"20 m: muons on a person, 3 m count 653 scaled by (3/20)^2: {653 * (3 / 20) ** 2:.0f}, noise {(653 * (3 / 20) ** 2) ** .5:.0f}, 2 % change {0.02 * 653 * (3 / 20) ** 2:.1f}")
 print(f"aircraft or street noise at 50 Hz: wall {20 * np.log10(250 * 50) - 47:.0f} dB, echo in and out {2 * (20 * np.log10(250 * 50) - 47):.0f} dB under")
+
+# P9.2.1 a 100 MHz 5G carrier; P9.2.6 one look per passing radar, every 4 to 12 s (assumed), breathing 0.2 to 0.5 Hz (assumed)
+print(f"phone mast 100 MHz: distance cell {C / (2 * 100e6):.1f} m")
+for T in (4, 12):
+    print(f"radar pass every {T} s: {1 / T:.2f} looks a second; breathing needs over {2 * 0.2:.1f} to {2 * 0.5:.1f}")

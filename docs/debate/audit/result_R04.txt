@@ -1,0 +1,15 @@
+P2.3.14 | RIGHT | reran fox_materials.py: 1 mm steel door 121 dB one way, above the 95 dB written; audit 19 treats a steel gate as opaque |
+P2.9.19 | NOT ANSWERED | read copy_check_aim.txt: -28 dB matches, but it is the copy before any removal; no residual after any best pair is given, front side (-22 dB) left out | keep open: compute what is left after the best two methods at 20 m
+P2.2.12 | RIGHT | redid the sum in otter_far_rows.py for r 1 cm at 22.08 m: -27.6, -49.4 dB, 0.14 m; matches output line 49 | could add that the answer gives the hose only, no cable figure
+P2.2.2 | RIGHT | computed lambda/(8 sin a): 7.8 mm straight on, 56 mm at 8 deg; atan(2.8/20)=8.0 deg; 8 mm is in otter_yard_out.txt |
+P2.6.8 | RIGHT | DECISIONS_FOR_HEX item 3 says it; blueprints/ROUND.md and agents/BRIEF.md also record nothing touches the house wall |
+P3.2.10 | RIGHT | reran raven_ground_band.py: 5 cm and 184 deg at 1.2 m / 0.5 m / 25 m, more for higher antenna or target |
+P6.3.10 | NOT ANSWERED | downloaded the Peabody paper, text matches (10 cm, cinder block, 20 cm, 6 m, 1 W); nothing says what the 20 m stand can do | state the 20 m result (still people out of reach, calculated) or keep open
+P5.9.18 | RIGHT | reran things_physics.py: sofa 5 cm deeper, mattress 117 dB per face both ways; villa.py mattress is a modelled spring mattress |
+P3.4.20 | RIGHT | 1.3 mm = 15.2 dB and 0.75 mm = 20.0 dB at 3.2 GHz; results.txt 3 mm rows give 0.79 (15 dB) and 0.46 (10 dB) |
+P5.9.20 | RIGHT | reran bat_small.py: echo -22.5 dB, once through -2.7 dB, so 5.4 dB there and back |
+P6.3.12 | TOO STRONG | reran bat_batch1.py: -11.3 and -7.9 dB, wide search +0.2 and -0.5 match; "would get it back" leaves out that still people are out of reach from 20 m (DECISIONS_FOR_HEX item 5) | add: this removes a search loss only, a sleeper is still not found from 20 m
+P5.11.15 | TOO STRONG | counts 9/23 and all four ranges match signal_doors_log.md; the door scans are near ones (antennas about 2 m from the house, V.DIST / profile dist), none from 20 m, and the answer does not say so | add "scans from about 2 m, not the 20 m stand"
+P6.1.7 | NOT ANSWERED | paper text confirms walking seen through 10 and 20 cm concrete at 6 m, 1 W peak; no evidence for 20 m or our power | keep open until a 20 m walking case is computed
+P2.6.18 | RIGHT | finch/dead.md has the line (same delay and direction as a wall); linear echo argument holds |
+P2.9.7 | NOT ANSWERED | -28 and -22 dB match copy_check_aim.txt, but only the front copy is ruled out; the screen's removal of copies from behind the radar (otter_far_rows_out.txt [BEHIND], [BOTH]) is not given | say how many dB the curtain takes off the from-behind copies

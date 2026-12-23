@@ -1,0 +1,40 @@
+P3.3.6 | RIGHT | FAR.md (20 m stand, 1.0 m dropped) and TEAM.md ruled-out list (touching the house, hex) |
+P4.11.4 | RIGHT | row 14:31 and guess_walls.json: 0.00025 at 1 % and 5 %, predictions 0.03/0.01; script not rerun (trains models) |
+P8.1.3 | RIGHT | TEAM.md ruled-out list: touching the house (hex); at 20 m nothing is at contact |
+P11.3.15 | TOO STRONG | reran gecko_far.py: numbers match, but they are 1 m echoes from before the edge repair, rescaled to 20 m, noise only | say "rescaled from old 1 m echoes, best case", not "20 m:"
+P10.6.10 | WRONG | reran claude_ghost_wall.py: 8 marks are 6 on G501 plus 2 on G502; "two villas drew nothing" is in START_HERE section 2, not 4 | "8 false marks on two test houses", cite sections 2 and 4
+P10.7.11 | RIGHT | colab-scan-runner.md: 12.5, 5.2, 2.6 GB and OptiX/CUDA errors as written |
+P1.6.19 | RIGHT | fox_geometry.py formula and output 6.3 / 4.2 cm; redid lambda R/(2x20) at 27 m |
+P1.2.18 | RIGHT | reran fox_materials.py: metal sheet loses 95-121 dB; wood is not a printed row, plasterboard/brick-like slabs lose 1-3 dB, wood with eps 1.99 is lower | wooden-wardrobe half has no printed row in the named script
+P1.8.6 | TOO STRONG | reran fox_highsums.py: 29 (inner) and 12 dB (2nd wall) are tile, V polarisation; H gives 51 and 30; the extra 20 dB for the second wall is an assumed input, not a result | say the 17 dB is mostly the assumed extra wall loss, V polarisation
+P11.7.2 | RIGHT | villa.html lines 148-150: one DirectionalLight from one side with shadows, HemisphereLight |
+P1.10.2 | RIGHT | far_aim_rerun_out.txt medians -25 -24 -28 -28 -35 -47 and the -32 limit match |
+P10.3.7 | RIGHT | far_ctrl.txt and crow_far_ctrl.py: all six numbers and 1000 draws match |
+P4.7.18 | RIGHT | redid 20log((22+z)/22) = 1.1, 2.6, 3.6; reran claude_far_sums.py: 44 and 19 dB at 1 microwatt |
+P10.6.2 | RIGHT | gecko/equations.md holds the four equations; redid c/(2B): 4.7 cm and 1.8 m at 83 MHz |
+P11.5.1 | RIGHT | searched villa.html and live.html draw code: no range or echo plot |
+P11.7.14 | RIGHT | printed live.html (changed 04:27, after the noted test) to PDF: 2 pages, grey, classes stay apart, old near black |
+P5.8.13 | RIGHT | redid slab reflectivity: chipboard -9, wood -13, foam -16 dB (spread 7 dB); echo cannot give flammability |
+P5.8.14 | RIGHT | reasoning check: weight and fixing are not in an echo; things_physics.py only supplies the face tables |
+P5.7.28 | WRONG | mole_things.txt searched for carpet, rug: the named source has no carpet row; geometry itself holds | written source mole_things.txt; it does not contain the claim, cite the geometry argument alone
+P6.3.12 | RIGHT | batch1.out: -11.3 dB at 0.15, -7.9 at 0.18, wide band +0.2 / -0.5 dB |
+P6.5.12 | RIGHT | people/paper.md line 11: +9 dB for 8 receivers; redid 10log8 = 9.0 |
+P2.8.8 | NOT ANSWERED | upper_floor 3.5: it is a copy off a coated NEIGHBOUR window (8 dB stronger, seen as a bright spot); nothing on window edges read as walls | reopen for window edges
+P7.9.12 | RIGHT | plan_tests_output.txt: no-radar 5.4, 0.0, 4.3, 0.0, 5.0 m right of 28.1 to 51.0 m |
+P8.4.26 | WRONG | redid Fresnel: at 4-10 deg grazing (the 20 m ground bounce) sand is only 0.4-1.2 dB under paving in H and 2-7 dB STRONGER in V; 11.4/4.8 dB are straight-down values | written "sand yard gives a weaker ground bounce, about 7 dB"; right: 7 dB holds only straight down
+P6.1.11 | WRONG | FAR.md: two units "moving round the villa"; bat_far_two.py only assumes both on the street front | written "both units are on the street front (mission fact)"; right: units may go round, so reopen or justify by neighbours/link geometry
+P10.2.20 | RIGHT | START_HERE section 2: 0.072, refits 0.100 shown / 0.479 wrong |
+P4.2.9 | RIGHT | lynx/results.txt; redid 5 m x sin(0.5, 1, 2 deg) = 4.4, 8.7, 17.4 cm |
+P10.7.17 | WRONG | read watch.py: get() refuses below 1.2e9 bytes free | written 1.05 GB; right 1.2 GB
+P11.2.7 | TOO STRONG | reran found(600,-5)=0.04 and found(600,4)=0.23; but same script gives lying 0.68 seen over the garden wall at 120 s, and inputs are 1 m echoes from before the edge repair | say "through the garden wall only"; do not rule out for drone or over-wall views
+P7.7.16 | WRONG | bee_plan outputs 0.5 to 0.8 ms; 100,000 x that = 50 to 80 s | written "about 1 to 2 minutes"; right about 1 minute
+P7.1.13 | RIGHT | plans.csv: 28 y of 29 (1 blank); redid Wilson 28/(28+3.84)=0.88 and 73 plans for 0.95 |
+P1.10.19 | TOO STRONG | NIGHT.md 04:26 and claude_g503_count.txt: 0.18/0.73 is from the older faulty scan, the 0.18 is no proof of the wall (strict count 0.00/1.00); named sources do not hold the numbers | say "older scan", cite claude_g503_count.txt
+P3.6.9 | RIGHT | reran ibis_pos.py west and front at 10 and 0 mm: 0.31-0.35 / 0.20-0.28 and 0.35/0.21, 0.30/0.23; hardware.md has 5 mm |
+P10.3.5 | TOO STRONG | "draws nothing" is in walls_ground_floor.md (not the file named) and is about the 1 m wall rule; guess 0.0003 matches | say the control was on the 1 m rule, not the 20 m rule
+P10.6.14 | RIGHT | TEAM.md item format asks for status; START_HERE and TEAM.md: nothing measured by us |
+P10.5.3 | RIGHT | opened both PDFs: MIT human behind 10 cm solid concrete at video rate; NIJ table 1 hand units with prices |
+P5.5.6 | RIGHT | fetched FLIR page: wall surface only; seal items P9.4.10 foam-clad step 4x camera noise |
+P5.5.9 | RIGHT | opened fire code (2011) 3.5.1: 915 mm; villa_real.py widths 0.65 to 2.0 m |
+P11.2.19 | RIGHT | NIJ PDF: houses easier than apartments, rebar and metal doors; two-floor villa in START_HERE |
+P10.10.15 | WRONG | read START_HERE section 9: lists house plans, three PDFs, uncommitted work; no contact, no buying | written "house plans, contact, commit, buying" in section 9; cite DECISIONS_FOR_HEX.md (17 questions)

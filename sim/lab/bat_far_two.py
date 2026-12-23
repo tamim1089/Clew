@@ -1,4 +1,4 @@
-"""Bat: my far rows under the mission facts: two units on the street front, both toward one end, 16 m apart, halfway point past the corner (Lynx's stance), 22.1 m from the house face. Straight lines in plan, ground floor, open doors. Calculated. Usage: python bat_far_two.py"""
+"""Bat: my far rows, assuming two units on the street front (my assumption; the units may go round), both toward one end, 16 m apart, halfway point past the corner (Lynx's stance), 22.1 m from the house face. Straight lines in plan, ground floor, open doors. Calculated. Usage: python bat_far_two.py"""
 import os, numpy as np
 here = os.path.dirname(os.path.abspath(__file__)); S = open(f"{here}/bat_far_rows.py").read(); exec(S[:S.index("for v in [f\"G{i}\"")].replace("here = os.path.dirname(os.path.abspath(__file__)); ", ""))
 for end, U in (("west end", [(-9., -F0), (7., -F0)]), ("east end", [(8., -F0), (24., -F0)])):

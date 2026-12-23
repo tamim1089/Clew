@@ -1,0 +1,40 @@
+P1.10.20 | RIGHT | read GATES_FAR.md: walls dead under 0.25 shown or over 0.60 wrong, written 23:00:56, first far file 23:01:41 |
+P2.6.20 | TOO STRONG | reread otter_far_rows output and code: 23 and 54 cm match; the 21.8 dB is what the ground path pays at the garden wall, but the direct ray from 2.5 or 6 m to a 1 m target goes through that wall too | say the garden wall does not favour either path; drop "21.8 dB down" as help against the ground
+P3.6.10 | WRONG | reran lynx_far_radio.py and read radio.md: wall over person is 88 dB (2.8 m antenna), 66 dB from 6 m; written 89 dB | 88 dB (2.8 m), 66 dB (6 m)
+P5.5.8 | TOO STRONG | read guess_things.py and the 14:31 row: 0.113 is a no-radar guess of doors, above zero; the door-per-room rule was never tried together with radar walls | "without radar the rule finds about 0.11 of doors; with found walls not tested"
+P2.5.6 | TOO STRONG | read DECISIONS.md: 84 dB is linear crossed channel, smooth flat walls, 1 m only; odd/even bounce order is a circular-handedness question, which DECISIONS treats separately (VV loss) | say not shown from 20 m and that the 84 dB is not the handedness test
+P10.10.16 | RIGHT | opened DECISIONS.md (signed entries) and done.txt (ticked items); later commits take ticks back |
+P8.10.19 | RIGHT | resummed hardware.md: 1,645; 916 plus AED 805; 816 plus one pole; not-priced list matches |
+P6.11.9 | RIGHT | TEAM.md: touching the house is ruled out (hex) |
+P9.5.19 | RIGHT | TEAM.md rules out contact; the electrode-spacing range is textbook physics, not in that file |
+P5.2.6 | TOO STRONG | mole_things and stairs_doors give handle -17 to -22.5 dB (match); "radar sees shut" is not shown: hardware.md says open or shut cannot be told apart, and no door score exists | "radar cannot read locked; open or shut not shown either"
+P8.4.13 | RIGHT | reran ant_materials.py: marble 30 mm loss 1.0 to 3.4 dB, echo -3.0 to -8.3 dB |
+P8.10.20 | RIGHT | hardware.md tests 2 to 6: stop lines present, 10 cm and second wall not seen |
+P10.4.2 | RIGHT | reran crow_stats.py: 299, 473, 1950 |
+P9.3.10 | RIGHT | reran seal_senses.py part 5: talking 60 to 15 dB outside (45 one way), twice is 90 |
+P4.11.1 | RIGHT | reran claude_far_sums.py: 44 dB, 19 dB through garden wall, 1 microwatt |
+P6.4.1 | RIGHT | bat far_rows.out: 3.2 dB from 22 m, 24.1 dB from 1 m |
+P1.4.6 | RIGHT | reran fox_far_three.py on the aimed pole files: 0 of 369 and 0 of 237, strips at 2.49 and 1.82 m |
+P8.4.15 | RIGHT | reran ant_materials.py: foam 200 mm 0.2 dB, echo -29 dB |
+P9.7.7 | TOO STRONG | walkers.md: 6.5 dB matches; the 30 dB per inner wall is from G501 levels saved before the edge repairs at near distances; at 25 mW the far sums leave margin behind one wall, so "does not open inner rooms" is not shown for 20 m | "not shown that walking opens inner rooms from 20 m"
+P6.4.11 | RIGHT | reran bat_small.py: 1167 dB, skin depth 7.4 um |
+P1.6.5 | RIGHT | read claude_p1_window.py: front/back score only x walls, east/west only y walls, so 2 looks per wall (geometry) |
+P1.9.11 | RIGHT | own sum sqrt(2 lam R) at 3.2 GHz: 2.03 m at 22 m, 2.49 m at 33 m |
+P5.3.10 | RIGHT | read stairs_doors.txt: -22, -26.5, -17 dB vs wall; 15, 20, 10 dB under the leaf (from near, ratios only get worse for small parts at range) |
+P2.2.4 | NOT ANSWERED | named otter source gives wet soil, not pool; ant_small.py gives pool -2.0 dB; the direct path to the ground floor crosses the same garden wall (21.8 dB), so the wall does not make the pool echo small against it | compare pool path with direct path at 20 m; name ant_small.py
+P5.9.11 | RIGHT | reran bat_small.py: 10.0 and 21.1 dBsm |
+P2.9.19 | RIGHT | copy_check.txt: west pole 2.49 m median -39 dB (front pole -54); no screen is a setup decision |
+P5.4.11 | TOO STRONG | stairs_doors and mole_things levels match (steel, glass louder; wood 2 to 7 dB weaker), but computed with antennas 1 m from the wall only; at 22 m the wall patch is 2 m, wider than a 0.9 m leaf | mark as not computed for 20 m
+P1.9.15 | RIGHT | otter_yard_out.txt: 0.7, 4.4, 17.6 dB; own sum at 2 mm gives 0.70 dB |
+P3.3.11 | RIGHT | own sum: 2.1 deg, 1.27 m, 0.63 m, 6 cm (lam 9.4 cm, R 27 m) |
+P8.4.3 | RIGHT | reran ant_materials.py: foam 200 mm eps 1.1 loses 0.2 dB |
+P9.8.7 | RIGHT | TEAM.md: touching the house excluded |
+P8.1.7 | RIGHT | reran ant_small.py: 0.0 to 1.58 dB, 4.39 dB, 0.40 dB |
+P10.7.3 | RIGHT | jobs.py 12.5 and 5.2 GB, COLAB guide T4 15 GB, inbox shows T4 'clew', handover names L4 22.5; sum 17.7 over 15 if run together |
+P1.1.5 | TOO STRONG | fox_materials.py prints no corner figure; 8 to 10 dB only fits own reasoning; "only straight-back echo" clashes with P1.2.1 (side wall end face, -8 dB) | name a source with the corner sum and drop "only"
+P9.4.16 | RIGHT | read parts of arXiv 2104.13807: needs a relay surface, passive light also possible; a shut house shows no such surface (own reasoning) |
+P11.1.11 | RIGHT | extracted the NIJ pdf: printed page 13 says vendor or experienced-user training and practice in the environment of use |
+P3.9.3 | RIGHT | extracted TDRA V5.0 tables: 100 mW EN 300 328, 100 mW 24.05-24.25 EN 300 440, 500 mW 10.5 GHz; the block remark is not from this source |
+P3.3.17 | WRONG | people.md 3.6: the 1 mm / one third result is from a made-up house that used no edges; "older edges" belongs to the still-house files. Written "simulated, older edges" | "simulated, made-up house, no edges"
+P11.6.5 | RIGHT | fetched policemag (current device cannot tell if people are armed; a larger one might see firearms); app/live.html shows no people |
+P1.3.13 | RIGHT | reran fox_materials.py: 1.2 and 0.2 dB; loaded villa.py G502: 4 ducts (fox_counts.py itself skips ducts) |

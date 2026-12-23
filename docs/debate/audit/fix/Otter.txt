@@ -1,0 +1,41 @@
+P1.10.19 | TOO STRONG | NIGHT.md 04:26 and claude_g503_count.txt: 0.18/0.73 is from the older faulty scan, the 0.18 is no proof of the wall (strict count 0.00/1.00); named sources do not hold the numbers | say "older scan", cite claude_g503_count.txt
+
+P2.3.16 | TOO STRONG | redid the sum: -0.25 m holds for a 2.5 m antenna only; from 8 m rows +0.08 m and 10 m rows +0.53 m, which is inside | say the dish reads in front only from low antennas
+
+P2.6.14 | TOO STRONG | read the named scripts: no curtain in them, and P2.6.4 says a curtain behind the antennas would still cut rear copies at 20 m; an array would also lower copies that enter by the back lobe | rule out only for copies from the same direction
+
+P2.5.7 | TOO STRONG | read otter_far_rows.py and output: garden copy holds by geometry, but no line about direction of arrival; direction still rejects things behind (P2.9.6, front to back) | say: direction does not help against the garden-wall copy; it can help against echoes from behind
+
+P2.6.8 | WRONG | grep: DECISIONS.md has no touching rule | written source docs/debate/DECISIONS.md; right source docs/debate/DECISIONS_FOR_HEX.md item 3 (also agents/BRIEF.md)
+
+P2.4.9 | TOO STRONG | own sum: 3.3 to 14.8 m right; 4 MHz ends only that band, things about 60 to 71 m away still fold in (script checks no farther folds) | add: things beyond 37.47 m can still fold in with 4 MHz
+
+P1.10.10 | TOO STRONG | DECISIONS.md: 0.00 at 1 m, 0.84 at 5 cm; its amendment says 0.84 uses the true plan to pick the drawing limit | add "best case, limit chosen with the true plan, one villa ground floor"
+
+P2.5.14 | NOT ANSWERED | read otter_far_rows.py and output: nothing about a screen at 20 m; "geometry" does not show that; the same output has copies from behind that a screen would change | say what a screen would do to the behind copies, or that leaving it out is a choice
+
+P2.2.2 | WRONG | otter_yard output: smooth limit 23/12/8 mm at 1.6/3.2/4.8 GHz | written "under 1 cm is far below 8 to 23 mm"; right: up to 10 mm is above 8 mm at 4.8 GHz (straight on); flat-ground conclusion holds only by the low grazing angle from 20 m
+
+P2.5.15 | TOO STRONG | otter output: +9 dB wet, 21.8 dB wall; no level against noise or clutter computed, so "no usable flag" is not shown (a 9 dB change is still a change) | say weaker than dry open ground; flag not evaluated
+
+P2.2.12 | WRONG | otter_far_rows_out [ADD] and own sum 5.8+10log(.01/22.09)-21.8 | written -50 dB, right -49 dB (open -28, 0.14 m hold)
+
+P2.6.20 | TOO STRONG | reread otter_far_rows output and code: 23 and 54 cm match; the 21.8 dB is what the ground path pays at the garden wall, but the direct ray from 2.5 or 6 m to a 1 m target goes through that wall too | say the garden wall does not favour either path; drop "21.8 dB down" as help against the ground
+
+P2.5.6 | TOO STRONG | read DECISIONS.md: 84 dB is linear crossed channel, smooth flat walls, 1 m only; odd/even bounce order is a circular-handedness question, which DECISIONS treats separately (VV loss) | say not shown from 20 m and that the 84 dB is not the handedness test
+
+P2.2.4 | NOT ANSWERED | named otter source gives wet soil, not pool; ant_small.py gives pool -2.0 dB; the direct path to the ground floor crosses the same garden wall (21.8 dB), so the wall does not make the pool echo small against it | compare pool path with direct path at 20 m; name ant_small.py
+
+P2.5.18 | TOO STRONG | reran claude_p1_shield.py: back path -27 to -47 dB, front same; antennas 1.83 m from the wall only, and the beam changed too | "at 1.8 m, one side"; not shown for 20 m
+
+P2.6.6 | TOO STRONG | DECISIONS.md: 0.84 at 20 % wrong at contact, but its line 71 says the drawing limit was chosen with the true plan (best case) | add "best case, limit chosen with the true plan"
+
+P2.6.13 | TOO STRONG | DECISIONS.md: no gain in a 1 m scan because VV loses at four bounces; it says "dead as an explanation here, open as a tool"; no 20 m run | say "no gain at 1 m; not tested at 20 m"
+
+P2.6.18 | WRONG | searched DECISIONS.md for coded, pulse, delay: nothing on coded pulses | written source is DECISIONS.md; it does not hold the claim. The claim itself holds by linearity; name a real source
+
+P2.3.14 | TOO STRONG | 19_field-ops.md has solid metal, roller shutters and steel gates, no garage door; "everything behind it" is not seen only from that side | "not seen through the door; other sides may see behind it"
+
+P2.3.19 | TOO STRONG | otter_far_rows.py and output have no set-back line; only 0.14 m for things at the wall foot, ledges read up to 0.67 m | compute a set back, or cite the line used
+
+P2.5.3 | TOO STRONG | Own sum, path by the wall top (22.49 m to house, garden 2.49, wall 1.96): depth 2.49 m at 2.3 m height, 2.50 at 2.8, 2.62 at 4.5, 2.82 at 6.0. Source "geometry" has no calculation; far_copy_out.txt does not settle the drone. | "From the pole rows (2.3 to 2.8 m) the depth moves about 1 cm; a drone at 4.5 to 6 m may read it 0.1 to 0.3 m deeper (calculated)."

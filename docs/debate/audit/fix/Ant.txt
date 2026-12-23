@@ -1,0 +1,14 @@
+P8.4.26 | WRONG | redid Fresnel: at 4-10 deg grazing (the 20 m ground bounce) sand is only 0.4-1.2 dB under paving in H and 2-7 dB STRONGER in V; 11.4/4.8 dB are straight-down values | written "sand yard gives a weaker ground bounce, about 7 dB"; right: 7 dB holds only straight down
+
+P8.1.12 | TOO STRONG | read the source line: 22 dB matches, two places on G501 back, measured before the 20 m order | evidence is near-range only; repeat on a 20 m scan
+
+P8.2.9 | WRONG | read the Twelfth fault and walk.py short_bounces: written that 2 mm offsets bring the echo back; the repair is the path-piece limit cut from 1 cm to 0.1 mm AND the offsets (2 mm pieces would still be dropped at 1 cm) | add "limit lowered from 1 cm to 0.1 mm"
+
+P8.2.6 | WRONG | simulation_realism line 209: 2.77 and 2.78 dB are how much too weak the library was BEFORE the repair and the hand-computed shortfall, not an after-fix match | written "after the fix a metal rim matches the hand value (2.77 against 2.78 dB)"; right "before the fix the rim was 2.77 dB too weak, as the hand detour predicts (2.78 dB)"
+
+P7.10.14 | TOO STRONG | TEAM.md states the rule only; it cannot show that no run opened them; "until practice villas pass" is a plan | say "rule: stay closed"
+
+P8.2.19 | TOO STRONG | read both scripts: scan_check.py does not test edge_fix, seams or ray_share (only proof_scan_check.py does), so "all repair marks" is not so | say which marks scan_check.py skips, or add them
+
+P8.4.29 | NOT ANSWERED | reran ant_small.py: -2.0 dB matches; nothing says what the pool does to the map or what we do about it | trace or calculate the pool's false echoes
+

@@ -1,0 +1,1 @@
+P9.3.19 | TOO STRONG | seal_sums.py: 35 dB wall at 50 Hz by mass law, 70 dB in and out. Solid block only; the same items file (P9.2.15) has a closed 4 mm pane at only 34 dB under at 125 Hz, so "ruled out" does not cover a house with windows. | Say "ruled out through blank block only"; windows open.

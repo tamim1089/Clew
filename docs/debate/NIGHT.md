@@ -178,3 +178,13 @@ Bee: true plan ranks 1st of 201 on G502 west from 20 m (made-up rivals, practice
 - 04:38 Second audit started: the other 599 ticked rows on 15 sheets (docs/debate/audit/make_sheets.py, seed 20261224), 15 fresh helpers. Every row that isn't RIGHT loses its tick, then its owner fixes it.
 - 04:39 P6.8.6 checked on Europe PMC (abstract of PMC10832729): 132 beats a minute, SD 19, 16 healthy cats at home. Our row is right.
 - 04:39 docs/debate/audit/apply.py: reads the 15 result files, takes ticks off, writes one fix list per owner. The morning page now states the audit result.
+
+- 04:44 Drone finding (Crane, checked by my own sum): the false echo of the garden wall lies 2.50 m behind it from the poles, 2.62 m from 4.5 m height, 2.81 m from 6 m. At 6 m it falls outside the strip we blank (within 0.25 m of 2.50 m). On the old drone scan it is -50 dB, too weak to be drawn; with aimed rays unknown.
+- 04:44 Scan marks: the two aimed G502 scans had edges on, 80 % of rays aimed through, path lists full, table 134 million slots, two traces per window. Not saved in the files; claude_far_card.py now saves them. First pole scans and the drone scan carry no marks.
+- 04:44 Randomness: noise of the size two traces differ by (-38 dB under the face, 5 draws) moves G502 west to 0.33 to 0.36 shown, 0.22 to 0.25 wrong; front 0.30 to 0.33 and 0.21 to 0.23. At -34 dB: west 0.30 to 0.36 and 0.22 to 0.28, front 0.32 to 0.34 and 0.21 to 0.24. So about a third holds. Even noise is a stand-in; a real second trace was never made.
+- 04:44 Second audit, 14 of 15 sheets: 404 of 559 right, 41 wrong, 92 too strong, 20 not answered, 2 can't tell. 474 ticks left. Fix lists sent to 14 owners, due 05:15; then fresh auditors look at every changed row.
+- 04:45 Second audit complete, 15 of 15 sheets: 599 rows in: {'RIGHT': 427, 'WRONG': 45, 'NOT ANSWERED': 21, 'TOO STRONG': 104, "CAN'T TELL": 2} | not in yet: 0 | unreadable verdicts: []
+- 04:47 All owners but Ant and Lynx fixed their audit rows. Changed rows are on blind sheets R01 to R05 with five fresh auditors; recheck.py tick gives the tick back only if the text is still the one on the sheet.
+- 04:47 I checked 6 random rows the auditors called right (P1.4.1, P9.2.2, P10.3.11, P6.9.7, P4.11.1, P1.4.16) by own sums and reruns: 6 of 6 hold.
+- 04:52 Third look (blind, 6 sheets, 93 changed rows): 54 right and ticked again, 39 not; 6 reworded ticks came off. Owners and I fixed those 39 a last time; 23 that still claim an answer are on sheet R07, the rest are test, hardware or hex.
+- 04:52 Raw scans (data/ 8.5 GB, results/neon 0.45 GB) exist only on this laptop. Asked as question 18. 64 waiting rows had no question; all 254 have one now (19 questions).

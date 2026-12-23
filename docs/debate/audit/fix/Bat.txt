@@ -1,0 +1,20 @@
+P6.1.11 | WRONG | FAR.md: two units "moving round the villa"; bat_far_two.py only assumes both on the street front | written "both units are on the street front (mission fact)"; right: units may go round, so reopen or justify by neighbours/link geometry
+
+P6.1.2 | WRONG | read the paper text: mm values match, no dB figure in it; own sum in far_two.out | written "typically about 20 dB weaker"; right: 20 dB only for the strongest heart (0.5 mm), 34 dB at 0.1 mm, against 5 mm breathing
+
+P5.9.18 | WRONG | reran things_physics.py: 5 and 23 cm arithmetic holds, but the same run says nothing passes the mattress (-117 dB per face), so its back wall has no delay to read | wall behind a mattress is not seen with this material; keep only the sofa 5 cm (or check the mattress conductivity 0.3 S/m)
+
+P6.3.11 | TOO STRONG | batch1.out: -25.0 dB at 0.42 Hz, wide search -0.8 dB; "we search 0.12 to 0.90 Hz" is not built (frozen rule still 0.20 to 0.33) | write "we should search 0.12 to 0.90 Hz"
+
+P5.9.1 | TOO STRONG | reran things_physics.py: fridge 10.3, washer 12.2, chair 10.0 dB are best rows at a 1 m stand (chair 1.9 at another row); mole_far_rows at 27 m gives metal mirror 0.6 m from +5 to -9 dB | say "from 1 m, best row; not shown for 20 m"
+
+P6.2.4 | WRONG | read the PDF, table 1: standing holding breath IS detected through 10 cm concrete and cinder block, not through 20 cm only; stand-off 6 m | written "through concrete walls ... not seen", right "through 20 cm concrete not seen (seen through 10 cm and cinder block), at 6 m"
+
+P5.10.4 | TOO STRONG | reran bat_far_two.py; "neighbours stand there" is from the simulated scene, no order of hex found; helpers.md lists open 20 m sides on G501, G503, G504; drones not considered | "no through line while both units are on the front"; open sides and drones untested
+
+P5.11.16 | NOT ANSWERED | read doors_and_furniture.md; 0.5, 0.113, 0.864 match, but chance is missing next to other scores there (e.g. 15 of 25 marks, 0.66 of boxes) | put chance next to each score or reopen
+
+P6.1.7 | TOO STRONG | fetched Lincoln Lab paper: walking seen through 10/20 cm concrete at 1 W, radar 6 m from the wall | say 6 m stand-off; no 20 m evidence
+
+P6.2.20 | NOT ANSWERED | reran bat_far_rows.py and read wolf near.out: 0.32/1.45 dB, 64/79 % match | only says which cleanup not to use; whether two close people are told apart is untested (closest test pair 4.2 m)
+

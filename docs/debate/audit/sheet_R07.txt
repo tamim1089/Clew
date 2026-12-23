@@ -1,0 +1,116 @@
+# Sheet R07: 23 rows
+
+## P10.2.17
+Problem: Small number of doors
+Answer (solved): Few open doors in the practice villas: inner doors drawn open are 5 in G501, 2 in G502, 8 in G503, 6 in G504 and 1 in G505, on the ground floor only in G501, G503 and G504 (simulator plans). The practice set has 720 doorways.
+Source named: evidence: sim/lab/crow_doors.py, docs/debate/agents/crow/doors.txt, docs/research/one-side/test_protocol_99.md
+
+## P1.1.1
+Problem: Mirror echo from a wall face parallel to our path
+Answer (solved): 20 m: from spread alone, an inner face at 5 m depth rises about 14 dB against the outer wall (9 to 19 dB for 2 to 12 m). From a 10 m drone, with tile-like ground outside, the two inner floor corners are under the facade corner by 6 to 23 dB (V) or 14 to 36 (H) on a tile floor, and from 5 dB above to 16 under (V) or 18 to 39 under (H) on carpet (calculated).
+Source named: sim/lab/fox_highsums.py (calculated); sim/lab/claude_far_sums.py
+
+## P2.6.6
+Problem: Antenna pressed to the wall
+Answer (ruled out): Antennas on the wall are forbidden by hex, although in simulation antennas 5 cm from the wall gave 84 % of walls at 20 % wrong (best case: one villa, ground floor, drawing limit chosen with the true plan).
+Source named: docs/debate/DECISIONS.md
+
+## P11.10.16
+Problem: What each of them shows today (names above are from memory, check them)
+Answer (solved): Two NIJ papers, a 2012 market survey of makers' claims and a 2014 test: Range-R gives a distance, Xaver 100 movement and range, Xaver 400 a blob view. Not in those papers: Xaver 1000 shows sitting, standing or lying (Army Recognition, 2022), Detex Pro count, place and movement (Police Magazine), both untested claims.
+Source named: https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf ; https://www.ojp.gov/pdffiles1/nij/grants/245944.pdf ; https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2022/eurosatory-2022-camero-tech-launches-xaver-1000-new-generation-of-3d-see-through-walls-systems ; https://www.policemag.com/technology/article/15541542/first-look-seeing-through-walls
+
+## P5.2.6
+Problem: Shut and locked
+Answer (ruled out): A lock bolt is smaller than the handle, whose echo is already 17 to 23 dB under block wall in the 1 m setup (calculated). From 20 m the gap only grows, because a small thing's echo falls faster with distance than a flat wall's. So the radar cannot read locked.
+Source named: docs/debate/agents/mole/mole_things.txt
+
+## P10.2.6
+Problem: Wrong share at 50 % quoted as success
+Answer (solved): It happened once: a shown share of 0.42 came with half of the drawn metres wrong (G502 west side). Guard, a rule to apply and not yet in force everywhere: print the wrong share beside every shown share (simulated).
+Source named: evidence: docs/handover/parts/walls_ground_floor.md
+
+## P3.6.10
+Problem: Foldable reflector
+Answer (ruled out): 20 m: a reflector behind the antenna does not help with the loudest echoes, which come from the front: the garden wall is 88 dB over a person 5 m inside from a 2.8 m antenna, and from 6 m the house face is 66 dB over (calculated).
+Source named: evidence: docs/debate/agents/lynx/radio.md, sim/lab/lynx_far_radio.py
+
+## P8.4.26
+Problem: Sand
+Answer (solved): 20 m: at 4 to 10 degrees grazing, very dry sand reflects 0.5 to 1.3 dB less than the damp ground in our scans in horizontal polarisation and 2 to 7 dB more in vertical; against concrete paving the gap is under 2 dB. Straight down sand is 11.4 dB under a mirror (calculated, 2.44 GHz, ITU values).
+Source named: ITU-R P.2040-3 table 3 values as in sim/lab/ant_materials.py; Fresnel reflection, ground taken as medium ground (permittivity 15 at 1 GHz), recalculated after the audit
+
+## P4.2.2
+Problem: Delay in each inner wall
+Answer (solved): Each 10 cm inner block adds 8.7 cm: total delay is 17, 26 and 35 cm behind zero, one and two inner walls. After the focusing removes 15.3 cm and the rule draws 15 cm nearer, about -13, -4 and +5 cm are left, all inside the 20 cm hit window (calculated, even slab).
+Source named: evidence: docs/debate/agents/lynx/results.txt, sim/lab/neon_hood_reconstruct.py, sim/lab/claude_wall_rule.py, sim/lab/crane_far_score.py
+
+## P1.1.9
+Problem: Echo from reinforcement in columns
+Answer (solved): 20 m: one 16 mm bar is about -34 to -35 dB against a flat face at one antenna place and -21.5 dB focused over a 12 m walk (calculated). Inside 20 cm concrete at 3.2 GHz, 1 percent steel loses 0.6 dB less than plain concrete and 2 percent loses 2.1 dB more (measured by others).
+Source named: sim/lab/fox_geometry.py, docs/debate/agents/fox/geometry_out.txt; NIST IR 6055
+
+## P10.6.11
+Problem: Limits
+Answer (solved): Limits to state: simulated only, one villa type, 10 cm inner walls. The wall pass is from 1 m, ground floor front to back walls only, garden removed; side walls failed. From 20 m the rule failed on the one other house, and upstairs in the practice house it showed 17 % of walls from the west and none from the street.
+Source named: evidence: sim/lab/claude_wall_rule.py; docs/debate/claude_wall_rule_G501_G505.txt; README.md
+
+## P4.2.1
+Problem: Delay in the outer wall
+Answer (solved): The drawn hollow block outer wall delays more than the 15.3 cm the focusing removes: the whole echo chain leaves 10.5 cm too deep, against 12.0 cm read in simulated images, so about 1.5 cm is unexplained (simulated, 1.0 m, G502). The wall rules then draw 15 cm nearer.
+Source named: evidence: docs/debate/agents/otter/otter_delay_out.txt, docs/debate/agents/otter/real_yard.md, docs/debate/agents/ant/wall_delay.md
+
+## P10.3.7
+Problem: Shuffled places
+Answer (solved): 20 m: on the aimed G502 lines, giving each lane's depths to another lane drops shown from 0.57 to 0.31 (west) and 0.48 to 0.24 (front) (simulated, practice house, 4 repair marks missing). Not settled on G503: its front scan has no repair marks.
+Source named: evidence: sim/lab/crow_far_ctrl.py, docs/debate/agents/crow/far_ctrl.txt
+
+## P1.10.10
+Problem: Does contact with the wall change it
+Answer (ruled out): Yes, contact changes it: antennas 5 cm from the wall gave 84 % of G502 inner walls at 20 % wrong (simulated, one villa, drawing limit chosen with the true plan, doorways forgiven), but hex forbids contact; from 20 m the same villa shows 35 % west and 30 % front at 21 and 23 % wrong (simulated, one side each).
+Source named: docs/debate/DECISIONS.md; docs/debate/NIGHT.md
+
+## P4.7.5
+Problem: Parapet
+Answer (solved): A parapet stands above the 7 m roof, and a straight ray from our antennas to an upper wall crosses the facade at 5.5 m or lower even from a 10 m row, so it does not cross the parapet (calculated). Only its edge can echo.
+Source named: sim/lab/crane_geom.py (docs/debate/agents/crane/geom.txt)
+
+## P4.2.6
+Problem: Hollow block taken as solid
+Answer (solved): Taking block as solid concrete moves depth 8.4 cm only for the even-slab stand-in (3.5 against 5.24, 20 cm). The drawn hollow block delays 21.4 to 25.8 cm and solid concrete 25.8 cm, so there the mistake can be near 0 or differ (calculated and simulated).
+Source named: evidence: docs/debate/agents/lynx/results.txt, docs/debate/agents/otter/real_yard.md
+
+## P2.4.9
+Problem: Echo beyond 18.74 m that folds back
+Answer (solved): 20 m: 8 MHz tones repeat every 18.74 m, so from the east (house 15 m deep, face at 22.1 m) anything 3.3 to 18.3 m from the radar lands inside the house, from front or west 3.1 to 14.5 and 3.8 to 18.8 m; 4 MHz (37.47 m) ends that near band, but things about 60 to 75 m away can still fold in (calculated).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt); 22.1 + 37.47 to 37.1 + 37.47 m
+
+## P1.1.3
+Problem: Corner echo where wall meets floor
+Answer (solved): 20 m: wall meeting floor sends the wave back with two reflections. Against one face seen square on, with a tile or concrete floor, it is about 1 to 5 dB weaker from a 2.3 to 2.8 m pole, and from an 8 to 10 m drone about 2 dB (H) or 16 to 24 dB (V) weaker (calculated, reflection factors only, same area).
+Source named: sim/lab/fox_corner_far.py, docs/debate/agents/fox/corner_far_out.txt
+
+## P3.9.7
+Problem: Averaging while walking
+Answer (ruled out): Ruled out for breathing while the radar moves: the echoes alone correct movement only up to about 1 mm, not from 2 mm (simulated, made-up house, not at 20 m). Walls are not ruled out: strength only kept 0.70 at 10 cm from 1.0 m on one scan; from 20 m not tested.
+Source named: evidence: docs/handover/parts/people.md, docs/debate/agents/lynx/hand_held.md
+
+## P2.6.20
+Problem: Antenna height where the ground cancels
+Answer (ruled out): 20 m: the ground path is 23 cm longer from 2.5 m and 54 cm from 6 m, so no one height cancels it across the band (calculated). From 2.5 m the garden wall dims the direct ray to a 1 m target too; from 6 m the direct ray to a target about 5 m inside clears it (2.3 m at the wall, needs about 2.7 m or more inside) and its ground path does not; to a target at the face the direct ray is blocked too.
+Source named: docs/debate/agents/otter/otter_far_rows_out.txt; 6 - 5 x 20 / 27.08
+
+## P5.11.15
+Problem: Balance of open and shut
+Answer (solved): Open and shut are each scored against solid wall on their own (0.5 is a coin toss), so 9 open against 23 shut are not mixed. The open ranges are narrower than the shut ones (v1 0.65 to 0.75 against 0.49 to 0.84, v2 0.63 to 0.81 against 0.58 to 0.86), but open doorways come from only two villas, G503 and G504, so a narrow open range says little (simulated). These scans were made from about 2 m from the house, not the 20 m stand.
+Source named: evidence: results/neon/signal_doors_log.md
+
+## P2.10.17
+Problem: Moved wall control
+Answer (solved): 20 m: the moved wall control is run and is not zero everywhere: with walls moved 2.5 m, rule C at -32 dB on the aimed G502 scans shows 0 percent on the front (0.0 of 23.7 m) and 6 percent on the west (2.1 of 36.9 m) (simulated).
+Source named: docs/debate/agents/crane/auto/raw_hollow_G502_front_far20_pole_aim.rank3.txt; docs/debate/agents/crane/auto/raw_hollow_G502_west_far20_pole_aim.rank3.txt
+
+## P10.2.10
+Problem: Long lines that hit by chance
+Answer (solved): Old close-range training labels (G501 to G505) were mostly chance hits: 1725 pieces lie within 0.20 m of a true wall, 1704 within 0.20 m of walls moved 2.5 m. On the aimed 20 m G502 lines, moved walls score 0.00 to 0.01 (simulated).
+Source named: evidence: docs/handover/START_HERE.md, sim/lab/crow_far_ctrl.py, docs/debate/agents/crow/far_ctrl.txt

@@ -1,0 +1,24 @@
+P4.7.13 | TOO STRONG | crane_upper.py is 1 m geometry; no square-on echo holds, but from 20 m a 6 m antenna's ray to 1 m height enters the facade at about 2 m, under the slab | drop "the slab lies between"; corner and edge echoes not ruled out
+
+P4.5.9 | TOO STRONG | read crane_join.py, runs.txt: 0.76 to 0.48 matches, but on 1.0 m scans | say 1.0 m, or rerun on the 20 m scans
+
+P4.6.1 | NOT ANSWERED | own sum: answers ground under the antenna, not ground echo at the wall foot; for G502 front (21.8 m) it lands 0.8 to 0.3 m in front, not 1.5 to 1.0 | treat the ground to wall-foot echo at the house face
+
+P4.6.20 | TOO STRONG | read villa doors: front 1.1 m (+0.6 = 1.7), west none; blindness is assumed from the plan, no 20 m scan shows it; east also has a 0.9 m door | say "from the plan, not checked on a far scan"
+
+P4.8.16 | TOO STRONG | read the named sources: doorway and end work is from the near setup, no 20 m scan shows these places are never heard; hatching is a plan | say "not checked from 20 m; we should hatch them"
+
+P4.7.5 | WRONG | grep crane_upper.py and upper_sums.txt: no parapet in either; own geometry agrees with the claim | source written upper_sums/crane_upper, right: no script, own geometry
+
+P4.4.17 | TOO STRONG | walls.md numbers match; it is one house, 1 to 2 GHz, sending through from the far side, not the 20 m stand | say ruled out only for counting walls by sending through G502
+
+P4.4.18 | TOO STRONG | numbers match walls_ground_floor.md 3.9, but senders were at the plot (cross6.py), not 20 m, and there is no 20 m run | say "from the plot wall, not run from 20 m"
+
+P4.8.6 | TOO STRONG | 1.0 to 1.5 m is the assumption CORRIDOR in villa_real.py (marked A), not a finding about real houses | say "in our generator, assumed"
+
+P4.5.12 | TOO STRONG | runs.txt has 0.76 to 0.48, but with antennas 1.0 m from the house only; the label check is a proposal | say "at 1 m, not rerun at 20 m; check not built"
+
+P4.5.14 | TOO STRONG | judge.txt: G502 true 0.15, false 0.01, matches; tested only on near-house scans, "closed" says nothing about 20 m | add "near-house geometry only"
+
+P4.6.15 | TOO STRONG | crane sides.txt: 2 of 9 upper walls over a lower wall; one made-up villa with no structural design cannot say which real walls carry the floor | keep the 2 of 9, drop the load-bearing conclusion
+

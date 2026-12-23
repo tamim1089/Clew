@@ -1,0 +1,7 @@
+P6.11.18 | NOT ANSWERED | TEAM.md only rules out touching by us; officers knocking while radar watches from 20 m is neither tested nor ruled out | hex question or test
+
+P6.10.19 | TOO STRONG | read people.md 3.6: hovering closed for the breathing method only | strength-only walls stand 10 cm shake (P3.9.7) and walkers need no mm; hovering drone for upstairs is open, not ruled out
+
+P6.12.16 | TOO STRONG | people.md line 127 (power, made-up house, near scans); nothing for a radar at 20 m | say "from 1 m" and "a third of the power"
+
+P6.7.12 | WRONG | Read people.md line 130. Written: with a shaken radar the shoe "made at most 3 of up to 112 false marks". Source: the shoe "did not make the false marks (at most 3 of up to 112 were near it)". The test is also an older short-range one, not the 20 m stand. | "With a shaken radar the shoe made no false marks of its own; at most 3 of up to 112 were near it (simulated, older version, not from 20 m)."

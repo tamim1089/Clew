@@ -1070,3 +1070,234 @@
 2026-12-23 04:38:08 -P1.8.7 | redone for 20 m by Fox: now test, second check: ok
 2026-12-23 04:38:08 -P10.5.15 | redone for 20 m by Gecko: now test, second check: ok
 2026-12-23 04:38:08 -P10.5.16 | redone for 20 m by Gecko: now test, second check: ok
+2026-12-23 04:42:52 -P1.3.8 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:52 -P1.8.11 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:52 -P2.8.14 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:52 -P10.10.18 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:52 -P3.6.7 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:52 -P1.8.4 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:52 -P5.3.17 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:52 -P1.1.3 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:52 -P5.1.16 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:52 -P4.7.13 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:52 -P11.3.15 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:52 -P10.6.10 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:52 -P1.8.6 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:52 -P5.7.28 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P2.8.8 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P8.4.26 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P6.1.11 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P10.7.17 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P5.4.8 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P2.3.16 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P10.8.1 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P1.6.14 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P5.9.18 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P1.8.14 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P2.6.14 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P10.9.6 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P1.7.1 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P8.2.9 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P11.3.6 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P2.5.7 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P6.3.11 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P4.6.1 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P10.2.10 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P1.1.15 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P2.6.8 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P10.5.7 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P4.6.20 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:53 -P2.4.9 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P4.8.16 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P8.2.6 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P11.10.16 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P10.2.17 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P10.5.17 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P1.10.10 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P2.5.14 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P6.11.18 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P9.3.7 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P10.2.9 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P11.2.3 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P11.6.11 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P3.4.18 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P5.9.1 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P11.3.12 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P7.3.18 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P10.8.20 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P3.3.7 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P2.2.2 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P3.7.7 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P1.2.13 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P3.5.3 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P5.3.7 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P2.7.18 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:54 -P2.5.15 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P7.10.14 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P2.8.18 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P6.2.4 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P2.2.12 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P1.3.7 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P11.2.1 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P1.8.18 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P3.7.17 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P4.7.5 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P10.5.12 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P2.9.7 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P2.6.20 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P3.6.10 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P5.5.8 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P2.5.6 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P5.2.6 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P9.7.7 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P2.2.4 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P5.4.11 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P1.1.5 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P3.3.17 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:55 -P10.9.17 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P5.3.16 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P4.4.17 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P1.1.4 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P4.2.1 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P1.6.4 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P1.2.8 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P5.10.4 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P9.6.8 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P3.1.4 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P2.5.18 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P9.10.25 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P2.8.5 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P9.2.1 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P2.6.6 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P3.2.1 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P5.3.4 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P4.4.18 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P4.8.6 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P10.2.6 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P10.8.2 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P3.4.20 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P11.2.10 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P5.11.16 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:56 -P9.10.18 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P9.2.6 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P2.7.5 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P10.6.11 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P8.2.19 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P11.7.6 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P1.7.9 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P9.8.20 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P4.5.12 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P4.5.14 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P4.6.15 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P1.3.11 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P8.4.29 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P2.6.13 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P5.4.12 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P11.3.5 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P5.7.4 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P11.6.3 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P2.3.14 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P2.10.17 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P1.2.2 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P2.3.19 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P6.12.16 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P10.5.10 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:42:57 -P11.6.4 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:25 -P11.2.7 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:25 -P7.7.16 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:25 -P1.10.19 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:25 -P10.3.5 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:25 -P10.10.15 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:25 -P1.4.12 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:25 -P2.8.12 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:54 -P11.5.3 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:54 -P4.5.9 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:54 -P6.1.2 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:54 -P8.1.12 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:54 -P8.8.13 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:54 -P3.6.17 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:54 -P1.8.13 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:54 -P11.9.11 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:54 -P3.6.19 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:54 -P4.2.6 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:55 -P10.1.11 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:43:55 -P1.1.1 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:45:11 -P2.6.18 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:45:11 -P9.3.16 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:45:11 -P4.11.8 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:45:11 -P9.8.1 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:45:11 -P5.3.9 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:45:11 -P6.1.7 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:45:11 -P5.4.18 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:45:11 -P11.2.8 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:45:11 -P1.1.17 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:45:11 -P6.2.20 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:45:11 -P9.3.19 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:45:11 -P2.8.13 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:45:11 -P1.8.12 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:45:12 -P3.9.7 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:45:12 -P6.10.19 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:45:12 -P11.7.10 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:45:12 -P3.2.10 | second audit: does not hold as written, see docs/debate/audit
+2026-12-23 04:46:24 -P10.5.20 | set to test by its owner after the audit
+2026-12-23 04:46:24 -P11.2.4 | set to test by its owner after the audit
+2026-12-23 04:50:03 -P10.3.7 | third look: does not hold as written, see docs/debate/audit
+2026-12-23 04:50:03 -P2.9.19 | third look: does not hold as written, see docs/debate/audit
+2026-12-23 04:50:03 -P6.3.10 | third look: does not hold as written, see docs/debate/audit
+2026-12-23 04:50:03 -P6.3.12 | third look: does not hold as written, see docs/debate/audit
+2026-12-23 04:50:03 -P5.11.15 | third look: does not hold as written, see docs/debate/audit
+2026-12-23 04:50:03 -P4.2.2 | third look: does not hold as written, see docs/debate/audit
+2026-12-23 04:50:03 P1.6.7 | solved by Fox, confirmed at 20 m by a second helper: 20 m: for a 20 m walk at 27 m one side holds about 465 modes by formula and about 510 to 680 in the 2D point model (thresholds -10 to -40 dB), against about 1290 near (calculated).
+2026-12-23 04:50:03 P1.3.11 | solved by Fox, confirmed at 20 m by a second helper: G502 inner walls are block: a 20 cm hollow one costs about 30 dB there and back at 3 to 5 GHz and 23 at 1 to 2 GHz (modelled from measurements by others), a 10 cm one 7 to 18 dB (calculated). At 1 mic
+2026-12-23 04:50:03 P1.4.10 | solved by Fox, confirmed at 20 m by a second helper: 20 m: window frames sit at the facade's own depth, so they stripe the outer wall line and not the rooms; a 5 cm metal bar is about 24 to 25 dB under a flat 1 x 3 m wall at one antenna place, and about
+2026-12-23 04:50:03 P1.3.8 | solved by Fox, confirmed at 20 m by a second helper: A coated window is a bad way in: ten low-e windows average 23.6 dB (V) and 26.3 dB (H) one way, worst about 50 dB, at 0.4 to 2.7 GHz (Zhekov 2018, measured by others, read by others); 3 GHz itself is
+2026-12-23 04:50:03 P5.3.16 | solved by Mole, confirmed at 20 m by a second helper: A solid 40 mm wood leaf takes about 2 dB there and back (hollow 0.8), and a steel leaf takes all of it (calculated). Our simulator's door material takes more and is not a real wood.
+2026-12-23 04:50:03 P4.6.1 | solved by Crane, confirmed at 20 m by a second helper: 20 m: the wall-foot ground corner reads 0.12 to 0.18 m behind the house face, inside the face's own echo where no line is drawn; ground straight below the antenna folds to 0.3 to 1.5 m in front of it
+2026-12-23 04:50:03 P10.10.15 | solved by Gecko, confirmed at 20 m by a second helper: Choices only hex can make are listed apart in DECISIONS_FOR_HEX.md, and TEAM.md gives them their own answer kind; START_HERE section 9 lists house plans, three PDFs and uncommitted work.
+2026-12-23 04:50:03 P9.3.16 | ruled out by Seal, confirmed at 20 m by a second helper: Impact echo measures thickness by striking and touching the wall, and contact with the house is ruled out
+2026-12-23 04:50:03 P1.6.14 | solved by Fox, confirmed at 20 m by a second helper: Position error of 5 mm costs 2.0 dB of coherent gain, 1 cm 7.8 dB, 2 cm nearly all (calculated at 3.2 GHz). Keep positions within 5 mm or autofocus.
+2026-12-23 04:50:03 P5.2.19 | solved by Mole, confirmed at 20 m by a second helper: A solid metal shutter passes nothing (calculated); slats and gaps were not calculated. We would mark that window as blocked (not built) and scan from another side.
+2026-12-23 04:50:03 P10.5.10 | solved by Gecko, confirmed at 20 m by a second helper: The latest wall work, after the simulator repairs, used G501 to G505; earlier wall rules also used G41 to G54, G101 to G120 and 37 old villas. The final test needs 40 unseen villas, and 300 to bound f
+2026-12-23 04:50:03 P10.3.11 | solved by Crow, confirmed at 20 m by a second helper: 20 m: the same number of marks at random depths shows 0.02 to 0.04 of walls with 0.94 to 0.95 wrong on three sides, against the rule's 0.44 to 0.60 shown (simulated, ground walls, 1000 draws). The sto
+2026-12-23 04:50:03 P9.6.8 | ruled out by Crow, confirmed at 20 m by a second helper: 20 m: a unit set on the roof rests on the house, which is touching it (0 contact allowed); upstairs views must come from a pole, mast or drone.
+2026-12-23 04:50:03 P1.3.7 | solved by Fox, confirmed at 20 m by a second helper: Full mesh with 12 mm holes costs 9 dB one way, 25 mm 3 dB, 50 mm under 1 dB (calculated).
+2026-12-23 04:50:03 P5.1.16 | solved by Mole, confirmed at 20 m by a second helper: A thin cloth curtain echoes about 17 dB under block wall and lets nearly all through (calculated), so it reads as an open doorway. We should write 'opening', never 'door open', when nothing else shows
+2026-12-23 04:50:03 P10.7.17 | solved by Gecko, confirmed at 20 m by a second helper: A watcher asks the card every minute and downloads the files of each finished job, and refuses when laptop disk is under 1.2 GB. Jobs missing from its file table are not fetched.
+2026-12-23 04:50:03 P5.3.4 | ruled out by Mole, confirmed at 20 m by a second helper: 20 m: a 5 cm wood frame strip echoes 22 dB under block wall at 27 m (calculated, no noise). We do not expect to use it as a mark.
+2026-12-23 04:50:03 P9.2.6 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: a radar that passes every 4 to 12 s gives 0.08 to 0.25 looks a second, under the 0.4 to 1.0 needed to read a breathing rate (calculated; pass time and breathing rate assumed)
+2026-12-23 04:50:03 P11.5.3 | solved by Heron, confirmed at 20 m by a second helper: 20 m: app/live.html has one button (show the street unit only, or add the side unit), one fold of explanations, and drag to turn or tap for age; none is a radar setting.
+2026-12-23 04:50:04 P11.7.10 | solved by Heron, confirmed at 20 m by a second helper: 20 m: at 390 px wide the headline, both floors, the one button, the map, all six key entries and the fold are whole when the page is scrolled to its end (screenshot, headless Chrome, simulated data; n
+2026-12-23 04:50:04 P10.1.11 | solved by Crow, confirmed at 20 m by a second helper: 20 m: the wall scorer counts a wall shown within 0.20 m and a line wrong with no wall within 0.30 m; 0.25 m is only in the written protocol. People count within 1 m (near runs). A change after a resul
+2026-12-23 04:50:04 P10.2.15 | solved by Crow, confirmed at 20 m by a second helper: Truth leaked before: known wall thickness entered the imager, and a ceiling rule scored 1.000, and still 0.999 with the walls moved. Guard: the moved-wall control and no truth inputs.
+2026-12-23 04:50:04 P10.3.3 | solved by Crow, confirmed at 20 m by a second helper: 20 m: the stored wall lines mirrored show 0.00, 0.01 and 0.00 of that side's ground walls, against 0.60, 0.50 and 0.44 unmirrored (G502 west, G502 front, G503 front; simulated; G502 was used to set th
+2026-12-23 04:50:04 P1.7.1 | solved by Fox, confirmed at 20 m by a second helper: 20 m: noise only, far outer wall behind 0, 1, 2 and 3 inner walls has 55, 35, 15 and -5 dB over noise at 1 microwatt, giving a depth sigma of 0.03, 0.33, 3.3 and 33 mm from sigma = c/(4 pi 0.92 GHz sq
+2026-12-23 04:50:04 P10.10.18 | solved by Gecko, confirmed at 20 m by a second helper: The open test list exists as a queue with states new, ready, testing, worked, failed, dropped.
+2026-12-23 04:50:04 P10.8.1 | solved by Gecko, confirmed at 20 m by a second helper: slot.sh pins each calculation to one of 3 shared cores at low priority, with about 6 GB of memory and a 90 s default stop that SLOT_S can raise. Programs started outside it are not pinned.
+2026-12-23 04:50:04 P1.7.9 | solved by Fox, confirmed at 20 m by a second helper: 20 m: more power helps walls against noise: from a 10 m drone, V, the floor corner behind a second wall is 12 dB over noise on tile and 20 on carpet at 1 microwatt, and 25 mW adds 44 dB (calculated).
+2026-12-23 04:50:04 P10.6.10 | solved by Gecko, confirmed at 20 m by a second helper: Failures to print: in two of four villas nothing was drawn, the house plan test once dropped 200 of 201 rivals by a bug, and the ghost wall script lists 8 false marks on two test houses, 6 on G501 and
+2026-12-23 04:50:04 P9.8.20 | ruled out by Crow, confirmed at 20 m by a second helper: 20 m: walking or changing pole height does not move the garden wall copy from the garden depth (geometry). On the aimed scan it reads -28.7 dB west at 2.49 m and -27.4 dB front at 1.82 m, over the -32
+2026-12-23 04:50:04 P5.3.9 | solved by Mole, confirmed at 20 m by a second helper: 20 m: a flat 4 cm table edge is 37 to 38 dB under block wall and a standing 5 cm wood door edge 22 dB under (calculated, focused, no noise).
+2026-12-23 04:50:04 P7.7.16 | solved by Bee, confirmed at 20 m by a second helper: General rule, not this house: the cheap depth score costs 0.5 to 0.8 ms a plan on one laptop core (measured), so 100,000 plans take 50 to 80 s, about 1 minute (calculated).
+2026-12-23 04:50:04 P2.3.14 | solved by Otter, confirmed at 20 m by a second helper: A steel garage door is not seen through (sheet metal passes over 95 dB less, calculated), so what is behind it is not seen through the door; other sides may see behind it.
+2026-12-23 04:50:04 P2.2.12 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a wet 2 cm hose echoes about -28 dB open and -49 dB through the garden wall, 0.14 m behind the face (calculated).
+2026-12-23 04:50:04 P2.2.2 | solved by Otter, confirmed at 20 m by a second helper: 20 m: joints up to 10 mm are above the straight on roughness limit of 8 mm at 4.8 GHz, but from 2.3 to 2.8 m poles the ray meets ground 20 m out at 8 degrees or less, where the limit is over 50 mm, so
+2026-12-23 04:50:04 P2.6.8 | ruled out by Otter, confirmed at 20 m by a second helper: A gel or rubber lip against the wall still touches the house, and hex ruled out touching the house.
+2026-12-23 04:50:04 P3.2.10 | ruled out by Raven, confirmed at 20 m by a second helper: 20 m: no antenna height from 1.2 to 6 m cancels the ground for targets 0.5 m and higher: the extra ground path is at least 5 cm at 25 m, so its phase turns at least 184 degrees from 1.6 to 4.8 GHz and
+2026-12-23 04:50:04 P5.9.18 | solved by Bat, confirmed at 20 m by a second helper: The wall behind a sofa looks about 5 cm deeper (two 0.1 m faces, eps 1.6, calculated). That is about our 4.7 cm cell, so a weak cue. Behind a mattress the same model lets nothing through (117 dB per f
+2026-12-23 04:50:04 P3.4.20 | solved by Raven, confirmed at 20 m by a second helper: Subtraction needs positions to about 1.3 mm for 15 dB and 0.75 mm for 20 dB at 3.2 GHz (calculated). Average removal is looser: at 3 mm it kept 0.79 of walls at 20 percent wrong when a screen had firs
+2026-12-23 04:50:04 P5.9.20 | solved by Bat, confirmed at 20 m by a second helper: A 40 cm box of clothes returns -22 dB of a mirror and costs 2.7 dB each way, 5.4 dB there and back (calculated, eps 1.3 assumed): a faint echo, and what stands behind it is 5.4 dB weaker.
+2026-12-23 04:50:04 P2.6.18 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: a pulse or time gate that is quiet at the delay of the garden wall copy is quiet for a real wall at that delay too, because the echo adds linearly; a coded pulse cannot tell them apart (geometry
+2026-12-23 04:50:04 P3.3.7 | ruled out by Raven, confirmed at 20 m by a second helper: 20 m: there is no ceiling or facade to hang a rail or cable on from outside the garden wall; the walks in the 20 m scans are 12.4 m (west) and 15.6 m (front).
+2026-12-23 04:50:04 P1.10.19 | solved by Otter, confirmed at 20 m by a second helper: 20 m: first attack: the frozen rule failed on the unseen G503 front, 0.18 shown and 0.73 wrong on the older scan, and that 0.18 is no proof of the wall (the line runs in 0.89 of lanes without it, 0.70
+2026-12-23 04:50:04 P2.7.5 | ruled out by Raven, confirmed at 20 m by a second helper: 20 m: a screen at the antennas cannot block the garden-wall copy, which comes from the front, and that copy is unsolved (-28 dB, middle lane, west, simulated). Subtracting a pass with and without woul
+2026-12-23 04:50:04 P2.7.18 | ruled out by Raven, confirmed at 20 m by a second helper: 20 m: cancelling the face echo in hardware adds no receiver range: at 22 m it arrives at about -63 dBm, while the sender's own leak is -7 to -47 dBm for 15 to 55 dB antenna isolation, 16 to 56 dB stro
+2026-12-23 04:50:04 P3.3.14 | ruled out by Raven, confirmed at 20 m by a second helper: 20 m: a second distance leaves the garden-wall copy at the same depth behind the face, because that depth is the garden's (calculated; no second distance was scanned). Its level, -28 dB in the middle
+2026-12-23 04:50:04 P2.3.19 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a wall set back s metres reads s plus at most 0.15 m for heights within 2.5 m of the antenna, for s of 0 to 3 m (calculated); it still has to come from a seen outline.
+2026-12-23 04:50:04 P3.1.4 | ruled out by Raven, confirmed at 20 m by a second helper: Contact with the house wall is ruled out by the owner; for reference, antennas 5 cm from the wall gave 84 percent of walls at 20 percent wrong on G502 ground floor, the best case with the true plan pi
+2026-12-23 04:50:04 P6.1.2 | ruled out by Bat, confirmed at 20 m by a second helper: Heartbeat moves 0.01 to 0.5 mm against 1 to 12 mm for breathing (quoted by the paper). Against 5 mm breathing that is 20 dB weaker at 0.5 mm and 34 dB at 0.1 mm (20 log of the ratio, calculated). Even
+2026-12-23 04:50:04 P8.2.6 | solved by Ant, confirmed at 20 m by a second helper: The wrong edge distance made some edge echoes about 6 dB too weak. Before the repair a metal rim was 2.77 dB too weak in the library, as the detour worked by hand predicts (2.78 dB); sim/s_fix.py repa
+2026-12-23 04:50:04 P3.7.7 | ruled out by Lynx, confirmed at 20 m by a second helper: A unit thrown onto the roof touches the house, and contact is ruled out.
+2026-12-23 04:50:04 P8.2.9 | solved by Ant, confirmed at 20 m by a second helper: Equal antenna heights get the ground echo back with two changes together: the shortest path piece kept is cut from 1 cm to 0.1 mm, and the trace puts senders 2 mm lower and receivers 2 mm higher (simu
+2026-12-23 04:50:04 P3.6.19 | solved by Lynx, confirmed at 20 m by a second helper: USD 48.99 each (opened) plus 29 shipping for the Sevskiy AN220207, 27 x 21 cm, 8 to 11 dBi above 1.5 GHz. A fixed 5 degree, 0.5 dB error per antenna pair keeps walls shown at 0.36 west and 0.30 front
+2026-12-23 04:50:04 P7.10.14 | solved by Ant, confirmed at 20 m by a second helper: Rule: G401 to G440 stay closed (TEAM.md).
+2026-12-23 04:50:04 P8.2.19 | solved by Ant, confirmed at 20 m by a second helper: sim/lab/proof_scan_check.py reads all repair marks of a scan; sim/lab/scan_check.py checks the echoes and most marks but skips edge_fix, seams and ray_share (code read).

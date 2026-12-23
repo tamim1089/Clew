@@ -1,0 +1,40 @@
+P1.4.15 | RIGHT | reran fox_far_rows.py: -56, -62, -66 dB for 1, 0.3, 0.1 m2 behind the outer wall | -
+P1.6.8 | RIGHT | reran fox_geometry.py: 1860 modes, share 0.45 | -
+P1.1.16 | RIGHT | reran fox_geometry.py: 12.8 dB (10 cm), 17.5 dB (thick), spread 1.2 dB | -
+P1.4.16 | RIGHT | reran fox_far_rows.py: wall -103 dBm, noise -186 dBm, 83 dB; third wall 15 dB, person behind a wall under noise | -
+P1.3.8 | WRONG | hard_numbers.json coated_glass note and fox_materials.py rerun: 23.6/26.3/50 dB and plain glass 2.4-2.8 dB hold, but the same note gives a measured low-e window at 6.75 GHz (NYU, 29.7 dB co, 15.4 dB cross) | written "3 GHz and above is not measured"; right "3 GHz itself not measured; 6.75 GHz: 29.7 dB (15.4 cross)"
+P2.7.3 | RIGHT | read raven_far_p2.py; copy depth equals garden depth by path sum, G502 1.82/2.49/2.08/3.54 m; things behind move 2x step | -
+P2.7.19 | RIGHT | same geometry: copy off a parallel garden wall stays at garden depth for any stand-off | -
+P11.9.13 | RIGHT | TEAM.md lists touching the house as ruled out by hex | -
+P9.6.10 | RIGHT | TEAM.md: touching the house ruled out; a sticker is stuck on it | -
+P2.6.19 | RIGHT | c/2df = 18.74 and 37.47 m; matches otter_yard_out.txt | -
+P1.3.19 | RIGHT | own sum: 20 cm, er 2.5-5: extra depth 11.6-24.7 cm, shift at 45 deg 7.1-9.4 cm | -
+P9.4.6 | RIGHT | opened the FLIR page: glass reflects, no view through a window | -
+P1.8.11 | NOT ANSWERED | claude_far_card.py is only the scan runner and says nothing on the first inner wall or the 6 to 9 m; far_aim_rerun_out.txt shows the first front wall (5.55 m) at median -35 dB, over -32 dB in 48% | reopen; give a 20 m depth with its evidence
+P11.1.13 | RIGHT | raw.sha256 exists; keys of the G503 npz: H_hollow, tx, rx, freqs, side, dist, fb_db, rays, elapsed_s; no operator, date or version | -
+P1.7.11 | RIGHT | DECISIONS.md P1: 0.84 at 20% wrong, 0.82 at 1% doorways forgiven, at 5 cm | - (its amendment: limit chosen with the true plan, best case)
+P2.8.14 | TOO STRONG | walls_ground_floor.md 3.10: -48.6, -41.5, 3.6 dB match, but from the near scans made before the 20 m stand | label "tried from 1 m only"
+P10.10.18 | WRONG | read test_queue.py STATES and queue.json | written "idea, ready, testing, worked, failed, dropped"; right "new, ready, testing, worked, failed, dropped"
+P10.2.8 | RIGHT | walls_ground_floor.md 3.3: 0.651, 3.7 of 55.4 m, one shared garden depth | -
+P4.8.18 | RIGHT | crane_sides.py and sides.txt: 2 of 9 upper walls over a lower wall, so 7 of 9; app/villa.html writes "Upper floor not scanned" | -
+P10.4.5 | RIGHT | boot.txt: 0.76/0.72, 0.87/0.86, 0.92, 0.95 match | -
+P5.9.19 | RIGHT | reran bat_slabs.py: -0.6 dB echo, -23.3 dB both ways | -
+P3.6.7 | CAN'T TELL | done.txt only repeats the claim; otter_yard_out.txt gives 46 deg at 4.8 GHz but no level; found no script for -2 dB (array factor alone gives 0 dB) | name the script and element pattern; 4 at 8.75 cm span 26 cm end to end
+P1.8.4 | TOO STRONG | reran fox_counts.py: west one window 0.4 m2, east none and one 0.9 m door; "equal from both sides" is DECISIONS P1, from near scans only | label as near-scan finding; not shown for 20 m
+P1.7.14 | RIGHT | reran fox_far_nine.py on aimed west and front: 0.35/0.06 and 0.30/0.00 | -
+P8.2.16 | RIGHT | plan_library.py uses west, east, back, boom maps; loaded all 20 for G501-G505: all have short_bounces=1, edge_mix=2, s_fix | -
+P2.8.6 | RIGHT | FAR.md: radar 20 m outside the garden wall, nobody inside it to hold a curtain | -
+P9.2.12 | RIGHT | reran seal_senses.py: 2.3 h; stripe 0.000-0.005 K against 0.05 K noise | -
+P6.11.8 | RIGHT | people.md 3.6: hover 5 to 50 mm against about 1 mm removable; TEAM.md no touching | -
+P4.5.20 | RIGHT | crane_join.py uses fmax, which gives the same result in any order | -
+P5.9.10 | RIGHT | doors_and_furniture.md item 3: faces under 0.3 to 0.7 m too strong; mirror geometry | -
+P6.4.18 | RIGHT | far_block1.out: 46 dB over at 8.3 m; 4 MHz folds 0.4 to 15.4 m behind, -10 to 20 dB | -
+P5.3.17 | TOO STRONG | fire code 3.6.3: 13 mm confirmed; mole_things.py's 18 to 37 dB is at 2 m depth with low rows, used with no 20 m figure | say "from about 1 m; not redone for 20 m"
+P1.1.3 | WRONG | simulation_realism line 6: Dogaru 2010 compares a ray tracer with an exact wave solver, nothing measured; 8-10 dB matches fox_materials | written "(measured by others)"; right "(calculated by others against an exact solver, on their tracer)"
+P5.1.16 | TOO STRONG | mole_things.txt: -23 dB, 17 dB under block holds; no "opening" label found in app/villa.html | "we should write opening", as a plan
+P4.2.18 | RIGHT | lynx/results.txt: 8.7 cm per inner wall; 9 cm at 5 m for 1 deg = 1.7-1.8 cm/m | -
+P1.6.6 | RIGHT | own sum: 10 log 2 = 3 dB per doubling for a still scene; claude_P1.md does not contain the claim | replace the named source
+P4.7.13 | TOO STRONG | crane_upper.py is 1 m geometry; no square-on echo holds, but from 20 m a 6 m antenna's ray to 1 m height enters the facade at about 2 m, under the slab | drop "the slab lies between"; corner and edge echoes not ruled out
+P4.3.6 | RIGHT | crane_far_score.py and crane_controls.py: u = 0.5 to length-0.5 | -
+P1.9.12 | RIGHT | far_aim_rerun_out.txt: west -25, -28, -24; front -35, -28, -47; level is against the face (otter_far_walls.py) | -
+P1.3.6 | RIGHT | reran fox_materials.py: 95.4 dB; simulation_realism line 572 section: block inserts are polystyrene, no foil named | -

@@ -1,0 +1,16 @@
+P10.3.11 | RIGHT | reran crow_far_ctrl.py: 0.02/0.03/0.04 shown, 0.94-0.95 wrong, rule 0.60/0.50/0.44; checked npz keys | note: the G503 front pole scan has no repair marks either, not only G502; say so
+P9.6.8 | RIGHT | TEAM.md lists touching the house as ruled out (hex); FAR.md setup is men or drones at 20 m; a unit on the roof touches the house | -
+P1.3.7 | RIGHT | reran fox_materials.py: mesh 8.9 / 2.7 / 0.8 dB one way at 12 / 25 / 50 mm | note: band means; 50 mm is 1.5 dB at 1.6-2.4 GHz
+P5.1.16 | RIGHT | curtain line in mole_things.txt; redid sum: -23.5 dB against block -6.9 is 17 dB; plan is marked not built | -
+P10.7.17 | RIGHT | read watch.py: 60 s loop, fetches files of jobs ended rc=0, holds them under 1.2 GB free, only names in FILES | note: it is not running now
+P5.3.4 | RIGHT | reran mole_far_rows.py (27 m): wood strip -21.9 dB against block wall | -
+P9.2.6 | RIGHT | reran seal_sums.py: 0.08 to 0.25 looks a second against 0.4 to 1.0 | note: covers breathing only, not imaging with that radar
+P11.5.3 | RIGHT | read app/live.html: one switch button, one fold, drag turns, tap gives age | note: a second button (Close) appears in the tap panel
+P11.7.10 | RIGHT | viewed live_view_20m_390.png (newer than live.html): headline, two floors, button, map, six keys, fold all whole | -
+P5.2.6 | TOO STRONG | mole_things.txt handle -17.2 to -22.5 dB is from the 1 m setup (face at 2.0 m depth, inner wall there), not 20 m; mole_far_rows.py has no handle row | say the figure is from 1 m, or compute the handle at 27 m
+P10.1.11 | RIGHT | crane_far_c.py uses 0.20 shown and 0.30 wrong; protocol says 0.25; people.md says within 1 m | note: neon_score_dihedral.py also scores walls at 0.25, so "only in the written protocol" holds for the far scorer only
+P4.7.5 | WRONG | reran crane_geom.py: the ray crosses the face at 5.14 m from an 8 m row and 5.50 m from a 10 m row; still under the 7 m roof | written "5.1 m or lower even from a 10 m row", right "5.5 m or lower even from a 10 m row"
+P10.2.15 | RIGHT | audit 14 B006 (known wall thickness in imager); walls_ground_floor.md line 48 (1.000, moved 0.999) | -
+P10.3.3 | RIGHT | reran crow_far_ctrl.py: mirrored 0.00/0.01/0.00 against 0.60/0.50/0.44 | note: the G503 front pole scan has no repair marks either
+P1.7.1 | RIGHT | reran fox_far_rows.py: 55/35/15/-5 dB; redid sigma: 0.033/0.33/3.3/33 mm | -
+P10.10.18 | RIGHT | read test_queue.py (six states) and queue.json (8 tests) | -

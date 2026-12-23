@@ -1,0 +1,40 @@
+P1.1.19 | RIGHT | reran fox_geometry.py: mirror point at -22.1 m; on a straight line image and receiver share the depth |
+P1.3.5 | RIGHT | reran fox_materials.py: 3 cm marble loss 2.0 dB (1.0 to 3.0), echo -5.1 dB, 10 cm brick -8.6 dB |
+P9.4.9 | RIGHT | fetched FLIR page: a thermal camera cannot see past window glass | the page does not name the 8 to 14 micrometre band
+P5.4.3 | RIGHT | reran mole_far_rows.py: 1.2 m +4.5 +5.8 -2.9 -8.8 dB, 0.6 m +3.6 +5.0 -1.6 -8.9 dB |
+P5.4.8 | TOO STRONG | reran things_physics.py: fridge 9.3 to 10.3 dB, but at 2 m depth from the 1 m stand only; searched app/ for a mark behind a fridge | say 1 m stand, no 20 m number; "that stretch is marked unseen" is not built for furniture as far as found
+P2.3.16 | TOO STRONG | redid the sum: -0.25 m holds for a 2.5 m antenna only; from 8 m rows +0.08 m and 10 m rows +0.53 m, which is inside | say the dish reads in front only from low antennas
+P11.5.16 | RIGHT | read villa.html and live.html: button min-height 44px; WCAG 2.5.5 is 44 by 44 | only height is set in the CSS, add min-width 44px to be sure
+P3.8.1 | RIGHT | lynx/results.txt lines 46 to 53: 35.0, 25.1, 15.5, 6.3 and 14.6, 8.1, 6.3, 6.0 dB |
+P7.1.19 | RIGHT | counted plans.csv: 5 yes, 11 no, 13 not countable; 5 of 16 |
+P5.9.7 | RIGHT | reran bat_slabs.py: echo -35.1 dB, 0.1 dB both ways; block face -6.9 dB, gap 28 dB |
+P7.2.1 | RIGHT | fetched the paper: own entry in the 1974 plan, own entrance from the foyer in the 2000 plan |
+P8.8.1 | RIGHT | simulator_and_realism.md line 137: plain wall 0.1 dB, corner 0.3 to 0.8 dB | same line also lists 4.7 and 10 dB failures for window front and box corner
+P9.10.5 | RIGHT | TEAM.md: "Ruled out: touching the house (hex)" | spiders and pickups are not named there
+P10.8.1 | WRONG | read slot.sh: written "runs a calculation on 3 cores"; the script pins each calculation to ONE of 3 shared cores (taskset -c $c); 6 GB and 90 s hold | "on one of 3 shared cores" (the script's own comment says 2 GB, ulimit gives about 6 GB)
+P6.9.8 | RIGHT | read people_v4_sum.py and people_v4_sumscore.py: top total per empty floor, one limit above the highest | it is per floor, and one limit shared by all houses
+P5.11.12 | RIGHT | 293 pieces is in doors_and_furniture.md; counted villa.py G502 ground pieces (no doors, ducts, units, gates, car): 18 | the named file does not contain the 18
+P1.6.14 | WRONG | reran fox_sums.py: written 1.9 dB for 5 mm, script and formula give 2.0 dB (1.95); 7.8 and 31 dB hold | 5 mm costs 2.0 dB
+P2.6.11 | RIGHT | redid beam formula in otter_far_rows.py: 3.9 and 9.0 degrees, 0.8 dB at 20 degrees tilt | angles are for the 2.5 m antenna
+P5.9.18 | WRONG | reran things_physics.py: 5 and 23 cm arithmetic holds, but the same run says nothing passes the mattress (-117 dB per face), so its back wall has no delay to read | wall behind a mattress is not seen with this material; keep only the sofa 5 cm (or check the mattress conductivity 0.3 S/m)
+P11.10.19 | RIGHT | fetched NIJ 240729: FCC certification needed; no plans to have Xaver 800 certified |
+P10.9.18 | RIGHT | README line 46 gives 29, 26, 33, 21 percent; picture file exists |
+P8.9.17 | RIGHT | simulator_and_realism.md line 102: 12.5, 5.2, 2.6 GB, 22.5 GB card, both errors |
+P1.8.14 | TOO STRONG | reran claude_p1_window.py: east walls -37 and -38 dB, but outside echo at the same depth is -45 to -28 dB, no flipped-coordinate control was run, and these are 1 m scans from before the repairs | ruled out needs a flipped control on a sound scan
+P1.6.3 | RIGHT | reran fox_geometry.py and redid lambda R / 2 span: 63 and 23 cm |
+P6.12.11 | RIGHT | own binomial sum: 299, 473, 773; budget.out agrees |
+P5.5.14 | RIGHT | fetched the fire code: 915 mm door width, riser 100 to 180 mm, tread 280 mm | the stair numbers are from the exit stair table
+P2.6.14 | TOO STRONG | read the named scripts: no curtain in them, and P2.6.4 says a curtain behind the antennas would still cut rear copies at 20 m; an array would also lower copies that enter by the back lobe | rule out only for copies from the same direction
+P10.9.6 | TOO STRONG | START_HERE section 4 says long messages, partial numbers, hardly any picture; it shows no hidden failure and does not hold the guard | call the guard a proposed rule
+P1.4.8 | RIGHT | reran fox_geometry.py: 41 to 56 m fold to 0.1 to 15.1 m depth, and 3.4 to 18.4 m |
+P1.7.1 | NOT ANSWERED | checked sigma formula (right); reran claude_p1_noise.py: it gives dB per wall from 1 m scans, the row gives no value for any wall position | put SNR and sigma per wall from the 20 m stand
+P8.2.9 | WRONG | read the Twelfth fault and walk.py short_bounces: written that 2 mm offsets bring the echo back; the repair is the path-piece limit cut from 1 cm to 0.1 mm AND the offsets (2 mm pieces would still be dropped at 1 cm) | add "limit lowered from 1 cm to 0.1 mm"
+P11.3.6 | WRONG | reran gecko_far.py: 0.19 is 25 mW through the garden wall (gain -5), but 0.03 is gain -26, which is 1 microwatt WITHOUT the garden wall loss | 0.03 at 1 microwatt over the wall; through the wall was not run (lower); echoes are 1 m scans before the edge repair
+P2.6.1 | RIGHT | reran otter script output: car 3 m -15 to -35 dB, garden wall copy independent of front to back |
+P11.8.11 | RIGHT | fetched GCAA page: operator certificate does not allow flying, operational permission is a second step | per-activity permission is stated for red zones
+P11.1.6 | RIGHT | fetched NIJ 245746: "extremely limited in spatial details" |
+P9.3.14 | RIGHT | fetched arXiv 1507.01479: 4.3 cm wooden door, still persons at 6 and 8 ft, marginal signal |
+P5.6.5 | RIGHT | reran mole_far_more.py: +2.0, +0.8, +1.2 dB |
+P11.10.2 | RIGHT | fetched NIJ 245944: 93 (still 90), 47 (still 41) percent, about USD 47,500 |
+P10.4.8 | RIGHT | test_protocol_99.md: one script scores once, under 99 is not reached, retry needs 40 new villas |
+P9.3.9 | RIGHT | TEAM.md: touching the house ruled out by hex; knocking a pipe is touching | alerting people is own reasoning, not in TEAM.md

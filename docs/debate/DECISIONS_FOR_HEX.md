@@ -1,4 +1,4 @@
-# 17 decisions that would settle 189 open problems
+# 19 decisions that would settle 254 open problems
 
 For hex, night of 22 to 23 December 2026. A short yes, no or number is enough. What I suggest stands under each one. Numbers are simulated or calculated unless it says otherwise.
 
@@ -10,19 +10,19 @@ My suggestion: Yes. It is the cheapest way to learn whether the rule works on a 
 
 My suggestion: No. You asked for a live picture, and a drawing can be old. If you say yes, it would be a separate dashed layer marked 'from the drawing, not checked'.
 
-Settles 52 rows.
+Settles 84 rows.
 
 **3. You ruled out touching the house. May police tools still go inside (a throw camera, a robot, a dog with a camera, a unit through the letter slot)?**
 
 My suggestion: No for the first version. Pictures from tools the police already use may be shown next to ours later.
 
-Settles 14 rows.
+Settles 12 rows.
 
 **4. Upstairs: a drone or a pole?**
 
-My suggestion: Keep both until the permit is clear. From 20 m a low pole showed 17 % of the upstairs walls and a drone 27 % (simulated, practice house, west side), but the radio rule we read seems to bar radar on aircraft.
+My suggestion: Keep both until the permit is clear. From 20 m a low pole showed 17 % of the upstairs walls and a drone 27 % in an older scan (simulated, practice house, west side), but the radio rule we read seems to bar radar on aircraft.
 
-Settles 9 rows.
+Settles 8 rows.
 
 **5. How many minutes does an officer have before going in, with how many people and radars?**
 
@@ -34,13 +34,13 @@ Settles 12 rows.
 
 My suggestion: No for the first version. It is a legal question and none of it gives rooms.
 
-Settles 18 rows.
+Settles 19 rows.
 
 **7. May the officers make people inside move (a noise, a phone call, a loudspeaker) while the radar listens?**
 
 My suggestion: Leave it to the officer in charge, with a button that says 'listen now'. It finds people who sit still, and it gives the team away.
 
-Settles 4 rows.
+Settles 5 rows.
 
 **8. X-rays, gamma and neutrons: drop them?**
 
@@ -70,7 +70,7 @@ Settles 8 rows.
 
 My suggestion: Yes, in their own colour and with who said it. Never mixed with radar marks. Child witnesses stay off it.
 
-Settles 13 rows.
+Settles 12 rows.
 
 **13. Do you need basements?**
 
@@ -88,7 +88,7 @@ Settles 12 rows.
 
 My suggestion: You or the university. The question for the radio office is ready in docs/hardware.md, under 'Asking for the permit'.
 
-Settles 19 rows.
+Settles 22 rows.
 
 **16. First real test: is there a block house with a garden wall that we may use for a day, with the owner's written yes?**
 
@@ -96,7 +96,19 @@ My suggestion: Start looking now, buy nothing yet. The first kit is about USD 1,
 
 Settles 5 rows.
 
-**17. Shall the two AIs swap builder and attacker?**
+**17. Can you find four people who have never seen the screen, half an hour each, best two of them officers?**
+
+My suggestion: Yes, any day before the first field test. They look at the picture and answer the questions on our reading sheet. We only watch and write down what they get wrong.
+
+Settles 27 rows.
+
+**18. Can you plug a USB disk into the laptop (16 GB or more)?**
+
+My suggestion: Yes. The raw scans, about 9 GB, exist only on this laptop. Code and notes are on GitHub. The laptop is also nearly full, so old scans could move to that disk.
+
+Settles 1 rows.
+
+**19. Shall the two AIs swap builder and attacker?**
 
 My suggestion: Yes, after each problem.
 

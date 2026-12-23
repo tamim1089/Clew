@@ -1,0 +1,17 @@
+P1.6.7 | RIGHT | reran fox_dof_far.py (512/580/632/681), matched fox_geometry output 465 far, 1288 near | 
+P1.3.11 | RIGHT | A_hardware line 48 gives 23/30 dB; reran fox_materials and fox_far_rows (-25 dB at 1 uW, 19 dB at 25 mW behind two inner walls); G502 inner walls are 10 cm, so the 20 dB a wall used is in range | optional: at 1 uW one inner wall already gives -5 dB; the 19 dB assumes 10 cm walls, not 20 cm
+P1.4.10 | RIGHT | matched geometry_out (25.1 and 24.1 dB, -13.5 dB focused) and read fox_focus_narrow.py | 
+P10.2.17 | WRONG | reran crow_doors.py, then the same count on G501: 17 inner doors, 5 open, 2 on the ground floor; 720 doorways matches protocol | written: ground-floor open doors only in G503 and G504; right: G501 (a practice villa, left out) has 5 open, 2 on the ground floor, so G501, G503, G504
+P1.3.8 | RIGHT | matched hard_numbers.json note (23.6, 26.3, 50, 29.7, 15.4) and the research notes; reran fox_materials (6 mm glass 2.4 dB) | 
+P5.3.16 | RIGHT | layers_out: 2.0, 0.8, steel all; ant wood leaf 0.7-1.4 dB one way agrees; villa.py door_wood is custom, 3.8 dB both ways per face in physics_out | 
+P4.6.1 | RIGHT | read crane_geom.py, matched geom.txt: corner 0.12-0.18 m behind face, ground below 0.26-1.46 m in front | 
+P10.10.15 | RIGHT | opened DECISIONS_FOR_HEX.md, TEAM.md answer kinds, START_HERE section 9 | 
+P10.2.6 | TOO STRONG | walls_ground_floor.md has 0.42 at 0.50 wrong (west side of G502); it holds no guard for every shown figure, and DECISIONS_FOR_HEX item 4 gives 17 % and 27 % upstairs with no wrong share | say the guard is a rule to apply, not one in force; add wrong shares to item 4
+P9.3.16 | RIGHT | impact echo needs a strike on the wall; TEAM.md lists touching the house as out, DECISIONS_FOR_HEX item 3 says the same | 
+P1.6.14 | RIGHT | reran fox_sums.py: -2.0, -7.8, -31.2 dB | note: given as dB of coherent gain, not as bits
+P10.6.11 | WRONG | read claude_wall_rule.py, its G501/G505 result and README; README scores upstairs from 20 m on G502 | written: upstairs is unscored; right: from 20 m it is scored, 17 % of upstairs wall places drawn from the west, 0 % from the street (unscored only for the 1 m pass)
+P5.2.19 | RIGHT | materials_output: 1 mm steel sheet 300 dB (nothing passes); slats not there, as the answer says; mark is labelled not built | 
+P11.10.16 | WRONG | downloaded all four sources and searched the text; device claims found | written: NIJ tests of 2012 and 2014; right: the 2012 report (240729) is a market survey of maker-reported abilities, only the 2014 report is a test
+P10.5.10 | RIGHT | matched walls_ground_floor.md (G41-G54, G101-G120, 37 villas, G501-G505) and test_protocol_99.md (40, 300, 7.2 %) | 
+P1.1.1 | WRONG | reran fox_highsums.py and recomputed: its carpet comparison puts the outside facade corner on carpet too | written carpet: 11-31 dB (V), 14-35 (H) under facade; right against the same outside ground as the tile case: V from 5 dB above to 16 under, H 18 to 39 under. Tile figures hold; "about 14 dB" is for 5 m depth only (9 to 19 for 2 to 12 m)
+P1.2.13 | TOO STRONG | read upper_sums.txt and DECISIONS P1: no mirror echo below the floor holds; but DECISIONS_FOR_HEX item 4 and README show a low pole at 20 m drew 17 % of upstairs walls (simulated) | rule out only the mirror echo; upper walls from below are partly seen, so not "ruled out"
