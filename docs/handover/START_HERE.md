@@ -2,6 +2,28 @@
 
 Written 22 December 2026, from 16:13 on, by the AI that worked on Clew until then. The user asked to store everything, with the full trial and error record, so that another AI can take over. All paths are inside `/home/hex/Clew` unless they start with `/`.
 
+## 0. Newest state, 23 December 2026, 05:38: read this before the rest
+
+The sections below were written on the afternoon of 22 December. That evening the user changed the setup: **two men or two drones about 20 m outside the garden wall**, about 22 m from the house. Every result from 1 m away is now only a test of the method.
+
+**Nothing is finished. All numbers are simulated or calculated, and nothing has been bought.**
+
+| Part, from 20 m | Result | Where |
+|---|---|---|
+| Walls, practice house G502 | west 0.35 of the walls shown, 0.21 of the lines wrong; street 0.30 and 0.23. The limit was chosen on this same house | `README.md`, `sim/lab/crane_far_v4.py` |
+| Walls, second house G503, street, older scan | 0.18 shown, probably luck, and 0.73 wrong: failed | `docs/debate/claude_g503_count.txt` |
+| Upstairs, G502 | 0.17 of the walls from the west, none from the street | `README.md` |
+| People | from the 2.8 m pole a walking adult was noticed in 0 of 16 tries, from 6 m up in 2 of 16; a passer-by in the street sets it off too | `docs/debate/agents/ant/journey.md` |
+| Furniture and doors | no; a sign that ranked 4 shut doors 0.87 on G502 gave 0.42 on 6 doors of G503, where 0.5 is chance | `docs/debate/agents/mole/items.md`, row P5.3.7 |
+| Two antennas per man, walked past low and back high | works on G502, with 0.27 to 0.31 of the west lines wrong, over our limit of 0.26 | `docs/hardware.md` |
+
+**Next step, and it needs the user's yes because it uses paid units:** start a rented Colab machine and scan G501, G504 and G505, which the wall rule has never seen, and G502 built without its inner walls. Run `tools/colab/far_restart.sh go`, then `tools/colab/claude_queue/watch.py` and `tools/autoscore_20m.sh`, then `sim/lab/claude_noin_score.py`. A new side passes with at least 30 % of its walls shown and at most 30 % of its lines wrong. Don't change the rule before that, and order no radios before a new house passes.
+
+- What only the user can decide: `docs/debate/DECISIONS_FOR_HEX.md`.
+- The raw scans are only on the user's laptop, and it is almost full. They need a USB disk.
+- Before you call a problem solved, give it to a fresh checker: `docs/debate/audit/BRIEF.md`. About 3 in 10 of the old ticks failed that check.
+- Villas G401 to G440 are the final exam. Don't open them.
+
 ## 1. What the user wants
 
 Clew is a radar that maps the inside of a furnished two-floor UAE villa from outside: walls, rooms, doors, furniture and people. Police or rescue officers would use it before they go in. It should be cheap and better than the Camero Xaver 1000.

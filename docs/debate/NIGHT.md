@@ -16,9 +16,9 @@ By 06:00 hex should be able to see, in this order:
 - [ ] Garden: wide curtain box (3D), then curtain plus fit (Raven), then one low-row trace with the garden in (Seal's corners).
 - [ ] Join: taken over by Crane (crane_factory2.py, names for wall marks) and Fox (fox_box.py), both frozen, wait for the G503 low rows.
 - [x] Merge the sealed blueprints into docs/debate/BLUEPRINT.md (21:18; Gemini's vote still missing).
-- [ ] Rows: read and tick what has two keys; take back what Gecko's audit finds.
-- [ ] 04:00: draw the picture from saved results, look at it, fix it.
-- [ ] 05:30: morning summary.
+- [x] Rows: read and tick what has two keys; take back what Gecko's audit finds.
+- [x] 04:00: draw the picture from saved results, look at it, fix it.
+- [x] 05:30: morning summary.
 
 ## Rules
 Scored once means once. Villas G401 to G440 and the sealed people pairs stay closed. No limit is picked with the answer in view. 3 laptop cores, 1.2 GB disk free. Nothing bought, sent out, committed or pushed.
@@ -212,3 +212,5 @@ Bee: true plan ranks 1st of 201 on G502 west from 20 m (made-up rivals, practice
 - 05:18 R15: 4 of 6 right, ticked (566). P3.1.7 and P3.6.9 said 'enough' though the west misses the limit written beforehand; reworded, on sheet R16. hardware.md: the 2 s sway failure was at 16 mm, not 45.
 - 05:20 R16: both rows too strong again (own limits not named for the street and west ground floor, height errors not run). Reworded, sheet R17. hardware.md names the missing height errors and the 2.5 to 42 cm pairs.
 - 05:21 R17: 2 of 2 right, ticked. Morning page rebuilt.
+- 05:38 Alarm checked: no Colab machine, nothing home unscored, Gemini silent since 20:04, disk 0.97e9 bytes. START_HERE.md got the newest state on top. The boxes still open need the rented machine and wait for hex's yes.
+- 05:38 Morning page corrected: 2 of 16 walking adults was from 6 m up, from the 2.8 m pole it was 0 of 16 (journey.md). Earlier messages to hex left the height out; say it at 06:00.

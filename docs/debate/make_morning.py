@@ -43,7 +43,7 @@ page = f'''<!doctype html>
 <p>From the side, a pole found about 1 in 6 of the upstairs walls. From the street it found none.</p>
 
 <h2>People</h2>
-<p>No. A walking adult was noticed in 2 of 16 tries. Someone walking past in the street set it off too. The screen says "People: not known", and nobody may read an empty picture as an empty house.</p>
+<p>No. From the men's pole, a walking adult was noticed in none of 16 tries. From 6 m up it was 2 of 16. Someone walking past in the street set it off too. The screen says "People: not known", and nobody may read an empty picture as an empty house.</p>
 
 <h2>Furniture and doors</h2>
 <p>No furniture, except maybe one very big mirror, and it would look like a piece of wall. We can't tell an open door from a shut one. A sign that found shut doors in the practice house was no better than a coin in the second one.</p>
