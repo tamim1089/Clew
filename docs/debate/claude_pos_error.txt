@@ -16,3 +16,5 @@ front echo 1 mm: shown 0.30 0.30 0.30 | wrong 0.23 0.23 0.23 | mean 0.297 0.230
 front echo 2 mm: shown 0.30 0.30 0.30 | wrong 0.23 0.23 0.23 | mean 0.300 0.228
 front echo 3 mm: shown 0.30 0.30 0.30 | wrong 0.23 0.23 0.23 | mean 0.300 0.228
 front echo 5 mm: shown 0.30 0.30 0.30 | wrong 0.23 0.23 0.24 | mean 0.300 0.231
+front echo 8 mm: shown 0.33 0.34 0.30 | wrong 0.21 0.23 0.24 | mean 0.323 0.228
+front echo 12 mm: shown 0.33 0.38 0.35 | wrong 0.25 0.25 0.25 | mean 0.354 0.249

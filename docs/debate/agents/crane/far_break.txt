@@ -1,0 +1,21 @@
+west wall 0: 8.8 m behind the face, 2.5 m long, ground: shown 2.1 of 2.5 m
+west wall 1: 13.4 m behind the face, 8.0 m long, ground: shown 3.7 of 6.2 m
+west wall 2: 11.3 m behind the face, 3.4 m long, ground: shown 2.5 of 2.5 m
+west wall 3: 6.3 m behind the face, 5.8 m long, upstairs: shown 2.1 of 5.4 m
+west wall 4: 12.0 m behind the face, 5.8 m long, upstairs: shown 0.0 of 4.5 m
+west wall 5: 9.4 m behind the face, 5.8 m long, upstairs: shown 0.0 of 5.4 m
+west wall 6: 6.0 m behind the face, 5.6 m long, upstairs: shown 2.0 of 3.5 m
+west wall 7: 8.8 m behind the face, 5.6 m long, upstairs: shown 2.1 of 4.2 m
+west wall 8: 11.3 m behind the face, 5.6 m long, upstairs: shown 3.0 of 5.1 m
+west wall 9: 12.9 m behind the face, 2.4 m long, upstairs: shown 0.0 of 2.3 m
+west: shown 0.35; wrong with lines across doorways counted wrong 0.21, forgiven 0.09
+front wall 0: 5.5 m behind the face, 8.8 m long, ground: shown 4.0 of 8.3 m
+front wall 1: 8.0 m behind the face, 6.2 m long, ground: shown 3.0 of 3.1 m
+front wall 2: 10.5 m behind the face, 3.7 m long, ground: shown 0.0 of 3.1 m
+front wall 3: 5.8 m behind the face, 15.0 m long, upstairs: shown 0.0 of 9.2 m
+front wall 4: 8.2 m behind the face, 1.6 m long, upstairs: shown 0.0 of 0.9 m
+front: shown 0.30; wrong with lines across doorways counted wrong 0.23, forgiven 0.00
+walls over 3 m: shown 0.37 of 60.5 m (counted wall by wall)
+walls 3 m or less: shown 0.37 of 5.7 m (counted wall by wall)
+under 8 m behind the face: shown 0.31 of 26.4 m (counted wall by wall)
+8 m or deeper: shown 0.41 of 39.8 m (counted wall by wall)

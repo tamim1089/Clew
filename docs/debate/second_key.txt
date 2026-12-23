@@ -1,0 +1,270 @@
+# Rows called solved or ruled out that still lack a clean second check (made 04:10)
+Owner repairs or withdraws each row for the 20 m setup, partner second-looks it. State: weaker or wrong = a checker objected (reason in that checker's check.md), hold = parked, none = nobody looked.
+
+## Ant, 37 rows, checker Gecko
+- P7.9.1 | none | ruled out | Measured wall
+- P7.9.6 | weaker | ruled out | Wall nobody has checked
+- P7.9.8 | weaker | ruled out | Officer must not take a guess as measured
+- P7.9.9 | wrong | solved | Score without any prior
+- P7.9.15 | weaker | ruled out | House with a hidden room
+- P7.10.15 | weaker | solved | Rank of the true plan
+- P7.10.19 | weaker | solved | Time per house
+- P8.1.4 | hold | solved | Diffraction by thick edges
+- P8.1.11 | none | ruled out | Creeping waves round a body
+- P8.1.17 | weaker | ruled out | Nonlinear contacts, the rusty bolt effect
+- P8.1.19 | none | solved | Doppler of moving parts
+- P8.2.1 | hold | solved | Flat facet returned a mirror echo at any size
+- P8.2.5 | wrong | solved | Duplicate path table too small
+- P8.2.19 | wrong | solved | Check script for each scan
+- P8.3.1 | weaker | solved | Reflection of doors, glass and furniture at one frequency
+- P8.3.2 | weaker | solved | Shut leaf too loud from the side
+- P8.3.3 | weaker | solved | Corners of edges missing
+- P8.3.4 | weaker | solved | Free wood edges
+- P8.3.6 | none | ruled out | Curved surfaces from flat pieces
+- P8.3.10 | weaker | solved | No rebar mesh in slabs
+- P8.3.15 | none | solved | Bodies as few shapes
+- P8.3.19 | hold | solved | Radar body
+- P8.4.11 | none | ruled out | Gypsum plaster
+- P8.4.17 | weaker | solved | Single glass
+- P8.6.1 | hold | solved | Villas from our own generator
+- P8.6.3 | hold | solved | Range of sizes
+- P8.6.5 | hold | solved | Number of rooms
+- P8.6.7 | hold | solved | Wall types
+- P8.6.8 | hold | solved | Garden wall heights
+- P8.6.9 | hold | solved | Neighbour distances
+- P8.6.10 | hold | solved | Windows
+- P8.6.11 | hold | solved | Furniture density
+- P8.6.12 | hold | solved | Clutter on the floor
+- P8.6.14 | hold | solved | Two floors
+- P8.6.17 | weaker | solved | Bias of the generator
+- P8.6.18 | hold | solved | Villas too tidy
+- P8.6.20 | hold | solved | Share of villas that match UAE statistics
+
+## Bat, 8 rows, checker not assigned tonight
+- P5.8.15 | none | ruled out | Is it moved since the last scan
+- P5.8.19 | weaker | solved | Which places saw it
+- P5.11.5 | hold | solved | True walls given or not
+- P5.11.14 | hold | solved | Only two test villas have open doors
+- P6.3.17 | ok | solved | Person behind a shield
+- P6.3.20 | none | solved | Nobody at all
+- P6.4.8 | ok | solved | Behind a fridge
+- P6.4.12 | ok | solved | In a garage behind a car
+
+## Bee, 23 rows, checker Crow
+- P7.1.8 | none | solved | Kitchen near the service door
+- P7.1.13 | none | solved | Every bedroom has a window
+- P7.1.19 | none | ruled out | Fire exits
+- P7.2.1 | weaker | solved | Majlis near the entrance
+- P7.2.3 | none | ruled out | Family living room
+- P7.2.4 | none | ruled out | Maid room near the kitchen
+- P7.2.6 | none | ruled out | Prayer room
+- P7.2.7 | none | solved | Guest toilet
+- P7.2.8 | none | solved | Master bedroom with bath and dressing room
+- P7.2.19 | weaker | solved | Older villas with additions
+- P7.4.20 | weaker | solved | No source at all
+- P7.5.11 | weaker | ruled out | Room divided for workers
+- P7.5.14 | hold | solved | Drawing without furniture
+- P7.5.17 | weaker | ruled out | Plan handed in but never built
+- P7.6.12 | weaker | ruled out | Margin between first and second plan
+- P7.6.14 | weaker | ruled out | Rivals from the same compound
+- P7.6.20 | hold | solved | False echoes that favour one plan
+- P7.7.6 | weaker | solved | UAE plan data that we lack
+- P7.7.7 | weaker | ruled out | Sampling plans that fit the echoes
+- P7.7.9 | weaker | ruled out | Keeping several answers
+- P7.7.13 | weaker | solved | Radar evidence against habit
+- P7.7.18 | weaker | ruled out | Start from the best measured walls
+- P7.8.15 | weaker | ruled out | Search with random moves
+
+## Crane, 16 rows, checker Heron
+- P4.4.1 | weaker | solved | Peak in depth
+- P4.4.6 | weaker | ruled out | Match against a full wall model
+- P4.4.10 | weaker | ruled out | Fit of families of echoes
+- P4.4.20 | weaker | ruled out | Change between two polarisations
+- P4.5.1 | hold | solved | West and east for one direction of walls
+- P4.9.1 | hold | solved | Hand made rule
+- P4.9.16 | weaker | solved | Overfit to one house style
+- P4.9.18 | hold | solved | Scatter between seeds
+- P4.10.8 | hold | solved | Only long walls counted
+- P4.10.9 | hold | solved | Only near walls counted
+- P4.10.10 | hold | solved | Score by wall and not by metre
+- P4.10.12 | hold | solved | Score per side
+- P4.10.15 | hold | solved | Score with doorway pieces left out
+- P4.10.17 | weaker | solved | Second person writes the scorer
+- P4.10.19 | hold | solved | Numbers for five seeds
+- P4.10.20 | weaker | solved | Picture next to the truth
+
+## Crow, 27 rows, checker Bee
+- P9.6.11 | none | ruled out | Reflector behind the house
+- P9.6.12 | none | ruled out | Passive repeater
+- P9.7.7 | none | solved | Negotiator on the phone
+- P9.7.9 | none | ruled out | Hostage walks and draws the paths
+- P9.7.10 | none | ruled out | Taker walks and draws the paths
+- P9.8.1 | weaker | ruled out | Radar and thermal camera
+- P9.8.11 | weaker | ruled out | Sound pushes, radar watches
+- P9.8.12 | weaker | ruled out | Heat pushes, radar watches
+- P9.8.13 | weaker | ruled out | Light pushes, sound listens
+- P9.9.1 | weaker | solved | Which hidden thing does it answer
+- P9.9.2 | weaker | solved | Which error of the radar does it not share
+- P9.9.12 | weaker | solved | Works at night
+- P9.9.14 | none | solved | Works with foam cladding
+- P9.9.15 | weaker | solved | Works with closed shutters
+- P9.9.16 | weaker | solved | Works without power in the house
+- P9.9.17 | hold | solved | Works on the upper floor
+- P9.10.3 | wrong | ruled out | Electric fish
+- P9.10.10 | weaker | ruled out | Crystal structure from lost phase
+- P9.10.13 | weaker | ruled out | Photoacoustic imaging
+- P10.3.3 | none | solved | Mirror image of the house
+- P10.3.7 | none | solved | Shuffled places
+- P10.3.9 | none | solved | Shuffled sides
+- P10.3.11 | none | solved | Random lines with the same length
+- P10.3.18 | none | solved | Labels shuffled
+- P10.4.5 | none | solved | Bootstrap by house
+- P10.4.10 | weaker | solved | Loss of a test after one look
+- P10.4.18 | none | solved | Effect size in metres
+
+## Fox, 7 rows, checker not assigned tonight
+- P1.1.14 | weaker | solved | Delay added to everything behind the wall
+- P1.2.15 | hold | solved | Walls that line up with the depth of a repeated echo
+- P1.2.17 | weaker | solved | Two parallel walls closer than one range cell
+- P1.3.8 | weaker | solved | Low emission glass coating
+- P1.4.13 | weaker | solved | Furniture
+- P1.5.1 | weaker | solved | Outer outline
+- P1.7.7 | weaker | solved | Remove the furniture and measure the change
+
+## Gecko, 32 rows, checker Ant
+- P10.6.2 | none | solved | Physics with equations
+- P10.6.15 | none | ruled out | Code that repeats the result
+- P10.7.8 | none | ruled out | Upload and download
+- P10.7.10 | hold | solved | Several workers on one card
+- P10.7.12 | hold | solved | Idle card
+- P10.7.15 | none | solved | Test on one villa next
+- P10.7.19 | hold | solved | Machine switched off at the end
+- P10.8.3 | hold | solved | 1.6 GB of disk free
+- P10.8.4 | hold | solved | Raw scans at home
+- P10.8.7 | hold | solved | One copy of the work
+- P10.8.16 | none | solved | Memory of scoring runs
+- P10.8.17 | none | ruled out | Results without a script
+- P10.8.18 | none | solved | Scripts without a result
+- P10.8.19 | hold | solved | Zip for a third AI
+- P10.9.2 | hold | solved | Tries a third filter on the same data
+- P10.9.13 | none | solved | Agrees to end the talk
+- P10.9.18 | none | solved | Shows numbers and no picture
+- P10.9.19 | hold | solved | Plans more than it builds
+- P11.1.2 | none | solved | Second officer with the radar
+- P11.1.10 | weaker | solved | Control room
+- P11.1.13 | none | ruled out | Judge after the event
+- P11.1.17 | none | ruled out | Attacker who learns about it
+- P11.2.1 | none | ruled out | Hostage in a villa
+- P11.2.3 | none | ruled out | Drug raid
+- P11.2.4 | none | ruled out | Fire with people inside
+- P11.2.7 | none | ruled out | Person who fell and can't open
+- P11.2.8 | none | ruled out | Suicide threat
+- P11.2.10 | none | ruled out | Burglar inside
+- P11.2.17 | weaker | ruled out | Embassy or palace
+- P11.2.19 | weaker | ruled out | Block of flats
+- P11.3.6 | none | ruled out | First picture
+- P11.3.17 | weaker | ruled out | Shots fired
+
+## Heron, 23 rows, checker Crane
+- P11.4.1 | weaker | solved | House with the roof off
+- P11.4.2 | hold | solved | Both floors
+- P11.4.10 | none | solved | Doors shut
+- P11.4.11 | none | solved | Stairs
+- P11.4.13 | weaker | solved | People
+- P11.4.17 | weaker | ruled out | Possible animal
+- P11.5.14 | weaker | solved | Alarm sounds in the dark
+- P11.5.19 | none | solved | Loading screens
+- P11.6.4 | weaker | ruled out | Hostage shown as attacker
+- P11.6.5 | weaker | ruled out | Attacker shown as hostage
+- P11.6.7 | wrong | solved | Cat shown as a person
+- P11.6.15 | none | solved | Scale wrong
+- P11.7.4 | none | ruled out | Rooms with shade
+- P11.7.5 | weaker | solved | Labels on rooms
+- P11.7.6 | none | ruled out | Labels on doors
+- P11.7.10 | none | solved | Phone
+- P11.7.11 | none | solved | Tablet
+- P11.7.12 | weaker | solved | Laptop in the car
+- P11.7.14 | none | solved | Print
+- P11.8.2 | hold | solved | Ultra-wideband limits
+- P11.8.13 | weaker | solved | Flight near an airport
+- P11.9.19 | weaker | solved | Price of the Xaver 1000
+- P11.10.8 | weaker | solved | MaXentric
+
+## Lynx, 10 rows, checker not assigned tonight
+- P3.5.7 | weaker | ruled out | Holes in the band for legal limits
+- P3.7.8 | hold | ruled out | Unit slid under the door
+- P3.7.16 | wrong | ruled out | Travel time map through the house
+- P3.9.8 | wrong | solved | Two minutes per place
+- P3.9.13 | hold | solved | First rough picture in one minute
+- P3.10.7 | weaker | solved | Greedy choice against a full plan
+- P4.2.2 | wrong | solved | Delay in each inner wall
+- P4.2.4 | weaker | solved | Wrong thickness
+- P4.2.5 | weaker | solved | Wrong permittivity
+- P4.2.7 | weaker | solved | Error of our own position
+
+## Mole, 7 rows, checker not assigned tonight
+- P4.11.3 | hold | solved | Walls heard and drawn in the wrong place
+- P4.11.15 | ok | solved | Which part is measurement
+- P5.1.3 | hold | solved | Width of 0.7 to 1.0 m
+- P5.2.5 | hold | solved | Shut
+- P5.2.16 | weaker | solved | Door with a person behind it
+- P5.2.18 | hold | solved | Missing leaf
+- P5.2.20 | hold | solved | State we cannot tell, shown as unknown
+
+## Otter, 8 rows, checker not assigned tonight
+- P1.9.19 | weaker | solved | Which of these are laws and which are habits
+- P1.10.3 | weaker | solved | Which walls are visible and lost in our processing
+- P1.10.13 | weaker | solved | How much does a known outline add
+- P2.3.1 | weaker | solved | Outer wall front face
+- P2.5.9 | weaker | ruled out | Same depth along the whole facade
+- P2.5.10 | weaker | solved | Continues past the corner of the house
+- P2.5.11 | weaker | solved | Appears where the house has no inside
+- P2.5.16 | hold | solved | Seen from one side only at a place both sides should see
+
+## Raven, 9 rows, checker not assigned tonight
+- P2.7.9 | weaker | ruled out | Project out patterns that stay constant along the facade
+- P2.8.3 | weaker | solved | Fair shell model still leaves the furniture echo
+- P2.8.4 | weaker | solved | Removing constant patterns also removes long walls
+- P2.8.7 | weaker | solved | Loudness against distance did not separate them
+- P2.8.11 | weaker | solved | The labels were mostly chance hits
+- P2.10.3 | hold | solved | Outside removed, house kept
+- P2.10.19 | weaker | solved | No radar control
+- P3.3.1 | hold | solved | Slow walk
+- P3.3.13 | wrong | ruled out | Repeat of the same path for averaging
+
+## Seal, 24 rows, checker Otter
+- P8.7.4 | none | ruled out | Dust
+- P8.7.7 | weaker | solved | Darkness
+- P8.7.10 | ok | solved | Phone masts
+- P8.7.19 | weaker | solved | Power cut
+- P8.8.2 | hold | solved | Finite plate
+- P8.8.12 | hold | solved | Same result with twice the rays
+- P8.8.14 | hold | solved | Same result with moved antennas by 1 mm
+- P8.8.16 | hold | solved | Comparison with a second program
+- P8.9.5 | wrong | ruled out | Interpolation between tones
+- P8.9.15 | none | ruled out | Half precision
+- P8.9.18 | weaker | solved | Start up time
+- P8.10.14 | none | solved | Prediction written down first
+- P8.10.19 | wrong | solved | Price of the kit
+- P8.10.20 | none | solved | What result would prove us wrong
+- P9.1.5 | weaker | solved | Phones on Wi-Fi
+- P9.2.4 | weaker | ruled out | Satellite positioning
+- P9.2.5 | none | ruled out | Satellite internet
+- P9.2.11 | weaker | ruled out | Cosmic muons
+- P9.2.15 | none | ruled out | Call to prayer loudspeakers
+- P9.2.16 | weaker | ruled out | Aircraft noise
+- P9.4.10 | none | solved | Foam cladding kills the effect
+- P9.4.15 | wrong | solved | Photo model of the outside
+- P9.5.8 | none | ruled out | Electric field of the mains wiring
+- P9.5.18 | none | ruled out | Magnetic induction
+
+## Wolf, 9 rows, checker not assigned tonight
+- P6.5.14 | weaker | solved | Power
+- P6.6.18 | weaker | ruled out | Drone vibration
+- P6.8.3 | weaker | solved | Breathing rate
+- P6.9.5 | none | ruled out | Same movement at two places
+- P6.10.3 | weaker | ruled out | Drone
+- P6.11.19 | hold | ruled out | Tag thrown through a window
+- P6.11.20 | hold | ruled out | Small robot under the door
+- P6.12.10 | hold | solved | False people per 100 houses
+- P6.12.15 | wrong | solved | Real recorded movement against made up movement

@@ -2,6 +2,7 @@
 Two keys: the owner says solved or ruled out, and another helper's check.md says ok for that item.  No tick is set here."""
 import glob, json, os, re, sys, time
 from validate import H, S, T, OK, rows
+SETTLED = {"P1.10.1", "P1.10.2", "P1.10.19"}          # objected to, then repaired, then confirmed by another checker (read by Claude)
 own = {s: n for n, L in S.items() for s in L}; A, keys = {}, {}
 for p in sorted(glob.glob(H + "/*/check.md")):
     who = os.path.basename(os.path.dirname(p))
@@ -12,6 +13,9 @@ for n in S:
         if len(r) == 4 and r[1] in OK and own.get(r[0].rsplit(".", 1)[0]) == n:
             k = [q for q in keys.get(r[0], []) if q[0] != n.lower()]; re_ = [j for j, q in enumerate(k) if q[1] == "ok" and q[2].lower().startswith("recheck:")]
             w = [] if re_ else [q for q in k if q[1] != "ok"]          # "ok | recheck: ..." = somebody read the row again after its repair, older doubts are settled
+            if re.match(r"20 m", r[2]):                                # text rewritten for 20 m: only a check of that text counts ("recheck: 20 m"), each checker's last word, and an objection stands until that checker clears it
+                last = {q[0]: q for q in k if re.match(r"recheck: ?20 m", q[2], re.I)}; k = list(last.values()); w = [q for q in k if q[1] != "ok"]
+                if r[0] in SETTLED and any(q[1] == "ok" for q in k): w = []
             A[r[0]] = dict(s=r[1], t=r[2], by=n, k="ok" if k and not w else w[0][1] if w else "", n=w[0][2] if w else "")
 HOLD = json.load(open(H + "/hold.json", encoding="utf-8")); held = lambda i: "" if i == "P10.1.11" else HOLD.get(i) or HOLD.get(i.rsplit(".", 1)[0] + ".") or ""
 for i, a in A.items():

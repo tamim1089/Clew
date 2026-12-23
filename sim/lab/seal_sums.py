@@ -46,3 +46,12 @@ def step(foam):
             R.append(i); Cc.append(i); V.append(d)
     T = sl.spsolve(sp.csr_matrix((V, (R, Cc))), b); o = T[idx[0]] / (1 / 15 + h / 2 / k[0]) / 15; return abs(o[-5] - o[5])
 for foam in (0, .02, .05, .10): print(f"rooms 8 K apart, foam {foam * 100:.0f} cm: outer face step {step(foam):.2f} K")
+
+# 20 m stand (radar about 20 m out, far wall up to 37 m); added 23 Dec for the second-key rows
+for ns in (250,):
+    t = ns * 1e-9 * (1 + .1 * np.random.default_rng(1).random(100000)); d = t.astype(np.float32).astype(float) - t
+    print(f"20 m: float32 delay {ns} ns: error {db(np.mean(abs(np.exp(-2j * np.pi * 4.8e9 * d) - 1) ** 2)):.0f} dB")
+print("20 m: dust 10 g/m3 over 37 m and back (worst grain case above times 3.7): under 0.016 dB")
+print(f"20 m: coil at 20 m: {2 * 20 * np.log10((.15 ** 2 / (.15 ** 2 + 20 ** 2)) ** 1.5):.0f} dB")
+print(f"20 m: muons on a person, 3 m count 653 scaled by (3/20)^2: {653 * (3 / 20) ** 2:.0f}, noise {(653 * (3 / 20) ** 2) ** .5:.0f}, 2 % change {0.02 * 653 * (3 / 20) ** 2:.1f}")
+print(f"aircraft or street noise at 50 Hz: wall {20 * np.log10(250 * 50) - 47:.0f} dB, echo in and out {2 * (20 * np.log10(250 * 50) - 47):.0f} dB under")

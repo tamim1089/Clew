@@ -9,3 +9,4 @@ pole_aim: raw echo at -3.69 +-0.3 m, against the face: -0.8 dB
 pole_fine: raw echo at -3.69 +-0.3 m, against the face: -104.0 dB
 drone rows, upstairs walls: shown 0.27 of 30.4 m; 0.79 of 10.6 m drawn on them; walls moved 1.0/2.5 m 0.00/0.00
 drone rows, ground walls: shown 0.00 of 11.2 m; 0.00 of 10.6 m drawn on them; walls moved 1.0/2.5 m 0.00/0.00
+# Withdrawn 04:09: the "5 mm position error" lines above moved stored positions, which the map builder rounds (1 cm height groups) or never reads (y). Use docs/debate/claude_pos_error.txt instead.

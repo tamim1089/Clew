@@ -22,14 +22,14 @@ The mirror hangs 9 cm in front of an inner wall. In the picture it would look li
 
 Hawk's correction for small flat faces leaves the mirror as it was. It takes 54 dB off the desk and 11 to 32 dB off stairs, air-conditioners and kitchen base units, so those are gone.
 
-Two things that are not furniture also stand out in the model: the metal garden gate, outside the house, and an air-conditioning duct in the ceiling 5 m inside.
+Three things that are not furniture also stand out in the model: the metal garden gate outside the house, the front door, and an air-conditioning duct in the ceiling 5 m inside.
 
 ## Limits
 
 - One house (G502), seen from the west, from a 0.85 m stretch of the walk. A piece off to one side of that stretch was not tried from straight ahead. For a sofa, bed, fridge, wardrobe, shelf or table seen straight on, Fox's hand sum (calculated) gives 60 to 80 dB under the front wall.
-- The model treats each flat face as a perfect mirror and each piece as plain boxes.
+- The model draws each piece as plain boxes, and their flat faces echo like mirrors.
 - Real walls may stop far more radio than the model's walls. That would push the mirror down too.
-- The run that can settle it is written and waits for a machine (`sim/lab/beaver_furn_card.py`): every piece from two sides and two heights, with empty spots as a check against luck.
+- The run that can settle it is written and waits for a machine (`sim/lab/beaver_furn_card.py`): every piece from two sides and two heights, with empty spots as a check against luck. In a laptop check it confirmed planted echoes down to about 40 dB under the house front, which is where the mirror sits, so even that run may leave the mirror open.
 
 ## Guess written before the numbers (2026-12-23 03:55)
 

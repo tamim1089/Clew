@@ -11,3 +11,5 @@
 23:09 | levers | propose and check (lever 70): rules proposed, a damage test on true walls decided which to keep
 23:09 | verification-before-completion | every number in the report is from a run in this session; the frozen hash is checked before reporting
 23:09 | distill-frameworks | rules written as "when this, then that" with the case that breaks each (beaver_join.py head); no framework files made
+23:52 | experimental-design | furniture card job: a chance control on empty spots and a kill line, written before any run
+04:05 | claim-strength-writing | officer note says "may show", tags model and calculated numbers, puts the limits by the table

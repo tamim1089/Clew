@@ -95,4 +95,9 @@ Predictions against my own: I had 0.38 shown, 0.18 wrong, 6 m cut for the aimed 
 The unseen houses G501, G504, G505 were not scanned (the Colab machine is gone). v4 stays frozen (f8cbd74f) and its predictions stand for them.
 
 ## After Bee's second look, 04:02 (simulated, G502; far_bee.txt, far_drone_v4.txt)
-Drone rows 4.5 and 6.0 m with v4 (old trace, no aimed rays): 0.22 of all walls, 0.21 wrong, 3.6 m with walls cut; 0.27 of upstairs walls. 5 mm position error: west wrong 0.21 to 0.30-0.35, front shown 0.30 to 0.35-0.42, so the score is fragile. The -3.69 m fold is gone at 4 MHz (-0.8 to -104 dB).
+Drone rows 4.5 and 6.0 m with v4 (old trace, no aimed rays): 0.22 of all walls, 0.21 wrong, 3.6 m with walls cut; 0.27 of upstairs walls. (The 5 mm position sentence here is withdrawn, see below.) The -3.69 m fold is gone at 4 MHz (-0.8 to -104 dB).
+
+Withdrawn 04:09: "5 mm position error: west wrong 0.21 to 0.30-0.35, front shown 0.30 to 0.35-0.42, so the score is fragile". My test moved the stored antenna positions; the map builder groups antennas by height rounded to 1 cm and never reads y, so the jump was the rounding (Claude's finding). With the error in the echo itself (docs/debate/claude_pos_error.txt): 5 mm gives 0.34 to 0.36 shown, 0.21 to 0.24 wrong west, 0.30 and 0.23 to 0.24 front; 8 mm west up to 0.33 wrong.
+
+## Before any real scan
+The map builder (sim/lab/neon_hood_reconstruct.py) adds up antenna pairs in groups keyed by height rounded to 1 cm. In the simulator every height is exact; a real mast or drone is not, and a 5 mm height error then splits the groups and changes the score (shown 0.35 to 0.31, wrong 0.21 to 0.32 west; 0.30 to 0.38 shown front; simulated, docs/debate/claude_pos_error.txt). Before a measured scan goes in, the program must group antennas by which row they belong to (the row number from the rig), and use the measured height only for the distances. It also never reads y, the way toward the house; a real walk will not be a straight line, so that has to be read too. The frozen files (v3, v4, rule C) are not changed; the fix goes into a new file with its own freeze, checked against the simulated scores first.

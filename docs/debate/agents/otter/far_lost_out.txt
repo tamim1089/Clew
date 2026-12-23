@@ -1,0 +1,10 @@
+west: zero shift 0.00 m
+  g_y_step     2.5 m: over -32 dB 84%, drawn 84%
+  g_y_street0  6.2 m: over -32 dB 56%, drawn 56%
+  g_y_back0    2.5 m: over -32 dB 92%, drawn 92%
+  drawn 16.5 m, wrong 1.9 m, of that within 1.5 m past a real wall end at its depth: 0.0 m
+front: zero shift 0.01 m
+  g_x_cross1   8.3 m: over -32 dB 51%, drawn 51%
+  g_x_cross2   3.1 m: over -32 dB 100%, drawn 100%
+  g_x_closet0  3.1 m: over -32 dB 0%, drawn 0%
+  drawn 11.7 m, wrong 2.1 m, of that within 1.5 m past a real wall end at its depth: 1.4 m

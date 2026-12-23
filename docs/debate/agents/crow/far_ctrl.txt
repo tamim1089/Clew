@@ -1,0 +1,3 @@
+G502 west: 7.9 m drawn | rule shown 0.60 wrong 0.15 | mirrored 0.00/1.00 | anywhere shown 0.02 (95 % under 0.04) wrong 0.95 | shuffled shown 0.29 (95 % under 0.34) wrong 0.59
+G502 front: 9.6 m drawn | rule shown 0.50 wrong 0.24 | mirrored 0.01/0.98 | anywhere shown 0.03 (95 % under 0.05) wrong 0.94 | shuffled shown 0.25 (95 % under 0.30) wrong 0.62
+G503 front: 15.4 m drawn | rule shown 0.44 wrong 0.58 | mirrored 0.00/0.99 | anywhere shown 0.04 (95 % under 0.06) wrong 0.95 | shuffled shown 0.49 (95 % under 0.51) wrong 0.54

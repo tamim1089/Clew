@@ -1,20 +1,20 @@
 # What to buy for seeing into a villa from 20 m
 
-**What to buy, in order.** (1) Now: step A, about USD 1,645 (two radios USD 1,080, six attenuators, two dividers, five cables, USD 75 shipping; Nuand's shipping and duties on top). All that must be true is that you accept it may fail on the desk; it uses cables only, so no permit. The dividers are due 24 December. (2) For the wall test: two AN220207 antennas, USD 127 with shipping, and one cable of about 10 m (not priced). First the desk tests must pass ([how to run them](desk_test.md)), TDRA must have granted a temporary permit, and TDRA must have said our bare radio boards may be used. (3) The rest of step B, the other USD 789 and AED 805 of poles, plus a second computer (not priced): only after the wall test. If house plus garden wall is 20 dB or less, a sitting person is not ruled out; at 20 to 22, only a walking one; over 22, buy it for walls only and spend nothing on hearing people. (4) A second unit, about USD 816 and one pole: only after the first has drawn a real wall.
+**What to buy, in order.** (1) Now: step A, about USD 1,645 (two radios USD 1,080, six attenuators, two dividers, five cables, USD 75 shipping; Nuand's shipping and duties on top). All that must be true is that you accept it may fail on the desk; it uses cables only, so no permit. The dividers are due 24 December. (2) For the wall test: two AN220207 antennas, USD 127 with shipping, and one cable of about 10 m (not priced). First the desk tests must pass ([how to run them](desk_test.md)), TDRA must have granted a temporary permit, and TDRA must have said our bare radio boards may be used. (3) The rest of step B, the other USD 789 and AED 805 of poles, plus a second computer (not priced): only after the wall test. If house plus garden wall is 20 dB or less, a sitting person is not ruled out; at 20 to 22, only a walking one; over 22, buy it for walls only and spend nothing on hearing people. A pass here is not a sign that people can be found: the walking test failed (point 5 below). (4) A second unit, about USD 816 and one pole: only after the first has drawn a real wall.
 
 ## In five lines
 
 1. **Order first:** two Nuand bladeRF 2.0 micro xA4 radios with six attenuators, two dividers and five cables, about USD 1,645 before Nuand's shipping and duties; the dividers are out of stock until 24 December.
-2. **Prove on a desk before buying anything else:** the two radios, each on its own clock, step together through 320 MHz in under a tenth of a second, hold each tone's phase to 10 degrees from 1.6 to 4.4 GHz, and find a planted line at -145 dBm, as weak as a sitting person, under a main signal at -55 dBm (at -73 dBm only, it works from a corner plot or open end and not in a row of houses).
+2. **Prove on a desk before buying anything else:** the two radios, each on its own clock, step together through 320 MHz in under a tenth of a second, hold each tone's phase to 10 degrees from 1.6 to 4.4 GHz, and find a planted line at -145 dBm, as weak as a sitting person, under a main signal at -55 dBm. That shows the radios are quiet enough to try, only after the wall test; it does not show a person can be found.
 3. **Do not buy yet:** bigger radios, antennas, poles, position receivers, the analyser or drones.
 4. **It can not do:** see through poured concrete or metal-lined walls, or tell whether a door is open or shut.
-5. **A desk pass does not show it hears a person:** nobody has published that through two walls at 27 m, it still needs a real wall and a permit to transmit, and on some plots a neighbour's house stands where the 20 m spot would be.
+5. **Nothing here shows a person can be found:** our own walking test failed tonight (an adult caught in 2 of 16 tries from 6 m, none of 16 from 2.8 m, and a passer-by in the street set it off; calculated, [journey.md](debate/agents/ant/journey.md)). Nobody has published it through two walls at 27 m, it still needs a real wall and a permit to transmit, and on some plots a neighbour's house stands where the 20 m spot would be.
 
 Checked 22 December 2026. Nothing was bought and nothing here was measured by us. "Opened" prices were read on the linked page today.
 
-## The wall number that decides people
+## The wall number, if people are ever tried
 
-**House wall plus garden wall, one way, at 2.4 GHz: 20 dB or less for a sitting person, 22 dB or less for a walking one** (calculated: 25 mW, 2.8 m pole or 1.2 m tripod, both looking through the garden wall; [workings](debate/agents/finch/people_gap.md)). A pass only means a person is not ruled out.
+**House wall plus garden wall, one way, at 2.4 GHz: 20 dB or less for a sitting person, 22 dB or less for a walking one** (calculated: 25 mW, 2.8 m pole or 1.2 m tripod, both looking through the garden wall; [workings](debate/agents/finch/people_gap.md)). Our walking test failed tonight ([journey.md](debate/agents/ant/journey.md), calculated), so nothing here says a person can be found. A pass only means a person is not ruled out.
 
 - **Skip the free phone test; it cannot decide this.** A phone and laptop are good to about 6 dB on that sum (estimate), so it says go at 14 or under, no at 26 or over, and nothing in between. Published 20 cm block walls put two walls at 13 to 26 dB, almost all in between.
 - **The test that would decide it uses one of the two radios and two of the AN220207 antennas:** the radio sends through one antenna, receives through the other on the far side of the wall, and repeats this in open air at the same distance, through the house wall and then the garden wall. The [sweep program](../tools/radio/sweep.py) stores strength per tone; average the tones from 2.40 to 2.48 GHz, subtract, and add the two walls. The program has never run on a real radio, and it does not do the average or the subtraction yet.
@@ -33,7 +33,7 @@ Checked 22 December 2026. Nothing was bought and nothing here was measured by us
 
 **About USD 1,645**, with one DigiKey shipment (USD 75, [opened](https://www.digikey.com/en/help-support/delivery-information/international-shipping-rates?country=AE)).
 
-Two cheap radios beat one good one here because the plan uses two boxes with two clocks, which one radio cannot test. The bladeRF publishes no noise figure, which is why the desk test runs at street signal levels. One [B210](https://www.ettus.com/all-products/ub210-kit/) first would cost USD 3,048 and test one box only; two cost USD 5,531. If the cheap pair fails and two B210 are then needed, we lose about USD 1,080 against buying them first; if it passes we save about USD 3,900.
+Two cheap radios beat one good one here because the plan uses two boxes with two clocks, which one radio cannot test. The bladeRF publishes no noise figure, which is why the desk test runs at street signal levels. A [B210](https://www.ettus.com/all-products/ub210-kit/) is USD 2,483 (board only, maker page, opened 23 December). With the other step A parts, one first would cost USD 3,048 and test one box only; two cost USD 5,531. If the cheap pair fails and two B210 are then needed, we lose about USD 1,080 against buying them first; if it passes we save about USD 3,900.
 
 ## The desk tests
 
@@ -49,8 +49,8 @@ Two cheap radios beat one good one here because the plan uses two boxes with two
 
 | run | main signal | planted line | it means, if seen |
 |---|---|---|---|
-| 72 step | -73 dBm | -145 dBm | people can be tried from a corner plot or an open end |
-| 90 step | -55 dBm | -145 dBm | people can be tried from any street |
+| 72 step | -73 dBm | -145 dBm | quiet enough to try where the plot beside is empty, after the wall test |
+| 90 step | -55 dBm | -145 dBm | quiet enough to try from the street, after the wall test |
 
 Two controls, and the line must vanish in both: port 2 switched off; port 2 still sending but its cable unscrewed at the divider.
 
@@ -60,7 +60,7 @@ The line at -145 dBm is calculated to stand about 36 dB over the noise of an 8 d
 |---|---|
 | the line stays in either control | it is leaking across: fix the set-up first |
 | seen in both steps | pass |
-| seen at 72, not at 90 | pass for a corner plot or open end only |
+| seen at 72, not at 90 | quiet enough only where the plot beside is empty; still try nothing before the wall test |
 | seen in neither, but seen with everything 30 dB louder | the bladeRF is too noisy: use B210 |
 | seen in neither, loud or quiet | clocks or method: one try with two B210, then drop people |
 
@@ -88,9 +88,11 @@ It will be revised after tests 0 and 1. As it stands:
 
 **The mast must sway under 5 mm rms** toward the house, tilt under 0.1 degrees and drift under 50 mm over one walk (walls only, simulated; debate/agents/bat/shake_far.md, last section). 4 mm of sway adds 0.5 m of false wall on the west side, 10 mm adds 2.3 m west and 0.9 m front. A random 5 mm error toward the house in every reading, instead of the whole pole moving, does less: wrong lines on the west side 21 to 24 % against 21 % (simulated, debate/claude_pos_error.txt). The tilt figure is calculated from the antenna motion and, like drift, was not rerun. A light 6 m pole without guys sways about 45 mm and a guyed or heavy one about 5 mm (calculated), right at the limit. We have no sway figure for this pole.
 
+**Buy antennas with at least 20 dB front to back,** or houses behind the radar fold into the picture (calculated, debate/agents/lynx/radio.md); we have not checked this figure for the AN220207. **Tape the distances to the house outline to 5 cm:** a distance 5 cm wrong either way, or 20 cm too short, changed nothing, and 20 cm too long made 49 to 67 % of the drawn lines wrong (simulated, one house, nothing between 5 and 20 cm tried, debate/agents/lynx/redo_runs.txt).
+
 **Antennas over 1.6 to 4.4 GHz:** the AN220207 covers it at about 8.5 to 11 dBi (read off the [maker's plot](https://docs.sevskiy.com/datasheets/download.php?file=AN220207-001.pdf)). That is enough for walls, which were simulated with 8 dBi. We found none with 14 dBi over the whole band; the nearest seen, an [L-com dish](https://www.l-com.com/1710-4200-MHz-17-dBi-Gain-Mesh-Parabolic-2x2-MIMO-Dish-Antenna-2-x-Type-N-Female-Connector-HG-1742DP-17EG-NF) (17 dBi, USD 297.99 opened, back order), covers only 1.7 to 4.2 GHz.
 
-About USD 916 plus AED 805, plus the second computer. The third antenna replaces the 2.4 GHz panel, which cannot carry the 320 MHz sway measurement. The people sums assumed 12 to 14 dBi and this antenna has 8 to 11 dBi; they were not redone. Hearing people needs a tripod or a guyed pole.
+About USD 916 plus AED 805, plus the second computer. The third antenna replaces the 2.4 GHz panel, which cannot carry the 320 MHz sway measurement. The people sums assumed 12 to 14 dBi and this antenna has 8 to 11 dBi; they were not redone. Any later try for people would need a tripod or a guyed pole.
 
 **Only if tests 2 and 3 below are unclear,** an analyser to measure the walls up close:
 
@@ -109,8 +111,8 @@ Needs written permission to transmit. Write the predictions down first.
 |---|---|---|---|
 | 2 | the wall test above on the house wall | loss 6 to 15 dB | house plus garden over 20 dB: no sitting person |
 | 3 | the same through the garden wall | sum with row 2: 20 dB or less | over 20 dB: going above the garden wall helps only about 10 dB, at 6 m (simulated) |
-| 4 | 20 m out, pole 2.8 m, house wall ahead, a second wall behind it, then without | second wall 10 dB over the look without it, within 35 cm of the tape | not seen: no rooms from 20 m |
-| 5 | walk 10 marked points with the position receiver; put the pole back twice | 5 cm or better; wall distance repeats within 2 cm | worse than 10 cm, or 3 cm |
+| 4 | 20 m out, pole 2.8 m, house wall ahead, a second wall behind it, then without | second wall 10 dB over the look without it, within 35 cm of the tape (pass line: our own choice) | not seen: no rooms from 20 m |
+| 5 | walk 10 marked points with the position receiver; put the pole back twice | 5 cm or better; wall distance repeats within 2 cm (pass line: our own choice) | worse than 10 cm, or 3 cm |
 | 6 | a person still, 5 m inside, 2 minutes, then empty 2 minutes; two boxes on two computers | breathing line 10 dB over the empty run | no line, or one in the empty run |
 
 ## Law
@@ -126,6 +128,10 @@ Read on TDRA's own pages on 23 December 2026. Nobody was contacted.
 - **What the form asks:** field list not found (it is behind the login). The permit sets power, bandwidth, place, number of devices, user and dates (brochure). The service page says a TDRA-approved wireless device must be available; our bare radio boards may not be one, and [type approval](https://tdra.gov.ae/-/media/TDRA-Media/Resources/Resources-2025/TDRA-Service-Manual---EN---16-Oct-2025.ashx) is for registered equipment suppliers. Ask TDRA about this first.
 - **Cost:** AED 100 per application, plus the yearly frequency fee times days/365, at least AED 100 (fees regulation 4.0, note 3). The yearly fee for a 2.8 GHz sweep like ours: not found.
 - **Time:** 9 working days on the [service manual](https://tdra.gov.ae/-/media/TDRA-Media/Resources/Resources-2025/TDRA-Service-Manual---EN---16-Oct-2025.ashx) (16 October 2025, p. 15); "1 day to 4 weeks" in the brochure. Security clearance may add to it.
+- **The sentence to send:** "How do we get a temporary permit to test a small low-power radio at one house, sending from 1.6 to 4.2 GHz but never in 1710-1785, 1805-1880, 1920-2200, 2300-2400, 2496-2900 or 3300-3800 MHz, knowing this is still a special permit because it is above the ordinary wideband limit, and may we use radio boards that are not type approved?"
+- **What leaving those bands out costs:** fewer walls shown, 0.35 to 0.27 of the true wall places on the west side and 0.30 to 0.26 on the front (simulated, debate/agents/lynx/holes.md).
+- **Limits of that:** one practice house; the gaps must be filled by calculation, or the picture is junk; the filling has never been tried on a real radio and is not in the sweep program. The program skips the bands with `--permit-bands` (made-up radio only; what spills out while the radio retunes is not measured).
+- **The pole:** 400 MHz unbroken is left at 2.9 to 3.3 GHz and again at 3.8 to 4.2, so the sway measurement still has its 320 MHz (not rerun on these bands alone).
 - Not found in: the brochure, the two fees regulations (2.0 and 4.0), the service manual, the wireless permits page, the UWB and SRD rules, and searches of tdra.gov.ae. TDRA's spectrum services page returned "not found" (404).
 
 ## Optional: the free phone test
@@ -179,7 +185,7 @@ Add the two middle losses (house wall plus garden wall). 14 dB or less: go. 26 d
 
 ## Later and reference
 
-**Where two boxes stand for people** (calculated, debate/agents/lynx/split.md): in front of the house the wall mirrors a signal 90 dB over a sitting person; toward one end with an empty plot beyond, 72 dB; corner plot, one box per side, 65 dB.
+**What the radios must cope with if people are ever tried** (calculated, debate/agents/lynx/split.md; the walking test failed, so this is not a way to find anyone): in front of the house the wall mirrors a signal 90 dB over a sitting person; toward one end with an empty plot beyond, 72 dB; corner plot, one box per side, 65 dB.
 
 **Width and hopping of the two radios:**
 

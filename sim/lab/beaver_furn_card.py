@@ -29,6 +29,10 @@ PREDICTION, written 2026-12-23 03:59 before any run. It replaces the one of 00:1
   pieces passing on any pass: 0 to 3 of 36, fridge or electric cabinet first;   under the clutter on every pass read: 28 or more of 36;
   level - floor >= 6 dB: 4 to 16 of 36;   empty spots passing: under 2 in 100;   the job is KILLED (luck does as well): chance 6 in 10.
   00:10, kept for the record: 0 to 4 pass, 25 or more under the clutter, 8 to 24 over the floor, under 2 m of new rule-C line.
+
+CHECKED ON THE LAPTOP (stored G502 front far scan, row 2.3 m; planted point echoes at four pieces, dB against the house face):
+  -30 dB: the 4 planted pieces pass, no other piece, 0 of 303 empty spots.   -40 dB: 3 of 4 pass, 0 empty (the floor comes from a quarter of the
+  walk, about 6 dB above the full walk's, so the level test is on the strict side).   +3 dB: everything smears, 82 empty spots pass, KILLED.
 """
 import os, sys, time, json, math, runpy, subprocess, traceback
 import numpy as np

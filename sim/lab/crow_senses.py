@@ -11,3 +11,5 @@ for name, pin in (("through block", p * 10 ** (-R / 20)), ("window wide open", p
 print("we have, inner wall 5 m inside, 1 microwatt, 120 s: 44 dB (19 through the garden wall), FAR.md")
 # P9.10.16: distance cell of signals we do not send
 for B in (20e6, 80e6, 160e6): print(f"{B/1e6:.0f} MHz: cell {3e8/(2*B):.2f} m")
+# P9.10.3: a field that falls r^-3 out and r^-3 back loses amplitude as r^-6, so per tenfold distance:
+print(f"electric fish: {20*np.log10(10**6):.0f} dB per tenfold distance in power, radar {10*np.log10(10**4):.0f}")

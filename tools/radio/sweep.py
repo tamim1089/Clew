@@ -11,6 +11,9 @@ antenna.
                  minutes. TX1 - cable - divider; divider - cable - RX1; divider -
                  cable - RX2. You then unplug each receive cable: every tone on
                  that port must fall 20 dB, or the board is hearing its own leak.
+  --permit-bands test 0b without the mobile and aircraft bands, 1.6 to 4.2 GHz:
+                 no tone and no centre frequency inside them. What leaks out while
+                 the radio retunes, or beside each tone, is NOT measured.
   --test0        test 0, two radios, same three cables: radio A sends (TX1),
                  radio B listens (RX1, RX2) on its own clock. B is told nothing:
                  it steps when it hears A arrive on the next frequency. It divides
@@ -71,6 +74,29 @@ def make_plan(rate):
     plan = [(tones[i] + SPACING * (per - 1) / 2 + SHIFT, offsets)
             for i in range(0, len(tones), per)]
     return plan, len(tones)
+
+
+# MHz left to send in once 1710-1785, 1805-1880, 1920-2200, 2300-2400, 2496-2900
+# and 3300-3800 are taken out of 1.6 to 4.2 GHz (debate/agents/lynx/holes.md).
+ALLOWED = [(1600, 1710), (1785, 1805), (1880, 1920), (2200, 2300), (2400, 2496),
+           (2900, 3300), (3800, 4200)]
+
+
+def make_permit_plan(rate):
+    """Like make_plan, but four tones a piece, each piece wholly inside one
+    allowed band. Also returns which tones to keep (pieces overlap at band ends)."""
+    offsets = SPACING * (np.arange(4) - 1.5) - SHIFT
+    grid = 1.6e9 + SPACING * np.arange(757)
+    plan = []
+    for lo, hi in ALLOWED:
+        low = lo * 1e6 + (0 if lo == 1600 else 1e6)          # 1 MHz off each edge
+        inside = grid[(grid >= low) & (grid + 2 * SHIFT <= hi * 1e6 - 1e6)]
+        starts = list(range(0, len(inside) - 3, 4))
+        if len(inside) % 4:
+            starts.append(len(inside) - 4)
+        plan += [(inside[i] + SPACING * 1.5 + SHIFT, offsets) for i in starts]
+    freqs = np.concatenate([c + o for c, o in plan])
+    return plan, np.sort(np.unique(np.round(freqs), return_index=True)[1])
 
 
 def waveform(offsets, rate):
@@ -239,7 +265,7 @@ def leak_check(radio, plan, keep, rate, ask):
             radio.tune(centre, waveform(offsets, rate))
             for port, x in enumerate(radio.capture()):
                 out[port].extend(np.abs(measure(x, offsets, rate)[0]))
-        return np.array(out)[:, :keep] + 1e-12
+        return np.array(out)[:, keep] + 1e-12
 
     ask("Both cables on. Press Enter.")
     on = levels()
@@ -279,7 +305,7 @@ def run(radio, plan, sweeps, rate, keep, gap):
             stamp[s, here] = time.time()
             col += len(offsets)
         seconds.append(time.perf_counter() - t0)
-    return freqs[:keep], ratio[:, :keep], snr[:, :keep], stamp[:, :keep], seconds, clipped
+    return freqs[keep], ratio[:, keep], snr[:, keep], stamp[:, keep], seconds, clipped
 
 
 PIECES = [2.0e9 + 50e6 * i for i in range(7)]      # test 0, seven pieces
@@ -625,9 +651,10 @@ def judge(args, falls, freqs, ratio, snr, stamp, seconds, clipped):
     print(f"test 0b: {len(freqs)} tones, {len(ratio)} sweeps, saved to {args.out}")
     print(f"phase spread per tone: middle {np.median(spread):.1f} deg, worst {spread[worst]:.1f} deg "
           f"at {freqs[worst] / 1e9:.4f} GHz, tones over {limit:.0f} deg: {(spread > limit).sum()}")
-    phase = np.unwrap(np.angle(mean))
-    delay = -np.polyfit(freqs, phase, 1)[0] / (2 * np.pi)
-    print(f"port 1 cable path minus port 2 path: {delay * 1e9:.2f} ns")
+    if not args.permit_bands:                  # the gaps are too wide to count turns across
+        phase = np.unwrap(np.angle(mean))
+        delay = -np.polyfit(freqs, phase, 1)[0] / (2 * np.pi)
+        print(f"port 1 cable path minus port 2 path: {delay * 1e9:.2f} ns")
     print(f"seconds per sweep: {t:.3f}" + (" (made-up radio, not a radio time)" if args.fake else ""))
 
     print(f"with a cable off, every tone fell by at least: RX1 {falls[0]:.0f} dB, RX2 {falls[1]:.0f} dB")
@@ -662,6 +689,8 @@ def main(argv=None):
     p = argparse.ArgumentParser(description="Desk tests 0, 0b and 1. Never run on a real radio.")
     p.add_argument("--test0", action="store_true", help="two radios, listener follows the sender")
     p.add_argument("--planted", type=int, choices=[72, 90], help="test 1, line this many dB down")
+    p.add_argument("--permit-bands", action="store_true",
+                   help="test 0b: 1.6 to 4.2 GHz without the mobile and aircraft bands")
     p.add_argument("--sweeps", type=int, help="default 20, or 100 rounds with --test0")
     p.add_argument("--dwell", type=float, default=0.01, help="test 0: seconds the sender stays on a piece")
     p.add_argument("--rate", type=float, default=30.72e6, choices=[30.72e6, 61.44e6],
@@ -707,7 +736,11 @@ def main(argv=None):
     sweeps = args.sweeps or 20
     if sweeps < 2:
         p.error("need at least 2 sweeps to measure a spread")
-    plan, keep = make_plan(args.rate)
+    if args.permit_bands:
+        plan, keep = make_permit_plan(args.rate)
+    else:
+        plan, keep = make_plan(args.rate)
+        keep = slice(keep)
     minutes = args.minutes if args.minutes is not None else (0 if args.fake else 5)
     if args.fake:
         lose = tuple(int(v) for v in args.fake_lose.split(",")) if args.fake_lose else None

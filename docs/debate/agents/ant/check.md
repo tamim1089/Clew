@@ -72,3 +72,41 @@ The cells do make the near part (0.3 and 0.6 m) and the far tail (1.5 m). The li
 ## The shallow lines, settled (2026-12-22 23:49, simulated and calculated; ant_wall_echo.py, ant_wall_echo2.py, ant/wall_echo_output.txt)
 G502 west: 0.3 to 1.0 m is the outer block echoing in itself (gone with even slabs, matches the block alone). 0.45 m is the roof edge. 1.12 to 1.26 m is the roof edge with one leg by way of the ground.
 "Not the cells" above holds only for the line at 1.2 m. My earlier "not roof (0.4 to 0.5 m)" was about the 1.05 m line and missed the ground leg.
+
+## Second key on Gecko's 32 rows (04:12), batch 1
+P10.6.2 | weaker | recheck: 20 m, read equations.md. Its depth cell 4.7 cm uses 3.2 GHz of band; the 2.4 GHz radio gives 1.8 m (calculated). Say which radio.
+P10.6.15 | wrong | recheck: 20 m, git ls-files sim gives 1054 tracked files and 4 untracked .py (measured 04:13), not 33 and 609. Out of date.
+P10.7.8 | ok | recheck: 20 m, 1.17/5*40 = 9.4 GB against 1.1 GB free now (df).
+P10.7.10 | ok | recheck: 20 m, jobs.py has ROOM = 22.0 - 2.6 = 19.4; lanes.py has no memory check.
+P10.7.12 | ok | recheck: 20 m, lanes.py ends after 480 waits of 15 s and only logs "lane empty, stops".
+P10.7.15 | ok | recheck: 20 m, claude_wall_rule_G501_G505.txt gives 0.52/0.09 and 0.55/0.16. These are wall runs from near the house, not from 20 m.
+P10.7.19 | ok | recheck: 20 m, no "colab stop" in lanes.py or watch.py; only move.sh, run by hand, stops an old machine.
+P10.8.3 | ok | recheck: 20 m, true as timed; df now 1.1 GB free, under the 1.2 GB floor.
+P10.8.4 | weaker | recheck: 20 m, du gives 6.6 GB in data/oneside and 2.1 GB in colab_home today; give the time of the count. git ignores it.
+P10.8.7 | wrong | recheck: 20 m, git status shows main level with origin/main (04:12) after the latest commits, so the remote holds far more than the first commit.
+
+## Second key, batch 2 (04:12)
+P10.8.16 | weaker | recheck: 20 m, not rerun (crane_controls.py stops without its inputs); the 0.36 GB and 8 s are not confirmed by me.
+P10.8.17 | weaker | recheck: 20 m, recounted done.txt: 607 item lines, 393 with a number and unit, 2 name a script (not 542, 315, 1). Same conclusion.
+P10.8.18 | weaker | recheck: 20 m, the list is there, but sim/lab now has 608 .py (ls) and 10 listed names appear in other notes. Time the count.
+P10.8.19 | ok | recheck: 20 m, data/clew_handover.zip is 103 MB, 6797 files, 16:25.
+P10.9.2 | ok | recheck: 20 m, START_HERE.md section 4 has the sentence.
+P10.9.13 | ok | recheck: 20 m, DECISIONS.md CHECK and P1 record the other side's reruns.
+P10.9.18 | ok | recheck: 20 m, the picture file exists; its 7.0 of 11.8 m count I did not redo. It is a near-house picture.
+P10.9.19 | ok | recheck: 20 m, still no radar built or bought.
+P11.1.2 | ok | recheck: 20 m, real_yard.md: faces 0.21 to 0.24 m apart, agreement 0.24. From near the house, not 20 m; say so.
+P11.1.10 | weaker | recheck: 20 m, gecko_decide.py prints the PNG size, not rerun by me; the 100 kB police limit has no source in the row.
+
+## Second key, batch 3 (04:12)
+P11.1.13 | ok | recheck: 20 m, keys of the G503 scan have no operator, authority, date or version.
+P11.1.17 | weaker | recheck: 20 m, 115 dB matches materials_output.txt, but the sentence reads as if the radar sees through foil. Say "The radar cannot see a person behind whole foil".
+P11.2.1 | weaker | recheck: 20 m, gecko_decide.py rescales near-house echoes (G501, G502, before the edge repair), not 20 m. At 20 m sitting is 0.03 in 8 min a unit (calculated), far under 0.26.
+P11.2.3 | ok | recheck: 20 m, done.txt P3.3.3 has the 3 to 6 s breath.
+P11.2.4 | weaker | recheck: 20 m, same source: 0.25 and 0.02 are not 20 m figures. Say so or use far numbers.
+P11.2.7 | weaker | recheck: 20 m, same: 0.09 and 0.47 are not 20 m figures.
+P11.2.8 | weaker | recheck: 20 m, same: 0.26 and 0.71 are not 20 m figures.
+P11.2.10 | ok | recheck: 20 m, materials.md first line: no look through metal.
+P11.2.17 | weaker | recheck: 20 m, a scope choice is not a ruling; NIJ page not reopened by me. State it as hex's decision to make.
+P11.2.19 | ok | recheck: 20 m, out of scope by the goal of a two-floor villa; NIJ page not reopened.
+P11.3.6 | ok | recheck: 20 m, row is already a 20 m figure; gecko_far.py exists, not rerun.
+P11.3.17 | wrong | recheck: 20 m, the units stand 20 m outside the garden wall, so "nobody can hold a radar at a wall" no longer applies. What is untested is standing in the open under fire.

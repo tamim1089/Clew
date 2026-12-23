@@ -21,3 +21,8 @@ beaver_join.py (rules frozen from damaged TRUE walls only, before any far piece 
 fc0e780b520bf42f0d62a9dca61d8a31e706abba58df69aa794fda9554e27bde  sim/lab/beaver_join.py
 4fc27235b07d104c984beb473d0b06c6a00779dfda1fe123c2a43791d895b2b1  docs/debate/agents/things/far_join_pred.md
 dd9170c5cf8ec8fc15fe3247e219a54aa015217a281e7c78a726e0df2c4f766b  docs/debate/agents/things/far_join_pred.md  (23:23:44, wording only: which files were on disk; guesses unchanged)
+beaver_furn_card.py (pass line, kill line and prediction in its header), before any card run, 2026-12-23 04:10:20; checked on the laptop only (dry run, stored front far scan, memory rule):
+49ebceefb7deb5350dbc50cce69609a7d06e5fd5c83e9a4814a33f61cdcd388b  sim/lab/beaver_furn_card.py
+officer note on furniture from 20 m and the script that made its numbers, 2026-12-23 04:10:20:
+45081e85e693dd50ba011f5fdf46b8e06f2c885f363ff318f6e0376b4e4cd61c  docs/debate/agents/things/furniture_20m_officer.md
+e40c48af33309dc86713ddcf3a4f211faf2c1e0423d2c5ba6918a9be178aae5f  sim/lab/beaver_furn_paths.py

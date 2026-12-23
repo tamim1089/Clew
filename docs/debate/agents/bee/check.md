@@ -233,3 +233,17 @@ P4.10.5 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as fa
 P4.10.7 | weaker | recheck: 20 m, circular: no true G502 wall lies at those depths, so 0.00 says nothing about copies on another house
 P4.10.13 | weaker | recheck: 20 m, no 20 m result of its own, only 'not run'; honest as a test, not solved
 P4.10.16 | ok | recheck: 20 m, reran crane_far_rows_aim.py west front (same as far_aim_rows.txt but one shuffle value, 0.14 for 0.15) and read the aimed score files
+
+## Crane's 12 repaired rows (04:13)
+P4.3.10 | ok | recheck: 20 m, reread G502 west raw echo at -3.69 m: -0.8 dB at 8 MHz, -104.0 dB at 4 MHz.
+P4.5.6 | ok | recheck: 20 m, text says not measured; matches my street-side finding.
+P4.5.8 | ok | recheck: 20 m, text now limits the 0.00 to G502 and names the test.
+P4.7.1 | ok | recheck: 20 m, auto files: west upstairs 8.2 m, 0.82 on wall, 0.17 of places; front 0.2 m, 0.00.
+P4.7.3 | ok | recheck: 20 m, far_aim_rows.txt has the one-height figures; text says the line-by-line move was not compared.
+P4.7.4 | ok | recheck: 20 m, reran crane_far_bee.py drone: 0.27 of 30.4 m, 0.79 on wall.
+P4.7.19 | ok | recheck: 20 m, same rerun: 0.27 of 30.4 m; noise margin marked calculated only.
+P4.8.1 | ok | recheck: 20 m, 18.4 + 9.1 = 27.5 m at 0.21 wrong from the two aimed runs; failure on G503 front is said.
+P4.9.13 | ok | recheck: 20 m, claude_pos_error.txt echo 5 mm: west 0.34 to 0.36 shown, front 0.30. Wrong share rose to 0.24 west.
+P4.9.19 | ok | recheck: 20 m, no number claimed.
+P4.10.7 | ok | recheck: 20 m, text calls the 0.00 circular and names the test.
+P4.10.13 | ok | recheck: 20 m, reran the depth split: 0.29, 0.39, 0.39, 0.37, 0.28.
