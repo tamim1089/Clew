@@ -1,0 +1,3 @@
+# cut 7.6..9.0 m of range; not tested = over 10% of aperture weight cut. SIMULATED.
+P2.4.19 | wall with ground, rows 3.33/3.83: OLD -34.6 dB at 5.31 m | NEW -58.8 dB at 8.10 m, not tested 3.57..5.61 m | nothing over -32 dB in the tested depths, not a full pass
+P2.4.19 | wall with ground, rows 2.81/3.31: OLD -32.3 dB at 5.10 m | NEW -52.3 dB at 8.28 m, not tested 3.57..5.61 m | nothing over -32 dB in the tested depths, not a full pass
