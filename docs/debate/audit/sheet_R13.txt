@@ -1,0 +1,71 @@
+# Sheet R13: 14 rows
+
+## P10.2.17
+Problem: Small number of doors
+Answer (solved): Not small in the practice set: villas G501 to G540 have 720 inner doorways, 249 of them open, and 38 of the 40 have an open one on the ground floor (counted in the simulator's plans). The five villas with scans have only 22 open ones, so an open-door score from those five stays weak.
+Source named: evidence: sim/lab/crow_doors.py, docs/debate/agents/crow/doors.txt, docs/research/one-side/test_protocol_99.md
+
+## P5.1.15
+Problem: Kitchen hatch
+Answer (ruled out): 20 m: a 0.9 by 0.6 m hatch at 1.0 to 1.6 m changes pole rows 2.3 and 2.8 m by under 0.5 dB and drone rows 4.5 and 6 m by under 0.1 dB (calculated, flat model with a 3.5 m wall, no noise).
+Source named: sim/lab/mole_far_rows.py dips() at h_rows 2.3, 2.8, 4.5, 6.0
+
+## P9.3.19
+Problem: Fan and compressor sound as a source
+Answer (ruled out): 20 m: through a closed 4 mm pane or a 5 cm open gap, a person's echo of compressor noise reaches 22 m at -21 dB at best and is 2 dB over a 25 dB night after 10 minutes of adding up, under the 10 dB set before the run, and 24 dB under the compressor itself (calculated; source, noise and echo levels assumed; a wide open window is not covered)
+Source named: evidence: sim/lab/seal_now.py, docs/debate/agents/seal/now_out.txt
+
+## P4.2.6
+Problem: Hollow block taken as solid
+Answer (solved): It depends on the block. Even slab: taking block as solid concrete moves depth 8.4 cm (20 cm wall). The hollow block drawn in G502 delays 21.4 to 25.8 cm, about like solid concrete (25.8), so there the mistake is near 0. Another drawn block (G503) delays about 40 cm, 15 cm more (calculated and simulated).
+Source named: evidence: docs/debate/agents/lynx/results.txt, docs/debate/agents/otter/real_yard.md
+
+## P4.7.5
+Problem: Parapet
+Answer (solved): A parapet stands above the 7 m roof. A straight ray to a point 4.5 m up, 5 m inside, crosses the facade at 5.5 m or lower even from a 10 m row, under it. To the top of the upper walls (7 m) a row above 7 m looks through the parapet: from 10 m the ray crosses at about 7.6 m. Our rows of 2.3 to 6 m stay under it (calculated).
+Source named: sim/lab/crane_geom.py (docs/debate/agents/crane/geom.txt)
+
+## P4.2.1
+Problem: Delay in the outer wall
+Answer (solved): The hollow block outer wall in G502 delays more than the 15.3 cm the focusing removes: the whole echo chain leaves 10.5 cm too deep, against 12.0 cm read in the images (simulated, 1.0 m, one house). It depends on the block: the same sum gives 25 cm for G503, so one fixed correction of 15 cm does not fit every house. Not measured from 20 m.
+Source named: evidence: docs/debate/agents/otter/otter_delay_out.txt, docs/debate/agents/otter/real_yard.md, docs/debate/agents/ant/wall_delay.md
+
+## P8.8.17
+Problem: Comparison with published measurements
+Answer (solved): Calculated block through-loss against NISTIR 6055 (measured by others, 194 mm, with their time gate): averaged over 1.6 to 4.8 GHz within 1 dB for 3 of 5 pairs and within 2.6 dB for all five; single frequencies are off by up to about 8 dB. Reflection has no measurement to compare
+Source named: evidence: sim/lab/block_nist.py
+
+## P9.5.10
+Problem: Current injected into the ground
+Answer (ruled out): A person in shoes on the floor changes a two-point ground resistance reading by at most 0.016 % up to 1 kHz, under the 0.1 % a meter repeats; bare wet feet could reach 17 % (upper bound, calculated; 500 ohm ground, 100 pF soles and meter repeatability assumed)
+Source named: evidence: sim/lab/seal_now.py, docs/debate/agents/seal/now_out.txt
+
+## P10.3.2
+Problem: Walls of another house
+Answer (solved): 20 m: the lines drawn from the aimed G502 scans score 0.33 shown on G502 and only 0.00 to 0.07 on the walls of G501, G503, G504 and G505, with 0.62 to 0.88 wrong (simulated; one house, the one the limit was set on, scan file lacks 4 repair marks).
+Source named: evidence: sim/lab/crow_now.py, docs/debate/agents/crow/now_out.txt
+
+## P4.2.7
+Problem: Error of our own position
+Answer (solved): From 20 m, a position error shared by all readings of one stop barely matters: 10 and 30 mm keep walls shown 0.30 to 0.38, wrong 0.20 to 0.30, against 0.35/0.21 west and 0.30/0.23 front with none. Fresh 30 mm error per reading gives 0.46 wrong west (simulated, G502, one house).
+Source named: evidence: docs/debate/agents/lynx/pos20_out.txt, sim/lab/lynx_pos20.py, docs/debate/agents/lynx/redo_runs.txt
+
+## P10.3.7
+Problem: Shuffled places
+Answer (solved): 20 m: giving each lane's depths to another lane drops shown from 0.57 to 0.31 (west) and from 0.48 to 0.24 (front) on the aimed G502 lines, so about half the score is not tied to the place. On the G503 front it does not drop at all: 0.49 shuffled against 0.44 for the rule (simulated; the G503 scan is old, without repair marks).
+Source named: evidence: sim/lab/crow_far_ctrl.py, docs/debate/agents/crow/far_ctrl.txt
+
+## P11.10.16
+Problem: What each of them shows today (names above are from memory, check them)
+Answer (solved): The first four in our list, from tests and makers' pages: Range-R gives a distance, Xaver 100 movement and range, Xaver 400 a blob view (tested by NIJ, 2014), Xaver 1000 sitting, standing or lying (maker's claim, 2022). Detex Pro shows count, place and movement (claim). What the others show, and which could not be read, stands in rows P11.10.5 to P11.10.15.
+Source named: https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf ; https://www.ojp.gov/pdffiles1/nij/grants/245944.pdf ; https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2022/eurosatory-2022-camero-tech-launches-xaver-1000-new-generation-of-3d-see-through-walls-systems ; https://www.policemag.com/technology/article/15541542/first-look-seeing-through-walls
+
+## P6.12.15
+Problem: Real recorded movement against made up movement
+Answer (solved): In runs with MOVE=measured no recording is replayed. Sway is slow random noise (under 0.5 Hz) scaled to the rms values of 48 standing people; sitting uses 0.7 and 0.6 mm from a 15 person seat study; lying has none. Breathing depth is from a 30-man lying study (chest 3.1 +- 1.1, belly 9.0 +- 2.5 mm), used for standing and sitting too; only the sine shape and the rate are chosen. The default, MOVE=old, is made-up movement throughout.
+Source named: evidence: sim/lab/people_v4_run.py
+
+## P3.9.8
+Problem: Two minutes per place
+Answer (solved): Two minutes per place is not enough from 20 m: one 25 mW unit finds standing, sitting and lying people 0.10, 0.00 and 0.00 of the time after 2 minutes, and 0.19, 0.03 and 0.02 after 16 (simulated echoes rescaled; the garden wall's 25 dB is a guess).
+Source named: evidence: docs/debate/agents/wolf/far.out, sim/lab/wolf_far.py

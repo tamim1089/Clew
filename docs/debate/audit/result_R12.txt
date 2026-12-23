@@ -1,0 +1,14 @@
+P4.4.13 | RIGHT | reran a copy of crane_now.py: 0.33 to 0.19 shown, 0.19 wrong, shuffled partners 0.07, walls moved 0.00 | none
+P4.2.2 | TOO STRONG | redid the sums (25-15.3-15=-5, +13=+8, +13=+21); 15 cm shift is also in the 20 m rule (crane_far_two, B_SHIFT); numbers hold, but "falls outside" the 20 cm window rests on 0.7 cm, while wall_delay.md puts the block spread at 4 to 12 cm before the shift | say "behind two walls the line is at about the edge of the 20 cm hit window"
+P10.3.12 | RIGHT | reran crow_now.py habit: rule 0.33, commonest places 0.00, 300 draws 0.05; proof_scan_check shows the 4 missing marks | none
+P10.3.8 | RIGHT | reran crow_now.py shuffle: gate on draws 0 m; gate off 201 and 222 m, 0.86 and 0.80 wrong, 0.36 and 0.47 shown | none
+P4.4.15 | RIGHT | reran crane_now copy: 26 places, wins 0.24; the 8-in-10 kill line is in the row's earlier test entry (git history of crane/items.md), not in the script | none
+P10.9.2 | RIGHT | read change-the-question.md and START_HERE section 4: ten filters and the two-failure rule are there | none
+P10.2.6 | RIGHT | read walls_ground_floor.md: 0.42 shown at 0.50 wrong, G502 west | none
+P1.10.10 | TOO STRONG | read DECISIONS.md: 0.84 at 20 % wrong at 5 cm, contact ruled out; but no 20 m figure exists to compare (the row says so) and at 1.0 m DECISIONS line 71 has 0.76 against 0.84, so "Contact would change it" is not shown for the stand | "Not compared at 20 m; contact is ruled out by hex. At 5 cm: 84 % ..."
+P2.9.19 | WRONG | reran raven_now.py copy west and front: levels match, but the average makes the copy 1 dB louder (rank3 -47 west, -35 front; with average -46, -34), it does not add suppression | replace "The average adds only 1 dB" with "The average does not help: the copy is 1 dB higher with it than with the 3 patterns alone (-47 and -35)"
+P1.1.1 | RIGHT | reran claude_far_sums.py (-1.8 dB at 5 m); README table gives 35 % west, 30 % street | none
+P10.2.10 | RIGHT | reran crow_far_ctrl on the committed aim lines (working-tree json files were overwritten at 04:56): 0.00 to 0.01 moved, 0.31 of 0.57, 0.24 of 0.48, G503 0.49 against 0.44; 1725 and 1704 in START_HERE | none for the row; restore the two far_lines_*_pole_aim.json files
+P8.9.5 | RIGHT | reran seal_now.py tones, six cases, json writes redirected: 0.21 to 0.69, 0.23 to 1.00, aligned 0.86 and 0.66 | none
+P3.5.8 | RIGHT | reran a copy of lynx_now.py both sides: 0.21/0.76 west, 0.66/0.66 front, 0.21 and 0.23 wrong at 8 MHz; c/2df = 18.74 and 9.37 m | none
+P2.7.9 | WRONG | checked remove_far.md, run scripts and npz keys: the mean-removal numbers (19.8 to 1.6, 9.7 to 0.5, G503 25.4) come from raven's unaimed pole scans (*_far20_pole.npz, no aim mark), not "aimed or pole scans"; 1 m screen numbers match results.txt | write "on unaimed pole scans"

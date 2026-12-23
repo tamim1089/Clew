@@ -1,0 +1,1 @@
+P1.6.9 | NOT ANSWERED | ran fox_highsums.py: 29, 12, 40, 20, 44 dB match; it computes corner echo over noise, no singular values or modes, so "room for modes shrinks with depth" is not shown | set to test: SVD of a 20 m scan against the noise level

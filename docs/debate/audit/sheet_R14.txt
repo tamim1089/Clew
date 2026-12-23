@@ -1,0 +1,61 @@
+# Sheet R14: 12 rows
+
+## P2.7.9
+Problem: Project out patterns that stay constant along the facade
+Answer (ruled out): Facade average removal does not replace the plain map at 20 m: on unaimed pole scans it cuts false metres at -40 dB (G502 west 19.8 to 1.6, front 9.7 to 0.5) but leaves a G503 false 25 m and changes what a long wall returns, so it is used only beside the untouched picture (simulated). From 1.0 m with a 5 cm screen: east and west 72 to 88 percent, front and back 94 to 53.
+Source named: docs/debate/agents/raven/remove_far.md; docs/debate/agents/raven/results.txt
+
+## P3.3.18
+Problem: Blur during the walk
+Answer (solved): 20 m, units standing at each stop: a light pole swaying 45 mm rms (1.5 s period) while the radio sweeps does not blur the walls if a sweep takes 0.5 s and is lined up on the house front: west 0.37 to 0.38 shown, 0.16 to 0.22 wrong. With 16 mm sway and a 2 s sweep it fails on the west: 0.39 to 0.49 wrong (simulated, G502, 3 tries). Walking on during a sweep is not tried.
+Source named: sim/lab/claude_sway_in_sweep.py; docs/debate/claude_sway_in_sweep.txt
+
+## P7.8.8
+Problem: Radar position and walls
+Answer (solved): The outer wall's own echo can reference every place: with 2 cm and 10 cm random errors toward the house at each antenna place, lining up on it keeps G502's score from 20 m (west 0.36 to 0.37 shown, 0.21 to 0.22 wrong; street 0.30, 0.23), the same as with exact places (simulated, 3 tries a side). So a wrong place need not move the walls. One house.
+Source named: sim/lab/claude_depth_shake.py; docs/debate/claude_depth_shake.txt
+
+## P4.2.2
+Problem: Delay in each inner wall
+Answer (solved): Even slab: 8.7 cm more for each 10 cm inner wall. Hollow block as drawn in G502: about 25 cm for the outer wall and 13 cm for each inner one. After 15.3 cm removed and 15 cm drawn nearer, about -5, +8 and +21 cm are left behind zero, one and two inner walls, so behind two walls the line sits at about the edge of the 20 cm hit window (calculated, other houses differ).
+Source named: evidence: docs/debate/agents/ant/wall_delay.md, docs/debate/agents/lynx/results.txt, sim/lab/claude_wall_rule.py
+
+## P1.10.10
+Problem: Does contact with the wall change it
+Answer (ruled out): hex rules out touching the house, so contact is not used. What it would bring at 20 m is not known: no 20 m figure can be set beside it, because only two single sides were scanned from there. Antennas 5 cm from the walls, all four sides, gave 84 % of G502 ground floor inner walls at 20 % wrong (simulated, one villa, drawing limit chosen with the true plan, doorways forgiven).
+Source named: docs/debate/DECISIONS.md; docs/debate/NIGHT.md
+
+## P2.9.19
+Problem: What remains after the best pair
+Answer (solved): 20 m: after the two methods together (3 strongest patterns over places, then the plain average) the garden-wall copy reads -46 dB west and -34 dB front, middle wall-free lane, from -28 and -22; 8 and 16 percent of lanes stay above -32 dB. The average does not help: with the 3 patterns alone the copy is 1 dB lower (-47 and -35). Control, 3 random patterns: -29 and -23 (simulated, G502 aimed scans, one house).
+Source named: sim/lab/raven_now.py; docs/debate/agents/raven/now_out.txt
+
+## P3.6.9
+Problem: Array along a pole
+Answer (solved): 20 m: with one position error of 10 mm shared by each stop, walls shown are 0.31 to 0.35 and wrong lines 0.20 to 0.28, against 0.35/0.21 and 0.30/0.23 with none (simulated, Ibis's run). Lining every sweep up on the house front allows more (hardware.md).
+Source named: evidence: sim/lab/ibis_pos.py, docs/debate/agents/ibis/check.md
+
+## P3.4.4
+Problem: Radar echo of the outer wall as a ruler
+Answer (solved): 20 m: the echo of the house front reads the distance to it from one sweep to about 0.6 mm (middle; 95 of 100 sweeps within 1.5 mm, worst 6 mm), with 10 cm errors put in and the noise of a 1 microwatt radio, through the garden wall (simulated, G502 aimed scans, west and street, one house).
+Source named: sim/lab/claude_face_ruler.py; docs/debate/claude_face_ruler.txt
+
+## P3.4.10
+Problem: Autofocus from the data
+Answer (solved): 20 m: yes, for walls. Lining every sweep up on the house front's own echo (one delay, one phase) gives the score back after random 10 cm errors toward the house at every antenna place: west 0.36 to 0.37 shown, 0.21 to 0.22 wrong, street 0.30 and 0.23, the same as with no errors; without it up to 0.49 wrong (simulated, G502, 3 tries a side). One house.
+Source named: sim/lab/claude_depth_shake.py; docs/debate/claude_depth_shake.txt
+
+## P3.4.17
+Problem: Drift over 60 m of walk
+Answer (solved): 20 m: a drift growing evenly to 0.5 m toward the house over the 12 to 16 m walk along one side puts 0.40 of the west lines wrong; lining every sweep up on the house front brings it back to 0.36 shown, 0.21 wrong, street 0.30 and 0.23, as with no drift (simulated, G502, one house). Each side is reset by its own front, so a longer walk adds nothing toward the house; along the house 10 cm is allowed.
+Source named: sim/lab/claude_face_ruler.py; docs/debate/claude_face_ruler.txt; docs/debate/claude_field_shake_rows.txt
+
+## P6.12.15
+Problem: Real recorded movement against made up movement
+Answer (solved): In runs with MOVE=measured no recording is replayed. Sway is slow random noise (under 0.5 Hz) scaled to the rms values of 48 standing people; sitting uses 0.7 and 0.6 mm from a 15 person seat study; lying has none. Breathing depth is from a 30-man lying study: chest 3.1 +- 1.1 mm for standing and sitting, belly 9.0 +- 2.5 mm for lying only. The sine shape, the rate, the spread of the sitting sway and the share of each body part are chosen. The default, MOVE=old, is made-up movement throughout.
+Source named: evidence: sim/lab/people_v4_run.py
+
+## P3.4.8
+Problem: Satellite position with phase
+Answer (solved): 20 m, for walls: not needed. With every sweep lined up on the house front, 10 cm errors at each stop toward and along the house leave the wall score inside our limits in 19 of 20 tries (simulated, G502), and a tape on the ground is better than that. Two receivers with antennas would be USD 740. For hearing people and for phase between two units it is not judged.
+Source named: sim/lab/claude_field_shake.py; docs/debate/claude_field_shake_rows.txt; docs/hardware.md

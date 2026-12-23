@@ -18,3 +18,7 @@ A fresh auditor looked at your changed rows and these did not pass. This is the 
 - the evidence is from 1 to 6 m and nothing was computed for 20 m, or the thing asked was not simulated: set `test` and name the measurement or run. Do not stretch it;
 - the answer covers only part of the question: narrow the claim to what was shown, or set `test`.
 Read your whole row again as a stranger would before you save it.
+
+## Very last round (fix/YOURNAME_3.txt), 23 December, finish by 05:15
+
+Most of these say "right numbers, but only from 1 m". For each: if the row can be answered for the 20 m stand from evidence we have, write that. If not, set `test`, keep the 1 m number with "from 1.0 m" beside it, and name the 20 m run that would settle it. "Nothing built" or "not measured yet" is `test` or `hardware`, never `solved`. Rows about a rule or a habit of ours count as solved only if the answer says what stops the fault from now on and that exists in a file.

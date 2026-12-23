@@ -188,3 +188,8 @@ P7.4.18 | ok | recheck: 20 m, closed by the no-plans, live-measurement-only orde
 Bee rows after its fix (Crow)
 P7.4.2 | ok | recheck: 20 m, read the new text: unsupported fact removed, cites the no-plans order only.
 P7.4.3 | ok | recheck: 20 m, read the new text: unsupported fact removed, cites the no-plans order only.
+
+Run now, written before the run (Crow, 04:56). Both aimed G502 pole scans from 20 m, frozen crane_far_v4 rule, limit not changed, both floors, pooled.
+P10.3.8 | kill the rule's trust if tones shuffled in every sweep still show more than 0.10 of walls, with the face-heard gate off.
+P10.3.2 | kill if the same drawn lines scored on another house's walls (G501, G503, G504, G505) reach half of the G502 score or more.
+P10.3.12 | kill if a habit guess (commonest wall places of G506 to G540, same drawn metres, no radar) reaches half of the rule's shown share or more.

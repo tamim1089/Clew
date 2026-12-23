@@ -230,3 +230,10 @@ P1.2.11 | ok | recheck: 20 m, reran fox_materials.py: gypsum pair 2.1 dB once, e
 P1.1.8 | ok | recheck: 20 m, 2.2 cm strip against my 10 cm figure: -7.8 + 20 log10(2.17/10) = -21.1 dB.
 P1.1.9 | ok | recheck: 20 m, 1.9 cm strip: -22.0 dB by the same scaling, -21.8 at 0.5 mm steps.
 P1.2.15 | ok | recheck: 20 m, 2.08 - 1.63 = 0.45 m and no level quoted; 2.08 m is for pole heights, from 6 m the same sum gives 2.41 m.
+
+## Run now, 04:55 (G502 aimed pole scans west and front, 20 m, simulated; script sim/lab/otter_now.py)
+Kill numbers, written before the run:
+- P2.1.2 split by row: the finding "pole height does not fade the garden copy" dies if the 2.3 m and 2.8 m medians differ by more than 6 dB, or either row has the copy over -32 dB in under 50 % of wall-free lanes. Control: a wrong depth, 1.35 m, in lanes with no wall there.
+- P2.5.5 high band (4.0 to 4.8 GHz) minus low (1.6 to 2.4): the idea dies for this stand if walls against garden copy separate under 0.80 (0.5 is a coin) on either side, or within 0.10 of walls moved 1.0 m.
+- P2.5.19 width in depth 6 dB under the peak: dies the same way, under 0.80 or within 0.10 of the moved walls.
+Result: no kill number triggered against the garden copy (0.94/0.98 band, 1.00 width; 2.3 to 2.8 m differs 5.7 and 4.1 dB). Moved-wall control empty (0 loud places), so all three stay test. Other-false-peak comparison was added after the first look.

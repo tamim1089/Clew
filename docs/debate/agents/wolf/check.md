@@ -43,3 +43,8 @@ P6.3.20 | ok | recheck: 20 m, handover/parts/people.md line 34: 0.39 a house; fi
 P5.8.15 | ok | recheck: 20 m, batch2.out line 19: 1 mm -17.1 dB, 10 mm +2.0 dB; row is now test.
 P5.9.20 | ok | recheck: 20 m, reran bat_small.py: echo -22.5 dB, once through -2.7 dB, so 5.4 dB there and back.
 P5.11.15 | ok | recheck: 20 m, signal_doors_log.md lines 65-72: 9 open, 23 shut, ranges as written, open doors in two villas only.
+
+Run-now tests, written before the run, 04:55. All calculated at 20 m, G501 to G505, no new trace.
+P6.5.1 | kill | sitting share found under 0.50 with two opposite units, 8 min each, 25 mW (also killed if the gain over one unit 2 min is under 3 dB).
+P6.5.2 | kill | the same for lying people: share found under 0.50.
+P6.8.2 | kill | with the echo-strength line that keeps 9 in 10 people, more than 1 in 10 cats (12 dB weaker) pass. Control: shuffled labels, which must give about 9 in 10.

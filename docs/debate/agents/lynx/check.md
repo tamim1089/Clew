@@ -165,3 +165,10 @@ P2.8.7 | ok | recheck: 20 m, none (1 m rows): matches the geometry and DECISIONS
 P2.8.11 | ok | recheck: 20 m, none (1 m rows): DECISIONS names garden wall foot and the longer path, both counted as inner walls
 P2.10.19 | ok | recheck: 20 m, none (1 m rows): crane/runs.txt line 8 has 0.13 at 0.98; limit note is there
 P3.3.13 | ok | recheck: 20 m, none (1 m rows): noise:0 0.71 and model:0 0.76 at 20 % wrong, as written
+
+## Run-now tests, written 04:55 before the run (aimed G502 west and front, rule of crane_far_v4 with limit -32, simulated). Kill numbers will not move.
+P3.5.16 | half bands 1.6-3.2 and 3.2-4.8 GHz: picking a half is dead if neither half shows at least the full band's share on either face with wrong lines at most 0.40
+P3.5.8 | 16 MHz steps: dead if on either face shown falls under 2/3 of full or wrong lines pass 0.40 (holes_aim_runs.txt already holds a rule C figure for this)
+P3.10.11 | 16 stops instead of 32 or 40 (and every third stop): dead if shown drops by more than 10 % on either face, or wrong lines pass 0.40
+Control for all: the same lines scored with the true walls moved 1 m and 2.5 m
+04:56 Result: P3.5.16 not dead by the kill number (front lower half passes, west halves fail) -> test. P3.5.8 16 MHz dead (0.21/0.76 west). P3.10.11 past kill on west (14 % drop) -> stays test, walking data not run. Numbers: now_out.txt

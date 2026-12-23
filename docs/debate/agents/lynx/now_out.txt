@@ -1,0 +1,12 @@
+front | full | stops 40 of 40, tones 401 | shown 0.30 wrong 0.23 of 9.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+front | 1.6-3.2 | stops 40 of 40, tones 201 | shown 0.42 wrong 0.21 of 12.8 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+front | 3.2-4.8 | stops 40 of 40, tones 201 | shown 0.30 wrong 0.24 of 9.2 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+front | 16 MHz | stops 40 of 40, tones 201 | shown 0.66 wrong 0.66 of 45.6 m drawn | walls moved 1 m 0.13, 2.5 m 0.00
+front | 16 stops | stops 16 of 40, tones 401 | shown 0.34 wrong 0.22 of 10.3 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+front | every 3rd stop | stops 14 of 40, tones 401 | shown 0.32 wrong 0.19 of 9.6 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+west  | full | stops 32 of 32, tones 401 | shown 0.35 wrong 0.21 of 18.4 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+west  | 1.6-3.2 | stops 32 of 32, tones 201 | shown 0.39 wrong 0.59 of 35.8 m drawn | walls moved 1 m 0.17, 2.5 m 0.06
+west  | 3.2-4.8 | stops 32 of 32, tones 201 | shown 0.38 wrong 0.50 of 29.9 m drawn | walls moved 1 m 0.21, 2.5 m 0.11
+west  | 16 MHz | stops 32 of 32, tones 201 | shown 0.21 wrong 0.76 of 57.6 m drawn | walls moved 1 m 0.00, 2.5 m 0.03
+west  | 16 stops | stops 16 of 32, tones 401 | shown 0.30 wrong 0.15 of 17.2 m drawn | walls moved 1 m 0.00, 2.5 m 0.05
+west  | every 3rd stop | stops 11 of 32, tones 401 | shown 0.27 wrong 0.29 of 15.6 m drawn | walls moved 1 m 0.00, 2.5 m 0.05

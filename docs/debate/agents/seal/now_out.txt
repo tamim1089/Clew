@@ -1,0 +1,37 @@
+middle case 125 Hz closed 4 mm pane 1.5 m2: echo at 22 m -36 dB, night noise 35, after 60 s -33 dB; echo under direct 24 dB
+middle case 125 Hz open gap 5 cm by 1 m: echo at 22 m -36 dB, night noise 35, after 60 s -33 dB; echo under direct 24 dB
+middle case 500 Hz closed 4 mm pane 1.5 m2: echo at 22 m -48 dB, night noise 35, after 60 s -45 dB; echo under direct 24 dB
+middle case 500 Hz open gap 5 cm by 1 m: echo at 22 m -36 dB, night noise 35, after 60 s -33 dB; echo under direct 24 dB
+middle case 1000 Hz closed 4 mm pane 1.5 m2: echo at 22 m -54 dB, night noise 35, after 60 s -51 dB; echo under direct 24 dB
+middle case 1000 Hz open gap 5 cm by 1 m: echo at 22 m -36 dB, night noise 35, after 60 s -33 dB; echo under direct 24 dB
+best case 125 Hz closed 4 mm pane 1.5 m2: echo at 22 m -21 dB, night noise 25, after 600 s 2 dB; echo under direct 24 dB
+best case 125 Hz open gap 5 cm by 1 m: echo at 22 m -21 dB, night noise 25, after 600 s 2 dB; echo under direct 24 dB
+best case 500 Hz closed 4 mm pane 1.5 m2: echo at 22 m -33 dB, night noise 25, after 600 s -10 dB; echo under direct 24 dB
+best case 500 Hz open gap 5 cm by 1 m: echo at 22 m -21 dB, night noise 25, after 600 s 2 dB; echo under direct 24 dB
+best case 1000 Hz closed 4 mm pane 1.5 m2: echo at 22 m -39 dB, night noise 25, after 600 s -16 dB; echo under direct 24 dB
+best case 1000 Hz open gap 5 cm by 1 m: echo at 22 m -21 dB, night noise 25, after 600 s 2 dB; echo under direct 24 dB
+shoes, 100 Hz: person 31.8 Mohm, change at most 0.0016 %
+shoes, 1000 Hz: person 3.2 Mohm, change at most 0.0157 %
+control, bare wet feet 3000 ohm: change at most 17 %
+## west full
+  both floors: SHOWN 0.35 of all 36.9 m (0.35 of the 36.9 m looked at), wrong 0.21 of 18.4 m | walls moved 1.0 m 0.00, 2.5 m 0.06 | walls cut: 7.1 m drawn
+wrong 0.21 of 18.4 m
+## west plain
+  both floors: SHOWN 0.13 of all 36.9 m (0.13 of the 36.9 m looked at), wrong 0.69 of 35.9 m | walls moved 1.0 m 0.00, 2.5 m 0.06 | walls cut: 23.6 m drawn
+wrong 0.69 of 35.9 m
+## west aligned
+  both floors: SHOWN 0.11 of all 36.9 m (0.11 of the 36.9 m looked at), wrong 0.86 of 67.3 m | walls moved 1.0 m 0.15, 2.5 m 0.07 | walls cut: 54.7 m drawn
+wrong 0.86 of 67.3 m
+## front full
+  both floors: SHOWN 0.30 of all 23.7 m (0.30 of the 23.7 m looked at), wrong 0.23 of 9.1 m | walls moved 1.0 m 0.00, 2.5 m 0.00 | walls cut: 0.0 m drawn
+wrong 0.23 of 9.1 m
+## front plain
+  both floors: SHOWN 0.00 of all 23.7 m (0.00 of the 23.7 m looked at), wrong 1.00 of 22.4 m | walls moved 1.0 m 0.13, 2.5 m 0.00 | walls cut: 22.4 m drawn
+wrong 1.00 of 22.4 m
+## front aligned
+  both floors: SHOWN 0.79 of all 23.7 m (0.79 of the 23.7 m looked at), wrong 0.66 of 55.1 m | walls moved 1.0 m 0.14, 2.5 m 0.00 | walls cut: 46.3 m drawn
+wrong 0.66 of 55.1 m
+50 Hz: echo under direct sound, block 70 dB, closed 4 mm pane 14 dB
+125 Hz: echo under direct sound, block 86 dB, closed 4 mm pane 30 dB
+500 Hz: echo under direct sound, block 110 dB, closed 4 mm pane 54 dB
+1000 Hz: echo under direct sound, block 122 dB, closed 4 mm pane 66 dB

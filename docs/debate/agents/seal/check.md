@@ -97,3 +97,8 @@ P10.2.19 | ok | Badger's note of 20:12. Also ran proof_scan_check.py on the west
 P10.3.5 | ok | walls_ground_floor.md line 98; simulator_and_realism.md line 36.
 P9.9.6 | ok | re-read 04:40: both antenna figures and the height are now given.
 P9.10.12 | ok | re-read: set to test, the open window is stated.
+
+## Run-now tests, kill numbers written before the run (04:55)
+- P9.3.19 (sum): kill if a person's echo of compressor noise at 22 m, best case (open gap or pane, quiet night, 10 min adding up), stays under 10 dB over the noise.
+- P8.9.5 (stored G502 aimed west and front scans, crane_far_v4): kill if filling every second tone lowers walls shown or raises wrong share by more than 0.02. Control: all tones.
+- P9.5.10 (sum): kill if a person on the floor in shoes changes the ground resistance reading by under 0.1 % (meter repeatability, assumed). Control: bare wet feet must come out above it.

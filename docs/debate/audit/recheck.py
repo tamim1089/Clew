@@ -38,6 +38,8 @@ print(len(bad), "rows failed the audit |", len(op), "now test, hardware or hex |
 print("not changed, by owner:", dict(collections.Counter(A[i]["by"] for i in same)))
 if sys.argv[1:2] == ["deal"]:
     new = [i for i in new if A[i]["by"] not in sys.argv[3:]]   # owners still at work
+    if "all" in sys.argv: new = [i for i in A if A[i]["s"] in ("solved", "ruled out") and (i not in D or i in moved) and last.get(i) != line(i)]   # everything claimed whose present text no blind checker has seen
+    if "never" in sys.argv: new = [i for i in A if A[i]["s"] in ("solved", "ruled out") and i not in D and i not in last]   # claimed, never ticked, never on a sheet
     n = int(sys.argv[2]); k0 = len(glob.glob(H + "sheet_R*.txt")); random.seed(20261225 + k0); random.shuffle(new)
     for k in range(n):
         s = new[k::n]; o = [f"# Sheet R{k0 + k + 1:02d}: {len(s)} rows", ""]

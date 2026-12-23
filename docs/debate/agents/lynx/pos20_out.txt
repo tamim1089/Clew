@@ -1,0 +1,8 @@
+west  | 10 mm per stop, seed 1 | shown 0.32 wrong 0.20 of 19.4 m | walls moved 1 m 0.00
+west  | 10 mm per stop, seed 2 | shown 0.33 wrong 0.22 of 18.3 m | walls moved 1 m 0.00
+west  | 30 mm per stop, seed 1 | shown 0.34 wrong 0.28 of 21.9 m | walls moved 1 m 0.00
+front | 10 mm per stop, seed 1 | shown 0.32 wrong 0.23 of 10.2 m | walls moved 1 m 0.00
+west  | 30 mm per stop, seed 2 | shown 0.31 wrong 0.26 of 20.7 m | walls moved 1 m 0.00
+front | 10 mm per stop, seed 2 | shown 0.31 wrong 0.22 of 9.9 m | walls moved 1 m 0.00
+front | 30 mm per stop, seed 1 | shown 0.38 wrong 0.22 of 12.7 m | walls moved 1 m 0.00
+front | 30 mm per stop, seed 2 | shown 0.30 wrong 0.30 of 11.8 m | walls moved 1 m 0.00

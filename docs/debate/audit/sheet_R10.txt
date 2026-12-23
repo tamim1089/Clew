@@ -1,0 +1,86 @@
+# Sheet R10: 17 rows
+
+## P2.10.19
+Problem: No radar control
+Answer (solved): A guess with no radar (the average plan of G503 to G505) shows 0.13 of G502 walls at 0.98 wrong on the same scorer, so it does not explain the radar result, whose limit was picked with the true plan (simulated, run by Crane, checked by Lynx).
+Source named: docs/debate/agents/crane/runs.txt; sim/lab/crane_controls.py
+
+## P10.7.12
+Problem: Idle card
+Answer (solved): The lane script stops after 2 hours without work (480 waits of 15 s) but does not stop the machine, so an empty card keeps billing until someone runs colab stop.
+Source named: evidence: tools/colab/claude_queue/lanes.py
+
+## P8.2.15
+Problem: Two looks that cannot be subtracted
+Answer (solved): Two looks to be subtracted are traced in one batch, because separate traces do not repeat well enough (up to 100 % change on some antennas, measured on the simulator).
+Source named: sim/lab/people_around.py, trace(): both looks of a spot go in one batch; project memory note 'tracer-not-repeatable'
+
+## P9.2.15
+Problem: Call to prayer loudspeakers
+Answer (ruled out): Through block walls only: the call to prayer echo from inside crosses block twice and ends 86 to 122 dB under the direct sound at the same wall (calculated by mass law). A closed 4 mm single pane, in and out, leaves only 34 dB under at 125 Hz, 52 at 500, 64 at 1,000 (calculated from a leaflet figure seen only in a search summary; window area not counted, open window not covered, no 50 Hz value)
+Source named: evidence: sim/lab/seal_sums.py
+
+## P3.7.16
+Problem: Travel time map through the house
+Answer (ruled out): Travel time through the house cannot count inner walls: the delay is 29, 42 and 56 cm for one, two and three walls, so a step of 13 to 14 cm with 17 to 26 cm spread, 0.6 and 0.5 spreads, under the preset limit (simulated, METHOD 6).
+Source named: evidence: docs/agents/2026-12-22/walls.md
+
+## P4.10.20
+Problem: Picture next to the truth
+Answer (solved): 20 m: the picture was made and looked at: west misses three upstairs walls (9.4, 12.0, 12.9 m behind the face) and draws false marks at 5.6 to 5.9 m; front draws none upstairs and runs marks across doorways, which is all of its wrong fifth (simulated).
+Source named: docs/debate/agents/crane/far_walls_vs_truth.png, docs/debate/agents/crane/far_break.txt
+
+## P6.3.17
+Problem: Person behind a shield
+Answer (solved): 20 m, two units at one end of the front: a metal shield 1.2 m 0.3 m from a person on the street side hides the person from both (100 % of 600 spots, walls left out); one to one side leaves both units clear (calculated). So that shadow is drawn not known.
+Source named: evidence: sim/lab/bat_far_two.py, docs/debate/agents/bat/far_two.out
+
+## P6.3.20
+Problem: Nobody at all
+Answer (solved): Nobody heard: the officer page drawing code writes '0 people heard. There may be others anywhere.' for a searched floor, never 'empty'; the earlier detector gave 0.39 false people a house and missed most sitters (simulated).
+Source named: evidence: sim/figs/fig_officer_view.py, docs/handover/parts/people.md
+
+## P10.8.3
+Problem: 1.6 GB of disk free
+Answer (solved): Disk is 100 % used with 1.4 GB free at 20:20 (measured), just over the 1.2 GB floor, and it fell by 0.1 GB within two minutes.
+Source named: evidence: docs/handover/START_HERE.md section 8; df at 20:18 and 20:20
+
+## P3.10.7
+Problem: Greedy choice against a full plan
+Answer (solved): A list of places built on another villa gives no steady gain over an even route: better on G501 at 16 places (0.50 against 0.44) and G502 at 8 (0.56 against 0.44), worse on G502 at 16 (0.75 against 0.78) (simulated, 16 bodies each, 1.0 m).
+Source named: evidence: docs/debate/agents/lynx/results.txt
+
+## P3.3.13
+Problem: Repeat of the same path for averaging
+Answer (ruled out): Averaging noise by repeating the path does not help walls at 20 percent wrong: with the yard gone and no receiver noise at all the score is 71 percent, no better than the 76 percent with noise; with the yard there it is 0 (G502 east and west, simulated, limit picked with the true plan).
+Source named: docs/debate/agents/raven/results.txt; sim/lab/raven_tests.py
+
+## P2.8.11
+Problem: The labels were mostly chance hits
+Answer (solved): The old 77 percent on G502 east came from the foot of the garden wall and a longer yard path, both drawn near inner walls, not from the inside (simulated).
+Source named: docs/debate/DECISIONS.md
+
+## P4.10.1
+Problem: Walls moved by 2.5 m
+Answer (solved): 20 m: walls moved 1.0 and 2.5 m score under 0.1, against about a third at the true places (simulated, aimed G502).
+Source named: docs/debate/agents/crane/auto/raw_hollow_G502_west_far20_pole_aim.txt, docs/debate/agents/crane/auto/raw_hollow_G502_front_far20_pole_aim.txt, sim/lab/claude_seed_noise.py
+
+## P6.5.14
+Problem: Power
+Answer (solved): UAE rules list 25 mW for radiodetermination at 2400 to 2483.5 MHz, 44 dB above our 1 microwatt (V4.0 opened; Heron and Lynx read the same limit in the newer V5.0). That band is 83 MHz wide, so the depth cell is about 1.8 m (calculated): more power, much coarser placing. Approval of a home built unit is unknown.
+Source named: evidence: https://ib-lenhardt.com/assets/pdf/archive/UWB_and_SRD_Regs_V4.0.pdf
+
+## P5.1.15
+Problem: Kitchen hatch
+Answer (ruled out): 20 m: from the pole a 0.9 by 0.6 m hatch changes rows 2.3 and 2.8 m by under 0.5 dB (calculated, flat model, no noise), so the pole rows over the garden wall cannot see it; drone heights not calculated.
+Source named: sim/lab/mole_far_redo.py; rerun 04:27 after the db() fix, same numbers; re-look asked
+
+## P6.4.8
+Problem: Behind a fridge
+Answer (solved): 20 m, two units at one end of the front: a fridge 0.7 m 0.3 m from a person on the street side hides the person from both (100 % of 600 spots, walls left out); one to one side leaves both units clear (calculated). So that shadow is drawn not known.
+Source named: evidence: sim/lab/bat_far_two.py, docs/debate/agents/bat/far_two.out
+
+## P10.9.19
+Problem: Plans more than it builds
+Answer (solved): True today: many plans and lists, no radar built and nothing bought. The cure is one bench measurement.
+Source named: evidence: docs/handover/START_HERE.md section 2

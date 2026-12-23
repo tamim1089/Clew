@@ -1,0 +1,17 @@
+P1.5.4 west true walls: pieces with a run 3 of 4; end errors median 0.33 m, within 0.5 m 0.83 of 6 ends
+   piece g_y_step length 2.48 shown 0.84 end errors [0.3, 0.1]
+   piece g_y_street0 length 4.31 shown 0.95 end errors [0.5, 1.2]
+   piece g_y_street0 length 2.3 shown 0.0 end errors None
+   piece g_y_back0 length 2.57 shown 1.0 end errors [0.1, 0.4]
+P1.5.4 west walls moved 2.5 m: pieces with a run 0 of 4; end errors median nan m, within 0.5 m 0.00 of 0 ends
+P1.5.4 front true walls: pieces with a run 3 of 4; end errors median 0.77 m, within 0.5 m 0.17 of 6 ends
+   piece g_x_cross1 length 8.75 shown 0.48 end errors [4.0, 2.6]
+   piece g_x_cross2 length 0.35 shown 0.75 end errors [0.1, 0.7]
+   piece g_x_cross2 length 2.7 shown 1.0 end errors [0.6, 0.8]
+   piece g_x_closet0 length 3.66 shown 0.0 end errors None
+P1.5.4 front walls moved 2.5 m: pieces with a run 0 of 4; end errors median nan m, within 0.5 m 0.00 of 0 ends
+P1.2.7 true walls: short pieces shown 0.75 of 0.4 m, long pieces shown 0.59 of 25.3 m
+P1.2.7 walls moved 2.5 m: short pieces shown 0.00 of 0.4 m, long pieces shown 0.00 of 25.3 m
+P1.8.12 west: antenna places 32 (x -0.5 to 11.9, y -22.49 to -22.49) with a straight line through both east openings: 0
+P1.8.12 front: antenna places 40 (x -0.5 to 15.1, y -21.82 to -21.82) with a straight line through both east openings: 0
+P1.8.12 front: a walk reaching x -1.1 m would have such a line (the aimed walk starts at -0.5)

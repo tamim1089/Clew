@@ -1,0 +1,6 @@
+west  ruler error, one shot: middle 0.60 mm, 95 of 100 shots within 1.50 mm, worst 2.3 mm (2232 shots, 100 mm errors put in, noise of 1 microwatt)
+west  drift 0.5 m, raw           shown 0.37 wrong 0.40 of  26.2 m drawn | walls moved 1 m 0.02, 2.5 m 0.03
+west  drift 0.5 m, aligned       shown 0.36 wrong 0.21 of  18.4 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+front ruler error, one shot: middle 0.57 mm, 95 of 100 shots within 1.51 mm, worst 6.0 mm (2836 shots, 100 mm errors put in, noise of 1 microwatt)
+front drift 0.5 m, raw           shown 0.31 wrong 0.29 of  15.8 m drawn | walls moved 1 m 0.00, 2.5 m 0.11
+front drift 0.5 m, aligned       shown 0.30 wrong 0.23 of   9.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00

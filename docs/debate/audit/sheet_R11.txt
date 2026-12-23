@@ -1,0 +1,81 @@
+# Sheet R11: 16 rows
+
+## P3.9.13
+Problem: First rough picture in one minute
+Answer (solved): A first picture after 4 places shows people badly: 0.10 to 0.20 of bodies reach the limit (simulated, 16 bodies per villa). A one minute picture may show marks found, never empty rooms
+Source named: evidence: docs/debate/agents/lynx/results.txt
+
+## P6.12.10
+Problem: False people per 100 houses
+Answer (solved): Today 21 false marks in 54 houses of two floors, 39 per 100 houses, against a goal of 1 (simulated, noise and copies only).
+Source named: evidence: docs/handover/parts/people.md
+
+## P4.2.7
+Problem: Error of our own position
+Answer (solved): Own position error hurts far more when phase is added: 1 cm rms keeps about 0.7 of walls (0.67 in my run, 71 % in Raven's jit:10, which is 10 mm) and 3 cm about 0.1, for error independent from stop to stop; a slowly wandering 3 cm keeps 0.71 (simulated, G502, 1.0 m, limit picked with the true plan). Aim under 5 mm.
+Source named: evidence: docs/debate/agents/lynx/results_hand.txt, docs/debate/agents/raven/results.txt
+
+## P5.11.14
+Problem: Only two test villas have open doors
+Answer (solved): True: only two of the four test villas have open doors, so the open score of 0.71 rests on 9 doorways and its range 0.63 to 0.81 straddles the 0.70 kill line (simulated).
+Source named: results/neon/signal_doors_log.md
+
+## P4.10.10
+Problem: Score by wall and not by metre
+Answer (solved): 20 m: by wall, 6 of 15 wall faces are drawn over more than half their length, against about a third by metre (simulated, aimed G502). Report both.
+Source named: sim/lab/crane_far_break.py (docs/debate/agents/crane/far_break.txt), sim/lab/claude_seed_noise.py
+
+## P1.6.9
+Problem: Singular values above the noise
+Answer (solved): 20 m: from a 10 m drone, V, 1 microwatt, 27 m away, an inner floor corner is 29 and 12 dB over noise behind one and two walls on tile, 40 and 20 on carpet; 25 mW adds 44 dB (calculated, noise only, no clutter). Room for modes shrinks with depth.
+Source named: sim/lab/fox_highsums.py (calculated)
+
+## P9.2.16
+Problem: Aircraft noise
+Answer (ruled out): Through block walls only: aircraft noise into a room and back out ends 70 dB under the direct sound at 50 Hz and 122 dB at 1,000 Hz (calculated by mass law). A closed 4 mm single pane, in and out, leaves only 34 dB under at 125 Hz, 52 at 500, 64 at 1,000 (calculated from a leaflet figure seen only in a search summary; window area not counted, open window not covered, no 50 Hz value)
+Source named: evidence: sim/lab/seal_sums.py
+
+## P5.1.3
+Problem: Width of 0.7 to 1.0 m
+Answer (solved): Weakly: 22 doorways 0.8 to 1.05 m wide beat solid wall places 66 times in 100 and 12 were marked, while 13 % of solid places are marked too (frozen front-only run, true wall lines, simulated).
+Source named: sim/lab/mole_door_classes.py and docs/debate/agents/mole/door_classes.txt
+
+## P4.10.15
+Problem: Score with doorway pieces left out
+Answer (solved): 20 m: with lines across doorways counted wrong the wrong share is about a fifth on both faces; forgiven it is under a tenth west and nothing on the front (simulated). Report the stricter pair.
+Source named: sim/lab/crane_far_break.py (docs/debate/agents/crane/far_break.txt)
+
+## P11.4.2
+Problem: Both floors
+Answer (solved): 20 m: both floors are drawn at once, each with its name (screenshots at 390 and 1440 px). Upstairs shows little: 0.00 of its wall places from the street and 0.17 from the west (simulated, practice G502).
+Source named: app/live.html ; docs/pictures/live_view_20m_1440.png ; docs/debate/agents/crane/items.md
+
+## P2.6.5
+Problem: Vehicle as a screen behind the radar
+Answer (ruled out): 20 m: a car behind us adds its own copy, about -15 dB at 3 m (20 dB front to back, both equal paths counted), and cannot shade rows above 2 m (calculated).
+Source named: sim/lab/otter_far_rows.py and sim/lab/lynx_recheck_otter.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P10.7.19
+Problem: Machine switched off at the end
+Answer (solved): Nothing switches the machine off by itself on purpose: neither lane nor watcher calls colab stop. Whoever owns the card must stop it after the last fetch.
+Source named: evidence: tools/colab/claude_queue/lanes.py; docs/handover/parts/simulator_and_realism.md
+
+## P4.11.3
+Problem: Walls heard and drawn in the wrong place
+Answer (solved): 20 m: the garden wall to house copy lands one garden depth inside. Strongest mark within 0.15 m of it, median over lanes with no wall: -28.5 dB at 2.49 m west, -26.3 at 1.82 m front (simulated, aimed pole). Rule C drops marks within 0.25 m of one and two garden depths, so both strips must show as not looked at.
+Source named: sim/lab/fox_far_nine_copy.py, rerun by Mole 04:27; re-look asked
+
+## P5.8.19
+Problem: Which places saw it
+Answer (solved): Which sides saw it is known: each box stores the sides it was seen from, so we can list them. Antenna rows are not stored.
+Source named: evidence: sim/lab/things4_house.py
+
+## P2.8.7
+Problem: Loudness against distance did not separate them
+Answer (solved): Loudness against distance does not expose the mirrored yard: it keeps its depth like a wall. The screen echo and anything hitting from behind do move with our distance (simulated).
+Source named: docs/debate/DECISIONS.md
+
+## P8.3.20
+Problem: Drone body and blades
+Answer (solved): 20 m: the order now has two units, men or drones. The UAE wall radar class covers about 1 m and bars aircraft, so both need a permit for police and rescue. Drone body and blades are still not simulated.
+Source named: docs/debate/agents/FAR.md; TDRA V5.0

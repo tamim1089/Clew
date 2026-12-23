@@ -137,3 +137,8 @@ P4.2.7 | weaker | recheck: 20 m, Raven's jit:10 is 10 mm, not 10 cm (raven_tests
 P4.2.2 | ok | recheck: 20 m, none (1 m row), fixed text: 17-15, 26-15, 35-15 = 2, 11, 20 cm against a 20 cm hit window.
 P4.2.7 | weaker | recheck: 20 m, none (1 m row), fixed text: 1 cm 0.67 and 3 cm 0.11 are for error independent from stop to stop; in the same file a slowly wandering error keeps 0.71 at 3 cm. Say "independent from stop to stop".
 P4.2.7 | ok | recheck: 20 m, none (1 m row), text as it now stands: says the 3 cm figure is for stop to stop error and a slowly wandering 3 cm keeps 0.71, matching results_hand.txt.
+
+## Run-now tests, written before running (04:55:29)
+P2.9.19 | run: on aimed G502 west and front, the two best removals together (frozen rank3, then the plain average over places), copy level at the garden depth on wall-free lanes; control: 3 random patterns instead | kill: "the two take the copy out" dies if the middle lane stays above -32 dB on either side.
+P3.3.18 | run: aimed G502 west and front, every antenna place off by rms 5 and 10 mm on each axis, seeds 1 2 3, scored by crane_far_v4.py functions; controls: rms 100 mm must break it, walls moved 1.0 and 2.5 m | kill: an error size is not tolerated if on either side the middle seed loses more than 20 % of the true metres or doubles the false metres.
+Results (04:58:58): P2.9.19 middle lane -46 (west), -34 (front), below the -32 kill number; control -29, -23. P3.3.18 5 and 10 mm inside the kill number, but the 100 mm control did not break the front (nor did 300 and 1000 mm, added after), so the row stays test.

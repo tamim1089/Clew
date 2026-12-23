@@ -1,4 +1,4 @@
-# 19 decisions that would settle 254 open problems
+# 19 decisions that would settle 257 open problems
 
 For hex, night of 22 to 23 December 2026. A short yes, no or number is enough. What I suggest stands under each one. Numbers are simulated or calculated unless it says otherwise.
 
@@ -16,7 +16,7 @@ Settles 84 rows.
 
 My suggestion: No for the first version. Pictures from tools the police already use may be shown next to ours later.
 
-Settles 12 rows.
+Settles 14 rows.
 
 **4. Upstairs: a drone or a pole?**
 
@@ -106,7 +106,7 @@ Settles 27 rows.
 
 My suggestion: Yes. The raw scans, about 9 GB, exist only on this laptop. Code and notes are on GitHub. The laptop is also nearly full, so old scans could move to that disk.
 
-Settles 1 rows.
+Settles 2 rows.
 
 **19. Shall the two AIs swap builder and attacker?**
 

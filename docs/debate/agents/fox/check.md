@@ -78,3 +78,7 @@ P2.6.12 | ok | recheck: 20 m, redone: atan(5/27) 10.5 degrees to the 1 m target,
 P5.4.8 | ok | recheck: 20 m, reran things_physics.py: fridge 9.3 to 10.3 dB over block wall at 2.0 m depth, nothing through metal. A near sum, not a 20 m one, and the text says so
 P5.4.11 | ok | recheck: 20 m, reran things_physics.py and read mole_things.txt: steel door 8.2 and glass sliding door 5.3 dB louder, shut wood 2.3 to 7.2 weaker in the cited files; the doorway table reaches 8.8, so 7 is not a ceiling
 P10.5.17 | ok | recheck: 20 m, reran gecko_far.py at -17 dB (-26 plus 9), 120 s: standing 0.13, sitting and lying 0.00. Noise only, rescaled from 1 m echoes
+NOW 04:56, kill numbers written before the run (sim/lab/fox_now.py, aimed G502 west and front, frozen rule of crane_far_v4.py):
+P1.8.12 | kill | if 0 antenna places in the two files have a straight line through both east openings, these scans cannot answer the row
+P1.2.7 | kill | "short walls are found as often" dies if solid pieces under 1.5 m are shown at less than half the share of longer ones
+P1.5.4 | kill | median end error of found runs over 0.5 m

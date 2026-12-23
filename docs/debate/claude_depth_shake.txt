@@ -1,0 +1,40 @@
+west  not shaken, raw            shown 0.35 wrong 0.21 of  18.4 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+west  20 mm draw 1, raw          shown 0.32 wrong 0.29 of  22.7 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+front not shaken, raw            shown 0.30 wrong 0.23 of   9.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+west  not shaken, aligned        shown 0.37 wrong 0.21 of  17.7 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+west  20 mm draw 1, aligned      shown 0.37 wrong 0.21 of  17.7 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+front not shaken, aligned        shown 0.30 wrong 0.23 of   9.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+west  5 mm draw 1, raw           shown 0.36 wrong 0.24 of  19.0 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+west  20 mm draw 2, raw          shown 0.28 wrong 0.35 of  24.3 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+front 5 mm draw 1, raw           shown 0.33 wrong 0.21 of   9.9 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+west  5 mm draw 1, aligned       shown 0.37 wrong 0.21 of  17.7 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+west  20 mm draw 2, aligned      shown 0.37 wrong 0.21 of  17.7 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+west  5 mm draw 2, raw           shown 0.34 wrong 0.28 of  20.5 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+front 5 mm draw 1, aligned       shown 0.30 wrong 0.23 of   9.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+west  20 mm draw 3, raw          shown 0.31 wrong 0.29 of  21.8 m drawn | walls moved 1 m 0.00, 2.5 m 0.05
+front 5 mm draw 2, raw           shown 0.34 wrong 0.21 of  10.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+west  5 mm draw 2, aligned       shown 0.37 wrong 0.21 of  17.7 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+west  20 mm draw 3, aligned      shown 0.37 wrong 0.21 of  17.5 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+west  5 mm draw 3, raw           shown 0.36 wrong 0.24 of  17.3 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+front 5 mm draw 2, aligned       shown 0.30 wrong 0.23 of   9.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+west  5 mm draw 3, aligned       shown 0.37 wrong 0.21 of  17.7 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+front 5 mm draw 3, raw           shown 0.33 wrong 0.21 of  10.0 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+west  100 mm draw 1, raw         shown 0.25 wrong 0.41 of  23.0 m drawn | walls moved 1 m 0.02, 2.5 m 0.06
+front 5 mm draw 3, aligned       shown 0.30 wrong 0.23 of   9.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+west  100 mm draw 1, aligned     shown 0.37 wrong 0.21 of  17.5 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+front 100 mm draw 1, raw         shown 0.37 wrong 0.21 of  13.6 m drawn | walls moved 1 m 0.00, 2.5 m 0.03
+west  100 mm draw 2, raw         shown 0.26 wrong 0.49 of  24.4 m drawn | walls moved 1 m 0.04, 2.5 m 0.10
+west  100 mm draw 2, aligned     shown 0.37 wrong 0.21 of  17.5 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+front 100 mm draw 1, aligned     shown 0.30 wrong 0.23 of   9.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+west  100 mm draw 3, raw         shown 0.33 wrong 0.45 of  28.9 m drawn | walls moved 1 m 0.02, 2.5 m 0.11
+front 100 mm draw 2, raw         shown 0.30 wrong 0.34 of  14.2 m drawn | walls moved 1 m 0.00, 2.5 m 0.05
+west  100 mm draw 3, aligned     shown 0.36 wrong 0.22 of  17.4 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+front 100 mm draw 2, aligned     shown 0.30 wrong 0.23 of   9.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+front 100 mm draw 3, raw         shown 0.24 wrong 0.42 of  14.2 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+front 100 mm draw 3, aligned     shown 0.30 wrong 0.23 of   9.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+front 20 mm draw 1, raw          shown 0.36 wrong 0.27 of  12.0 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+front 20 mm draw 1, aligned      shown 0.30 wrong 0.23 of   9.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+front 20 mm draw 2, raw          shown 0.34 wrong 0.26 of  11.6 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+front 20 mm draw 2, aligned      shown 0.30 wrong 0.23 of   9.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+front 20 mm draw 3, raw          shown 0.39 wrong 0.17 of  13.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+front 20 mm draw 3, aligned      shown 0.30 wrong 0.23 of   9.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00

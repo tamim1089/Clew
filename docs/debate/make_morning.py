@@ -46,7 +46,7 @@ page = f'''<!doctype html>
 <p>No. A walking adult was noticed in 2 of 16 tries. Someone walking past in the street set it off too. The screen says "People: not known", and nobody may read an empty picture as an empty house.</p>
 
 <h2>Furniture and doors</h2>
-<p>No furniture, except maybe one very big mirror, and it would look like a piece of wall. We can't tell an open door from a shut one.</p>
+<p>No furniture, except maybe one very big mirror, and it would look like a piece of wall. We can't tell an open door from a shut one. A sign that found shut doors in the practice house was no better than a coin in the second one.</p>
 
 <h2>The garden</h2>
 <p>We don't search the garden. The garden wall throws back echoes that cover parts of the house, and we mark those parts as not looked at.</p>
@@ -56,6 +56,7 @@ page = f'''<!doctype html>
 
 <h2>What to buy</h2>
 <p>Nothing yet. The list is ready: two small radios and cables, about USD 1,645 before the shop's shipping and duties. Order it only after our rule works on a new pretend house. <a href="../hardware.md">The full list.</a></p>
+<p>One thing came off the later list: two satellite receivers, about USD 740. The program can use the front of the house as its ruler, so two men with a tape measure are exact enough for the walls. That was tried on one pretend house.</p>
 
 <h2>The problems page</h2>
 <p>All 2,330 problems have an answer. {n} have a tick. Tonight we picked 48 ticks at random and checked them again: 29 held, 4 were wrong, and 15 said too much or missed the question. {again}Every one that failed lost its tick. Some we corrected, and those got a tick back only when a new checker said they were right. The rest of the list needs a fix, a test, a real radio, or a word from you.</p>

@@ -1,0 +1,20 @@
+west: garden depth 2.49 m
+  [P2.1.2] copy depth     both rows : median  -28.7 dB, over -32 in 100% of 10.5 m of lanes
+  [P2.1.2] copy depth     row 2.3 m : median  -26.0 dB, over -32 in 100% of 10.5 m of lanes
+  [P2.1.2] copy depth     row 2.8 m : median  -31.7 dB, over -32 in 85% of 10.5 m of lanes
+  [P2.1.2] control 1.35 m both rows : median  -54.3 dB, over -32 in 0% of 10.5 m of lanes
+  [P2.1.2] control 1.35 m row 2.3 m : median  -53.5 dB, over -32 in 0% of 10.5 m of lanes
+  [P2.1.2] control 1.35 m row 2.8 m : median  -57.1 dB, over -32 in 0% of 10.5 m of lanes
+  wall places 369, loud 151; moved 1.0 m places 304, loud 0; other loud false peaks 64
+  [P2.5.5] high minus low: walls median -7.29 dB, garden copy -1.93, other false peaks -7.52 | walls against copy 0.94, against other false 0.52
+  [P2.5.19] width: walls median 0.33 m, garden copy 0.06, other false peaks 0.24 | walls against copy 1.00, against other false 0.75
+front: garden depth 1.82 m
+  [P2.1.2] copy depth     both rows : median  -27.4 dB, over -32 in 80% of 14.0 m of lanes
+  [P2.1.2] copy depth     row 2.3 m : median  -25.5 dB, over -32 in 85% of 14.0 m of lanes
+  [P2.1.2] copy depth     row 2.8 m : median  -29.6 dB, over -32 in 70% of 14.0 m of lanes
+  [P2.1.2] control 1.35 m both rows : median  -53.8 dB, over -32 in 0% of 14.0 m of lanes
+  [P2.1.2] control 1.35 m row 2.3 m : median  -53.3 dB, over -32 in 0% of 14.0 m of lanes
+  [P2.1.2] control 1.35 m row 2.8 m : median  -55.2 dB, over -32 in 0% of 14.0 m of lanes
+  wall places 237, loud 109; moved 1.0 m places 206, loud 0; other loud false peaks 27
+  [P2.5.5] high minus low: walls median -9.53 dB, garden copy -1.75, other false peaks -9.38 | walls against copy 0.98, against other false 0.57
+  [P2.5.19] width: walls median 0.36 m, garden copy 0.09, other false peaks 0.27 | walls against copy 1.00, against other false 0.77

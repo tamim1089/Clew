@@ -1,0 +1,8 @@
+west  | 1.6-4.4 | stops 32 of 32, tones 351 | shown 0.35 wrong 0.21 of 18.4 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+front | 1.6-4.4 | stops 40 of 40, tones 351 | shown 0.30 wrong 0.23 of 9.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+west  | 1.6-4.2 | stops 32 of 32, tones 326 | shown 0.37 wrong 0.21 of 18.4 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+front | 1.6-4.2 | stops 40 of 40, tones 326 | shown 0.30 wrong 0.23 of 9.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+west  | 2.0-4.4 | stops 32 of 32, tones 301 | shown 0.36 wrong 0.21 of 18.4 m drawn | walls moved 1 m 0.00, 2.5 m 0.06
+front | 2.0-4.4 | stops 40 of 40, tones 301 | shown 0.30 wrong 0.23 of 9.1 m drawn | walls moved 1 m 0.00, 2.5 m 0.00
+west  | 1.6-4.4, 16 stops | stops 16 of 32, tones 351 | shown 0.30 wrong 0.17 of 17.9 m drawn | walls moved 1 m 0.00, 2.5 m 0.05
+front | 1.6-4.4, 16 stops | stops 16 of 40, tones 351 | shown 0.33 wrong 0.22 of 10.3 m drawn | walls moved 1 m 0.00, 2.5 m 0.00

@@ -137,3 +137,8 @@ Tally: 36 rows. 27 ok, 6 weaker, 3 wrong. The verdicts of Mole's rows stand exce
 | P2.1.1 | ok | recheck: 20 m, last look: row now says -50 dB, nothing drawn, aimed strength unknown |
 | P2.4.3 | ok | recheck: 20 m, same words added |
 | P2.6.9 | ok | recheck: 20 m, same words added |
+
+## Run now, written 04:55 before running (aimed G502 west and front, rule C at -32 dB, sim/lab/crane_now.py)
+- P4.4.13: keep a line only where the 2.3 m and 2.8 m rows alone both draw it (same lane, 0.2 m). DEAD if, both faces pooled, the wrong share is 0.15 or more (full file 0.21) or shown falls under 0.25. Control: partner lanes shuffled; walls moved 1.0 m.
+- P4.7.3: share of wrong lines of the 2.3 m row that the 2.8 m row also draws, against the same share for right lines. "False lines move with height" is DEAD if wrong lines are matched less than 0.2 below right ones.
+- P4.4.15: map level where a face wall meets a crossing wall, against places on the same wall 0.6 m or more from any such meeting. DEAD if the meeting wins fewer than 8 times in 10.

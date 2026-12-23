@@ -1,0 +1,86 @@
+# Sheet R09: 17 rows
+
+## P5.3.6
+Problem: Lintel over the opening
+Answer (solved): 20 m: a lintel echoes like wall. Row 2.3 m loses 3.7 dB over an open door and row 2.8 none (calculated, two scripts). So rows over the garden wall read the lintel and cannot say whether the door under it is open.
+Source named: sim/lab/mole_far_rows.py; rerun 04:27 after the db() fix, same numbers; re-look asked
+
+## P2.8.4
+Problem: Removing constant patterns also removes long walls
+Answer (solved): Removing constant patterns can cost walls: on G502 front and back with a 5 cm screen, facade average removal took walls shown at 20 percent wrong from 94 to 53 percent; at 10 and 1 percent wrong nothing changed (0.42, 0.43 and 0.39, 0.40). East and west with the yard gone lost none (simulated, one villa, limit picked with the true plan).
+Source named: docs/debate/agents/raven/results.txt
+
+## P10.9.2
+Problem: Tries a third filter on the same data
+Answer (solved): Seen here: about ten filters on the same echoes in one day, against the user's own two-failure rule.
+Source named: evidence: docs/handover/START_HERE.md section 4
+
+## P2.7.9
+Problem: Project out patterns that stay constant along the facade
+Answer (ruled out): Facade average removal cannot replace the plain map: with a screen 5 cm out it raised east and west from 72 to 88 percent but cut front and back from 94 to 53 (simulated, one villa, 20 percent wrong, limit picked with the true plan); use it only as a second map.
+Source named: docs/debate/agents/raven/results.txt; sim/lab/raven_hood2.py; sim/lab/raven_hood.py
+
+## P3.1.17
+Problem: Away from the pool
+Answer (ruled out): 20 m: a pool is a flat level surface that mirrors an almost level ray away from the man; its effect on the ground path from 20 m is not traced and no officer choice hangs on it.
+Source named: sim/lab/raven_far_p3.py
+
+## P3.9.8
+Problem: Two minutes per place
+Answer (solved): Two minutes per place is not enough for people sitting or lying: 32 places at 120 s found standing 73 of 109, sitting 12 of 107, lying 3 of 108 (simulated, old 1.0 m distances).
+Source named: evidence: docs/debate/agents/TEAM.md
+
+## P5.11.5
+Problem: True walls given or not
+Answer (solved): Every current door number is with the true walls given (simulated). No sound score with found walls exists.
+Source named: results/neon/signal_doors_log.md
+
+## P4.10.12
+Problem: Score per side
+Answer (solved): 20 m: by side, west and front each show about a third (simulated, aimed G502); there is no east or back file, so those sides have no number. Report each side by itself.
+Source named: sim/lab/crane_far_break.py (docs/debate/agents/crane/far_break.txt), sim/lab/claude_seed_noise.py
+
+## P4.10.2
+Problem: Walls of another house
+Answer (solved): 20 m: the G502 lines scored against the plans of G503, G504 and G505 show at most 0.11 of their walls (simulated, aimed scans).
+Source named: sim/lab/crane_far_rows_aim.py (docs/debate/agents/crane/far_aim_rows.txt)
+
+## P4.10.9
+Problem: Only near walls counted
+Answer (solved): 20 m: walls under 8 m behind the face show about 0.3 and deeper ones about 0.4 (simulated, aimed G502), so the score is not made of near walls only. One house.
+Source named: sim/lab/crane_far_break.py (docs/debate/agents/crane/far_break.txt), sim/lab/claude_seed_noise.py
+
+## P6.11.19
+Problem: Tag thrown through a window
+Answer (ruled out): A tag through a window enters and touches the house, and it tells the people inside. Outside our rules.
+Source named: evidence: docs/debate/agents/TEAM.md
+
+## P8.2.5
+Problem: Duplicate path table too small
+Answer (solved): The duplicate table holds 268 million slots; 268 against 536 million agrees to -92 dB or better. Two ray seeds still differ by 10 to 21 dB under the echo, 2 to 7 m deep, in the worse of two windows (simulated).
+Source named: docs/research/one-side/simulation_realism_2026-12-22.md, 'Sixth fault'
+
+## P2.10.3
+Problem: Outside removed, house kept
+Answer (solved): Done at 1 m: with the outside removed and the house kept, G502 east and west show 76 percent of walls at 20 percent wrong against 0 with the yard (simulated, drawing limit picked with the true plan).
+Source named: docs/debate/agents/raven/results.txt; docs/debate/claude_P2_items.md
+
+## P5.2.20
+Problem: State we cannot tell, shown as unknown
+Answer (solved): The dip cannot tell open from shut: open beats shut 50 times in 100, median dips 2.3 and 1.3 dB (9 open, 20 shut, simulated). Every door mark must show state unknown.
+Source named: sim/lab/mole_door_classes.py and docs/debate/agents/mole/door_classes.txt
+
+## P6.12.15
+Problem: Real recorded movement against made up movement
+Answer (solved): In runs with MOVE=measured no recording is replayed: sway is slow random noise (under 0.5 Hz) scaled to the rms values of 48 standing people, sitting uses 0.7 and 0.6 mm from a 15 person seat study, lying has none, breathing is made up. The default, MOVE=old, is made-up movement throughout.
+Source named: evidence: sim/lab/people_v4_run.py
+
+## P5.2.5
+Problem: Shut
+Answer (solved): Weakly: 20 shut doorways beat solid places 69 times in 100 (range 58 to 79) and 10 were marked, against 13 % of solid places (simulated, true wall lines; our scans favour shut doors).
+Source named: sim/lab/mole_door_classes.py and docs/debate/agents/mole/door_classes.txt
+
+## P10.8.19
+Problem: Zip for a third AI
+Answer (solved): A zip for a third AI exists (103 MB, 6797 files, built 16:25, links stripped), so it lacks everything from this evening. Rebuild before sending.
+Source named: evidence: tools/make_handover_zip.py

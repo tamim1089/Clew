@@ -1,5 +1,7 @@
 # How narrow may the radio be before the walls are gone? (Lynx)
 
+**04:56 note: the half-band result below does not hold on the newer aimed scans.** There (G502, rule frozen, simulated) 1.6 to 3.2 GHz shows 0.39 west (0.59 wrong) and 0.42 front (0.21 wrong), 3.2 to 4.8 shows 0.38 (0.50) and 0.30 (0.24), against 0.35 (0.21) and 0.30 (0.23) for the full band (now_out.txt). The table below is from the older scans.
+
 ## Prediction, written 23:50 before any band was cut
 Crane's rule C as frozen, G502 west and front pole and G503 front, walls of both floors under 6 m depth.
 1.6 GHz of band: within 0.05 of the full 3.2 GHz. 800 MHz: shown falls by about a third. 320 MHz: under 0.15 shown, over half the lines wrong. 80 MHz: no better than the same walls moved 1 m.
@@ -37,7 +39,7 @@ Prediction: wrong. I said 800 MHz would do and 1.6 GHz would equal the full band
 Scripts: sim/lab/lynx_band.py, lynx_band_ceiling.py. Runs: band_runs.txt, band_ceiling.txt.
 
 ## Rows
-P10.5.5 | solved | 20 m: 1.6 to 4.4 GHz is enough and 2.0 to 4.4 scores the same on G502 (G503 falls 0.18 to 0.09); any 1.6 GHz half draws none (simulated) | lynx/band.md
+P10.5.5 | solved | 20 m: 1.6 to 4.4 GHz scores as the full band on G502 (simulated); whether half the band is enough depends on the scan (see the 04:56 note) | lynx/band.md
 P3.5.16 | test | 20 m: picking a half after measuring the wall cannot work on G502 (both halves empty); on G503 the top half is better than the full band (0.26/0.41 against 0.18/0.73) but still fails | lynx/band.md
 P3.5.1 | test | 20 m: under 1.6 GHz is not in the stored tones; 1.6 to 2.4 alone draws 0.00 to 0.17 with 0.68 to 0.81 wrong. Needs a trace below 1.6 | lynx/band.md
 P3.5.2 | test | 20 m: 1 to 2 GHz is not in the stored tones; from 1.6 a 0.8 GHz piece shows no usable wall, so a 1 GHz piece is unlikely to (not run) | lynx/band.md

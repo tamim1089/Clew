@@ -1,0 +1,29 @@
+west nothing removed             : copy at 2.49 m, 10.5 m of wall-free lanes: middle lane -28 dB, loudest -16 dB, above -32 dB in 100 %
+west rank3                       : copy at 2.49 m, 10.5 m of wall-free lanes: middle lane -47 dB, loudest -26 dB, above -32 dB in 8 %
+west rank3 then average          : copy at 2.49 m, 10.5 m of wall-free lanes: middle lane -46 dB, loudest -26 dB, above -32 dB in 8 %
+west control: 3 random patterns  : copy at 2.49 m, 10.5 m of wall-free lanes: middle lane -29 dB, loudest -17 dB, above -32 dB in 100 %
+front nothing removed             : copy at 1.82 m, 12.3 m of wall-free lanes: middle lane -22 dB, loudest -13 dB, above -32 dB in 100 %
+front rank3                       : copy at 1.82 m, 12.3 m of wall-free lanes: middle lane -35 dB, loudest -28 dB, above -32 dB in 18 %
+front rank3 then average          : copy at 1.82 m, 12.3 m of wall-free lanes: middle lane -34 dB, loudest -28 dB, above -32 dB in 16 %
+front control: 3 random patterns  : copy at 1.82 m, 12.3 m of wall-free lanes: middle lane -23 dB, loudest -13 dB, above -32 dB in 98 %
+west 0 mm seed 0: true 12.9 of 36.9 m, false 3.8, drawn 18.4 | walls moved 1.0/2.5 m: 0.0/2.1 m | face heard, limit -32.0
+west 5 mm seed 1: true 12.0 of 36.9 m, false 6.4, drawn 21.7 | walls moved 1.0/2.5 m: 0.0/2.2 m | face heard, limit -32.0
+west 5 mm seed 2: true 12.3 of 36.9 m, false 5.6, drawn 20.0 | walls moved 1.0/2.5 m: 0.0/2.1 m | face heard, limit -32.0
+west 5 mm seed 3: true 11.7 of 36.9 m, false 7.5, drawn 22.4 | walls moved 1.0/2.5 m: 0.0/2.1 m | face heard, limit -32.0
+west 10 mm seed 1: true 11.6 of 36.9 m, false 7.5, drawn 23.2 | walls moved 1.0/2.5 m: 0.0/2.2 m | face heard, limit -32.0
+west 10 mm seed 2: true 11.9 of 36.9 m, false 7.1, drawn 23.4 | walls moved 1.0/2.5 m: 0.0/2.2 m | face heard, limit -32.0
+west 10 mm seed 3: true 12.5 of 36.9 m, false 7.2, drawn 22.5 | walls moved 1.0/2.5 m: 0.0/2.2 m | face heard, limit -32.0
+west 100 mm seed 1: true 10.7 of 36.9 m, false 11.3, drawn 28.5 | walls moved 1.0/2.5 m: 0.4/2.6 m | face heard, limit -32.0
+front 0 mm seed 0: true 7.0 of 23.7 m, false 2.1, drawn 9.1 | walls moved 1.0/2.5 m: 0.0/0.0 m | face heard, limit -32.0
+front 5 mm seed 1: true 8.7 of 23.7 m, false 2.1, drawn 10.8 | walls moved 1.0/2.5 m: 0.0/0.0 m | face heard, limit -32.0
+front 5 mm seed 2: true 8.9 of 23.7 m, false 2.8, drawn 11.7 | walls moved 1.0/2.5 m: 0.0/0.0 m | face heard, limit -32.0
+front 5 mm seed 3: true 9.0 of 23.7 m, false 2.7, drawn 11.8 | walls moved 1.0/2.5 m: 0.0/0.0 m | face heard, limit -32.0
+front 10 mm seed 1: true 9.8 of 23.7 m, false 2.7, drawn 12.5 | walls moved 1.0/2.5 m: 0.0/0.0 m | face heard, limit -32.0
+front 10 mm seed 2: true 8.8 of 23.7 m, false 3.4, drawn 12.5 | walls moved 1.0/2.5 m: 0.0/0.0 m | face heard, limit -32.0
+front 10 mm seed 3: true 9.1 of 23.7 m, false 3.3, drawn 12.5 | walls moved 1.0/2.5 m: 0.0/0.0 m | face heard, limit -32.0
+front 100 mm seed 1: true 8.6 of 23.7 m, false 3.6, drawn 13.9 | walls moved 1.0/2.5 m: 0.0/0.0 m | face heard, limit -32.0
+DONE
+west 300 mm seed 1: true 10.5 of 36.9 m, false 12.9, drawn 29.7 | walls moved 1.0/2.5 m: 0.5/2.8 m | face heard, limit -32.0
+west 1000 mm seed 1: true 11.4 of 36.9 m, false 13.0, drawn 32.4 | walls moved 1.0/2.5 m: 0.0/3.4 m | face heard, limit -32.0
+front 300 mm seed 1: true 9.1 of 23.7 m, false 3.5, drawn 14.4 | walls moved 1.0/2.5 m: 0.0/0.0 m | face heard, limit -32.0
+front 1000 mm seed 1: true 7.2 of 23.7 m, false 3.5, drawn 12.0 | walls moved 1.0/2.5 m: 0.0/0.0 m | face heard, limit -32.0

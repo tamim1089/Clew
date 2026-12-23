@@ -1,0 +1,9 @@
+full file                 : shown 0.33, wrong 0.21 of 27.5 m
+both rows agree           : shown 0.19, wrong 0.19 of 21.3 m
+partner lanes shuffled    : shown 0.07, wrong 0.22 of 8.2 m
+agree, walls moved 1.0 m  : shown 0.00, wrong 1.00 of 21.3 m
+right lines of the 2.3 m row also drawn by the 2.8 m row: 0.69 of 25.1 m
+wrong lines of the 2.3 m row also drawn by the 2.8 m row: 0.46 of 8.9 m
+wall meetings: 26 places, median -32.7 dB; other places on the same walls: 156, median -29.5 dB; meeting wins 0.24 of the time
+--- 4.4.15 again, meetings inside a doorway left out, as the other places already were:
+wall meetings: 26 places, median -32.7 dB; other places on the same walls: 156, median -29.5 dB; meeting wins 0.24 of the time

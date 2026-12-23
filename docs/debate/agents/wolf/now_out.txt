@@ -1,0 +1,5 @@
+P6.5.1 / P6.5.2, 25 mW (garden wall not counted: best case)
+  sitting  one unit 2 min 0.12 | two opposite 8 min 0.37 | median gain 7.6 dB | control one side 16 min 0.31
+  lying    one unit 2 min 0.06 | two opposite 8 min 0.21 | median gain 7.6 dB | control one side 16 min 0.19
+P6.8.2 place and walls unknown       | line keeps 0.90 of people, passes 0.32 of cats | shuffled control 0.91 | cat must be 18 dB weaker for 0.10
+P6.8.2 distance and walls corrected  | line keeps 0.90 of people, passes 0.27 of cats | shuffled control 0.90 | cat must be 15 dB weaker for 0.10

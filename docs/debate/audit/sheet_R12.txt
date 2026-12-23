@@ -1,0 +1,71 @@
+# Sheet R12: 14 rows
+
+## P4.4.13
+Problem: Coherence across the heights
+Answer (ruled out): 20 m: keeping only lines that the 2.3 and 2.8 m rows both draw cuts shown from about a third to about a fifth and leaves about a fifth of lines wrong (simulated, aimed G502, one house). Shuffled partner lanes: under a tenth.
+Source named: sim/lab/crane_now.py (docs/debate/agents/crane/now_out.txt)
+
+## P4.2.2
+Problem: Delay in each inner wall
+Answer (solved): Even slab: 8.7 cm more for each 10 cm inner wall. Hollow block as drawn in G502: about 25 cm for the outer wall and 13 cm for each inner one. After 15.3 cm removed and 15 cm drawn nearer, about -5, +8 and +21 cm are left behind zero, one and two inner walls, so behind two walls the line falls outside the 20 cm hit window (calculated, other houses differ).
+Source named: evidence: docs/debate/agents/ant/wall_delay.md, docs/debate/agents/lynx/results.txt, sim/lab/claude_wall_rule.py
+
+## P10.3.12
+Problem: Lines at the most common depths
+Answer (solved): 20 m: a guess with no radar, using the commonest wall places of G506 to G540 and the same drawn metres, shows 0.00 of G502 walls; 300 draws by how common show 0.05, against the rule's 0.33 (simulated; one house, the one the limit was set on, scan file lacks 4 repair marks).
+Source named: evidence: sim/lab/crow_now.py, docs/debate/agents/crow/now_out.txt
+
+## P10.3.8
+Problem: Shuffled tones
+Answer (solved): 20 m: with tones shuffled in every sweep the face echo is not heard and nothing is drawn. Without that gate the rule draws over 200 m of lines, 80 to 86 % wrong, and still shows 0.36 to 0.47, so a shown share alone proves nothing (simulated G502, one house, the one the limit was set on, scan file lacks 4 repair marks).
+Source named: evidence: sim/lab/crow_now.py, docs/debate/agents/crow/now_out.txt
+
+## P4.4.15
+Problem: Corner echoes as anchors
+Answer (ruled out): 20 m: where a wall meets a crossing wall the map is not brighter: at 26 such places it beats other places on the same wall only about a quarter of the time, where 8 in 10 was needed (simulated, aimed G502, one house).
+Source named: sim/lab/crane_now.py (docs/debate/agents/crane/now_out.txt)
+
+## P10.9.2
+Problem: Tries a third filter on the same data
+Answer (solved): It happened: about ten filters on the same echoes in one day. The rule that stops it is written down: after two failures, list three ways that use other information and test the cheapest the same hour. Nothing enforces it.
+Source named: evidence: docs/handover/memory/change-the-question.md; docs/handover/START_HERE.md section 4
+
+## P10.2.6
+Problem: Wrong share at 50 % quoted as success
+Answer (solved): A shown share of 0.42 in our notes came with half of the drawn metres wrong (G502 west side, old scan, simulated). Guard, a rule to apply and not yet in force everywhere: print the wrong share beside every shown share.
+Source named: evidence: docs/handover/parts/walls_ground_floor.md
+
+## P1.10.10
+Problem: Does contact with the wall change it
+Answer (ruled out): Contact would change it, but hex forbids touching the house. Antennas 5 cm from the walls, all four sides, gave 84 % of G502 ground floor inner walls at 20 % wrong (simulated, one villa, drawing limit chosen with the true plan, doorways forgiven). No 20 m figure can be set beside it yet, because only two single sides were scanned from there.
+Source named: docs/debate/DECISIONS.md; docs/debate/NIGHT.md
+
+## P2.9.19
+Problem: What remains after the best pair
+Answer (solved): 20 m: after the two methods together (3 strongest patterns over places, then the plain average) the garden-wall copy reads -46 dB west and -34 dB front, middle wall-free lane, from -28 and -22; 8 and 16 percent of lanes stay above -32 dB. The average adds only 1 dB. Control, 3 random patterns: -29 and -23 (simulated, G502 aimed scans, one house).
+Source named: sim/lab/raven_now.py; docs/debate/agents/raven/now_out.txt
+
+## P1.1.1
+Problem: Mirror echo from a wall face parallel to our path
+Answer (solved): 20 m: an inner wall face square to us, 5 m inside, sends back a mirror echo only 1.8 dB under the outer wall's from distance alone, before the loss in the walls it passes (calculated). Such faces are what the wall rule draws: 35 % of them from the west and 30 % from the street on the aimed G502 scans (simulated, one house).
+Source named: sim/lab/claude_far_sums.py (calculated); README.md, table from 20 m (simulated)
+
+## P10.2.10
+Problem: Long lines that hit by chance
+Answer (solved): Depth is not chance: with walls moved 1 or 2.5 m the aimed 20 m G502 lines score 0.00 to 0.01. The place along the wall partly is: shuffled lanes still score 0.31 of 0.57 (west) and 0.24 of 0.48 (front), and on the old G503 front scan as much as the rule (simulated). The old near training labels were mostly chance: 1725 true against 1704 moved.
+Source named: evidence: docs/handover/START_HERE.md, sim/lab/crow_far_ctrl.py, docs/debate/agents/crow/far_ctrl.txt
+
+## P8.9.5
+Problem: Interpolation between tones
+Answer (ruled out): 20 m: filling every second tone from its neighbours breaks the wall map on the simulated practice house: wrong share rises from 0.21 to 0.69 west and 0.23 to 1.00 front; turning by the path to the house first still gives 0.86 and 0.66 (stored aimed scans, one house)
+Source named: evidence: sim/lab/seal_now.py, docs/debate/agents/seal/now_out.txt
+
+## P3.5.8
+Problem: Tone spacing and repeat distance
+Answer (solved): 8 MHz steps repeat every 18.74 m, 16 MHz every 9.4 m (calculated). From 20 m, 16 MHz steps fail: walls shown 0.21 west, 0.66 front, with 0.76 and 0.66 of lines wrong, against 0.21 and 0.23 wrong at 8 MHz (simulated, G502, one house). Leak folding at 8 MHz is not simulated.
+Source named: evidence: docs/debate/agents/lynx/now_out.txt, sim/lab/lynx_now.py
+
+## P2.7.9
+Problem: Project out patterns that stay constant along the facade
+Answer (ruled out): Facade average removal does not replace the plain map at 20 m: on aimed or pole scans it cuts false metres at -40 dB (G502 west 19.8 to 1.6, front 9.7 to 0.5) but leaves a G503 false 25 m and changes what a long wall returns, so it is used only beside the untouched picture (simulated). From 1.0 m with a 5 cm screen: east and west 72 to 88 percent, front and back 94 to 53.
+Source named: docs/debate/agents/raven/remove_far.md; docs/debate/agents/raven/results.txt

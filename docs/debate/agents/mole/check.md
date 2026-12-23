@@ -112,3 +112,12 @@
 | P4.10.1 | ok | recheck: 20 m, opened both auto/ aim outputs: moved walls 0.00/0.06 west, 0.00/0.00 front, against 0.35 and 0.30 |
 | P4.10.2 | ok | recheck: 20 m, opened far_aim_rows.txt: other villas' plans 0.00 to 0.06 west, 0.00 to 0.11 front |
 | P4.10.20 | ok | recheck: 20 m, looked at far_walls_vs_truth.png and read far_break.txt: three upstairs walls missed, false marks 5.6 to 5.9 m, front 0.23 wrong all at doorways |
+
+## Test run, 04:58 (rows P5.3.7 and P5.2.16 area, doors), written before running
+sim/lab/mole_now.py: on raw_hollow_G502 west and front far20_pole_aim, drop = (row 2.8 minus row 2.3, dB, strongest within 0.15 m of the true wall depth), ground walls. AUC = chance a doorway lane drops more than a blank lane of the same wall. Control: doorways shifted along the same wall. KILL: pooled AUC under 0.70, or under 9 in 10 of the shifted placements.
+
+## Test run 2, 04:56 (P5.4.18, P5.4.12), written before running
+P5.4.18: same measure with the drop = row 2.8 minus row 1.2 m (and minus 1.5 m). KILL: pooled AUC under 0.70, or under 9 in 10 of the shifted placements.
+P5.4.12: rule C's lines on the aimed west and front files; share of drawn length lying only on an upstairs wall (would be read as ground). The idea "a line can be read as a ground wall" dies if that share is over 0.10.
+
+Results 04:56: run 1 AUC 0.87, above all shifted placements (kill not met; doors all shut; depth from the plan). Run 2: P5.4.18 not run, no far low-row scan; P5.4.12 upstairs-only share 0.37 west, over 0.10, so a line cannot be read as ground.
