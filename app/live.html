@@ -293,7 +293,7 @@ function keyRow() {
     shown.some(t => t.kind === "walls" && !t.two && !t.gap) && ["k-one", "wall, a door in it can't be seen; seen once"],
     shown.some(t => t.kind === "walls" && t.two) && ["k-two", "wall, a door in it can't be seen; seen twice"],
     shown.some(t => t.gap) && ["k-gap", "gap: not seen"],
-    shown.some(old) && ["k-red", "old"],
+    shown.some(old) && ["k-red", "old, not a person"],
     cells.some(c => !unseen(c) && !c.out) && ["k-side", "front-to-back walls can't be seen"],
     shownFloors.some(f => blindOn(f).length) && ["k-blind", "not looked at: a wall here would be missed"],
     ["k-grey", "not searched"]].filter(Boolean);

@@ -97,3 +97,11 @@
 | P1.4.6 | ok | recheck: 20 m, reran sim/lab/fox_far_three.py on the aimed pole files: 0 of 369 and 0 of 237 wall places in the dropped strips. |
 | P1.6.17 | ok | recheck: 20 m, reran sim/lab/fox_far_three.py on the aimed pole files: 0.88 against 0.97 and 0.98 moved on west, 0.89 against 0.91 and 0.92 on front. |
 | P1.7.3 | weaker | recheck: 20 m, reran sim/lab/fox_far_three.py on the aimed pole files: 75/86 and 69/70 % hold. Say that the level cut was picked with the true plan. |
+
+## Fox, six repaired rows (04:13, my last word on them)
+| P1.1.6 | ok | recheck: 20 m, reran fox_focus_narrow.py: 10 cm end -7.8 dB focused; row is a test. |
+| P1.1.7 | ok | recheck: 20 m, reran fox_focus_narrow.py: 5 cm frame -13.5 and 10 cm lintel width -7.8 dB; row is a test. |
+| P1.1.8 | ok | recheck: 20 m, reran fox_focus_narrow.py: 2.2 cm strip -19.4 dB; row says it is not tried on a scan. |
+| P1.2.6 | ok | recheck: 20 m, reran fox_highsums.py: 29 and 51 dB on tile, 40 and 48 on carpet, H lifts the facade corner by 31 dB; noise only, row is a test. |
+| P1.2.7 | ok | recheck: 20 m, reran fox_focus_narrow.py: 0.8 m wall 0.0 dB focused, 9 dB under at one place by 20 log(0.8 / 2.26). |
+| P1.6.9 | ok | recheck: 20 m, reran fox_highsums.py: 29 and 12 dB on tile, 40 and 20 on carpet, 25 mW adds 44 dB; noise only as the row says. |

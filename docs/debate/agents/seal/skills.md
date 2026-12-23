@@ -13,3 +13,4 @@
 23:13 | distill-frameworks | one rule for far rows: a number changes with standoff only if it depends on the path from unit to house (echo, rays, pixels, shake); cell size and packet rates do not
 - 00:14: ultimate-humanizer for docs/desk_test.md; TDRA permit read into hardware.md (temporary authorization, AED 100 + pro rata, 9 working days).
 - 03:49: sweep.py fixed from Lynx review; Bat pass lines (10 deg, 5 mm) and Finch wall wording in the two pages.
+- 04:13: second-key pass on 24 rows with Otter.

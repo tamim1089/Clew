@@ -65,3 +65,9 @@ P5.3.7 | ok | recheck: 20 m, reran mole_far_rows.py: 3.7 dB at 2.3 m, -0.8 at 2.
 P5.4.2 | ok | recheck: 20 m, reran mole_far_redo.py: open door 3.7 and shut wood 3.1 dB at 2.3 m differ by 0.6, so no pole door call. Calculated; marked test
 P5.4.10 | ok | recheck: 20 m, read the sum: 11 cm focused width is for the middle of a 12 m walk (21 cm at its end), against a 10 cm wall. Calculated; marked test
 P5.6.4 | ok | recheck: 20 m, reran mole_far_redo.py: steel riser face -5.6 and -5.4 dB at 2.3 and 2.8 m. The 16 dB corner figure was not re-derived here; marked test
+P5.1.15 | ok | recheck: 20 m, reran mole_far_redo.py: hatch -0.4 dB at 2.3 m and -0.3 at 2.8 m, matches. Flat model, no noise, no floor bounce
+P5.2.11 | ok | recheck: 20 m, reran mole_far_redo.py: open against shut wood 0.6 dB at 2.3 m (3.7, 3.1) and 1.0 dB at 2.8 m (-0.8, -1.8), matches. Flat model
+P5.2.12 | ok | recheck: 20 m, reran mole_far_redo.py: air half 3.7 dB weaker and glass 2.3 louder at 2.3 m, both within 1 dB at 2.8 m, matches. Flat model
+P5.2.15 | ok | recheck: 20 m, reran mole_far_rows.py: rows 2.3 and 2.8 m read 3.7 and -0.8 dB with and without chair or washer. Flat model
+P5.3.6 | ok | recheck: 20 m, reran mole_far_redo.py: open door loses 3.7 dB at row 2.3 m, none at 2.8 (-0.8), shut wood 3.1. Flat model
+P4.11.3 | ok | recheck: 20 m, the numbers are those of fox_far_nine_copy.py on the aimed files (-28.5 and -26.3 dB at 2.49 and 1.82 m); the second strip at twice the depth is rule C's setting, not measured here. My own scan sums, so weigh as same-author

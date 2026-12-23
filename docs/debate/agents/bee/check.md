@@ -247,3 +247,32 @@ P4.9.13 | ok | recheck: 20 m, claude_pos_error.txt echo 5 mm: west 0.34 to 0.36 
 P4.9.19 | ok | recheck: 20 m, no number claimed.
 P4.10.7 | ok | recheck: 20 m, text calls the 0.00 circular and names the test.
 P4.10.13 | ok | recheck: 20 m, reran the depth split: 0.29, 0.39, 0.39, 0.37, 0.28.
+
+## Crow's 27 rows (04:14)
+P9.6.11 | ok | recheck: 20 m, Beaver's attack file: 8.3 to 15 dB a wall, five walls add to about 7.5 dB of spread.
+P9.6.12 | ok | recheck: 20 m, far.txt: repeater at 20 m is -54.1 dB (6 dBi) and -36.1 dB (15 dBi) under the direct echo.
+P9.7.7 | ok | recheck: 20 m, walkers.md: whole echo moving +6.5 dB, one inner wall about 30 dB.
+P9.7.9 | wrong | recheck: 20 m, walkers.md table: the +20 dB case (0.06) is already behind one wall, so 18 dB is 2 dB short of it, not 12. The wall is counted twice. If garden wall loss is meant, say that.
+P9.7.10 | weaker | recheck: 20 m, the 0.00 is the 1 microwatt column; 25 mW is near the +20 dB column, which heard 0.06 behind one wall. Say "at most about 6 looks in 100".
+P9.8.1 | ok | recheck: 20 m, reran seal_senses.py: two rooms 8 K apart give 1.36 K.
+P9.8.11 | ok | recheck: 20 m, reran crow_senses.py: 109 dB through block, 82 dB window open; 44 + 44 = 88 dB at 25 mW with no garden wall.
+P9.8.12 | ok | recheck: 20 m, reran seal_senses.py: 2.3 h time constant through 20 cm block.
+P9.8.13 | weaker | recheck: 20 m, true for block only; light passes window glass, so a laser can reach a curtain or object behind a bare window. Say "through block walls".
+P9.9.1 | ok | recheck: 20 m, text says reasoning, 0 runs, state test.
+P9.9.2 | ok | recheck: 20 m, text calls it a prediction, state test.
+P9.9.12 | ok | recheck: 20 m, hardware with one night recording named.
+P9.9.14 | ok | recheck: 20 m, materials_output.txt: 200 mm foam 0.2 dB one way.
+P9.9.15 | ok | recheck: 20 m, materials_output.txt: aluminium foil 115.6 dB and up; shutter claim now limited to solid metal.
+P9.9.16 | ok | recheck: 20 m, now limited to a router with no battery; our units' batteries are a design choice.
+P9.9.17 | ok | recheck: 20 m, matches Bat P6.4.13; state test.
+P9.10.3 | ok | recheck: 20 m, reran crow_senses.py: 120 dB against 40 dB per tenfold distance.
+P9.10.10 | ok | recheck: 20 m, lynx/radio.md gives 12 mm at 1.5 GHz; state now test.
+P9.10.13 | weaker | recheck: 20 m, "cannot work from outside" holds through block only; light passes window glass. No source opened.
+P10.3.3 | ok | recheck: 20 m, far_ctrl.txt: mirrored 0.00, 0.01, 0.00 against 0.60, 0.50, 0.44.
+P10.3.7 | ok | recheck: 20 m, far_ctrl.txt: 0.29, 0.25 on G502, 0.49 on G503 front.
+P10.3.9 | weaker | recheck: 20 m, crow_far_ctrl.py only flips each file's depths (the P10.3.3 control); no side's lines were scored against another side. Run that swap or set test.
+P10.3.11 | ok | recheck: 20 m, far_ctrl.txt: 0.02 to 0.04 shown, 0.94 to 0.95 wrong.
+P10.3.18 | ok | recheck: 20 m, rows_saved.txt: 88 of 89 people, 1 of 7 cats; near only, state test.
+P10.4.5 | ok | recheck: 20 m, boot.txt: 0.72 to 0.76 at 2 houses, 0.86 to 0.87 at 5, 0.92 at 12, 0.95 at 50.
+P10.4.10 | ok | recheck: 20 m, row cites Dwork and others (arXiv 1506.02629); claim matches what I know of the paper, not reopened tonight.
+P10.4.18 | ok | recheck: 20 m, shift_add.txt: 0.07 to 0.14 sitting is 7 to 15 of 107; near only, state test.

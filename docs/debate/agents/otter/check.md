@@ -155,3 +155,29 @@ P9.8.20 | ok | recheck: 20 m, -47 dB from 2.3 m and -40 from 2.8 m match far_cop
 P9.10.6 | ok | recheck: 20 m, -8 to +4 dB matches my P1.9.7 row; that figure assumes our drawn block, outer loss not settled.
 P9.10.29 | weaker | recheck: 20 m, 0.20 is in bat/items.md and bat/far_people_12dbi.txt, not in people P6.2.6 (that row says 0.14); it needs 12 dBi (0.11 at 8 dBi) and Owl used all four sides. State test is right.
 P10.4.16 | weaker | recheck: 20 m, the question was spread between houses for people; the new number is walls on one unseen house against the tuned one, so no 20 m spread figure exists. State test is right.
+
+## Seal's 24 second-key rows (Otter, 04:14)
+P8.7.4 | ok | recheck: 20 m, reran seal_sums.py; 0.0041 dB over 10 m times 3.7 is under 0.016.
+P8.7.7 | ok | recheck: 20 m, position receiver is in hardware.md; night walk honestly not tried.
+P8.7.10 | ok | recheck: 20 m, 0.35 to 0.27 and 0.30 to 0.26 match holes.md (filled, setting .02, aimed scans).
+P8.7.19 | ok | recheck: 20 m, test is right; battery run not measured.
+P8.8.2 | ok | recheck: 20 m, test is right; numbers as checked before.
+P8.8.12 | ok | recheck: 20 m, test is right; numbers as checked before.
+P8.8.14 | ok | recheck: 20 m, test is right; numbers as checked before.
+P8.8.16 | ok | recheck: 20 m, test is right; numbers as checked before.
+P8.9.5 | weaker | recheck: 20 m, 0.21/0.76 is 16 MHz steps with no filling, west only (front 0.66/0.66), not the interpolation the question asks about; the 1 m interpolation run was 0.47/0.84 and the possible 15 % time saving was objected before. Say that, or test.
+P8.9.15 | ok | recheck: 20 m, reran: -72 dB at 250 ns; 37 m there and back is 247 ns.
+P8.9.18 | ok | recheck: 20 m, test is right.
+P8.10.14 | ok | recheck: 20 m, one_day.md is the 1 m analyser plan, so test is right.
+P8.10.19 | ok | recheck: 20 m, sums redone from hardware.md (1,645; 916; AED 805); opened Nuand 540, DigiKey divider 126.74 none in stock, SparkFun 259.95; other prices not opened. Add the second unit (about USD 816 and one pole) to the row.
+P8.10.20 | ok | recheck: 20 m, stop column of hardware.md rows 2 to 6.
+P9.1.5 | ok | recheck: 20 m, floor wording and the 2 m camera now stated; test is right.
+P9.2.4 | ok | recheck: 20 m, reran: 147 m and -4 dB; level from memory, test is right.
+P9.2.5 | wrong | recheck: 20 m, 84 dB under the direct signal does not rule it out: the script echo -165 dBm is about 27 dB over thermal noise in a 1/120 s bin (about -192 dBm); no noise sum, and it is at 4 m, not 20 m. Scaled to 27 m it is about 10 dB over noise, about 5 under through a garden wall (my sum, 15 dB wall assumed). Make it test.
+P9.2.11 | ok | recheck: 20 m, reran: 15, 4, 0.3.
+P9.2.15 | weaker | recheck: 20 m, 86 to 122 dB reran; the "window path about 50 dB" is in no cited script. Drop it or show the sum.
+P9.2.16 | weaker | recheck: 20 m, 70 to 122 dB reran, but block only; no window path summed, so "no usable echo" holds for through wall only. Say so or test.
+P9.4.10 | ok | recheck: 20 m, reran: 1.36 and 0.28 K; test is right.
+P9.4.15 | ok | recheck: 20 m, test is right; 4.6 cm as checked before, distance not given.
+P9.5.8 | ok | recheck: 20 m, test is right; electric field not summed.
+P9.5.18 | ok | recheck: 20 m, reran: -255 dB at 20 m.

@@ -135,3 +135,33 @@ P1.10.1 | ok | recheck: 20 m, reran otter_far_walls.py, same numbers; covers onl
 P1.10.2 | ok | recheck: 20 m, reran otter_far_walls.py, all six medians match.
 P1.10.19 | ok | recheck: 20 m, 0.18 and 0.73 match far_rules.md (rule C); neighbours and car removal confirmed in claude_far_card.py.
 P2.3.2 | weaker | recheck: 20 m, reran otter_far_hollow.py, matches for the calculated block straight on. But on traced G503 front the block's own repeats read -28 to -34 dB and were drawn as false wall near 0.2, 0.6 and 1.0 m (crane/far_rules.md), so "nothing over -34 dB past 0.6 m" does not hold in the scene; Crane now leaves 1.2 m behind the face undrawn.
+
+Bee rows, second look after 04:12 (Crow)
+P7.1.8 | ok | recheck: 20 m, recounted plans.csv, same count and range; a general habit, distance does not enter.
+P7.1.13 | ok | recheck: 20 m, recounted plans.csv, same count and range; a general habit, distance does not enter.
+P7.2.3 | ok | recheck: 20 m, recounted plans.csv, same count and range; a general habit, distance does not enter.
+P7.2.4 | ok | recheck: 20 m, recounted plans.csv, same count and range; a general habit, distance does not enter.
+P7.2.6 | ok | recheck: 20 m, recounted plans.csv, same count and range; a general habit, distance does not enter.
+P7.2.7 | ok | recheck: 20 m, recounted plans.csv, same count and range; a general habit, distance does not enter.
+P7.2.8 | ok | recheck: 20 m, recounted plans.csv, same count and range; a general habit, distance does not enter.
+P7.1.19 | weaker | recheck: 20 m, 5 of 16 recounted, but no file shows the outside doors fail 'mostly because' of glass doors. Drop the reason.
+P7.2.1 | ok | recheck: 20 m, opened the paper: 1974 and 2000 government plans give the majlis its own entrance.
+P7.2.19 | ok | recheck: 20 m, opened the paper: added bedroom, majlis, garage, some approved; roof used for sleeping.
+P7.4.20 | ok | recheck: 20 m, 0.33 and 0.21 match crane/far_rules.md aimed pair.
+P7.5.11 | weaker | recheck: 20 m, fit levels match plan_tests_output.txt, but no run had rooms subdivided, so drop that phrase.
+P7.5.14 | ok | recheck: 20 m, no-plans order is in NIGHT.md 22:59 line.
+P7.5.17 | ok | recheck: 20 m, 8.3 against 6.6 to 8.9 dB match plan_tests_output.txt.
+P7.6.12 | weaker | recheck: 20 m, G502 with the true plan missing gives 0.26 dB, so the wrong-winner range is 0.26 to 1.30, not 0.28.
+P7.6.14 | ok | recheck: 20 m, 33 to 62 % matches the 'one wall removed' lines.
+P7.6.20 | ok | recheck: 20 m, margins -2.04 to -3.67 dB in G501, 3, 4, 5 match plan_tests_output.txt.
+P7.7.6 | ok | recheck: 20 m, C_layout.md is dated 2026-12-11 and says no public set found; state test is right.
+P7.7.7 | ok | recheck: 20 m, no sampler run; near-truth edits beating the true plan match plan_edits_G503_5.txt.
+P7.7.9 | ok | recheck: 20 m, 61 % wrong, 19.5 m right and 40 to 80 % per villa redone from vote_output.txt.
+P7.7.13 | ok | recheck: 20 m, 19.5 against 10.0 m at 50 m drawn match vote_output.txt; state test is right.
+P7.7.18 | ok | recheck: 20 m, 0.21 west and 0.23 front match crane/far_rules.md.
+P7.8.15 | ok | recheck: 20 m, no search run; state test is right.
+
+Bee rows after its fixes (Crow)
+P7.1.19 | ok | recheck: 20 m, read the new text: reason removed; 5 of 16 recounted.
+P7.5.11 | ok | recheck: 20 m, read the new text: subdivision phrase removed.
+P7.6.12 | ok | recheck: 20 m, read the new text: range now 0.26 to 1.30 dB.

@@ -70,3 +70,32 @@ Tally: 36 rows. 27 ok, 6 weaker, 3 wrong. The verdicts of Mole's rows stand exce
 | P2.5.12 | weaker | recheck: 20 m, numbers are of the 1 m scan; no 20 m number |
 | P2.6.1 | ok | recheck: 20 m, car -15 dB at 20 dB becomes -35 at 40 dB |
 | P2.6.2 | ok | recheck: 20 m, argument only, marked hardware |
+
+## Second look at Heron's 23 rows (2026-12-23, 04:13)
+
+| item | verdict | what I opened or redid |
+|---|---|---|
+| P11.4.1 | ok | recheck: 20 m, looked at scan_vs_truth_20m.png: 13.2 of 46.0 m; the picture says its west scan has the gate fault |
+| P11.4.2 | ok | recheck: 20 m, my own aimed scores: upstairs 0.00 front, 0.17 west; both floors named on the 1440 and 390 png |
+| P11.4.10 | ok | recheck: 20 m, looked at the 390 and 1440 png: no door mark, key line present |
+| P11.4.11 | ok | recheck: 20 m, looked at both png: no stair |
+| P11.4.13 | ok | recheck: 20 m, 'People: not known' on screen, 'someone here' in the code. Watch: the red cells with upright stubs (old walls) can read as figures |
+| P11.4.17 | ok | recheck: 20 m, 2 of 101 in wolf/near_prediction.txt; 8 of 11 as Bat read it; paper not reopened |
+| P11.5.14 | ok | recheck: 20 m, searched live.html for Audio, vibrate, speech: none |
+| P11.5.19 | ok | recheck: 20 m, reloaded in headless Chrome: load event 30 ms, file 27437 bytes |
+| P11.6.4 | ok | recheck: 20 m, refetched Police Magazine: a larger unit could show firearms |
+| P11.6.5 | ok | recheck: 20 m, same page; no role words on the screen |
+| P11.6.7 | ok | recheck: 20 m, people.md line 163: cat 1 of 48; over 1 in 100, now marked test |
+| P11.6.15 | ok | recheck: 20 m, my aimed scores: 0.30 and 0.35, walls moved 1.0 m 0.00 and 0.00 |
+| P11.7.4 | ok | recheck: 20 m, no tint on the png |
+| P11.7.5 | ok | recheck: 20 m, no number or use written on the png |
+| P11.7.6 | ok | recheck: 20 m, mole/far_doors.md: found 0.15, DEAD |
+| P11.7.10 | ok | recheck: 20 m, looked at the 390 png: button, map, key whole |
+| P11.7.11 | ok | recheck: 20 m, my own 1024 x 768 screenshot: nothing clipped (page is 786 px high, 18 px of scroll) |
+| P11.7.12 | ok | recheck: 20 m, looked at the 1440 x 900 png, taken after the last page change |
+| P11.7.14 | ok | recheck: 20 m, grey print render: old cells near black, the three fills stay apart |
+| P11.8.2 | weaker | recheck: 20 m, tdra.txt 4.2.1: -54.6 dBm is 1.6 to 2.7 GHz only. The same column over 1.6 to 4.8 GHz adds to about -37.5 dBm (my sum), so about 7.5 dB under -30, not 25. Say which band |
+| P11.8.13 | ok | recheck: 20 m, refetched GCAA: 5 km, individual and recreational users; organisation part as Gecko read it |
+| P11.9.19 | ok | recheck: 20 m, wording now says prices seen; NIJ file not reopened (Gecko read 47,500 and 9,000) |
+| P11.10.8 | ok | recheck: 20 m, refetched: price, battery, location, moving, breathing, phones |
+| P11.8.2 | ok | recheck: 20 m, row now names the band; my sum of tdra.txt 4.2.1 over 1.6 to 4.8 GHz gives -37.5 dBm, 1.6 to 2.7 gives -54.6 |

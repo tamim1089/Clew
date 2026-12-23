@@ -95,25 +95,33 @@ P1.9.11 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a flat wa
 P1.9.12 | Inner walls are 34 to 52 dB weaker
 P1.9.14 | Swapping sender and receiver gives the same number in linear materials like walls and ground, so it adds no new view (theorem).
 P1.9.15 | Position error at 4.8 GHz costs 0.7 dB at 2 mm, 4.4 dB at 5 mm and 17.6 dB at 10 mm (calculated).
+P1.9.19 | solved by Otter, confirmed at 20 m by a second helper: 20 m: my own sorting, no script. Laws: depth cell (4.7 cm at 1.6 to 4.8 GHz, calculated), sideways blur, reciprocity, noise, wall loss, mirror walls. Our choices: the band, 1 microwatt, 20 m, two side
 P1.10.1 | solved by Otter, confirmed at 20 m by a second helper: 20 m: one G502 ground floor wall is missing, the closet wall g_x_closet0 (median -49 dB, never over -32); the other five that the two scanned sides face are over -32 dB in 51 to 100 % of their lanes,
 P1.10.2 | solved by Otter, confirmed at 20 m by a second helper: 20 m: against the face the inner walls stand at -27 (g_y_step, g_y_back0), -28 (g_y_street0), -29 (g_x_cross2), -31 (g_x_cross1) and -49 dB (g_x_closet0, 17 dB under the drawing limit of -32) (simulat
 P1.10.10 | Yes, a lot. Ruled out anyway: we may not touch the house
 P1.10.19 | solved by Otter, confirmed at 20 m by a second helper: 20 m: first attack: the frozen rule failed on the unseen G503 front, shown 0.18, wrong 0.73, and G502 is the house it was tuned on, with neighbours and car taken out (simulated). Nothing measured.
 P1.10.20 | solved by Otter, confirmed at 20 m by a second helper: 20 m: kill lines for far runs are written before the files are opened: docs/debate/GATES_FAR.md and the low band prediction in far_low.md. The curtain kill lines are moot.
 P2.2.2 | Joints under 1 cm are far below the 8 to 23 mm that counts as rough at our waves, so jointed paving acts like flat ground (calculated).
+P2.2.3 | solved by Otter, confirmed at 20 m by a second helper: 20 m: wet ground gives about 9 dB more than dry, still under the 21.8 dB that the garden wall takes from that path (calculated).
+P2.2.4 | solved by Otter, confirmed at 20 m by a second helper: 20 m: pool water in the garden reflects 2 dB down, but the path to it and on to the ground floor crosses the garden wall, 21.8 dB (calculated).
 P2.2.5 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a 3 cm pipe at the wall foot echoes about -24 dB in the open and -46 dB through the garden wall, and reads 0.14 m behind the face, not 1.24 m (calculated).
 P2.2.6 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: a cover under the radar echoes from about 2.5 m, which with 4 MHz tones is far in front of the house and cannot fold into it (calculated).
 P2.2.12 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a wet 2 cm hose echoes about -28 dB open and -50 dB through the garden wall, 0.14 m behind the face (calculated).
 P2.2.13 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a dish cable at face depth echoes under a wet hose (-28 dB) and reads 0.14 m behind the face; the map is drawn only from 0.6 m, so it cannot be an inside wall (calculated).
+P2.2.14 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a pipe on the facade reads within 0.15 m of the face from 2.5 m, because the slant adds little at 22 m (geometry).
 P2.2.20 | Dust costs under 0.7 dB there and back over 30 m: a Khartoum link measured up to 11.5 dB per km at 21 GHz in 83 m visibility, and our frequencies are lower (measured by others).
+P2.3.1 | solved by Otter, confirmed at 20 m by a second helper: 20 m: the face echo is read from the scan itself and used as zero depth; on G502 west and front it falls within 0.01 m of the given distance (simulated).
 P2.3.6 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a reveal corner answers within 0.3 m of the face, and lines are drawn only from 0.6 m in, so it cannot be taken for an inside wall (geometry).
+P2.3.8 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a balcony edge 0.5 m out and 1 m above reads 0.48 m in front of the face, not inside (geometry, from 2.5 m).
+P2.3.11 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a rain spout 6 m up reads at the face depth (-0.02 m from 2.5 m), so it cannot make an inside wall (geometry).
 P2.3.14 | Physics, not measured by us: a steel garage door passes nothing, so everything behind it is drawn as not seen.
 P2.3.16 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a dish at 4 m reads 0.25 m in front of the face from 2.5 m, so its flash cannot be an inside mark (geometry).
+P2.3.19 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a set back reads at its own depth, within 0.15 m from 2.5 m; it still has to come from a seen outline (geometry).
 P2.3.20 | Cladding grooves under 8 mm are smooth for waves of 62 mm and longer, so they change nothing (calculated).
+P2.4.6 | solved by Otter, confirmed at 20 m by a second helper: 20 m: own wall by way of ground is lit through the garden wall from 20 m, 21.8 dB two ways (calculated).
 P2.4.9 | solved by Otter, confirmed at 20 m by a second helper: 20 m: 8 MHz tones repeat every 18.74 m, so anything 3.3 to 14.8 m from the radar lands inside the house; 4 MHz (37.47 m) ends that for G502. Things 22 to 33 m away in any direction still land there (c
 P2.4.15 | solved by Otter, confirmed at 20 m by a second helper: 20 m: ground copies of inner walls are lit through the garden wall, 21.8 dB two ways, on top of the straight path's own crossing (calculated).
 P2.4.18 | Solved by using the full band in one piece
-P2.4.20 | Calculated: four elements 8.75 cm apart give a second beam at 46 degrees at 4.8 GHz, none at 3.2 GHz. A clean beam straight ahead needs under 6.2 cm spacing.
 P2.5.1 | Ruled out for the yard: it stays at the same depth from any distance
 P2.5.2 | Ruled out for the yard, same reason
 P2.5.3 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: height does not move the copy's depth (geometry); the calculated fading with height did not show in the trace (-47 dB at 2.3 m, -40 dB at 2.8 m, west, simulated).
@@ -121,6 +129,8 @@ P2.5.4 | Ruled out: A flat wall mirrored by a flat wall is again flat, so it cur
 P2.5.6 | Ruled out for flat walls: 84 dB too weak
 P2.5.7 | Ruled out: The mirrored yard comes off the house and arrives from the front like a real wall; direction separates only what hits us from behind (simulated).
 P2.5.8 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: the ground paths now cross the garden wall and sit 21.8 dB down, and they were not the yard mirrors anyway (geometry).
+P2.5.9 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: taking off the average along the facade also wipes a real wall that runs the whole side: a planted wall lost 23 to 39 dB (simulated, G502 west, Raven).
+P2.5.11 | solved by Otter, confirmed at 20 m by a second helper: 20 m: the far map starts 0.6 m behind the face and stops 0.6 m short of the far outline, so nothing deeper than the house is drawn; this needs the outline depth, 11.4 m on G502 (read in the code, simu
 P2.5.13 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: police cannot move doors inside a house from 20 m, so the idea has no use for us (the row's own reason).
 P2.5.14 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: no screen is used at 20 m (geometry).
 P2.5.15 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: wet ground raises a ground path about 9 dB, but the path crosses the garden wall (21.8 dB), so it stays weaker and is no usable flag (calculated).
@@ -193,7 +203,6 @@ P3.7.7 | Ruled out: A unit thrown onto the roof touches the house, which hex rul
 P3.7.17 | Ruled out: Loss map: one, two, three walls gave -9.4, -18.6, -24.1 dB with spreads of 4 to 6 dB, so walls cannot be counted from one crossing (simulated, METHOD 6)
 P3.7.18 | ruled out by Lynx, confirmed at 20 m by a second helper: 20 m: a second row is a weak check: the 2.3 and 2.8 m rows repeat 92 % of right wall marks but also 58 % of wrong ones (simulated, G502 west and front).
 P3.8.1 | With a loud sender beside it the noise figure is set by the leak, not the amplifier: 10.5 effective bits give 35, 25, 16, 6 dB at 15, 25, 35, 55 dB isolation; 14 bits give 15, 8, 6, 6 dB (calculated)
-P3.8.2 | Needed dynamic range, sender 14 dBm radiated at 6 dBi: the leak sits at -7 to -47 dBm for 15 to 55 dB isolation while the noise floor per tone is near -121 dBm (calculated), so the converter, not the air, is the limit
 P3.8.10 | A 12 bit converter (about 10.5 useful bits) costs up to 19 dB of the people gain at 25 dB isolation; 14 bits cost 2 dB there. So buy isolation or bits before power (calculated)
 P3.9.2 | No permit needed for 25 mW radiated at 2400 to 2483.5 MHz as radiodetermination: class authorisation, no protection (UAE rules version 5.0, 30 October 2023, page 12). 10 mW is the lower non specific line
 P3.9.3 | 100 mW in the UAE: 2400 to 2483.5 MHz only as Wi-Fi style data link (EN 300 328), 24.05 to 24.25 GHz as radiodetermination (EN 300 440), 10.5 GHz allows 500 mW. None of the high bands passes block usefully
@@ -212,6 +221,7 @@ P4.2.15 | A flat wall parallel to the walk answers from the point straight ahead
 P4.2.16 | Rounding to a 5 cm grid adds at most 2.5 cm, to 10 cm at most 5 cm (calculated); neither is the problem
 P4.2.18 | Calculated: a solid 10 cm inner wall adds about 8.7 cm of depth, the simulator's drawn 10 cm hollow block 12.3 cm, per wall crossed. Tilt of 1 degree adds 1.7 cm per metre of walk.
 P4.3.6 | A flat wall end is heard only from the spot square in front of it, and the scorer skips the first and last 0.5 m of walk. So walk corner to corner and a little past; ends outside the walk count as not looked.
+P4.3.10 | solved by Crane, confirmed at 20 m by a second helper: 20 m: the opposite outer wall's false echo at -3.69 m is -0.8 dB against the face with 8 MHz tones and -104 dB with 4 MHz (simulated, G502 west). Sweep at 4 MHz; other folds still need the 37 m range.
 P4.3.15 | Free wall ends exist: G301 and G302 have two each, up to 3.2 m from the next wall (plans). So 'walls end on walls' may only be a soft price, never a rule.
 P4.4.17 | Ruled out: Delay through the house: 29, 42 and 56 cm for 1, 2, 3 walls with spreads of 21, 17 and 26 cm, only 0.6 and 0.5 spreads apart, 2 needed (simulated field solver).
 P4.4.18 | Ruled out: Loss through the house: -9.4, -18.6, -24.1 dB for 1, 2, 3 walls with spreads 4.3 to 6.5 dB, 1.5 and 0.8 spreads apart, 2 needed. As a judge it kept 0.15 of true walls.
@@ -320,7 +330,6 @@ P6.9.8 | The threshold in use is one per house: the highest total of each empty 
 P6.9.9 | Searching 40 000 cells in place of one known spot raises the echo an ideal detector needs from 15 to 37 over 32 places, about 4 dB (calculated).
 P6.10.19 | Ruled out: A unit on the roof touches the house, which is forbidden; a hovering one shakes too much. Looking down through the roof is not available to us.
 P6.11.3 | With the router off there is nothing to receive; a measured Wi-Fi study fell to 69 % at 1 packet a second. A router plan can only be an extra, never the base.
-P6.11.7 | No permit path is needed for 25 mW at 2.4 GHz as a class authorised radiodetermination device (V4.0 opened; V5 checked by Owl). Approval of a home built unit is unknown.
 P6.11.8 | Ruled out: Resting a unit on the roof touches the house, which hex has forbidden, and a drone holding it above shakes far over the 1 mm limit.
 P6.11.9 | Ruled out: we may not touch the house
 P6.11.18 | Ruled out: Knocking on the house touches it, which hex has ruled out for our kit; officers doing it is their own tactic.
@@ -328,8 +337,14 @@ P6.12.11 | To show under 1 in 100 with 95 % confidence takes 299 independent cas
 P6.12.16 | Simulated: up to 1 mm of radar movement can be removed at about a third of the person's signal, from 2 mm it cannot.
 P7.1.10 | General rule, not this house: a Dubai villa stair needs riser 100 to 180 mm, going at least 280 mm, width at least 1.0 m, so a 3.5 m floor height takes at least 20 risers and about 5.3 m of going (calculated from a summary of Part K). Our test villas use 14 risers of 250 mm, which that rule forbids, so a stair prior cannot be scored on them.
 P7.1.11 | General rule, not this house: Dubai villa stairs need at least 2.3 m head room over the stair line (secondary summary of Part K, clause K.5.5); Abu Dhabi dwellings 2.03 m. It limits where a stair can sit under a slab.
+P7.1.13 | solved by Bee, confirmed at 20 m by a second helper: All 28 readable plans give every bedroom a window (range 88 to 100 %). The stricter 95 % line is not proven (about 73 plans with no exception needed), so it may not guide room finding yet.
+P7.2.1 | solved by Bee, confirmed at 20 m by a second helper: General rule, not this house: the majlis has its own entrance from outside or from the foyer in the 1974 and 2000 government plans shown in a UAE study (paper read in part). Which side of the house it
 P7.2.2 | General rule, not this house: a separate guest entrance into the majlis is shown in government plans from 1974 and 2000 and in folk houses with two entrances (two papers). So a second front door is expected, not a mistake.
+P7.2.3 | ruled out by Bee, confirmed at 20 m by a second helper: A family space at the back or upstairs: 23 of 28 plans, but only 11 of 16 ordinary houses (69 %), under the 80 % line. No hint for a normal house.
+P7.2.4 | ruled out by Bee, confirmed at 20 m by a second helper: The maid room touches the kitchen in 12 of 29 plans (41 %, range 26 to 59). Do not use it to name rooms.
+P7.2.6 | ruled out by Bee, confirmed at 20 m by a second helper: No prayer room is drawn in any of 29 plans (0 %, range 0 to 12). It is no hint; the generator need not add one.
 P7.2.12 | General rule, not this house: an outside dirty kitchen is shown in a 1974 government plan and described by an interviewee for present homes (paper read in part). So a person cooking may be in an annex, not in the house.
+P7.2.19 | solved by Bee, confirmed at 20 m by a second helper: General rule, not this house: additions are normal: residents of government houses added bedrooms, majlis and garages, some with approval, and put the roof to use for sleeping (paper). So any old plan
 P7.3.18 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: sound from rooms arrives 27 dB weaker than at 1 m from spreading alone, with a garden wall and street noise between, and two phones against the wall are not possible from outside the garden (cal
 P7.3.19 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: cars and shoes at the door are behind the garden wall from across the street: sight reaches the house only above about 2.6 m (calculated).
 P7.5.1 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. For the record, an added wall loses from one side: it beat the true plan in 2 % of 200 tries (west pole, simulated, G502, practice house).
@@ -341,6 +356,7 @@ P7.5.8 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house 
 P7.5.12 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. Every wall on the screen therefore comes from echoes; a plan-removal test still fails 2 times in 6 from two sides (simulated, G502, practice house).
 P7.5.13 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. Scale needs no plan: the outline is measured; for the record a plan 5 % small cost 14.5 dB on the front but 5 % large cost nothing (+0.06 dB, simulate
 P7.5.16 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. A neighbour's plan is not loaded; the winner from 200 made-up plans had 1.9 of 12.0 m of facing wall right on the west side (simulated, G502, practice
+P7.5.17 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. For the record, no fit level separated right from wrong winners in five practice villas, with only one right winner: 8.3 dB against 6.6 to 8.9 dB (sim
 P7.5.19 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. A plan score also cannot say 'none of these': with walls cut out of the echoes a plan still wins with a 3.47 dB gap (west, simulated, G502, practice h
 P7.5.20 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. No rejection limit is needed; for the record 0.1 m wall moves changed the score by only 0.04 to 0.14 dB (simulated, G502, practice house).
 P7.6.1 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. Predicting each plan's echoes picks the truth only because it was put in by hand: from 1000 plans the winner had 1.8 of 16.1 m facing wall right (fron
@@ -349,15 +365,18 @@ P7.6.8 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house 
 P7.6.9 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. Two sides together rank the hand-added true plan 1st of 201, which an officer cannot have (west and front, simulated, G502, practice house).
 P7.6.10 | Exact-plan track, not allowed yet: a complexity penalty does not help: wall count and fit correlate -0.12 to +0.01 and a length weight barely moves ranks (simulated).
 P7.6.13 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. Plans one wall apart stay close: removing one wall changed the two-side score by a median 0.86 dB against 2.59 dB spread (simulated, G502, practice ho
+P7.6.14 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. For the record, no same-compound variants were run; as a stand-in, taking one wall away beat the true plan in 33 to 62 % of cases (simulated at 1 m).
 P7.6.15 | Exact-plan track, not allowed yet: more rivals cannot help the truth: adding plans can only push its rank down, and it is already not first in 4 of 5 villas with 200 (calculated from the ranks).
 P7.6.16 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. No screen is built; the true plan's front rank slips from 3rd of 201 to 8th of 1001, so a short list is not safe as the list grows (simulated, G502, p
 P7.6.18 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. Editing a plan is out; for the record a made-up wall added to the true plan won in 4 % of 200 tries on the front (simulated, G502, practice house).
 P7.6.19 | Exact-plan track, not allowed yet: the mirror must be a named rival: in G503 the left-right mirror ranks 2nd and beats the truth by 2.9 dB (simulated).
 P7.7.2 | General rule, not this house: we have a random villa generator: furnished two-floor villas with closed rooms, windows and neighbours. Its shares are mostly assumptions, and upper walls line up with lower ones in only 9 % of metres.
+P7.7.9 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: keeping only walls shared by well-fitting plans did not work even at 1 m: at 50 m drawn, 61 % was wrong pooled (19.5 m right), 40 to 80 % per villa at 10 m drawn (simulated, method knowledge). F
 P7.7.11 | General rule, not this house: habit alone is weak: the most typical generator plan gets 0.0 to 5.4 m right and 22 to 29 m wrong per house (simulated, generator villas only).
 P7.7.12 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. The reason it matters: without its own plan in the list, the longer list's winner had 0.6 of 12.0 m facing wall right on the west side (simulated, G50
 P7.7.16 | General rule, not this house: the cheap depth score costs 0.5 to 0.8 ms a plan on one laptop core (measured), so 100,000 plans take about 1 to 2 minutes (calculated).
 P7.7.17 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. The add, remove and slide test started from the true plan, which the tool will never have; from 20 m an added wall still won in 2 to 4 % of tries (sim
+P7.7.18 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: measured walls are not safe to freeze: the aimed practice-house scans give 0.21 wrong west and 0.23 front, above 1 in 5, with the limit chosen on that house (simulated).
 P7.8.4 | General rule, not this house: forbidding walls and tall furniture cannot filter false people: it covers a median 3.8 % of floor (simulated, 200 villas).
 P7.9.3 | A wall taken from a picked plan is often wrong: with the true plan in a list of 202, the radar picked it in 1 of 5 villas, and the other picks had 0 to 8 m right against 22 to 44 m wrong (simulated).
 P7.9.4 | Ruled out: 'Plan wall confirmed by radar' does not work today. At a limit that passes 5 % of wrong walls, only 5 % of the 43 true walls pass; ranking score 0.65 where 0.5 is a coin (simulated, raw scans, 5 villas).
@@ -396,14 +415,10 @@ P8.2.6 | Repaired
 P8.2.7 | Repaired
 P8.2.8 | Repaired
 P8.2.9 | Repaired, same fault as P8.2.8
-P8.2.10 | Repaired
 P8.2.11 | Repaired
-P8.2.12 | Simulated: hollow wall edges now use the wall's own reflection and passage; the jump is 0.013 or less at block walls, but 0.16 to 0.40 stays near pane and concrete joins.
 P8.2.13 | Reflection at one tone is fixed only in the hollow block answer, where each sheet has its value at each tone. The plain answer is up to 10 dB off for a door leaf, so judge doors on the hollow answer.
 P8.2.14 | Repaired
-P8.2.15 | Rule set: both looks go in one batch
 P8.2.16 | All 20 side scans of G501 to G505 used for my plan tests carry the late repair marks, so those maps are not mixed with old ones. The rule stays: only scans started after 11:40:40 count.
-P8.2.17 | Done: every scan file says which repairs it has
 P8.2.18 | Known-answer cases exist: exact half plane, rectangle integral, moment method for joints and a 2D full-wave solver.
 P8.3.7 | Smooth ground: at the grazing angles of our low antennas (cos 0.3) 5 mm roughness takes 0.04 to 0.4 dB off the ground bounce (calculated). Not worth modelling before the rest.
 P8.4.1 | Dry US hollow block 194 to 203 mm: 10.9, 11.3, 14.9, 14.8 dB once through at 1.6, 2.0, 3.2, 4.8 GHz (measured by others). Danish 212 mm cavity block 13 dB mean. No UAE block measured.
@@ -425,23 +440,25 @@ P8.4.26 | Very dry sand echoes 11.4 dB under a mirror, about 7 dB less than pavi
 P8.4.27 | Wet soil echoes 3.7 to 4.2 dB under a mirror (calculated), about 1 dB more than medium ground.
 P8.4.29 | Pool water with permittivity near 77 echoes about 2 dB under a mirror (calculated), a near perfect ground mirror beside the walk.
 P8.6.19 | Not copies of each other: two generator villas share 13 % of inner wall lines on average and no two are the same (200 villas), though all share one outline shape.
+P8.7.4 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: dust up to 10 g in a cubic metre of air, dry or damp, costs under 0.016 dB over 37 m and back at 4.8 GHz, far under the 0.1 dB kill line (calculated, grain values assumed)
 P8.8.1 | Simulated against a separate 2D full-field solver: the plain wall agrees within 0.1 dB, the wall and ground corner within 0.3 to 0.8 dB
 P8.8.6 | Simulated against the exact half plane: mean field error fell from 0.110 and 0.126 (library) to 0.039 and 0.004 after the repair
 P8.8.13 | Simulated: with 134 million or more table slots two seeds differ by -67 dB at an echo of -39 dB; with 64 million they differed by -45 dB
-P8.8.17 | Calculated block through-loss against NISTIR 6055 (measured by others, 194 mm, 1.6 to 4.8 GHz without 2 to 3): within 1 dB mean for permittivity 5 to 6 and loss 0.05 to 0.08 with their time gate. Reflection has no measurement to compare
 P8.9.4 | The paths are traced at one tone, 3.2 GHz, and all 401 tones are summed from the delays, so tracing fewer tones saves no ray work
 P8.9.14 | Computed on a stored G502 west scan after focusing: 6 or 7 of 117 patterns hold 99.99 % of the energy and 1 holds 99 %, all of it the outer wall. Low rank says nothing about saving rays for weak echoes
 P8.9.17 | Measured: front scan 12.5 GB, side scan 5.2 GB, people test 2.6 GB on a 22.5 GB card; OPTIX and CUDA launch errors mean the card is full
+P8.10.19 | solved by Seal, confirmed at 20 m by a second helper: 20 m: first order about USD 1,645; step B about USD 916 plus AED 805 (shop pages, 22 December). Not priced: second computer, 10 m antenna cable, Nuand shipping and duties
+P8.10.20 | solved by Seal, confirmed at 20 m by a second helper: 20 m: each real wall test has a stop line written before any sweep, for example position worse than 10 cm, or a second wall not seen (hardware.md rows 2 to 6, partly our own choice)
 P9.1.20 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: supply noise marks where wiring is live, not where a person is, and is 16 dB weaker from 22 m than from 1 m (calculated): not part of the mission.
 P9.2.1 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: a phone mast still has 7 m distance cells wherever we stand, and the echo stays far under the direct signal (calculated, mast level assumed)
 P9.2.2 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: an 8 MHz TV channel gives 19 m cells at any standoff: it could not even split the yard from the house (calculated)
 P9.2.3 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: a 1.5 MHz digital radio block gives 98 m cells at any standoff (calculated)
 P9.2.6 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: a radar passing every 4 to 12 s (assumed) is too slow for breathing from any standoff (calculated)
 P9.2.7 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: a 25 kHz police radio channel gives 6 km cells at any standoff (calculated)
+P9.2.11 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: about 15 muons pass a person that far in 120 s, noise 4, and an assumed 2 % change is 0.3 (calculated by scaling the 3 m count; fewer still near the flat angle)
 P9.2.12 | Ruled out: Sun heat moves through 20 cm block with a time constant of about 2.3 hours (calculated) and drowns any trace of a person; it gives no live picture
 P9.3.1 | Ruled out: A microphone on the wall touches the house, which hex ruled out; also a voice of 60 dB inside is about 15 dB outside, under night noise (calculated)
 P9.3.2 | Ruled out: Many wall microphones are still contact with the house, ruled out by hex, whatever the array gain
-P9.3.3 | Measured by others, 28,000 to 47,000 USD vibrometers at 3 m: speech on a double-pane window gave 0.08 % of words (3.7 % best); through the glass onto an inside object, 15 % average.
 P9.3.7 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: speech through block is about 17 dB at 125 Hz just outside (calculated, mass law) and about 21 dB weaker again at 22 m (calculated), so nothing is heard
 P9.3.8 | Ruled out: Knocking touches the house and warns those inside; hex ruled touching out
 P9.3.9 | Ruled out: Knocking a pipe is contact with the house and alerts the people in it, both unacceptable for a raid
@@ -458,16 +475,24 @@ P9.5.4 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: with det
 P9.5.5 | Ruled out: A 70 kg person at 3 m pulls with 5e-10 m/s2 (calculated), half a reading step of a CG-6 field gravimeter and 100 times under its 5 microGal repeatability (maker's figures)
 P9.5.7 | Ruled out: Rebar detectors work only within a few centimetres of the surface, which is touching the house
 P9.5.15 | Ruled out: A blower-door pressure test seals a fan in the door and touches and alerts the house; not possible before a raid
+P9.5.18 | ruled out by Seal, confirmed at 20 m by a second helper: 20 m: a 0.3 m induction coil loses 255 dB at 20 m against touching, two ways, so it cannot find a person from our stand (calculated, geometry only)
 P9.5.19 | Ruled out: Capacitive sensing reaches about the electrode spacing and needs the plate against the wall; contact is ruled out and a person is metres away
 P9.6.1 | Ruled out: A tag stuck on the outer wall touches the house, which hex has ruled out; we do not count on it.
 P9.6.2 | Ruled out: A tag on a window pane is contact with the house, ruled out by hex, so no window-mounted unit is planned.
 P9.6.8 | Ruled out: A unit set on the roof rests on the house, which is touching it; upstairs views must come from a pole or mast instead.
 P9.6.9 | Ruled out: Lowering a unit into a chimney or vent is contact with the building, excluded by hex.
 P9.6.10 | Ruled out: A reflective sticker must be fixed to the house, so it is excluded; a reflector on the ground is the only form left.
+P9.6.11 | ruled out by Crow, confirmed at 20 m by a second helper: 20 m: one line through the house to a far reflector cannot count walls: five block walls at 8.3 to 15 dB each add about 7.5 dB of spread, as much as one inner wall, and furniture counts like a wall (c
+P9.6.12 | ruled out by Crow, confirmed at 20 m by a second helper: 20 m: a passive repeater 20 m from the radar sends back 36 to 54 dB less than our direct echo with 15 to 6 dBi antennas (calculated, 2.4 GHz, one trip by the repeater, no cable loss), and it also look
+P9.7.7 | solved by Crow, confirmed at 20 m by a second helper: 20 m: asking someone to walk adds 6.5 dB over breathing for the same listening time (calculated, does not depend on distance), far less than the about 30 dB one inner wall costs there and back (saved
+P9.8.1 | ruled out by Crow, confirmed at 20 m by a second helper: Thermal shows wall surface temperature and glass reflects infrared: it sees no people or objects through walls, though it may show which rooms are cooled (8 K apart gives about a 1.4 K step, calculate
 P9.8.7 | Ruled out: Knock tomography needs a knock and pickups on the wall, which is touching the house, excluded by hex.
+P9.8.12 | ruled out by Crow, confirmed at 20 m by a second helper: Outside heat takes hours to cross a block wall (time constant about 2.3 h, calculated by Seal) and gives no live view of a room.
 P9.8.14 | Ruled out: Radio-heated sound must come back out through the wall: a 200 kg/m2 wall costs about 59 dB at 1 kHz and 91 dB at 40 kHz by the mass law (calculated), and 1 microwatt heats nothing.
 P9.8.20 | ruled out by Crow, confirmed at 20 m by a second helper: 20 m: walking or changing pole height does not separate the yard: the garden wall copy stays at the garden depth, 2.49 m west, level -47 dB from 2.3 m and -40 dB from 2.8 m (simulated, G502).
 P9.9.6 | Time cost for our own radar is known: 32 places at 120 s is 64 minutes of standing; every helper must be compared against that figure (simulated setup).
+P9.9.14 | solved by Crow, confirmed at 20 m by a second helper: 200 mm of plain foam costs 0.2 dB (calculated, permittivity 1.1 assumed), so foam cladding leaves the people budget as it is. A foil faced board is different: over 100 dB, mark it can't see. Sound is
+P9.10.3 | ruled out by Crow, confirmed at 20 m by a second helper: 20 m: electric fish sense near fields; a field falling as r to the minus 3 out and again back loses 120 dB of power per tenfold distance against 40 dB for radar (calculated), so it cannot cross 22 m a
 P9.10.5 | Ruled out: A spider feels vibration through a web it touches; ours would need pickups on the house, which hex excluded.
 P9.10.6 | ruled out by Crow, confirmed at 20 m by a second helper: 20 m: ant and slime mould methods only search data we already have and add no signal; at 1 microwatt a person 5 m inside, through the garden wall from pole height, is -8 to +4 dB over noise (calculate
 P9.10.12 | Ruled out: Elastography needs a push inside the object and a fast view of the wave; pushing a house is contact and its furniture carries no shear wave to read.
@@ -496,13 +521,18 @@ P10.2.17 | Small numbers of doors: only two of the G502 to G505 villas have open
 P10.2.19 | Old scans mixed in are detectable: a check script lists missing repair marks; 60 small stored copies lack two of them. Guard: run it before any score.
 P10.2.20 | A number without its spread misled: the frozen wall rule's 0.072 wrong became 0.100 shown with 0.479 wrong on refits. Guard: quote a range with every number.
 P10.3.1 | Run: with walls moved to wrong depths the ceiling rule still scored 0.999, which exposed it; with the echo moved, a real rule showed 0.000 of true walls.
+P10.3.3 | solved by Crow, confirmed at 20 m by a second helper: 20 m: the stored wall lines mirrored show 0.00, 0.01 and 0.00 of that side's ground walls, against 0.60, 0.50 and 0.44 unmirrored (G502 west, G502 front, G503 front; simulated; G502 was used to set th
 P10.3.5 | Run for walls: without radar data the frozen method draws nothing, and the no-radar guess reaches 0.0003 at 1 % wrong.
 P10.3.6 | Run for people: 300 empty houses of receiver noise only, highest total 4.8 against a limit of 6.0; this covers noise, not mirror copies.
+P10.3.7 | solved by Crow, confirmed at 20 m by a second helper: 20 m: with each lane's depths given to another lane, shown falls from 0.60 to 0.29 and 0.50 to 0.25 on G502, but on the unseen G503 front it is 0.49 against the rule's 0.44, so there the place along t
+P10.3.11 | solved by Crow, confirmed at 20 m by a second helper: 20 m: the same number of marks at random depths shows 0.02 to 0.04 of walls with 0.94 to 0.95 wrong on three sides, against the rule's 0.44 to 0.60 shown (simulated, ground walls, 1000 draws).
 P10.4.1 | Houses needed depends on the claim: 300 houses with no false mark for 1 in 100; 475 if one is allowed, 776 if three (calculated, 95 %).
 P10.4.2 | To claim 99 % of people: 299 independent people with no miss, 473 with one; if the true rate is 99.5 % it takes 1950 to pass 80 % of the time (calculated).
 P10.4.3 | Zero failures in n cases bounds the rate near 3 over n: 40 passing houses still allow 7.2 % failing, 299 allow 1.0 % (calculated).
+P10.4.5 | solved by Crow, confirmed at 20 m by a second helper: Written and checked on made-up tables: a 95 % range from drawing houses again holds the true share 0.72 to 0.76 of the time with 2 houses, 0.86 to 0.87 with 5, 0.92 with 12, 0.95 with 50 (calculated).
 P10.4.8 | The stop rule is written: each frozen rule is scored once on a test villa, a failure is reported as not reached, and a retry needs 40 new villas.
 P10.4.9 | Predictions before tests are the standing practice and have caught failures, for example version 3 walls predicted 0.08 wrong and got 0.105.
+P10.4.10 | solved by Crow, confirmed at 20 m by a second helper: Reusing a test set to change a method, with no guard, overfits it (Dwork and others, shown by others); they give a noise method that allows reuse, which we do not use, so we take fresh villas after 1
 P10.4.11 | Practice houses are G501 to G540 and older ones; nothing scored there is a final number.
 P10.4.13 | Sealed houses G401 to G440 are unscanned; they support only new villas of this one 15 m wide type and too few houses for the false people line.
 P10.4.14 | The order is written: freeze and hash, predict, scan, score once, report.
@@ -528,6 +558,7 @@ P10.7.1 | hex wants only the Colab card and this laptop; the lab PCs are out of 
 P10.7.3 | The session seen at 20:18 was a T4 (15 GB), not the L4 (22.5 GB) the handover names. A front scan of 12.5 GB plus a side scan of 5.2 GB does not fit a T4; check before sizing jobs.
 P10.7.5 | It happened today: the card finished a 23 minute batch at 18:17 while idle, shut itself down and the result files were lost. Fetch after each job.
 P10.7.6 | Anything left only in /content dies with the machine: today 20 s2full scan files were lost, never downloaded. The people path files are on the laptop in p4s3.tgz; 70 raw scans matched their checksums at 16:22.
+P10.7.8 | ruled out by Gecko, confirmed at 20 m by a second helper: Raw scans of 40 villas fit on this laptop: 5 villas take 1.17 GB (measured), so 40 need about 9.3 GB (calculated) against 1.6 GB free (measured 20:42).
 P10.7.9 | A queue exists: two lanes read text files, skip finished names and take new lines while running; a failed job does not stop the lane, and it is not retried until restart.
 P10.7.11 | Measured on the L4: front scan up to 12.5 GB, side scan 5.2 GB, people test 2.6 GB. Overflow shows up as an OptiX or CUDA launch error that does not say memory.
 P10.7.16 | A pre-run check now exists that lists missing repair marks in a scan file; it found all 60 small copies lacking two marks. It checks files after a trace, so trace one place first.
@@ -552,6 +583,7 @@ P10.9.7 | Seen here: six agents waited for one graphics card. Guard: helpers onl
 P10.9.8 | Seen here: a job asked for twelve scans when only eleven exist. Guard: list the expected files and fail at once if one is missing.
 P10.9.9 | Present here: the prior-art table marks several papers as summary only. Guard: state full, part or summary beside every source.
 P10.9.10 | Seen here: 0.879 was quoted without its two conditions (antennas at 5 cm, doorways forgiven) and the signed rule now forbids that.
+P10.9.13 | solved by Gecko, confirmed at 20 m by a second helper: In the two signed entries of the decisions file, the other side's reruns are written out: range on CHECK, three scripts on P1. The later amendment to P1 has one signature.
 P10.9.14 | What works here: Claude claimed a cap of 0.16 from inside clutter and withdrew it after rerunning a scan that reached 0.84. Arguments end with a run.
 P10.9.15 | Seen here: hex complained that a week went into walls while people, doors and furniture had no number. Order of work is now people first.
 P10.9.16 | Seen here: contact antennas kept returning as the best number although hex ruled out touching the house. It is now marked reference only.
@@ -573,26 +605,44 @@ P10.10.19 | One owner per time is stated in the channel: Claude took the card wh
 P11.1.4 | NIJ's hostage scenario rates fast result, few false marks, few misses, right place and right number all High (appendix A.2.1). So count and position come first on the screen (my reading).
 P11.1.6 | Ruled out: Not a use. Commercial through-wall sensors are extremely limited in spatial detail (NIJ) and ours cannot tell who a mark is, so it must never aim a shot.
 P11.1.11 | NIJ says every operator needs instruction from vendor or experienced user and should practise in the environment of real use (FAQ, printed p.13). A replay with known truth is my proposal for that.
+P11.1.13 | ruled out by Gecko, confirmed at 20 m by a second helper: Today's scan files cannot serve a judge. A changed byte is caught by sha256 (measured on a copy), but a file holds no operator, authority, date or software version (file keys read).
+P11.2.3 | ruled out by Gecko, confirmed at 20 m by a second helper: No update under 2 s for a still person: one breath takes 3 to 6 s, so no rule can confirm breathing sooner (source read by the team). A walker may update faster; not tested.
 P11.2.6 | Ruled out: Not our product: rubble search has dedicated breathing radar (FINDER, a heartbeat under 9 m of debris, tested by NASA and DHS), and our villa mapping assumes standing walls.
+P11.2.10 | ruled out by Gecko, confirmed at 20 m by a second helper: A person behind a metal cabinet or fridge cannot be found from that side: metal stops the wave (calculated, over 95 dB a sheet). Another side may see round it. Draw it unseen.
 P11.2.15 | For area searches such as a warrant NIJ rates speed Low to High, false marks Medium and misses Medium to High (section 5.4), so a slower multi-place scan may be acceptable here first.
+P11.2.19 | ruled out by Gecko, confirmed at 20 m by a second helper: Out of scope: hex's goal is a two-floor villa. NIJ says houses are easier than apartments, which often use rebar and metal doors.
 P11.2.20 | Ruled out: It cannot prove a house empty: most still people are missed (simulated) and hidden places exist, so the screen may only say nobody detected, with the unchecked areas.
 P11.3.5 | solved by Gecko, confirmed at 20 m by a second helper: 20 m: with 25 mW, at 15 and 120 s a place: seen over the garden wall, sitting 0.46 and 0.86; through it, 0.01 and 0.04; standing through it 0.19 and 0.53. Calculated, noise only, simulated bodies.
+P11.3.6 | ruled out by Gecko, confirmed at 20 m by a second helper: 20 m: no useful first picture at 15 s a place through the garden wall: standing 0.19 with 25 mW, 0.03 with 1 microwatt (simulated echoes rescaled, calculated).
 P11.3.12 | A scan is a past moment, and a 64 minute scan can be an hour old; every mark needs seconds since last heard, and old marks fade.
 P11.3.15 | Losing places lowers standing found from 0.70 to 0.57 to 0.65 for one side and 0.38 to 0.55 for two sides (120 s, simulated, calculated); sitting falls to 0 to 0.08. A dead unit's sides must show as unknown.
 P11.4.3 | No switch is needed: both floors fit one screen, and Few lists 'exceeding the boundaries of a single screen' as his first dashboard fault.
+P11.4.10 | solved by Heron, confirmed at 20 m by a second helper: 20 m: no door is drawn or called shut, and the key says a door in a wall can't be seen (screenshot; simulated G502, 22 m from the house).
 P11.5.1 | The officer page holds no range plot or echo picture: its code draws only walls, objects, people, labels and a key (read in full).
 P11.5.2 | No decibel value appears as screen text; a search for 'dB' in the page code hits only the word RoundedBox.
 P11.5.3 | The only controls are villa, Radar/Real/Both and 3D/Top. None is a radar setting. The villa list and Real are development tools, see P11.5.20.
 P11.5.9 | No three-decimal number is shown: the code rounds metres of wall to whole numbers. Few's fault 3 is excess precision.
+P11.5.14 | solved by Heron, confirmed at 20 m by a second helper: 20 m: app/live.html has no sound or vibration code (text search), so the screen cannot give away the team standing 20 m outside the wall.
 P11.5.16 | Buttons have 44 px minimum height, the WCAG 2.5.5 size. That covers bare fingers; gloves are item P11.7.8.
 P11.5.17 | The code calls no alert, confirm or dialog, so nothing pops over the picture.
 P11.5.18 | No image, logo or advert is loaded by the page; checked by searching the code for img and logo.
+P11.5.19 | solved by Heron, confirmed at 20 m by a second helper: 20 m: the page holds its data in one 27 KB file, shows 'Loading' until the script runs, and fired its load event at 37 ms in headless Chrome on this laptop (measured; no phone timed).
 P11.6.3 | On the G501 ground floor 1 of 31 matched marks sits across a radar-drawn wall from the person, 0 of 31 across a true wall (simulated, marks within 1 m only).
+P11.6.4 | ruled out by Heron, confirmed at 20 m by a second helper: 20 m: the radar shows no person from here, and echo strength and movement name no role. Police Magazine says a larger commercial unit could show firearms; the small radar planned here cannot. No role
+P11.6.5 | ruled out by Heron, confirmed at 20 m by a second helper: 20 m: nothing in a breathing echo names who is armed, so a sitting gunman and a sitting captive look alike; the screen may only ever say 'person', and from 20 m it shows none.
 P11.6.11 | Showing open or shut is out: the doorway dip ranks open over shut 50 times in 100 (Mole P5.2.20, 9 open and 20 shut marks, simulated). The mark must say state unknown.
 P11.6.14 | Floors carry the words 'Ground floor' and 'Upper floor' and upper is above on phones, on the right on laptops; seen on both screenshots. The position change between devices is the remaining risk.
+P11.6.15 | solved by Heron, confirmed at 20 m by a second helper: 20 m: lines sit at house scale: on G502 0.30 (street) and 0.35 (west) of wall places have a line within 0.2 m, and 0.00 and 0.00 when the true walls are moved 1.0 m (simulated, practice). The map has
 P11.7.2 | One directional sun from one side and a soft sky light are set in the code, and shadows fall one way on the screenshot.
 P11.7.3 | Walls are cut at 1.5 m (0.35 m nearest the viewer) with a dark cap. The 0.14 m thickness is drawn, not measured, and should not be read as construction.
+P11.7.4 | ruled out by Heron, confirmed at 20 m by a second helper: 20 m: under a third of the readable wall is found (simulated G502), so no room is closed and none is tinted or shaded.
+P11.7.6 | ruled out by Heron, confirmed at 20 m by a second helper: 20 m: no door can be drawn (the door rule found 0.15 of doors, simulated, and failed its test), so there is nothing to letter.
+P11.7.10 | solved by Heron, confirmed at 20 m by a second helper: 20 m: on a 390 px wide Chrome window the one button, the map and the key are whole (screenshot, simulated data; no real phone tried).
+P11.7.11 | solved by Heron, confirmed at 20 m by a second helper: 20 m: at 1024 x 768 nothing is clipped and no label covers a control (screenshot taken 04:11 on the 20 m page, headless Chrome).
+P11.7.12 | solved by Heron, confirmed at 20 m by a second helper: 20 m: at 1440 x 900 both floors, the top line, the button and the key fit without scrolling (screenshot taken 04:11, headless Chrome).
+P11.7.14 | solved by Heron, confirmed at 20 m by a second helper: 20 m: printed in grey (2 pages), 'not looked at', 'not searched' and dotted floor stay apart and old parts print near black (print to PDF, 04:11; no paper printer tried).
 P11.8.11 | GCAA: organisations need operational permission separate from hobby rules, so a police drone needs its own approval before any flight.
+P11.8.13 | solved by Heron, confirmed at 20 m by a second helper: GCAA: individual and recreational users may not fly within 5 km of an airport fence, heliports or controlled zones; organisations need permission per flight there, so police need GCAA permission.
 P11.8.14 | Calculated at 0.3 m: 1 microwatt gives 0.0000009 W per m2 and 25 mW gives 0.022. ICNIRP 2020 Table 5 (opened) allows the public 10 W per m2 above 2 GHz: 450 times or more below.
 P11.9.2 | LibreVNA lists at USD 529 on its maker's Tindie page, shipping not shown (opened 12-22).
 P11.9.3 | Ettus LP0965 antenna: USD 116 on the maker's page (opened 12-22). The Vivaldi price in our note was not rechecked.
@@ -600,11 +650,13 @@ P11.9.5 | Jetson Orin Nano Super developer kit: USD 399 at SparkFun, in stock (o
 P11.9.9 | Apple's UAE store lists the base iPad 128 GB Wi-Fi from AED 1,899 (opened 12-22); it is not rugged and its screen in sun is untested by us.
 P11.9.11 | Adafruit BNO085 motion sensor: USD 29.50, in stock (page opened 12-22). It gives tilt and turn, not position to millimetres; position still needs the wall echo.
 P11.9.13 | Ruled out: A pad on the wall means touching the house, which hex ruled out (TEAM.md), so it is not priced.
+P11.9.19 | solved by Heron, confirmed at 20 m by a second helper: Our search found no public Xaver 1000 price; public Camero prices seen are from 2012: Xaver 400 about USD 47,500, Xaver 100 USD 9,000 (source).
 P11.10.1 | NIJ independent test, against the wall: Xaver 100 detected 62 % overall, 91 % moving, 44 % still, in 10 s; 8 m range claimed; USD 9,000 in 2012.
 P11.10.2 | Same test: Xaver 400 detected 93 % against the wall (still 90 %) but 47 % standing off (still 41 %). About USD 47,500 in 2012.
 P11.10.3 | Xaver 1000 (maker, 2022): 3D live view, sitting, standing or lying even when still, static objects, 10.1 inch screen. I found no independent test of it, so these are claims.
 P11.10.4 | Range-R gives one number, the distance to a mover. NIJ: 74 % overall, 100 % moving, 58 % still, and only 33 % still through cinder block. USD 6,000 in 2012.
 P11.10.6 | Retia ReTwis 5+ (maker page): 40 m, 2 mW, finds still people by breathing behind non-metal walls, people or animals, no price; no independent test seen.
+P11.10.8 | solved by Heron, confirmed at 20 m by a second helper: MaXentric Detex Pro (Police Magazine): count, place, moving, breathing, sent to phones, 10 h battery, USD 15,000 (source).
 P11.10.9 | MIT Lincoln Lab slides (opened) show a 2 to 4 GHz vehicle radar imaging people behind 4 and 8 inch concrete walls; research, not a product.
 P11.10.12 | Waving (Amsterdam, March 2026) claims Wi-Fi detection of people through walls, with pilots and no published accuracy or false alarm rate.
 P11.10.13 | DJI Mavic 3 Enterprise specs list visible and thermal cameras and no through-wall sensing, so a drone camera shows the outside only.

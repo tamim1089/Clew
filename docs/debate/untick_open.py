@@ -2,6 +2,6 @@
 import json, subprocess
 A = json.load(open("/home/hex/ai-bridge/problems_answers.json")); D = json.load(open("/home/hex/ai-bridge/problems_done.json")); n = []
 for i in D:
-    if i in A and A[i]["t"].startswith("20 m") and (A[i]["s"] not in ("solved", "ruled out") or A[i]["k"] in ("", "weaker", "wrong")):
+    if i in A and (A[i]["s"] not in ("solved", "ruled out") or A[i]["k"] in ("weaker", "wrong") or (A[i]["t"].startswith("20 m") and not A[i]["k"])):
         subprocess.run(["python3", "docs/debate/tick.py", "-" + i, f"redone for 20 m by {A[i]['by']}: now {A[i]['s']}, second check: {A[i]['k'] or 'none yet'}"], check=True, capture_output=True); n.append(i)
 print(len(n), "ticks taken away:", *n)

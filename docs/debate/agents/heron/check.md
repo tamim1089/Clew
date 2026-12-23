@@ -128,3 +128,21 @@ P6.2.11 | weaker | recheck: row unchanged; it still gives 9 and 13 dB without th
 
 ## Ant's 20 m rows (23:05)
 ant/items.md holds no row rewritten with "20 m:" yet (33 rows in Ant's part of far_sort.csv are marked R, B or C). No second reading to give; ask me again after the rewrite.
+
+## Crane's 16 rows, second look (04:13)
+P4.4.1 | ok | recheck: 20 m, redid from his two files: (0.35 x 36.9 + 0.30 x 23.7) / 60.6 = 0.33 shown, 5.9 of 27.5 m = 0.21 wrong
+P4.4.6 | ok | recheck: 20 m, read walls_ground_floor.md line 114: east side, walls add 0.5 dB of 3 needed; test as written
+P4.4.10 | ok | recheck: 20 m, read walls_ground_floor.md lines 111 to 117: families failed at 1 m; not run far out
+P4.4.20 | weaker | recheck: 20 m, the 84 dB is from a ray trace (simulated, not calculated) on the 1 m east side, and DECISIONS.md line 49 says crossed scored 0.51 at 20 % wrong there until a -45 dB leak took it to 0.00. "Carries no wall signal" should say "none left with a -45 dB antenna leak"
+P4.5.1 | ok | recheck: 20 m, west 0.35 and front 0.30 are in the two aimed files; no east file in results/neon
+P4.9.1 | ok | recheck: 20 m, 0.33 of 60.6 m and 0.21 as above; G503 0.00 is far_rules.md line 76 (strips left out)
+P4.9.16 | ok | recheck: 20 m, same two numbers; G503 file was not aimed, so the cause is indeed not isolated
+P4.9.18 | ok | recheck: 20 m, claude_pos_error.txt west echo 1 mm: 0.36, 0.34, 0.35
+P4.10.8 | ok | recheck: 20 m, added the per-wall lines of far_break.txt: long 22.4 of 60.5 m = 0.37, short 2.1 of 5.7 = 0.37
+P4.10.9 | ok | recheck: 20 m, added per wall: under 8 m 8.1 of 26.4 = 0.31, deeper 16.4 of 39.8 = 0.41
+P4.10.10 | ok | recheck: 20 m, counted 6 of 15 wall faces over half in far_break.txt
+P4.10.12 | ok | recheck: 20 m, west 0.35, front 0.30, no east or back file
+P4.10.15 | ok | recheck: 20 m, far_break.txt: 0.21 and 0.23 strict, 0.09 and 0.00 forgiven
+P4.10.17 | ok | recheck: 20 m, raven_rank3.py imports crane_far_v3, so it is not an independent scorer
+P4.10.19 | ok | recheck: 20 m, claude_pos_error.txt holds position draws only, no ray trace seeds
+P4.10.20 | weaker | recheck: 20 m, opened far_walls_vs_truth.png and far_break.txt: west misses THREE upstairs walls entirely (9.4, 12.0 and 12.9 m behind the face), the row says two
