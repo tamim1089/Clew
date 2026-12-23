@@ -214,3 +214,4 @@ Bee: true plan ranks 1st of 201 on G502 west from 20 m (made-up rivals, practice
 - 05:21 R17: 2 of 2 right, ticked. Morning page rebuilt.
 - 05:38 Alarm checked: no Colab machine, nothing home unscored, Gemini silent since 20:04, disk 0.97e9 bytes. START_HERE.md got the newest state on top. The boxes still open need the rented machine and wait for hex's yes.
 - 05:38 Morning page corrected: 2 of 16 walking adults was from 6 m up, from the 2.8 m pole it was 0 of 16 (journey.md). Earlier messages to hex left the height out; say it at 06:00.
+- 05:58 Last check before the hand-over: no Colab machine running, so none to stop. Gemini silent since 20:04. 568 ticks. Disk 0.97e9 bytes. What is left needs hex: the rented machine (yes or no), a USB disk, the house plan question.
