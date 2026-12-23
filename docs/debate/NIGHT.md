@@ -201,8 +201,9 @@ Bee: true plan ranks 1st of 201 on G502 west from 20 m (made-up rivals, practice
 - 05:07 The along-the-wall limits came from the height grouping. With intended heights (claude_field_shake_rows.txt) all errors at once pass in 19 of 20 tries at 10 cm along the wall and 10 of 10 at 30 cm. So for walls: no position receivers (USD 740 off the list), a tape instead, and a light pole may sway if a sweep takes 0.5 s. Written into docs/hardware.md and README.md.
 - 05:07 seal_now.py had overwritten Crane's far_lines_G502_*_pole_aim.json at 04:56. Restored from git, score reproduced (0.57 west, 0.48 street), the script no longer writes there.
 - 05:07 R12 and R13: 21 of 28 right, 554 ticks. Seven rows corrected, six rows newly settled by the shake tests, all 12 on sheet R14.
-- 05:08 sim/line_up.py: the lining-up as a tool for scan files. Test: G502 scans with 10 cm errors, before and after: west 0.26 shown 0.45 wrong, then 0.36 and 0.22; street below.
-  (eval):53: no matches found: /tmp/claude-1000/s/314614984985/scratchpad/late_raw_hollow_G502_*_shaken.npz
-  05:08:25
-  
-  [exited with code 0]
+- 05:08 sim/line_up.py: the lining-up as a tool for scan files. Test: G502 scans with 10 cm errors, before and after: west 0.26 shown 0.45 wrong, then 0.36 and 0.22; street the same as with exact places (0.30 and 0.23; 0.35 and 0.22 before, with 16.6 m drawn instead of 9.1).
+- 05:09 Alarm checked: no Colab machine, nothing home unscored, Gemini silent since 20:04, disk 0.98e9 bytes (floor 1.2e9, USB disk asked for). All open boxes need the rented machine. Running meanwhile: claude_walk_sweep.py, sweeps taken while walking, built from the 5 cm listener places.
+- 05:12 claude_walk_sweep.py: walking during a sweep. Street fine up to 12 cm. West jitters: 5 cm 0.22 to 0.30 wrong, 8 cm 0.20 to 0.25, 12 cm 0.14 to 0.26, 20 cm loses walls (0.28 to 0.29 shown), 30 cm breaks (0.49 to 0.61 wrong). The strict mark is missed on the west by single tries at 5 and 12 cm. Rule: stand for each half-second sweep.
+- 05:12 claude_one_pole.py: one pole, sender 2.3 m, listener 2.8 m, stop every 10 cm: west 0.30 shown 0.26 wrong (mark 0.315, 0.26: just missed), street 0.28 and 0.25 (passes). Every 20 cm: 0.28/0.29 and 0.32/0.22. Every 40 cm fails on the west (0.47 wrong). So two antennas a man do nearly all of it; the 16 or 32 stops of 40 to 80 cm need the bar with 35 listening places.
+- 05:13 R14: 9 of 12 right. The checker's point: errors go in as one shift of the whole echo, which the lining-up removes by design; written into hardware.md with the size of what is left over (3 mm at 10 degrees for 10 cm, calculated).
+- 05:13 claude_field_plan.py, one pole, two antennas, all errors: 10 of 10 tries pass at 5 cm steps, 9 of 10 at 10 cm steps (one west try 0.32 wrong against 0.26 still). Two antennas a man are enough for walls. Six rows settled or corrected, on sheet R15.

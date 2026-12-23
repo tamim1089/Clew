@@ -56,7 +56,7 @@ page = f'''<!doctype html>
 
 <h2>What to buy</h2>
 <p>Nothing yet. The list is ready: two small radios and cables, about USD 1,645 before the shop's shipping and duties. Order it only after our rule works on a new pretend house. <a href="../hardware.md">The full list.</a></p>
-<p>One thing came off the later list: two satellite receivers, about USD 740. The program can use the front of the house as its ruler, so two men with a tape measure are exact enough for the walls. That was tried on one pretend house.</p>
+<p>One thing came off the later list: two satellite receivers, about USD 740. The program can use the front of the house as its ruler, so two men with a tape measure are exact enough for the walls. Each man needs one pole with two antennas, and he stops every 5 to 10 cm for half a second. That was tried on one pretend house.</p>
 
 <h2>The problems page</h2>
 <p>All 2,330 problems have an answer. {n} have a tick. Tonight we picked 48 ticks at random and checked them again: 29 held, 4 were wrong, and 15 said too much or missed the question. {again}Every one that failed lost its tick. Some we corrected, and those got a tick back only when a new checker said they were right. The rest of the list needs a fix, a test, a real radio, or a word from you.</p>

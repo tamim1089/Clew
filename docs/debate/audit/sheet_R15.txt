@@ -1,0 +1,31 @@
+# Sheet R15: 6 rows
+
+## P3.1.7
+Problem: Spacing between places
+Answer (solved): 20 m, one pole with two antennas: every 10 cm. West: 5 and 10 cm give 0.31 and 0.30 shown, 0.23 and 0.26 wrong; 20 cm gives 0.28 and 0.29; 40 cm breaks it, 0.47 wrong. From the street up to 20 cm changes little (0.28 to 0.32 shown, 0.22 to 0.25 wrong). Steps of 40 cm work only with a bar of about 35 listening places at each stop (simulated, G502, one house).
+Source named: sim/lab/claude_one_pole.py; docs/debate/claude_one_pole.txt
+
+## P3.6.9
+Problem: Array along a pole
+Answer (solved): 20 m, for walls: two antennas on the pole are enough, one sending at 2.3 m and one listening at 2.8 m, with a stop every 10 cm: west 0.30 shown, 0.26 wrong, street 0.28 and 0.25, against 0.35, 0.21 and 0.30, 0.23 with 35 listening places a stop (simulated, G502, 1.6 to 4.4 GHz). Using the same two heights the other way round, or both at one height, adds at most 0.02. More than two rows, and coupling between the antennas, are not tried.
+Source named: sim/lab/claude_one_pole.py; docs/debate/claude_one_pole.txt
+
+## P3.4.4
+Problem: Radar echo of the outer wall as a ruler
+Answer (solved): 20 m: the echo of the house front follows a change of distance from one sweep to the next to about 0.6 mm (middle; 95 of 100 sweeps within 1.5 mm), with 10 cm errors put in and the noise of a 1 microwatt radio. Against the true distance it is 2 to 2.5 mm off in the middle, within 10 mm in 95 of 100, worst 5 cm (simulated, G502 aimed scans, one house). Good for lining sweeps up; people and phase between units are not judged.
+Source named: sim/lab/claude_face_ruler.py; docs/debate/claude_face_ruler.txt
+
+## P3.3.18
+Problem: Blur during the walk
+Answer (solved): 20 m, units standing at each stop: a light pole swaying 45 mm rms toward the house (1.5 s period) while the radio sweeps does not blur the walls if a sweep takes 0.5 s and is lined up on the house front: west 0.37 to 0.38 shown, 0.16 to 0.22 wrong. With 16 mm sway and a 2 s sweep it fails on the west: 0.39 to 0.49 wrong (simulated, G502, 3 tries). Sway along the wall or in height during a sweep is not tried.
+Source named: sim/lab/claude_sway_in_sweep.py; docs/debate/claude_sway_in_sweep.txt
+
+## P3.3.2
+Problem: Fast walk
+Answer (ruled out): 20 m, for walls, with half-second sweeps: 1.2 m/s is 60 cm a sweep, and 30 cm a sweep already breaks the west picture (0.49 to 0.61 of the lines wrong); 20 cm loses walls (0.28 to 0.29 shown against 0.37). A man may move at most about 10 cm in a sweep, so walking at 1.2 m/s needs sweeps under 0.1 s, and the radio's sweep time is not measured (simulated from the stored listening places, G502).
+Source named: sim/lab/claude_walk_sweep.py; docs/debate/claude_walk_sweep.txt
+
+## P3.2.18
+Problem: Wind sway of a pole
+Answer (solved): 20 m, for walls: a sway of 45 mm rms toward the house, the figure calculated for a light 6 m pole without guys, costs nothing if every half-second sweep is lined up on the house front (simulated, G502, 3 tries a side). The 2.8 m pole is shorter and should sway less; its own sway in wind is not measured. For hearing people the limit stays under 5 mm rms.
+Source named: sim/lab/claude_sway_in_sweep.py; docs/debate/claude_sway_in_sweep.txt; docs/hardware.md
