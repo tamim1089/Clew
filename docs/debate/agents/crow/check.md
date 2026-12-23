@@ -165,3 +165,26 @@ Bee rows after its fixes (Crow)
 P7.1.19 | ok | recheck: 20 m, read the new text: reason removed; 5 of 16 recounted.
 P7.5.11 | ok | recheck: 20 m, read the new text: subdivision phrase removed.
 P7.6.12 | ok | recheck: 20 m, read the new text: range now 0.26 to 1.30 dB.
+
+Bee's 17 closed rows (Crow, 04:21)
+P7.1.20 | ok | recheck: 20 m, hex's 22:51 order (NIGHT.md) is 20 m outside the garden wall, so the question is closed.
+P7.3.20 | ok | recheck: 20 m, no-plans order in NIGHT.md; the paper's 1974 and 2000 government plans support the side note.
+P7.4.1 | ok | recheck: 20 m, no-plans order; the service link answers and section 3.8 says police access not found.
+P7.4.2 | weaker | recheck: 20 m, ruled out is right by the order, but section 3.8 of the cited handover file does not contain the fact after 'For the record'; drop that sentence.
+P7.4.3 | weaker | recheck: 20 m, ruled out is right by the order, but section 3.8 of the cited handover file does not contain the fact after 'For the record'; drop that sentence.
+P7.4.6 | ok | recheck: 20 m, AED 100 and 3 working days match section 3.8.
+P7.4.7 | ok | recheck: 20 m, Civil Defence 2008 matches section 3.8.
+P7.4.19 | ok | recheck: 20 m, permit violations match section 3.8.
+P7.4.4 | ok | recheck: 20 m, closed by the no-plans, live-measurement-only order; the added remark is marked as own reasoning, unchecked or not found.
+P7.4.5 | ok | recheck: 20 m, closed by the no-plans, live-measurement-only order; the added remark is marked as own reasoning, unchecked or not found.
+P7.4.9 | ok | recheck: 20 m, closed by the no-plans, live-measurement-only order; the added remark is marked as own reasoning, unchecked or not found.
+P7.4.10 | ok | recheck: 20 m, closed by the no-plans, live-measurement-only order; the added remark is marked as own reasoning, unchecked or not found.
+P7.4.12 | ok | recheck: 20 m, closed by the no-plans, live-measurement-only order; the added remark is marked as own reasoning, unchecked or not found.
+P7.4.13 | ok | recheck: 20 m, closed by the no-plans, live-measurement-only order; the added remark is marked as own reasoning, unchecked or not found.
+P7.4.15 | ok | recheck: 20 m, closed by the no-plans, live-measurement-only order; the added remark is marked as own reasoning, unchecked or not found.
+P7.4.16 | ok | recheck: 20 m, closed by the no-plans, live-measurement-only order; the added remark is marked as own reasoning, unchecked or not found.
+P7.4.18 | ok | recheck: 20 m, closed by the no-plans, live-measurement-only order; the added remark is marked as own reasoning, unchecked or not found.
+
+Bee rows after its fix (Crow)
+P7.4.2 | ok | recheck: 20 m, read the new text: unsupported fact removed, cites the no-plans order only.
+P7.4.3 | ok | recheck: 20 m, read the new text: unsupported fact removed, cites the no-plans order only.

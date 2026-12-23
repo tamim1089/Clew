@@ -18,10 +18,10 @@ Made-up practice houses, ground floor. Figures marked "old scan" come from scans
 
 | What | From 20 m | Status and source |
 |---|---|---|
-| Walls | Some walls that face the unit are drawn on the house the rule was set on. On the one house it had not seen, 0.00 of the wall length was shown once the strips it cannot read were left out, and with the inner walls removed it still drew 10.7 m. Walls running away from the unit send no straight echo back | simulated, old scan, [rule](docs/debate/agents/crane/far_rules.md), [street rules](docs/debate/agents/things/street_rules.md) |
+| Walls | Some walls that face the unit are drawn on the house the rule was set on. On the one other house tried it failed: lines lay on 18 % of the wall length, probably by luck, and 73 % of what it drew was wrong. Walls running away from the unit send no straight echo back | simulated, old scan, [rule](docs/debate/agents/crane/far_rules.md), [street rules](docs/debate/agents/things/street_rules.md) |
 | Doors | It can say "there is a wall here". An open and a shut door differ by 1 dB or less from a pole, so it cannot say which | calculated, [doors](docs/debate/agents/mole/far_doors.md) |
 | Furniture | Not found. 184 things were marked and 11 sat on a piece; chance gives 6.5 | simulated, old scan, [furniture](docs/debate/agents/fox/furniture.md) |
-| People | At best "something moves". The movement detector marks a sitting person in 0.62 of placements from 6 m height (0.12 from 2.8 m) and a curtain in 0.94 from 6 m. A newer rule that looks for a change of place failed, and it passes a still sitter in only 0.06 of runs. A third rule that follows someone walking 3 m also failed: it caught a walking adult in 2 of 16 tries from 6 m height and in none from 2.8 m. A quiet picture does not mean the house is empty | calculated, old scan, two units on opposite sides, 8 minutes each in the first test, [movers](docs/debate/agents/ant/movers.md), [change of place](docs/debate/agents/ant/track.md), [walking test](docs/debate/agents/ant/journey.md) |
+| People | At best "something moves". The movement detector marks a sitting person in 0.62 of placements from 6 m height (0.12 from 2.8 m) and a curtain in 0.94 from 6 m. A newer rule that looks for a change of place failed too; it reported a still sitter in only 6 of 100 runs. A third rule that follows someone walking 3 m also failed: it caught a walking adult in 2 of 16 tries from 6 m height and in none from 2.8 m. A quiet picture does not mean the house is empty | calculated, old scan, two units on opposite sides, 8 minutes each in the first test, [movers](docs/debate/agents/ant/movers.md), [change of place](docs/debate/agents/ant/track.md), [walking test](docs/debate/agents/ant/journey.md) |
 | Upstairs | Weak. Two antenna heights let it name the floor of a line. From the west side, 82 % of the line metres called upstairs were on an upstairs wall, but it drew only 17 % of the upstairs wall places. From the street side it drew none | simulated, practice house, [scores](docs/debate/agents/crane/auto) |
 | Materials | One house traced with two computer models of its block walls: the rule as set draws 16.5 m of wall with one and 0 m with the other. A lower limit brings walls back, not yet tested blind | simulated, old scan, [block walls](docs/debate/agents/crane/solid.md) |
 
@@ -31,13 +31,13 @@ Whether a still person could be heard at all depends on what two real walls cost
 
 Newest scans, 2026-12-23: antennas about 20 m outside the garden wall, at 2.3 and 2.8 m height, 1.6 to 4.8 GHz. Practice house G502, the house the rule was tuned on. Simulated. "Right floor" is the share of that floor's wall places that got a line with the right floor on it.
 
-| Where the unit stood | Inner walls shown | Drawn lines that are wrong | With inner walls removed, still drawn | Right floor: ground, upstairs |
+| Where the unit stood | Inner walls shown | Drawn lines that are wrong | Still drawn when the picture is blanked within 40 cm of every true wall | Right floor: ground, upstairs |
 |---|---|---|---|---|
 | Street side | 30 % of 23.7 m | 23 % of 9.1 m | 0.0 m | 48 %, 0 % |
 | West side | 35 % of 36.9 m | 21 % of 18.4 m | 7.1 m (**fails**, limit 5 m) | 57 %, 17 % |
 | Both sides in one plan | 33 % of 60.6 m | 21 % of 27.5 m | 7.1 m | |
 
-"Both sides" adds up the wall places and lines of the two rows above it. When the true walls are moved by 1 m, none of the lines match them, so their depths are real. Their places along the house are weaker: with those places shuffled, the ground floor score still reaches 29 % instead of 60 % from the west and 25 % instead of 50 % from the street. On the other house, G503, shuffling does not lower it at all, 49 % against 44 % in the older count (simulated, ground floor only and counted a little differently from the table, [check](docs/debate/agents/crow/far_ctrl.txt)). The west scan still has a fault: the simulator made the end of the garden gate too loud. The repeat with the repair was lost when the rented computer shut down. **Three houses the rule has never seen were next in line and have not been scanned**, so these numbers do not say how it does on a new house. The one other house tried from 20 m, G503 from the street side with an older scan, **failed**: counted the same way as this table, it shows 0 % of 34.6 m and all of its lines are wrong (simulated, [notes](docs/debate/agents/crane/far_rules.md)). An older count, which kept two strips where the garden wall's echo covers everything, gave 18 % shown and 73 % wrong.
+"Both sides" adds up the wall places and lines of the two rows above it. When the true walls are moved by 1 m, none of the lines match them, so their depths are real. Their places along the house are weaker: with those places shuffled, the ground floor score still reaches 29 % instead of 60 % from the west and 25 % instead of 50 % from the street. On the other house, G503, shuffling does not lower it at all, 49 % against 44 % in the older count (simulated, ground floor only and counted a little differently from the table, [check](docs/debate/agents/crow/far_ctrl.txt)). The west scan still has a fault: the simulator made the end of the garden gate too loud. The repeat with the repair was lost when the rented computer shut down. **Three houses the rule has never seen were next in line and have not been scanned**, so these numbers do not say how it does on a new house. The one other house tried from 20 m, G503 from the street side with an older scan, **failed**: its lines lie on 18 % of 34.6 m, 73 % of its 24.0 m of lines are wrong, and 10.4 m stay after the same blanking (simulated, [count](docs/debate/claude_g503_count.txt)). The 18 % is one long line beside one hall wall, and it is drawn more often where that wall has a door or has ended (89 % of the places) than where it stands (70 %), so it does not show that the wall was found ([check](sim/lab/ibis_g503_lanes.py)). **The blanking test is weak:** it hides the walls in the finished picture and leaves their echoes in. A scan of the same house built without inner walls has not been made yet.
 
 These scores assume the program knows exactly where each antenna was. When every reading was off by a random 5 mm toward the house, wrong lines from the west side went from 21 % to between 21 and 24 % (simulated, three tries, [result](docs/debate/claude_pos_error.txt)). With one error per stop, which is closer to a swaying pole, it was 15 to 27 % over both sides ([check](sim/lab/ibis_pos.py)). The program itself has a fault to repair before any real scan: it groups antennas by height rounded to 1 cm. A random 5 mm height error on each antenna breaks those groups, and wrong lines from the west side then rise to 32 %.
 
@@ -90,7 +90,7 @@ None of this has been tried.
 
 ## Parts to buy: nothing bought yet
 
-1. **The wall number decides people.** House wall plus garden wall, one way, at 2.4 GHz: 20 dB or less for a sitting person, 22 dB or less for a walking one (calculated). A phone test says go only at 14 dB or under and no at 26 or over, so it is optional. The real wall test needs one radio, two antennas and a permit.
+1. **The wall number decides people.** It is the signal lost on one trip through the house wall and the garden wall, and lower is better. At 2.4 GHz a sitting person needs 20 dB or less, a walking one 22 dB or less (calculated). A phone test says go only at 14 dB or under and no at 26 or over, so it is optional. The real wall test needs one radio, two antennas and a permit.
 2. **First order, only after the wall rule passes on a simulated house it has never seen** (on G503 it showed nothing): two Nuand bladeRF 2.0 micro xA4 radios with six attenuators, two dividers and five cables, about USD 1,645 before Nuand's shipping and duties (from the shop pages, read 22 December 2026). The dividers were out of stock until 24 December.
 3. **First day with the radios:** [the desk test page](docs/desk_test.md). Cables only, no antenna.
 4. **Permit:** any outdoor or antenna transmitting needs a TDRA permit. TDRA asks for an approved wireless device, and bare radio boards may not count as one. Ask TDRA about this first. This is our reading, not legal advice.
@@ -113,9 +113,9 @@ These five figures come from simulation, and none of the fixes has been checked 
 
 | Outside wall | Loss there and back at 2.4 GHz |
 |---|---|
-| Hollow block, 20 cm (the usual wall here) | 25 dB |
+| Hollow block, 20 cm (the wall we assume; nobody has counted how common it is) | 25 dB |
 | Solid block, 20 cm | 29 dB, calculated |
-| Brick, one leaf | 9 dB at 2.4 GHz, 30 dB at 3.2 GHz |
+| Brick, one leaf | 9 dB at 2.4 GHz, 15 to 30 dB at 3.2 GHz (two sources disagree) |
 | Coated (low-e) glass | 50 dB |
 | Poured concrete, 20 cm, with or without steel | 75 to 79 dB |
 | Foil insulation | over 100 dB |

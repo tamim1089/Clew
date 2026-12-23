@@ -2,11 +2,11 @@
 
 P9.6.1 | ruled out | A tag stuck on the outer wall touches the house, which hex has ruled out; we do not count on it. | docs/debate/agents/TEAM.md
 P9.6.2 | ruled out | A tag on a window pane is contact with the house, ruled out by hex, so no window-mounted unit is planned. | docs/debate/agents/TEAM.md
-P9.6.3 | hex | Question for hex: going inside was never discussed, only touching; may police put a small unit through the letter slot? | docs/debate/agents/TEAM.md
-P9.6.4 | hex | Question for hex: does your no-touch rule also forbid a throwable camera (maker lists 0.6 kg, thrown 36 m) that police use anyway? | https://www.reconrobotics.com/products/throwbot-2-robot/
-P9.6.5 | hex | Question for hex: going inside was never discussed, only touching; may police put a robot under a door? | docs/debate/agents/TEAM.md
-P9.6.6 | hex | Question for hex: going inside was never discussed, only touching; may police put a crawler in through a drain? | docs/debate/agents/TEAM.md
-P9.6.7 | hex | Question for hex: going inside was never discussed, only touching; may police put a drone in through an already broken window? | docs/debate/agents/TEAM.md
+P9.6.3 | hex | May police push a small sensor through the letter slot, so that it goes inside the house? | docs/debate/agents/TEAM.md
+P9.6.4 | hex | May police throw a small camera ball into the house through a window? | https://www.reconrobotics.com/products/throwbot-2-robot/
+P9.6.5 | hex | May police send a small robot into the house under a door? | docs/debate/agents/TEAM.md
+P9.6.6 | hex | May police send a small robot into the house through a drain pipe? | docs/debate/agents/TEAM.md
+P9.6.7 | hex | May police fly a small drone into the house through a window that is already broken? | docs/debate/agents/TEAM.md
 P9.6.8 | ruled out | A unit set on the roof rests on the house, which is touching it; upstairs views must come from a pole or mast instead. | docs/debate/agents/TEAM.md
 P9.6.9 | ruled out | Lowering a unit into a chimney or vent is contact with the building, excluded by hex. | docs/debate/agents/TEAM.md
 P9.6.10 | ruled out | A reflective sticker must be fixed to the house, so it is excluded; a reflector on the ground is the only form left. | docs/debate/agents/TEAM.md
@@ -16,14 +16,14 @@ P9.6.13 | test | Receivers all round: a 34-node 2.4 GHz network placed a walking
 P9.6.14 | hardware | A buried or laid fibre or a ring of geophones could hear footsteps without touching the house; cheapest trial is one geophone in soil 3 m from a block house while a person walks inside. | docs/debate/agents/TEAM.md
 P9.6.15 | hex | Question for hex: may the plan use a hostage's own phone (needs the carrier or the hostage's consent); indoor height from a phone is only roughly a floor. | https://www.federalregister.gov/documents/2020/08/28/2020-18795/wireless-e911-location-accuracy-requirements
 P9.6.16 | hardware | Measure: a person breathing behind one block wall, a phone and our receiver at the same outside spot, breathing over noise for each. Wi-Fi alone cuts depth into 0.9 to 7.5 m cells against our 0.05 m (calculated). | docs/debate/agents/crow/far.txt, sim/lab/crow_far.py
-P9.6.17 | hex | Question for hex: a sensor hidden in a delivery is carried inside by the occupants and risks the hostage if found; is that a police tactic you want in the system at all? | docs/debate/agents/TEAM.md
-P9.6.18 | hex | Question for hex: may the phone or box handed in for negotiation carry a sensor? That is the legal and tactical call of the negotiators, not a radar result. | docs/debate/agents/TEAM.md
-P9.6.19 | hex | Question for hex: a police dog with a camera enters the house, so it is an entry tool; should Clew accept its pictures as a separate marked layer? | docs/debate/agents/TEAM.md
+P9.6.17 | hex | May police hide a sensor in a food delivery that the people inside carry in? | docs/debate/agents/TEAM.md
+P9.6.18 | hex | May the phone handed in for talks also secretly listen or sense inside the house? | docs/debate/agents/TEAM.md
+P9.6.19 | hex | May police send a dog with a camera inside and show its pictures on the screen? | docs/debate/agents/TEAM.md
 P9.6.20 | test | A pole lifts antennas to window height for the upper floor without touching; the upstairs estimate is walls seen only once the outside echo is removed (Hawk). Test the pole rows against a drone's in the running upstairs scan. | docs/debate/agents/TEAM.md
 P9.7.1 | hex | Someone who got out can name rooms and people, which no echo gives; question for hex: may witness facts be drawn on the plan in their own colour, never as radar finds? | docs/handover/START_HERE.md
 P9.7.2 | hardware | Needs people: give an operator a call script, let 10 volunteers call from inside a house, count how often the room is placed right on the plan. | docs/debate/agents/TEAM.md
 P9.7.3 | hardware | Needs people: ask neighbours of a repeated villa type to sketch the ground floor, count walls within 0.5 m of a tape survey. | docs/debate/agents/TEAM.md
-P9.7.4 | hex | The owner can hand over drawings or a sketch; this is the known-plan track. Question for hex: may an owner's plan be used (asked at about 16:08, no answer)? | docs/handover/START_HERE.md
+P9.7.4 | hex | 20 m: waits for hex: may the tool use a drawing of the house? Not decided. The owner's drawing or sketch is not entered; walls come from live measurement only. | evidence: docs/debate/NIGHT.md
 P9.7.5 | hardware | Needs people: a weekly visitor sketches doors that stay shut and where furniture stands, then check against the house. | docs/debate/agents/TEAM.md
 P9.7.6 | hardware | Needs people: a delivery driver sketches what was seen from the door, count what is right beyond the front room. | docs/debate/agents/TEAM.md
 P9.7.7 | solved | 20 m: asking someone to walk adds 6.5 dB over breathing for the same listening time (calculated, does not depend on distance), far less than the about 30 dB one inner wall costs there and back (saved near run), so it does not open inner rooms. | evidence: docs/debate/agents/ant/walkers.md
@@ -47,7 +47,7 @@ P9.8.4 | test | The house router crosses one wall instead of two; the hand calcu
 P9.8.5 | hex | A phone sending 0 to 20 dBm is 7 to 39 dB over noise through one block wall at 10 to 40 m (calculated, free space plus 15 dB wall); hearing is easy, placing it is not shown. hex must allow reading that signal. | docs/debate/agents/crow/far.txt, sim/lab/crow_far.py
 P9.8.6 | hardware | Footsteps are heard through the ground slab; one geophone beside the wall on soil while a person walks in three rooms shows whether rooms can be told apart. | docs/debate/agents/TEAM.md
 P9.8.7 | ruled out | Knock tomography needs a knock and pickups on the wall, which is touching the house, excluded by hex. | docs/debate/agents/TEAM.md
-P9.8.8 | hex | A plan changes the question from finding walls to checking them; question for hex: may a known house plan be used (still unanswered)? | docs/handover/START_HERE.md
+P9.8.8 | hex | 20 m: waits for hex: may the tool use a drawing of the house? Not decided. Radar finds walls from live measurement and does not check them against a plan. | evidence: docs/debate/NIGHT.md
 P9.8.9 | test | A photo gives window and door positions to the centimetre; feed them into the outside-echo removal and count false wall metres with and without on G502. | docs/debate/agents/TEAM.md
 P9.8.10 | hardware | Measure: a phone magnetometer 1 m and 0.1 m from a wall with a known pipe, note the change over the background. | docs/debate/agents/TEAM.md
 P9.8.11 | test | 20 m: through a shut wall sound cannot work: the shaken door's echo needs 109 dB over noise and we have at most about 88 dB at 25 mW (calculated, loudspeaker and door assumed). With a window wide open it needs 82 dB, which is not shown short; panel resonance not looked at. | evidence: sim/lab/crow_senses.py, docs/debate/agents/ibis/check.md

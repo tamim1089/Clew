@@ -6,7 +6,9 @@
 cd "$(dirname "$0")/../.."; T=$(mktemp -d); GPU=${2:-T4}
 tar czf $T/clew.tgz sim/*.py sim/*.json sim/lab/*.py; cp tools/colab/claude_queue/lanes.py $T/
 line() { echo "$1 | 45 | /content/clew | AIM=0.9 EVEN=0.8,0.5 UNION=2 SEED=42 ROWS=\"2.3,2.8\" NEON_RAYS=8000000 python3 -u sim/lab/claude_far_card.py $2 $3 20 far20_pole_aim"; }
-{ line new_501_f_pole G501 front; line new_504_f_pole G504 front; line new_505_f_pole G505 front; line one_502_w_pole G502 west; line new_503_f_pole G503 front; } > $T/B.txt
+# the last two are the practice house without its inner walls: every line the rule draws there is false (score: sim/lab/claude_noin_score.py)
+{ line new_501_f_pole G501 front; line new_504_f_pole G504 front; line new_505_f_pole G505 front; line one_502_w_pole G502 west; line new_503_f_pole G503 front
+  for w in "one_502_f_noin G502 front" "one_502_w_noin G502 west"; do set -- $w; line $1 $2 $3 | sed "s/| AIM=/| NOINNER=1 AIM=/; s/far20_pole_aim/far20_pole_noin/"; done; } > $T/B.txt
 colab sessions 2>&1 | grep -q '\[clew\]' || { COLAB_CLI_REQUEST_TIMEOUT=90 setsid nohup colab new -s clew --gpu $GPU > $T/new.log 2>&1 < /dev/null; tail -2 $T/new.log; }
 ver() { echo 'import importlib.metadata as m; print("VERSION", m.version("sionna-rt"), m.version("drjit"), m.version("mitsuba"))' | timeout 60 colab exec --timeout 50 -s clew 2>&1 | grep -o 'VERSION [0-9].*'; }
 for i in 1 2 3 4; do ver && break; timeout 200 colab install -s clew sionna-rt==2.2.1 2>&1 | tail -1; sleep 5; done; [ -n "$(ver)" ] || { echo "simulator not installed. The machine is ON and costs units: colab stop -s clew"; exit 1; }

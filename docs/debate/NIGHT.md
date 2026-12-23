@@ -162,3 +162,8 @@ Bee: true plan ranks 1st of 201 on G502 west from 20 m (made-up rivals, practice
 - 04:15 Raven cleared Otter's 18 rows; 12 more rows ticked. P9.2.15 and P9.2.16 left open: the path through windows is not summed.
 - 04:16 CORRECTION: G503 front from 20 m is 0 % of 34.6 m shown and all lines wrong when counted like the practice table (strips left out). 18/73 was the older count; it was in the README and told to hex. README fixed. Gecko and Ant done.
 - 04:16 Buying advice changed: no order until the wall rule passes on an unseen simulated house (hardware.md, README, told to hex). Seal's one_day.md read: wall-day page for 20 m, mostly 'no prediction', linked from hardware.md. Badger reads the public pages cold.
+
+- 04:26 CORRECTION of the 04:16 correction: G503 front from 20 m is 0.18 of 34.6 m shown, 0.73 of 24.0 m wrong. The 0 % / 100 % came from crane_far_v3 leaving the hall wall out and calling the lines on it wrong. But that 0.18 is one line drawn in 0.89 of lanes without the wall and 0.70 with it (sim/lab/ibis_g503_lanes.py), so it is no proof of the wall. Still a fail. docs/debate/claude_g503_count.txt.
+- 04:26 The "walls removed" control (R.walls_cut) only blanks the picture within 0.40 m of each wall; the echoes stay in. Reworded in README, hardware.md, one_day.md. Real control (G502 scanned without inner walls, NOINNER=1) is now lines 6 and 7 of tools/colab/far_restart.sh; score with sim/lab/claude_noin_score.py. Not run: needs hex's yes for the machine.
+- 04:26 "No house plans" was Claude's reading; hex wrote "second question i didnt understand". 52 rows back to waiting for hex, 23 ticks taken off, question 2 in DECISIONS_FOR_HEX.md. 667 ticked.
+- 04:26 Badger's 11 findings fixed. Morning page written (docs/debate/make_morning.py).

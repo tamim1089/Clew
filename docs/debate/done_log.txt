@@ -951,3 +951,29 @@
 2026-12-23 04:16:06 P11.2.4 | ruled out by Gecko, confirmed at 20 m by a second helper: 20 m: no whole-house people picture in 2 minutes: 7.5 s a place finds standing 0.13 and sitting 0.00 (with 9 dB more: 0.40, 0.03), walking not counted. Near-house simulated echoes rescaled to 25 mW th
 2026-12-23 04:16:06 P11.2.7 | ruled out by Gecko, confirmed at 20 m by a second helper: 20 m: finding half of lying people in 10 minutes a place: 0.04 today, 0.23 with 9 dB more gain (not built). Near-house simulated echoes rescaled to 25 mW through the garden wall (calculated, best case
 2026-12-23 04:16:06 P11.2.8 | ruled out by Gecko, confirmed at 20 m by a second helper: 20 m: finding 9 of 10 still sitting people with 10 minutes a place: 0.12 today, 0.46 with 9 dB more gain (not built). Near-house simulated echoes rescaled to 25 mW through the garden wall (calculated,
+2026-12-23 04:23:09 -P7.5.1 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.5.2 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.5.3 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.5.5 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.5.6 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.5.8 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.5.11 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.5.12 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.5.13 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.5.16 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.5.17 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.5.19 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.5.20 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.6.1 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.6.8 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.6.9 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.6.12 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.6.13 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.6.14 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.6.16 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.6.18 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.7.12 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:23:09 -P7.7.17 | redone for 20 m by Bee: now hex, second check: ok
+2026-12-23 04:26:35 P7.1.20 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: standing inside the fence is ruled out: hex's order is about 20 m outside the garden wall. For the record, Abu Dhabi cut the front setback to 1.5 m in 2025 (search summary).
+2026-12-23 04:26:35 P10.8.8 | solved by Gecko, confirmed at 20 m by a second helper: The code and notes are saved in git and pushed: head and origin main are both 801b076 (read with git log and git ls-remote, 04:20). Left out on purpose: scan data in data/ and third-party PDFs.
+2026-12-23 04:26:35 P10.8.20 | solved by Gecko, confirmed at 20 m by a second helper: A copy of the code and notes is now outside the laptop, on GitHub at 801b076 (read with git ls-remote, 04:20). The scan data and third-party PDFs are left out, so the scans still exist once.

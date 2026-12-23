@@ -214,7 +214,7 @@ def site(scans, W, D, gaps):
         o.append(f'<line x1="{X(px)}" y1="{Y(py)}" x2="{X(tx)}" y2="{Y(ty)}" stroke="#111" stroke-width="2.5" marker-end="url(#head2)"/>')
         o.append(f'<circle cx="{X(px)}" cy="{Y(py)}" r="9" fill="#111"/>')
         anchor = "start" if s["side"] == "west" else "end" if s["side"] == "east" else "middle"
-        o.append(f'<text x="{X(px) + (-9 if anchor == "start" else 9 if anchor == "end" else 0)}" y="{Y(py) + 46}" text-anchor="{anchor}">man {i + 1}, {s["dist"]:.0f} m out</text>')
+        o.append(f'<text x="{X(px) + (-9 if anchor == "start" else 9 if anchor == "end" else 0)}" y="{Y(py) + 46}" text-anchor="{anchor}">man {i + 1}, {s["dist"]:.0f} m away</text>')
     return f'<svg class="site" viewBox="0 0 {(R - L) * k:.0f} {(B - F) * k:.0f}" role="img" aria-label="to scale: where the men stand">{"".join(o)}</svg>'
 
 
@@ -250,7 +250,7 @@ for h, scans in houses.items():
     def part(p):
         name, f = min((("a tenth", .1), ("a fifth", .2), ("a quarter", .25), ("a third", 1 / 3), ("half", .5), ("two thirds", 2 / 3), ("three quarters", .75)), key=lambda t: abs(t[1] - p))
         return ("under " if p < f - .02 else "over " if p > f + .02 else "about ") + name
-    title = (f"The radar finds {part(found / max(told, 1))} of the walls, and {part(wrong / max(drawn, 1))} of what it draws is wrong"
+    title = (f"In the practice house the radar finds {part(found / max(told, 1))} of the walls, and {part(wrong / max(drawn, 1))} of its lines are wrong"
              if all(s["heard"] for s in scans) else "A house face was not heard, so that side draws nothing")
     c_all, c_drawn = sum(s["score"][1] for s in scans), sum(s["score"][3] for s in scans)
     c_found, c_wrong = sum(s["score"][0] * s["score"][1] for s in scans) / c_all, sum(s["score"][2] * s["score"][3] for s in scans) / max(c_drawn, .1)
@@ -264,8 +264,8 @@ for h, scans in houses.items():
     pair = lambda fl, name: (f'<h3>{name}</h3><div class="pair"><figure><figcaption>What the radar shows</figcaption>{plan(scans, B[fl], walls, fl, W, D, True)}</figure>'
                              f'<figure><figcaption>The real house</figcaption>{plan(scans, B[fl], walls, fl, W, D, False)}</figure></div>')
     sections.append(
-        f'<section><div class="head"><div><h1>{title}</h1><p><b>{stamp}.</b> The men stand 20 m outside the garden wall. People, doors, furniture: can\'t be shown from here.</p>'
-        + f'<p>{why}</p><p><b>An empty area can still have walls.</b>'
+        f'<section><div class="head"><div><h1>{title}</h1><p><b>{stamp}.</b> The men stand 20 m outside the garden wall, about 22 m from the house. People, doors, furniture: can\'t be shown from here.</p>'
+        + f'<p>{why}</p><p><b>An empty area can still have walls.</b> In a striped area only walls that run along the stripes can show.'
         + (f" {missing[0]} are not looked for from this side." if missing else "") + "</p>"
         + '<div class="key">' + key("right", "right") + key("wrong", "wrong") + key("missed", "missed") + key("grey", "can\'t tell") + "</div></div>"
         + site(scans, W, D, V.GAPS) + "</div>"

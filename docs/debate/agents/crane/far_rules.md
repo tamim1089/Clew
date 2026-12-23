@@ -73,7 +73,7 @@ Officer's picture: nothing closer than 1.2 m behind the face is drawn as a wall;
 
 ## Scorer v3 (00:04, sim/lab/crane_far_v3.py sha256 1023978666c31ec9, frozen before any pole_aim file)
 Headline = share of all wall places; face-echo check; private temp folder; share mode for two traces. Old files: shuffled tones draw 0 m on G502 and G503 front; face heard on every pole and drone file; refused on G502 front 8 and 10 m (-16.3 dB against the mirror law), which drew 0.99 wrong before. G503 front is heard at -9.6 dB, only 2.4 dB inside the limit.
-G503 front with the strips left out: 0.00 shown of 34.6 m, 1.00 wrong (all depths), not the 0.18 / 0.73 of the first score: its right lines were on the hall wall at 4.99 m, inside the two-garden-depths strip.
+(04:30 on 23 December: the 0.18 / 0.73 stands. The lines at 5.07 to 5.16 m are outside the strip and within 0.2 m of the hall wall, so an officer sees them and they can't all be called wrong; docs/debate/claude_g503_count.txt. But they run in 0.89 of the lanes without that wall and 0.70 of the lanes with it, so they are no proof of it (Ibis). Note: walls_cut blanks picture dots within 0.40 m of each wall; the echoes stay in.) G503 front with the strips left out: 0.00 shown of 34.6 m, 1.00 wrong (all depths), not the 0.18 / 0.73 of the first score: its right lines were on the hall wall at 4.99 m, inside the two-garden-depths strip.
 Test of share mode: G502 west 8 MHz against 4 MHz: 16.5 and 16.4 m drawn, 16.3 m shared (same rays, so this is not the two-trace test).
 Command for the two traces: slot.sh .venv/bin/python sim/lab/crane_far_v3.py share results/neon/raw_hollow_G502_west_far20_pole_aim.npz results/neon/raw_hollow_G502_west_far20_pole_s43_aim.npz
 Prediction for that number: 80 % or more shared.

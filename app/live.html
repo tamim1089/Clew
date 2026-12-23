@@ -159,9 +159,9 @@ const ago = s => s < 60 ? Math.round(s) + " s" : s < 3600 ? Math.floor(s / 60) +
 function headline() {
   if (!units.length) return "Nothing has been searched. Anyone may be anywhere.";
   const stale = things.filter(old), who = things.some(t => t.kind === "people") ? "Someone is marked." : "People: not known.";
-  const again = [...new Set(stale.map(t => t.by === "side" ? "side" : "street"))].join(" and the ");
-  return who + (stale.length ? " Red is old. Walk the " + again + " unit again." : "") +
-    (sideOn ? " No floor is clear." : " Front-to-back walls can't be seen from the street. No floor is clear.");
+  const again = [...new Set(stale.map(t => t.by === "side" ? "unit 2" : "unit 1"))].sort().join(" and ");
+  return who + (stale.length ? " Red parts are old: " + again + " must walk again." : "") +
+    (sideOn ? " Someone may be on any floor." : " Front-to-back walls can't be seen from the street. Someone may be on any floor.");
 }
 
 // ---- drawing

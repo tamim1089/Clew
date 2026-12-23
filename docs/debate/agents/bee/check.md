@@ -276,3 +276,15 @@ P10.3.18 | ok | recheck: 20 m, rows_saved.txt: 88 of 89 people, 1 of 7 cats; nea
 P10.4.5 | ok | recheck: 20 m, boot.txt: 0.72 to 0.76 at 2 houses, 0.86 to 0.87 at 5, 0.92 at 12, 0.95 at 50.
 P10.4.10 | ok | recheck: 20 m, row cites Dwork and others (arXiv 1506.02629); claim matches what I know of the paper, not reopened tonight.
 P10.4.18 | ok | recheck: 20 m, shift_add.txt: 0.07 to 0.14 sitting is 7 to 15 of 107; near only, state test.
+
+## Rows closed on hex's order: Crow 2, Ant 5 (04:21)
+P9.7.4 | ok | recheck: 20 m, NIGHT.md 22:59 line records the no-plans order; text matches.
+P9.8.8 | ok | recheck: 20 m, same order line; text matches.
+P7.9.16 | ok | recheck: 20 m, opened the Law 3 of 2026 page: article 5 item 9 orders a building data platform; no police access to drawings.
+P7.9.17 | weaker | recheck: 20 m, text fine, but validate.py Ant faults it: no file or link. Add docs/debate/NIGHT.md.
+P7.9.18 | weaker | recheck: 20 m, same fault: add docs/debate/NIGHT.md. Law 45 of 2021 is rightly marked not opened.
+P7.9.19 | weaker | recheck: 20 m, same fault: add docs/debate/NIGHT.md.
+P7.9.20 | ok | recheck: 20 m, plan_tests_output.txt ranks 21, 1, 128, 20, 98 of 202: first in 1 of 5. That is a 1 m simulation; say so if space.
+P7.9.17 | ok | recheck: 20 m, evidence now has NIGHT.md; validate.py Ant passes (04:21).
+P7.9.18 | ok | recheck: 20 m, same.
+P7.9.19 | ok | recheck: 20 m, same.

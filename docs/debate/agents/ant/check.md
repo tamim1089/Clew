@@ -122,3 +122,20 @@ P11.3.17 | ok | recheck: 20 m, the row now says not tested and matches the stand
 P10.7.15 | ok | recheck: 20 m, README gives 33 % and 21 % for both sides; G503 run C gives 0.18 and 0.73 (run B 0.21 and 0.80, also a fail). That the three houses are unscanned I did not check.
 P10.9.18 | ok | recheck: 20 m, looked at the picture: 29 % found and 26 % wrong match README. Its footnote says the west scan has the gate fault; worth adding to the row.
 P11.1.2 | ok | recheck: 20 m, README table: both sides 33 % and 21 %, west alone 35 % and 21 %.
+
+## Second key, the rows closed from hex_settled.txt (04:21)
+P4.11.9 | weaker | recheck: 20 m, the closing is right. I did not find "17th of 202" in any saved output; ant/plan_tests_output.txt gives ranks 21, 1, 128, 20, 98 of 202 (simulated). Use those or name the file.
+P4.11.14 | weaker | recheck: 20 m, closing right. "show as not seen" is a plan for the screen that I have not seen tested for metal or doorways; say "must show as not seen".
+P4.11.15 | ok | recheck: 20 m, reran fox_far_nine.py on the two aimed pole files: 0.35/0.21 west, 0.30/0.23 front.
+P5.5.4 | weaker | recheck: 20 m, a sensor inside the house is contact, and hex_settled.txt lists the row under order 4 (no contact with the house), so the order answers it: ruled out.
+P5.5.13 | ok | recheck: 20 m, order 2 covers it; real_villa_plans.csv holds the 13 plans I counted earlier.
+P5.5.20 | ok | recheck: 20 m, order 2 covers it.
+P10.5.6 | ok | recheck: 20 m, no order answers the power question; found() of gecko_far.py at -26 dB, 120 s gives standing 0.06.
+P10.8.8 | ok | recheck: 20 m, HEAD, origin/main and ls-remote all 801b076; no PDF is tracked.
+P10.8.20 | ok | recheck: 20 m, same; the row says the scans still exist once.
+P11.1.3 | ok | recheck: 20 m, a fair yes or no question that the two-men-or-drones order does not answer.
+
+## Recheck after Mole's repair (04:21)
+P4.11.9 | ok | recheck: 20 m, ranks now match plan_tests_output.txt.
+P4.11.14 | ok | recheck: 20 m, now says "must show as not seen (not tested)".
+P5.5.4 | ok | recheck: 20 m, hex_settled.txt words P9.6.5 to P9.6.7 the same way (going inside was never discussed) and Crow keeps those at hex; one rule for all of them. I withdraw my "weaker".
