@@ -676,3 +676,111 @@
 2026-12-23 03:44:39 P10.5.7 | solved by Gecko, confirmed at 20 m by a second helper: 20 m: noise alone still doesn't cap walls: an inner wall 5 m inside stands about 44 dB over noise at 1 microwatt, 19 dB through the garden wall (calculated). Clutter is untested.
 2026-12-23 03:44:39 P11.3.5 | solved by Gecko, confirmed at 20 m by a second helper: 20 m: with 25 mW, at 15 and 120 s a place: seen over the garden wall, sitting 0.46 and 0.86; through it, 0.01 and 0.04; standing through it 0.19 and 0.53. Calculated, noise only, simulated bodies.
 2026-12-23 03:49:10 -P7.8.7 | redone for 20 m by Bee: now a test, waits for the scans of G501 and G504
+2026-12-23 03:58:16 P1.9.2 | solved by Otter, confirmed at 20 m by a second helper: 20 m: at 5 m inside (27 m) the sideways blur at 3.2 GHz is 11 cm with a 12 m walk, 7 cm with 20 m, 4 cm with 40 m (calculated, best case).
+2026-12-23 03:58:16 P1.9.3 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a flat wall answers from a patch 2.0 m wide at 22 m and 2.5 m at 33 m, so walking more than about 1 m past a corner adds nothing for walls facing us (calculated).
+2026-12-23 03:58:16 P1.9.11 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a flat wall sends back only from a patch 2.0 m across at 22 m and 2.5 m at 33 m, so walls square to a side still need the next side (calculated).
+2026-12-23 03:58:16 P1.10.11 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: the curtain sat behind antennas inside the garden; at 20 m the yard is in front of us and a screen behind us cannot touch its copy (geometry).
+2026-12-23 03:58:16 P1.10.20 | solved by Otter, confirmed at 20 m by a second helper: 20 m: kill lines for far runs are written before the files are opened: docs/debate/GATES_FAR.md and the low band prediction in far_low.md. The curtain kill lines are moot.
+2026-12-23 03:58:16 P2.1.3 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: there is no screen at the antennas any more, so nothing leaks under it (geometry).
+2026-12-23 03:58:16 P2.2.3 | solved by Otter, confirmed at 20 m by a second helper: 20 m: wet ground gives about 9 dB more than dry, still under the 21.8 dB that the garden wall takes from that path (calculated).
+2026-12-23 03:58:16 P2.2.4 | solved by Otter, confirmed at 20 m by a second helper: 20 m: pool water in the garden reflects 2 dB down, but the path to it and on to the ground floor crosses the garden wall, 21.8 dB (calculated).
+2026-12-23 03:58:16 P2.2.5 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a 3 cm pipe at the wall foot echoes about -24 dB in the open and -46 dB through the garden wall, and reads 0.14 m behind the face, not 1.24 m (calculated).
+2026-12-23 03:58:16 P2.2.12 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a wet 2 cm hose echoes about -28 dB open and -50 dB through the garden wall, 0.14 m behind the face (calculated).
+2026-12-23 03:58:17 P2.2.14 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a pipe on the facade reads within 0.15 m of the face from 2.5 m, because the slant adds little at 22 m (geometry).
+2026-12-23 03:58:17 P2.3.8 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a balcony edge 0.5 m out and 1 m above reads 0.48 m in front of the face, not inside (geometry, from 2.5 m).
+2026-12-23 03:58:17 P2.3.11 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a rain spout 6 m up reads at the face depth (-0.02 m from 2.5 m), so it cannot make an inside wall (geometry).
+2026-12-23 03:58:17 P2.3.19 | solved by Otter, confirmed at 20 m by a second helper: 20 m: a set back reads at its own depth, within 0.15 m from 2.5 m; it still has to come from a seen outline (geometry).
+2026-12-23 03:58:17 P2.4.2 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: there is no screen at the antennas, and the ground way now crosses the garden wall (geometry).
+2026-12-23 03:58:17 P2.4.4 | solved by Otter, confirmed at 20 m by a second helper: 20 m: house, ground, house needs a ray that crosses the garden wall low down, so it is at least 21.8 dB weaker than in the open (calculated).
+2026-12-23 03:58:17 P2.4.5 | solved by Otter, confirmed at 20 m by a second helper: 20 m: ground seen on a slant has to be lit through the garden wall from 20 m, 21.8 dB two ways (calculated).
+2026-12-23 03:58:17 P2.4.6 | solved by Otter, confirmed at 20 m by a second helper: 20 m: own wall by way of ground is lit through the garden wall from 20 m, 21.8 dB two ways (calculated).
+2026-12-23 03:58:17 P2.4.9 | solved by Otter, confirmed at 20 m by a second helper: 20 m: 8 MHz tones repeat every 18.74 m, so anything 3.3 to 14.8 m from the radar lands inside the house; 4 MHz (37.47 m) ends that for G502. Things 22 to 33 m away in any direction still land there (c
+2026-12-23 03:58:17 P2.6.3 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: foam at the antennas was for a yard behind us; the yard is now in front (geometry).
+2026-12-23 03:58:17 P2.6.4 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: a curtain at the antennas was for a yard behind us; the yard is now in front (geometry).
+2026-12-23 03:58:17 P2.6.12 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: from 20 m out a 6 m drone looks down under 10 degrees, so floors and ground do not turn into mirrors; overhead flight is not the plan (geometry).
+2026-12-23 03:58:17 P4.4.12 | ruled out by Crane, confirmed at 20 m by a second helper: 20 m: each half band alone fails: on aimed G502 west the low half shows 0.13 with 0.61 wrong against 0.35 for the full band (simulated); front is 0.05 and nothing.
+2026-12-23 03:58:17 P4.10.1 | solved by Crane, confirmed at 20 m by a second helper: 20 m: walls moved 1.0 and 2.5 m score 0.00 to 0.06 against 0.35 and 0.30 at the true places (simulated, aimed G502).
+2026-12-23 03:58:17 P4.10.2 | solved by Crane, confirmed at 20 m by a second helper: 20 m: the G502 lines scored against the plans of G503, G504 and G505 show at most 0.11 of their walls (simulated, aimed scans).
+2026-12-23 03:58:17 P7.5.1 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. For the record, an added wall loses from one side: it beat the true plan in 2 % of 200 tries (west pole, simulated, G502, practice house).
+2026-12-23 03:58:17 P7.5.2 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. For the record, with west and front together 2 of 6 plans with a wall removed still beat the true plan (simulated, G502, practice house).
+2026-12-23 03:58:17 P7.5.3 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. For the record, walls moved 0.3 to 1.5 m cost 2.8 to 6.5 dB on the west side, but 1 of 6 such moves still wins on the front (simulated, G502, practice
+2026-12-23 03:58:17 P7.5.5 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. A closed door also cannot be seen: closing one doorway raised the score in all 4 cases, by 0.10 to 0.42 dB (west and front, simulated, G502, practice
+2026-12-23 03:58:17 P7.5.6 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. For the record, the mirrored plans ranked 9th and 121st of 200 on the front and 38th and 42nd on the west (simulated, G502, practice house).
+2026-12-23 03:58:17 P7.5.8 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. The score cannot name a type: with the true plan taken out some other plan still wins, even with the inner walls cut out of the echoes (19.0 dB front,
+2026-12-23 03:58:17 P7.5.12 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. Every wall on the screen therefore comes from echoes; a plan-removal test still fails 2 times in 6 from two sides (simulated, G502, practice house).
+2026-12-23 03:58:17 P7.5.13 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. Scale needs no plan: the outline is measured; for the record a plan 5 % small cost 14.5 dB on the front but 5 % large cost nothing (+0.06 dB, simulate
+2026-12-23 03:58:18 P7.5.16 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. A neighbour's plan is not loaded; the winner from 200 made-up plans had 1.9 of 12.0 m of facing wall right on the west side (simulated, G502, practice
+2026-12-23 03:58:18 P7.5.19 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. A plan score also cannot say 'none of these': with walls cut out of the echoes a plan still wins with a 3.47 dB gap (west, simulated, G502, practice h
+2026-12-23 03:58:18 P7.5.20 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. No rejection limit is needed; for the record 0.1 m wall moves changed the score by only 0.04 to 0.14 dB (simulated, G502, practice house).
+2026-12-23 03:58:18 P7.6.1 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. Predicting each plan's echoes picks the truth only because it was put in by hand: from 1000 plans the winner had 1.8 of 16.1 m facing wall right (fron
+2026-12-23 03:58:18 P7.6.8 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. One side alone: true plan 1st (west) and 3rd (front) of 201, but without it the winners had 1.9 of 12.0 and 9.7 of 16.1 m facing wall right (simulated
+2026-12-23 03:58:18 P7.6.9 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. Two sides together rank the hand-added true plan 1st of 201, which an officer cannot have (west and front, simulated, G502, practice house).
+2026-12-23 03:58:18 P7.6.13 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. Plans one wall apart stay close: removing one wall changed the two-side score by a median 0.86 dB against 2.59 dB spread (simulated, G502, practice ho
+2026-12-23 03:58:18 P7.6.16 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. No screen is built; the true plan's front rank slips from 3rd of 201 to 8th of 1001, so a short list is not safe as the list grows (simulated, G502, p
+2026-12-23 03:58:18 P7.6.18 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. Editing a plan is out; for the record a made-up wall added to the true plan won in 4 % of 200 tries on the front (simulated, G502, practice house).
+2026-12-23 03:58:18 P7.7.12 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. The reason it matters: without its own plan in the list, the longer list's winner had 0.6 of 12.0 m facing wall right on the west side (simulated, G50
+2026-12-23 03:58:18 P7.7.17 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. The add, remove and slide test started from the true plan, which the tool will never have; from 20 m an added wall still won in 2 to 4 % of tries (sim
+2026-12-23 03:58:18 P7.8.3 | ruled out by Bee, confirmed at 20 m by a second helper: 20 m: no house plans in the tool, by hex's order. Walking paths only judged plans, and that was never rerun from 20 m: at 1.0 m the true plan was in the first 10 in 0 of 5 villas (simulated).
+2026-12-23 04:00:15 -P1.4.6 | redone for 20 m by Fox: now test
+2026-12-23 04:00:15 -P1.4.7 | redone for 20 m by Fox: now test
+2026-12-23 04:00:15 -P1.9.5 | redone for 20 m by Otter: now test
+2026-12-23 04:00:15 -P1.9.7 | redone for 20 m by Otter: now test
+2026-12-23 04:00:15 -P1.9.20 | redone for 20 m by Otter: now test
+2026-12-23 04:00:15 -P2.1.5 | redone for 20 m by Otter: now test
+2026-12-23 04:00:15 -P2.1.10 | redone for 20 m by Otter: now test
+2026-12-23 04:00:15 -P2.4.1 | redone for 20 m by Otter: now hardware
+2026-12-23 04:00:15 -P2.4.3 | redone for 20 m by Otter: now test
+2026-12-23 04:00:15 -P2.6.2 | redone for 20 m by Otter: now hardware
+2026-12-23 04:00:15 -P2.7.6 | redone for 20 m by Raven: now test
+2026-12-23 04:00:15 -P2.8.1 | redone for 20 m by Raven: now test
+2026-12-23 04:00:15 -P2.8.9 | redone for 20 m by Raven: now test
+2026-12-23 04:00:15 -P2.9.6 | redone for 20 m by Raven: now test
+2026-12-23 04:00:15 -P2.10.14 | redone for 20 m by Raven: now test
+2026-12-23 04:00:15 -P3.2.2 | redone for 20 m by Raven: now test
+2026-12-23 04:00:15 -P3.2.3 | redone for 20 m by Raven: now test
+2026-12-23 04:00:15 -P3.2.11 | redone for 20 m by Raven: now test
+2026-12-23 04:00:15 -P4.3.10 | redone for 20 m by Crane: now test
+2026-12-23 04:00:16 -P4.4.8 | redone for 20 m by Crane: now test
+2026-12-23 04:00:16 -P4.4.19 | redone for 20 m by Crane: now test
+2026-12-23 04:00:16 -P4.5.4 | redone for 20 m by Crane: now test
+2026-12-23 04:00:16 -P4.8.15 | redone for 20 m by Crane: now test
+2026-12-23 04:00:16 -P4.9.2 | redone for 20 m by Crane: now test
+2026-12-23 04:00:16 -P4.9.3 | redone for 20 m by Crane: now test
+2026-12-23 04:00:16 -P4.10.4 | redone for 20 m by Crane: now test
+2026-12-23 04:00:16 -P4.10.5 | redone for 20 m by Crane: now test
+2026-12-23 04:00:16 -P4.10.16 | redone for 20 m by Crane: now test
+2026-12-23 04:00:16 -P5.2.11 | redone for 20 m by Mole: now test
+2026-12-23 04:00:16 -P5.2.12 | redone for 20 m by Mole: now test
+2026-12-23 04:00:16 -P5.3.7 | redone for 20 m by Mole: now test
+2026-12-23 04:00:16 -P5.11.3 | redone for 20 m by Bat: now test
+2026-12-23 04:00:16 -P6.5.8 | redone for 20 m by Wolf: now hardware
+2026-12-23 04:00:16 -P6.5.10 | redone for 20 m by Wolf: now test
+2026-12-23 04:00:16 -P6.5.11 | redone for 20 m by Wolf: now test
+2026-12-23 04:00:16 -P6.11.11 | redone for 20 m by Wolf: now test
+2026-12-23 04:00:16 -P6.12.1 | redone for 20 m by Wolf: now hardware
+2026-12-23 04:00:16 -P6.12.2 | redone for 20 m by Wolf: now test
+2026-12-23 04:00:16 -P6.12.12 | redone for 20 m by Wolf: now test
+2026-12-23 04:00:16 -P8.9.2 | redone for 20 m by Seal: now test
+2026-12-23 04:00:16 -P10.5.14 | redone for 20 m by Gecko: now test
+2026-12-23 04:02:38 -P1.6.20 | redone for 20 m by Fox: now test
+2026-12-23 04:02:38 -P1.7.8 | redone for 20 m by Fox: now test
+2026-12-23 04:02:38 -P2.1.9 | redone for 20 m by Otter: now test
+2026-12-23 04:02:38 -P2.3.4 | redone for 20 m by Otter: now test
+2026-12-23 04:02:39 -P2.4.8 | redone for 20 m by Otter: now test
+2026-12-23 04:02:39 -P2.5.12 | redone for 20 m by Otter: now test
+2026-12-23 04:02:39 -P4.5.8 | redone for 20 m by Crane: now test
+2026-12-23 04:02:39 -P4.8.1 | redone for 20 m by Crane: now test
+2026-12-23 04:02:39 -P4.10.7 | redone for 20 m by Crane: now test
+2026-12-23 04:02:39 -P5.4.2 | redone for 20 m by Mole: now test
+2026-12-23 04:02:39 -P5.4.10 | redone for 20 m by Mole: now test
+2026-12-23 04:02:39 -P5.6.4 | redone for 20 m by Mole: now test
+2026-12-23 04:02:54 P1.6.17 | solved by Fox, confirmed at 20 m by a second helper: 20 m: a peak sits within 0.2 m of 88 % of true wall places on west and 89 % on front, but only 35 and 30 % pass rule C: the limit drops them, not peak picking (simulated, G502).
+2026-12-23 04:02:54 P1.6.18 | solved by Fox, confirmed at 20 m by a second helper: 20 m: with no limit at all 54 % of wall places are marked on west and 75 % on front, with 75 and 81 % of marks wrong (simulated). No threshold gives both; the planting test was not redone.
+2026-12-23 04:02:55 P1.7.3 | solved by Fox, confirmed at 20 m by a second helper: 20 m: a false mark and a true wall cannot be told apart by level: true wall places have a median -50.6 dB on west while the empty-lane garden-wall copy is -28.5 dB (simulated).
+2026-12-23 04:02:55 P1.7.13 | solved by Fox, confirmed at 20 m by a second helper: 20 m: a judge that picks the limit knowing the truth shows 34 % of wall places on west and 4 % on front at 20 % wrong or less (simulated, G502 aimed pole files).
+2026-12-23 04:02:55 P1.7.14 | solved by Fox, confirmed at 20 m by a second helper: 20 m: moving all true walls 2.5 m gives 0.06 against 0.35 for the right walls on west and 0.00 against 0.30 on front (simulated).
+2026-12-23 04:02:55 P1.8.15 | ruled out by Fox, confirmed at 20 m by a second helper: 20 m: west and front have the same density, about 180 antenna pairs per metre of walk (2232 and 2836 pairs), so fewer places is not why one side is weaker (counted in the files).
+2026-12-23 04:02:55 P4.3.10 | solved by Crane, confirmed at 20 m by a second helper: 20 m: the opposite outer wall's false echo at -3.69 m is -0.8 dB against the face with 8 MHz tones and -104 dB with 4 MHz (simulated, G502 west). Sweep at 4 MHz; other folds still need the 37 m range.
+2026-12-23 04:02:55 P5.2.11 | ruled out by Mole, confirmed at 20 m by a second helper: 20 m: from the pole an open and a shut wood half of a double door differ by 0.6 dB at row 2.3 m and 1 dB at 2.8 m (calculated, flat model, no noise). The pole reads the lintel, not the leaf.
+2026-12-23 04:02:55 P5.2.12 | ruled out by Mole, confirmed at 20 m by a second helper: 20 m: from the pole the open half of a slider dips 3.7 dB at row 2.3 m and the glass half reads 2.3 dB louder; at 2.8 m both are within 1 dB of wall (calculated). Too little to call: never report a sl
+2026-12-23 04:02:55 P5.3.7 | ruled out by Mole, confirmed at 20 m by a second helper: 20 m: row 2.3 minus row 2.8 m is 4.5 dB over an open door and 4.9 over a shut wood one (calculated), so it does not tell them apart, and true walls differ 5 dB or more between these rows (Otter, simul

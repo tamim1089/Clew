@@ -1,0 +1,2 @@
+row 2.3: open door 3.7 | shut wood 3.1 | hatch -0.4 | glass half -2.3 | one steel riser face 2.25-2.5 m against block wall -5.6 dB
+row 2.8: open door -0.8 | shut wood -1.8 | hatch -0.3 | glass half -0.2 | one steel riser face 2.75-3.0 m against block wall -5.4 dB

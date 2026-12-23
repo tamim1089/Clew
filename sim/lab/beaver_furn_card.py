@@ -20,13 +20,16 @@ Per piece and pass, levels in dB against the house face's own echo (1 uW noise, 
 PASS LINE (the group's tick): a piece passes a pass when peak - clutter >= 0, boxed and not bare, and level - floor >= 6.
 UNDER THE CLUTTER (the group's rule-out, here on pole rows only; no drone row is traced): peak - clutter < 0 on every pass read.
 
-PREDICTION, written 2026-12-23 00:10 before any run (words updated 00:25, numbers unchanged):
-  pieces passing on any pass: 0 to 4 of 36 (fridge, cooker, washer or electric cabinet if any);
-  under the clutter on every pass read: 25 or more of 36;
-  level - floor >= 6 dB (the difference sees the piece above tracer luck): 8 to 24 of 36;
-  new rule-C line caused by furniture: under 2 m in any pass.
+KILL LINE: the same test is run on empty spots of the same sizes, 0.5 m or more from every added piece (10 per size where they fit). With p = (empty
+spots passing + 1) / (empty spots + 2), the job is KILLED if 36 spots at that rate would give as many passes as the pieces more than 1 time in 20.
+
+PREDICTION, written 2026-12-23 03:59 before any run. It replaces the one of 00:10, which was made before the simulator weakened small faces
+(sim/small_faces.py, 03:52, Hawk: pieces 0 to 32 dB weaker, a desk 54):
+  pieces passing on any pass: 0 to 3 of 36, fridge or electric cabinet first;   under the clutter on every pass read: 28 or more of 36;
+  level - floor >= 6 dB: 4 to 16 of 36;   empty spots passing: under 2 in 100;   the job is KILLED (luck does as well): chance 6 in 10.
+  00:10, kept for the record: 0 to 4 pass, 25 or more under the clutter, 8 to 24 over the floor, under 2 m of new rule-C line.
 """
-import os, sys, time, json, runpy, subprocess, traceback
+import os, sys, time, json, math, runpy, subprocess, traceback
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -96,6 +99,24 @@ def pieces():
     put("cabinet_near_wall", "P5.9.13", 12.02, 12.82, 10.82, 11.22, lambda a, b, c, d: [part(a, b, c, d, 0, .9, "itu_chipboard")])
     put("cabinet_in_corner", "P5.9.16 P1.8.10", 14.22, 14.82, 9.72, 10.32, lambda a, b, c, d: [part(a, b, c, d, 0, 1.2, "itu_chipboard")])
     return P
+
+
+def empty_spots(P, depth, each=10):
+    """Chance control: for every piece, up to `each` footprints of its size where nothing is added (0.5 m or more from every added piece), the same on every run"""
+    rng, out = np.random.default_rng(1), []
+    for name, p in P.items():
+        w, h = p["box"][1] - p["box"][0], p["box"][3] - p["box"][2]
+        free = [(x, y) for x in np.arange(0.2, 15 - 0.2 - w, 0.35) for y in np.arange(0.2, depth - 0.2 - h, 0.35)
+                if all(max(q["box"][0] - (x + w), x - q["box"][1], q["box"][2] - (y + h), y - q["box"][3]) >= 0.5 for q in P.values())]
+        for i in rng.permutation(len(free))[:each]:
+            x, y = free[i]
+            out.append((name, (round(float(x), 2), round(float(x + w), 2), round(float(y), 2), round(float(y + h), 2))))
+    return out
+
+
+def luck(k, n, p):
+    """chance that k or more of n would pass if each passed with probability p"""
+    return 1.0 - sum(math.comb(n, i) * p ** i * (1 - p) ** (n - i) for i in range(k))
 
 
 def furniture_look(P):
@@ -320,7 +341,7 @@ class Furniture:
     name = "furn"
 
     def __init__(self):
-        self.P = pieces(); self.rows = []; self.walls = []; self._fox = None
+        self.P = pieces(); self.rows = []; self.walls = []; self.empty = []; self.spots = None; self._fox = None
 
     def looks(self, side):
         return {"B": furniture_look(self.P)}
@@ -379,34 +400,52 @@ class Furniture:
             s, w, _, drawn = C3.score(q[look], M[look])
             self.walls.append(f"{side} {h} m, look {look}: true inner wall with a rule-C line {s:.2f}, lines with no wall {w:.2f} of {drawn:.1f} m")
         U, DD = np.meshgrid(u, d, indexing="ij")
-        for name, p in self.P.items():
-            x0, x1, y0, y1 = p["box"]
+
+        def spot(x0, x1, y0, y1):
+            """the piece test at one footprint, on this pass"""
             (u0, u1), (near, far) = ((x0, x1), (y0, y1)) if side == "front" else ((y0, y1), (x0, x1))
             here = (U >= u0 - .2) & (U <= u1 + .2) & (DD >= near - .4) & (DD <= far + .4)
             ring = (U >= u0 - 1.5) & (U <= u1 + 1.5) & (DD >= near - 1.5) & (DD <= far + 1.5) & (DD >= 0.6) & ~((U >= u0 - .4) & (U <= u1 + .4) & (DD >= near - .5) & (DD <= far + .5))
+            if not here.any() or not ring.any():
+                return None
             boxed = {look: any(abs(b["d"] - near) <= 0.4 and b["b"] >= u0 - 0.4 and b["a"] <= u1 + 0.4 for b in boxes[look]) for look in boxes}
-            got = dict(piece=name, rows=p["rows"], side=side, row=h, x=[x0, x1], y=[y0, y1], level=round(float(maps["level"][here].max()), 1), peak=round(float(maps["peak"][here].max()), 1),
-                       clutter=round(float(np.percentile(maps["A"][ring], 90)), 1), floor=round(float(maps["floor"][here].max()), 1), boxed=boxed["B"], bare=boxed["A"],
-                       line=round(0.1 * sum(u0 - .2 <= x <= u1 + .2 and near - .5 <= z <= far + .5 for x, z in lines), 1))
+            got = dict(level=round(float(maps["level"][here].max()), 1), peak=round(float(maps["peak"][here].max()), 1), clutter=round(float(np.percentile(maps["A"][ring], 90)), 1),
+                       floor=round(float(maps["floor"][here].max()), 1), boxed=boxed["B"], bare=boxed["A"])
             got["passes"] = bool(got["peak"] >= got["clutter"] and got["boxed"] and not got["bare"] and got["level"] - got["floor"] >= 6)
+            return got, (u0, u1, near, far)
+
+        for name, p in self.P.items():
+            x0, x1, y0, y1 = p["box"]
+            got, (u0, u1, near, far) = spot(x0, x1, y0, y1)
+            got.update(piece=name, rows=p["rows"], side=side, row=h, x=[x0, x1], y=[y0, y1], line=round(0.1 * sum(u0 - .2 <= x <= u1 + .2 and near - .5 <= z <= far + .5 for x, z in lines), 1))
             self.rows.append(got)
+        if self.spots is None:
+            self.spots = empty_spots(self.P, deep if side == "front" else L)
+        for k, (name, box) in enumerate(self.spots):
+            got = spot(*box)
+            if got:
+                self.empty.append(dict(got[0], spot=k, size_of=name, side=side, row=h, box=box))
         self.walls.append(f"{side} {h} m: {0.1 * len(lines):.1f} m of new rule-C line anywhere in B; boxes A {len(boxes['A'])}, B {len(boxes['B'])}")
 
     def write(self, st):
-        json.dump(dict(status="made-up" if DRY else "simulated", rays=RAYS, passes=st["done"], left_out=st["left"], rows=self.rows, walls=self.walls,
-                       pieces={n: dict(rows=p["rows"], box=p["box"]) for n, p in self.P.items()}), open(f"{OUT}/beaver_furn.json", "w"))
         names = list(self.P)
         good = [n for n in names if any(r["passes"] for r in self.rows if r["piece"] == n)]
+        read = sorted({r["spot"] for r in self.empty}); false = sorted({r["spot"] for r in self.empty if r["passes"]})
+        p0 = (len(false) + 1) / (len(read) + 2); chance = luck(len(good), len(names), p0) if self.rows else 1.0
+        verdict = "NOTHING READ" if not self.rows else ("KILLED: luck does as well" if chance > 0.05 else "not killed")
+        json.dump(dict(status="made-up" if DRY else "simulated", rays=RAYS, passes=st["done"], left_out=st["left"], rows=self.rows, empty=self.empty, verdict=verdict, chance=chance, walls=self.walls,
+                       pieces={n: dict(rows=p["rows"], box=p["box"]) for n, p in self.P.items()}), open(f"{OUT}/beaver_furn.json", "w"))
         out = [f"FURNITURE from 20 m, G502, {'MADE-UP DRY RUN' if DRY else 'SIMULATED'}, rays {RAYS}, AIM {os.environ.get('AIM')} EVEN {os.environ.get('EVEN')} UNION {os.environ.get('UNION')}",
                f"passes read {st['done']}, left out {st['left']}; dB against the house face's echo",
-               f"pieces passing on some pass: {len(good)} of {len(names)}: {' '.join(good)}",
+               f"KILL LINE: {verdict}. Pieces passing on some pass {len(good)} of {len(names)}; empty spots passing {len(false)} of {len(read)}; chance of luck doing as well as the pieces {chance:.3f} (killed over 0.05)",
+               f"pieces passing: {' '.join(good) or 'none'}",
                f"under the clutter on every pass read (pole rows only): {sum(all(r['peak'] < r['clutter'] for r in self.rows if r['piece'] == n) for n in names) if self.rows else 0} of {len(names)}",
                f"difference over the luck floor by 6 dB or more on some pass: {sum(any(r['level'] - r['floor'] >= 6 for r in self.rows if r['piece'] == n) for n in names)} of {len(names)}",
                ""] + self.walls + ["", "pass        piece               level  peak clutter floor boxed bare line"]
         for r in self.rows:
             out.append(f"{r['side']:5s} {r['row']}  {r['piece']:18s} {r['level']:6.1f} {r['peak']:5.1f} {r['clutter']:6.1f} {r['floor']:6.1f}  {'yes' if r['boxed'] else 'no ':3s}  {'yes' if r['bare'] else 'no ':3s} {r['line']:4.1f}" + ("  PASS" if r["passes"] else ""))
         open(f"{OUT}/beaver_furn.txt", "w").write("\n".join(out) + "\n")
-        print("\n".join(out[:6]), flush=True)
+        print("\n".join(out[:7]), flush=True)
 
 
 if __name__ == "__main__":

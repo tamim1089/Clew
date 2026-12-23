@@ -40,3 +40,33 @@ Tally: 36 rows. 27 ok, 6 weaker, 3 wrong. The verdicts of Mole's rows stand exce
 | P5.7.4 | ok | reran things_physics.py: low table edge 21 to 29 dB under |
 | P5.7.28 | ok | geometry: a flat carpet mirrors away from a side antenna |
 | P5.5.14 | ok | read Mole's sources row: exit widths 915 mm, riser 100 to 180 mm, tread 280 mm are size rules, none says where a door goes; PDF itself too large for me to open |
+
+## Second look at Otter's 25 rows (2026-12-23, after 03:46). Reran otter_far_rows.py (same output as stored) and claude_p1_window.py (runs; 1.0 m setup).
+
+| item | verdict | what I opened or redid |
+|---|---|---|
+| P1.9.2 | ok | recheck: 20 m, rerun gives 11, 7, 4 cm |
+| P1.9.3 | ok | recheck: 20 m, rerun gives 2.0 and 2.5 m patch |
+| P1.9.5 | ok | recheck: 20 m, rerun: lowest seen 1.87 to 1.92 m at the face, so a 1 m target pays the garden wall from both rows |
+| P1.9.7 | ok | recheck: 20 m, 13 dB, 44 and 19 dB, -8 to +4 dB as the rerun; all calculated |
+| P1.9.11 | ok | recheck: 20 m, same patch sizes as the rerun |
+| P1.9.20 | ok | recheck: 20 m, far_copy_out.txt gives -45/-27 and -40 dB; these are from the first west scan, not the aimed one, say so |
+| P1.10.1 | weaker | recheck: 20 m, no 20 m answer: claude_p1_window.py stands inside the garden. The row must say "1 m setup" |
+| P1.10.2 | weaker | recheck: 20 m, no 20 m answer: same script and values are of the 1 m setup. The row must say so |
+| P1.10.19 | weaker | recheck: 20 m, the attack named is on the 76 % of the 1 m work. At 20 m the first attack is the failed unseen G503 front and G502 as the tuned house |
+| P1.10.20 | ok | recheck: 20 m, GATES_FAR.md and far_low.md exist |
+| P2.1.5 | weaker | recheck: 20 m, -40 + 8.5 holds, but "the front scan shows no line there" proves nothing: rule C does not look at the garden depth |
+| P2.1.9 | weaker | recheck: 20 m, otter_decide_out.txt gives 11 and 2 dB, from a 1.6 m stand; no 20 m number |
+| P2.1.10 | weaker | recheck: 20 m, -27 to -47 dB as the rerun; 11.7 m is just past the 11.4 m house, so the folded face of the 15 m house does not land inside it (rerun prints "folds outside the house") |
+| P2.2.5 | ok | recheck: 20 m, rerun -24, -46 dB, 0.14 m |
+| P2.2.12 | ok | recheck: 20 m, rerun -28 and -49 dB (row says -50, 1 dB rounding) |
+| P2.3.2 | weaker | recheck: 20 m, 0.42 m peak is in otter_height_out.txt (1 m scan). "First 0.7 m as wall" is superseded: block repeats reach about 1.2 m and nothing nearer is drawn |
+| P2.3.4 | weaker | recheck: 20 m, -15 to -1 dB as stored, from the 1 m scan; no 20 m number |
+| P2.4.1 | ok | recheck: 20 m, rerun -15 to -24 dB and 20 dB less at 40 dB |
+| P2.4.3 | ok | recheck: 20 m, median -39.5 dB in far_copy_out.txt; first west scan, say so |
+| P2.4.8 | weaker | recheck: 20 m, -30 and -36 dB at 4.16 m in otter_height_out.txt, 1 m scan; no 20 m number |
+| P2.4.9 | ok | recheck: 20 m, rerun 3.3 to 14.8 m at 8 MHz, 37.47 m at 4 MHz |
+| P2.5.3 | ok | recheck: 20 m, far_copy_out.txt -47 and -40 dB |
+| P2.5.12 | weaker | recheck: 20 m, numbers are of the 1 m scan; no 20 m number |
+| P2.6.1 | ok | recheck: 20 m, car -15 dB at 20 dB becomes -35 at 40 dB |
+| P2.6.2 | ok | recheck: 20 m, argument only, marked hardware |

@@ -28,3 +28,8 @@ if part == "depth":
                 if V.unseen_depth(q, V.from_face(q, z)): continue
                 b = min(int(V.from_face(q, z) // 2), 7); n[b] += 1; hit[b] += any(j == k and abs(p - z) <= .2 for j, p in M)
     print("shown by depth behind the face:", "; ".join(f"{2 * i} to {2 * i + 2} m {hit[i] / n[i]:.2f} of {n[i] * .1:.1f} m" for i in range(8) if n[i]))
+if part == "drone":
+    q, M = quiet(P.format("west", "drone"))
+    for name, floors in (("upstairs", ("up",)), ("ground", ("ground",))):
+        a, b, c = V.score(q, M, floors), V.score(q, M, floors, 1.), V.score(q, M, floors, 2.5)
+        print(f"drone rows, {name} walls: shown {a[0] / max(a[1], 1):.2f} of {a[1] * .1:.1f} m; {1 - a[2] / max(a[3], 1):.2f} of {a[3] * .1:.1f} m drawn on them; walls moved 1.0/2.5 m {b[0] / max(b[1], 1):.2f}/{c[0] / max(c[1], 1):.2f}")

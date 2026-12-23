@@ -16,3 +16,14 @@
 | P7.6.20 | ok | Margins -2.04, -3.34, -2.62, -3.67 dB in the files. |
 | P7.7.2 | ok | rules_stats.txt 9 %; villa_gen.py, villa_real.py. |
 | P7.7.6 | weaker | C_layout sec. 39 marks "no public UAE set" as a search summary. A search that found nothing is not solved. |
+
+## Raven, rows redone for 20 m (checked 2026-12-23 04:00)
+
+P2.7.6 | ok | recheck: 20 m, copy_check.txt: west pole 2.49 m reads -39 dB, above -34 dB in 47 %.
+P2.8.1 | ok | recheck: 20 m, G502_west_far20_pole_aim.rank3.txt: false 31.0 to 10.0 m at -40 dB, true 16.1 m both times (one practice side).
+P2.8.9 | weaker | recheck: 20 m, copy_check.txt: -39 dB is the west pole scan only, the drone reads -48 dB at that depth; "two men see it alike" is not shown by one scan.
+P2.9.6 | ok | recheck: 20 m, remove_far.md line 114: front to back 13 to 28 dB, middle about 17 dB.
+P2.10.14 | ok | recheck: 20 m, copy_check.txt -39 dB; no model run exists, as the row says.
+P3.2.2 | ok | recheck: 20 m, raven_far_p3.py row and the 1.96 m wall geometry; 25 dB is assumed, as the row says.
+P3.2.3 | ok | recheck: 20 m, reran mole_far_calc.py: open door at 2.3 m row -3.9 and -4.0 dB at 27 and 30 m.
+P3.2.11 | weaker | recheck: 20 m, geometry: "under 1.96 m looks through the wall" is too broad; from a 2.8 m pole a 2.0 m point on the house face passes the wall at 2.08 m, and a drone sees lower; table height (0.75 m) is behind it (0.94 m at the wall).

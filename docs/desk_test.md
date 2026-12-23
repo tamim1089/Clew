@@ -1,63 +1,36 @@
 # Desk test: first day with the two radios
 
-Nobody on this project has run any radio command below. We own no radio yet. Each command comes from [Nuand's install page](https://github.com/Nuand/bladeRF/wiki/Getting-Started:-Linux) (A), [Nuand's first-use page](https://github.com/Nuand/bladeRF/wiki/Getting-Started%3A-Verifying-Basic-Device-Operation) (B) or [Nuand's command help](https://github.com/Nuand/bladeRF/blob/master/host/utilities/bladeRF-cli/src/cmd/doc/cmd_help.h.in) (C), except the lines marked "ours".
+Nobody on this project has run anything below on a radio; we own none. Lines marked (A) are from [Nuand's install page](https://github.com/Nuand/bladeRF/wiki/Getting-Started:-Linux), (B) from [Nuand's first-use page](https://github.com/Nuand/bladeRF/wiki/Getting-Started%3A-Verifying-Basic-Device-Operation), the rest are ours. **Cables only. Never screw an antenna on.**
 
-**One rule: cables only. Never screw an antenna on. Outdoor or antenna transmitting needs a TDRA permit.**
+## 1. Before any cable: protect the inputs
 
-## 1. Walls: nothing to do today
+Screw one 30 dB attenuator (the small barrel) onto **every port you will use**, and leave it there. TX ports send, RX ports receive. Then the most a receiver input can get from any cable is **-52 dBm; the receiver chip's limit is +2.5 dBm** (calculated from +8 dBm output, Nuand brief; limit: [AD9361 data sheet](https://www.analog.com/media/en/technical-documentation/data-sheets/ad9361.pdf); both seen as search summaries). A bare cable from TX to RX would break the radio.
 
-People need house wall plus garden wall, one way, at 20 dB or less sitting, 22 walking (calculated). Skip the phone test: it is good to about 6 dB, says go at 14 or under and no at 26 or over, and most block walls (13 to 26) fall between. The test that decides uses one radio and two antennas ([hardware.md](hardware.md)) and needs a TDRA temporary permit first.
+## 2. Set up once (Ubuntu)
 
-## 2. Wake each radio (Ubuntu, one radio at a time)
+Paste one line into a terminal and press Enter. `sudo` asks for your password. A line starting `E:` or `error` means stop and keep the text.
 
-Paste one line into a terminal and press Enter. `sudo` asks for your password.
+1. `sudo add-apt-repository ppa:nuandllc/bladerf && sudo apt-get update` (A)
+2. `sudo apt-get install bladerf bladerf-firmware-fx3 bladerf-fpga-hostedxa4 git python3-venv` (A, plus two of ours)
+3. `cd ~ && git clone https://github.com/Nuand/bladeRF.git && python3 -m venv radio && radio/bin/pip install numpy ./bladeRF/host/libraries/libbladeRF_bindings/python`
+4. Plug in both radios (blue USB 3 ports), then `bladeRF-cli -p` (B). You should see two entries, each with a serial number. If one is missing, try another port or cable.
+5. If a test says the firmware is old: `bladeRF-cli --flash-firmware /usr/share/Nuand/bladeRF/bladeRF_fw.img` (A). Do not unplug while it writes.
 
-| type | you should see | if not |
-|---|---|---|
-| `sudo add-apt-repository ppa:nuandllc/bladerf` then `sudo apt-get update` (A) | no line starting `E:` | check the internet; A also explains building from source |
-| `sudo apt-get install bladerf bladerf-firmware-fx3 bladerf-fpga-hostedxa4` (A) | ends without `E:` | same |
-| plug the radio into a blue USB 3 port, then `bladeRF-cli -p` (B) | Backend, Serial, USB Bus, USB Address | other port, other USB cable, then run it with `sudo` in front (ours) |
-| `bladeRF-cli -e version -e info` (B) | version numbers and the serial number; FPGA may say not loaded | if it warns the firmware is old: `bladeRF-cli --flash-firmware /usr/share/Nuand/bladeRF/bladeRF_fw.img` (A). Do not unplug while it writes |
+## 3. The tests, in this order
 
-## 3. One tone through a cable (checks the wiring, not a pass for the plan)
+Go to the project folder first. Each command asks you to type `cables and attenuators in place`. The radio whose TX port has a cable is **A**; the other is **B**. A divider is the small box with three sockets; any socket can be the input.
 
-Screw together, in this order: port **TX1**, attenuator, attenuator, cable, port **RX2**. The attenuators (the small 30 dB barrels) must be in before you transmit.
+| test | screw together | type (one line) | you should see |
+|---|---|---|---|
+| 0, two radios step together | A TX1, cable, divider. Divider, cable, B RX1. Divider, cable, B RX2 | `~/radio/bin/python tools/radio/sweep.py --test0` | `PASS` (under a minute) |
+| 0b, one radio sweeps (unplug the other) | same three cables, but all on one radio | `~/radio/bin/python tools/radio/sweep.py` | it asks you to unplug RX1, then RX2, and plug back; 5 minutes; `PASS` |
+| 1, find a planted line, 72 down | A TX1, cable, divider 1. Divider 1, cable, B RX2. Divider 1, cable, divider 2. A TX2 **with three attenuators**, cable, divider 2. Divider 2, cable, B RX1 | `~/radio/bin/python tools/radio/sweep.py --planted 72` | it asks you to unscrew the TX2 cable at divider 2 halfway; `PASS` |
+| 1, the same, 90 down | same as above | `~/radio/bin/python tools/radio/sweep.py --planted 90` | `PASS` |
 
-Make the tone file (ours): `cd /tmp` then `yes "1448,0" | head -n 10000 > tone.csv`. In the same terminal (it has to be in `/tmp`), type `bladeRF-cli -i` (B), then these lines. If a line prints an error, copy it now: `help tx` and `help rx` (C) only work before `quit`.
+On `FAIL`: check every screw joint and the table, run it once more, then keep the text and buy nothing else. To see what a pass looks like with no radio: add `--fake`.
 
-```
-set frequency tx1 1.7005G
-set frequency rx2 1.7G
-set samplerate 2M
-set agc rx2 off
-set gain tx1 50
-set gain rx2 40
-tx config file=tone.csv format=csv repeat=0 channel=1
-tx start
-rx config file=got.csv format=csv n=100K channel=2
-rx start
-rx wait
-tx stop
-quit
-```
+A pass on test 1 is easier than the one [hardware.md](hardware.md) asks for (the line is marked 7.6 Hz away from the main signal, not 0.3 Hz).
 
-(B, C.) Find the largest number received (ours): `awk -F, '{a=$1<0?-$1:$1; if(a>m)m=a} END{print m}' got.csv`
+## 4. Walls: nothing to do today
 
-**Write that number down** (the next run overwrites the file). Unscrew the cable at RX2, type everything from `bladeRF-cli -i` to the `awk` line again, and write down the second number. **Pass: the first is at least 10 times the second.** (10 is our choice; not measured.)
-
-If it fails, change the two gain lines in the list and run both again:
-
-- First number less than 10 times the second: check each screw joint and that you unscrewed RX2, then use `set gain tx1 60` and `set gain rx2 60`.
-- First number near 2047 (the largest possible): use `set gain rx2 20`.
-
-Then do the same with the second radio.
-
-## 4. Tests 0 and 0b: the program
-
-[sweep.py](../tools/radio/sweep.py) has run only with a made-up radio. Once, from your home folder (ours; the Python package is Nuand's): `sudo apt-get install git python3-venv`, `git clone https://github.com/Nuand/bladeRF.git`, `python3 -m venv radio`, `radio/bin/pip install numpy ./bladeRF/host/libraries/libbladeRF_bindings/python`.
-
-Wire it: **TX1**, attenuator, cable, divider input; each divider output, cable, attenuator, port **RX1** and **RX2**. In the project folder type, then answer the question with `cables and attenuators in place`:
-
-`~/radio/bin/python tools/radio/sweep.py --test0 --out test0.csv && ~/radio/bin/python tools/radio/sweep.py --out sweep.csv`
-
-Each run first asks you to unplug the cable at **RX1**, then at **RX2**, and to plug it back; then it takes 5 minutes. You should see `PASS` twice. On `FAIL` buy nothing else and keep the text; for lost tones check the screw joints. Test 0 here uses one radio; the two-radio part is not written.
+Skip the phone test: it is good to about 6 dB, and most block walls fall where it cannot decide. The radio wall test needs antennas and a TDRA permit ([hardware.md](hardware.md)).

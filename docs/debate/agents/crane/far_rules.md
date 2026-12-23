@@ -93,3 +93,6 @@ Rule C, limit -32 dB, same from v3 and v4. West 0.35 shown, 0.21 wrong, 18.4 m d
 West now misses the 5 m walls-cut line. Controls (far_aim_rows.txt): places shuffled 0.26 and 0.15; walls of G503 to G505 at most 0.11; garden-depth lines 0.00; low half band 0.13 / 0.05, high half 0.04 / 0.00.
 Predictions against my own: I had 0.38 shown, 0.18 wrong, 6 m cut for the aimed pair; shown and wrong came out worse (0.33, 0.21).
 The unseen houses G501, G504, G505 were not scanned (the Colab machine is gone). v4 stays frozen (f8cbd74f) and its predictions stand for them.
+
+## After Bee's second look, 04:02 (simulated, G502; far_bee.txt, far_drone_v4.txt)
+Drone rows 4.5 and 6.0 m with v4 (old trace, no aimed rays): 0.22 of all walls, 0.21 wrong, 3.6 m with walls cut; 0.27 of upstairs walls. 5 mm position error: west wrong 0.21 to 0.30-0.35, front shown 0.30 to 0.35-0.42, so the score is fragile. The -3.69 m fold is gone at 4 MHz (-0.8 to -104 dB).

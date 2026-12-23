@@ -39,6 +39,12 @@ Newest scans, 2026-12-23: antennas about 20 m outside the garden wall, at 2.3 an
 
 When the true walls are moved by 1 m, none of the lines match them, so the lines sit on real walls. The west scan still has a fault: the simulator made the end of the garden gate too loud. The repeat with the repair was lost when the rented computer shut down. **Three houses the rule has never seen were next in line and have not been scanned**, so these numbers do not say how it does on a new house.
 
+These scores assume the program knows exactly where each antenna was. With a random 5 mm error in every antenna position, wrong lines from the west side rose from 21 % to between 30 and 35 % (simulated, three tries, [result](docs/debate/agents/crane/far_bee.txt)).
+
+![What the radar shows next to the real house](docs/pictures/scan_vs_truth_20m.png)
+
+*Practice house G502, both sides, simulated. Here a line only counts as right on the right floor, and the grey areas are left out, so the picture says 29 % found and 26 % wrong where the table says 33 % and 21 %.*
+
 Source: [scores](docs/debate/agents/crane/auto), [rule](docs/debate/agents/crane/far_rules.md), run `python sim/lab/crane_far_two.py <west file> <front file>`.
 
 The results further down come from 1 metre and tell us about the method only.
@@ -78,7 +84,7 @@ None of this has been tried.
 
 ![Live view with two units outside the garden wall](docs/pictures/live_view_20m_1440.png)
 
-*Live view from 20 m. Simulated, practice house G502, the house the wall limit was tuned on; old scan, being repeated.*
+*Live view from 20 m. Simulated, practice house G502, the house the wall limit was tuned on. The west scan still has the gate fault.*
 
 [app/live.html](app/live.html) is that screen. Open the file in a browser: two markers walk the front and the west side (the second walks once, then stands), and parts that were not looked at for a while turn red. It is a mock-up. The walls come from simulated scans, and the walking, the ageing and the lost link follow a demo rule.
 

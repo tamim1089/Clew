@@ -57,3 +57,8 @@ P2.6.17 | ok | redid the geometry by hand
 P2.6.18 | ok | redid the geometry by hand
 P2.6.19 | ok | reran sim/lab/otter_yard.py, output identical
 P2.6.20 | weaker | True for the 2 m antenna case worked. With the antenna near the ground the path difference is under 9 cm and there are no nulls in band; ground then adds smoothly
+P5.1.15 | weaker | recheck: 20 m, reran mole_far_rows.py: numbers match, but they are rows 1.2 and 1.5 m, which look through the garden wall; from the 2.3 and 2.8 m pole the hatch gives -0.4 and -0.3 dB, so it does not show. Flat model, calculated
+P5.2.11 | weaker | recheck: 20 m, reran mole_far_rows.py: 15, 11 and 3, 6 match (rows 1.2, 1.5); from the pole an open half is 3.7 dB at 2.3 m and -0.8 at 2.8 m, and the row does not say so
+P5.2.12 | weaker | recheck: 20 m, reran mole_far_rows.py: air 15, 11 and glass 5 louder match at rows 1.2, 1.5; at 2.3 and 2.8 m glass is only 2.3 and 0.2 louder and the air half 3.7 and -0.8 weaker
+P5.2.15 | ok | recheck: 20 m, reran mole_far_rows.py: washer 0.5 m behind moves the 1.2 m dip 15.0 to 12.7 (2.3 dB), nothing else moves; pole rows unchanged
+P5.3.7 | ok | recheck: 20 m, reran mole_far_rows.py: 3.7 dB at 2.3 m, -0.8 at 2.8 m for an open door. Calculated, no floor bounce, not scored on a file

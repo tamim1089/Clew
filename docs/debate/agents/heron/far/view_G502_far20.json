@@ -1,7 +1,7 @@
 {
  "status": "simulated",
  "dist": 20,
- "scanned_at": "23:19 (G502: PRACTICE house)",
+ "scanned_at": "00:39 (G502: PRACTICE house)",
  "house": {
   "width": 15.0,
   "depth": 11.43
@@ -19,124 +19,96 @@
    "walls": [
     {
      "from": [
-      6.15,
-      6.05
+      5.61,
+      2.55
      ],
      "to": [
-      6.15,
-      9.05
+      5.61,
+      3.25
      ],
      "sure": "maybe",
-     "floor": "floor not known",
+     "floor": "ground",
      "two": false,
      "gaps": []
     },
     {
      "from": [
-      6.15,
-      10.15
+      5.82,
+      3.65
      ],
      "to": [
-      6.15,
-      10.95
+      5.82,
+      4.45
      ],
      "sure": "maybe",
-     "floor": "floor not known",
+     "floor": "ground",
      "two": false,
      "gaps": []
     },
     {
      "from": [
-      6.45,
-      2.95
+      6.09,
+      8.75
      ],
      "to": [
-      6.45,
-      5.15
+      6.09,
+      9.25
      ],
      "sure": "maybe",
-     "floor": "floor not known",
-     "two": false,
-     "gaps": []
-    },
-    {
-     "from": [
-      6.48,
-      0.85
-     ],
-     "to": [
-      6.48,
-      1.75
-     ],
-     "sure": "maybe",
-     "floor": "floor not known",
-     "two": false,
-     "gaps": []
-    },
-    {
-     "from": [
-      8.7,
-      5.85
-     ],
-     "to": [
-      8.7,
-      8.05
-     ],
-     "sure": "maybe",
-     "floor": "floor not known",
-     "two": false,
-     "gaps": []
-    },
-    {
-     "from": [
-      11.31,
-      8.25
-     ],
-     "to": [
-      11.31,
-      10.95
-     ],
-     "sure": "maybe",
-     "floor": "floor not known",
-     "two": false,
-     "gaps": []
-    },
-    {
-     "from": [
-      13.32,
-      0.45
-     ],
-     "to": [
-      13.32,
-      5.45
-     ],
-     "sure": "maybe",
-     "floor": "floor not known",
+     "floor": "ground",
      "two": false,
      "gaps": [
       [
        [
-        13.32,
-        3.45
+        6.09,
+        8.95
        ],
        [
-        13.32,
-        3.85
+        6.09,
+        9.15
        ]
       ]
      ]
     },
     {
      "from": [
-      0.45,
-      5.49
+      6.48,
+      0.65
      ],
      "to": [
-      2.35,
-      5.49
+      6.48,
+      0.75
      ],
      "sure": "maybe",
-     "floor": "floor not known",
+     "floor": "ground",
+     "two": false,
+     "gaps": []
+    },
+    {
+     "from": [
+      8.73,
+      5.85
+     ],
+     "to": [
+      8.73,
+      6.05
+     ],
+     "sure": "maybe",
+     "floor": "ground",
+     "two": false,
+     "gaps": []
+    },
+    {
+     "from": [
+      8.73,
+      7.35
+     ],
+     "to": [
+      8.73,
+      7.95
+     ],
+     "sure": "maybe",
+     "floor": "ground",
      "two": false,
      "gaps": []
     },
@@ -146,45 +118,31 @@
       5.49
      ],
      "to": [
-      6.35,
+      6.15,
       5.49
      ],
      "sure": "maybe",
-     "floor": "floor not known",
+     "floor": "ground",
      "two": false,
      "gaps": []
     },
     {
      "from": [
       0.45,
-      6.0
+      5.52
      ],
      "to": [
-      1.35,
-      6.0
+      2.35,
+      5.52
      ],
      "sure": "maybe",
-     "floor": "floor not known",
+     "floor": "ground",
      "two": false,
      "gaps": []
     },
     {
      "from": [
-      8.15,
-      6.0
-     ],
-     "to": [
-      9.55,
-      6.0
-     ],
-     "sure": "maybe",
-     "floor": "floor not known",
-     "two": false,
-     "gaps": []
-    },
-    {
-     "from": [
-      8.75,
+      8.85,
       7.98
      ],
      "to": [
@@ -192,9 +150,19 @@
       7.98
      ],
      "sure": "maybe",
-     "floor": "floor not known",
+     "floor": "ground",
      "two": false,
      "gaps": [
+      [
+       [
+        9.45,
+        7.98
+       ],
+       [
+        9.55,
+        7.98
+       ]
+      ],
       [
        [
         9.85,
@@ -202,6 +170,16 @@
        ],
        [
         10.35,
+        7.98
+       ]
+      ],
+      [
+       [
+        13.65,
+        7.98
+       ],
+       [
+        13.75,
         7.98
        ]
       ]
@@ -242,6 +220,27 @@
    ],
    "blind": [
     {
+     "x": 0,
+     "y": 0.0,
+     "w": 15.0,
+     "d": 1.2,
+     "across": true
+    },
+    {
+     "x": 0,
+     "y": 1.42,
+     "w": 15.0,
+     "d": 0.65,
+     "across": true
+    },
+    {
+     "x": 0,
+     "y": 3.24,
+     "w": 15.0,
+     "d": 0.65,
+     "across": true
+    },
+    {
      "x": 0.0,
      "y": 0,
      "w": 1.2,
@@ -261,7 +260,170 @@
      "w": 0.65,
      "d": 11.43,
      "across": false
+    }
+   ]
+  },
+  "upstairs": {
+   "searched": true,
+   "walls_searched": true,
+   "walls": [
+    {
+     "from": [
+      5.61,
+      2.45
+     ],
+     "to": [
+      5.61,
+      3.35
+     ],
+     "sure": "maybe",
+     "floor": "upstairs",
+     "two": false,
+     "gaps": [
+      [
+       [
+        5.61,
+        2.55
+       ],
+       [
+        5.61,
+        3.25
+       ]
+      ]
+     ]
     },
+    {
+     "from": [
+      6.12,
+      9.25
+     ],
+     "to": [
+      6.12,
+      8.75
+     ],
+     "sure": "maybe",
+     "floor": "upstairs",
+     "two": false,
+     "gaps": []
+    },
+    {
+     "from": [
+      6.15,
+      10.05
+     ],
+     "to": [
+      6.15,
+      10.95
+     ],
+     "sure": "maybe",
+     "floor": "upstairs",
+     "two": false,
+     "gaps": []
+    },
+    {
+     "from": [
+      6.42,
+      3.05
+     ],
+     "to": [
+      6.42,
+      1.45
+     ],
+     "sure": "maybe",
+     "floor": "upstairs",
+     "two": false,
+     "gaps": []
+    },
+    {
+     "from": [
+      6.45,
+      3.15
+     ],
+     "to": [
+      6.45,
+      5.15
+     ],
+     "sure": "maybe",
+     "floor": "upstairs",
+     "two": false,
+     "gaps": []
+    },
+    {
+     "from": [
+      8.73,
+      6.05
+     ],
+     "to": [
+      8.73,
+      7.35
+     ],
+     "sure": "maybe",
+     "floor": "upstairs",
+     "two": false,
+     "gaps": []
+    },
+    {
+     "from": [
+      9.45,
+      7.98
+     ],
+     "to": [
+      9.55,
+      7.98
+     ],
+     "sure": "maybe",
+     "floor": "upstairs",
+     "two": false,
+     "gaps": []
+    },
+    {
+     "from": [
+      13.65,
+      7.98
+     ],
+     "to": [
+      13.75,
+      7.98
+     ],
+     "sure": "maybe",
+     "floor": "upstairs",
+     "two": false,
+     "gaps": []
+    }
+   ],
+   "boxes": [],
+   "doors": [],
+   "people": [],
+   "boxes_searched": false,
+   "doors_searched": false,
+   "people_searched": false,
+   "not_searched": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 15.0,
+     "d": 0.5
+    },
+    {
+     "x": 0,
+     "y": 10.93,
+     "w": 15.0,
+     "d": 0.5
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "w": 0.5,
+     "d": 11.43
+    },
+    {
+     "x": 14.5,
+     "y": 0,
+     "w": 0.5,
+     "d": 11.43
+    }
+   ],
+   "blind": [
     {
      "x": 0,
      "y": 0.0,
@@ -282,11 +444,29 @@
      "w": 15.0,
      "d": 0.65,
      "across": true
+    },
+    {
+     "x": 0.0,
+     "y": 0,
+     "w": 1.2,
+     "d": 11.43,
+     "across": false
+    },
+    {
+     "x": 2.09,
+     "y": 0,
+     "w": 0.65,
+     "d": 11.43,
+     "across": false
+    },
+    {
+     "x": 4.58,
+     "y": 0,
+     "w": 0.65,
+     "d": 11.43,
+     "across": false
     }
    ]
-  },
-  "upstairs": {
-   "searched": false
   }
  },
  "garden": {
@@ -295,16 +475,16 @@
  },
  "walks": [
   {
-   "side": "west",
-   "from": -0.5,
-   "to": 11.9,
-   "dist": 22.49
-  },
-  {
    "side": "front",
    "from": -0.5,
    "to": 15.1,
    "dist": 21.82
+  },
+  {
+   "side": "west",
+   "from": -0.5,
+   "to": 11.9,
+   "dist": 22.49
   }
  ],
  "sides": [
@@ -312,13 +492,14 @@
   "west"
  ],
  "not_looked": [],
- "redo": true,
+ "redo": false,
  "not_found": {
-  "doors": "not found at 20 m",
-  "furniture": "not found at 20 m"
+  "doors": "can't be shown from 20 m",
+  "furniture": "can't be shown from 20 m",
+  "people": "can't be shown from 20 m"
  },
  "dropped": {
-  "furniture_marks": 187
+  "furniture_marks": 0
  },
- "note": "From 20 m some lines may be false. Doors: not found at 20 m (the door rule failed its test)."
+ "note": "Lines: crane_far_v4.py. From 20 m some are wrong."
 }

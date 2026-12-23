@@ -119,3 +119,17 @@ A second one, facing the street, with r = front to back, levels compared at the 
 So yes: "rear stronger than front minus 3 dB" would mark a copy from behind, with 14 dB to spare each way at r 17 and 10 dB at r 13.
 Not in the sum: angles off straight back, coupling between the two antennas, a face that is not flat, a wall and a copy at the same depth (the stronger one wins).
 Needs one more antenna (USD 48.99 plus cable, price in hardware.md) and a receive port or switch (not priced).
+
+## The two aimed G502 scans (04:00, rule unchanged; practice house only, simulated)
+| side | -32 without | -40 without | -40 with rank3 |
+|---|---|---|---|
+| front: true / false / drawn m | 7.0 / 2.1 / 9.1 | 13.6 / 13.7 / 27.8 | 13.6 / 4.6 / 18.7 |
+| front: share of drawn that is wrong | 0.23 | 0.49 | 0.25 |
+| west: true / false / drawn m | 12.9 / 3.8 / 18.4 | 16.1 / 31.0 / 50.2 | 16.1 / 10.0 / 29.2 |
+| west: share of drawn that is wrong | 0.21 | 0.62 | 0.34 |
+
+- -40 with the rule against -32 without: on the front yes, 13.6 against 7.0 m true at about the same wrong share (0.25, 0.23).
+- On the west no: 3.2 m more true wall costs 6.2 m more false, and the wrong share rises from 0.21 to 0.34. So it is not shown to be better on both sides.
+- Against my prediction: at -40 false after / before is 0.34 (front) and 0.32 (west), inside the 0.2 to 0.6 I gave; true metres unchanged. At -32 nothing changes, as practice showed before.
+- The pass line is not tested: it was set on G501, G504 and G505, and those were not scanned. G502 is the house the rule was made on, so this is not evidence for unseen houses.
+- Grey strips grew: front 0.25 to 1.5 and 1.75 to 2.0 m; west 0.25 to 1.5, 2.45 to 2.7, 2.9 to 2.95 m.

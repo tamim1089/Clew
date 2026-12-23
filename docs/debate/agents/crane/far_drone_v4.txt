@@ -1,0 +1,7 @@
+== raw_hollow_G502_west_far20_drone.npz
+   wall read from the face echo: hollow (misfit hollow 1.88 dB, solid 3.92 dB), limit -32.0 dB
+   house face heard: -107.7 dB, 66 dB over the range's middle level, +0.0 dB against the mirror law
+  both floors: SHOWN 0.22 of all 36.9 m (0.22 of the 36.9 m looked at), wrong 0.21 of 10.6 m | walls moved 1.0 m 0.00, 2.5 m 0.00 | walls cut: 3.6 m drawn
+  lines called ground: 0.0 m, 0.00 of them on a wall of that floor, 0.00 of that floor's wall places shown
+  lines called upstairs: 0.0 m, 0.00 of them on a wall of that floor, 0.00 of that floor's wall places shown
+wrong, Raven's case counted as wrong (v3's way): 0.21 of 10.6 m | not judged (this file): 0.21 of 10.6 m

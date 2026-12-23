@@ -1,29 +1,43 @@
 #!/usr/bin/env python3
-"""Desk tests 0 and 0b (docs/hardware.md) for one Nuand bladeRF 2.0 micro xA4.
+"""Desk tests 0, 0b and 1 (docs/hardware.md) for Nuand bladeRF 2.0 micro xA4.
 
 NEVER RUN ON A REAL RADIO. We own no board. Only the --fake path has run.
 
-Wiring (cables only, never an antenna):
-  TX1 - 30 dB - cable - divider input
-  divider output 1 - cable - 30 dB - RX1   (stands for the wall signal)
-  divider output 2 - cable - 30 dB - RX2   (the cable copy)
-The result per tone is RX1 divided by RX2. With only one receive cable there is
-nothing to divide by, so both cables are needed.
+FIRST screw a 30 dB attenuator onto every radio port you use, and leave it there.
+Then no cable mistake can overdrive a receiver (sums below). Cables only, never an
+antenna.
 
-0b (default): 1.6 to 4.4 GHz, 757 tones 3.7 MHz apart, several tones per piece,
-20 sweeps spread over 5 minutes. Pieces are 28 MHz wide at the default 30.72e6
-samples per second; --rate 61.44e6 gives 56 MHz pieces, but two receive ports at
-that rate may be more than USB carries, and lost samples are NOT detected here. --test0: seven pieces 50 MHz apart, one tone each, 100 rounds.
---test0 is NOT all of test 0: that needs two radios that line up their steps from
-the received signal, and this file drives one radio.
+  (nothing)      test 0b, one radio: 1.6 to 4.4 GHz, 757 tones, 20 sweeps over 5
+                 minutes. TX1 - cable - divider; divider - cable - RX1; divider -
+                 cable - RX2. You then unplug each receive cable: every tone on
+                 that port must fall 20 dB, or the board is hearing its own leak.
+  --test0        test 0, two radios, same three cables: radio A sends (TX1),
+                 radio B listens (RX1, RX2) on its own clock. B is told nothing:
+                 it steps when it hears A arrive on the next frequency. It divides
+                 RX1 by RX2, which removes both clocks. Pass: phase of each tone
+                 steady to 10 degrees rms, one round of seven under 100 ms.
+  --planted 72   test 1 (or 90): TX1 - cable - divider 1; divider 1 - cable - RX2
+                 and - cable - divider 2; TX2 (three attenuators) - cable -
+                 divider 2; divider 2 - cable - RX1. The TX2 line is 72 or 90 dB
+                 under the main one and one 1 m cable shorter, so it must be found
+                 at -1.4 m from the main line, and not found once it is unplugged.
+                 This version marks the line with a 7.6 Hz offset and finds its
+                 distance over 2.00 to 2.63 GHz. hardware.md asks for 0.3 Hz at
+                 four frequencies, which is harder; that is NOT tested here.
 
-The board leaks some of TX into its own receivers, and that leak is steady enough
-to pass the phase test. So before the sweeps you unplug each receive cable in
-turn, and every tone on that port has to fall by 20 dB.
+Highest level at a receiver input (calculated, cable loss ignored), with the
+radio's largest output of +8 dBm (Nuand product brief, seen as a search summary):
+  wired as above          +8 - 30 - 6 (divider) - 30 = -58 dBm
+  any cable, port to port +8 - 30 - 30               = -52 dBm
+  one attenuator left off +8 - 30                    = -22 dBm
+Limit of the receiver chip: +2.5 dBm peak, AD9361 data sheet, absolute maximum
+(seen as a search summary; Nuand's own input limit: not found)
+https://www.analog.com/media/en/technical-documentation/data-sheets/ad9361.pdf
+Only a bare cable from a TX port to an RX port (+8 dBm) breaks it.
 
 Every radio call is from Nuand's Python binding:
   [B] https://github.com/Nuand/bladeRF/blob/master/host/libraries/libbladeRF_bindings/python/bladerf/_bladerf.py
-      BladeRF(), Channel(), CHANNEL_RX/TX, frequency, sample_rate, bandwidth,
+      BladeRF(devinfo=...), get_device_list, Channel(), CHANNEL_RX/TX, frequency, sample_rate, bandwidth,
       gain_mode, gain, enable, sync_config, sync_tx, sync_rx, close
   [H] https://github.com/Nuand/bladeRF/blob/master/host/libraries/libbladeRF/include/libbladeRF.h
       two-channel sample order (channel 0, channel 1, ...), and that disabling
@@ -42,15 +56,15 @@ SHIFT = 0.925e6      # keeps tones off 0 Hz and off each other's mirror
 CAPTURE = 4 * N      # samples kept per piece, per receive port
 BUFFERS, BUFSIZE, TRANSFERS = 16, 8192, 8
 SENTENCE = "cables and attenuators in place"
+C = 299792458.0
+CABLE_VF = 0.695     # speed in RG-316 cable as a share of light (assumed, not from the shop page)
 MIN_SNR_DB = 20.0    # our rule, not from hardware.md: below this a tone counts as lost
 
 
-def make_plan(test0, rate):
+def make_plan(rate):
     """List of (centre_hz, tone offsets in Hz from the centre), and how many of
     the tones to keep. Every piece sends the same offsets, so the transmit buffer
     never changes; the last piece's extra tones are dropped."""
-    if test0:
-        return [(2.0e9 + 50e6 * i - SHIFT, np.array([SHIFT])) for i in range(7)], 7
     tones = 1.6e9 + SPACING * np.arange(757)
     per = int(min(56e6, 0.92 * rate) // SPACING)
     offsets = SPACING * (np.arange(per) - (per - 1) / 2) - SHIFT
@@ -68,30 +82,60 @@ def waveform(offsets, rate):
     return x * 1800 / np.abs(x).max()
 
 
+def to_iq(*channels):
+    """Complex counts, one array per channel, to the board's interleaved bytes."""
+    n = len(channels)
+    iq = np.empty(2 * n * len(channels[0]), dtype=np.int16)
+    for k, wave in enumerate(channels):
+        iq[2 * k::2 * n], iq[2 * k + 1::2 * n] = np.round(wave.real), np.round(wave.imag)
+    return bytearray(iq.tobytes())
+
+
 class BladeRadio:
     """The real board. Calls: see [B] and [H] above."""
 
-    def __init__(self, rate, tx_gain, rx_gain):
+    def __init__(self, rate, tx_gain, rx_gain, devinfo=None, send=1, receive=True,
+                 bufsize=BUFSIZE):
         import bladerf
-        self.b = bladerf
-        self.dev = bladerf.BladeRF()
-        self.tx = self.dev.Channel(bladerf.CHANNEL_TX(0))
-        self.rx = [self.dev.Channel(bladerf.CHANNEL_RX(i)) for i in (0, 1)]
-        for ch, gain in [(self.tx, tx_gain), (self.rx[0], rx_gain), (self.rx[1], rx_gain)]:
+        self.b, self.bufsize = bladerf, bufsize
+        self.dev = bladerf.BladeRF(devinfo=devinfo)
+        self.txs = [self.dev.Channel(bladerf.CHANNEL_TX(i)) for i in range(send)]
+        self.rx = [self.dev.Channel(bladerf.CHANNEL_RX(i)) for i in (0, 1)] if receive else []
+        self.tx = self.txs[0] if send else None
+        for ch in self.txs + self.rx:
             ch.sample_rate = int(rate)
             ch.bandwidth = int(min(56e6, 0.92 * rate))
             if not ch.is_tx:
                 ch.gain_mode = bladerf.GainMode.Manual
-            ch.gain = gain
-        for layout in (bladerf.ChannelLayout.TX_X1, bladerf.ChannelLayout.RX_X2):
+            ch.gain = tx_gain if ch.is_tx else rx_gain
+        layouts = []
+        if send:
+            layouts.append(bladerf.ChannelLayout.TX_X2 if send == 2 else bladerf.ChannelLayout.TX_X1)
+        if receive:
+            layouts.append(bladerf.ChannelLayout.RX_X2)
+        for layout in layouts:
             self.dev.sync_config(layout, bladerf.Format.SC16_Q11,
-                                 BUFFERS, BUFSIZE, TRANSFERS, 3500)
-        for ch in [self.tx] + self.rx:
+                                 BUFFERS, bufsize, TRANSFERS, 3500)
+        for ch in self.txs + self.rx:
             ch.enable = True
         self.out = None
         self.stop = threading.Event()
         self.error = None
         self.thread = threading.Thread(target=self._send, daemon=True)
+
+    def set_send(self, centre, buf):
+        self.out = buf
+        for ch in self.txs[:1]:          # both TX channels share one oscillator
+            ch.frequency = int(round(centre))
+        if not self.thread.is_alive():
+            self.thread.start()
+
+    def set_listen(self, centre):
+        for ch in self.rx:
+            ch.frequency = int(round(centre))
+
+    def now(self):
+        return time.perf_counter()
 
     def _send(self):
         try:
@@ -102,14 +146,8 @@ class BladeRadio:
             self.error = e
 
     def tune(self, centre, wave):
-        iq = np.empty(2 * len(wave), dtype=np.int16)
-        iq[0::2], iq[1::2] = np.round(wave.real), np.round(wave.imag)
-        self.out = bytearray(iq.tobytes())
-        self.tx.frequency = int(round(centre))
-        self.rx[0].frequency = int(round(centre))
-        self.rx[1].frequency = int(round(centre))
-        if not self.thread.is_alive():
-            self.thread.start()
+        self.set_send(centre, to_iq(wave))
+        self.set_listen(centre)
         time.sleep(0.0005)
 
     def _read(self, per_port):
@@ -118,20 +156,26 @@ class BladeRadio:
         self.dev.sync_rx(buf, total, timeout_ms=3500)
         return np.frombuffer(buf, dtype=np.int16)
 
-    def capture(self):
+    def flush(self):
         # Throw away what was queued before the retune: more than all buffers hold.
-        self._read((BUFFERS + 4) * BUFSIZE // 2)
-        self._read((BUFFERS + 4) * BUFSIZE // 2)
-        raw = self._read(CAPTURE).astype(float)
+        for _ in range(2):
+            self._read((BUFFERS + 4) * self.bufsize // 2)
+
+    def take(self, per_port):
+        raw = self._read(per_port).astype(float)
         if self.error:
             raise self.error
         return raw[0::4] + 1j * raw[1::4], raw[2::4] + 1j * raw[3::4]
+
+    def capture(self):
+        self.flush()
+        return self.take(CAPTURE)
 
     def close(self):
         self.stop.set()
         if self.thread.is_alive():
             self.thread.join(timeout=5)
-        for ch in [self.tx] + self.rx:
+        for ch in self.txs + self.rx:
             ch.enable = False
         self.dev.close()
 
@@ -238,13 +282,333 @@ def run(radio, plan, sweeps, rate, keep, gap):
     return freqs[:keep], ratio[:, :keep], snr[:, :keep], stamp[:, :keep], seconds, clipped
 
 
+PIECES = [2.0e9 + 50e6 * i for i in range(7)]      # test 0, seven pieces
+MARK = [1e6 * (i + 1) for i in range(7)]          # each piece's own tone, Hz
+LISTEN = 8192                                     # samples per look
+
+
+class Pair:
+    """Two real boards. A thread steps the sender on A's side; the listener side
+    is given nothing but its own received samples."""
+
+    def __init__(self, args, rate=30.72e6):
+        import bladerf
+        found = bladerf.get_device_list()
+        if len(found) != 2:
+            sys.exit(f"Test 0 needs two radios plugged in; found {len(found)}.")
+        t = np.arange(BUFSIZE) / rate
+        waves = [to_iq(1600 * np.exp(2j * np.pi * round(f * BUFSIZE / rate) * rate / BUFSIZE * t))
+                 for f in MARK]
+        for a, b in ((0, 1), (1, 0)):      # find which radio the cables make the sender
+            self.tx = BladeRadio(rate, args.tx_gain, args.rx_gain, found[a], 1, False, 2048)
+            self.rx = BladeRadio(rate, args.tx_gain, args.rx_gain, found[b], 0, True, 2048)
+            self.tx.set_send(PIECES[0], waves[0])
+            self.rx.set_listen(PIECES[0])
+            self.rx.flush()
+            x2 = self.rx.take(LISTEN)[1]
+            if clean_tone(x2, MARK[0], rate):
+                break
+            self.close()
+        else:
+            sys.exit("Neither radio hears the other on RX2. Check the three cables.")
+        self.go = threading.Event()
+        self.thread = threading.Thread(target=self._step, args=(waves, args.dwell), daemon=True)
+        self.thread.start()
+
+    def _step(self, waves, dwell):
+        i = 0
+        while not self.go.is_set():
+            self.tx.set_send(PIECES[i % 7], waves[i % 7])
+            time.sleep(dwell)
+            i += 1
+
+    def listen(self, i):
+        self.rx.set_listen(PIECES[i])
+        self.rx.flush()
+
+    def look(self):
+        return self.rx.take(LISTEN)
+
+    def now(self):
+        return time.perf_counter()
+
+    def close(self):
+        if hasattr(self, "go"):
+            self.go.set()
+            self.thread.join(timeout=5)
+        self.tx.close()
+        self.rx.close()
+
+
+class FakePair:
+    """Made-up pair with its own clock: the sender walks the seven pieces on a
+    schedule the listener never sees; a clock error that may drift; a random
+    phase at every hop of either radio; noise; chosen wobble on RX1."""
+
+    def __init__(self, args, rate=30.72e6):
+        self.rate, self.dwell, self.drift = rate, args.dwell, args.fake_drift
+        self.wobble = np.radians(args.fake_wobble)
+        self.rng = np.random.default_rng(1)
+        self.t, self.piece, self.phase = 0.0037, 0, {}
+
+    def listen(self, i):
+        self.piece = i
+        self.t += 0.0006
+        self.lo = np.exp(2j * np.pi * self.rng.random())
+
+    def look(self):
+        n = LISTEN
+        start, self.t = self.t, self.t + n / self.rate
+        t = start + np.arange(n) / self.rate
+        hop = (t // self.dwell).astype(int)
+        heard = hop % 7 == self.piece
+        x1 = (self.rng.standard_normal(n) + 1j * self.rng.standard_normal(n)) * 3
+        x2 = (self.rng.standard_normal(n) + 1j * self.rng.standard_normal(n)) * 3
+        if heard.any():
+            f_rf = PIECES[self.piece]
+            off = (1.0 + self.drift * start) * 1e-6 * f_rf       # clock error, Hz
+            k = int(hop[heard][0])
+            sender = self.phase.setdefault(k, np.exp(2j * np.pi * self.rng.random()))
+            tone = 500 * np.exp(2j * np.pi * (MARK[self.piece] + off) * t) * sender * self.lo
+            tone[~heard] = 0
+            jitter = np.exp(1j * self.wobble * self.rng.standard_normal())
+            x1 += tone * jitter * np.exp(-2j * np.pi * f_rf * 9.6e-9)
+            x2 += tone * np.exp(-2j * np.pi * f_rf * 4.8e-9)
+        return np.round(x1), np.round(x2)
+
+    def now(self):
+        return self.t
+
+    def close(self):
+        pass
+
+
+def clean_tone(x, expect, rate):
+    """True if x is one steady tone near `expect` Hz from start to end."""
+    for half in np.split(x, 2):
+        f = np.angle(np.vdot(half[:-1], half[1:])) * rate / (2 * np.pi)
+        if abs(f - expect) > 100e3:
+            return False
+        ref = np.exp(-2j * np.pi * f * np.arange(len(half)) / rate)
+        power = np.vdot(half, half).real
+        if power < len(half) * 400 or abs(np.dot(half, ref)) ** 2 < 0.8 * len(half) * power:
+            return False
+    return True
+
+
+def follow(pair, rounds, rate=30.72e6):
+    """The listener: wait on a piece until the sender shows up there, measure,
+    move to the next. Uses nothing but what it receives."""
+    ratio = np.zeros((rounds, 7), complex)
+    raw = np.zeros((rounds, 7), complex)
+    starts, lost = [], 0
+    n = np.arange(LISTEN)
+    for r in range(rounds):
+        for i in range(7):
+            pair.listen(i)
+            since = pair.now()
+            while True:
+                x1, x2 = pair.look()
+                if clean_tone(x2, MARK[i], rate):
+                    ratio[r, i] = np.mean(x1 / x2)
+                    raw[r, i] = np.dot(x1, np.exp(-2j * np.pi * MARK[i] * n / rate))
+                    break
+                if pair.now() - since > 1.0:
+                    lost += 1
+                    break
+            if i == 0:
+                starts.append(pair.now())
+            if lost >= 3:
+                return ratio[:r], raw[:r], np.diff(starts), lost
+    return ratio, raw, np.diff(starts), lost
+
+
+def spread_deg(z):
+    unit = z / np.abs(z)
+    dev = np.angle(unit * np.conj(unit.mean(axis=0)))
+    return np.degrees(np.sqrt((dev ** 2).mean(axis=0)))
+
+
+def judge_follow(args, ratio, raw, rounds_s, lost):
+    why = []
+    if lost:
+        why.append(f"{lost} pieces never heard: cable, clocks too far apart, or the sender stopped")
+    if len(ratio) >= 2 and not lost:
+        spread, plain = spread_deg(ratio), spread_deg(raw)
+        t = float(np.median(rounds_s))
+        print(f"test 0: {len(ratio)} rounds of 7 pieces, listener on its own clock")
+        print(f"phase spread without the reference: {np.median(plain):.0f} deg (two free clocks)")
+        print(f"after dividing by the reference: worst {spread.max():.1f} deg (limit 10)")
+        print(f"one round: {t * 1000:.0f} ms (limit 100)" + (" on the made-up clock" if args.fake else ""))
+        if spread.max() > 10:
+            why.append("phase spread over 10 deg")
+        if t >= 0.1:
+            why.append("a round took 100 ms or more")
+    print("FAIL: " + "; ".join(why) if why else "PASS")
+    return 1 if why else 0
+
+
+# ---- test 1: the planted line
+P_RATE = 2e6
+P_N = 262144                       # one period of the offset
+OFFSET = P_RATE / P_N              # 7.6 Hz: how the planted line is marked
+BASE = 26214 * OFFSET              # about 200 kHz from the centre
+P_TONES = 2.0e9 + 10e6 * np.arange(64)
+EXPECT_M = -1 / CABLE_VF           # one 1 m cable shorter than the main line
+
+
+def planted_waves(down_db):
+    """TX1: main tone with a weak copy at +offset (tells the listener where the
+    offset's cycle stands). TX2: the planted line, at +offset, turned down. The
+    wiring already puts it 54 dB under the main line."""
+    t = np.arange(P_N) / P_RATE
+    main = 1600 * np.exp(2j * np.pi * BASE * t)
+    step = np.exp(2j * np.pi * OFFSET * t)
+    return main * (1 + 0.1 * step), main * step * 10 ** (-(down_db - 54) / 20)
+
+
+class PlantedRadios:
+    def __init__(self, args):
+        import bladerf
+        found = bladerf.get_device_list()
+        if len(found) != 2:
+            sys.exit(f"Test 1 needs two radios plugged in; found {len(found)}.")
+        buf = to_iq(*planted_waves(args.planted))
+        for a, b in ((0, 1), (1, 0)):
+            self.tx = BladeRadio(P_RATE, args.tx_gain, args.rx_gain, found[a], 2, False)
+            self.rx = BladeRadio(P_RATE, args.tx_gain, args.rx_gain, found[b], 0, True)
+            self.buf = buf
+            self.tune(P_TONES[0])
+            if clean_tone(self.rx.take(LISTEN)[1], BASE, P_RATE):
+                break
+            self.close()
+        else:
+            sys.exit("Neither radio hears the other on RX2. Check the cables.")
+
+    def tune(self, hz):
+        self.tx.set_send(hz - BASE, self.buf)
+        self.rx.set_listen(hz - BASE)
+        time.sleep(0.01)
+        self.rx.flush()
+
+    def take(self, periods):
+        return self.rx.take(periods * P_N)
+
+    def close(self):
+        self.tx.close()
+        self.rx.close()
+
+
+class FakePlanted:
+    """Cables as delays, both radios' clocks 3 kHz apart, random phase and start
+    time at every tone, noise. --fake-extra adds cable to the planted path;
+    --fake-unplugged leaves the line out; --fake-crosstalk keeps it in after you
+    "unplug" it."""
+
+    def __init__(self, args):
+        self.args = args
+        self.rng = np.random.default_rng(1)
+        self.unplugged = bool(args.fake_unplugged)
+        self.main, self.line = planted_waves(args.planted)
+
+    def tune(self, hz):
+        self.f = hz
+
+    def take(self, periods):
+        n = periods * P_N
+        t = np.arange(n) / P_RATE
+        start = int(self.rng.integers(P_N))
+        main = np.roll(np.tile(self.main, periods), start)
+        line = np.roll(np.tile(self.line, periods), start)
+        turn = np.exp(2j * np.pi * (3000 * t + self.rng.random()))
+        per_m = 1 / (CABLE_VF * C)
+        h1 = 0.3 * np.exp(-2j * np.pi * self.f * 3 * per_m)          # main, 3 cables
+        h2 = 0.6 * np.exp(-2j * np.pi * self.f * 2 * per_m)          # reference
+        length = 2 + self.args.fake_extra
+        hp = 0.3 * 10 ** (-54 / 20) * np.exp(-2j * np.pi * self.f * length * per_m)
+        x1 = h1 * main
+        if not self.unplugged or self.args.fake_crosstalk:
+            x1 = x1 + hp * line * 10 ** (0 if not self.unplugged else -6 / 20)
+        x2 = h2 * main
+        # one period here stands for the four a real run takes, so half the noise
+        noise = lambda: 2.85 * (self.rng.standard_normal(n) + 1j * self.rng.standard_normal(n))
+        return np.round((x1 * turn) + noise()), np.round((x2 * turn) + noise())
+
+    def close(self):
+        pass
+
+
+def one_line(x1, x2):
+    """Main line, planted line and two empty offsets, as ratios to the reference."""
+    n = len(x1)
+    step = np.exp(-2j * np.pi * OFFSET * np.arange(n) / P_RATE)
+    r = x1 / x2
+    power = np.abs(x2) ** 2
+    mark = np.dot(power, step)
+    mark = mark / abs(mark)                     # where the offset's cycle stands
+    main = r.mean()
+    line = np.dot(r, step) / n * np.conj(mark)
+    empty = [np.dot(r, step ** k) / n for k in (-2, -3)]
+    return line / main, [e / main for e in empty]
+
+
+def profile(values):
+    """Level in dB against distance from the main line, -15 to 15 m."""
+    d = np.arange(-15, 15, 0.02)
+    w = np.hanning(len(values) + 2)[1:-1]
+    turn = np.exp(2j * np.pi * np.outer(d, P_TONES) / C)
+    return d, 20 * np.log10(np.abs(turn @ (w * values)) / w.sum() + 1e-15)
+
+
+def look_for_line(radio, periods):
+    line, empty = [], []
+    for hz in P_TONES:
+        radio.tune(hz)
+        x1, x2 = radio.take(periods)
+        if np.abs(x2).max() >= 2040 or np.abs(x1).max() >= 2040:
+            sys.exit("FAIL: input clipped, lower --rx-gain")
+        a, e = one_line(x1, x2)
+        line.append(a)
+        empty.append(e)
+    d, level = profile(np.array(line))
+    floor = np.median(np.concatenate([profile(np.array(empty)[:, k])[1] for k in (0, 1)]))
+    top = int(np.argmax(level))
+    return d[top], level[top], floor
+
+
+def run_planted(args, radio):
+    periods = 1 if args.fake else 4
+    ask = (lambda text: None) if args.fake else input
+    ask("Line plugged in. Press Enter.")
+    m, level, floor = look_for_line(radio, periods)
+    found = level - floor >= 15
+    ask("Unscrew the TX2 cable where it enters divider 2. Press Enter.")
+    radio.unplugged = True
+    m0, level0, floor0 = look_for_line(radio, periods)
+    ghost = level0 - floor0 >= 15
+    print(f"test 1, line asked at {args.planted} dB down, expected at {EXPECT_M:.1f} m from the main line")
+    print(f"plugged:   strongest at {m:.2f} m, {-level:.0f} dB down, {level - floor:.0f} dB over the noise (15 needed)")
+    print(f"unplugged: strongest at {m0:.2f} m, {-level0:.0f} dB down, {level0 - floor0:.0f} dB over the noise (under 15 needed)")
+    why = []
+    if not found:
+        why.append("line not found")
+    elif abs(m - EXPECT_M) > 0.5:
+        why.append("line at the wrong metre")
+    elif abs(-level - args.planted) > 10:
+        why.append("line at the wrong strength")
+    if ghost:
+        why.append("something still found with the line unplugged: leak inside the sender")
+    print("FAIL: " + "; ".join(why) if why else "PASS")
+    return 1 if why else 0
+
+
 def judge(args, falls, freqs, ratio, snr, stamp, seconds, clipped):
     unit = ratio / np.abs(ratio)
     mean = unit.mean(axis=0)
     dev = np.angle(unit * np.conj(mean))
     spread = np.degrees(np.sqrt((dev ** 2).mean(axis=0)))
     lost = np.argwhere(snr < MIN_SNR_DB)
-    limit = 3.0 if args.test0 else 10.0
+    limit = 10.0
     t = float(np.median(seconds))
 
     with open(args.out, "w") as f:
@@ -255,13 +619,12 @@ def judge(args, falls, freqs, ratio, snr, stamp, seconds, clipped):
                         f"{np.degrees(np.angle(ratio[s, i])):.3f},{snr[s, i]:.1f}\n")
 
     worst = int(np.argmax(spread))
-    print(f"test {'0 (one radio only)' if args.test0 else '0b'}: {len(freqs)} tones, {len(ratio)} sweeps, saved to {args.out}")
+    print(f"test 0b: {len(freqs)} tones, {len(ratio)} sweeps, saved to {args.out}")
     print(f"phase spread per tone: middle {np.median(spread):.1f} deg, worst {spread[worst]:.1f} deg "
           f"at {freqs[worst] / 1e9:.4f} GHz, tones over {limit:.0f} deg: {(spread > limit).sum()}")
-    if not args.test0:
-        phase = np.unwrap(np.angle(mean))
-        delay = -np.polyfit(freqs, phase, 1)[0] / (2 * np.pi)
-        print(f"port 1 cable path minus port 2 path: {delay * 1e9:.2f} ns")
+    phase = np.unwrap(np.angle(mean))
+    delay = -np.polyfit(freqs, phase, 1)[0] / (2 * np.pi)
+    print(f"port 1 cable path minus port 2 path: {delay * 1e9:.2f} ns")
     print(f"seconds per sweep: {t:.3f}" + (" (made-up radio, not a radio time)" if args.fake else ""))
 
     print(f"with a cable off, every tone fell by at least: RX1 {falls[0]:.0f} dB, RX2 {falls[1]:.0f} dB")
@@ -277,10 +640,6 @@ def judge(args, falls, freqs, ratio, snr, stamp, seconds, clipped):
         why.append(f"{len(lost)} lost tones (first: sweep {s + 1}, {freqs[i] / 1e9:.4f} GHz): lock or cable")
     if clipped:
         why.append("input clipped, lower --rx-gain")
-    if args.test0 and not args.fake and t >= 0.1:
-        why.append("one round took 100 ms or more")
-    if args.test0 and args.fake:
-        print("round time under 100 ms: not judged on a made-up radio")
     if why:
         print("FAIL: " + "; ".join(why))
     else:
@@ -288,36 +647,70 @@ def judge(args, falls, freqs, ratio, snr, stamp, seconds, clipped):
     return 1 if why else 0
 
 
+WIRING = {
+    "0b": "TX1 - cable - divider; divider - cable - RX1; divider - cable - RX2.",
+    "0": "A's TX1 - cable - divider; divider - cable - B's RX1; divider - cable - B's RX2.",
+    "1": "A's TX1 - cable - divider 1; divider 1 - cable - B's RX2; divider 1 - cable - divider 2;\n"
+         "A's TX2 (three attenuators) - cable - divider 2; divider 2 - cable - B's RX1.",
+}
+
+
 def main(argv=None):
-    p = argparse.ArgumentParser(description="Desk tests 0 and 0b. Never run on a real radio.")
-    p.add_argument("--test0", action="store_true")
-    p.add_argument("--sweeps", type=int, help="default 20, or 100 with --test0")
+    p = argparse.ArgumentParser(description="Desk tests 0, 0b and 1. Never run on a real radio.")
+    p.add_argument("--test0", action="store_true", help="two radios, listener follows the sender")
+    p.add_argument("--planted", type=int, choices=[72, 90], help="test 1, line this many dB down")
+    p.add_argument("--sweeps", type=int, help="default 20, or 100 rounds with --test0")
+    p.add_argument("--dwell", type=float, default=0.01, help="test 0: seconds the sender stays on a piece")
     p.add_argument("--rate", type=float, default=30.72e6, choices=[30.72e6, 61.44e6],
-                   help="samples per second")
-    p.add_argument("--minutes", type=float, help="spread the sweeps over this long; default 5, 0 with --fake")
-    p.add_argument("--tx-gain", type=int, default=50)
-    p.add_argument("--rx-gain", type=int, default=30)
+                   help="test 0b samples per second")
+    p.add_argument("--minutes", type=float, help="test 0b: spread the sweeps; default 5, 0 with --fake")
+    p.add_argument("--tx-gain", type=int, help="default 50, or 60 with --planted")
+    p.add_argument("--rx-gain", type=int, help="default 30, or 40 with --planted")
     p.add_argument("--out", default="sweep.csv")
     p.add_argument("--fake", action="store_true", help="made-up radio, sends nothing")
     p.add_argument("--fake-wobble", type=float, default=1.0, help="phase wobble, deg rms")
-    p.add_argument("--fake-lose", help="SWEEP,PIECE that loses lock, counted from 0")
-    p.add_argument("--fake-leak", type=float, default=-50.0, help="leak next to the cable signal, dB")
+    p.add_argument("--fake-lose", help="0b: SWEEP,PIECE that loses lock, counted from 0")
+    p.add_argument("--fake-leak", type=float, default=-50.0, help="0b: leak next to the cable signal, dB")
+    p.add_argument("--fake-drift", type=float, default=0.02, help="test 0: clock drift, ppm per second")
+    p.add_argument("--fake-extra", type=float, default=0.0, help="test 1: extra metres of cable")
+    p.add_argument("--fake-unplugged", action="store_true", help="test 1: line never plugged")
+    p.add_argument("--fake-crosstalk", action="store_true", help="test 1: line stays when unplugged")
     args = p.parse_args(argv)
-    sweeps = args.sweeps or (100 if args.test0 else 20)
+    args.tx_gain = args.tx_gain if args.tx_gain is not None else (60 if args.planted else 50)
+    args.rx_gain = args.rx_gain if args.rx_gain is not None else (40 if args.planted else 30)
+    test = "0" if args.test0 else "1" if args.planted else "0b"
+
+    if not args.fake:
+        print("This will transmit. Cables only, no antenna.")
+        print("A 30 dB attenuator on EVERY radio port used, before any cable.")
+        print(WIRING[test])
+        if not sys.stdin.isatty() or input(f'Type "{SENTENCE}" to send: ').strip() != SENTENCE:
+            sys.exit("Not confirmed. Nothing was sent.")
+
+    if test == "0":
+        pair = FakePair(args) if args.fake else Pair(args)
+        try:
+            data = follow(pair, args.sweeps or 100)
+        finally:
+            pair.close()
+        return judge_follow(args, *data)
+    if test == "1":
+        radio = FakePlanted(args) if args.fake else PlantedRadios(args)
+        try:
+            return run_planted(args, radio)
+        finally:
+            radio.close()
+
+    sweeps = args.sweeps or 20
     if sweeps < 2:
         p.error("need at least 2 sweeps to measure a spread")
-    plan, keep = make_plan(args.test0, args.rate)
+    plan, keep = make_plan(args.rate)
     minutes = args.minutes if args.minutes is not None else (0 if args.fake else 5)
-
     if args.fake:
         lose = tuple(int(v) for v in args.fake_lose.split(",")) if args.fake_lose else None
         radio = FakeRadio(args.rate, args.fake_wobble, lose, args.fake_leak)
         radio.pieces = len(plan)
     else:
-        print("This radio will transmit. Cables only, no antenna. TX1 - 30 dB - cable - divider;")
-        print("each divider output - cable - 30 dB - RX1 and RX2.")
-        if not sys.stdin.isatty() or input(f'Type "{SENTENCE}" to send: ').strip() != SENTENCE:
-            sys.exit("Not confirmed. Nothing was sent.")
         radio = BladeRadio(args.rate, args.tx_gain, args.rx_gain)
     try:
         ask = (lambda text: None) if args.fake else input

@@ -125,3 +125,26 @@ P9.4.18 | ok | recheck: 20 m, reran seal_senses.py part 10: 82 and 356 dB
 P9.4.19 | ok | recheck: 20 m, sight line rerun (about 1.9 m on the face); laser paper not opened
 P9.4.20 | ok | recheck: 20 m, question or test with no new sum; nothing in it contradicts the 20 m setup
 P9.5.4 | ok | recheck: 20 m, reran seal_far20.py: (22/3)^2 = 54, 3.2 h becomes 172 h
+
+## Bee's rows redone for 20 m, second look (Otter, 04:02)
+P7.5.1 | ok | recheck: 20 m, west 2 % of 200 matches the saved run; my front rerun gives 4 %.
+P7.5.2 | ok | recheck: 20 m, reran bee_farplan2.py (west and front): 2 of 6 removed walls beat the truth.
+P7.5.3 | ok | recheck: 20 m, reran bee_farplan.py on the front, west matches bee_rerun.txt: west cost 2.8 to 6.5 dB; on the front 17 % (1 of 6) still wins.
+P7.5.5 | ok | recheck: 20 m, reran bee_farplan2.py (west and front): 4 closed doorways, +0.10 to +0.42 dB.
+P7.5.6 | ok | recheck: 20 m, reran bee_farplan.py on the front, west matches bee_rerun.txt: ranks 9 and 121 front, 38 and 42 west.
+P7.5.8 | ok | recheck: 20 m, matches the walls-cut control in farplan_test.md; not rerun.
+P7.5.12 | ok | recheck: 20 m, reran bee_farplan2.py (west and front): 2 of 6 matches; ruling rests on the no-plans order.
+P7.5.13 | ok | recheck: 20 m, reran bee_farplan.py on the front, west matches bee_rerun.txt: -14.5 dB at 5 % small, +0.06 at 5 % large; "outline is measured" has no 20 m number.
+P7.5.16 | ok | recheck: 20 m, 1.9 of 12.0 m matches farplan_test.md; not rerun.
+P7.5.19 | ok | recheck: 20 m, farplan_test.md says a winner remains with walls cut; the 3.47 dB gap is not in a saved file, not rerun.
+P7.5.20 | ok | recheck: 20 m, reran bee_farplan.py on the front, west matches bee_rerun.txt: 0.1 m moves 0.04 dB west, 0.14 front.
+P7.6.1 | ok | recheck: 20 m, 1.8 of 16.1 m matches farplan_test.md; not rerun.
+P7.6.8 | ok | recheck: 20 m, matches farplan_test.md; note the 200-plan front winner had 9.7 of 16.1 m right.
+P7.6.9 | ok | recheck: 20 m, reran bee_farplan2.py (west and front): true plan 1st of 201.
+P7.6.13 | ok | recheck: 20 m, reran bee_farplan2.py (west and front): 0.86 dB against 2.59 dB.
+P7.6.16 | ok | recheck: 20 m, rank 3 of 201 to 8 of 1001 matches farplan_test.md; not rerun.
+P7.6.18 | ok | recheck: 20 m, reran bee_farplan.py on the front, west matches bee_rerun.txt: 4 % of 200 on the front.
+P7.7.12 | ok | recheck: 20 m, 0.6 of 12.0 m matches farplan_test.md; not rerun.
+P7.7.17 | ok | recheck: 20 m, reran bee_farplan.py on the front, west matches bee_rerun.txt: added wall wins 2 % west, 4 % front.
+P7.8.3 | weaker | recheck: 20 m, the only number is from 1.0 m; the ruling rests on the no-plans order alone, the row says so.
+P7.8.7 | weaker | recheck: 20 m, Raven table: the gain is only at the unfrozen -40 dB, at -32 there was nothing to remove on G502 front, and G503 front got worse at -40 (false 25.0 to 29.9 m). State test is right.

@@ -93,3 +93,12 @@ P2.6.15 | ok | recheck: 20 m, 35 cm at 3.2 GHz resolves about 15 deg, paths are 
 P2.6.16 | ok | recheck: 20 m, geometry re-argued, script figures match the row
 P2.6.17 | ok | recheck: 20 m, geometry re-argued, script figures match the row
 P2.6.20 | ok | recheck: 20 m, redid 2 h / R: 23 and 54 cm
+
+## Wolf's 7 rows (04:01)
+P6.5.8 | weaker | recheck: 20 m, 40 log10(27/6) = 26.1 dB holds (calculated). "Only radio power or listening time pays it back" leaves out antenna gain and a second unit; Owl's numbers move a lot with the antenna.
+P6.5.10 | ok | recheck: 20 m, same geometry written again (sim/lab/raven_wolf_check.py): best 2 of 6 places hold 85 %. The number is not printed by the cited wolf_far.py or far.out, so cite a file that shows it.
+P6.5.11 | weaker | recheck: 20 m, 4.7 dB reproduces, but it is best of 6 and 12.5 dB was best of 32: best over average cannot pass 7.8 dB with 6 places, so the two do not compare and "because all look the same way" is not shown.
+P6.11.11 | ok | recheck: 20 m, Wolf's 23:15 ray test in the channel: 2.19 dB against a limit of 1 dB; no later pass found (channel, NIGHT.md).
+P6.12.1 | weaker | recheck: 20 m, 83.5 MHz gives 1.80 m (calculated). That is the width of one echo, not the position error: peak fitting and two sides crossing can do better. Say "not shown", not "needs a much wider band".
+P6.12.2 | ok | recheck: 20 m, own random marks within 1.5 m on the five plans: inner wall in between in 18 of 100 (row says 19). Cite a file that prints it.
+P6.12.12 | ok | recheck: 20 m, no far people trace has passed the ray test in the channel or NIGHT.md up to 04:01.
