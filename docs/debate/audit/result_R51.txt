@@ -1,0 +1,12 @@
+P3.10.8 | RIGHT | hex_sort row; read lynx_places.py: it only picks places, no officer override | none
+P9.5.17 | RIGHT | hex_sort row; decision matches, 90 % figure is not quoted (the PDF does download now, 3.5 MB) | optional: say it was our default
+P5.1.12 | TOO STRONG | mole_things.txt is a table of echo strengths and says nothing on a 2 m garden wall; "cannot be seen" is about the eye, not the radar, and the steel door echo there is strong (8 dB) | say the radar was not tried on the door; drop "so it cannot be seen" as the reason for not drawing it
+P3.9.19 | RIGHT | hex_sort row, P11.9.15 says no spares budgeted, no spare or training line in hardware.md | none
+P10.7.4 | WRONG | NIGHT.md 11:03: a machine ran after 03:43 and ended about 08:27 with 131.08 units; row says 135.18 and "next card job" | 131.08 units left (11:03 entry)
+P4.7.15 | NOT ANSWERED | read DECISIONS_FOR_HEX q4 and q15 and FAR.md: permit part holds, but no height is given and pole is not set against drone (q4 has 17 % against 27 %) | give the heights tried and pole against drone, or mark open
+P11.4.20 | RIGHT | reading_sheet "Not testable" line names P11.4.20 countdown | none
+P1.10.18 | RIGHT | 17-25=-8, 17-2x6.7=+4, +44 gives 36 and 48; 6.7 dB is in lynx/radio.md, not in the two named scripts | name radio.md
+P7.7.9 | RIGHT | vote20.txt: 3.5, 0.0, 0.0 and 4.5, 5.5, 8.0 m match | optional: G505 in the same file gave 4.0 and 5.0 m
+P11.6.1 | RIGHT | TEAM.md 73/109, 12/107, 3/108 give 33, 89, 97 % missed; the 20 m still-person run (wolf_people) failed its seed test | none
+P3.4.9 | RIGHT | hex_sort reason; laser part is labelled our judgement | none
+P3.3.12 | WRONG | p1_out.txt: 3 mm gives west true 13.4 m and false 4.4 m against 12.9 and 3.8 with no wobble; row says "3 mm changes nothing" | say 3 mm moves west true/false by 0.5 and 0.6 m

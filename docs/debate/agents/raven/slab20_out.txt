@@ -1,0 +1,20 @@
+n=60000
+check, perfect mirror: integral against exact image, 6.9e-08 relative error
+slab 20 cm, 20 m off, antennas 0 m apart: part the ray lacks is  -75.3 dB against the wall echo (all tones  -72.7 dB)
+slab 20 cm, 20 m off, antennas 1 m apart: part the ray lacks is  -75.3 dB against the wall echo (all tones  -72.8 dB)
+slab 20 cm, 20 m off, antennas 2 m apart: part the ray lacks is  -75.3 dB against the wall echo (all tones  -72.8 dB)
+slab 20 cm, 20 m off, antennas 4 m apart: part the ray lacks is  -75.3 dB against the wall echo (all tones  -72.8 dB)
+slab 25 cm, 20 m off, antennas 0 m apart: part the ray lacks is  -75.3 dB against the wall echo (all tones  -73.3 dB)
+slab 25 cm, 20 m off, antennas 1 m apart: part the ray lacks is  -75.3 dB against the wall echo (all tones  -73.4 dB)
+slab 25 cm, 20 m off, antennas 2 m apart: part the ray lacks is  -75.3 dB against the wall echo (all tones  -73.4 dB)
+slab 25 cm, 20 m off, antennas 4 m apart: part the ray lacks is  -75.3 dB against the wall echo (all tones  -73.4 dB)
+n=120000
+check, perfect mirror: integral against exact image, 1.7e-08 relative error
+slab 20 cm, 20 m off, antennas 0 m apart: part the ray lacks is  -75.3 dB against the wall echo (all tones  -72.8 dB)
+slab 20 cm, 20 m off, antennas 1 m apart: part the ray lacks is  -75.3 dB against the wall echo (all tones  -72.8 dB)
+slab 20 cm, 20 m off, antennas 2 m apart: part the ray lacks is  -75.3 dB against the wall echo (all tones  -72.8 dB)
+slab 20 cm, 20 m off, antennas 4 m apart: part the ray lacks is  -75.3 dB against the wall echo (all tones  -72.8 dB)
+slab 25 cm, 20 m off, antennas 0 m apart: part the ray lacks is  -75.3 dB against the wall echo (all tones  -73.5 dB)
+slab 25 cm, 20 m off, antennas 1 m apart: part the ray lacks is  -75.3 dB against the wall echo (all tones  -73.5 dB)
+slab 25 cm, 20 m off, antennas 2 m apart: part the ray lacks is  -75.3 dB against the wall echo (all tones  -73.4 dB)
+slab 25 cm, 20 m off, antennas 4 m apart: part the ray lacks is  -75.3 dB against the wall echo (all tones  -73.5 dB)

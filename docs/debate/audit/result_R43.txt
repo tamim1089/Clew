@@ -1,0 +1,23 @@
+P5.11.9 | RIGHT | read hex_sort and prompt-99: every piece counts holds, attribution honest; things_physics.py does not bear on it | drop it as source and the leftover "hex:" question
+P8.1.15 | TOO STRONG | output matches (49-53, 59-60 dB) but only 1 and 3 m; my 2D rerun at 20 m, 25 cm gives -75 dB | add the 20 m figure
+P2.7.12 | RIGHT | read raven paper and geometry: no face past the corner, so no copy there (source gives only one line) | -
+P6.8.8 | RIGHT | redid 2v/lambda (16, 21 Hz), 4 looks show 2 Hz; wolf_batch agrees | note band edges give 11 to 32 Hz
+P4.9.16 | TOO STRONG | batch.txt matches 0.18/0.00/0.24 but says nothing of garden walls; NIGHT.md height scans with antennas above the wall ran and G501 0.15 (0.48 wrong), G504 0.00 | say raising the antennas was scored and did not cure it
+P7.8.11 | WRONG | fetched arXiv 2610.22120: recovers building footprints from wireless data; nothing on a mesh being the output of a plan | remove that sentence and link
+P5.5.12 | RIGHT | hex_sort and prompt-99 support the default; marked as ours | note things/answer.md recommends the opposite on ranking
+P4.11.19 | RIGHT | plan line present, attribution honest; fetched article has no accepted share, as stated | -
+P7.7.3 | WRONG | fetched arXiv 2612.01873 abstract: its own set is 300 dwellings; no "needs thousands", no UAE | remove or cite a source that says it
+P2.5.14 | RIGHT | hex_sort and otter items P2.6.1 (garden copy unchanged); otter/check.md not opened (forbidden to checkers) | cite P2.6.1 rows; P2.6.3 still says keep foam at 28 dB, reconcile
+P11.4.7 | RIGHT | reran heron_batch: 0 of 86, 0 of 5, west overlap 0 | -
+P5.5.8 | WRONG | 0.11 is in neither named source; handover/parts/doors_and_furniture.md 0.113 is a guess from learned habits, not "a door in every room" | say "a guess from learned habits finds 0.11" and cite it
+P3.9.15 | RIGHT | README: full width at 2.3 then 2.8 m, stop every 10 cm; no stop rule | -
+P2.4.5 | WRONG | sum 0.18 m holds; more_out.txt: 8 MHz steps draw 0.2 m that 4 MHz does not (and lose 0.1 m), text says "added no lines" | write "changed 0.3 m of 16.5 m of lines"
+P6.11.10 | TOO STRONG | named sources only print 36 dB as fixed text; 0 and 0.54 rad come from wolf_budget.py/budget.out (4 mm chest, 3.2 GHz); 36 dB under shadow alone, no noise or shadow stability sum | cite budget.out; say "not shown to be readable"
+P8.10.1 | RIGHT | plan line present; buy list has LibreVNA 650-700, LP0965 111, 12 Dec | -
+P4.10.13 | RIGHT | batch.txt line matches 0.00/0.30/0.23 | -
+P9.5.3 | TOO STRONG | read the GSR Part 3 slides: imaging for concealed objects, criminal or security threat, is "only justified in exceptional circumstances", not never | say that
+P4.8.1 | WRONG | batch.txt: G505 used limit -44.6 dB (solid), not -32; failures otherwise match | write "-32 dB (G505 -44.6)"
+P7.2.14 | TOO STRONG | standing outside does not show courtyard houses change nothing: they change the plan and which walls face the radar; no scan of one | say courtyard houses are untested
+P4.11.5 | RIGHT | hex_sort and prompt-99 support the default; stacking unmeasured | same note as P5.5.12
+P7.8.18 | RIGHT | prompt-99 and bee rules_stats (only 3.8 % of floor excluded) support searching the whole footprint | quote the 3.8 %
+P3.10.6 | NOT ANSWERED | README walk is fixed; redo_runs 0.50 to 0.21 is west side G502; no place is offered to test a suspected echo | give a test place or leave open

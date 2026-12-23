@@ -1,0 +1,23 @@
+P8.9.16 | RIGHT | read LEVERS.md: 6 processes + two-man places 10x, same picture on G502; 1075 s to about 2 min fits |
+P3.7.5 | NOT ANSWERED | read audit 04 (within 1 m), shake_method.md (16 runs, 4 cm); nothing treats a drone and an officer as a split pair, and the 1 m rule hits both alike | Answer the drone-officer pair (two clocks, moving sender) or mark open; say the shake result needs 25 mW or more (none at 1 microwatt)
+P3.10.13 | TOO STRONG | checked lynx pairs 1.0/0.9 % and wolf/far.out: 0.19/0.26/0.29 and <=0.04 are the 2.4 GHz 25 mW table; at 1 microwatt standing is 0.05 to 0.09 (no garden wall) | Add "2.4 GHz, 25 mW, a second radio" to the numbers
+P4.9.13 | NOT ANSWERED | batch.txt numbers match; code adds a linear position ramp to one scan under a fixed rule, no training and no noise | Test noise in the scans the rule or learner is fitted on, or leave open
+P7.8.19 | WRONG | prompt-99 and the cogitatio PDF (no "freeze/frozen" in it): neither says there are no parts to freeze; the problem is a solver step, and P7.7.18 treats measured walls as candidates to freeze | Replace "there are no parts to freeze" with the P7.7.18 finding (walls 0.21 to 0.25 wrong, not safe to freeze)
+P1.2.8 | WRONG | read fox_batch.py and rebuilt G501/2/4/5 with HARD=1: the 183 places are all inner doorways, and 4 of 18 doorways have no leaf (G501 two, G504 two; about 45 places are open) | Say "183 places in inner doorways, about three quarters shut", or rescore shut ones only
+P7.7.11 | RIGHT | prompt-99 "drawn only from what the radar found"; ant output has no commonness test | Square "guessed walls are not built" with P7.9.8 "keep guesses, drawn differently"
+P2.8.9 | RIGHT | raven paper.md and own sum: direct 2(R-g), copy 2R+2g, copy at depth g for any R |
+P7.7.19 | RIGHT | vote20.txt and bee_vote20.py (20 m front): 0.07 to 0.97 for G501/2/4, G505 0.01 at 800 |
+P1.2.7 | TOO STRONG | batch_out 0.26 of 76, 0.23 of 690 match; the cut is 1.5 m, the problem says under 1 m | Rescore with a 1.0 m cut, or say walls under 1 m were not separated
+P10.5.7 | RIGHT | reran fox_far_rows.py: 39 dB at 25 mW behind 3; +15 and -5 dB at 1 microwatt | Could state the assumed 20 dB two ways per inner wall
+P4.11.20 | TOO STRONG | DECISIONS.md line 71: 0.76 at 20 % wrong is G502 from 1.0 m with the true plan picking the limit; nothing "at a distance" from the 20 m stand | Write "1 m, one practice house, true plan used; from 20 m about 0.40 at 0.17"
+P4.4.16 | TOO STRONG | batch.txt and crane_batch.py (20 m front scans): median +0.5 dB, but the same line says over 3 dB at 0.42 of the 12 ends | Add "5 of 12 ends step over 3 dB", or test whether those can anchor
+P3.7.1 | RIGHT | README "How two people would use it": each man, one pole, two antennas |
+P7.9.14 | RIGHT | ant output: true-absent picks 22.4 to 44.1 m wrong on 5 villas; marked 1 m; owner quote in hex_sort |
+P7.2.20 | WRONG | fetched Khaleej Times: partitions in multi-storey buildings; no evictions from split villas (only villa-sharing ban and a sublet headline) | Use the RAK rule that forbids splitting (things/items.md), share unknown
+P6.8.6 | RIGHT | wolf_budget: heart -20 to -34 dB; median sitting echo 2.5 under the 7 needed; far.out 20 m agrees | Cite budget.out and far.out; wolf_batch holds only "20 dB or more"
+P7.1.8 | RIGHT | counted plans.csv: 17 y, 4 n, 8 blank = 81 %; range as in plans_habits |
+P3.10.16 | RIGHT | batch_out 9.9 of 17.2 and 1.2 of 1.2; lynx_batch.py uses 20 m pole and drone files | "Scan not aimed" holds only for the drone scan; the pole scan is aimed
+P6.8.9 | TOO STRONG | 16 to 21 Hz against 2 Hz recomputed; neither named source holds anything on a Wi-Fi gait record rate | Cite the Wi-Fi gait paper with its rate, or drop that sentence
+P3.7.19 | TOO STRONG | rows_runs.txt numbers match; code compares all pairs with pairs <=10 cm apart (500 of 2,232) in a simulated wide row, not the two-antenna pole; crow/items.md holds nothing on it | Say what "cross pairs" are and that the pole design does not have them
+P8.8.16 | RIGHT | seal_batch.py and simulator_and_realism.md line 137: 1.0, 4.7, 10 dB against a 3 dB line |
+P9.10.4 | RIGHT | hex_sort P9.6.15 is a "b" default with those words; said as ours, changeable |

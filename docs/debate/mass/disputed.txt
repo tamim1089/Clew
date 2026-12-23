@@ -1,0 +1,1 @@
+P3.7.17 | the auditor (R48) says walls.md does not exist and no such claim is on file; the file is at docs/agents/2026-12-22/walls.md and METHOD 6 step 1 there ran and failed | docs/agents/2026-12-22/walls.md lines 197 and 213-214

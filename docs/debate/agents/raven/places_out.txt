@@ -14,3 +14,7 @@ west low     32 spots, 1116 pairs: true 11.1 of 36.9 m, false 3.8, drawn 17.3, w
 west high    32 spots, 1116 pairs: true 13.5 of 36.9 m, false 4.0, drawn 17.9, walls moved 2.5 m 2.0
 west middle  16 spots, 1152 pairs: true 8.4 of 36.9 m, false 7.3, drawn 17.3, walls moved 2.5 m 0.9
 west ends    16 spots, 1080 pairs: true 4.5 of 36.9 m, false 6.8, drawn 12.1, walls moved 2.5 m 1.4
+front lowboth 40 spots, 709 pairs: true 7.2 of 23.7 m, false 2.8, drawn 14.3, walls moved 2.5 m 0.0
+front highboth 40 spots, 709 pairs: true 8.5 of 23.7 m, false 2.9, drawn 11.4, walls moved 2.5 m 0.0
+west lowboth 32 spots, 558 pairs: true 9.1 of 36.9 m, false 6.1, drawn 19.7, walls moved 2.5 m 2.2
+west highboth 32 spots, 558 pairs: true 9.8 of 36.9 m, false 4.1, drawn 15.5, walls moved 2.5 m 2.1

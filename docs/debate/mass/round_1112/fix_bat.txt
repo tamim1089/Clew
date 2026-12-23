@@ -1,2 +1,3 @@
 P5.8.18 | TOO STRONG | doors_and_furniture 3.17: 36 of 184 found, 30 named; 3.9: fridge 10/11, metal 20/24. All near-house scans; nothing from 20 m, where the screen says furniture can't be shown | add "from close up only; from 20 m no furniture is shown"
 P5.8.6 | TOO STRONG | same check as P5.8.18: 30 of 184 is from near scans with faulty edges, nothing from 20 m | add "from close up only; from 20 m no furniture is shown"
+P5.11.11 | TOO STRONG | hex_sort and prompt quote match; grep of sim and app finds no hidden share printed | Write "is to be printed (not built)"

@@ -1,6 +1,7 @@
 """Wolf: people traced from 20 m outside the garden wall, G501, both floors, antennas at 2.3, 2.8, 4.5 and 6.0 m. SIMULATED (card), nothing measured.
   python3 -u sim/lab/wolf_far_people.py run 6     card, from the repo root: traces 24 pieces with 6 processes (own file each, a stopped run goes on), then scores and prints
   python3 -u sim/lab/wolf_far_people.py more       card, after run: extra bodies on the stored paths (things that move, two people at once, other strengths), no new trace
+  python3 -u sim/lab/wolf_far_people.py seedtest   card: why two seeds differ, ground floor, one place, one process
   python3 sim/lab/wolf_far_people.py dry          laptop: builds the house, runs the scoring on made-up straight paths, no trace
 Bodies are POINTS with a set echo strength on traced one-way paths (no body mesh in the scene, so no flat facet acts as a mirror). Movement is computed on the kept
 paths, so the moved and the still look of a pair share one trace exactly. Seed test: the same places traced again with seed 43; the two echoes of a standing person must
@@ -13,6 +14,7 @@ C0, FC, F = 299792458.0, 3.2e9, np.linspace(2.400e9, 2.4835e9, 13); TX, RX = [0,
 SIDES = ("front", "back"); PLACES = [(s, o) for s in SIDES for o in (-8, 0, 8)]; PIECES = [(fl, p, seed) for seed in (42, 43) for fl in (0, 1) for p in range(6)]
 ENV = dict(VILLA=VILLA, HARD="1", NOPEOPLE="1", SHORT_BOUNCES="1", ELEMENT="tr38901", DIFFRACTION="1", FB_DB="20", SPEC_TABLE="134217728", RAY_PASS="0.8", RAYS="8000000", DEPTH="8",
            MAX_PATHS="2240000", ANTS="1,5", NSPOT="8", NA="1", NB="16", AIM="0.9", EVEN="1", UNION="2", TOP="300", OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1", MPLCONFIGDIR="/tmp")
+ENV = {k: os.environ.get("WOLF_" + k, v) for k, v in ENV.items()}          # a setting chosen after seedtest is passed as WOLF_RAYS, WOLF_SPEC_TABLE, ... on the queue line
 name = lambda fl, p, seed: f"{WORK}/slim_f{fl}_p{p}_s{seed}.npz"
 
 
@@ -65,7 +67,8 @@ def run(N):
                 if fails[q] > 1: raise SystemExit(f"FAILED twice, see {WORK}/log/{q[0]}_{q[1]}_{q[2]}.txt")
                 todo.append(q)
         time.sleep(1)
-    r = subprocess.run([sys.executable, "-u", __file__, "score"], capture_output=True, text=True); open(f"{WORK}/result.txt", "w").write(r.stdout); print(r.stdout + r.stderr[-2000:], f"all done {time.time() - t0:.0f} s", flush=True)
+    for mode, out in (("score", "result.txt"), ("more", "more.txt"), ("free", "free.txt")):
+        r = subprocess.run([sys.executable, "-u", __file__, mode], capture_output=True, text=True); open(f"{WORK}/{out}", "w").write(r.stdout + ("" if not r.returncode else "\nFAILED\n" + r.stderr[-2000:])); print(r.stdout + r.stderr[-2000:], f"{out} written {time.time() - t0:.0f} s", flush=True)
 
 
 # ---------------------------------------------------------------- score
@@ -365,6 +368,64 @@ def part2(g):
     if not gate: print("SEED TEST FAILED: none of the lines above may be quoted")
 
 
+# ---------------------------------------------------------------- seedtest: why two seeds differ
+SETTINGS = [("A as now", {}, (42, 43, "42 again")),
+            ("B 32M rays, table 268M, path room as now and not grown", dict(WOLF_RAYS="32000000", WOLF_SPEC_TABLE="268435456", PATH_RETRY="0"), (42, 43)),
+            ("C 32M rays, table 268M, path room 9M", dict(WOLF_RAYS="32000000", WOLF_SPEC_TABLE="268435456", WOLF_MAX_PATHS="9000000"), (42, 43))]
+
+
+def seedpiece(out, seed):
+    """One trace: ground floor, front middle place, the 4.5 m row, antenna 1, all 16 body points, every path kept."""
+    global ROWS
+    ROWS = (4.5,); PP, stops = house(0, int(seed)); import sionna.rt, aim_rays, walk as K, wolf_far_aim
+    path = f"{WORK}/rw_{os.getpid()}.py"; open(path, "w").write(wolf_far_aim.patched(inspect.getsource(K.run_window))); exec(compile(open(path).read(), path, "exec"), K.__dict__); PP.fits = lambda *a: None
+    PP.STOPS = [stops[1]]; PP.OUTDIR = out; os.environ["VILLA"] = f"{VILLA}_wfs{os.getpid()}"; PP.main(); os.remove(path)
+
+
+def two_traces(fa, fb):
+    """Still echo of each body point from two traces: (share of points with the difference 15 dB or more under the echo, middle difference dB, middle level difference dB), with 300 paths a link and with all."""
+    def echoes(f, top):
+        Z = np.load(f); I = Z["I"].astype(int); a, tau, fac, tones = Z["a"], Z["tau"].astype(np.complex128), Z["fac"], Z["tones"]; w = ((F - 2.4e9) / .2e9)[None]
+        f0, f1 = fac[:, int(np.argmin(abs(tones - 2.4e9))), None], fac[:, int(np.argmin(abs(tones - 2.6e9))), None]; out = {}
+        for body_ in np.unique(I[:, 2]):
+            k = np.flatnonzero(I[:, 2] == body_); k = k[np.argsort(-np.abs(a[k]))][:top]
+            G = (a[k, None] * np.exp(-2j * np.pi * tau[k, None] * (F - FC)[None]) * (f0[k] * (1 - w) + f1[k] * w) * (FC / F)[None]).sum(0); out[int(body_)] = G * G
+        return out
+    res = []
+    for top in (300, 10 ** 9):
+        x, y = echoes(fa, top), echoes(fb, top); left, lev = [], []
+        for q in x:
+            ex = float((np.abs(x[q]) ** 2).sum()); ey = y.get(q, 0 * x[q])
+            if ex > 0: left.append(10 * np.log10(float((np.abs(x[q] - ey) ** 2).sum()) / ex + 1e-20)); lev.append(abs(10 * np.log10(float((np.abs(ey) ** 2).sum()) / ex + 1e-20)))
+        res.append((float(np.mean(np.array(left) <= -15)), float(np.median(left)), float(np.median(lev))))
+    return res
+
+
+def seedtest():
+    import shutil, threading
+    d = f"{WORK}/seed"; os.makedirs(d, exist_ok=True); log = open(f"{WORK}/seedtest.txt", "w")
+    def say(x): print(x, flush=True); log.write(x + "\n"); log.flush()
+    def used():
+        try: return int(subprocess.run(["nvidia-smi", "--query-gpu=memory.used", "--format=csv,noheader,nounits"], capture_output=True, text=True, timeout=10).stdout.split()[0])
+        except Exception: return 0
+    say("SEED TEST causes. G501 ground floor, front middle, 4.5 m row, one antenna, 16 body points, still echo. Gate for reading it: difference 15 dB under the echo in 0.90 of points. SIMULATED.")
+    for label, env, seeds in SETTINGS:
+        got = {}
+        for seed in seeds:
+            out = f"{d}/{label[0]}_{str(seed).replace(' ', '_')}"; t0 = time.time(); peak = [0]
+            pr = subprocess.Popen([sys.executable, "-u", "-W", "ignore", __file__, "seedpiece", out, str(seed).split()[0]], env=dict(os.environ, WOLF_ANTS="1", WOLF_TOP="1000000", **env), stdout=open(out + ".log", "w"), stderr=subprocess.STDOUT)
+            while pr.poll() is None: peak[0] = max(peak[0], used()); time.sleep(1)
+            f = f"{out}/paths_{VILLA}_0.npz"
+            if pr.returncode or not os.path.exists(f): say(f"{label} | seed {seed} | FAILED, {time.time() - t0:.0f} s, card memory {peak[0]} MiB | " + " / ".join(open(out + ".log").read().strip().splitlines()[-3:])[-300:]); continue
+            Z = np.load(f); want = Z["paths_wanted"]; got[seed] = f
+            say(f"{label} | seed {seed} | paths wanted {int(want[:, 0].sum()):,} in {len(want)} calls, list full in {int((want[:, 0] >= want[:, 1]).sum())}, kept {len(Z['a']):,} | card memory {peak[0]} MiB | {time.time() - t0:.0f} s")
+        for other in seeds[1:]:
+            if 42 in got and other in got:
+                (s3, m3, l3), (sa, ma, la) = two_traces(got[42], got[other])
+                say(f"{label} | 42 against {other} | 300 paths a link: {s3:.2f} of points pass, middle {m3:.1f} dB, level {l3:.2f} dB | all paths: {sa:.2f} pass, {ma:.1f} dB, level {la:.2f} dB")
+        for seed in got: shutil.rmtree(os.path.dirname(got[seed]))
+
+
 def score(folder=WORK, dry=False, more=False, hook=None):
     import torch
     dev = "cuda" if torch.cuda.is_available() else "cpu"; T = lambda x, ty=torch.float32: torch.as_tensor(np.ascontiguousarray(x), dtype=ty, device=dev); Ft = T(F); kf = T(2 * np.pi * F / C0)
@@ -425,6 +486,23 @@ def score(folder=WORK, dry=False, more=False, hook=None):
         for h, rows in PAIR.items():
             for u, (use, Tm) in UNIT.items(): tops[h, u].append(float(sum(energy(cn[p], rows) for p in use).max() / len(use)))
     thr = {k: float(np.quantile(v, .99)) for k, v in tops.items()}
+    # Gate 2, written 2026-12-23 11:10 before any such number: the detector never subtracts two traces, it asks found or not. Same answer with seed 42 and seed 43 (same body, same noise)
+    # in at least 0.90 of pictures, AND of the pictures found with either seed at least 0.80 found with both. Standing and sitting, both antenna sets, both ways of using the units.
+    if any(q[2] == 43 for q in S):
+        same, either, both_ = [], 0, 0; pics = 1 if dry else 2
+        for fl in floors:
+            ps = [p for p in places if (fl, p, 43) in S]
+            for spot in range(min(len(S[fl, ps[0], 42][3]), len(S[fl, ps[0], 43][3]))):
+                xy = S[fl, ps[0], 42][3][spot]; near = torch.hypot(ct[:, 0] - float(xy[0]), ct[:, 1] - float(xy[1])) <= 1.5; near[(1 - fl) * nc:(2 - fl) * nc] = False
+                for ki, kind in enumerate(("standing", "sitting")):
+                    for draw in range(pics):
+                        b = body(np.random.default_rng([93, fl, spot, ki, draw]), kind); cn = {p: maps(noise(), p) for p in ps}; cs = {seed: {p: maps(echo(S[fl, p, seed], spot, b), p) for p in ps} for seed in (42, 43)}
+                        for h, rows in PAIR.items():
+                            for u, (use, Tm) in UNIT.items():
+                                use = [p for p in use if p in ps]; hit = [bool(float((sum(energy([cs[seed][p][q] / sig(Tm) + cn[p][q] for q in range(4)], rows) for p in use) / len(use))[near].max()) > thr[h, u]) for seed in (42, 43)]
+                                same.append(hit[0] == hit[1]); either += any(hit); both_ += all(hit)
+        a_, b_ = float(np.mean(same)), both_ / max(either, 1)
+        print(f"GATE 2 (found or not, seed 42 against 43, {len(same)} pictures): same answer {a_:.2f} (need 0.90), found with both among found with either {b_:.2f} of {either} (need 0.80): {'PASS' if a_ >= .9 and b_ >= .8 else 'STOP'}")
     if hook: return hook(dict(locals()))
     def walls(fl, spot):
         P = S[fl, 0, 42][3]; q = P[spot]; a0 = S[fl, 1, 42][2][:, :2].mean(0) if (fl, 1, 42) in S else S[fl, 0, 42][2][:, :2].mean(0); k_ = 0
@@ -519,7 +597,9 @@ def dry():
                     for half in (0, N): I.append((0, 8 * r_ + j, bi + half)); a.append(C0 / FC / (4 * np.pi * r) * 8 ** .5 * np.exp(-2j * np.pi * FC * r / C0)); tau.append(r / C0)
         m = len(I); full = f"{w}/full.npz"; np.savez(full, I=np.array(I), a=np.array(a), tau=np.array(tau), fac=np.ones((m, 17)), tones=np.linspace(1.6e9, 4.8e9, 17), verts=np.zeros((m, 8, 3)), n=np.zeros(m, int), ant=A[None], P=np.array([(x, y) for _, x, y, _ in Q]))
         out = f"{w}/slim2_f{fl}_p{p}{'' if ground else '_nog'}.npz"; slim_at(full, out, B3); np.save(out + ".groups.npy", np.array([g_ for g_, *_ in Q]))
-    score(w, dry=True, hook=part2); import shutil; shutil.rmtree(w)
+    score(w, dry=True, hook=part2)
+    fz = f"{w}/seed.npz"; np.savez(fz, I=np.array([(0, 1, b_) for b_ in (0, 0, 1, 1)]), a=np.array([1, .1, .5, .05], complex), tau=np.array([7e-8, 8e-8, 7.5e-8, 9e-8]), fac=np.ones((4, 17)), tones=np.linspace(1.6e9, 4.8e9, 17))
+    assert two_traces(fz, fz)[0][0] == 1.0; print("seed comparison: same file against itself passes"); import shutil; shutil.rmtree(w)
 
 
 if __name__ == "__main__":
@@ -532,4 +612,6 @@ if __name__ == "__main__":
     elif mode == "run2": run2(sys.argv[2] if len(sys.argv) > 2 else 6)
     elif mode == "trace2": trace2(*sys.argv[2:])
     elif mode == "score2": walls_of_house(); score(hook=part2)
+    elif mode == "seedtest": os.makedirs(WORK, exist_ok=True); seedtest()
+    elif mode == "seedpiece": seedpiece(*sys.argv[2:])
     elif mode == "dry": dry()

@@ -1,0 +1,26 @@
+G501 front: margin 0.61 dB, type read solid, with the 1 dB rule hollow
+G501 back: margin 0.49 dB, type read solid, with the 1 dB rule hollow
+G502 front: margin 1.41 dB, type read hollow, with the 1 dB rule hollow
+G502 back: margin 1.50 dB, type read hollow, with the 1 dB rule hollow
+G504 front: margin 0.06 dB, type read hollow, with the 1 dB rule hollow
+G504 back: margin 0.05 dB, type read solid, with the 1 dB rule hollow
+G503 front: margin 0.89 dB, type read solid, with the 1 dB rule hollow
+G505 front: margin 1.15 dB, type read solid, with the 1 dB rule solid
+=== wall type as read
+G501 union, shown/wrong (walls moved 1 m): plain 0.32/0.38 (0.05) | main 0.32/0.32 (0.05) | main, openings off 1.5 m 0.32/0.32 (0.05) | grey 0.14/0.12 (0.00) | grey, openings off 1.5 m 0.21/0.24 (0.01)
+G502 union, shown/wrong (walls moved 1 m): plain 0.57/0.18 (0.00) | main 0.59/0.21 (0.00) | main, openings off 1.5 m 0.56/0.18 (0.00) | grey 0.36/0.17 (0.00) | grey, openings off 1.5 m 0.38/0.14 (0.00)
+G504 union, shown/wrong (walls moved 1 m): plain 0.26/0.23 (0.00) | main 0.26/0.25 (0.00) | main, openings off 1.5 m 0.26/0.25 (0.00) | grey 0.17/0.25 (0.00) | grey, openings off 1.5 m 0.15/0.22 (0.00)
+G503 street only, shown/wrong (walls moved 1 m): plain 0.04/0.69 (0.00) | main 0.04/0.69 (0.00) | main, openings off 1.5 m 0.04/0.68 (0.00) | grey 0.00/0.72 (0.00) | grey, openings off 1.5 m 0.02/0.76 (0.00)
+G505 street only, shown/wrong (walls moved 1 m): plain 0.18/0.30 (0.04) | main 0.19/0.29 (0.04) | main, openings off 1.5 m 0.15/0.25 (0.03) | grey 0.10/0.38 (0.02) | grey, openings off 1.5 m 0.07/0.08 (0.00)
+  mark, main reading: met on 1 of 3 ['G502']
+  mark, grey reading: met on 1 of 3 ['G502']
+=== wall type with the 1 dB rule
+G501 union, shown/wrong (walls moved 1 m): plain 0.11/0.04 (0.00) | main 0.11/0.04 (0.00) | main, openings off 1.5 m 0.11/0.04 (0.00) | grey 0.04/0.05 (0.00) | grey, openings off 1.5 m 0.07/0.13 (0.00)
+G502 union, shown/wrong (walls moved 1 m): plain 0.57/0.18 (0.00) | main 0.59/0.21 (0.00) | main, openings off 1.5 m 0.56/0.18 (0.00) | grey 0.36/0.17 (0.00) | grey, openings off 1.5 m 0.38/0.14 (0.00)
+G504 union, shown/wrong (walls moved 1 m): plain 0.00/0.00 (0.00) | main 0.00/0.00 (0.00) | main, openings off 1.5 m 0.00/0.00 (0.00) | grey 0.00/0.00 (0.00) | grey, openings off 1.5 m 0.00/0.00 (0.00)
+G503 street only, shown/wrong (walls moved 1 m): plain 0.00/1.00 (0.00) | main 0.00/1.00 (0.00) | main, openings off 1.5 m 0.00/1.00 (0.00) | grey 0.00/1.00 (0.00) | grey, openings off 1.5 m 0.00/1.00 (0.00)
+G505 street only, shown/wrong (walls moved 1 m): plain 0.18/0.30 (0.04) | main 0.19/0.29 (0.04) | main, openings off 1.5 m 0.15/0.25 (0.03) | grey 0.10/0.38 (0.02) | grey, openings off 1.5 m 0.07/0.08 (0.00)
+  mark, main reading: met on 1 of 3 ['G502']
+  mark, grey reading: met on 1 of 3 ['G502']
+wrong lines by first fitting cause, plain reading, G501+G502+G504 union, type as read (counts of lines): {'door leaf or doorway': 16, 'window or door frame': 2, 'furniture': 3}
+wrong lines by first fitting cause, main reading, G501+G502+G504 union, type as read (counts of lines): {'door leaf or doorway': 17, 'window or door frame': 2, 'furniture': 2}

@@ -1,0 +1,2 @@
+P9.9.8 | NOT ANSWERED | PROBLEMS.md: the row is "weight" of each helper sensor (P9.9); no weight given; owner's set-up says two men or two drones, nothing about a second carrier, and drones make weight matter | Give weights per helper or leave open
+P9.8.2 | TOO STRONG | crow batch_out: depths match, but G505 with own depth shows 0.00 against 0.24 with tape, though depth differs only 0.12 m; answer implies own depth is good there | Add that own depth also loses all of G505

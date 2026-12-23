@@ -1,0 +1,22 @@
+P3.10.11 | TOO STRONG | sum 120/0.5=240 = 23.8 dB, lynx_batch output matches | the time gap only shows a 0.5 s stop is too short; it does not show people need other places (a unit can stay 120 s at some wall places). Say "people stops must be long ones"
+P1.2.6 | RIGHT | read fox_batch.py and the four pole_back10 json files: 0 of 241 (one wall in front) + 0 of 47 (two or more) = 0 of 288 | -
+P10.4.6 | RIGHT | crow batch_out and crow_batch.py: -0.01, +0.10, 0.00, +0.24 | -
+P5.2.3 | RIGHT | 27 x tan45 = 27 m; transmitter positions in the npz run -0.5 to 15.1 m = 15.6 m; flat-leaf mirror geometry | -
+P10.3.5 | RIGHT | mass_out lines 6-7 and crow_mass.py: 0.0 m gated, 108.6 and 81.9 m gate off; G504 front file says face not heard | -
+P4.10.4 | RIGHT | crane batch.txt and crane_batch.py: 0.11/0.15/0.09 against 0.18/0.40/0.24, 30 shuffles | small: depths are the rule's own depths shuffled and moved up to 0.5 m, not random depths
+P3.6.14 | TOO STRONG | atan(15.5/22)=35 deg; searched hardware.md for side lobes: it gives 8 to 11 dBi only | the 45 deg side-lobe start is an assumption written into lynx_batch.py, no named source has it. Call it assumed, or read the maker's pattern
+P3.10.20 | RIGHT | README: whole width of the house, stop every 10 cm; no chooser in the design | -
+P7.1.14 | TOO STRONG | plans_habits.md: 8/8 (68-100); prompt-99.md line 4 | the habit could still be used to delete false walls, which draws nothing new; plans_habits says that is "still open". Also the handover files call prompt-99.md the user's file, against "not the owner's own sentence": check who wrote it
+P4.8.14 | TOO STRONG | crane_batch.py: sure = -24 dB picked on G502 aimed, tried on G501 and G505 only | only one other house drew anything (G501 0.12/0.00), so say "clean on the one other house that drew"; 'likely' (-32 dB, wrong 0.24-0.25) and 'unknown' are not given
+P9.8.9 | RIGHT | opened prompt-99.md: "drawn only from what the radar found" | -
+P6.12.6 | RIGHT | hex_sort.txt row b; people_v4_run.py line 125 "Postures one third each" | -
+P8.9.6 | TOO STRONG | c/4.8 GHz/4 = 1.56 cm, 40/1.56 = 26 | quarter wavelength is the worst case (echoes along the row). At most 35 deg off the beam from 20 m it is 1.56/sin35 = 2.7 cm, about 15 times closer. Still ruled out; also the fill tests in lynx rows_runs failed
+P11.10.20 | NOT ANSWERED | NIGHT.md 07:18-07:23: 0.18, 0.00, 0.24 | the answer never says what we do that the others do not, or compares with any of them
+P4.2.1 | RIGHT | lynx rows_runs depth errors -2.3 to -5.8 cm, so 15-(2..6)= 9 to 13 cm; otter chain 10.5 cm | -
+P4.3.8 | RIGHT | crane batch.txt and code (20 m street scans): +0.2 m right, 0.0 wrong | -
+P1.2.13 | RIGHT | fox batch_out and json; checked ground walls under upstairs ones explain few hits (0, 9 of 110, 0, 0 places overlap) | -
+P3.9.13 | NOT ANSWERED | wolf far.out ADDED rows, lynx sums (-3.0 dB) | answers people only, not a first rough picture (walls) in a minute. The 0.10 also holds only below about 6 m with a guessed -25 dB garden wall (without it one unit reads 0.51); say so
+P10.2.12 | RIGHT | crow batch_out: 0.40 and 1/5, 0.18 and 0/7, 0.24 and 1/4, 0.00 and 0/8 | -
+P4.9.17 | TOO STRONG | crane_batch.py: numbers match, but the "noise floor" is the map's median (no noise in these scans); pass mark elsewhere is 0.30 wrong | say "tied to the map's median level"; 0.22 and 0.23 wrong miss only the stricter 0.2 and are no worse than the fixed limit (0.24, 0.25 on G501, G505)
+P1.10.8 | TOO STRONG | otter_batch.py computes only the far-side case (4.1 m); same-side is argument | a sender on the neighbouring side, which is the two-unit set-up, is not treated. Limit the claim to same and far side
+P4.3.11 | TOO STRONG | crane_batch.py: "wall line" = any wall's depth at any position along the house; same output P4.10.7: G505 2.6 of 10.6 m on no wall | G505's 0.0 m does not mean no line crosses a room. Give G501 2.8 m and G505 2.6 m on no wall

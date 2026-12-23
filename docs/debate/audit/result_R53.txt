@@ -1,0 +1,12 @@
+P2.9.11 | RIGHT | read raven_p2.py and p2/p1/now_out: copy levels -47/-46/-43 and -35/-34/-33, false lines and shown lengths match; stored 20 m scans |
+P11.5.11 | RIGHT | villa.html: b[4]??0.7 unmarked; "Wall height and floor tiles are assumed" sits in the details note | small: that note opens by itself on screens over 600 px, so "folded" holds on phones only
+P9.5.16 | WRONG | fetched the thesis and ran pdftotext: water use is sparse (yes); sprinkler and pool pump appear only in the description of one test house, nothing says they confuse the water signal | drop "sprinklers or pool pumps also draw it (measured by others)"; keep "water use is sparse, so weak alone"
+P3.1.20 | RIGHT | villa_hard.py road = u(9.0, 15.0); hex_sort default matches | rewrite "needs 20 m free plus the street" (the street is part of the 20 m) and remove the stray "What is known: 20 m: which sides...?"
+P4.2.20 | RIGHT | crane_far_c.py header 0.20 shown / 0.30 wrong; test_protocol_99 0.25; walls.md 0.35 is merge width | hex_sort.txt still says "Keep 0.35 m"; correct it there
+P5.5.4 | RIGHT | hex_sort line matches; DECISIONS_FOR_HEX leaves entry tools to the owner/police | 
+P6.8.16 | TOO STRONG | people.md: the 12 and 17 dB shortfall is from the close-range run (32 places around the house), not the 20 m stand; router gain is a hand estimate | say "12 to 17 dB short even at close range; from 20 m it is worse"
+P9.2.20 | RIGHT | hex_sort line matches the decision; answer says honestly the two were not compared | hex_sort still gives "weaker than our own wide band" as reason; remove it there
+P11.6.12 | RIGHT | live.html: age on tap, LIMIT 60 s walls/doors, "Red parts are old" top line; villa.html has no clock | small: people turn red after 5 s
+P11.7.20 | RIGHT | grep: live.html has drag yaw/tilt, no zoom or reset; villa.html setAngle/show call fit(), pan off | 
+P11.5.5 | RIGHT | villa.html footer #say prints method name, details note prints score text; not built | 
+P9.9.8 | NOT ANSWERED | hex_sort: second person carries; no weight of the kit summed, although docs/hardware.md has a weight column (pole 2.15 kg, radio 363 g) | add up each person's load from hardware.md or keep open

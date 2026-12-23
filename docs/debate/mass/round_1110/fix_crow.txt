@@ -1,0 +1,1 @@
+P9.8.2 | TOO STRONG | crow batch_out: depths match, but G505 with own depth shows 0.00 against 0.24 with tape, though depth differs only 0.12 m; answer implies own depth is good there | Add that own depth also loses all of G505

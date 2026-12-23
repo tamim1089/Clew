@@ -1,0 +1,8 @@
+P7.10.10 | WRONG | OPEN.md has no 5 by 5 table; numbers (6 to 198, 3 of 5) match the table in ant output | name ant/plan_tests_output.txt
+P7.10.7 | WRONG | medians 12,1,65,10,50 match ant output, but named source OPEN.md does not hold them | name ant/plan_tests_output.txt
+P7.9.3 | WRONG | 1 of 5, 0-8 right, 22-44 wrong match ant output, but named source OPEN.md does not hold them | name ant/plan_tests_output.txt
+P7.10.20 | WRONG | OPEN.md (15 lines) has none of 8.3 or 6.6 to 8.9 dB; ant plan_tests_output does (8.27; 6.61 to 8.88) | name docs/debate/agents/ant/plan_tests_output.txt
+P7.10.11 | WRONG | OPEN.md has no noise test; numbers (1/40, 118, 2.3 dB) match ant output | name ant/plan_tests_output.txt
+P7.10.8 | WRONG | ranks 10,1,134,12,54 match ant/plan_tests_output.txt, but the named source OPEN.md (15 lines) has none of them | name ant/plan_tests_output.txt
+P8.1.15 | TOO STRONG | output matches (49-53, 59-60 dB) but only 1 and 3 m; my 2D rerun at 20 m, 25 cm gives -75 dB | add the 20 m figure
+P8.1.2 | TOO STRONG | Output gives 49.2 to 60.1 dB, 20 and 25 cm: matches. Only 1 and 3 m, stand is 20 m. My own sum at 20 m, 20 cm slab, all tones, 0 and 2 m apart: -72.7 dB | Add the 20 m figure (about -73 dB, calculated) to script and answer

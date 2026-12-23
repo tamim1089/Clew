@@ -1,0 +1,23 @@
+P8.1.2 | TOO STRONG | Output gives 49.2 to 60.1 dB, 20 and 25 cm: matches. Only 1 and 3 m, stand is 20 m. My own sum at 20 m, 20 cm slab, all tones, 0 and 2 m apart: -72.7 dB | Add the 20 m figure (about -73 dB, calculated) to script and answer
+P4.8.19 | RIGHT | Read crane_batch.py and batch.txt: over stair 0.20/0.02/0.25, beside 0.11/0.17/0.14, 20 m street scans | Optional: give the beside numbers
+P11.3.15 | RIGHT | Summed app/live.html data: side 12 lines 10.1 m, street 5 lines 9.8 m; wall limit 60 s and red fill are in the code. gecko_batch.py prints no such count ({}) | Name live.html alone, or fix the count in gecko_batch.py
+P3.6.5 | RIGHT | hardware.md buy list is AN220207; DECISIONS says circular did nothing on the close G502 scan. hardware.md never says "linear"; DECISIONS also says "open as a tool" | Add a source for "linear"
+P4.11.18 | NOT ANSWERED | hex_sort and prompt-99 quote match. The harm of a wrong wall stays unknown ("ask one officer", "no source"); fetched fire article says nothing on wrong walls or cover | Untick until an officer answers, or drop the harm claim; write "are to be printed"
+P9.5.2 | TOO STRONG | pdftotext of the slides: human imaging for art, publicity, theft detection is not justified; for concealed objects, crime or national security it is "only justified in exceptional circumstances" | Say "only justified in exceptional circumstances (IAEA GSR Part 3); we choose not to use it"
+P6.5.16 | RIGHT | 6-2 = 4 dB; 10^(8/10) = 6.3; 12 dB for half of sitting people is in handover/parts/people.md 3.17 (calculated). wolf_batch.py only hard-codes it | Name people.md 3.17 as the source of 12 dB
+P3.10.2 | RIGHT | README: two antennas on a pole, whole width, stop every 10 cm; no next-place chooser found. lynx/results.txt says nothing on it | Drop lynx/results.txt as source
+P6.8.15 | WRONG | hex_sort decision matches. "The live picture just shows what moves" is false: live.html says people can't be shown (people searched: false); README says the movement tests failed. people.md has nothing on calls or loudspeakers | End with "the tool cannot show movement yet"
+P5.5.10 | RIGHT | hex_sort line matches, marked as our default. things/answer.md point 6 would allow ranking by habits, which the answer does not mention; a leftover "yes or no?" reads as open | Delete the question
+P1.4.12 | RIGHT | batch_out: 0.28, 0.48, 0.00, 0.31, moved 0.00, behind a wall 0.00 of 241 and 47. G501/G502 files carry repair marks 0, apparently because the merge step never traced (claude_far_windows.py) | Note G504 0.00 is "face not heard"
+P7.8.12 | NOT ANSWERED | prompt-99 and arXiv abstract read. A field of occupancy chances built from radar data is not a guessed wall, so the reason does not rule it out; bee.txt asks for a comparison that was not run | Reopen, or say "not tried in version one, our choice"
+P4.10.5 | RIGHT | batch.txt: 0.12/0.78, 0.02/0.99, 0.24/0.53; radar wrong 0.24, 0.17, 0.25 | Add radar shown 0.18, 0.40, 0.24 (G505 ties the plan)
+P2.4.19 | RIGHT | otter_batch output and sum: 0.6 m = 13 cells of 4.7 cm; range to any deeper point is at least that far past the face. Sidelobe level itself not computed | none
+P4.3.1 | RIGHT | batch.txt and code: 0.8, 0.8, 1.0 m, kill line "over 1.0". Count is marks only, on wall lines, and G505 sits on the line | none
+P6.8.14 | WRONG | Same text and faults as P6.8.15: the screen shows no movement; people.md has nothing on a phone call | End with "the tool cannot show movement yet"
+P8.1.1 | RIGHT | blockcheck output: 2.24 dB passage, 0.30 dB reflection, 0 and 40 deg, 5 shapes; script compares N=6 with a grid solver | none
+P9.8.4 | RIGHT | hex_sort P9.6.15 line matches and is marked as our default | none
+P6.1.17 | RIGHT | hex_sort line and the "drawn only from what the radar found" quote in prompt-99 match; who decided is stated | none
+P3.7.20 | RIGHT | README: each pole has two antennas; rows_runs west base 0.35 shown, 0.21 wrong of 18.4 m (20 m aimed scan, repaired) | none
+P2.7.16 | TOO STRONG | remove_far.md numbers match, but "does not carry over" rests on -40 dB only: G503 at the frozen -32 falls 13.7 to 5.3 and at -36 23.0 to 20.4. G502 and G503 far pole scans have no repair marks (older tracer) | Give both limits, say old scans
+P1.10.16 | NOT ANSWERED | "Yes, go on" does not say if 99 % is possible. "Best about a third" is low: fox_batch G502 0.48, README two-antenna west 0.46 to 0.61 ground. otter/check.md not opened (blind) | Answer: not shown possible; best numbers with their wrong share; "screen reports" is a plan
+P1.7.15 | RIGHT | batch_out ranks 5, 3, 11, 28, median 8; log2(101/rank) = 1.9 to 5.1 bits; decoy depths 0.6 to 10.8 m stay inside the 11.4 m house | none

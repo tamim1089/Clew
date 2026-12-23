@@ -1,0 +1,22 @@
+P2.10.9 | RIGHT | redid path sum: copy 2R+2g so depth g at any R; a thing s behind the man shifts -1.0 m; paper.md has the copy path | none
+P3.6.20 | RIGHT | matched redo_runs.txt "channel error" rows against base; read the error code in lynx_far_redo.py | none
+P4.5.1 | RIGHT | checked quote in prompt-99, 35/30 % in far_sums.txt, class in hex_sort | optional: drop the pasted "yes or no?" question, it reads as still open
+P4.9.3 | RIGHT | matched batch.txt line and the script's kill line | none
+P7.8.16 | WRONG | fetched caworks.co/building-code: it is a UAE stair code page, nothing on a constraint solver; prompt-99 says "Mark guesses", not that guesses are left out | drop the link; say not building it is our own choice
+P4.9.2 | RIGHT | matched 0.29, 0.29, 0.45, 1.00 to batch.txt | optional: say G505 shows 0.00, and reword "no 20 m rule was frozen before" (crane_far_c is a frozen 20 m rule)
+P7.2.5 | WRONG | text says "no count made": gecko/desk.md and realism-master-list R120 count 4 of 9 developer plans with a driver's room; fetched the cogitatiopress PDF, no driver room in it | give the 4 of 9 count, drop the link, say the annex case is not covered by any scan
+P7.7.1 | RIGHT | 15/17 and 1/12 match plans_habits.md; grammar gives no wall position | none
+P2.9.5 | TOO STRONG | reran raven_far.py: -24, -11, -16, -5, +7 match, +10 is typed by hand; face -10 dB is assumed and "no garden wall in the line"; no removal tested; garden-wall copy not ranked; paper.md holds none of these numbers | name raven_far.py, state the two assumptions, say it is needed removal, not achieved
+P7.7.14 | RIGHT | ran bee_batch.py and read vote20.txt: 0.5/8.0/0.0 and 5.5/5.0/0.0 | none
+P2.9.14 | WRONG | text ends "a price for 2."; source question is "2.4 square metres of absorber" (raven/make_items.py) | restore "2.4 square metres", remove the pasted question
+P4.8.17 | NOT ANSWERED | read crane_far_two.py: adding a face adds lines, true; a rescan of the same side drops lines (heron/page_rows: 16.3 of 16.5 m kept) and the page does not mark changes | answer for rescans too, or set to test
+P7.1.4 | RIGHT | 9 % matches rules_stats.txt; prompt-99 has the drawn-only-from-radar sentence | none
+P3.10.5 | RIGHT | README line 83: whole width, stop every 10 cm | none
+P2.7.1 | RIGHT | geometry: turned antenna faces the street, garden and house both fall in its back lobe | none
+P6.11.17 | TOO STRONG | people.md has nothing on loudspeaker or knock; "picture shows what moves" but README: walker caught 2 of 16 from 6 m, none from 2.8 m; hex_decisions.py still puts this to the owner with another default | say movement is mostly missed from 20 m and the owner question is open
+P1.8.19 | TOO STRONG | numbers match batch_out.txt, but G502's deaf side is the east yard one and P1.8.1 says it is not settled at 20 m; G504 0.00 is its street face not heard over the garden wall, another cause | say only that one street face in four was not heard; deaf sides elsewhere untested
+P4.6.7 | TOO STRONG | batch.txt: stair 0.20 and 0.25 are above beside (0.11, 0.14) on G501 and G505; kill needed an extra 0.15 margin in crane_batch.py; half-step-off values omitted | say a weak excess on two houses, too few risers hit to draw steps
+P7.7.15 | WRONG | prompt-99, the file named, says "Mark guesses" and "sure and guessed marks drawn differently"; fetched arXiv 2610.22120: wireless scene reconstruction, not support for having no guess mark | keep the guess mark as required by the plan, or say leaving guesses out is our choice; drop the link
+P6.12.20 | NOT ANSWERED | what an officer loses per miss is not said; hex_decisions.py line 14 still asks the owner and one officer, proposing "missing is better than inventing"; quote in prompt-99 is about targets only | set to the owner's question
+P7.8.13 | TOO STRONG | 29/29 right angles matches; prompt-99 does not rule out a program and asks for marked guesses; a rectangle fit could use found lines only | say not written by our choice, untested
+P2.8.7 | RIGHT | redid path sum: both 2R+2d, same fall with distance for flat faces | none

@@ -1,0 +1,12 @@
+P6.12.4 | RIGHT | villa_gen asserts 5 people; people_v4_run NP default 3; hex_sort default matches | 
+P11.9.20 | NOT ANSWERED | pdftotext of NIJ report: Table 4-1 says "Included" for all three units; our training price is not given | price the half day per team (hours x people) or keep open
+P5.8.6 | RIGHT | doors_and_furniture.md: 36 of 184 found, name right for 30, 23 villas left out | 
+P10.10.10 | TOO STRONG | CLEW.md has the rule "for every second problem the roles swap"; NIGHT.md says Gemini silent since 20:04 on 22 Dec, so no swap is happening now | "The rule is that roles swap; Gemini has been silent since 22 Dec 20:04"
+P3.10.9 | RIGHT | hex_sort line matches; answer says guess, no source, not built | 
+P11.6.16 | RIGHT | live.html data: all 17 walls once-seen so all dashed, hatching built; villa.html guessed walls opacity 0.3; reading sheet Q3/Q4, not run | live.html would draw twice-seen walls solid, and those are not proven either
+P3.2.19 | RIGHT | hex_sort line matches; found no run about being seen | 
+P11.7.18 | RIGHT | live.html drag only, no zoom/reset; villa.html OrbitControls zoom and refit buttons | 
+P7.3.13 | RIGHT | hex_sort line matches; general knowledge labelled as having no source | 
+P11.6.8 | RIGHT | live.html draws once-seen dashed and hatched unknown; done.txt P7.7.18 gives 0.21 to 0.25 wrong at 20 m | cite P7.7.18 for "1 in 5": it is not in the three named sources
+P10.8.20 | NOT ANSWERED | rclone lsl: 3 tars, 2.45 GB, 06:53-07:11; data/ is 8.5 GB; git status shows uncommitted and untracked code (crane_over.py, start_fast.sh and others) | compare file lists, copy the rest and later scans, commit and push the code; until then partial
+P11.6.10 | RIGHT | signal_doors_log: 13/57 and 18/54 marks right (0.23, 0.33); live.html data holds 0 doors | say "23 to 33 of 100 drawn marks are real"; "cannot be read from 20 m" should be "no tested rule reads them" (low rows at 20 m have no file)

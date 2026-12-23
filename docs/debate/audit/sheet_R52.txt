@@ -1,0 +1,61 @@
+# Sheet R52: 12 rows
+
+## P5.5.19
+Problem: Camera through a window
+Answer (solved): Answered: Radar only in version one; this is not put on the picture. What police do with their own eyes or cameras is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; docs/prompt-99.md
+
+## P11.10.7
+Problem: Iceni Labs
+Answer (solved): Decided by us as a default the owner can change: drop Iceni Labs SafeScan. Our only record is a search summary that was never opened.
+Source named: docs/debate/agents/heron/sources.md
+
+## P9.5.20
+Problem: Which of these are legal and safe near people
+Answer (solved): Decided by us as a default the owner can change: radar and a phone screen only; dogs, meters and intercepts stay outside the tool. Only the radar permit need is sourced; whether cameras, a CO2 meter or radio listening are lawful was not checked.
+Source named: https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/UWB-and-SRD-Regulations-50.ashx
+
+## P11.1.16
+Problem: Press
+Answer (solved): Decided by us as a default the owner can change: only the case team sees the picture and Clew announces nothing; publicity is the police's call. In 2015 PBS reported more than 50 US agencies with a 6,000 dollar through-wall radar (source).
+Source named: https://www.pbs.org/newshour/nation/without-warrant-police-use-radar-device-peer-inside-homes
+
+## P11.4.15
+Problem: When each person was last seen
+Answer (solved): A part older than 60 s turns red and the top line says red parts are old and a unit must walk again; the age itself shows only when a block is tapped (60 s is our choice, no officer asked). Live picture with stale parts red is what was asked for.
+Source named: app/live.html; docs/debate/mass/BRIEF.md
+
+## P9.5.1
+Problem: Neutron backscatter for water
+Answer (solved): Decided by us as a default the owner can change: no X-ray, gamma or neutron method. IAEA rules allow human imaging for concealed objects or criminal threats only in exceptional circumstances (university slides on GSR Part 3, source).
+Source named: https://www.u-tokai.ac.jp/uploads/2025/04/2025_04_GSR-Part-3.pdf
+
+## P11.7.19
+Problem: Zoom
+Answer (solved): Decided by us as a default the owner can change: add zoom to the officer screen before a trial. app/live.html has no zoom (not built); app/villa.html has it, untried on a phone.
+Source named: app/live.html; app/villa.html
+
+## P11.6.17
+Problem: Unknown area taken as empty
+Answer (solved): Decided by us as a default the owner can change: a silent room is labelled "may still hold someone" (not built). At 1 m find rates a 50-50 room with nothing shown still holds a sitting person with 47 %, lying 49 % (simulated); no 20 m count. Passes when officers do not call a silent room empty.
+Source named: docs/debate/agents/TEAM.md; docs/debate/agents/heron/reading_sheet.md
+
+## P10.8.3
+Problem: 1.6 GB of disk free
+Answer (solved): Raw scans are copied to Google Drive, the route the owner chose on 23 Dec; nothing of the owner's is deleted without a yes. The laptop had 1.0 GB free at 11:03 on 23 Dec, under the 1.2 GB floor (df).
+Source named: docs/debate/NIGHT.md; df
+
+## P5.8.18
+Problem: Chance of its type
+Answer (solved): Decided by us as a default the owner can change: show a type chance only for types that pass a held-out test. Fridge 10 of 11 and small metal things 20 of 24 are from close up only, with faulty edges (simulated); from 20 m no furniture is shown.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/doors_and_furniture.md
+
+## P11.7.13
+Problem: Glasses or helmet display
+Answer (solved): Decided by us as a default the owner can change: no helmet view in version one. Neither page has been tried on a helmet display, and no such display was opened or bought.
+Source named: app/live.html; app/villa.html
+
+## P5.5.7
+Problem: Router signal that changes
+Answer (solved): Decided by us as a default the owner can change: No: no use of phones, routers, microphones or lasers aimed at the home in version one. Reason: privacy law risk and not needed for the radar picture. What is known: two Wi-Fi devices placed by the authors on the two sides of a doorway can tell when a person walks through it; doing this from outside with a house's own Wi-Fi was not tried.
+Source named: docs/debate/mass/hex_sort.txt; https://arxiv.org/abs/2503.20331

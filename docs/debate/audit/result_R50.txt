@@ -1,0 +1,22 @@
+P5.10.14 | RIGHT | read villa_gen.py CATALOGUE and placement: fixed sizes, only positions drawn at random | -
+P4.11.14 | NOT ANSWERED | checked DECISIONS q2 and the owner quote in NIGHT.md: text says no drawing is used, not what the last 4 % needs | say what closes the last 4 % (or that nobody knows: 99 % not reached) and keep the drawing note as a side remark
+P3.10.14 | NOT ANSWERED | read people.md 3.6, hardware.md Law and bands, NIGHT.md: nothing in the answer about drones sharing a map; the sway pass it cites is for a pole, not a drone | answer map sharing (position and timing between two drones, not built or tested); drop the pole result
+P3.10.7 | RIGHT | README line 83 gives the fixed walk (10 cm stops, whole width); no chooser found in lynx results or raven_places.py | -
+P1.2.2 | RIGHT | reran fox_batch.py all: 0.38 of 478, 0.00 of 241, 0.00 of 47 | -
+P11.9.15 | WRONG | grep G_buy_list: no word on spares; the quoted line "Don't buy, publish..." says nothing about spares, yet is given as "Said where" for an "Answered" (hex_sort marks it as the owner's) | write "Decided by us: no spares budgeted; owner can change" and drop the quote
+P5.5.15 | WRONG | read things/answer.md (named source): item 6 says habits MAY rank two readings, the row says neither draw nor rank; the reason (draw only what radar found) does not cover ranking; the text still ends in the open "yes or no?" question and a garbled swing sentence | settle one way, name the disagreement with things/answer.md, delete the leftover question
+P11.9.18 | RIGHT | checked hardware.md prices: 1645+446+176 = 2267; 3 x 402.45 = 1207; 127 for two antennas | -
+P7.2.18 | WRONG | grep prompt-99.md: the quote "for the drawing no need" is not there (it is in NIGHT.md 06:50); the paper (pdftotext) only mentions standard government villa layouts, no share | name NIGHT.md as source; say reuse of a plan from an earlier radar scan of a twin villa was not considered
+P10.4.4 | RIGHT | read crow_batch.py and batch_out.txt: 0.18, 0.40, 0.00, 0.24, mean 0.20, 0.06 to 0.34 | -
+P6.8.13 | TOO STRONG | hex_sort and people.md read: "the live picture just shows what moves" is not built (live.html is a mock-up) and movers are not shown reliably from 20 m (README: quiet picture does not mean empty); DECISIONS q7 still offers the owner a "listen now" button | write "no prompt by default; the screen cannot yet show who moves"; point to open question 7
+P8.9.1 | RIGHT | LEVERS.md and NIGHT.md 07:08-07:41; 4 x (248+120) s = 24.5 min | add that the 2 min is for the 316 places of the two-man plan only
+P7.7.6 | RIGHT | C_layout sec. 39 says no public UAE villa plan set found, file dated 2026-12-11; prompt-99 line 4 read | -
+P1.9.9 | WRONG | TEAM.md (named) has no 30 s, 480 s or 6 dB; hardware.md says a wall walk takes 12 to 16 minutes a side, not 2 minutes held still | say 2 min held still is for people listening only, walls need 12-16 min a side; fix the source
+P7.1.7 | RIGHT | read F_product sec. 69-70: nothing on shared wet-room walls, so "unsourced" holds | -
+P11.8.6 | NOT ANSWERED | reran heron_far_rows.py: 18.75, 40.9-51.7, 59.6 m all match; but this is echo folding, and 4 MHz still records the neighbour at true range: privacy not addressed | add what is cropped, stored and shown of the neighbour (DECISIONS q14, not built)
+P3.5.7 | RIGHT | holes.md and holes_aim_runs.txt: 0.85, 0.92, 0.27/0.23, 0.26/0.21, 0.35/0.21, 0.30/0.23 all match | optional: the .003 filling setting gives 0.31 wrong west
+P4.5.18 | NOT ANSWERED | read crane/batch.txt: numbers match, but they are the pass-mark test on street faces and say nothing about a missing side; "the third on G502 was..." is garbled | answer what happens when one side cannot be scanned
+P7.1.3 | WRONG | rules_stats.txt: 0.25, 1.61, 4.53 m are the 5th, 50th, 95th percentiles, not three spacings; F_product sec. 70 gives majlis 4.6 x 4.7 to 5.8 x 5.9 m, so 4-6 m spans ARE in a source | "a search summary gives majlis 4.6 to 5.9 m; our villas' parallel walls are 1.6 m apart in the middle, 4.5 m at the 95th percentile"
+P4.4.1 | RIGHT | crane/batch.txt: 0.18/0.24, face not heard, 0.24/0.25 | -
+P7.7.4 | RIGHT | fetched arXiv 2610.22120, pdftotext: diffusion on outdoor building footprints, mean F1 0.663 | -
+P3.10.10 | NOT ANSWERED | far.out and far_people_12dbi.txt numbers match; but only standing people at 2, 8, 16 min; nothing on walls, the main output, which hardware.md puts at 12-16 min a side | state what fits in 5, 10, 20 minutes for walls too (by hardware.md not even one side in 10 min)

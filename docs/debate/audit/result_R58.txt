@@ -1,0 +1,16 @@
+P3.3.15 | RIGHT | read claude_field_shake.py, its rows and README; counted 19 of 20 at 100 mm (one front try shows 0.24); west 0.34-0.39 / 0.15-0.26 match | -
+P2.9.5 | RIGHT | reran raven_far.py: -24, +7, -5, -11, -16; needs 34 and 8 check by subtraction; typed-in gate and assumptions are named | -
+P1.9.9 | RIGHT | hex_sort line 2, hardware.md line 108 (12-16 min, 3 s assumed); 10 log 4 = 6 dB; decision marked as ours | -
+P5.11.11 | RIGHT | hex_sort line 70, things items, prompt-99 definitions; marked as our decision and the share as not built | -
+P1.6.15 | NOT ANSWERED | sum 3.0 - 1.5 = 1.5 dB holds, npz rows are 2.3/2.8 m; but loss against clutter and for height, which the row itself calls open, is the rest of the question; the 2 dB line (fox.txt) was set for gain at inner walls | mark open (or test), or use the stored-scan comparison in crane/wallrules.md and say what it covers
+P2.9.14 | NOT ANSWERED | hex_sort line 8, make_items line 63, prompt-99 line 68: no price for the foam or a screen, so price per method is not given; "ask no price" is our choice (the quoted line only forbids buying) and the row never says we decided | write "Decided by us" and give a foam price or say price unknown, problem open
+P7.8.10 | RIGHT | prompt-99 line 66 does allow marked guesses; a room graph from partial walls would need guessed closures; marked as our choice | -
+P7.8.14 | NOT ANSWERED | read e5_fit.py head and C_layout lines 24, 184: a gradient fits walls to measured echoes and adds no guessed walls, so the stated reason does not fit; the 5 cm result is close-range and not a gradient | give the real reason (not tried; phase loss has no slope beyond half a wavelength, modelled) or leave open
+P4.2.14 | RIGHT | every count matches lynx/rows_runs.txt, including the front ground reversal and filled openings | -
+P7.8.16 | RIGHT | prompt-99 line 66; a solver that closes rooms would add walls the radar did not see; marked as our choice | -
+P5.5.8 | RIGHT | hex_sort line 54, things/answer.md item 6, 0.113 / 0.864 in doors_and_furniture.md | -
+P4.5.5 | RIGHT | over.txt: agree 4.5/4.0/0.0 m, union 19.1/16.5/14.3 m; at 8 dB lower (6.0/5.5/0.0) the conclusion still holds | -
+P7.8.19 | NOT ANSWERED | 0.21/0.23 (far_rules), 0.24 (unseen G501 file, not named in this row), 0.25 (G505) hold; but only measured walls are judged, not which parts can be frozen (outline, windows, stair: mass/bee.txt) | say which parts may be frozen or that it is untested; add the G501 file to sources
+P4.7.20 | NOT ANSWERED | over.txt upstairs 0.32/0.25/0.46 matches, but the row itself says not written down before the scans, so "no valid test yet" still stands; the frozen-rule front results on unseen houses (fox/batch_out: upstairs 0.10, 0.00, 0.14) are left out | answer with the blind unseen-house upstairs numbers, or leave open
+P3.9.13 | RIGHT | wolf/far.out 0.10 with wall, 0.51 without at 2 min; hardware.md 12-16 min and 35-place bar | -
+P1.10.16 | WRONG | there_and_back gives 0.48/0.20 and 0.56/0.36 and batch_out 0.28/0.00/0.31, but they are not the best from 20 m: crane/over.txt G502 union ground 0.76 (back alone 0.56, wrong 0.13 both floors), and there_and_back itself has west ground 0.62 | drop "Best" or give 0.76 (two faces, over the garden wall, house seen); the "not shown possible" verdict stands

@@ -1,0 +1,3 @@
+P11.9.15 | WRONG | grep G_buy_list: no word on spares; the quoted line "Don't buy, publish..." says nothing about spares, yet is given as "Said where" for an "Answered" (hex_sort marks it as the owner's) | write "Decided by us: no spares budgeted; owner can change" and drop the quote
+P11.10.20 | NOT ANSWERED | NIGHT.md 07:18-07:23: 0.18, 0.00, 0.24 | the answer never says what we do that the others do not, or compares with any of them
+P11.8.6 | NOT ANSWERED | reran heron_far_rows.py: 18.75, 40.9-51.7, 59.6 m all match; but this is echo folding, and 4 MHz still records the neighbour at true range: privacy not addressed | add what is cropped, stored and shown of the neighbour (DECISIONS q14, not built)

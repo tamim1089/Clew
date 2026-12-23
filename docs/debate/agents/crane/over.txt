@@ -1,0 +1,35 @@
+== G501: face street -0.5 dB, back -0.7 dB; garden gap 3.11 and 3.04 m; wall type solid/solid
+   street alone  shown 0.15 of 41.0 m, wrong 0.48 of 12.8 m, moved 1 m 0.02 | ground 0.18 of 19.1 m, upstairs 0.12 of 21.9 m
+   back alone    shown 0.21 of 41.0 m, wrong 0.24 of 10.4 m, moved 1 m 0.03 | ground 0.21 of 19.1 m, upstairs 0.21 of 21.9 m
+   UNION         shown 0.32 of 41.0 m, wrong 0.38 of 19.1 m, moved 1 m 0.05 | ground 0.31 of 19.1 m, upstairs 0.32 of 21.9 m
+   walls only one side shows: street adds 4.3 m over back, back adds 7.1 m over street
+   mirrored label on the back file: union shown 0.37 of 41.0 m, wrong 0.36 of 20.7 m, moved 1 m 0.09 | g
+   agreeing pieces, limit 0 dB lower: 4.5 m (1.6 m on no wall); back moved -2,-1,1,2 m: [0.0, 1.7, 0.0, 0.4] m; back mirrored 2.9 m; depth difference on true walls: middle 0.03 m, over 0.2 m in 0.07
+   agreeing pieces, limit 8 dB lower: 6.0 m (2.2 m on no wall); back moved -2,-1,1,2 m: [0.3, 3.3, 0.0, 1.4] m; back mirrored 7.0 m; depth difference on true walls: middle 0.03 m, over 0.2 m in 0.05
+   street: face has 1 doors, 6 windows; wrong lines 6.2 m, 0.92 of them in lanes of a face opening (0.68 of all lanes); signed depth error +0.05 m
+   back: face has 0 doors, 5 windows; wrong lines 2.5 m, 0.76 of them in lanes of a face opening (0.39 of all lanes); signed depth error +0.05 m
+== G502: face street +2.0 dB, back +1.7 dB; garden gap 1.82 and 3.54 m; wall type hollow/hollow
+   street alone  shown 0.32 of 23.7 m, wrong 0.16 of 9.2 m, moved 1 m 0.00 | ground 0.47 of 14.5 m, upstairs 0.10 of 10.1 m
+   back alone    shown 0.43 of 23.7 m, wrong 0.13 of 11.2 m, moved 1 m 0.00 | ground 0.56 of 14.5 m, upstairs 0.20 of 10.1 m
+   UNION         shown 0.57 of 23.7 m, wrong 0.18 of 16.5 m, moved 1 m 0.00 | ground 0.76 of 14.5 m, upstairs 0.25 of 10.1 m
+   walls only one side shows: street adds 3.3 m over back, back adds 5.7 m over street
+   mirrored label on the back file: union shown 0.57 of 23.7 m, wrong 0.18 of 17.3 m, moved 1 m 0.00 | g
+   agreeing pieces, limit 0 dB lower: 4.0 m (0.0 m on no wall); back moved -2,-1,1,2 m: [0.0, 0.0, 0.0, 0.0] m; back mirrored 3.2 m; depth difference on true walls: middle 0.06 m, over 0.2 m in 0.00
+   agreeing pieces, limit 8 dB lower: 5.5 m (0.0 m on no wall); back moved -2,-1,1,2 m: [0.0, 2.8, 1.1, 0.0] m; back mirrored 4.1 m; depth difference on true walls: middle 0.06 m, over 0.2 m in 0.13
+   street: face has 1 doors, 4 windows; wrong lines 1.5 m, 0.93 of them in lanes of a face opening (0.60 of all lanes); signed depth error +0.03 m
+   back: face has 0 doors, 5 windows; wrong lines 1.5 m, 0.00 of them in lanes of a face opening (0.24 of all lanes); signed depth error -0.03 m
+== G504: face street +0.2 dB, back -0.2 dB; garden gap 3.70 and 2.03 m; wall type hollow/solid
+   street alone  shown 0.00 of 37.4 m, wrong 0.00 of 0.0 m, moved 1 m 0.00 | ground 0.00 of 24.5 m, upstairs 0.00 of 12.9 m
+   back alone    shown 0.26 of 37.4 m, wrong 0.23 of 14.3 m, moved 1 m 0.00 | ground 0.16 of 24.5 m, upstairs 0.46 of 12.9 m
+   UNION         shown 0.26 of 37.4 m, wrong 0.23 of 14.3 m, moved 1 m 0.00 | ground 0.16 of 24.5 m, upstairs 0.46 of 12.9 m
+   walls only one side shows: street adds 0.0 m over back, back adds 9.7 m over street
+   mirrored label on the back file: union shown 0.02 of 37.4 m, wrong 0.94 of 14.4 m, moved 1 m 0.00 | g
+   agreeing pieces, limit 0 dB lower: 0.0 m (0.0 m on no wall); back moved -2,-1,1,2 m: [0.0, 0.0, 0.0, 0.0] m; back mirrored 0.0 m; depth difference on true walls: middle 0.00 m, over 0.2 m in 0.00
+   agreeing pieces, limit 8 dB lower: 0.0 m (0.0 m on no wall); back moved -2,-1,1,2 m: [0.0, 0.0, 0.0, 1.0] m; back mirrored 0.8 m; depth difference on true walls: middle 0.00 m, over 0.2 m in 0.00
+   street: face has 1 doors, 5 windows; wrong lines 0.0 m, 0.00 of them in lanes of a face opening (0.52 of all lanes); signed depth error +0.00 m
+   back: face has 1 doors, 5 windows; wrong lines 3.3 m, 0.24 of them in lanes of a face opening (0.51 of all lanes); signed depth error +0.06 m
+ALL THREE street alone  shown 0.134, wrong 0.350
+ALL THREE back alone    shown 0.280, wrong 0.203
+ALL THREE UNION         shown 0.355, wrong 0.271
+== G503 street over the wall: face -1.8 dB | shown 0.04 of 34.6 m, wrong 0.69 of 16.4 m, moved 1 m 0.00 | ground 0.00 of 14.4 m, upstairs 0.06 of 20.3 m
+== G505 street over the wall: face +0.4 dB | shown 0.18 of 31.2 m, wrong 0.30 of 8.1 m, moved 1 m 0.04 | ground 0.31 of 18.5 m, upstairs 0.00 of 12.7 m

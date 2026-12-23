@@ -1,0 +1,61 @@
+# Sheet R51: 12 rows
+
+## P3.10.8
+Problem: Choice made by the officer
+Answer (solved): Decided by us as a default the owner can change: Yes, he can overrule, and the screen recounts the rest (not built: sim/lab/lynx_places.py only picks places). Reason: the officer is responsible for his position.
+Source named: docs/debate/mass/hex_sort.txt; evidence: sim/lab/lynx_places.py
+
+## P9.5.17
+Problem: Power use at the meter
+Answer (solved): Radar only in version one, so meter data is not put on the picture; police use of it elsewhere is their own procedure. The 90 % occupancy figure could not be opened again and is not quoted.
+Source named: docs/debate/mass/hex_sort.txt; https://escholarship.org/content/qt6rf7x5x9/qt6rf7x5x9.pdf
+
+## P5.1.12
+Problem: Front door
+Answer (solved): Decided by us as a default the owner can change: The front door is not drawn as a radar finding; an officer notes it by eye once someone is at the gate or above the wall. Reason: it is behind a 2 m garden wall, so from 20 m on the ground it cannot be seen. Eye against radar on the door was not tested.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/mole/mole_things.txt
+
+## P3.9.19
+Problem: Spare units
+Answer (solved): Decided by us as a default the owner can change: One spare set per team and half a day of training (targets, not tested or priced). Reason: our guess, no source. No spares are budgeted now (as for P11.9.15), so this is what to ask for when the first set is ordered.
+Source named: docs/debate/mass/hex_sort.txt
+
+## P10.7.4
+Problem: Units left
+Answer (solved): 135.18 Colab units were left at 03:43 on 23 Dec (usage page). Read the balance again when the next card job starts and stop the card when the queue ends.
+Source named: docs/debate/NIGHT.md
+
+## P4.7.15
+Problem: Pole or drone height
+Answer (solved): 20 m: plan for poles and drones, nothing flies before a written permit (question 15, who asks the radio office). The wall radar rule ends near 1 m from the wall and bars aircraft (FAR.md, TDRA text, not reread).
+Source named: docs/debate/DECISIONS_FOR_HEX.md; docs/debate/agents/FAR.md
+
+## P11.4.20
+Problem: Time left
+Answer (solved): Decided by us as a default the owner can change: show the seconds left of a listen (not built). The reading sheet says this cannot be tested on it: there is no countdown, so a mock-up is needed first.
+Source named: docs/debate/agents/heron/reading_sheet.md
+
+## P1.10.18
+Problem: What must be placed or sensed inside to reach 99 %
+Answer (solved): Decided by us as a default the owner can change: Nothing is placed inside; what that loses is reported as not reached. Reason: the set-up is outside the garden wall. What is known: 20 m: a person 5 m in from pole height, through the garden wall: -8 to +4 dB over noise at 1 microwatt (our drawn block 25 dB two ways, or 6.7 dB one way; block not settled); 36 to 48 dB echo over noise at best at 25 mW (the same plus 44 dB of power; block not settled), not a detection (calculated).
+Source named: docs/debate/mass/hex_sort.txt; sim/lab/otter_far_rows.py and sim/lab/lynx_recheck_otter.py (docs/debate/agents/otter/otter_far_rows_out.txt)
+
+## P7.7.9
+Problem: Keeping several answers
+Answer (ruled out): 20 m: a vote over 1200 echo-weighted plans drew 3.5, 0.0, 0.0 m right of 10 m on G501, G502, G504 (simulated, street side). At half radar weight it drew 4.5, 5.5, 8.0 m, but that weight was picked by looking at the truth.
+Source named: sim/lab/bee_vote20.py; docs/debate/agents/bee/vote20.txt
+
+## P11.6.1
+Problem: Missing person
+Answer (solved): Decided by us as a default the owner can change: a room with nothing shown is labelled "may still hold someone" (not built). Misses at 1 m: standing 33 %, sitting 89 %, lying 97 % (simulated); nothing counted at 20 m. Test on people: after 10 s the officer says an empty room may still hold someone.
+Source named: docs/debate/agents/TEAM.md; docs/debate/agents/heron/reading_sheet.md
+
+## P3.4.9
+Problem: Markers stuck to the wall
+Answer (solved): Decided by us as a default the owner can change: No stickers or laser dots on the house. Reason: a sticker needs someone to cross the garden wall; a laser dot can be shone from outside but can be seen on the house and give the team away (our judgement, not tested).
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/FAR.md
+
+## P3.3.12
+Problem: Random walk against straight walk
+Answer (solved): 20 m, average-over-places removal (the only method the wobble was run with): an unknown 3 mm changes nothing; 30 mm leaves the west copy at -35 dB against -42, west true length 13.4 and 12.4 m at 3 and 30 mm (12.9 still), front 7.0 and 9.5 (7.0). On the plain picture 20 to 30 mm errors raise west false lines from 3.8 up to 9.8 m (P3.4.18). Simulated, G502 only.
+Source named: sim/lab/raven_p1.py; docs/debate/agents/raven/p1_out.txt

@@ -1,0 +1,81 @@
+# Sheet R57: 16 rows
+
+## P4.5.1
+Problem: West and east for one direction of walls
+Answer (solved): Joining street and back adds walls: union shown/wrong G501 0.32/0.38 (street alone 0.15), G502 0.57/0.18 (0.32), G504 0.26/0.23 (0.00). Without free ground on a second side that side is drawn as not seen (simulated, antennas over the garden wall, houses seen, not written down before the scans).
+Source named: docs/debate/agents/crane/over.txt
+
+## P7.2.20
+Problem: Villas split into flats
+Answer (ruled out): Ras Al Khaimah rules forbid splitting a villa into flats (one emirate, source); how often people do it anyway was not found. Our choice: this habit is not put on the picture.
+Source named: https://mun.rak.ae/wp-content/uploads/Final-Updated-Architectural-Regulation-English-22.05.2026.pdf , clause 6.16.1
+
+## P4.5.18
+Problem: Missing side
+Answer (ruled out): Street plus back still fails on two of three: G501 0.32 shown with 0.38 wrong, G504 0.26 with 0.23; only G502, the house the limit was set on, passes at 0.57 and 0.18 (simulated, antennas over the garden wall, houses seen, not written down before the scans).
+Source named: docs/debate/agents/crane/over.txt
+
+## P8.9.6
+Problem: Interpolation between places
+Answer (ruled out): Filling in the raw echo between places 40 cm apart cannot work: echoes along the row need places 1.6 cm apart at 4.8 GHz (26 times closer); at most 35 degrees off the beam from 20 m, 2.7 cm (15 times). The fill tests also failed (calculated; simulated).
+Source named: evidence: sim/lab/seal_batch.py, docs/debate/agents/seal/batch_out.txt, docs/debate/agents/lynx/rows_runs.txt
+
+## P7.7.3
+Problem: Learned plan generator
+Answer (ruled out): Not built, our choice (the owner can change it): version one adds no plan-made or guessed walls; the plan file allows marked guesses. No learned plan generator is trained and we hold no set of UAE plans for one.
+Source named: docs/prompt-99.md (allows marked guesses)
+
+## P3.10.11
+Problem: Same places for people and walls
+Answer (solved): A wall stop lasts 0.5 s and a people stop 120 s, 240 times or 24 dB apart (calculated), so a wall stop is too short for people: people stops must be long ones. A unit can stay 120 s at some of its wall places.
+Source named: evidence: docs/debate/agents/lynx/batch_out.txt, README.md
+
+## P9.5.2
+Problem: Gamma backscatter
+Answer (solved): Gamma backscatter: IAEA rules allow human imaging for concealed objects, crime or national security only in exceptional circumstances (slides on GSR Part 3). Our default, the owner can change it: we do not use it.
+Source named: https://www.u-tokai.ac.jp/uploads/2025/04/2025_04_GSR-Part-3.pdf
+
+## P4.5.2
+Problem: Front and back for the other
+Answer (solved): Walls along the facades from street plus back: G502 0.57 shown with 0.18 wrong, above the 0.3 kill line; G501 0.32/0.38 and G504 0.26/0.23 are weaker. Walls in the other direction are not seen by either (simulated, antennas over the garden wall, houses seen, not written down before the scans).
+Source named: docs/debate/agents/crane/over.txt
+
+## P8.1.2
+Problem: Surface waves along walls
+Answer (ruled out): Creeping waves on a flat wall face: antennas 0 to 4 m apart, the part one mirror ray lacks is 49 to 60 dB under the wall echo at 1 and 3 m and 75 dB under it at the 20 m stand (2D line source, 20 and 25 cm concrete slab; calculated), far under the 20 dB line. Corners not tried.
+Source named: sim/lab/ant_fullwave.py; docs/debate/agents/ant/slabwave_output.txt; sim/lab/raven_slab20.py; docs/debate/agents/raven/slab20_out.txt
+
+## P4.5.4
+Problem: Wall seen from one side only
+Answer (solved): Keep one-sided lines: the back adds 7.1, 5.7 and 9.7 m of wall the street does not show on G501, G502, G504, and the street adds 4.3, 3.3 and 0.0 m over the back (simulated, antennas over the garden wall, houses seen, not written down before the scans).
+Source named: docs/debate/agents/crane/over.txt
+
+## P3.8.15
+Problem: Two of our own units disturbing each other
+Answer (solved): Another unit's tones, west and front (simulated, G502 only): fresh tones each reading move shown by 0.02 at most and wrong up to 0.25 west, nothing front. One tone lost at every stop: wrong unchanged (0.19 to 0.24). Two tones lost at every stop: wrong up to 0.63 west and 0.55 front.
+Source named: evidence: docs/debate/agents/lynx/batch_out.txt, sim/lab/lynx_batch.py
+
+## P11.8.6
+Problem: Privacy of neighbours
+Answer (solved): 20 m: our default, not built: crop everything outside the plot from the screen and saved picture. 4 MHz steps stop a neighbour folding into our house (8 MHz folds 40.9 to 51.7 m, calculated) but raw scans still record them at true range; keep those with the case only.
+Source named: sim/lab/heron_far_rows.py; docs/debate/DECISIONS_FOR_HEX.md question 14
+
+## P11.10.20
+Problem: What we do that none of them does
+Answer (ruled out): What we try that found products do not: a wall plan from two units 20 m out; theirs work from one spot held still (search of 11 Dec). It is not shown to work: on three unseen houses 0.18, 0.00, 0.24 of walls drawn from the street, mark 0.30 (simulated).
+Source named: docs/research/one-side/F_product.md; docs/debate/NIGHT.md
+
+## P1.10.17
+Problem: If not, what is the highest honest number
+Answer (solved): 20 m, inner walls, simulated, frozen rule: on three unseen house fronts it shows 18 % (G501, 24 % wrong), 0 % (G504) and 24 % (G505, 25 % wrong). On the practice house it was tuned on, the best front run is 42 % at 20 % wrong (41 % at 17 %). No higher number holds today.
+Source named: docs/debate/NIGHT.md (07:18, 07:21, 07:23); docs/debate/claude_unseen_G501_front.txt; docs/debate/claude_unseen_G504_front.txt; docs/debate/claude_unseen_G505_front.txt; docs/debate/claude_there_and_back.txt
+
+## P5.5.15
+Problem: Swing direction rules
+Answer (solved): Decided by us as a default the owner can change: Swing direction rules are not used, neither to draw nor to rank echoes (things/answer.md item 6 would let habits rank; we do not take it). Reason: the swing is not measured by the radar, and reading it as bedroom or bathroom is a US source, unmeasured in UAE villas.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/things/answer.md
+
+## P5.5.11
+Problem: Bathroom doors on corridors
+Answer (solved): Decided by us as a default the owner can change: The habit is not used in version one. Measured on floor plans: a small ground room opens off a hall in 27 of 28 (position not scored). Reason: the radar cannot tell which neighbour is the hall. things/answer.md item 6 proposes letting habits rank echoes; we do not take it.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/bee/plans_habits.md; docs/debate/agents/things/answer.md

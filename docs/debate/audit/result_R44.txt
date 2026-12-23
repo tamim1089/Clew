@@ -1,0 +1,23 @@
+P2.1.8 | WRONG | Read hex_sort, villa_hard.py, loaded G502 scene; side neighbours 4.15-5.85 m hold, but behind_garden is at -13.8 m and behind_house at -16.9 m from the facade, while 20 m outside our wall is -21.8 m (check.md not opened) | "20 m only from the street side" fails in the practice model: the house across the street stands there too (far scans removed it). Say no side gives 20 m in that model, or that the street must be assumed empty.
+P4.5.5 | NOT ANSWERED | Read hex_sort and far_bee.txt: far_bee has nothing on two facing sides; answer says "Yes" and then still asks "is there usually 20 m, yes or no?" | Keep open or ask hex; drop far_bee.txt as source; show an agreement test.
+P3.8.15 | WRONG | Read lynx_batch.py and batch_out: fresh-tone figures hold; one tone lost at every stop gives wrong 0.19-0.21, no worse than baseline; 0.63 needs two tones | Write "two tones lost at every stop: wrong up to 0.63 west, 0.55 front; one tone: no change in wrong".
+P6.12.5 | RIGHT | hex_sort pile b; people_v4_run.py draws the three postures with equal chance; stated as our default with the unknown police mix |
+P7.8.14 | WRONG | Opened e5_fit.py and e5_from_e10.py: E5 was derivative-free coordinate descent ("instead of gradients"), re-simulating 5 cm moves; no gradient through the tracer was run; C_layout says "our E5 found no usable slope" | Write "a 5 cm step search re-simulating with the tracer (not a gradient, old close-range set-up) found no usable slope"; gradient not tried.
+P4.9.1 | NOT ANSWERED | batch.txt: 0.18/0.00/0.24 against mark 0.30 hold; this confirms the hand rule fails elsewhere, so the problem is not ruled out | Mark open: rule does not carry and no replacement passes.
+P5.11.10 | RIGHT | hex_sort quotes prompt-99; the 99 %-of-pieces definition counts each piece once; sentence marked as not the owner's own |
+P9.10.24 | RIGHT | batch_out and crow_batch.py: 62/410=15 %, 12/312=4 %, 0, 0; 20 m front scans; 10 % line appears only in crow's item |
+P11.7.5 | RIGHT | Reran heron_batch.py: true rooms 5, closed 0 (front+west, outer box given), G502 only |
+P11.8.15 | RIGHT | Downloaded ISO 14117 preview: 120 mW dipole 15 cm, 385-3000 MHz, no test above 3 GHz; 25 mW+8 dBi = 158 mW EIRP against 197 mW | Optional: say other medical devices and our 3-4.8 GHz part are not covered by this test.
+P2.8.20 | TOO STRONG | batch_out figures and -47/-35 hold; raven_batch.py "strengths only" filter puts the measured phase back (exp(1j*angle(R))) before subtracting; copy level only, walls not scored | Say "patterns found from strengths, phase reused to subtract"; not evidence that keeping only strengths loses nothing.
+P7.7.8 | RIGHT | prompt-99 "drawn only from what the radar found"; bee_mapmatch files hold no facade-opening test, as stated |
+P1.10.17 | WRONG | NIGHT 07:18-07:23 and three unseen files match; claude_there_and_back.txt has front runs at 0.42 shown (0.20 wrong), above the "best front run 41 %" | Write "best 42 % at 20 % wrong (41 % at 17 %)".
+P9.10.11 | RIGHT | batch_out and code: four AUC pairs match, 35 habit houses, weight 1; not rerun (code reads G506-G508) |
+P4.10.7 | NOT ANSWERED | batch.txt and crane_batch.py: 2.8/11.8 and 2.6/10.6 hold; they are wrong lines left outside the blanked strips, which says nothing on how many lines sit at garden-wall depth or what blanking them costs | State lines at those depths with and without blanking, with the true wall lost (15 % G501).
+P1.6.15 | TOO STRONG | Own sum: 3.0-1.5 = 1.5 dB; pole rows 2.3 and 2.8 m in the npz; named source is a check.md, not opened; only the noise gain is bounded, while the problem is bits lost in general (clutter, height angle) | Say "against noise only; clutter and height use of phase open"; name another source.
+P7.2.7 | RIGHT | plans_habits.md: 16/19 guest toilet near majlis; prompt-99 sentence found |
+P2.7.14 | RIGHT | Checked geometry: garden wall is between radar and house, copy path ends face-to-radar from the front; raven paper.md gives only a one-line pointer |
+P6.1.16 | RIGHT | prompt-99 sentence and hex_sort line 71 match; attribution honest; FAR.md has nothing on smell or CO2 | Drop FAR.md as evidence.
+P6.10.15 | RIGHT | prompt-99 sentence and hex_sort line 78 match; attribution honest; people.md does not settle phone height | Drop people.md as evidence.
+P8.9.18 | RIGHT | LEVERS.md line 3: 248 s first house, 17-19 s a window, six at once, measured |
+P2.10.10 | RIGHT | p1_out and raven_p1.py; npz steps 4 MHz (fine) and 8 MHz (aim); 13.4/13.5, 1.9 false; marks 0.5 and 0.6 m each way (1.1 m in total) |
+P3.1.3 | RIGHT | mass BRIEF owner section and FAR.md ("about 20 m away") give the distance as his set-up |

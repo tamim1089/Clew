@@ -1,0 +1,41 @@
+SEED test (seed 42 against 43, standing person, 96 spot and place pairs): leftover at least 15 dB down in 0.30 of pairs (need 0.90), middle -7.2 dB, level differs 0.28 dB: STOP, quote nothing below
+floor 0 spot 0 scored, 5 s
+floor 0 spot 1 scored, 9 s
+floor 0 spot 2 scored, 13 s
+floor 0 spot 3 scored, 18 s
+floor 0 spot 4 scored, 22 s
+floor 0 spot 5 scored, 27 s
+floor 0 spot 6 scored, 31 s
+floor 0 spot 7 scored, 36 s
+floor 1 spot 0 scored, 40 s
+floor 1 spot 1 scored, 45 s
+floor 1 spot 2 scored, 49 s
+floor 1 spot 3 scored, 54 s
+floor 1 spot 4 scored, 58 s
+floor 1 spot 5 scored, 63 s
+floor 1 spot 6 scored, 67 s
+floor 1 spot 7 scored, 72 s
+
+SIMULATED, G501, one house, 20 m outside the garden wall, 2.4 GHz 25 mW, one body at a time, 8 spots a floor, threshold: 1 noise-only picture in 100 marks. Found = mark within 1.5 m on the right floor.
+FOUND  2.3/2.8 m | one unit 2 min     | standing 0.41 sitting 0.31 lying 0.00 child 0.25 cat 0.00 curtain 0.62 fan 0.03
+FLOOR  2.3/2.8 m | one unit 2 min     | ground 0.09 upstairs 0.39 | found people with the right floor the stronger 0.39
+WALLS  2.3/2.8 m | one unit 2 min     | people found by inner walls between: 0:0.48(48) 1:0.15(40) 2:0.04(24) 3:0.06(16)
+CAT    2.3/2.8 m | one unit 2 min     | strength line keeping 9 in 10 found adults passes 0.00 of cats
+FALSE  2.3/2.8 m | one unit 2 min     | share of one-body pictures with a mark farther than 1.5 m: people 0.30 curtain 0.62 fan 0.03
+FOUND  2.3/2.8 m | two opposite 8 min | standing 0.66 sitting 0.53 lying 0.00 child 0.56 cat 0.00 curtain 0.78 fan 0.12
+FLOOR  2.3/2.8 m | two opposite 8 min | ground 0.16 upstairs 0.72 | found people with the right floor the stronger 0.41
+WALLS  2.3/2.8 m | two opposite 8 min | people found by inner walls between: 0:0.50(48) 1:0.33(40) 2:0.54(24) 3:0.38(16)
+CAT    2.3/2.8 m | two opposite 8 min | strength line keeping 9 in 10 found adults passes 0.00 of cats
+FALSE  2.3/2.8 m | two opposite 8 min | share of one-body pictures with a mark farther than 1.5 m: people 0.53 curtain 0.84 fan 0.16
+FOUND  4.5/6.0 m | one unit 2 min     | standing 0.53 sitting 0.31 lying 0.00 child 0.31 cat 0.00 curtain 0.69 fan 0.09
+FLOOR  4.5/6.0 m | one unit 2 min     | ground 0.23 upstairs 0.34 | found people with the right floor the stronger 0.54
+WALLS  4.5/6.0 m | one unit 2 min     | people found by inner walls between: 0:0.46(48) 1:0.33(40) 2:0.08(24) 3:0.00(16)
+CAT    4.5/6.0 m | one unit 2 min     | strength line keeping 9 in 10 found adults passes 0.00 of cats
+FALSE  4.5/6.0 m | one unit 2 min     | share of one-body pictures with a mark farther than 1.5 m: people 0.38 curtain 0.75 fan 0.09
+FOUND  4.5/6.0 m | two opposite 8 min | standing 0.84 sitting 0.66 lying 0.00 child 0.75 cat 0.00 curtain 0.91 fan 0.31
+FLOOR  4.5/6.0 m | two opposite 8 min | ground 0.44 upstairs 0.69 | found people with the right floor the stronger 0.50
+WALLS  4.5/6.0 m | two opposite 8 min | people found by inner walls between: 0:0.62(48) 1:0.60(40) 2:0.50(24) 3:0.38(16)
+CAT    4.5/6.0 m | two opposite 8 min | strength line keeping 9 in 10 found adults passes 0.00 of cats
+FALSE  4.5/6.0 m | two opposite 8 min | share of one-body pictures with a mark farther than 1.5 m: people 0.75 curtain 1.00 fan 0.34
+SIDE   one unit, standing and sitting: side-on found 0.11 (46), facing or back 0.55 (82)
+SEED TEST FAILED: none of the lines above may be quoted

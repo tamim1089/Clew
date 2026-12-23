@@ -1,0 +1,12 @@
+P5.5.19 | RIGHT | prompt-99.md line 4 holds the quoted words; attribution is to the plan, not the owner | none
+P11.10.7 | RIGHT | heron/sources.md: Iceni Labs under "search summaries only (not opened)" | none
+P9.5.20 | NOT ANSWERED | opened TDRA text (WPR imaging, EN 302 066); safety near people is not addressed and the row says legality was not checked | keep open, or add exposure and lawfulness sources
+P11.1.16 | RIGHT | fetched PBS: more than 50 agencies, 6,000 dollars, Jan 2015 | none
+P11.4.15 | WRONG | live.html LIMIT people 5 s, walls and doors 60 s; row (about people last seen) says older than 60 s turns red | say a person turns red after 5 s, walls after 60 s
+P9.5.1 | RIGHT | pdftotext of the Tokai slides: concealed objects and criminal threats "only justified in exceptional circumstances" | none
+P11.7.19 | RIGHT | live.html has no zoom code, touch-action pan-y; villa.html uses OrbitControls, zoom on by default | none
+P11.6.17 | RIGHT | recomputed at 50-50: sitting 47 %, lying 49 % from TEAM.md counts (heron_screen.py) | optional: name heron_screen.py
+P10.8.3 | WRONG | rclone lsl: three tars, 2.45 GB, against data/ 8.5 GB (data/oneside 6.6 GB) plus results/neon 0.46 GB; "raw scans are copied" holds for part only (df now 0.9 GB free) | say which batches are on Drive and that the rest is only on the laptop
+P5.8.18 | TOO STRONG | doors_and_furniture.md 3.9: 10 of 11 and 20 of 24 are real pieces only; all boxes 5 of 9 and 12 of 24; file says do not judge on real pieces; 3.17 later fridge 12 of 23 | quote 5 of 9 and 12 of 24
+P11.7.13 | RIGHT | hex_sort row; no helmet view in either page's notes, row claims nothing tried or bought | none
+P5.5.7 | RIGHT | pdftotext of arXiv 2503.20331: Tx and Rx on opposite sides of the doorway | none

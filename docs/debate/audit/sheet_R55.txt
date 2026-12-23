@@ -1,0 +1,81 @@
+# Sheet R55: 16 rows
+
+## P7.2.18
+Problem: Compound villas in repeated types
+Answer (ruled out): Reusing a plan from a drawing is out (owner, 06:50 on 23 Dec: "for the drawing no need"). Reusing an earlier radar scan of a twin villa was not considered, and no share of repeated types was found.
+Source named: docs/debate/NIGHT.md; https://cogitatiopress.com/urbanplanning/article/download/7775/3670
+
+## P4.5.17
+Problem: Correlated errors between sides
+Answer (ruled out): Errors can repeat on both sides: of the agreeing line pieces 2.2 m on G501 lie on no wall (0.0 m on G502 and G504), so agreement does not prove a wall (simulated, antennas over the garden wall, houses seen, not written down before the scans).
+Source named: docs/debate/agents/crane/over.txt
+
+## P9.5.3
+Problem: X-ray backscatter
+Answer (solved): X-ray backscatter: IAEA rules allow human imaging for concealed objects or criminal threats only in exceptional circumstances (slides on GSR Part 3). Our default, the owner can change it: we do not use it.
+Source named: https://www.u-tokai.ac.jp/uploads/2025/04/2025_04_GSR-Part-3.pdf
+
+## P1.2.8
+Problem: Walls broken by many doorways
+Answer (solved): 20 m: the picture does not separate a doorway from wall: 0.31 of 183 places in inner doorways (about three quarters shut, 4 of 18 have no leaf) are marked against 0.23 of 766 solid places (street side of G501, G502, G504, G505, frozen rule, simulated).
+Source named: sim/lab/fox_batch.py, docs/debate/agents/fox/batch_out.txt
+
+## P1.8.19
+Problem: Whether other villas have such a deaf side
+Answer (solved): 20 m: from the street one face in four houses was not heard: G504 draws 0.00 of its ground wall places, G501, G502, G505 0.28, 0.48, 0.31 (frozen rule, simulated, antennas not above the garden wall). Deaf sides elsewhere are untested.
+Source named: sim/lab/fox_batch.py, docs/debate/agents/fox/batch_out.txt
+
+## P6.8.9
+Problem: Step length
+Answer (ruled out): Step length cannot be read at our 4 looks a second: the limb lines are at 16 to 21 Hz and the looks show up to 2 Hz (calculated).
+Source named: evidence: sim/lab/wolf_batch.py, docs/debate/agents/wolf/batch_out.txt
+
+## P4.11.20
+Problem: Whether 99 % is the right target for every wall
+Answer (solved): Answered: 99 % stays the target for every wall; marks below it are reported as not reached. What is known: at 1 m the best was 0.76 at 20 % wrong on one practice house with the true plan choosing the limit; from 20 m about 0.41 at 0.17 wrong on the same, tuned house (simulated). Said where: docs/prompt-99.md (not their own sentence).
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/DECISIONS.md; docs/debate/claude_there_and_back.txt
+
+## P7.8.13
+Problem: Scene as a program
+Answer (ruled out): Not written, our choice, and untested: no program that describes a scene is built. 29 of 29 read plans have right angles only, so a rectangle fit to found lines could be tried later.
+Source named: docs/debate/agents/bee/plans.csv; docs/debate/agents/bee/plans_habits.md
+
+## P2.4.5
+Problem: Ground only, seen under a slant
+Answer (solved): 20 m: ground between the radar and the face is at most 22.0 m away from a 2.8 m antenna against 21.8 m for the face, so its direct echo reads no more than 0.2 m behind the face, where nothing is drawn (calculated, flat ground, G502 front). Folding at 8 MHz steps changed about 0.3 m of 16.5 m of lines on the west trace (0.2 m added, 0.1 m lost) (simulated).
+Source named: sqrt(21.82^2 + 2.8^2) - 21.82 = 0.18 m; sim/lab/crane_far_v4.py (1.2 m blank); sim/lab/otter_more.py (docs/debate/agents/otter/more_out.txt)
+
+## P4.5.15
+Problem: Corner of the house seen from both
+Answer (solved): Walls both sides hear get nearly the same depth: middle difference 0.03 m on G501 and 0.06 m on G502; over 0.2 m in 0.05 to 0.13 of agreeing places (limit 8 dB lower). G504 has none agreeing (simulated, antennas over the garden wall, houses seen, not written down before the scans).
+Source named: docs/debate/agents/crane/over.txt
+
+## P7.7.5
+Problem: Real plan data sets from other countries
+Answer (ruled out): Not built, our choice (the owner can change it): version one adds no plan-made or guessed walls; the plan file allows marked guesses. No plan data set from another country is used to learn habits.
+Source named: docs/prompt-99.md (allows marked guesses)
+
+## P2.1.8
+Problem: Neighbour house front
+Answer (solved): Answered: no, a neighbour house front cannot be counted on. In the G502 practice scene neighbours stand 4.2 to 5.9 m from three sides, and the house across the street is 13.8 to 16.9 m from our face, nearer than the 21.8 m stand (the far scans removed it). So no side gives 20 m in that model unless the street house is assumed away.
+Source named: sim/villa_hard.py; docs/debate/mass/hex_sort.txt
+
+## P6.11.16
+Problem: Ask the building: water and power use
+Answer (solved): Decided by us as a default the owner can change: water and power use of the house is not asked for and not put on the picture; police use of it elsewhere is their own procedure.
+Source named: docs/debate/mass/hex_sort.txt
+
+## P7.8.5
+Problem: Both floors
+Answer (ruled out): 20 m: upstairs shown is 0.01, 0.00 and 0.14 on unseen G501, G504, G505 (simulated, frozen rule, street side): too little to join two floors with.
+Source named: docs/debate/claude_unseen_G501_front.txt; docs/debate/claude_unseen_G504_front.txt; docs/debate/claude_unseen_G505_front.txt
+
+## P1.6.17
+Problem: Bits lost by scoring only the peaks
+Answer (solved): 20 m: on G502, one house, taking only peaks lost about 12 % of true wall places: a peak lies within 0.2 m of 88 % on the west and 89 % on the front (simulated). Peaks are so dense (97 and 91 % for walls moved 2.5 m) that they alone do not tell wall from no wall.
+Source named: sim/lab/fox_now.py and fox_far_three.py
+
+## P4.9.16
+Problem: Overfit to one house style
+Answer (ruled out): Antennas over the garden wall do not cure it on the street side: shown/wrong G501 0.15/0.48, G502 0.32/0.16, G503 0.04/0.69, G504 nothing, G505 0.18/0.30 (simulated, antennas over the garden wall, houses seen, not written down before the scans).
+Source named: docs/debate/agents/crane/over.txt

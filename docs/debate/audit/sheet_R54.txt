@@ -1,0 +1,61 @@
+# Sheet R54: 12 rows
+
+## P6.12.4
+Problem: People per house
+Answer (solved): Decided by us as a default the owner can change: new test houses will hold 0 to 15 people, mostly 3 per floor, with some at 1, 6 and 15 (not built). Today the villa generator puts 5 in a house and the people run draws 3.
+Source named: docs/debate/mass/hex_sort.txt; sim/villa_gen.py; sim/lab/people_v4_run.py
+
+## P11.9.20
+Problem: Price of training
+Answer (solved): The 2012 survey lists training as included with the commercial units (source). Ours is not priced; half a day per team is our target, not tried.
+Source named: https://www.ojp.gov/pdffiles1/nij/nlectc/240729.pdf
+
+## P5.8.6
+Problem: Type
+Answer (solved): Decided by us as a default the owner can change: boxes without names until a type passes a held-out test. Names were right for 30 of 184 pieces, from close up only, with faulty edges (simulated); from 20 m no furniture is shown.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/doors_and_furniture.md
+
+## P10.10.10
+Problem: Change roles each round
+Answer (solved): Roles already swap: for every second problem Claude explores and Gemini examines.
+Source named: /home/hex/ai-bridge/CLEW.md
+
+## P3.10.9
+Problem: Choice shown as one arrow
+Answer (solved): Decided by us as a default the owner can change: Yes: one arrow and metres to the next spot (not built). Reason: our guess that this is easy to follow on a handheld; no source, not tested.
+Source named: docs/debate/mass/hex_sort.txt
+
+## P11.6.16
+Problem: Guess taken as a fact
+Answer (solved): Decided by us as a default the owner can change: unproven walls dashed, unseen stretches hatched (app/live.html does both). Guessed walls at 30 % opacity are in app/villa.html. The reading sheet (live.html) passes only if every reader tells measured from guessed or unseen; not run.
+Source named: docs/debate/agents/heron/reading_sheet.md; app/villa.html
+
+## P3.2.19
+Problem: Reach over the wall without being seen
+Answer (solved): Decided by us as a default the owner can change: Accept that he may be seen; the screen says nothing about concealment. Reason: commander's judgement; nothing about being seen was measured or simulated.
+Source named: docs/debate/mass/hex_sort.txt
+
+## P11.7.18
+Problem: Turn by finger
+Answer (solved): Decided by us as a default the owner can change: keep turn by finger and check it on a phone. The officer screen (app/live.html) has drag turn only, no zoom or reset (not built); app/villa.html has them, untried.
+Source named: app/live.html; app/villa.html
+
+## P7.3.13
+Problem: Curtains and light at night
+Answer (solved): Radar only in version one; lit windows are not put on the picture. That lights can show which room is in use is general knowledge with no source; police use of it is their own procedure.
+Source named: docs/debate/mass/hex_sort.txt
+
+## P11.6.8
+Problem: Wall that isn't there
+Answer (solved): Decided by us as a default the owner can change: unproven walls dashed, unseen stretches hatched. Built: app/live.html draws once-seen walls dashed and unknown areas hatched (app/villa.html too). Not yet tried on readers; in the best simulated case about 1 wall mark in 5 is wrong.
+Source named: app/live.html; app/villa.html; docs/debate/agents/heron/reading_sheet.md
+
+## P10.8.20
+Problem: Backup outside the laptop
+Answer (solved): Code is on GitHub. Three tar files of scans, about 2.5 GB, went to Google Drive (Clew_raw_scans) 06:53 to 07:11 on 23 Dec, the route the owner chose. Whether they cover all of data/ (8.5 GB) and results/neon was not checked; later scans are not in them.
+Source named: rclone lsl gdrive:Clew_raw_scans; docs/debate/NIGHT.md
+
+## P11.6.10
+Problem: Door that isn't there
+Answer (solved): Decided by us as a default the owner can change: draw no door marks until they pass a held-out score. The 23 to 33 of 100 real marks is from close range; doors cannot be read from 20 m and app/live.html draws none.
+Source named: results/neon/signal_doors_log.md; app/live.html

@@ -1,0 +1,5 @@
+P1.6.20 | ruled out | Agreement between facing sides was scored (simulated, G501, G502, G504): 0.08, 0.23, 0.00 shown and 0.30, 0.00, none wrong, so it is no proof on its own. | docs/debate/agents/crane/over.txt
+P11.1.2 | solved | A second unit on the facing side adds walls more than it confirms them: union 0.32, 0.57, 0.26 shown with 0.38, 0.18, 0.23 wrong on G501, G502, G504 (simulated, seen houses, over the garden wall). | docs/debate/agents/crane/over.txt
+P2.5.16 | solved | The both-sides-agree check now has a 20 m number: 4.5, 4.0 and 0.0 m of line agree at the frozen limit on G501, G502, G504, against 19.1, 16.5 and 14.3 m in the union (simulated, seen houses). | docs/debate/agents/crane/over.txt
+P9.10.8 | ruled out | Confirming a wall from opposite sides failed at 20 m on three houses: 0.08, 0.23, 0.00 shown (limit 8 dB lower), none reaching 0.30 (simulated, seen houses, over the garden wall). | docs/debate/NIGHT.md
+P2.8.18 | solved | Opposite sides joined at 20 m (street and back, simulated, seen houses): union shown/wrong G501 0.32/0.38, G502 0.57/0.18, G504 0.26/0.23. East and west were not scanned over the wall. | docs/debate/agents/crane/over.txt

@@ -1,0 +1,81 @@
+# Sheet R58: 16 rows
+
+## P3.3.15
+Problem: Path that keeps the outer wall echo constant
+Answer (solved): 20 m: the path is the plain walk at a fixed stand-off along the flat front or side, with every sweep lined up on the house face echo. With stops 10 cm off and pole sway 45 mm, 19 of 20 tries keep the score: west 0.34 to 0.39 shown, 0.15 to 0.26 wrong (simulated, G502 only, sweep in half a second).
+Source named: README.md; docs/debate/claude_field_shake_rows.txt
+
+## P2.9.5
+Problem: Removal per source, ranked by harm
+Answer (solved): 20 m, removal needed (not achieved) to reach a person at -24 dB against the face: metal gate +10 (typed in, not computed) needs 34 dB, AC face +7, water tank -5, car -11, tree -16 needs 8 (calculated; face assumed at -10 dB, no garden wall in the line). The garden-wall copy is not in this ranking.
+Source named: sim/lab/raven_far.py
+
+## P1.9.9
+Problem: Time an officer can stay
+Answer (solved): Decided by us as a default the owner can change: 2 minutes held still per side is for listening for people only, and report what 30 s gives; 120 to 480 s adds only 6 dB (calculated). Walls are not covered by this: a wall walk at 10 cm stops takes 12 to 16 minutes a side (3 s a stop, assumed).
+Source named: docs/debate/mass/hex_sort.txt; docs/hardware.md (line 108)
+
+## P5.11.11
+Problem: Hidden objects left out or not
+Answer (solved): Decided by us, the owner can change it: hidden pieces (behind metal, table tops) stay in the count as misses, and the hidden share is to be printed beside the score (not built).
+Source named: docs/debate/mass/hex_sort.txt
+
+## P1.6.15
+Problem: Bits lost by keeping only the strength
+Answer (ruled out): 20 m: with the two pole rows (2.3 and 2.8 m), keeping phase instead of strength can gain at most 1.5 dB against noise (10 log 2 against 5 log 2), under the 2 dB kill line (calculated). What phase would add against clutter and for height is open.
+Source named: this sum; results/neon/raw_hollow_G502_front_far20_pole_back10.npz (row heights)
+
+## P2.9.14
+Problem: Price each method adds
+Answer (solved): Answered: Use the free software removal; ask no price and buy no absorber now. What is known: software removal costs nothing; 2.4 square metres of foam absorber would cost money we have not quoted. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not their own sentence): "Don't buy, publish, commit or push anything".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/raven/make_items.py; docs/prompt-99.md
+
+## P7.8.10
+Problem: Scene as a graph
+Answer (ruled out): Not built, our choice (the owner can change it): version one adds no plan-made or guessed walls; the plan file allows marked guesses. No room graph is built.
+Source named: docs/prompt-99.md (allows marked guesses)
+
+## P7.8.14
+Problem: Gradient through the ray tracer
+Answer (ruled out): Not built, our choice (the owner can change it): version one adds no plan-made or guessed walls; the plan file allows marked guesses. A 5 cm step search re-simulating with the tracer (not a gradient, old close-range set-up) found no usable slope; a gradient through the tracer was not tried.
+Source named: sim/e5_fit.py; docs/research/one-side/C_layout.md
+
+## P4.2.14
+Problem: Doorway shifts the visible part
+Answer (solved): Lanes by doors show less on both floors together: 13 of 35 against 162 of 381 west, 13 of 60 against 57 of 186 front. By floor it is not consistent: west ground 10 of 15 against 73 of 97, and front ground reverses (13 of 14 against 57 of 131). Lines also fill openings (10 of 10, 14 of 19). Simulated, G502 only.
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt
+
+## P7.8.16
+Problem: Constraint solver
+Answer (ruled out): Not built, our choice (the owner can change it): version one adds no plan-made or guessed walls; the plan file allows marked guesses. No constraint solver is built.
+Source named: docs/prompt-99.md (allows marked guesses)
+
+## P5.5.8
+Problem: Building rules: every room needs a door
+Answer (solved): Decided by us as a default the owner can change: No house habits in version one, neither to draw nor to rank echoes (things/answer.md item 6 proposes ranking; we do not take it). Reason: unmeasured in real UAE villas. A guess from learned habits finds 0.11 of doorways with 0.86 wrong (made-up villas).
+Source named: docs/debate/mass/hex_sort.txt; docs/handover/parts/doors_and_furniture.md; docs/debate/agents/things/answer.md
+
+## P4.5.5
+Problem: Agreement in position within the error
+Answer (ruled out): Waiting for two facing sides to agree does not draw the walls: at the same limit only 4.5, 4.0 and 0.0 m of line agree on G501, G502, G504; the union draws 19.1, 16.5 and 14.3 m (simulated, antennas over the garden wall, houses seen, not written down before the scans).
+Source named: docs/debate/agents/crane/over.txt
+
+## P7.8.19
+Problem: Parts that can be frozen
+Answer (ruled out): Measured walls are not safe to freeze as fixed parts: drawn metres are 0.21 to 0.25 wrong on G502, G501 and G505, above 1 in 5 (simulated, P7.7.18). No solver step that freezes them is built.
+Source named: docs/debate/agents/crane/far_rules.md; docs/debate/claude_unseen_G505_front.txt
+
+## P4.7.20
+Problem: No valid test yet
+Answer (ruled out): Upstairs does not reach 0.35 shown on two of three houses: union G501 0.32, G502 0.25, G504 0.46; street alone 0.12, 0.10, 0.00 (simulated, antennas over the garden wall, houses seen, not written down before the scans).
+Source named: docs/debate/agents/crane/over.txt
+
+## P3.9.13
+Problem: First rough picture in one minute
+Answer (solved): A first picture in one minute: walls no at 10 cm stops (12 to 16 min a side); 16 stops need an unbuilt 35-place bar. People: about 0.10 of standing found by one unit at most (2.4 GHz 25 mW, garden wall guessed -25 dB, holds below about 6 m height; without that wall one unit reads 0.51 at 2 min). Show both as not known.
+Source named: evidence: docs/hardware.md; docs/debate/agents/lynx/sums_out.txt; docs/debate/agents/wolf/far.out
+
+## P1.10.16
+Problem: Is 99 % possible from outside with radar alone
+Answer (solved): Answered: not shown possible. Best from 20 m (simulated, G502, the tuned house): ground floor 0.48 shown with 0.20 wrong from the street and 0.56 with 0.36 wrong from the west; unseen houses give 0.28, 0.00 and 0.31 from the street. We go on, and a screen that says not reached is planned, not built.
+Source named: docs/debate/claude_there_and_back.txt; docs/debate/agents/fox/batch_out.txt

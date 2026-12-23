@@ -1,0 +1,81 @@
+# Sheet R56: 16 rows
+
+## P9.8.2
+Problem: Radar and laser scan of the outside
+Answer (solved): 20 m: the radar's own garden depth is within 0.12 m of tape on G501, G504, G505, yet on G505 own depth shows 0.00 of walls against 0.24 with tape, and on G502 it is 1.25 m off (0.30 against 0.40). Use a tape or laser reading of wall-to-house distance (simulated).
+Source named: evidence: sim/lab/crow_batch.py, docs/debate/agents/crow/batch_out.txt
+
+## P7.1.3
+Problem: Spans of 4 to 6 m
+Answer (ruled out): Our choice (the owner can change it): this habit is not put on the picture. A search summary gives a majlis of 4.6 to 5.9 m, so such spans exist. In our made villas parallel inner walls are 1.6 m apart in the middle and 4.5 m at the 95th percentile.
+Source named: docs/research/one-side/F_product.md; docs/debate/agents/bee/rules_stats.txt
+
+## P3.7.19
+Problem: Number of pairs that give new facts
+Answer (solved): Cross pairs here means pairs more than 10 cm apart in a simulated wide row, not the two-antenna pole. With them West shows more wall (0.29 to 0.35) and fewer false lines (0.38 to 0.21); front shows less (0.38 to 0.30, 9.0 to 7.1 of 23.7 m) with fewer false (0.27 to 0.23). Simulated, G502 only, 20 m; the pole design was not compared.
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt
+
+## P6.11.10
+Problem: Opposite sides and the shadow of a body
+Answer (ruled out): Sending straight through the house is not shown to read breathing: a 4 mm chest moving toward the line changes phase 0 rad against 0.54 rad for the echo back, and a sideways change is 36 dB under the whole shadow (calculated). No noise or stability sum was done.
+Source named: evidence: sim/lab/wolf_batch.py, docs/debate/agents/wolf/budget.out
+
+## P4.5.9
+Problem: Common grid in house coordinates
+Answer (solved): A forgotten mirror on the back file leaves the union near the same on G501 (0.37 against 0.32 shown) and G502 (0.57, 0.57) and ruins G504 (0.02 against 0.26), so shown share is no safe check of the label (simulated, antennas over the garden wall, houses seen, not written down before the scans).
+Source named: docs/debate/agents/crane/over.txt
+
+## P2.7.16
+Problem: Predict bounces of the outer wall from its own echo
+Answer (solved): 20 m: predicting the outer wall's bounces from its own echo was run (face echo times a median template). False walls at -40 dB: 19.8 to 1.5 and 9.7 to 1.8 m on G502, 25.0 to 29.9 on G503; G503 at -32: 13.7 to 5.3, at -36: 23.0 to 20.4. Mixed on the second house (simulated, old far scans without repair marks).
+Source named: docs/debate/agents/raven/remove_far.md
+
+## P7.2.14
+Problem: Internal courtyard
+Answer (ruled out): Courtyard houses are untested: no scan of one exists. A courtyard changes the plan and which walls face the radar, so no result here carries over to them.
+Source named: docs/debate/agents/bee/items.md
+
+## P3.10.13
+Problem: Two units planned together
+Answer (solved): A pair beats its better place in about 1 % of cases (1 m, method test). At 20 m, 2.4 GHz 25 mW second radio, 16 min, standing: one unit 0.19, neighbouring 0.26, opposite 0.29; sitting and lying 0.04 or less (calculated, garden wall loss guessed; at 1 microwatt standing is 0.05 to 0.09 even without that wall). Plan two sides.
+Source named: evidence: docs/debate/agents/lynx/results.txt, docs/debate/agents/wolf/far.out
+
+## P11.9.15
+Problem: Spare parts
+Answer (solved): Decided by us, the owner can change it: no spares are budgeted now; decide when the first set is ordered.
+Source named: docs/debate/mass/hex_sort.txt
+
+## P4.5.3
+Problem: Same wall seen from both faces
+Answer (solved): Making the two faces confirm each other (limit 8 dB lower) cuts wrong metres but also walls: G501 0.08 shown, 0.30 wrong; G502 0.23, 0.00; G504 nothing. 0 of 3 reach 0.30 shown (simulated, antennas over the garden wall, houses seen, not written down before the scans).
+Source named: docs/debate/agents/crane/over.txt
+
+## P7.8.11
+Problem: Scene as a mesh
+Answer (ruled out): Not built, our choice (the owner can change it): version one adds no plan-made or guessed walls; the plan file allows marked guesses. No mesh output is made.
+Source named: docs/prompt-99.md (allows marked guesses)
+
+## P4.5.8
+Problem: False echoes that agree by chance
+Answer (solved): Chance agreement is large: 6.0, 5.5 and 0.0 m of line agree on G501, G502, G504 (limit 8 dB lower), and with the back file moved 1 or 2 m up to 3.3, 2.8 and 1.0 m still agree (simulated, antennas over the garden wall, houses seen, not written down before the scans).
+Source named: docs/debate/agents/crane/over.txt
+
+## P3.10.10
+Problem: Budget of 5, 10, 20 minutes
+Answer (solved): Walls: at 10 cm stops and 3 s a stop (assumed) a side takes 12 to 16 minutes, so not one side fits in 5 or 10; 16 stops a side need a 35-place bar, not built. People, standing, 2/8/16 min: one unit 0.10/0.15/0.19, two opposite 0.16/0.23/0.29 (2.4 GHz 25 mW second radio, garden wall guessed 25 dB; calculated).
+Source named: evidence: docs/hardware.md (line 108, line 72); docs/debate/agents/wolf/far.out
+
+## P4.8.2
+Problem: Rooms from closed loops
+Answer (ruled out): Rooms cannot close from front and back scans: both see only walls parallel to the facades, so no room gets its other two sides; 0 rooms close (geometry, calculated).
+Source named: docs/debate/agents/crane/over.txt
+
+## P7.7.15
+Problem: Mark of guessed walls
+Answer (ruled out): Guessed walls, where a page has them, stay marked apart, as the plan file asks: app/villa.html draws them dashed with the key "Wall guessed". app/live.html draws no guessed walls.
+Source named: docs/prompt-99.md; app/villa.html; app/live.html
+
+## P8.1.15
+Problem: Lateral waves in slabs
+Answer (ruled out): Waves leaking out of a 25 cm slab: with the source at 1 m, everything a mirror ray lacks is 49 to 53 dB under the face echo, 1 m method test, and 59 to 60 dB at 3 m and 75 dB at the 20 m stand (2D, even concrete slab; calculated), under the 25 dB line. Hollow or layered walls not tried.
+Source named: sim/lab/ant_fullwave.py; docs/debate/agents/ant/slabwave_output.txt; sim/lab/raven_slab20.py; docs/debate/agents/raven/slab20_out.txt

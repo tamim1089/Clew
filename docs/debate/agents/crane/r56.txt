@@ -1,0 +1,13 @@
+P9.8.2 G501 rule C, strips from tape 3.11 m: shown 0.18, wrong 0.24
+P9.8.2 G501 rule C, strips from own depth 3.16 m: shown 0.18, wrong 0.58
+P9.8.2 G502 rule C, strips from tape 1.82 m: shown 0.40, wrong 0.17
+P9.8.2 G502 rule C, strips from own depth 3.07 m: shown 0.29, wrong 0.67
+P9.8.2 G505 rule C, strips from tape 2.92 m: shown 0.24, wrong 0.25
+P9.8.2 G505 rule C, strips from own depth 2.80 m: shown 0.24, wrong 0.25
+P4.5.3 G501 agreeing street-side lines: 6.0 m, shown 0.09, wrong 0.37
+P4.5.3 G501 agreeing back-side lines: 6.4 m, shown 0.10, wrong 0.31
+P4.5.3 G501 wall places seen from both faces (same limit): 1.7 of 41.0 m
+P4.5.3 G502 wall places seen from both faces (same limit): 4.4 of 23.7 m
+P4.5.3 G504 wall places seen from both faces (same limit): 0.0 of 37.4 m
+P3.7.19 G502 west: 2232 pairs, 2232 close; different midpoints (2.5 cm cells): all 3, close only 3
+P3.7.19 G502 front: 2836 pairs, 632 close; different midpoints (2.5 cm cells): all 1188, close only 378

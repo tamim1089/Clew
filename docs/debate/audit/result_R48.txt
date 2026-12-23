@@ -1,0 +1,22 @@
+P3.3.15 | NOT ANSWERED | Read raven paper; redid sum (57 dB taken as 54; 0.01 mm ok). Noise floor only; no path is named; paper itself lists a drift/sweep run as still needed | Give the path (fixed stand-off along a flat face) and run the shake code with sweep and drift, or mark test
+P7.8.10 | WRONG | Read prompt-99; fetched arXiv 2612.01873 (HouseBench, a generator benchmark): no statement that a room graph is only a check on a built plan | Drop that sentence and source; keep the "not built" reason
+P4.2.14 | WRONG | Compared rows_runs.txt: all counts match, but west ground is 67 % vs 75 % (same direction); FRONT ground reverses, 13 of 14 vs 57 of 131 | Write "front ground reverses (13 of 14 against 57 of 131)", so "less on all floors" is not true by floor
+P7.7.5 | WRONG | Fetched arXiv 2612.01873 and searched the full text: nothing on majlis, service wings or foreign plan sets lacking them | Cite a source that says it, or drop the sentence
+P5.5.11 | WRONG | hex_sort matches, but bee plans.csv measured this habit: 27 of 28 plans (UAE 19 of 20); things/answer.md, named as source, says habits may rank echoes | Say measured on plans (27/28, position not scored); keep the decision on another reason and note Beaver proposed the opposite
+P7.2.9 | NOT ANSWERED | Checked npz band 1.6-4.8 GHz (cell 4.7 cm ok) and batch3 upstairs numbers. Depth cells do not show a bath wall is drawn; upstairs nearly undrawn | Mark test or open: en-suite walls upstairs not found from 20 m
+P4.3.16 | RIGHT | batch.txt and crane_batch.py line: 0.1 right, 0.1 wrong, G502 aimed west+front | none (one house only)
+P6.11.16 | TOO STRONG | hex_sort row and prompt quote match; people.md says nothing on water or power; "radar only in version one" is our reading, not the prompt's words | Say "decided by us" and drop people.md as evidence
+P4.4.2 | RIGHT | batch.txt and crane_batch.py: run 8 to 12 loses 4.3 m right, 1.4 m wrong on G501+G505 | none
+P7.8.3 | TOO STRONG | ant/walkers.md: 0.06 is at +20 dB, from levels saved before the 11:40 repairs (dead scans), scaled by crow to 25 mW; bee_batch only prints the sentence | Say rough scaling from pre-repair scan at 25 mW, not evidence at 20 m; mark test, as crow P9.7.9 does
+P7.2.8 | RIGHT | Counted plans.csv: 26 of 28; prompt-99 sentence present | none
+P4.10.18 | WRONG | Reran crane_batch loading (one core): G505 0.24/0.25 uses its own solid limit -44.6 dB; at G502's frozen -32 dB it shows 0.00 with 0.00 wrong | "Frozen -32: G501 0.24 wrong, G505 draws nothing; with its own -44.6 dB limit 0.25"; still killed by G501
+P4.9.19 | RIGHT | Read mass BRIEF (owner: 1.0 m only a method test) and crane_batch docstring and items | Quote exactly; add that P4.9.2/3 were killed and did not score G503
+P3.7.17 | WRONG | Searched README: no such claim (two units sharing a clock is listed as open); walls.md does not exist. A power-loss map needs no shared clock, and two men can stand on opposite sides | Rewrite: ruled out only if through-house sending is not in the plan, or mark test
+P2.4.17 | RIGHT | otter outputs: patch 2.0-2.2 m at 22-27 m; lanes and antenna spans give 1.0 m reach, 0.7 m east front | none
+P1.6.17 | TOO STRONG | Reran fox_far_three.py: 0.88/0.89, moved 0.97/0.91 match; one house (G502), so "at most about 12 %" is not a bound | Write "on G502, one house, about 12 % lost"
+P9.8.2 | TOO STRONG | crow batch_out: depths match, but G505 with own depth shows 0.00 against 0.24 with tape, though depth differs only 0.12 m; answer implies own depth is good there | Add that own depth also loses all of G505
+P5.11.11 | TOO STRONG | hex_sort and prompt quote match; grep of sim and app finds no hidden share printed | Write "is to be printed (not built)"
+P3.1.9 | RIGHT | Mirror law at 45 degrees from a plot corner, checked against raven paper; edges excluded in the text | none
+P4.4.12 | NOT ANSWERED | batch.txt and crane_batch.py: numbers match, but only each half band alone was run; no rule using agreement across the band was tried | Say half bands alone fail; coherence rule not tried
+P7.8.5 | TOO STRONG | Opened G505 unseen output: upstairs 0.14 shown with upstairs lines 0.68 on walls, so "nothing to join" is false; street side only | "Upstairs is shown 0.01, 0.00, 0.14: too little to join"
+P6.8.12 | RIGHT | Redid sum: 0.125 m x 22 m / (2 x 0.5 m) = 2.75 m, 9 times 0.3 m | none

@@ -1,0 +1,3 @@
+P9.5.3 | TOO STRONG | read the GSR Part 3 slides: imaging for concealed objects, criminal or security threat, is "only justified in exceptional circumstances", not never | say that
+P9.5.2 | TOO STRONG | pdftotext of the slides: human imaging for art, publicity, theft detection is not justified; for concealed objects, crime or national security it is "only justified in exceptional circumstances" | Say "only justified in exceptional circumstances (IAEA GSR Part 3); we choose not to use it"
+P8.9.6 | TOO STRONG | c/4.8 GHz/4 = 1.56 cm, 40/1.56 = 26 | quarter wavelength is the worst case (echoes along the row). At most 35 deg off the beam from 20 m it is 1.56/sin35 = 2.7 cm, about 15 times closer. Still ruled out; also the fill tests in lynx rows_runs failed
