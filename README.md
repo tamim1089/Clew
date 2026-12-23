@@ -91,7 +91,7 @@ None of this has been tried.
 ## Parts to buy: nothing bought yet
 
 1. **The wall number decides people.** House wall plus garden wall, one way, at 2.4 GHz: 20 dB or less for a sitting person, 22 dB or less for a walking one (calculated). A phone test says go only at 14 dB or under and no at 26 or over, so it is optional. The real wall test needs one radio, two antennas and a permit.
-2. **First order:** two Nuand bladeRF 2.0 micro xA4 radios with six attenuators, two dividers and five cables, about USD 1,645 before Nuand's shipping and duties (from the shop pages, read 22 December 2026). The dividers were out of stock until 24 December.
+2. **First order, only after the wall rule passes on a simulated house it has never seen** (on G503 it showed nothing): two Nuand bladeRF 2.0 micro xA4 radios with six attenuators, two dividers and five cables, about USD 1,645 before Nuand's shipping and duties (from the shop pages, read 22 December 2026). The dividers were out of stock until 24 December.
 3. **First day with the radios:** [the desk test page](docs/desk_test.md). Cables only, no antenna.
 4. **Permit:** any outdoor or antenna transmitting needs a TDRA permit. TDRA asks for an approved wireless device, and bare radio boards may not count as one. Ask TDRA about this first. This is our reading, not legal advice.
 
