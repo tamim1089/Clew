@@ -26,3 +26,4 @@ OUT 5.18 6.12 6.13 6.14 6.15 6.16 7.9 9.3 9.4 12.17: a mover outside leaves a ma
 WALK 7.1 9.10: walking cat marked over 0.10; still sitter beside a walker found under the lone sitter minus 0.10
 INSIDE 10.6 10.9 10.12 10.18 11.15: stairs found under 0.30; bed and seat height shares differ from the 0.2 and 1.2 m points by more than 0.10
 GROUND 9.2: ground off removes under half of the false marks: ground is not their source
+MORE also 7.2 12.9 (cat_many, 160 pictures, one house): a sleeping cat marked in more than 0.01 of pictures misses the goal of 1 in 100

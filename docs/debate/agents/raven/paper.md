@@ -47,3 +47,10 @@
 
 ## Roof sum for P3.2.7 (07:25:52)
 An upright face has a horizontal normal. A ray going down and toward it keeps its downward part after reflecting and only its horizontal part flips, so it goes on downward and cannot return to a sender above the wall top. A return needs a ray perpendicular to the face, which is horizontal, and no point above the wall top has one. Edges and the floor-wall corner (two bounces, which does return) are not covered by this; so the claim is for single mirror echoes only.
+
+## Round 3 sums (07:33:32)
+- Copy path: face at distance R mirrors the garden wall g in front of it: 2(R-g) direct, 2R+2g copy, so the copy sits at depth g for every R (P2.8.7, P2.8.9, P2.10.9).
+- Ranking (P2.9.5): levels against the face from the earlier 20 m sum; removal to reach a person = level minus (-24 dB).
+- Face echo noise (P3.3.15): -63 dBm face, -120 dBm noise a tone gives 57 dB; taken as 54 dB; distance noise = wavelength/(4 pi) x 1/sqrt(2 x 10^5.4) = 0.01 mm.
+- Corner and turned antenna (P3.1.9, P2.7.1, P2.7.12, P2.7.14): mirror law and arrival direction.
+- Left as test: P2.7.7, P2.7.8, P2.7.13 (filters not coded), P2.7.15 (one predicted-copy form took off under 1 dB, batch_out.txt; not a full test), P2.7.17 (needs sources on a surface), P2.8.11 (training labels).

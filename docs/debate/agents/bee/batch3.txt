@@ -1,0 +1,7 @@
+P7.7.14 G504: habit only 0.5, half and half 8.0, echo only 0.0 m right of 10 m | kill: echo adds nothing over habit on a house -> passed
+P7.7.14 G505: habit only 5.5, half and half 5.0, echo only 0.0 m right of 10 m | kill: echo adds nothing over habit on a house -> killed
+P7.2.9 parallel walls 0.25 m apart / depth cell 4.7 cm = 5.3 cells | kill: under 2 cells merge -> passed, cells are not the limit
+P7.2.9 P7.8.5 G501 upstairs shown: 0.01 of that floor's wall places shown
+P7.2.9 P7.8.5 G504 upstairs shown: 0.00 of that floor's wall places shown
+P7.2.9 P7.8.5 G505 upstairs shown: 0.14 of that floor's wall places shown
+P7.8.3 walker behind one inner wall heard in at most about 6 looks in 100 (crow P9.7.9, calculated) | kill: under half the looks -> killed

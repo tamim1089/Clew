@@ -1,0 +1,28 @@
+P11.8.16 | RIGHT | read hex_sort and F_product sec 77 (not for routine patrol); marked default, none built | -
+P9.7.17 | RIGHT | found the quoted line in prompt-99; attribution stated | -
+P7.4.16 | RIGHT | quote found in prompt-99; default labelled as plan, not owner's sentence | -
+P5.11.10 | TOO STRONG | quote is prompt-99 line 13; sister rows say that file is not the owner's own sentence | say 'prompt-99, the plan the owner started (not his own sentence)' instead of 'owner 22 Dec'
+P7.4.15 | RIGHT | quote found in prompt-99; 3.8 is about plans only, photo remark is trivial | -
+P6.8.16 | TOO STRONG | people.md line 321: a router inside is the only idea with a gain near the missing 12 to 17 dB for people | drop 'not needed for the radar picture'; say privacy risk, and that it gives up a possible people gain
+P4.1.20 | RIGHT | read claude_wall_rule_fb score(): a mark in a doorway lane with no other wall within 0.3 m counts wrong | -
+P11.8.12 | RIGHT | fetched GCAA page (day only, 5 km airports); TDRA 4.5 and helpers.md 20:18 on aircraft | -
+P9.6.3 | RIGHT | hex_sort default, labelled as ours; FAR set-up is outside the garden wall | -
+P9.6.7 | RIGHT | same check as P9.6.3 | -
+P5.5.16 | RIGHT | default labelled ours; says no source, draws nothing | -
+P8.7.12 | RIGHT | hex_sort and seal items; labelled as assumption to ask about | -
+P10.6.18 | RIGHT | F_product sec 77: warrant or exigency, log every scan, delete; cropping is our own addition | -
+P10.6.1 | RIGHT | searched for .tex: none found | -
+P11.1.3 | RIGHT | helpers.md 20:18:25: wall class excludes aircraft, use a pole | -
+P6.12.20 | NOT ANSWERED | row asks what an officer loses per miss; answer only says no trade is chosen; also cites prompt-99 as 'owner 22 Dec' | state the loss (missed wall or person, what follows) or leave open; fix attribution
+P9.7.16 | RIGHT | quote found in prompt-99, attribution stated | -
+P9.9.20 | RIGHT | grep of test_protocol_99: kill lines absent, as stated; lines found in mass/crow.txt | -
+P11.7.20 | WRONG | named reading_sheet Q15: 'The page has no reset button'; app/live.html has no reset or zoom; only villa.html refits on 3D/Top | say the live officer page has no zoom or reset (not built); only villa.html has them
+P4.5.14 | RIGHT | walls.md 14:10: G502 true kept 0.15, limit 0.50, full field; named BRIEF.md does not hold it | name docs/agents/2026-12-22/walls.md as source
+P11.6.16 | WRONG | reading_sheet has no '1 in 20' test: it passes only if every reader is right; 30 % opacity is villa.html, not the sheet's live.html | quote the sheet's pass rule and name the page
+P5.5.10 | TOO STRONG | 'owner wants only what the radar found' is the plan line, about drawing; named things/answer.md says habits may rank readings | say it is our default; do not give the ranking ban to the owner
+P11.7.13 | WRONG | villa.html and hex_sort hold nothing on a one-line display or RealWear; heron sources say RealWear shop refused; RealWear headsets show a full screen, not one line (my knowledge, not opened) | drop 'one-line'; say the page was not tried on a helmet display
+P2.10.16 | RIGHT | compared all numbers with remove_far.md table: 13.7/4.2, 1.3, -40 dB rows match, true unchanged | -
+P4.7.16 | RIGHT | FAR.md line 14 and helpers 20:18: wall radar class bars aircraft | -
+P3.3.13 | RIGHT | p1_out: true moves 0.6 west, 1.6 front; 14+6-75.4-7.8=-63 dBm; median -66 dBm vs -120 = 54 dB; -120 itself not in named files | -
+P5.11.8 | RIGHT | guess_things line 49 uses 0.3 m on both sides | -
+P3.3.12 | TOO STRONG | west numbers match p1_out, but wobble was only run with average removal, so 'only' is untested; P3.4.18 shows 20-30 mm error raises plain-picture false 3.8 to 9.8 m | drop 'only'; give front too (true 7.0 to 9.5 at 30 mm)

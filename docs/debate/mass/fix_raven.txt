@@ -1,0 +1,6 @@
+P3.3.12 | TOO STRONG | west numbers match p1_out, but wobble was only run with average removal, so 'only' is untested; P3.4.18 shows 20-30 mm error raises plain-picture false 3.8 to 9.8 m | drop 'only'; give front too (true 7.0 to 9.5 at 30 mm)
+P3.2.16 | WRONG | loaded the npz: raven_places filters the sender height only; "2.3 m alone" (1418 pairs) still has 709 pairs received at 2.8 m, same for "2.8 m alone" | not one pole height: rerun with tx and rx both at one height, or say "sender at one height, receivers at both"
+P3.2.19 | WRONG | read raven/items.md and FAR.md: "What is known" breaks off at "a man with a 2.3 to 2." and FAR.md says nothing on being seen | finish the sentence from a real source or delete it
+P2.9.11 | WRONG | now_out.txt: false 3.8 m at 0 mm, 7.1-7.5 m at 10 mm, so doubled at 10 mm, row says near 20 mm; 20/30 mm runs are in p1_out.txt, not a named source (-46/-43, -34/-33 match) | "double near 10 mm", add p1_out.txt
+P3.4.9 | TOO STRONG | FAR.md: kit 20 m outside the wall. Reason (not crossing) covers stickers, not laser dots, which can be shone from outside | give laser dots their own reason or drop them
+P3.1.20 | WRONG | villa_hard.py ~line 98: road = 9 to 15 m from our boundary to the facing garden wall | written "may offer only 13 m"; source gives as little as 9 m

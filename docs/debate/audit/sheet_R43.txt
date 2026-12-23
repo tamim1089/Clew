@@ -1,0 +1,116 @@
+# Sheet R43: 23 rows
+
+## P5.11.9
+Problem: Small objects left out or not
+Answer (solved): Answered: Every piece counts, small ones too; also print the score for pieces a person can hide behind. What is known: Should chairs, lamps and small tables count against us? hex: score only things a person can hide behind or in, or everything. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not their own sentence): "Keep these definitions as they are. A number below 99 % is reported as not reached".
+Source named: docs/debate/mass/hex_sort.txt; sim/lab/things_physics.py (run 2026-12-22 by Bat; material and face tables)
+
+## P8.1.15
+Problem: Lateral waves in slabs
+Answer (ruled out): Waves leaking out of a 25 cm slab: with the source at 1 m, everything a mirror ray lacks is 49 to 53 dB under the face echo, 1 m method test, and 59 to 60 dB at 3 m (2D, even concrete slab; calculated), under the 25 dB line. Hollow or layered walls not tried.
+Source named: sim/lab/ant_fullwave.py; docs/debate/agents/ant/slabwave_output.txt
+
+## P2.7.12
+Problem: Use the part beyond the house corner as a template
+Answer (ruled out): 20 m: past the house corner there is no face to mirror the garden, so that stretch holds no copy to use as a template (geometry, calculated).
+Source named: docs/debate/agents/raven/paper.md
+
+## P6.8.8
+Problem: Limb swing while walking
+Answer (ruled out): At our 4 looks a second limbs walking at 1 m/s (16 to 21 Hz, calculated) cannot be read: the looks show up to 2 Hz. A walking-limb mode would need 32 to 42 looks a second or more.
+Source named: evidence: sim/lab/wolf_batch.py, docs/debate/agents/wolf/batch_out.txt
+
+## P4.9.16
+Problem: Overfit to one house style
+Answer (ruled out): It showed again on three unseen street faces (0.18, 0.00, 0.24 shown); for G501 and G504 the garden wall is as high as the antennas, a cause not yet cured by a scored scan (simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P7.8.11
+Problem: Scene as a mesh
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so plan-making and guessed walls are not built. On file: a mesh is the output of a plan.
+Source named: docs/prompt-99.md; https://arxiv.org/abs/2610.22120
+
+## P5.5.12
+Problem: Same place on both floors
+Answer (solved): Decided by us as a default the owner can change: No house habits in version one, neither to draw nor to rank echoes. Reason: unmeasured in real UAE villas, and the plan the owner started asks for only what the radar found (docs/prompt-99.md, not their own sentence). What is known: May the tool use house habits to rank unclear echoes (never to draw them), yes or no? Doors stacked on two floors is one, unmeasured.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/things/answer.md
+
+## P4.11.19
+Problem: Harm of a missing wall for an officer
+Answer (solved): Answered: No trade is chosen: missed and false are both held to the 99 % limits, and both numbers are printed. What is known: A missing wall can make two rooms look like one, so an officer expects a clear line that is blocked. Which share of missing walls would an officer accept? No source found. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not their own sentence): "Keep these definitions as they are. A number below 99 % is reported as not reached".
+Source named: docs/debate/mass/hex_sort.txt; https://www.fireengineering.com/magazine/residential-primary-search-their-lives-depend-on-it/
+
+## P7.7.3
+Problem: Learned plan generator
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so plan-making and guessed walls are not built. On file: learned generators need thousands of UAE plans, which we lack.
+Source named: docs/prompt-99.md; https://arxiv.org/abs/2612.01873
+
+## P2.5.14
+Problem: Changes when we put a screen behind us
+Answer (solved): Decided by us as a default the owner can change: No screen behind the antennas in version one. Reason: one more thing to carry, and it leaves the garden wall copy. It leaves the garden wall copy as it is and only lowers echoes from things behind him.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/otter/check.md
+
+## P11.4.7
+Problem: Walls that are likely
+Answer (ruled out): 20 m: no 'likely' wall class. On G502 the stored lines give no sign that walls seen twice are wrong less often: front pair 0 of 86 twice and 0 of 5 once wrong, west pair had no overlap (simulated, one house).
+Source named: sim/lab/heron_batch.py
+
+## P5.5.8
+Problem: Building rules: every room needs a door
+Answer (solved): Decided by us as a default the owner can change: No house habits in version one, neither to draw nor to rank echoes. Reason: unmeasured in real UAE villas, and the plan the owner started asks for only what the radar found (docs/prompt-99.md, not their own sentence). What is known: May the tool use house habits to rank unclear echoes (never to draw them), yes or no? A door in every room is one: without radar it finds about 0.11 of doors (made-up villas).
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/things/answer.md
+
+## P3.9.15
+Problem: Stop rule when the picture is good enough
+Answer (ruled out): No stop rule is in the design: each man walks the whole width at 2.3 m, then back at 2.8 m, stopping every 10 cm for half a second (README).
+Source named: evidence: README.md
+
+## P2.4.5
+Problem: Ground only, seen under a slant
+Answer (solved): 20 m: ground between the radar and the face is at most 22.0 m away from a 2.8 m antenna against 21.8 m for the face, so its direct echo reads no more than 0.2 m behind the face, where nothing is drawn (calculated, flat ground, G502 front). Folding at 8 MHz steps added no lines on the west trace (simulated).
+Source named: sqrt(21.82^2 + 2.8^2) - 21.82 = 0.18 m; sim/lab/crane_far_v4.py (1.2 m blank); sim/lab/otter_more.py (docs/debate/agents/otter/more_out.txt)
+
+## P6.11.10
+Problem: Opposite sides and the shadow of a body
+Answer (ruled out): Sending straight through the house does not show breathing: movement toward the receiver changes phase by 0 rad against 0.54 rad for the echo back, and what is left is 36 dB under the shadow (calculated).
+Source named: evidence: sim/lab/wolf_batch.py, docs/debate/agents/wolf/batch_out.txt
+
+## P8.10.1
+Problem: Analyser with two ports and two antennas
+Answer (solved): Answered: No kit is bought now. What is known: May we buy the bench kit (LibreVNA about 650 to 700 USD or EUR, two LP0965 antennas at 111 USD each, cables)? Prices are listings read on 12 December Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not their own sentence): "Don't buy, publish, commit or push anything".
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/research/one-side/G_buy_list.md
+
+## P4.10.13
+Problem: Score per depth
+Answer (ruled out): By depth on G501, G502, G505 street: 0.00 of walls under 4 m, 0.30 at 4 to 8 m, 0.23 at 8 m and more, so deep walls fall under the 0.3 kill line (houses already seen, simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P9.5.3
+Problem: X-ray backscatter
+Answer (solved): X-ray backscatter: Decided by us as a default the owner can change: No X-ray, gamma or neutron method. Reason: radiation on people inside is not justifiable.
+Source named: docs/debate/mass/hex_sort.txt; evidence: https://www.u-tokai.ac.jp/uploads/2025/04/2025_04_GSR-Part-3.pdf (university slides on IAEA GSR Part 3)
+
+## P4.8.1
+Problem: Lines from marks
+Answer (ruled out): A depth peak above -32 dB held 0.8 m is not a solved way to draw walls: it failed on G501, G504 and G505 from the street side (simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P7.2.14
+Problem: Internal courtyard
+Answer (ruled out): The set-up scans from outside the garden wall (hex), so a courtyard face inside the plot is not used and counting courtyard houses changes nothing.
+Source named: docs/prompt-99.md; https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2023.1153892/full
+
+## P4.11.5
+Problem: Walls guessed from the floor above or below
+Answer (solved): Decided by us as a default the owner can change: No house habits in version one, neither to draw nor to rank echoes. Reason: unmeasured in real UAE villas, and the plan the owner started asks for only what the radar found (docs/prompt-99.md, not their own sentence). What is known: May the tool use house habits to rank unclear echoes (never to draw them), yes or no? Stacked walls would be one: how often real villas stack is not measured.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/things/answer.md
+
+## P7.8.18
+Problem: Coarse to fine
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence): there is no room-finding step, so people are searched over the whole footprint and no coarse-to-fine order is needed.
+Source named: docs/prompt-99.md; sim/lab/bee_rules.py, docs/debate/agents/bee/rules_stats.txt
+
+## P3.10.6
+Problem: Places that test one suspected false echo
+Answer (ruled out): No places are chosen to test an echo: the walk is fixed over the whole width of a side (README). Garden wall mirror copies are dropped by rule (wrong 0.50 to 0.21, G502 only).
+Source named: evidence: README.md, docs/debate/agents/lynx/redo_runs.txt

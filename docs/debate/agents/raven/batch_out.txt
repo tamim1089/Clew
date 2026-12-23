@@ -1,0 +1,14 @@
+west untouched: copy at 2.49 m, middle wall-free lane -28 dB; true 12.9 of 36.9 m, false 3.8, drawn 18.4, walls moved 2.5 m 2.1
+west P2.7.15 copy predicted from the direct garden echo, fitted and taken off: copy at 2.49 m, middle wall-free lane -28 dB
+west P2.7.15 true 12.9 of 36.9 m, false 3.8, drawn 18.4, walls moved 2.5 m 2.1
+west P2.8.20 3 patterns, complex: copy at 2.49 m, middle wall-free lane -46 dB
+west P2.8.20 3 patterns, strengths only: copy at 2.49 m, middle wall-free lane -48 dB
+west P2.9.20 3 patterns then predicted copy: copy at 2.49 m, middle wall-free lane -46 dB
+west P2.9.20 true 12.9 of 36.9 m, false 3.8, drawn 18.4, walls moved 2.5 m 2.1
+front untouched: copy at 1.82 m, middle wall-free lane -22 dB; true 7.0 of 23.7 m, false 2.1, drawn 9.1, walls moved 2.5 m 0.0
+front P2.7.15 copy predicted from the direct garden echo, fitted and taken off: copy at 1.82 m, middle wall-free lane -21 dB
+front P2.7.15 true 7.0 of 23.7 m, false 2.1, drawn 9.1, walls moved 2.5 m 0.0
+front P2.8.20 3 patterns, complex: copy at 1.82 m, middle wall-free lane -28 dB
+front P2.8.20 3 patterns, strengths only: copy at 1.82 m, middle wall-free lane -38 dB
+front P2.9.20 3 patterns then predicted copy: copy at 1.82 m, middle wall-free lane -28 dB
+front P2.9.20 true 7.0 of 23.7 m, false 2.1, drawn 9.1, walls moved 2.5 m 0.0

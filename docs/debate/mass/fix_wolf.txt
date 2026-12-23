@@ -1,0 +1,2 @@
+P6.8.16 | TOO STRONG | people.md line 321: a router inside is the only idea with a gain near the missing 12 to 17 dB for people | drop 'not needed for the radar picture'; say privacy risk, and that it gives up a possible people gain
+P6.12.4 | WRONG | written "test houses hold 0 to 15 people": villa_gen puts 5 per house, people_v4_run default is NP=3; no 0, 6 or 15 found | say "new test houses will hold ... (not built)"

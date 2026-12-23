@@ -14,3 +14,10 @@ plain house, east side (no variant) | G502 east | P4.5.3, P4.5.4, P4.5.15, P4.5.
 plain house, ROWS=4.5,6.0 (no variant) | G502 front (west too if cheap, both aimed) | P4.7.4, P4.7.13, P4.7.14, P4.7.19, P4.7.1 | upstairs wall places shown at least 0.30 with at most 0.30 of lines wrong | dead if under 0.20 upstairs
 plain house, second trace (no variant) | G502 front, separate batch | P4.9.14, P4.9.18, P4.10.19 | shown and wrong each move at most 0.05 from the first trace (0.30, 0.23) | dead if either moves over 0.08
 plain house G503 (no variant) | G503 front, aimed | P4.10.18 | with the frozen limit, wrong at most 0.30 | dead if wrong over 0.30 (the old unaimed file gave 0.73)
+queued G502 back | G502 back | P4.3.2, P4.5.2 | walls of the other direction are shown at least 0.30 from a second long face | dead if under 0.30 shown or over 0.30 wrong
+queued raven_yard_gone and otter_yard | G502 front | P4.3.9 | with the garden walls kept, no line runs the whole side that is absent with them gone | dead if a full-length line survives
+queued G502 east and west | G502 | P4.3.13, P4.5.8, P4.5.9, P4.5.12, P4.5.16 | joining two facing sides adds shown walls; a mirrored side label costs at least 0.10 shown | dead if the mirrored join scores within 0.05 of the right one
+queued G502 front and west drone | G502 | P4.7.9, P4.7.20 | upstairs middle walls shown at least 0.30 | dead if under 0.20
+queued roof_tank | G502 front | P4.7.17 | no new line appears under 7 m | dead if over 0.8 m of new line
+queued low doors_open | G502 front and west | P4.8.7, P4.8.8 | every drawn doorway is a true door | dead if a doorway is opened where none is
+queued furn_front | G502 front | P4.6.19 | the carpet and cushion draw no new line over 0.8 m | dead if one does

@@ -1,1 +1,1 @@
-P10.3.5 | TOO STRONG | mass_out matches; the G504 front "nothing drawn" was a miss of a real house (0.00 of 37.4 m, claude_unseen_G504_front.txt), not support for a no-radar control | delete that sentence or call it a failure
+P9.9.8 | NOT ANSWERED | PROBLEMS.md: the row is "weight" of each helper sensor (P9.9); no weight given; owner's set-up says two men or two drones, nothing about a second carrier, and drones make weight matter | Give weights per helper or leave open

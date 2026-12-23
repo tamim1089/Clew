@@ -1,0 +1,28 @@
+P3.10.4 | RIGHT | hex_sort holds the decision and reason; decision is sound for any distance. people.md has nothing about where officers stand | drop people.md as evidence
+P11.7.17 | RIGHT | grep app/villa.html: lang=en, no Arabic, no right-to-left; hex_sort line matches |
+P5.8.18 | TOO STRONG | doors_and_furniture 3.17: 36 of 184 found, 30 named; 3.9: fridge 10/11, metal 20/24. All near-house scans; nothing from 20 m, where the screen says furniture can't be shown | add "from close up only; from 20 m no furniture is shown"
+P11.7.18 | WRONG | read app/live.html and villa.html: the officer screen (live.html, the page reading_sheet tests) has drag turn only, no zoom, no reset; reading_sheet row 15 says "no reset button". Only villa.html has zoom, and its 3D/Top buttons refit | "live page: turn only, zoom and reset not built; villa.html has them, untried"
+P3.9.11 | RIGHT | hex_sort line matches; marked as target, not tried | HARDWARE_SPEC is not evidence for the 2 minutes
+P11.8.20 | RIGHT | TEAM.md line 43 (plans a separate track until hex allows); OPEN.md has "for the drawing no need" | "hex has not opened" is old: he said no
+P5.8.6 | TOO STRONG | same check as P5.8.18: 30 of 184 is from near scans with faulty edges, nothing from 20 m | add "from close up only; from 20 m no furniture is shown"
+P7.5.13 | RIGHT | aim_rerun.txt front 20 m: -14.92 / -1.32 dB; owner's no-drawing words in OPEN.md | west was -20.93 / -17.18, could be added
+P7.4.8 | RIGHT | prompt-99 line 4 has the quote; handover 3.8 is about approved plans and names no utility layout |
+P11.2.11 | RIGHT | pdftotext of NIJ 245746: team member movement can cause false signals; decision marked as ours |
+P11.7.19 | WRONG | app/live.html has no zoom code and touch-action pan-y; no reset. "Zoom is on by default" holds only for villa.html | "live page has no zoom; villa.html has it, untried"
+P7.9.8 | RIGHT | README 20 m table: 23 % and 21 % wrong, one house; prompt-99 line 38 has "drawn differently" |
+P11.1.18 | RIGHT | F_product 77 (warrant use, scan log, not for routine patrol) read; marked none built; decision marked ours |
+P5.5.19 | WRONG | fetched the fireengineering article: nothing about a camera through a curtain showing doors (only thermal camera inside, and blinds) | remove that source or the sentence
+P4.11.14 | NOT ANSWERED | PROBLEMS.md: "What the last 4 % needs"; answer only says no drawing, not what the last 4 % needs; text also still says "waits for hex ... Not decided" beside "No" | say no method is known for the last 4 %; delete the old line
+P9.5.16 | TOO STRONG | pdftotext of the thesis: water use sparse, "not very informative"; testbed has sprinklers and pool pump. No "strong sign of an awake person" there | "a flow may mean someone used a tap; weak alone"
+P5.5.15 | RIGHT | things/answer.md line 12 (habits may rank, draw nothing); answer overrides it and says decided by us |
+P5.5.4 | TOO STRONG | hex_sort matches, but "sends nothing into the house" is false as written: the radar beams radio into it | "puts no equipment or pressure sensor in the house"
+P9.7.4 | RIGHT | prompt-99 line 4 quote; OPEN.md drawing words cover plans only, as the answer says |
+P11.6.9 | RIGHT | viewed live_view_20m_1440.png and live.html: dashed walls, dotted nothing-seen floor, hatch only for not searched; marked not built |
+P5.11.11 | RIGHT | prompt-99 lines 6-13: 99 % of pieces found, "keep these definitions", so hidden ones count as misses | things_physics.py is no source for it; "hex: do ..." line is old
+P6.11.18 | RIGHT | TEAM.md and DECISIONS_FOR_HEX q7 read; marked our default, owner may change |
+P11.5.5 | WRONG | viewed live_view_20m_1440.png: no score lines under the picture. reading_sheet has no such fault and its right answer for people is "Not known", not "name people and way in". The faults fit villa.html | name villa.html as the page; rewrite the pass test
+P11.1.15 | RIGHT | audit 19 B028 asks for cropping to the plot; decision marked ours | add "(not built)" after cropped
+P11.8.17 | RIGHT | fetched Gulf News: Article 44, Dh150,000 to 500,000; "none built" stated |
+P3.4.9 | TOO STRONG | FAR.md: kit 20 m outside the wall. Reason (not crossing) covers stickers, not laser dots, which can be shone from outside | give laser dots their own reason or drop them
+P5.6.18 | RIGHT | prompt-99 line 4 quote; decision holds | TEAM.md says nothing about outside stairs or a camera
+P11.8.9 | RIGHT | grep app/villa.html: no login or password; decision marked ours |

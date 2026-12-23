@@ -1,0 +1,29 @@
+P10.6.13 | RIGHT | searched repo for drafts; SPIE_CS_paper.pdf is other authors' work, design_draft.md is a design note | -
+P11.6.19 | RIGHT | read reading_sheet Q6 and villa.html: no scan clock; marked not built | -
+P11.5.8 | RIGHT | ran heron_screen.py: maybe/door_unsure dE 14.6/11.4/8.0, person/door 32/21.5/16; colours match app | -
+P3.2.19 | WRONG | read raven/items.md and FAR.md: "What is known" breaks off at "a man with a 2.3 to 2." and FAR.md says nothing on being seen | finish the sentence from a real source or delete it
+P11.5.6 | RIGHT | villa.html has the "Numbers and assumptions" fold, method name in footer, assumed floor tiles | -
+P4.1.6 | RIGHT | decision matches hex_sort, says decided by us; prompt-99 has no counter line but none is claimed | -
+P8.6.15 | RIGHT | hex_sort; basement ramp found at line 631 of realism file | -
+P9.10.7 | RIGHT | hex_sort; decision labelled ours, reason plain, no numbers | -
+P3.1.11 | RIGHT | built G502 layout: neighbour minus garden gap west 3.16, east 2.07 m | -
+P7.7.7 | RIGHT | vote20.txt: 7.0/58.5=12%, 19.0/43.0=44%, 0/66.5=0; 1200 plans; script loads far20 front scans | -
+P11.4.18 | RIGHT | villa.html lead prints "Way in: room N"; hex_sort matches | -
+P11.6.1 | TOO STRONG | 1-d from heron_screen.py gives 33/89/97%, but TEAM.md:36 says these counts are from the old 1.0 m distances; text does not say so | add "at 1 m; nothing counted at 20 m"
+P2.5.14 | RIGHT | hex_sort decision and reason match; a screen behind cannot touch the garden wall copy; check.md not opened | -
+P9.5.3 | RIGHT | pdftotext of slides: justification requirement and human imaging requirement present; policy labelled ours | -
+P6.1.16 | RIGHT | prompt-99 line 4 quote is there; says it is not the owner's own sentence | -
+P11.1.14 | RIGHT | hex_sort; TEAM.md counts show most sitting and lying missed (1 m, so no better at 20 m) | -
+P5.5.7 | WRONG | fetched arXiv 2503.20331: it detects a person crossing a zone between Wi-Fi devices; text says a router's signal changes when a door moves | write "when a person walks through a doorway", or cite a door source
+P11.8.13 | RIGHT | fetched GCAA page: recreational 5 km and day-time only, red zone permit per activity, police not mentioned | -
+P4.11.18 | RIGHT | prompt-99 line 13 quote exact; article has no wall-error ranking, as "we have no source" says | -
+P9.5.2 | RIGHT | same slides check as P9.5.3 | -
+P10.1.15 | RIGHT | read prompt-99 definitions; pooled reading labelled our default, worst villa still printed | -
+P7.4.9 | RIGHT | prompt-99 quote there; 3.8 has no alarm-company list with doors | -
+P11.4.5 | RIGHT | grep of villa.html: "Way in" arrow only, no north or compass | -
+P7.9.14 | WRONG | read text against NIGHT.md 06:50: it says "Waits for hex ... Not decided" and also that hex decided on 06:47 (no drawing); 22 to 44 m matches ant output | delete "Waits for hex ... Not decided"
+P4.8.6 | RIGHT | villa_real.py CORRIDOR=(1.0,1.5); named mass/BRIEF.md has no corridor line | name sim/villa_real.py as source
+P3.2.16 | WRONG | loaded the npz: raven_places filters the sender height only; "2.3 m alone" (1418 pairs) still has 709 pairs received at 2.8 m, same for "2.8 m alone" | not one pole height: rerun with tx and rx both at one height, or say "sender at one height, receivers at both"
+P5.5.8 | RIGHT | 0.113 found in done_log.txt:179 and bat.txt:53; named things/answer.md lacks it | name done_log.txt as source
+P11.6.17 | TOO STRONG | reran: 0.470 and 0.493 at prior 0.5, but from 1 m find rates (TEAM.md:36); text says only "Simulated" | add "at 1 m; no 20 m count"
+P7.6.20 | RIGHT | NIGHT.md 06:50; plan_tests_output ranks 21,1,128,20,98 = 4 of 5 beaten; labelled 1 m | -

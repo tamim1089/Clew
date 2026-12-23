@@ -1,0 +1,28 @@
+P9.1.6 | RIGHT | checked prompt-99 line 4 quote; decision labelled as from the plan | "needs a legal order" has no source; add one or drop
+P5.11.9 | RIGHT | checked prompt-99 definitions (99 % of pieces) and quoted sentence | mark "also print hideable score" as ours
+P3.1.2 | RIGHT | raven/houses_out.txt: 0.18, 0.40, 0.00, 0.00, 0.24 match | not "one front scan each" (four are two passes, union=2); add wrong shares and that G502 is the tuned house
+P1.10.16 | NOT ANSWERED | read owner-file quote and otter P1.10.17 (best front 0.41 at 0.17 wrong) | "go on" and reporting below 99 % do not say whether 99 % is possible; say unknown, best 0.41
+P11.5.20 | RIGHT | live.html has button, unit map, note, fold; labelled not built | -
+P9.8.5 | RIGHT | crow/far.txt and crow_far.py: 0 to 20 dBm, 1 wall, 10 to 40 m gives 7 to 39 dB | delete leftover "hex must allow reading that signal", it clashes with radar only
+P6.8.20 | RIGHT | people.md has the human vs cat requirement; decision labelled ours | add "(not built)"
+P9.8.13 | RIGHT | decision labelled ours; laser through block is plain optics (bee/check.md not opened) | -
+P11.10.7 | WRONG | grep of named F_product.md for Iceni and SafeScan: no match; only heron/sources.md lists it, as unopened search summary | cite heron/sources.md, drop "2020 news only" unless shown
+P4.1.19 | RIGHT | decision labelled ours; reason follows from taping the outer wall | -
+P5.5.11 | TOO STRONG | things/answer.md (named) says habits "may rank two readings of one echo", the opposite; owner's line is about what is drawn | say the source advised ranking and we overrule it; drop "owner wants" for ranking
+P3.10.9 | WRONG | lynx/sources.md read whole: nothing on arrows or handhelds | drop "usual form for a handheld" or give a real source
+P3.1.20 | WRONG | villa_hard.py ~line 98: road = 9 to 15 m from our boundary to the facing garden wall | written "may offer only 13 m"; source gives as little as 9 m
+P8.10.1 | RIGHT | G_buy_list: LibreVNA USD 650 / EUR 700, LP0965 111, checked 12 Dec; quote in prompt-99 | -
+P11.5.13 | RIGHT | "Wall sure" in villa.html; reading_sheet row 7 lists the item; labelled not built | -
+P6.10.15 | RIGHT | prompt-99 line 4 quote; decision labelled | -
+P3.9.18 | RIGHT | decision labelled ours and untested; HARDWARE_SPEC has nothing on charging | drop it as evidence
+P11.5.15 | RIGHT | no color-scheme in live.html or villa.html; villa paper #f6f2ea | live.html is white, not cream
+P9.5.13 | RIGHT | decision labelled ours; no numbers | "dog smells through gaps" unsourced
+P11.9.12 | RIGHT | redid sum: 55.6 to 59.9 m matches heron_far_rows.py | -
+P3.10.8 | TOO STRONG | lynx_places.py only picks places; live.html has no overrule or recount | "screen recounts" add "(not built)"
+P3.7.8 | RIGHT | DECISIONS_FOR_HEX question 3 asks exactly this, unanswered | -
+P2.9.9 | RIGHT | raven/p2_out.txt: -47/-35 (3 patterns), -57/-55 (low rank), from -28/-22: 19, 13, 29, 33 dB | -
+P9.7.18 | RIGHT | prompt-99 line 4 quote; decision labelled | -
+P3.9.10 | RIGHT | labelled a design default, police times unknown | say not met: people.md used 64 min and found 27 %
+P11.4.19 | RIGHT | 0.14 to 0.41 matches crow items P9.10.27; "Stop here and hold still" found in results/figures/app/index_dots_v1.html | 0.41 is for one suspect only (0.26 for three)
+P9.10.13 | RIGHT | decision labelled ours; light cannot pass block | -
+P9.6.18 | RIGHT | decision labelled ours; matches DECISIONS_FOR_HEX 3 suggestion | TEAM.md named but holds nothing on it

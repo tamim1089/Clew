@@ -1,1 +1,2 @@
-P5.10.14 | WRONG | sim/villa_gen.py lines 16-22 and 143-148: every generated villa uses one fixed CATALOGUE of furniture sizes; only places change | delete 'which the generated villas already vary'; say sizes are fixed in the generator
+P5.8.18 | TOO STRONG | doors_and_furniture 3.17: 36 of 184 found, 30 named; 3.9: fridge 10/11, metal 20/24. All near-house scans; nothing from 20 m, where the screen says furniture can't be shown | add "from close up only; from 20 m no furniture is shown"
+P5.8.6 | TOO STRONG | same check as P5.8.18: 30 of 184 is from near scans with faulty edges, nothing from 20 m | add "from close up only; from 20 m no furniture is shown"

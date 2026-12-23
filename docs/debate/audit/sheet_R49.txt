@@ -1,0 +1,111 @@
+# Sheet R49: 22 rows
+
+## P3.10.11
+Problem: Same places for people and walls
+Answer (solved): Wall stops cannot double as listening places: a wall stop lasts 0.5 s and a people stop 120 s, 240 times or 24 dB apart (calculated). People need their own standing places.
+Source named: evidence: docs/debate/agents/lynx/batch_out.txt, README.md
+
+## P1.2.6
+Problem: Walls in the middle of a deep house
+Answer (solved): 20 m: walls in the middle of a deep house were not drawn: of 288 ground wall places with another wall in front, none was marked (street side of G501, G502, G504, G505, frozen rule, simulated; antennas not raised above the garden wall on G501 and G504).
+Source named: sim/lab/fox_batch.py, docs/debate/agents/fox/batch_out.txt
+
+## P10.4.6
+Problem: Pairs of methods on the same houses
+Answer (solved): 20 m: paired on the same four fronts, tape depth minus the radar's own depth changes shown walls by -0.01, +0.10, 0.00 and +0.24. The sign is not the same on all four, so no steady gain is shown; per-house differences are what to report (simulated).
+Source named: evidence: sim/lab/crow_batch.py, docs/debate/agents/crow/batch_out.txt
+
+## P5.2.3
+Problem: Half open
+Answer (ruled out): A leaf at 45 degrees mirrors back only about 27 m along the row at 27 m depth, and the longest 20 m walk spans 15.6 m, so its flash never reaches us (calculated, flat leaf; weak edge echoes not counted).
+Source named: sim/lab/mole_far_rows.py (R = 27 m, R tan angle)
+
+## P10.3.5
+Problem: No radar
+Answer (solved): 20 m: fed receiver noise alone on G502 west and front, the face gate hears no house and draws 0.0 m; with the gate off the same rule draws 108.6 and 81.9 m (simulated). The same gate drawing nothing on the real G504 front is a failure, a missed house, not support.
+Source named: evidence: sim/lab/crow_mass.py, docs/debate/agents/crow/mass_out.txt, docs/debate/claude_unseen_G504_front.txt
+
+## P4.10.4
+Problem: Shuffled places
+Answer (solved): The shuffled control is weak: lines at random places and depths still hit 0.11, 0.15 and 0.09 of walls on G501, G502, G505, against 0.18, 0.40 and 0.24 for the rule (houses already seen, simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P3.6.14
+Problem: Side lobe level
+Answer (ruled out): Element side lobes cannot spill walls here: the farthest wall place from any stop is 35 degrees off the beam and side lobes start near 45 degrees (calculated, 8 to 11 dBi element).
+Source named: evidence: docs/debate/agents/lynx/batch_out.txt, sim/lab/lynx_batch.py, docs/hardware.md
+
+## P3.10.20
+Problem: How to prove the choice beats a fixed route
+Answer (ruled out): There is no chooser to prove: the design walks the whole width of each side with a stop every 10 cm (README).
+Source named: evidence: README.md
+
+## P7.1.14
+Problem: Corridor at least about 1 m wide
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so this habit is not put on the picture and more counting changes nothing. On file: 8 of 8 printed corridors are 1.0 m or wider.
+Source named: docs/prompt-99.md; docs/debate/agents/bee/plans.csv; docs/debate/agents/bee/plans_habits.md
+
+## P4.8.14
+Problem: Threshold for sure, likely, unknown
+Answer (solved): A 'sure' limit set on G502 (8 dB above the frozen one) stays clean elsewhere: G501 0.12 shown, 0.00 wrong; G505 draws nothing. Sure lines are few (houses already seen, simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P9.8.9
+Problem: Radar and photo of the windows
+Answer (ruled out): A photo as an input is out: the goal is a picture "drawn only from what the radar found", so window and door positions are not taken from photos.
+Source named: evidence: docs/prompt-99.md
+
+## P6.12.6
+Problem: Share of sitting people in the test
+Answer (solved): Share of sitting people in the test: Decided by us as a default the owner can change: Keep one third lying and one third sitting, and report each posture apart. Reason: the police mix is unknown; per-posture numbers can be reweighted later.
+Source named: docs/debate/mass/hex_sort.txt; evidence: sim/lab/people_v4_run.py
+
+## P8.9.6
+Problem: Interpolation between places
+Answer (ruled out): Filling in the raw echo between places cannot work from places 40 cm apart: it needs places under 1.6 cm apart at 4.8 GHz, 26 times closer (calculated, two-way quarter wavelength)
+Source named: evidence: sim/lab/seal_batch.py, docs/debate/agents/seal/batch_out.txt
+
+## P11.10.20
+Problem: What we do that none of them does
+Answer (ruled out): Not shown: a whole villa picture from 20 m. From the street on three unseen houses only 0.18, 0.00 and 0.24 of walls were drawn, under the 0.30 mark (simulated); other parts were not scored there.
+Source named: docs/debate/NIGHT.md
+
+## P4.2.1
+Problem: Delay in the outer wall
+Answer (solved): Aimed 20 m scans read marks 2 to 6 cm near after the extra 15 cm shift, so the block face draws 9 to 13 cm deep (simulated, G502 only); the echo chain sum gave 10.5 cm. Other block types need their own number. Rule failed on G501, G504.
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, docs/debate/agents/otter/otter_delay_out.txt
+
+## P4.3.8
+Problem: One wall split into two
+Answer (solved): Joining line pieces within 0.3 m adds 0.2 m of right and 0.0 m of wrong line over G501, G502 and G505 street scans: harmless, and nearly nothing gained (houses already seen, simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P1.2.13
+Problem: Walls on the upper floor seen from below at a steep angle
+Answer (solved): 20 m: upstairs walls are seen weakly from a low pole: 0.10, 0.25, 0.00 and 0.14 of upper wall places on G501, G502, G504, G505, against 0.02 or less for walls moved 2.5 m (street side of G501, G502, G504, G505, frozen rule, simulated).
+Source named: sim/lab/fox_batch.py, docs/debate/agents/fox/batch_out.txt
+
+## P3.9.13
+Problem: First rough picture in one minute
+Answer (solved): One unit from 20 m finds at most about 0.10 of standing people in one minute: 3 dB less than its 2 minute 0.10 (calculated, 1 m sim rescaled). Two opposite units give 0.16 at 2 min. Show people as not known.
+Source named: evidence: docs/debate/agents/lynx/sums_out.txt, docs/debate/agents/wolf/far.out
+
+## P10.2.12
+Problem: Labels by position only
+Answer (solved): 20 m: the place score hides which wall. G502 front shows 0.40 of wall places but only 1 of 5 walls at least half shown; G501 0.18 and 0 of 7; G505 0.24 and 1 of 4; G504 nothing, 0 of 8. Report walls found beside places shown (simulated).
+Source named: evidence: sim/lab/crow_batch.py, docs/debate/agents/crow/batch_out.txt
+
+## P4.9.17
+Problem: Change of threshold between houses
+Answer (ruled out): A limit tied to each scan's noise floor does not hold wrong at 0.2: G505 0.23 wrong (G501 0.00 at 0.11 shown, G502 0.22 wrong) (houses already seen, simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P1.10.8
+Problem: Does a separated sender change it
+Answer (ruled out): 20 m: a sender on the same side still crosses the same walls both ways, and one on the far side gives a depth cell of about 4 m against 0.2 m needed, so a separated sender does not uncover buried walls (calculated, 12 m walks).
+Source named: sim/lab/otter_batch.py (docs/debate/agents/otter/batch_out.txt); geometry
+
+## P4.3.11
+Problem: Wall drawn through a room
+Answer (ruled out): 'No line crosses a room' fails on another house: 1.4 m of G501 street lines lie on no wall line at all; G502 and G505 street have 0.0 m (houses already seen, simulated).
+Source named: docs/debate/agents/crane/batch.txt

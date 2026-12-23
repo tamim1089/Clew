@@ -1,0 +1,28 @@
+P11.5.11 | WRONG | Read app/villa.html: footer (fold "Numbers and assumptions") says "Wall height and floor tiles are assumed"; box default 0.7 m is unmarked | Say the 0.7 m box height is unmarked; wall height is marked only in the folded note
+P7.4.11 | RIGHT | Read hex_sort line, prompt-99 line 4 quote, section 3.8 (approved plans only); decision is attributed to the plan, not the owner | -
+P9.6.15 | RIGHT | hex_sort matches; Federal Register page blocked, checked by web search: z-axis 3 m for 80 % of indoor calls, about one floor | -
+P7.7.19 | RIGHT | Read vote20.txt and bee_vote20.py: changes 0.07 to 0.97 on G501/G502/G504, all over 0.05 | -
+P6.12.5 | RIGHT | hex_sort; people_v4_run.py uses one third each posture; marked as changeable default | -
+P9.9.10 | RIGHT | hex_sort line matches; a decision, attributed to us | -
+P10.8.3 | WRONG | NIGHT.md 06:50: owner chose Google Drive (rclone) in place of the USB disk; row still says "It waits for the USB disk". df now 1.4 GB free, over the floor | Drop the USB sentence and the old disk figure; say copy to Drive
+P9.7.13 | RIGHT | hex_sort and prompt-99 line 4 quote match; TEAM.md adds nothing | -
+P7.6.19 | RIGHT | aim_rerun: -17.53 and -15.48 dB; +2.89 found in bee/plan_edits_G503_5.txt; only one G503 far file in results/neon | Name plan_edits_G503_5.txt as source for 2.89
+P11.5.10 | RIGHT | villa.html draws beds and sofas with shapes; sheet Q8 asks about furniture | -
+P11.8.18 | RIGHT | hex_sort; no login, log or expiring key in villa.html | -
+P9.6.17 | RIGHT | hex_sort; TEAM.md "Touching the house (hex)" ruled out | -
+P6.10.20 | RIGHT | hex_sort line matches; decision attributed to us | -
+P2.8.4 | RIGHT | Reran raven_p1.py mean west and front: 12.9/3.8 and 7.0/2.1 before and after; remove_far.md table 23 to 39 dB | -
+P6.11.20 | RIGHT | hex_sort; TEAM.md rules out touching the house; inside tools stated as never asked | -
+P6.11.17 | RIGHT | hex_sort line matches; decision attributed to us | -
+P5.6.17 | RIGHT | hex_sort; no basement in villa_gen.py or villa.py | -
+P9.7.11 | RIGHT | hex_sort and prompt-99 quote match | -
+P9.5.1 | TOO STRONG | pdftotext of GSR Part 3 slides: human imaging for concealed objects or criminal/security threat is "only justified in exceptional circumstances", not never | Say: only justified in exceptional circumstances (IAEA GSR Part 3 slides), so we do not use it
+P11.2.14 | RIGHT | pdftotext of NIJ 245746: "Most states require a warrant" unless active situation | -
+P2.10.15 | RIGHT | houses_out.txt: G501 0.18/0.24, G504 nothing at -12.9 dB, G505 0.24/0.25, G502 0.40/0.17 | -
+P11.8.8 | RIGHT | hex_sort; no time or hash in villa.html; live.html shows only a relative "looked N ago", no scan log | -
+P5.5.12 | TOO STRONG | things/answer.md, hex_sort: "the owner wants only what the radar found" is the plan's line (prompt-99), which other rows mark as not the owner's own sentence | Say: the plan the owner started asks for only what the radar found
+P9.9.8 | NOT ANSWERED | PROBLEMS.md: the row is "weight" of each helper sensor (P9.9); no weight given; owner's set-up says two men or two drones, nothing about a second carrier, and drones make weight matter | Give weights per helper or leave open
+P11.4.20 | WRONG | reading_sheet.md: "Not testable on this sheet: P11.4.20 (countdown)... mock-up is needed first"; row says "needs people: reading_sheet.md, 30 minutes" | Say a mock-up is needed before any reading test
+P11.6.8 | WRONG | app/live.html already draws once-seen walls dashed and unknown areas hatched (villa.html too: "Wall likely" dashed, "Unknown" hatched); row says "not built" | Say built in the app, not yet tested with readers
+P11.6.20 | RIGHT | reading_sheet Q10; DHS "100 % confidence on invalid targets" found in heron/sources.md (not in the named files) | Name heron/sources.md
+P7.3.13 | WRONG | bee_rules.py and rules_stats.txt contain nothing on curtains or lights (grep 0), though named as source | Remove that source or mark the sentence as general knowledge without source

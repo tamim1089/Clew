@@ -82,3 +82,12 @@ NOW 04:56, kill numbers written before the run (sim/lab/fox_now.py, aimed G502 w
 P1.8.12 | kill | if 0 antenna places in the two files have a straight line through both east openings, these scans cannot answer the row
 P1.2.7 | kill | "short walls are found as often" dies if solid pieces under 1.5 m are shown at less than half the share of longer ones
 P1.5.4 | kill | median end error of found runs over 0.5 m
+ROUND 3, kill lines written 07:31 before the run (sim/lab/fox_batch.py, street files of G501, G502, G504, G505, frozen crane_far_v4 rule):
+P1.2.2 kill of "walls behind others are hidden": walls with 2 or more in front are shown at over half the share of walls with none in front
+P1.2.7 kill of "short walls are found as often": pieces under 1.5 m shown at under half the share of longer ones
+P1.2.8 kill of "the map sees doorways": doorway places are marked at 0.8 of the solid share or more
+P1.2.13 kill of "upstairs is partly seen from the street": upper wall share not over the moved-wall share by 0.1 on 3 of 4 houses
+P1.7.15 kill: the true plan's rank among 100 decoys is no better than chance (median rank over houses 25 or worse)
+P1.8.11 kill of "a first wall at 6 to 9 m is found": its share under 0.30
+P1.8.19 kill of "the deaf side is special to G502": another house with under 0.20 of wall places shown
+P1.6.15 sum: two pole rows. Coherent adding gains 10 log10(2) = 3.0 dB in signal over noise, adding strengths about 5 log10(2) = 1.5 dB; difference 1.5 dB, under the 2 dB kill line of the row.

@@ -1,0 +1,116 @@
+# Sheet R44: 23 rows
+
+## P2.1.8
+Problem: Neighbour house front
+Answer (solved): Answered: No. Every side with room is used; a side with no standing room is shown as not seen. What is known: Question for hex: the G502 practice house has neighbour houses 4.2 to 5.9 m from three sides, so 20 m is possible only from the street side. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not their own sentence): "Two people or drones can walk around all four sides".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/otter/check.md
+
+## P4.5.5
+Problem: Agreement in position within the error
+Answer (solved): Answered: Yes, plan for both sides where there is free ground; otherwise that side is shown as not seen. What is known: Is there usually 20 m of free ground on a second side facing the first, yes or no? Agreement of two facing sides can be had only then; the street side alone cannot give it (simulated). Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not their own sentence): "Two people or drones can walk around all four sides".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/crane/far_bee.txt
+
+## P3.8.15
+Problem: Two of our own units disturbing each other
+Answer (solved): One or two tones hit per reading, fresh each time, move west shown 0.35 to 0.33-0.36 and wrong 0.21 to 0.21-0.25, front not at all (simulated, G502 only). Small; the same tone lost at every stop is far worse (wrong to 0.63).
+Source named: evidence: docs/debate/agents/lynx/batch_out.txt, sim/lab/lynx_batch.py
+
+## P6.12.5
+Problem: Share of lying people in the test
+Answer (solved): Share of lying people in the test: Decided by us as a default the owner can change: Keep one third lying and one third sitting, and report each posture apart. Reason: the police mix is unknown; per-posture numbers can be reweighted later.
+Source named: docs/debate/mass/hex_sort.txt; evidence: sim/lab/people_v4_run.py
+
+## P7.8.14
+Problem: Gradient through the ray tracer
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so plan-making and guessed walls are not built. On file: gradient search through the tracer found no usable slope at 5 cm steps (research note).
+Source named: docs/prompt-99.md; docs/research/one-side/C_layout.md
+
+## P4.9.1
+Problem: Hand made rule
+Answer (ruled out): The hand rule does not carry to other houses: street side G501 0.18 shown, G504 0.00, G505 0.24, mark 0.30 (simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P5.11.10
+Problem: Score weighted by danger
+Answer (solved): Answered: No weighting; every piece counts once. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not their own sentence): "Keep these definitions as they are. A number below 99 % is reported as not reached".
+Source named: docs/debate/mass/hex_sort.txt; none yet
+
+## P9.10.24
+Problem: Submarine sonar
+Answer (solved): 20 m: marking the garden-wall copy depths as cannot-tell removes 15 % of G501's true wall places, 4 % of G505's and none on G502 and G504, over the 10 % line set before, so it is too costly as a fixed rule (simulated, four fronts).
+Source named: evidence: sim/lab/crow_batch.py, docs/debate/agents/crow/batch_out.txt
+
+## P11.7.5
+Problem: Labels on rooms
+Answer (ruled out): 20 m: no room number or use is written. Lines from the front and west together close 0 of 5 true ground-floor rooms, with the outer walls given (simulated, G502 only).
+Source named: sim/lab/heron_batch.py
+
+## P3.1.3
+Problem: Distance to the wall
+Answer (ruled out): 20 m: the distance is not ours to choose: the set-up is two men or two drones about 20 m outside the garden wall (docs/debate/mass/BRIEF.md, owner's words).
+Source named: docs/debate/mass/BRIEF.md
+
+## P11.8.15
+Problem: Medical devices nearby
+Answer (solved): 20 m: pacemakers above 385 MHz are tested with 120 mW into a dipole standing for 15 cm from the implant (ISO 14117, source). Our 25 mW with 8 dBi radiates less than that; keep the antenna 20 cm from any body (calculated). Above 3 GHz the standard asks no test.
+Source named: https://cdn.standards.iteh.ai/samples/73915/4058bd4cddd74c5ca265bece2ce55588/ISO-14117-2019.pdf
+
+## P2.8.20
+Problem: Only strengths were kept in most tests
+Answer (solved): 20 m: taking 3 patterns off using strengths only leaves the garden copy at -48 dB west and -38 front, against -46 and -28 with phase in the same code (-47, -35 with the frozen code), so for this filter keeping only strengths lost nothing (simulated, G502 aimed, copy level only).
+Source named: sim/lab/raven_batch.py; docs/debate/agents/raven/batch_out.txt
+
+## P7.7.8
+Problem: Sampling plans that fit the facade
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so plan-making and guessed walls are not built. On file: facade openings to cut the space of plans were not tried.
+Source named: docs/prompt-99.md; sim/lab/bee_mapmatch.py, docs/debate/agents/bee/mapmatch_06.txt, mapmatch_hard.txt
+
+## P1.10.17
+Problem: If not, what is the highest honest number
+Answer (solved): 20 m, inner walls, simulated, frozen rule: on three unseen house fronts it shows 18 % (G501, 24 % wrong), 0 % (G504) and 24 % (G505, 25 % wrong). On the practice house it was tuned on, the best front run is 41 % at 17 % wrong. No higher number holds today.
+Source named: docs/debate/NIGHT.md (07:18, 07:21, 07:23); docs/debate/claude_unseen_G501_front.txt; docs/debate/claude_unseen_G504_front.txt; docs/debate/claude_unseen_G505_front.txt; docs/debate/claude_there_and_back.txt
+
+## P9.10.11
+Problem: Brain imaging from the scalp
+Answer (ruled out): A prior from where walls sit in 35 other made-up houses, added to the echo map, changes AUC from 0.75 to 0.76, 0.82 to 0.82, 0.68 to 0.69 and 0.64 to 0.73 on four fronts: a real gain on only one (simulated, weight 1, not tuned).
+Source named: evidence: sim/lab/crow_batch.py, docs/debate/agents/crow/batch_out.txt
+
+## P4.10.7
+Problem: Lines at the depth of the garden wall
+Answer (ruled out): Blanking 1 and 2 garden depths does not remove the wrong lines: 2.8 of 11.8 m on G501 and 2.6 of 10.6 m on G505 lie on no wall (houses already seen, simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P1.6.15
+Problem: Bits lost by keeping only the strength
+Answer (ruled out): 20 m: with the two pole rows in use, keeping phase instead of strength across rows can gain at most 1.5 dB against noise (10 log 2 against 5 log 2), under the 2 dB kill line (calculated; clutter cancelling is not counted).
+Source named: sum in docs/debate/agents/fox/check.md
+
+## P7.2.7
+Problem: Guest toilet
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so this habit is not put on the picture and more counting changes nothing. On file: guest toilet near majlis in 16 of 19 plans.
+Source named: docs/prompt-99.md; docs/debate/agents/bee/plans.csv; docs/debate/agents/bee/plans_habits.md
+
+## P2.7.14
+Problem: Adaptive filter with a reference antenna pointing back
+Answer (ruled out): 20 m: a reference antenna pointing back cannot cancel the garden copy, which arrives from the front by way of the house face; it hears what is behind us only (geometry, calculated).
+Source named: docs/debate/agents/raven/paper.md
+
+## P6.1.16
+Problem: Smell and carbon dioxide
+Answer (solved): Smell and carbon dioxide: Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/debate/agents/FAR.md
+
+## P6.10.15
+Problem: Phone signal height
+Answer (solved): Phone signal height: Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md
+
+## P8.9.18
+Problem: Start up time
+Answer (solved): Start-up is known and paid once per process: 248 s for the first house against 17 to 19 s a window after, with six processes at once (measured on the card)
+Source named: evidence: docs/debate/mass/LEVERS.md
+
+## P2.10.10
+Problem: Tone spacing halved
+Answer (solved): 20 m, west side only: with 8 MHz steps (repeat 18.74 m) against 4 MHz from one trace, walls read 13.5 and 13.4 of 36.9 m with 1.9 m false, and 0.5 to 0.6 m of 16.5 m of marks differ, so folding changes little there (simulated, unaimed scan). Back side not run.
+Source named: sim/lab/raven_p1.py; docs/debate/agents/raven/p1_out.txt

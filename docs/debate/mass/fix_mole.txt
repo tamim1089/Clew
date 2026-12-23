@@ -1,0 +1,4 @@
+P5.5.7 | WRONG | fetched arXiv 2503.20331: it detects a person crossing a zone between Wi-Fi devices; text says a router's signal changes when a door moves | write "when a person walks through a doorway", or cite a door source
+P5.1.12 | TOO STRONG | front door is behind a 2 m wall as the row says, so an officer 20 m out cannot see it; "his eye beats radar" unsupported; mole_things.txt has only door echo levels | say: seen only once someone is at the gate or above the wall
+P5.5.19 | WRONG | fetched the fireengineering article: nothing about a camera through a curtain showing doors (only thermal camera inside, and blinds) | remove that source or the sentence
+P5.5.4 | TOO STRONG | hex_sort matches, but "sends nothing into the house" is false as written: the radar beams radio into it | "puts no equipment or pressure sensor in the house"

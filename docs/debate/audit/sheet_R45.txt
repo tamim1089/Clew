@@ -1,0 +1,116 @@
+# Sheet R45: 23 rows
+
+## P8.1.2
+Problem: Surface waves along walls
+Answer (ruled out): Creeping waves on a flat wall face: at 1 and 3 m, antennas 0 to 4 m apart, the part one mirror ray lacks is 49 to 60 dB under the wall echo (2D line source, 20 and 25 cm concrete slab; calculated), far under the 20 dB line. Corners not tried.
+Source named: sim/lab/ant_fullwave.py; docs/debate/agents/ant/slabwave_output.txt
+
+## P4.8.19
+Problem: Stairs link both floors
+Answer (ruled out): The stairs are not found from a front scan: riser depths are hit over the stair lanes in 0.02 to 0.25 of cases, close to lanes beside it, on three houses (houses already seen, simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P11.3.15
+Problem: One unit dead
+Answer (solved): On the practice house screen, a unit that stops leaves its walls turning red after 60 s: the side unit holds 12 wall lines (10.1 m), the street unit 5 (9.8 m). The lines come from a simulated scan and are partly wrong; no officer has tried it.
+Source named: evidence: app/live.html; sim/lab/gecko_batch.py
+
+## P3.6.5
+Problem: Spiral with circular polarisation
+Answer (ruled out): No circular or spiral antenna is in the design: the buy list is the linear AN220207. A circular channel also did nothing against the main false walls on a close scan (DECISIONS).
+Source named: evidence: docs/hardware.md, docs/debate/DECISIONS.md
+
+## P4.11.18
+Problem: Harm of a wrong wall for an officer
+Answer (solved): Answered: No trade is chosen: missed and false are both held to the 99 % limits, and both numbers are printed. What is known: How bad is a wall that is not there? It can make an officer go round or misjudge cover. Please ask one officer which error is worse; we have no source. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not their own sentence): "Keep these definitions as they are. A number below 99 % is reported as not reached".
+Source named: docs/debate/mass/hex_sort.txt; https://www.fireengineering.com/magazine/residential-primary-search-their-lives-depend-on-it/
+
+## P9.5.2
+Problem: Gamma backscatter
+Answer (solved): Gamma backscatter: Decided by us as a default the owner can change: No X-ray, gamma or neutron method. Reason: radiation on people inside is not justifiable.
+Source named: docs/debate/mass/hex_sort.txt; evidence: https://www.u-tokai.ac.jp/uploads/2025/04/2025_04_GSR-Part-3.pdf (university slides on IAEA GSR Part 3)
+
+## P6.5.16
+Problem: Noise figure
+Answer (ruled out): A better front end does not close the gap: 6 to 2 dB noise figure gives 4 dB and sitting people lack 12 dB (calculated), a factor of 6 short, before the leak is counted.
+Source named: evidence: sim/lab/wolf_batch.py, docs/debate/agents/wolf/batch_out.txt
+
+## P3.10.2
+Problem: Expected gain of each next place
+Answer (ruled out): The design has no next place chooser: the walk is fixed, the whole width of the side with a stop every 10 cm (README).
+Source named: evidence: README.md, docs/debate/agents/lynx/results.txt
+
+## P6.8.15
+Problem: Answer to a loudspeaker
+Answer (solved): Answer to a loudspeaker: Decided by us as a default the owner can change: The tool gives no prompt to knock, call or make noise; if they do on their own order, the live picture just shows what moves. Reason: it warns the people inside, so it is the commander's call.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md
+
+## P5.5.10
+Problem: Doors near corners
+Answer (solved): Decided by us as a default the owner can change: No house habits in version one, neither to draw nor to rank echoes. Reason: unmeasured in real UAE villas, and the plan the owner started asks for only what the radar found (docs/prompt-99.md, not their own sentence). What is known: May the tool use house habits to rank unclear echoes (never to draw them), yes or no? Doors near corners is one, unmeasured in real UAE villas.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/things/answer.md
+
+## P1.4.12
+Problem: Inner walls
+Answer (solved): 20 m: with the house's own clutter, inner walls are only partly drawn, 0.28, 0.48, 0.00 and 0.31 of ground places on G501, G502, G504, G505, against 0.00 for walls moved 2.5 m, and none behind another wall (street side of G501, G502, G504, G505, frozen rule, simulated). Noise sums alone overstate it.
+Source named: sim/lab/fox_batch.py, docs/debate/agents/fox/batch_out.txt
+
+## P7.8.12
+Problem: Scene as a field
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so plan-making and guessed walls are not built. On file: no occupancy field is built.
+Source named: docs/prompt-99.md; https://arxiv.org/abs/2610.22120
+
+## P4.10.5
+Problem: No radar, only the average plan
+Answer (solved): A radar-free average of the other houses' plans gets 0.12, 0.02 and 0.24 shown with 0.78, 0.99 and 0.53 wrong on G501, G502, G505; the radar lines are 0.24, 0.17, 0.25 wrong (houses already seen, simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P2.4.19
+Problem: Sidelobe of the outer wall in angle
+Answer (ruled out): 20 m: a flat blank outer wall makes no side echoes in angle at inner depths, because every point 0.6 m or more behind it is read at a range 13 depth cells or more past its echo (calculated). Window edges and corners are other rows.
+Source named: sim/lab/otter_batch.py (docs/debate/agents/otter/batch_out.txt)
+
+## P4.3.1
+Problem: Wall drawn too long
+Answer (solved): The longest run of line on a wall's own line past its end or a doorway is 0.8 m on G501, 0.8 m on G502 and 1.0 m on G505 street scans, not over the 1 m kill line (houses already seen, simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P6.8.14
+Problem: Reaction to a phone call
+Answer (solved): Reaction to a phone call: Decided by us as a default the owner can change: The tool gives no prompt to knock, call or make noise; if they do on their own order, the live picture just shows what moves. Reason: it warns the people inside, so it is the commander's call.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md
+
+## P8.1.1
+Problem: Waves inside hollow blocks
+Answer (ruled out): Cavity echoes are in the hollow table: by 0.8 GHz band it agrees with a separate grid solver within 2.3 dB passage and 0.3 dB reflection, under the 3 dB line (2D, field along the webs, 0 and 40 deg, 5 block shapes; calculated). Single tones: see P8.3.5.
+Source named: sim/lab/ant_blockcheck.py; docs/debate/agents/ant/blockcheck_output.txt
+
+## P9.8.4
+Problem: Radar and router
+Answer (ruled out): Listening to the house router is out: version one uses no phones, routers, microphones or lasers aimed at the home (a default decided by us on P9.6.15, the owner can change it).
+Source named: evidence: docs/debate/mass/hex_sort.txt
+
+## P6.1.17
+Problem: Phone and watch signals
+Answer (solved): Phone and watch signals: Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/debate/agents/FAR.md
+
+## P3.7.20
+Problem: Pairs that hear walls at right angles to the facade
+Answer (ruled out): No front sender with back receiver is in the design: each man uses his own two antennas. Side walls are heard by the man on that side (west walk 0.35 shown, 0.21 wrong, simulated, G502 only).
+Source named: evidence: README.md, docs/debate/agents/lynx/rows_runs.txt
+
+## P2.7.16
+Problem: Predict bounces of the outer wall from its own echo
+Answer (solved): 20 m: predicting the outer wall's bounces from its own echo was run (face echo times a median template): false walls at -40 dB fall from 19.8 to 1.5 and 9.7 to 1.8 m on G502, but G503 goes 25.0 to 29.9 m, so it does not carry over (simulated).
+Source named: docs/debate/agents/raven/remove_far.md
+
+## P1.10.16
+Problem: Is 99 % possible from outside with radar alone
+Answer (solved): Answered: Yes, go on; the screen reports what is below 99 % as not reached. What is known: Question for hex: the best from 20 m so far is about a third of the inner wall, one house (simulated), and 99 % is not shown by anyone. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not their own sentence): "Keep these definitions as they are. A number below 99 % is reported as not reached".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/otter/check.md
+
+## P1.7.15
+Problem: Mutual information between scan and plan
+Answer (solved): 20 m: the true ground plan's depths rank 5, 3, 11 and 28 of 101 against 100 random depth sets on G501, G502, G504, G505, median 8 where chance is 51, about 2 to 5 bits (mean map level along the walls, wall spans given to the judge; simulated).
+Source named: sim/lab/fox_batch.py, docs/debate/agents/fox/batch_out.txt

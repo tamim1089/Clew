@@ -1,0 +1,116 @@
+# Sheet R46: 23 rows
+
+## P8.9.16
+Problem: Several villas in one batch
+Answer (solved): Several scans run side by side on one card: six processes with the two-man places gave 10 times the speed, same picture (measured, gain of the side-by-side part alone not separated)
+Source named: evidence: docs/debate/mass/LEVERS.md
+
+## P3.7.5
+Problem: One drone and one officer
+Answer (solved): The wall band is for radars within 1 m of the wall (EN 302 066, TDRA, our audit), so a drone at 20 m has no such class. Breathing with hover shake is not shown; one method found it with 4 cm shake on made-up data, 16 runs.
+Source named: evidence: docs/debate/agents/proof/items.md, docs/hardware.md, docs/debate/agents/bat/shake_method.md
+
+## P3.10.13
+Problem: Two units planned together
+Answer (solved): A pair beats its better place in about 1 % of cases (1 m, method test). At 20 m, 16 min, standing: one unit 0.19, neighbouring 0.26, opposite 0.29; garden wall guessed, sitting and lying 0.04 or less. Plan two sides.
+Source named: evidence: docs/debate/agents/lynx/results.txt, docs/debate/agents/wolf/far.out
+
+## P4.9.13
+Problem: Noise in the training scans
+Answer (solved): A slow along-walk position drift of 5, 20 or 50 mm leaves the G502 street scan at 0.39 to 0.41 shown; wrong rises from 0.17 to 0.22 only at 50 mm. One house, seen, simulated.
+Source named: docs/debate/agents/crane/batch.txt
+
+## P7.8.19
+Problem: Parts that can be frozen
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so plan-making and guessed walls are not built. On file: there are no parts to freeze.
+Source named: docs/prompt-99.md; https://cogitatiopress.com/urbanplanning/article/download/7775/3670
+
+## P1.2.8
+Problem: Walls broken by many doorways
+Answer (solved): 20 m: the picture does not separate a doorway from wall: 0.31 of 183 places in shut inner doorways are marked against 0.23 of 766 solid places (street side of G501, G502, G504, G505, frozen rule, simulated). Doorways cost no drawn wall and are not found as doorways.
+Source named: sim/lab/fox_batch.py, docs/debate/agents/fox/batch_out.txt
+
+## P7.7.11
+Problem: Bias to common houses
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so plan-making and guessed walls are not built. On file: bias to common houses was not measured.
+Source named: docs/prompt-99.md; sim/lab/ant_plan.py; docs/debate/agents/ant/plan_tests_output.txt
+
+## P2.8.9
+Problem: Two witnesses agreed on the same false echo
+Answer (ruled out): 20 m: two men agreeing is no proof: the copy made by the house face lies at the garden depth for any stand distance (path 2R + 2g), so both see it at the same place (geometry, calculated).
+Source named: docs/debate/agents/raven/paper.md
+
+## P7.7.19
+Problem: Stop rule
+Answer (ruled out): 20 m: stopping when no wall share moves by over 0.05 did not work: adding 200 plans still moved a share by 0.07 to 0.97 up to 1000 plans (G501, G502, G504, simulated); G505 got to 0.01 only after 800. Stop on a time limit instead.
+Source named: sim/lab/bee_vote20.py; docs/debate/agents/bee/vote20.txt
+
+## P1.2.7
+Problem: Short walls under 1 m
+Answer (solved): 20 m: short solid pieces are drawn as often as long ones, 0.26 of 76 places under 1.5 m against 0.23 of 690 places longer; both are low (street side of G501, G502, G504, G505, frozen rule, simulated).
+Source named: sim/lab/fox_batch.py, docs/debate/agents/fox/batch_out.txt
+
+## P10.5.7
+Problem: What does theory allow
+Answer (solved): Noise alone does not set the wall limit at 25 mW: the far outer wall behind 3 inner walls is still 39 dB over noise. At 1 microwatt it is 15 dB over behind 2 inner walls and 5 dB under behind 3 (calculated). What clutter allows is not computed.
+Source named: evidence: sim/lab/fox_far_rows.py
+
+## P4.11.20
+Problem: Whether 99 % is the right target for every wall
+Answer (solved): Answered: 99 % stays the target for every wall; marks below it are reported as not reached. What is known: 99 % for every wall has no simulated support at a distance (best 0.76 at 20 % wrong). Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not their own sentence): "Keep these definitions as they are. A number below 99 % is reported as not reached".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/DECISIONS.md
+
+## P4.4.16
+Problem: Shadow edges as anchors
+Answer (ruled out): The deeper wall's echo steps a median +0.5 dB across a near wall end over 12 ends on G501, G502 and G505, under the 3 dB kill line (houses already seen, simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P3.7.1
+Problem: Two officers on one side
+Answer (ruled out): The design has no sender on one man and receiver on the other: each man carries his own two antennas on one pole (README, how two people would use it).
+Source named: evidence: README.md
+
+## P7.9.14
+Problem: House type never seen in training
+Answer (solved): Answered: No. The tool uses no drawing of the house. What is known: At 1 m, method test: For a house type not in the list the match still names a winner, with 22 to 44 m of wrong inner wall (simulated, 5 villas). It must never be shown as this house's plan. Said where: owner 2026-12-23 06:47: "for the drawing no need".
+Source named: docs/debate/mass/hex_sort.txt; sim/lab/ant_plan.py, output docs/debate/agents/ant/plan_tests_output.txt
+
+## P7.2.20
+Problem: Villas split into flats
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so this habit is not put on the picture and more counting changes nothing. On file: evictions from split villas are reported, no share found.
+Source named: docs/prompt-99.md; https://www.khaleejtimes.com/uae/dubai-illegal-partitioned-rooms-crackdown
+
+## P6.8.6
+Problem: Heart rate
+Answer (ruled out): Heart rate is not usable from 20 m: the heart echo is 20 to 34 dB under breathing (calculated), and breathing itself is already too weak there for half of sitting people.
+Source named: evidence: sim/lab/wolf_batch.py, docs/debate/agents/wolf/batch_out.txt
+
+## P7.1.8
+Problem: Kitchen near the service door
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so this habit is not put on the picture and more counting changes nothing. On file: 17 of 21 read plans have a kitchen side door (81 %, range 60 to 92).
+Source named: docs/prompt-99.md; docs/debate/agents/bee/plans.csv; docs/debate/agents/bee/plans_habits.md
+
+## P3.10.16
+Problem: Place to separate the two floors
+Answer (solved): Floor labels from a second scan at 4.5 and 6 m: "upstairs" right for 1.2 of 1.2 m, "ground" only 9.9 of 17.2 m (0.58), under the 80 % line (simulated, G502 west, scan not aimed). Ground labels cannot be trusted.
+Source named: evidence: docs/debate/agents/lynx/batch_out.txt, sim/lab/lynx_batch.py
+
+## P6.8.9
+Problem: Step length
+Answer (ruled out): Step length cannot be read at our 4 looks a second: the limb lines are at 16 to 21 Hz and the looks show up to 2 Hz (calculated). The measured Wi-Fi gait result used faster records.
+Source named: evidence: sim/lab/wolf_batch.py, docs/debate/agents/wolf/batch_out.txt
+
+## P3.7.19
+Problem: Number of pairs that give new facts
+Answer (solved): West: cross pairs give more wall (shown 0.29 to 0.35) and fewer false lines (0.38 to 0.21). Front: less wall (0.38 to 0.30, about 9.0 to 7.1 of 23.7 m) for fewer false (0.27 to 0.23). Simulated, G502 only, 20 m.
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, docs/debate/agents/crow/items.md
+
+## P8.8.16
+Problem: Comparison with a second program
+Answer (ruled out): Trusting the tracer within 3 dB of our own full-field code is ruled out: wall end 1.0 dB, window front 4.7 dB and wooden box corner 10 dB too strong (simulated, 2D, those three shapes)
+Source named: evidence: docs/handover/parts/simulator_and_realism.md, sim/lab/seal_batch.py
+
+## P9.10.4
+Problem: Owls
+Answer (ruled out): Listening to what the house itself sends is out: version one uses no phones, routers, microphones or lasers aimed at the home (a default decided by us on P9.6.15, the owner can change it).
+Source named: evidence: docs/debate/mass/hex_sort.txt

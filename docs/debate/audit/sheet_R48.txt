@@ -1,0 +1,111 @@
+# Sheet R48: 22 rows
+
+## P3.3.15
+Problem: Path that keeps the outer wall echo constant
+Answer (solved): 20 m: steering the radar by the face echo is not limited by noise: the face is about 54 dB over noise per tone, which fixes distance to about 0.01 mm against the 1 mm needed; pointing changes its strength, not its delay (calculated, flat face).
+Source named: docs/debate/agents/raven/paper.md
+
+## P7.8.10
+Problem: Scene as a graph
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so plan-making and guessed walls are not built. On file: a room graph is only a check on a built plan.
+Source named: docs/prompt-99.md; https://arxiv.org/abs/2612.01873
+
+## P4.2.14
+Problem: Doorway shifts the visible part
+Answer (solved): Lanes by doors show less on all floors: 13 of 35 against 162 of 381 west, 13 of 60 against 57 of 186 front; west ground only is not consistent (10 of 15, 73 of 97). Lines also fill openings (10 of 10, 14 of 19). Simulated, G502 only.
+Source named: evidence: docs/debate/agents/lynx/rows_runs.txt, docs/debate/agents/crow/items.md
+
+## P7.7.5
+Problem: Real plan data sets from other countries
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so plan-making and guessed walls are not built. On file: foreign plan sets lack majlis and service wings.
+Source named: docs/prompt-99.md; https://arxiv.org/abs/2612.01873
+
+## P5.5.11
+Problem: Bathroom doors on corridors
+Answer (solved): Decided by us as a default the owner can change: No house habits in version one, neither to draw nor to rank echoes. Reason: unmeasured in real UAE villas, and the plan the owner started asks for only what the radar found (docs/prompt-99.md, not their own sentence). What is known: May the tool use house habits to rank unclear echoes (never to draw them), yes or no? A narrow bathroom door on a corridor is one, unmeasured.
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/things/answer.md
+
+## P7.2.9
+Problem: Bedrooms with own bath
+Answer (ruled out): 20 m: depth cells are not the limit: thin walls 0.25 m apart are 5 cells of 4.7 cm (calculated). Upstairs walls are barely drawn anyway: 0.01, 0.00, 0.14 shown on G501, G504, G505 (simulated, street side).
+Source named: sim/lab/bee_batch.py; docs/debate/agents/bee/batch3.txt
+
+## P4.3.16
+Problem: Wall ends that do not meet
+Answer (ruled out): Snapping ends to a crossing line within 0.5 m adds 0.1 m right and 0.1 m wrong on aimed G502 west and front, so it gains nothing (houses already seen, simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P6.11.16
+Problem: Ask the building: water and power use
+Answer (solved): Ask the building: water and power use: Answered: Radar only in version one; this is not put on the picture. What police do with it elsewhere is their own procedure. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not the owner's own sentence): "drawn only from what the radar found".
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md
+
+## P4.4.2
+Problem: Line along the row
+Answer (ruled out): Raising the run from 0.8 to 1.2 m on G501 and G505 drops 4.3 m of right lines and 1.4 m of wrong ones, so the longer run dies by its kill line (houses already seen, simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P7.8.3
+Problem: Doors and people
+Answer (ruled out): 20 m: walking paths cannot give doors: behind one inner wall a walker is heard in at most about 6 looks in 100 (calculated by scaling near levels, not run at 20 m), so there is no track to find a door in.
+Source named: sim/lab/bee_batch.py; docs/debate/agents/ant/walkers.md
+
+## P7.2.8
+Problem: Master bedroom with bath and dressing room
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so this habit is not put on the picture and more counting changes nothing. On file: own bath for the master bedroom in 26 of 28 plans.
+Source named: docs/prompt-99.md; docs/debate/agents/bee/plans.csv; docs/debate/agents/bee/plans_habits.md
+
+## P4.10.18
+Problem: Threshold set before the test
+Answer (ruled out): With the limit frozen on G502, wrong is 0.24 on G501 and 0.25 on G505, over the 0.2 kill line; G504 draws nothing (simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P4.9.19
+Problem: Test on G503 to G505
+Answer (ruled out): The old learned rule's inputs were made at 1 m and the owner's words are '1.0 m results only method test', so it is dropped, not rebuilt; new far-scan rules are P4.9.2 and P4.9.3.
+Source named: docs/debate/mass/BRIEF.md
+
+## P3.7.17
+Problem: Loss map through the house
+Answer (ruled out): A loss map needs sender and receiver on opposite sides with one clock; the design gives each man his own two antennas on one pole, so no path is measured through the house.
+Source named: evidence: README.md, docs/handover/parts/walls.md
+
+## P2.4.17
+Problem: Edge of the scan row
+Answer (solved): 20 m: a flat wall answers from a patch 2.0 to 2.25 m wide, so antennas must reach 1.1 m past the outermost map lane. The far scans reach 1.0 m, but 0.7 m at the east end of the front, 0.4 m short there, so that end is weaker (calculated; antenna span read from the files).
+Source named: sim/lab/otter_far_rows.py (docs/debate/agents/otter/otter_far_rows_out.txt); sim/lab/otter_mass.py (docs/debate/agents/otter/mass_out.txt)
+
+## P1.6.17
+Problem: Bits lost by scoring only the peaks
+Answer (solved): 20 m: taking only peaks loses at most about 12 % of true wall places: a peak lies within 0.2 m of 88 % on G502 west and 89 % on front (simulated). Peaks are so dense (97 and 91 % for walls moved 2.5 m) that they do not by themselves tell wall from no wall.
+Source named: sim/lab/fox_now.py and fox_far_three.py
+
+## P9.8.2
+Problem: Radar and laser scan of the outside
+Answer (solved): 20 m: the radar's own garden depth is within 0.12 m of the tape on G501, G504, G505 but off by 1.25 m on G502 (3.07 against 1.82), where shown walls fall from 0.40 to 0.30. So a tape or laser reading of the wall-to-house distance is needed (simulated, four fronts).
+Source named: evidence: sim/lab/crow_batch.py, docs/debate/agents/crow/batch_out.txt
+
+## P5.11.11
+Problem: Hidden objects left out or not
+Answer (solved): Answered: Hidden pieces stay in the count as misses; the hidden share is printed beside it. What is known: hex: do pieces with no echo at all (behind metal, table tops) stay in the count as misses? Bat says yes, and print the hidden share beside it. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not their own sentence): "Keep these definitions as they are. A number below 99 % is reported as not reached".
+Source named: docs/debate/mass/hex_sort.txt; sim/lab/things_physics.py (run 2026-12-22 by Bat; material and face tables)
+
+## P3.1.9
+Problem: Corners of the plot
+Answer (ruled out): 20 m: from a plot corner the front and side walls are seen near 45 degrees and a flat face mirrors the signal away, so corners add no wall echo (mirror law, calculated; edges not counted).
+Source named: docs/debate/agents/raven/paper.md
+
+## P4.4.12
+Problem: Coherence across the band
+Answer (ruled out): On G502 west, with a limit set on one half of the walk and scored on the other, the full band shows 0.41 with 0.17 wrong; neither half band has a usable limit (0.00 shown). One house, seen, simulated.
+Source named: docs/debate/agents/crane/batch.txt
+
+## P7.8.5
+Problem: Both floors
+Answer (ruled out): 20 m: there is nothing to join two floors with: upstairs walls shown 0.01, 0.00 and 0.14 on unseen G501, G504, G505 (simulated, frozen rule, street side).
+Source named: sim/lab/bee_batch.py; docs/debate/claude_unseen_G505_front.txt
+
+## P6.8.12
+Problem: Movement in several parts at once
+Answer (ruled out): From one pole (rows 0.5 m apart) chest and belly cannot be split: the height cell at 22 m is 2.75 m against 0.3 m between them (calculated). Four heights sharing phase were not judged.
+Source named: evidence: sim/lab/wolf_batch.py, docs/debate/agents/wolf/batch_out.txt

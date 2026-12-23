@@ -1,0 +1,111 @@
+# Sheet R47: 22 rows
+
+## P2.10.9
+Problem: Row moved back by 0.5 m
+Answer (solved): 20 m: moving back 0.5 m leaves the garden copy at the same depth, because its path is 2R + 2g and only R grows; things behind the man shift against the house by 1.0 m (geometry, calculated; not traced).
+Source named: docs/debate/agents/raven/paper.md
+
+## P3.6.20
+Problem: Calibration of each antenna
+Answer (ruled out): Errors of 5 degrees and 0.5 dB per antenna pair do not hurt walls: shown 0.36 and 0.30 against 0.35 and 0.30, wrong 0.24, 0.23 against 0.21, 0.23 (simulated, G502 only, 20 m, one draw). Rule failed on unseen G501, G504.
+Source named: evidence: docs/debate/agents/lynx/redo_runs.txt, docs/debate/agents/crow/items.md
+
+## P4.5.1
+Problem: West and east for one direction of walls
+Answer (solved): Answered: Yes, plan for both sides where there is free ground; otherwise that side is shown as not seen. What is known: Can the two men normally stand 20 m out on two opposite sides of the villa, yes or no? Without it the east face, and what joining it adds, stays unknown (west and front each show about a third, simulated). Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not their own sentence): "Two people or drones can walk around all four sides".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/agents/crane/far_sums.txt
+
+## P4.9.3
+Problem: Small trees
+Answer (ruled out): Boosted trees on six inputs, each house left out, give wrong shares 0.47, 0.28, 0.69 and 0.31 on G501, G502, G504, G505: over 0.30 on three (houses seen, simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P7.8.16
+Problem: Constraint solver
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so plan-making and guessed walls are not built. On file: no constraint solver is built.
+Source named: docs/prompt-99.md; https://caworks.co/building-code
+
+## P4.9.2
+Problem: Rule with six inputs
+Answer (ruled out): A new six-input logistic rule, each house left out in turn, gives wrong shares 0.29, 0.29, 0.45 and 1.00 on G501, G502, G504, G505: over 0.30 on two (houses seen; no 20 m rule was frozen before, simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P7.2.5
+Problem: Driver room outside
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence): no count of driver rooms is needed for the picture. An annex is seen on site and scanned as its own building (design choice, no count made).
+Source named: docs/prompt-99.md; https://cogitatiopress.com/urbanplanning/article/download/7775/3670
+
+## P7.7.1
+Problem: Grammar of rooms
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so this habit is not put on the picture and more counting changes nothing. On file: a three-point grammar fits 15 of 17 ordinary plans and 1 of 12 show pieces.
+Source named: docs/prompt-99.md; docs/debate/agents/bee/plans.csv; docs/debate/agents/bee/plans_habits.md
+
+## P2.9.5
+Problem: Removal per source, ranked by harm
+Answer (solved): 20 m, ranked against the house face, all square on: metal gate +10, AC face +7, full water tank -5, car -11, tree -16 dB, against a person at -24; so a gate needs 34 dB of removal to reach a person, a tree 8 (calculated).
+Source named: docs/debate/agents/raven/paper.md
+
+## P7.7.14
+Problem: Weight between both
+Answer (ruled out): 20 m: mixing habit with echo does not reliably help: half and half gave 8.0 m right of 10 m on G504 (habit only 0.5) but 5.0 on G505 (habit only 5.5); echo alone 0.0 on both (simulated, street side).
+Source named: sim/lab/bee_batch.py; docs/debate/agents/bee/vote20.txt
+
+## P2.9.14
+Problem: Price each method adds
+Answer (solved): Answered: Use the free software removal; ask no price and buy no absorber now. What is known: Price: software removal costs nothing, a foam panel costs money we have not quoted; may we ask a price for 2. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not their own sentence): "Don't buy, publish, commit or push anything".
+Source named: docs/debate/mass/hex_sort.txt; docs/debate/claude_P2_items.md
+
+## P4.8.17
+Problem: Plan changes when new data comes
+Answer (solved): By construction no line is lost when a second side is added: each face's lines are drawn from that face's scan alone and the plan only adds them (code, calculated).
+Source named: sim/lab/crane_far_two.py
+
+## P7.1.4
+Problem: Beams under upper walls
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so this habit is not put on the picture and more counting changes nothing. On file: only 9 % of upper inner wall metres stand on a ground wall in our villas.
+Source named: docs/prompt-99.md; sim/lab/bee_rules.py, docs/debate/agents/bee/rules_stats.txt
+
+## P3.10.5
+Problem: Places that split two rival plans
+Answer (ruled out): The design chooses no places by rival floor plans: the walk is fixed, the whole width of the side with a stop every 10 cm (README).
+Source named: evidence: README.md
+
+## P2.7.1
+Problem: Scan the yard alone with the antenna turned round
+Answer (ruled out): 20 m: an antenna turned round hears the street behind the men, not the garden between them and the house, so a turned scan cannot give the yard alone (geometry).
+Source named: docs/debate/agents/raven/paper.md
+
+## P6.11.17
+Problem: Loudspeaker, then listen
+Answer (solved): Loudspeaker, then listen: Decided by us as a default the owner can change: The tool gives no prompt to knock, call or make noise; if they do on their own order, the live picture just shows what moves. Reason: it warns the people inside, so it is the commander's call.
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md
+
+## P1.8.19
+Problem: Whether other villas have such a deaf side
+Answer (solved): 20 m: a deaf side is not special to G502: from the street G504 draws 0.00 of its ground wall places while G501, G502 and G505 draw 0.28, 0.48 and 0.31 (frozen rule, simulated; G504's face is not heard with antennas not raised above its garden wall).
+Source named: sim/lab/fox_batch.py, docs/debate/agents/fox/batch_out.txt
+
+## P4.6.7
+Problem: Stairs
+Answer (ruled out): Peaks at the 14 stair riser depths over the stair lanes: 0.20, 0.02, 0.25 of them on G501, G502, G505 against 0.11 to 0.17 beside it: no step pattern to draw (houses already seen, simulated).
+Source named: docs/debate/agents/crane/batch.txt
+
+## P7.7.15
+Problem: Mark of guessed walls
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so plan-making and guessed walls are not built. On file: with no guessed walls there is nothing to mark apart.
+Source named: docs/prompt-99.md; https://arxiv.org/abs/2610.22120
+
+## P6.12.20
+Problem: What an officer loses with each miss
+Answer (solved): Answered: No trade is chosen: missed and false are both held to the 99 % limits, and both numbers are printed. Said where: docs/prompt-99.md, the plan the owner started on 22 Dec (not their own sentence): "Keep these definitions as they are. A number below 99 % is reported as not reached".
+Source named: docs/debate/mass/hex_sort.txt; evidence: docs/handover/parts/people.md
+
+## P7.8.13
+Problem: Scene as a program
+Answer (ruled out): Version one draws only what the radar found (docs/prompt-99.md, the plan, not the owner's own sentence), so plan-making and guessed walls are not built. On file: 29 read plans have right angles only; the cut program was not written.
+Source named: docs/prompt-99.md; docs/debate/agents/bee/plans.csv; docs/debate/agents/bee/plans_habits.md
+
+## P2.8.7
+Problem: Loudness against distance did not separate them
+Answer (solved): 20 m: loudness against distance cannot separate them: a mirrored garden wall at copy depth d returns over the same path as a real wall at depth d (2R + 2d), so both weaken alike as we move (geometry, flat faces at normal incidence; calculated).
+Source named: docs/debate/agents/raven/paper.md

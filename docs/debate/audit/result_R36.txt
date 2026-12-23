@@ -1,0 +1,29 @@
+P11.9.8 | RIGHT | ant far_rows_output: 0/40 at 2.3 and 2.8 m, 6/40 from 6 m and 36/40 from 9 m (3 m inside), wall 2.44 m | -
+P3.9.19 | TOO STRONG | named HARDWARE_SPEC has no word on spares or training; "ordinary practice" has no source; P11.9.15 says no spares are budgeted | cite a source or say it is our guess; agree with P11.9.15
+P2.9.14 | WRONG | "Don't buy, publish, commit or push anything" is docs/prompt-99.md line 68, not the owner's own sentence (P6.11.16 says so); written "owner 22 Dec" | attribute to prompt-99; "may we ask a price for 2" is garbled
+P6.8.14 | TOO STRONG | people.md says nothing on knock or call; "live picture just shows what moves" is not built: app/live.html says "People: not heard" | say the picture shows no movement from 20 m; square with DECISIONS_FOR_HEX 7 ('listen now' button)
+P11.5.4 | RIGHT | app/villa.html footer prints D.method and "Sionna RT 2.2.1", has the developer fold and assumed tiles | name villa.html
+P7.7.10 | RIGHT | bee/vote20.txt: 80-100 % pieces real 44, 0, 0 % on G501, G502, G504 | -
+P11.4.15 | WRONG | app/live.html headline() gives "Red parts are old: unit N must walk again", no age; age shows only on tap (describe()) | drop "or the top line"
+P1.9.9 | RIGHT | own sum: 10 log(480/120) = 6.0 dB; a labelled default | TEAM.md does not hold the figure
+P11.7.15 | RIGHT | ran heron_screen.py: text 15.40 to 3.44, hatch to 1.30 with glare (villa.html colours) | name villa.html and heron_screen.py; live.html colours differ
+P11.4.8 | RIGHT | ran heron_screen.py and own sum: hatch 1.48, unseen on floor 1.21 (villa.html colours) | name villa.html; live.html hatch is 5.4 to 1
+P7.7.17 | RIGHT | bee/aim_rerun.txt: made-up wall wins 2 % front, 8 % west of 200; owner drawing words in NIGHT.md 06:50 | -
+P3.4.18 | RIGHT | raven now_out.txt and p1_out.txt: all ranges match, 1000 mm true 11.4 west, 7.2 front | -
+P4.11.5 | WRONG | "the owner wants only what the radar found" is prompt-99 wording, not the owner's; named answer.md says habits MAY rank echoes, the opposite | drop the owner from the reason; say we differ from answer.md
+P6.12.6 | RIGHT | people_v4_run.py: three postures one third each, own choice; people.md reports them apart | -
+P11.7.7 | RIGHT | grep: villa.html light, app/index.html dark (#14130f); labelled not built | -
+P10.10.10 | WRONG | "Roles are not rotated today" is false: ai-bridge/CLEW.md line 11 swaps Claude and Gemini every second problem (inbox.md: "roles swap"); named outbox.md says nothing | say roles already swap every second problem
+P4.7.15 | WRONG | "(question 1)" in DECISIONS_FOR_HEX is the Colab scan, not a permit; radio office is question 15 | say question 15
+P7.4.5 | RIGHT | prompt-99 line 4 holds the quote, and the row says it is not the owner's own | -
+P4.8.20 | RIGHT | owner words on people are in mass/BRIEF.md line 17; order follows from them | time 22:51 is in NIGHT.md, not BRIEF.md
+P11.9.20 | NOT ANSWERED | pdftotext of the 2012 survey: training "Included" in Table 4-1 is true, but the row gives no price for our training and says "not priced" | give a price or say training comes with a bought unit and ours is unpriced
+P2.1.8 | WRONG | "Two people or drones can walk around all four sides" is docs/prompt-99.md line 4, not the owner's words; written "owner 22 Dec" (check.md source not opened) | attribute to prompt-99 or quote the owner's 22:52 words
+P1.10.18 | WRONG | 36 dB is not "at best": -8 + 44 = 36 is the 25 dB-block low end; with the row's 6.7 dB block it is +4 + 44 = 48. claude_far_sums 63 - 25 = 38 (to 50). Named otter_far_rows_out.txt has no 36 | write "36 to 48 dB at 25 mW (block not settled)"
+P7.8.9 | TOO STRONG | crane_far_score rule A figures match remove20.txt, but one threshold rule failing does not rule out solving the noise level with the rest; never run | mark test, or say only the 75th-percentile rule failed
+P4.5.6 | RIGHT | no east or back far20 file in results/neon; a labelled default | far_bee.txt does not mention gain tilt
+P7.5.5 | RIGHT | bee/aim_rerun.txt: one doorway closed, 4 cases, +0.02 to +0.41 dB; bee_farplan2.py read | -
+P11.8.10 | RIGHT | F_product.md: 6A008, own reading, no ruling asked | -
+P5.5.17 | RIGHT | a self-contained labelled default, no number | TEAM.md says nothing on habits
+P11.10.11 | WRONG | Darmstadt work exists in our own files: Leigsnering, through-the-wall radar PhD, TU Darmstadt 2016 (methods-radar.md S6; problems/8 "closest to our case"); F_product.md has no Darmstadt | keep the line: thesis tuprints 5245, not yet read
+P6.11.16 | RIGHT | prompt-99 line 4 holds the quote, stated as not the owner's own | -

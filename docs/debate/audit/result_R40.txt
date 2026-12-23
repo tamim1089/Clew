@@ -1,0 +1,28 @@
+P3.2.20 | RIGHT | matched hex_sort line; marked as our default with its reason; did not open OSHA page | none
+P2.7.10 | RIGHT | p2_out.txt: -57/-55 dB, -47/-35, ranks 20-73; -28/-22 in copy_check_aim.txt; true and false metres match the unremoved aimed scores | none
+P4.6.15 | RIGHT | sides.txt: 2 of 9 upper walls over a lower one; hex_sort decision matches | name agents/crane/sides.txt as the source; mass/BRIEF.md does not hold the number
+P7.7.9 | TOO STRONG | vote20.txt: 3.5/0.0/0.0 m match, but the same file shows half radar weight drawing 4.5/5.5/8.0 m right of 10 | add the half-weight figures and say that weight was picked by looking at the truth
+P9.5.20 | TOO STRONG | read hex_sort and evidence name; TDRA UWB rules cannot show radio listening or a CO2 meter are legal, and listening sits against "intercepts are outside" | claim only the radar permit; drop or source the rest
+P11.2.17 | RIGHT | pdftotext of NIJ 245746: solid metal blocks; no embassy or palace text | none
+P11.8.19 | RIGHT | grep app/villa.html and live.html: no login, log or key; marked not built | none
+P7.4.4 | RIGHT | hex_sort; prompt-99 line 4 has the quoted words; handover 3.8 read | none
+P11.7.16 | RIGHT | own protan sum on villa.html person and door colours: difference 32 to 16, halved; marked not built | none
+P4.5.5 | WRONG | quoted as "owner 22 Dec"; the sentence is from prompt-99/overnight brief (other rows: not the owner's sentence); owner's words in START_HERE are "we can have two drones or two guys walking around". far_bee.txt holds nothing on two facing sides, and no error figure is given | fix the attribution and source; leave agreement within error open (no east scan)
+P7.8.7 | TOO STRONG | remove20.txt numbers match; kill line (halve at -40) is in mass/bee.txt, but at the rule's own -32 limit false fell 75 and 100 % with true unchanged, so "ruled out" overreaches; map a is 3-pattern removal, not "near outside lines" | call it open: fails at -40, passes at -32
+P2.5.20 | RIGHT | hex_sort line matches; marked our default | DECISIONS.md holds nothing on it; drop as source
+P6.1.17 | RIGHT | hex_sort and prompt-99 line 4 match; attribution says plan, not owner | none
+P9.7.15 | RIGHT | same check | none
+P11.5.7 | RIGHT | villa.html line 67 draws assumed tiles; marked not built | pass line is not in reading_sheet.md; name heron items
+P11.1.16 | TOO STRONG | fetched PBS: "more than 50" agencies, 6,000 dollars, 2015; nothing on "quietly" or that becoming the story | cite USA Today for that or cut it
+P4.1.7 | RIGHT | hex_sort line; a definition, reason holds | prompt-99 has no wardrobe text; drop as evidence
+P6.12.4 | WRONG | written "test houses hold 0 to 15 people": villa_gen puts 5 per house, people_v4_run default is NP=3; no 0, 6 or 15 found | say "new test houses will hold ... (not built)"
+P10.1.16 | RIGHT | hex_sort; protocol and prompt-99 score over all villas; decision marked as ours | none
+P11.6.12 | WRONG | says the picture has no clock and fading is not built; live.html (the source reading_sheet uses it) shows age on tap, turns old walls red after 60 s and says so in the top line. True only of villa.html | name villa.html; say live.html already has age and red
+P10.1.14 | RIGHT | same check as P10.1.16 | none
+P4.1.14 | RIGHT | hex_sort line; a definition | prompt-99 has no balcony text; drop as evidence
+P7.7.18 | RIGHT | far_rules 0.21/0.23 on G502; unseen G501 0.24, G505 0.25; above 0.20 | none
+P7.8.15 | RIGHT | vote20.txt: gains 17.2, 14.1, 25.0 dB; 0.0 true kept on all three; code read | none
+P11.6.10 | TOO STRONG | signal_doors_log 13/57=0.23, 18/54=0.33 match, but from close walk_A scans, not 20 m; live.html already draws no doors | say the figure is from close range and doors cannot be read from 20 m
+P7.4.18 | RIGHT | hex_sort and prompt-99; handover 3.8 names no insurer source | none
+P4.2.20 | WRONG | "score forgives 0.35 m": test_protocol_99 scores within 0.25 m, far scorer 0.20 m shown and 0.30 m wrong; walls.md 0.35 m is the line-merge window. Text also ends cut off at "want 0." | state the real tolerance and finish the sentence
+P2.10.20 | RIGHT | houses_out.txt: G503 0.00, 1.00 of 9.1 m; G504 nothing; G505 0.24 of 31.2, 0.25 wrong | none

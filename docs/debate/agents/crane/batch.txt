@@ -1,0 +1,24 @@
+P4.4.1 P4.5.18 P4.8.1 P4.9.1 P4.9.16 | 0.30 shown with 0.30 wrong or less on unseen street faces | KILLED | G501 0.18/0.24, G504 0.00 (face not heard), G505 0.24/0.25 shown/wrong
+P4.10.18 | frozen limit: over 0.2 wrong on another house | KILLED | G501 0.18/0.24, G504 0.00 (face not heard), G505 0.24/0.25 shown/wrong
+P4.4.2 | longer run dies if it drops more right than wrong metres | KILLED | run 0.8 to 1.2 m on G501+G505: 4.3 m right and 1.4 m wrong lines go
+P4.3.1 | over 1 m still runs past a true wall end or doorway | PASSED | longest run on a wall's own line where there is no wall: G501 0.8 m, G502 0.8 m, G505 1.0 m
+P4.3.11 | a line away from every wall line on another house | KILLED | lines off every wall line: G501 1.4 m, G502 0.0 m, G505 0.0 m
+P4.3.8 | joining pieces within 0.3 m adds wrong metres | PASSED | G501+G502+G505 street: joining adds 0.2 m right, 0.0 m wrong
+P4.3.16 | snapping ends to a crossing line adds more wrong than right metres | KILLED | G502 aimed west+front: snapping within 0.5 m adds 0.1 m right, 0.1 m wrong
+P4.4.3 | wrong metres do not fall in share when a second face 0.19 m behind is demanded | KILLED | wrong share 0.22 becomes 0.22; right lines 26.9 to 26.8 m
+P4.4.12 | with a limit of its own, neither half band reaches the full band | KILLED | G502 west, limit set on one half of the walk, scored on the other: full 0.41/0.17, low half 0.00/0.00, high half 0.00/0.00 shown/wrong
+P4.4.16 | step under 3 dB in the deeper line's level across a near wall end | KILLED | median step +0.5 dB over 12 ends, G501+G502+G505; over 3 dB at 0.42 of them
+P4.6.7 P4.8.19 | no rising or regular step pattern: riser depths hit no more often over the stair than beside it | KILLED | share of the 14 riser depths with a peak (over stair, half a step off, beside): G501 0.20/0.15/0.11, G502 0.02/0.00/0.17, G505 0.25/0.04/0.14
+P4.9.13 | slow drift along the walk loses a third of the shown walls | PASSED | G502 street 0.40/0.17 shown/wrong; drift 5 mm 0.40/0.17, 20 mm 0.41/0.17, 50 mm 0.39/0.22
+P4.9.17 | with the limit tied to each scan's noise floor, wrong stays over 0.2 | KILLED | limit = map median + 25.3 dB: G501 0.11/0.00, G502 0.44/0.22, G505 0.25/0.23 shown/wrong
+wall type read per file: {'G501': 'hollow', 'G502': 'hollow', 'G504': 'hollow', 'G505': 'solid'} {'G501': -32.0, 'G502': -32.0, 'G504': -32.0, 'G505': -44.6}
+P4.8.14 | 'sure' lines set on G502 are over 0.15 wrong on another house | PASSED | sure -24 dB: G501 0.12/0.00, G505 0.00/0.00; likely -32 dB: G501 0.18/0.24, G505 0.24/0.25
+P4.9.2 | new six-input logistic rule, house left out: wrong over 0.30 | KILLED | G501 0.12/0.29, G502 0.42/0.29, G504 0.02/0.45, G505 0.00/1.00 shown/wrong
+P4.9.3 | boosted trees on the same six inputs, house left out: wrong over 0.30 | KILLED | G501 0.23/0.47, G502 0.66/0.28, G504 0.33/0.69, G505 0.27/0.31 shown/wrong
+P4.8.13 | pieces called 90 percent sure are right under 8 in 10 | KILLED | boosted trees, house left out: 0.00 of 1 90-percent peaks are on a wall
+P4.9.11 | weighting short walls up adds wrong metres | PASSED | wrong metres 50.7 to 49.4, shown places 458 to 537 (boosted trees, house left out)
+P4.10.4 | shuffled place and depth reach half the shown share | KILLED | shuffled 30 times: G501 0.11 against 0.18, G502 0.15 against 0.40, G505 0.09 against 0.24
+P4.10.5 | a plan drawn without radar reaches the radar's shown share with 0.2 wrong or less | PASSED | average of the other four houses' plans: G501 0.12/0.78 (radar 0.18/0.24), G502 0.02/0.99 (radar 0.40/0.17), G505 0.24/0.53 (radar 0.24/0.25)
+P4.10.13 | walls 8 m and deeper behind the face are shown under 0.3 on other houses | KILLED | G501+G502+G505 street, by depth: under 4 m 0.00, 4 to 8 m 0.30, 8 m and more 0.23
+P4.10.7 | wrong lines remain outside the blanked strips on other houses | KILLED | G501 2.8 of 11.8 m on no wall, G505 2.6 of 10.6 m on no wall
+P4.8.2 | fewer than half of the rooms close | PASSED | G502 aimed west+front: only 4 of 6 ground walls are drawn over half their length, and a room needs all its sides

@@ -1,0 +1,4 @@
+P7.8.9 | TOO STRONG | crane_far_score rule A figures match remove20.txt, but one threshold rule failing does not rule out solving the noise level with the rest; never run | mark test, or say only the 75th-percentile rule failed
+P7.7.9 | TOO STRONG | vote20.txt: 3.5/0.0/0.0 m match, but the same file shows half radar weight drawing 4.5/5.5/8.0 m right of 10 | add the half-weight figures and say that weight was picked by looking at the truth
+P7.8.7 | TOO STRONG | remove20.txt numbers match; kill line (halve at -40) is in mass/bee.txt, but at the rule's own -32 limit false fell 75 and 100 % with true unchanged, so "ruled out" overreaches; map a is 3-pattern removal, not "near outside lines" | call it open: fails at -40, passes at -32
+P7.3.13 | WRONG | bee_rules.py and rules_stats.txt contain nothing on curtains or lights (grep 0), though named as source | Remove that source or mark the sentence as general knowledge without source

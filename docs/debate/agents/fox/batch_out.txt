@@ -1,0 +1,8 @@
+== pole_back10: 4 houses ['G501', 'G502', 'G504', 'G505']
+ALL ground wall places shown / walls moved 2.5 m: G501 0.28/0.00, G502 0.48/0.00, G504 0.00/0.00, G505 0.31/0.00
+P1.2.2 shown with 0 / 1 / 2+ walls in front: 0.38 of 478 / 0.00 of 241 / 0.00 of 47
+P1.2.7 pieces under 1.5 m 0.26 of 76 places, longer 0.23 of 690
+P1.2.8 marked at doorway places 0.31 of 183, at solid places 0.23 of 766
+P1.2.13 upstairs wall places shown / moved: G501 0.10/0.02, G502 0.25/0.00, G504 0.00/0.00, G505 0.14/0.00
+P1.7.15 rank of the true plan among 101 (1 is best): G501 5, G502 3, G504 11, G505 28; median 8
+P1.8.11 the nearest inner wall, depth and share: G501 4.19 m 0.33, G502 5.55 m 0.47, G504 7.12 m 0.00, G505 4.99 m 0.59

@@ -2,3 +2,12 @@ no_furn | G502 west | P11.4.12 | furniture 49 -> car, gate, doors only; furnitur
 no_people | G502 front | P11.4.13, P11.4.14, P11.6.7 | people 5 -> 0; in one look the echo map at the 5 removed places changes no more than at 20 empty places (under 3 dB median) | 3 or more of the 5 places change by over 6 dB and the empty places do not: a still person is visible, build a mark for it
 no_stairs | G502 front | P11.4.11 | stairs 14 steps -> 1 flat sliver; at 2.3 and 2.8 m the map in x 7.0 to 8.6, depth 0.6 to 4.5 m changes by under 3 dB median | change over 6 dB and above the empty-place change: stairs can be heard, try a stair rule
 neighbour_person | G502 front | P11.8.6 | people 5 -> 6; with 8 MHz steps (echoes repeat every 18.75 m) a person 45 m away folds to about 4.4 m behind our front face; no new drawn line there, 0 marks | any new line or mark within 0.5 m of 4.4 m depth: neighbours leak into the house, go to 4 MHz steps
+# round 3 (07:32). Already queued; kill lines written before any result
+queued wolf_far_people run+more+free (G501) | P11.4.13, P11.6.3 | FOUND: sitting under 0.50 means no person mark from 20 m; P11.6.3 ROOM line: strongest mark behind an inner wall in over 0.10 of found means show no room
+queued wolf_far_people | P11.4.14 | FALSE: over 1 mark in 10 farther than 1.5 m from a body means 'Person' needs a question mark
+queued wolf_far_people | P11.4.17, P11.6.6, P11.6.7 | CAT and SIZE lines: over 0.10 of cats pass as people, or over 0.50 of cats as large as small lying people, means no 'animal' word and no hiding
+queued wolf_far_people | P11.6.2 | FLOOR: right floor under 0.90 means one mark 'floor unknown'
+queued wolf_far_people | P11.6.18 | PAIRS: two marks in under 0.50 of pictures at 1.0 m means show one or more, never a count
+queued G502 front no_furn | P11.4.12 | furniture marks with furniture at least 2x those without, else no tan boxes
+queued G502 front low doors_open, door_kinds | P11.6.11, P11.7.6 | mole's rule: 0.30 of door cells found and at most 0.20 of wall called doorway, else no door drawn or lettered
+NOT queued, please add: G502 front no_stairs | P11.4.11 | change under 3 dB means no stair rule from 20 m

@@ -1,0 +1,5 @@
+P10.10.10 | WRONG | "Roles are not rotated today" is false: ai-bridge/CLEW.md line 11 swaps Claude and Gemini every second problem (inbox.md: "roles swap"); named outbox.md says nothing | say roles already swap every second problem
+P10.7.4 | WRONG | NIGHT.md line 139: 135.18 units read at 03:43 on 23 Dec; row says 142.07 of 22 Dec "was not read again" | give 135.18
+P10.8.20 | WRONG | rclone lsl: data_err.tar, data_rest.tar, neon_far_and_near_scans.tar uploaded 23 Dec 06:53-07:11; NIGHT.md records yes to Drive; row says scans exist only on the laptop and need a yes | rewrite after checking what the tars cover
+P11.1.16 | TOO STRONG | fetched PBS: "more than 50" agencies, 6,000 dollars, 2015; nothing on "quietly" or that becoming the story | cite USA Today for that or cut it
+P10.8.3 | WRONG | NIGHT.md 06:50: owner chose Google Drive (rclone) in place of the USB disk; row still says "It waits for the USB disk". df now 1.4 GB free, over the floor | Drop the USB sentence and the old disk figure; say copy to Drive

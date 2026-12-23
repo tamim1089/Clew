@@ -1,0 +1,5 @@
+[P2.4.19] focus 0.6 m behind a flat face: nearest sampled range is 0.60 m past the face echo = 13 depth cells of 4.7 cm; no antenna position samples the face's own range
+[P2.4.19] focus 1.2 m behind a flat face: nearest sampled range is 1.20 m past the face echo = 26 depth cells of 4.7 cm; no antenna position samples the face's own range
+[P1.10.8] sender on the far side, 12 m walks: half angle 12.3 deg, depth cell of a through picture about lambda/(1-cos) = 4.1 m against 0.2 m needed
+[OVER] antenna 0.5 m above the wall: first Fresnel radius there 0.41 m, knife-edge v = -1.7 (below -0.78 means no edge loss)
+[OVER] antenna 1.0 m above the wall: first Fresnel radius there 0.41 m, knife-edge v = -3.4 (below -0.78 means no edge loss)

@@ -1,0 +1,1 @@
+P4.7.15 | WRONG | "(question 1)" in DECISIONS_FOR_HEX is the Colab scan, not a permit; radio office is question 15 | say question 15

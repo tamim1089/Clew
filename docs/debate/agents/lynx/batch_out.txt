@@ -1,0 +1,12 @@
+P3.6.14 calculated: farthest wall place from any stop is 35 degrees off the beam (15.5 m along, 22 m across), side lobes start near 45: passes, no matter
+P3.10.11 calculated: 120 s against 0.5 s is 240 times, 24 dB: killed, wall stops cannot listen for people
+P3.8.15 west 1 tone(s) lost, same at every stop: shown 0.33 to 0.37, wrong 0.19 to 0.21 (whole band 0.35, 0.21): killed
+P3.8.15 west 2 tone(s) lost, same at every stop: shown 0.32 to 0.37, wrong 0.22 to 0.63 (whole band 0.35, 0.21): killed
+P3.8.15 west 1 tone(s) lost, fresh each reading: shown 0.33 to 0.35, wrong 0.21 to 0.25 (whole band 0.35, 0.21): killed
+P3.8.15 west 2 tone(s) lost, fresh each reading: shown 0.34 to 0.36, wrong 0.23 to 0.24 (whole band 0.35, 0.21): killed
+P3.8.15 front 1 tone(s) lost, same at every stop: shown 0.30 to 0.46, wrong 0.23 to 0.24 (whole band 0.30, 0.23): killed
+P3.8.15 front 2 tone(s) lost, same at every stop: shown 0.30 to 0.46, wrong 0.21 to 0.55 (whole band 0.30, 0.23): killed
+P3.8.15 front 1 tone(s) lost, fresh each reading: shown 0.30 to 0.30, wrong 0.23 to 0.23 (whole band 0.30, 0.23): passes
+P3.8.15 front 2 tone(s) lost, fresh each reading: shown 0.30 to 0.30, wrong 0.23 to 0.23 (whole band 0.30, 0.23): passes
+P3.10.16 west labelled ground: 9.9 of 17.2 m on a wall of that floor (0.58): killed
+P3.10.16 west labelled upstairs: 1.2 of 1.2 m on a wall of that floor (1.00): passes

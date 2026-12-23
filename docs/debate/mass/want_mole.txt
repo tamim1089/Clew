@@ -18,3 +18,5 @@ base low and pole rows | G503 front and west, G504 front and west | P4.11.6 P4.1
 garage.py (Crane's; low and pole rows) | G502 front and west | P5.1.14 | inner door by the garage ranks 0.70 or more from the side | under 0.60
 gyp_studs.py (Fox's; low and pole rows) | G502 front | P5.1.2 | shut and open doorways in the gypsum wall rank 0.70 or more | under 0.60
 base and door_kinds (as above) | G502 front and west | P5.1.13 P5.4.11 | glass and steel leaves 4 dB or more over block wall | within 2 dB
+front over (queued, antennas above the garden wall) | G501, G502, G503, G504, G505 front | P4.11.11 P4.11.12 P4.11.13 | rule C still under 0.60 of walls on unseen houses; 60 % not reached | 0.60 or more shown at 0.30 wrong or less on two unseen houses (then 0.80 and 0.95 judged the same way)
+roof_room.py and no_void.py at drone rows 4.5,6.0 (the queued runs may be pole rows only) | G502 front | P5.6.16 P5.6.10 | roof room 10 dB over base; upstairs echo at the stair changes 6 dB or more | under 6 dB; under 3 dB

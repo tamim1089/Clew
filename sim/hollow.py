@@ -3,11 +3,11 @@ Each time a path meets a block wall (reflection, edge, passage), its strength is
 Table: sim/lab/block_shape.py, shells, webs, cavities and plaster solved in full, field along the webs, wave at an angle in the horizontal plane. Loss: the solver meets Stone's dry block (NISTIR 6055) within 1.5 dB with his geometry; the drawn blocks (60 to 65 % concrete) are 1.4 dB darker than his on average, 3.4 dB at 3.2 GHz (sim/lab/block_drawn.py); outside walls then get this villa's damp on top.
 Left out: the beams a hollow block sends sideways (webs further apart than a wavelength), climbing waves (only the true angle to the wall counts), the change of the block pattern along the wall. An edge is treated as a reflection.
 Every other sheet (doors, glass, wood, concrete, ceilings, slabs, furniture, bodies) gets its own reflection and passage at every tone from the slab formula, in place of the value at 3.2 GHz that the simulator uses, at the path's angle to the face it hit (field along the wall for upright faces, in the plane of incidence for level ones; straight on where no flat face is found). Materials of V.CUSTOM keep one conductivity over the band, ITU materials follow ITU-R P.2040. HOLLOW_OTHERS=0 leaves these sheets as in H.
-HOLLOW_TABLE=solid uses the simulator's own slab as the table (H_hollow must equal H); =slab solves an even slab with the full solver."""
+HB_WAVES (default 6) sets how many Fourier waves each side of the straight one the block solver keeps; the loss draw of damp walls always uses 6, so the drawn blocks are the same. HOLLOW_TABLE=solid uses the simulator's own slab as the table (H_hollow must equal H); =slab solves an even slab with the full solver."""
 import os, sys, numpy as np, villa as V
 sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "lab"))
 import block_shape as B
-C0 = 299792458.0; ANG = np.arange(0, 81, 2.); MODE = os.environ.get("HOLLOW_TABLE", "hollow"); CARD = os.environ.get("HOLLOW_CARD", "1") != "0"; OTHERS = os.environ.get("HOLLOW_OTHERS", "1") != "0"; _T = {}; COUNT = dict(seconds=0.0, paths=0); KINDS = ("out", "bnd", "in", "nb"); _S = {}
+C0 = 299792458.0; ANG = np.arange(0, 81, 2.); MODE = os.environ.get("HOLLOW_TABLE", "hollow"); CARD = os.environ.get("HOLLOW_CARD", "1") != "0"; OTHERS = os.environ.get("HOLLOW_OTHERS", "1") != "0"; _T = {}; COUNT = dict(seconds=0.0, paths=0); KINDS = ("out", "bnd", "in", "nb"); _S = {}; WAVES = int(os.environ.get("HB_WAVES", "6"))
 RANGE = dict(share=(.60, .65), eps=(5.2, 6.5), loss=(.045, .07), plaster_eps=(3.5, 5.), plaster=(.010, .020), shell20=(.028, .042), period20=(.13, .20), shell10=(.020, .028), period10=(.13, .20))
 
 
@@ -37,11 +37,11 @@ def ratios(W):
     f, fc = W.FREQS, W.FC; same = repr((RANGE, V.HB_SIG, V.EPSF, V.HARD_INFO.get('damp_db'), len(f), len(ANG), W.BLOCK_SLOPE)); import json, hashlib
     # one shared folder for all processes and changed houses, the name holds every number the table depends on, so two houses never read each other's table
     store = os.environ.get("TABLE_DIR") or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "hollow_tables"); os.makedirs(store, exist_ok=True)
-    num = repr((villa, MODE, same, float(f[0]), float(f[-1]), float(fc), ANG.tolist(), V.HB_EPS, [float(x) for x in W.PERT], float(V.hb_sigma(fc)), open(B.__file__).read())); file = os.path.join(store, f"hollow_{villa}_{MODE}_{hashlib.sha256(num.encode()).hexdigest()[:16]}.npz")
+    num = repr((villa, MODE, same, float(f[0]), float(f[-1]), float(fc), ANG.tolist(), V.HB_EPS, [float(x) for x in W.PERT], float(V.hb_sigma(fc)), open(B.__file__).read()) + (() if WAVES == 6 else (("HB_WAVES", WAVES),))); file = os.path.join(store, f"hollow_{villa}_{MODE}_{hashlib.sha256(num.encode()).hexdigest()[:16]}.npz")
     if os.path.exists(file):                                        # solved once per villa, 50 s
         z = np.load(file)
         if str(z["same"]) == same: _T[key] = {k: tuple(z[f"{k}{i}"] for i in range(6)) for k in KINDS}; _T["info"] = json.loads(str(z["info"])); return _T[key]
-    f2 = f[::2] if len(f) % 2 else f; out, info = {}, dict(range=RANGE)      # the range goes into the scan file: scans without "range" have the older, lighter blocks
+    f2 = f[::2] if len(f) % 2 else f; out, info = {}, dict(range=RANGE, **({} if WAVES == 6 else dict(waves=WAVES)))      # the range goes into the scan file: scans without "range" have the older, lighter blocks
     for k in KINDS:
         g = "out" if k == "nb" else k; t = .10 if k == "in" else .20; es, sg = V.HB_EPS * V.EPSF.get(g, 1.) * W.PERT[2], V.HB_SIG.get(g, V.hb_sigma(fc)); R0, T0 = slab(es, sg, t, f, fc, ANG)
         c, s = np.cos(np.radians(ANG)), np.sin(np.radians(ANG)); x = t * (np.sqrt(np.maximum(es - s ** 2, 1e-6)) - c); T0 = T0 * np.exp(-2j * np.pi * (f - fc)[:, None] * (x / C0 - 1j * W.BLOCK_SLOPE / (2 * np.pi) * t))      # delay and loss as walk.py puts them on
@@ -49,7 +49,7 @@ def ratios(W):
         else:
             if MODE == "slab": L, per, tt = [(t, [(1., lambda q: es + 1j * sg * (V.hb_sigma(q) / V.hb_sigma(fc)) / (2 * np.pi * q * B.E0))])], .2, t
             else: L, info[k] = draw(k, villa, V.HARD_INFO.get("damp_db", 0.)); per = info[k]["period"]; tt = t + 2 * info[k]["plaster"]
-            v = np.array([[B.layers([(d, [(w, e(q)) for w, e in cc]) for d, cc in L], q, per, a, N=6 if MODE != "slab" else 1) for a in ANG] for q in f2]).conj(); v[..., 1] *= np.exp(2j * np.pi * (f2 - fc)[:, None] * tt * c / C0)      # the way through the air is in the path already
+            v = np.array([[B.layers([(d, [(w, e(q)) for w, e in cc]) for d, cc in L], q, per, a, N=WAVES if MODE != "slab" else 1) for a in ANG] for q in f2]).conj(); v[..., 1] *= np.exp(2j * np.pi * (f2 - fc)[:, None] * tt * c / C0)      # the way through the air is in the path already
             v = np.stack([[np.interp(f, f2, v[:, a, q].real) + 1j * np.interp(f, f2, v[:, a, q].imag) for a in range(len(ANG))] for q in (0, 1)]); R, T = v[0].T, v[1].T
         out[k] = ((R / R0).astype(np.complex64), (T / T0).astype(np.complex64), R, T, R0, T0)
     tmp = f"{file}.{os.getpid()}.tmp.npz"; np.savez(tmp, same=same, info=json.dumps(info), **{f"{k}{i}": x for k, v in out.items() for i, x in enumerate(v)}); os.replace(tmp, file)

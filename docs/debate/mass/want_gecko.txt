@@ -1,2 +1,4 @@
 no_inner | G503 front | P10.5.16, P10.6.7 | with inner walls gone the rule draws under 5 m of line (15.4 m with walls, older scan) | 7.7 m or more drawn kills the claim that the lines come from inner walls
 car_in_street | G502 front | P10.5.9 | share of wall shown moves by under 0.05 (car is lower than the garden wall) | a move of 0.05 or more: a parked car in the street changes what is found
+seed43 (queued) | G502 front | P10.6.16 | shown and wrong move by 0.05 or less from the first seed | a move over 0.10 kills one-seed results
+base (queued) | G502 west, scored with the front scan | P11.1.2, P11.3.7 | the side adds at least 0.10 of all wall places to the front alone, wrong at most 0.30 | under 0.05 added kills the second pass or second unit as a gain

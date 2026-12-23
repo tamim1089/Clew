@@ -199,3 +199,11 @@ P10.3.5 | kill if a scan of receiver noise alone draws any line with the face ga
 P10.3.9 | kill if one side's lines scored on the other side's walls show more than 0.10.
 P10.1.19 | walls do not survive 5 mm antenna position error if shown falls under 0.17 or wrong passes 0.45.
 P9.10.15 | our picture cannot start a full waveform fit if under half the wall places have a line within 0.09 m.
+
+Round 3 batch, kill lines written before (Crow, 07:35). Front street scans _back10 G501, G502, G504, G505, frozen v4, simulated.
+P9.8.2  | a tape or laser is needed only if the radar's own garden depth is off by over 0.25 m on any house.
+P9.10.24 | marking copy depths cannot-tell is too costly if it removes over 10 % of true wall places on any house.
+P10.2.12 | the place score hides which wall if the share of walls half shown differs from the share of places by over 0.10.
+P10.4.4 | four houses cannot fix the rate if the 95 % interval is wider than 0.15.
+P10.4.6 | two rules differ only if the paired difference keeps one sign on all four houses.
+P9.10.11 | a house-habit prior helps only if it adds 0.03 or more of AUC on at least 3 of 4 houses (weight 1, not tuned).

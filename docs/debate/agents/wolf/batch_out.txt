@@ -1,0 +1,6 @@
+P6.5.16 | noise figure 6 -> 2 dB gives 4 dB, sitting people lack 12 dB | short by a factor of 6.3 | killed
+P6.8.6 | heart echo 20 dB or more under breathing, and breathing from 20 m is already too weak | short by a factor of 100.0 | killed
+P6.8.8 | limbs at 1 m/s give 16 to 21 Hz, 4 looks a second show 2 Hz | short by a factor of 8.0 | killed
+P6.8.9 | step length needs the same limb lines | short by a factor of 8.0 | killed
+P6.8.12 | height cell from one pole (rows 0.5 m) at 22 m is 2.75 m, chest and belly are 0.3 m apart | short by a factor of 9.2 | killed
+P6.11.10 | straight through, the change left is 36 dB under the shadow | short by a factor of 63.1 | killed
