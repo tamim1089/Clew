@@ -1,0 +1,11 @@
+# Sheet R16: 2 rows
+
+## P3.1.7
+Problem: Spacing between places
+Answer (solved): 20 m, two antennas on a pole: a stop every 10 cm, because 5 cm is only a little better and 40 cm breaks the west picture. One antenna low and one high, west: 5, 10, 20 and 40 cm give 0.23, 0.26, 0.29 and 0.47 of the lines wrong with 0.31, 0.30, 0.28 and 0.28 of the walls shown; street up to 20 cm 0.22 to 0.25 wrong. No spacing reaches our own west limit in full (0.315 shown and 0.26 wrong). Steps of 40 cm work only with about 35 listening places at each stop. Simulated on G502, held still; the pole is picked out of the stored scan by halfway points.
+Source named: sim/lab/claude_one_pole.py; docs/debate/claude_one_pole.txt
+
+## P3.6.9
+Problem: Array along a pole
+Answer (solved): 20 m, for walls: two antennas on the pole, side by side, walked along at 2.3 m and back at 2.8 m with a stop every 10 cm, do most of what the full array does but draw more wrong lines on the west: 0.27 to 0.31 wrong against 0.21, over our limit of 0.26; the street passes on wrong lines, 0.17 to 0.21 against 0.23. Shown: west 0.32 to 0.36 against 0.35, street 0.36 to 0.42 against 0.30. One antenna low and one high in a single walk gives no floor. Simulated on G502 with 10 cm and sway errors, 5 tries a side; the pair is picked out of the stored scan by its halfway point. Longer arrays on the pole and coupling between the antennas are not tried.
+Source named: sim/lab/claude_there_and_back.py; docs/debate/claude_there_and_back.txt; docs/debate/claude_pole_floors.txt

@@ -1,0 +1,11 @@
+# Sheet R17: 2 rows
+
+## P3.6.9
+Problem: Array along a pole
+Answer (solved): 20 m, for walls: two antennas on the pole, side by side, walked along at 2.3 m and back at 2.8 m with a stop every 10 cm, come near the full array but do not match it. West: 0.32 to 0.36 of the walls shown against 0.35, and 0.27 to 0.31 of the lines wrong against 0.21, over our limit of 0.26; its ground floor falls under our limit of 0.50 shown in 1 of 5 tries (0.46). Street: 0.17 to 0.21 wrong against 0.23, but its ground floor falls under 0.43 shown in 2 of 5 (0.38, 0.39). One antenna low and one high in a single walk gives no floor. Simulated on G502 with 10 cm and sway errors, 5 tries a side; the pairs are picked out of the stored scan by halfway point and sit 2.5 to 42 cm apart. Height errors, coupling and longer arrays are not tried.
+Source named: sim/lab/claude_there_and_back.py; docs/debate/claude_there_and_back.txt; docs/debate/claude_pole_floors.txt
+
+## P3.1.7
+Problem: Spacing between places
+Answer (solved): 20 m, one antenna low and one high on a pole: a stop every 10 cm; 5 cm is only a little better and 40 cm breaks the west picture. West, low one sending: 5, 10, 20 and 40 cm give 0.31, 0.30, 0.28 and 0.28 of the walls shown and 0.23, 0.26, 0.29 and 0.47 of the lines wrong, all just under our mark of 0.315 shown. If the two also swap roles at every stop, 5 and 10 cm pass it (0.32 shown, 0.23 and 0.24 wrong). Street up to 20 cm: 0.28 to 0.32 shown, 0.22 to 0.25 wrong. Simulated on G502, held still, one house; pairs are picked out of the stored scan by halfway point. This says nothing about the floor of a wall, which needs both heights.
+Source named: sim/lab/claude_one_pole.py; docs/debate/claude_one_pole.txt
