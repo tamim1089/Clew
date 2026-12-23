@@ -1,4 +1,4 @@
-sim/lab scripts that no md, txt or json in docs, results or ai-bridge names (Gecko, 2026-12-23 04:15). Treat as unchecked.
+sim/lab scripts that no md, txt or json in docs, results or ai-bridge names (Gecko, 2026-12-23 04:14). Treat as unchecked.
 sim/lab/ant_cache.py
 sim/lab/ant_heard.py
 sim/lab/ant_later.py

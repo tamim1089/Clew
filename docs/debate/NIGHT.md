@@ -158,3 +158,4 @@ Bee: true plan ranks 1st of 201 on G502 west from 20 m (made-up rivals, practice
 - 04:13 Beaver: from 20 m only a 1.2 x 1.7 m wall mirror may show, everything else hidden or gone (simulated, one house). Card job beaver_furn_card.py is ready, needs a machine.
 - 04:13 Broken-radio checks: 4 of 5 fail as they should; a 1 degree drift passes test 0, whose limit is 10 degrees.
 - 04:14 Crow's control at 20 m: shuffling the places along the wall halves the ground score on G502 (0.60 to 0.29 west, 0.50 to 0.25 front) and does not lower it on G503 (0.44 to 0.49). In the README. Nine more old ticks with open objections taken back, 61 rows ticked after a clean second check. Bee, Crane, Raven, Heron, Mole done; Otter, Gecko, Crow, Seal, Fox still repairing.
+- 04:14 Live view key now says 'old, not a person' (Crane's catch), both shots looked at by eye. Bee, Crow, Crane, Heron, Raven, Fox done with their second-key rows. Seal rewrites the wall-day predictions for 20 m.
