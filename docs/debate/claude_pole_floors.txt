@@ -1,0 +1,8 @@
+west  full scan, full band     | ground 0.57 of 11.2 m (walls moved 1 m 0.00) | up 0.17 of 30.4 m (walls moved 1 m 0.00) | both 0.35, wrong 0.21 of 18.4 m
+front full scan, full band     | ground 0.48 of 14.5 m (walls moved 1 m 0.00) | up 0.00 of 10.1 m (walls moved 1 m 0.00) | both 0.30, wrong 0.23 of 9.1 m
+west  full scan, 1.6-4.4 GHz   | ground 0.56 of 11.2 m (walls moved 1 m 0.00) | up 0.17 of 30.4 m (walls moved 1 m 0.00) | both 0.35, wrong 0.21 of 18.4 m
+west  one pole, every 5 cm     | ground 0.00 of 11.2 m (walls moved 1 m 0.00) | up 0.00 of 30.4 m (walls moved 1 m 0.00) | both 0.31, wrong 0.23 of 17.4 m
+west  one pole, every 10 cm    | ground 0.00 of 11.2 m (walls moved 1 m 0.00) | up 0.00 of 30.4 m (walls moved 1 m 0.00) | both 0.30, wrong 0.26 of 17.9 m
+front full scan, 1.6-4.4 GHz   | ground 0.48 of 14.5 m (walls moved 1 m 0.00) | up 0.00 of 10.1 m (walls moved 1 m 0.00) | both 0.30, wrong 0.23 of 9.1 m
+front one pole, every 5 cm     | ground 0.00 of 14.5 m (walls moved 1 m 0.00) | up 0.00 of 10.1 m (walls moved 1 m 0.00) | both 0.28, wrong 0.25 of 8.9 m
+front one pole, every 10 cm    | ground 0.00 of 14.5 m (walls moved 1 m 0.00) | up 0.00 of 10.1 m (walls moved 1 m 0.00) | both 0.28, wrong 0.25 of 8.9 m
