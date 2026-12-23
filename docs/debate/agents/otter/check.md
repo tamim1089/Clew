@@ -148,3 +148,10 @@ P7.7.12 | ok | recheck: 20 m, 0.6 of 12.0 m matches farplan_test.md; not rerun.
 P7.7.17 | ok | recheck: 20 m, reran bee_farplan.py on the front, west matches bee_rerun.txt: added wall wins 2 % west, 4 % front.
 P7.8.3 | weaker | recheck: 20 m, the only number is from 1.0 m; the ruling rests on the no-plans order alone, the row says so.
 P7.8.7 | weaker | recheck: 20 m, Raven table: the gain is only at the unfrozen -40 dB, at -32 there was nothing to remove on G502 front, and G503 front got worse at -40 (false 25.0 to 29.9 m). State test is right.
+
+## Crow's five rows redone for 20 m (Otter, 04:05)
+P9.8.2 | ok | recheck: 20 m, 1.1 m of garden-depth wall with the blank off matches Ibis's rerun; state test is right.
+P9.8.20 | ok | recheck: 20 m, -47 dB from 2.3 m and -40 from 2.8 m match far_copy_out.txt (medians of all lanes; blank lanes alone read lower).
+P9.10.6 | ok | recheck: 20 m, -8 to +4 dB matches my P1.9.7 row; that figure assumes our drawn block, outer loss not settled.
+P9.10.29 | weaker | recheck: 20 m, 0.20 is in bat/items.md and bat/far_people_12dbi.txt, not in people P6.2.6 (that row says 0.14); it needs 12 dBi (0.11 at 8 dBi) and Owl used all four sides. State test is right.
+P10.4.16 | weaker | recheck: 20 m, the question was spread between houses for people; the new number is walls on one unseen house against the tuned one, so no 20 m spread figure exists. State test is right.

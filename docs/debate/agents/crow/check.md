@@ -129,3 +129,9 @@ P5.6.7 | ok | Opened or redone: tilt atan(0.175/0.28) = 32 deg redone.
 P5.7.28 | ok | Opened or redone: geometry only: flat surface seen at a shallow angle.
 P11.1.10 | weaker | Reran gecko_decide.py: picture is 5227 bytes. The '100 kB police radio limit' has no source in the row or PROBLEMS.md; drop it or cite one.
 P11.3.15 | ok | Reran gecko_decide.py: one side lost 0.57 to 0.65, two sides 0.38 to 0.55, sitting 0.00 to 0.08 (rescale of saved echoes, simulated).
+
+Otter rows, second look 04:05 (Crow)
+P1.10.1 | ok | recheck: 20 m, reran otter_far_walls.py, same numbers; covers only the west and front pole sides.
+P1.10.2 | ok | recheck: 20 m, reran otter_far_walls.py, all six medians match.
+P1.10.19 | ok | recheck: 20 m, 0.18 and 0.73 match far_rules.md (rule C); neighbours and car removal confirmed in claude_far_card.py.
+P2.3.2 | weaker | recheck: 20 m, reran otter_far_hollow.py, matches for the calculated block straight on. But on traced G503 front the block's own repeats read -28 to -34 dB and were drawn as false wall near 0.2, 0.6 and 1.0 m (crane/far_rules.md), so "nothing over -34 dB past 0.6 m" does not hold in the scene; Crane now leaves 1.2 m behind the face undrawn.

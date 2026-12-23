@@ -22,6 +22,7 @@ UNDER THE CLUTTER (the group's rule-out, here on pole rows only; no drone row is
 
 KILL LINE: the same test is run on empty spots of the same sizes, 0.5 m or more from every added piece (10 per size where they fit). With p = (empty
 spots passing + 1) / (empty spots + 2), the job is KILLED if 36 spots at that rate would give as many passes as the pieces more than 1 time in 20.
+(About 300 empty spots fit. If none passes, one passing piece is still called luck, 1 time in 9, and two are not.)
 
 PREDICTION, written 2026-12-23 03:59 before any run. It replaces the one of 00:10, which was made before the simulator weakened small faces
 (sim/small_faces.py, 03:52, Hawk: pieces 0 to 32 dB weaker, a desk 54):
@@ -116,7 +117,7 @@ def empty_spots(P, depth, each=10):
 
 def luck(k, n, p):
     """chance that k or more of n would pass if each passed with probability p"""
-    return 1.0 - sum(math.comb(n, i) * p ** i * (1 - p) ** (n - i) for i in range(k))
+    return float(sum(math.comb(n, i) * p ** i * (1 - p) ** (n - i) for i in range(k, n + 1)))
 
 
 def furniture_look(P):

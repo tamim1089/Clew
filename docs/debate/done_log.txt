@@ -784,3 +784,17 @@
 2026-12-23 04:02:55 P5.2.11 | ruled out by Mole, confirmed at 20 m by a second helper: 20 m: from the pole an open and a shut wood half of a double door differ by 0.6 dB at row 2.3 m and 1 dB at 2.8 m (calculated, flat model, no noise). The pole reads the lintel, not the leaf.
 2026-12-23 04:02:55 P5.2.12 | ruled out by Mole, confirmed at 20 m by a second helper: 20 m: from the pole the open half of a slider dips 3.7 dB at row 2.3 m and the glass half reads 2.3 dB louder; at 2.8 m both are within 1 dB of wall (calculated). Too little to call: never report a sl
 2026-12-23 04:02:55 P5.3.7 | ruled out by Mole, confirmed at 20 m by a second helper: 20 m: row 2.3 minus row 2.8 m is 4.5 dB over an open door and 4.9 over a shut wood one (calculated), so it does not tell them apart, and true walls differ 5 dB or more between these rows (Otter, simul
+2026-12-23 04:04:32 -P1.6.17 | Mole's second look at 20 m: weaker, Fox repairs it
+2026-12-23 04:04:32 -P1.7.3 | Mole's second look at 20 m: weaker, Fox repairs it
+2026-12-23 04:05:05 -P2.3.2 | redone for 20 m by Otter: now test
+2026-12-23 04:05:05 -P9.8.2 | redone for 20 m by Crow: now test
+2026-12-23 04:05:05 -P9.10.29 | redone for 20 m by Crow: now test
+2026-12-23 04:05:05 -P10.4.16 | redone for 20 m by Crow: now test
+2026-12-23 04:06:16 P1.4.6 | solved by Fox, confirmed at 20 m by a second helper: 20 m: the garden-wall copy lands one garden depth inside (2.49 m west, 1.82 m front), and rule C drops that strip, 0.25 m either side of one and two garden depths; on G502 0 of 369 west and 0 of 237 f
+2026-12-23 04:06:16 P1.10.1 | solved by Otter, confirmed at 20 m by a second helper: 20 m: one G502 ground floor wall is missing, the closet wall g_x_closet0 (median -49 dB, never over -32); the other five that the two scanned sides face are over -32 dB in 51 to 100 % of their lanes,
+2026-12-23 04:06:16 P1.10.2 | solved by Otter, confirmed at 20 m by a second helper: 20 m: against the face the inner walls stand at -27 (g_y_step, g_y_back0), -28 (g_y_street0), -29 (g_x_cross2), -31 (g_x_cross1) and -49 dB (g_x_closet0, 17 dB under the drawing limit of -32) (simulat
+2026-12-23 04:06:16 P1.10.19 | solved by Otter, confirmed at 20 m by a second helper: 20 m: first attack: the frozen rule failed on the unseen G503 front, shown 0.18, wrong 0.73, and G502 is the house it was tuned on, with neighbours and car taken out (simulated). Nothing measured.
+2026-12-23 04:06:16 P2.5.3 | ruled out by Otter, confirmed at 20 m by a second helper: 20 m: height does not move the copy's depth (geometry); the calculated fading with height did not show in the trace (-47 dB at 2.3 m, -40 dB at 2.8 m, west, simulated).
+2026-12-23 04:06:16 P2.6.1 | solved by Otter, confirmed at 20 m by a second helper: 20 m: 20 dB more front to back lowers what comes from behind by 20 dB; it does not vanish (a car 3 m behind is still -35 dB at 40 dB), and the garden wall copy does not change (calculated).
+2026-12-23 04:06:16 P9.8.20 | ruled out by Crow, confirmed at 20 m by a second helper: 20 m: walking or changing pole height does not separate the yard: the garden wall copy stays at the garden depth, 2.49 m west, level -47 dB from 2.3 m and -40 dB from 2.8 m (simulated, G502).
+2026-12-23 04:06:16 P9.10.6 | ruled out by Crow, confirmed at 20 m by a second helper: 20 m: ant and slime mould methods only search data we already have and add no signal; at 1 microwatt a person 5 m inside, through the garden wall from pole height, is -8 to +4 dB over noise (calculate

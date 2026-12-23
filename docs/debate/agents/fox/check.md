@@ -62,3 +62,6 @@ P5.2.11 | weaker | recheck: 20 m, reran mole_far_rows.py: 15, 11 and 3, 6 match 
 P5.2.12 | weaker | recheck: 20 m, reran mole_far_rows.py: air 15, 11 and glass 5 louder match at rows 1.2, 1.5; at 2.3 and 2.8 m glass is only 2.3 and 0.2 louder and the air half 3.7 and -0.8 weaker
 P5.2.15 | ok | recheck: 20 m, reran mole_far_rows.py: washer 0.5 m behind moves the 1.2 m dip 15.0 to 12.7 (2.3 dB), nothing else moves; pole rows unchanged
 P5.3.7 | ok | recheck: 20 m, reran mole_far_rows.py: 3.7 dB at 2.3 m, -0.8 at 2.8 m for an open door. Calculated, no floor bounce, not scored on a file
+P5.4.2 | ok | recheck: 20 m, reran mole_far_redo.py: open door 3.7 and shut wood 3.1 dB at 2.3 m differ by 0.6, so no pole door call. Calculated; marked test
+P5.4.10 | ok | recheck: 20 m, read the sum: 11 cm focused width is for the middle of a 12 m walk (21 cm at its end), against a 10 cm wall. Calculated; marked test
+P5.6.4 | ok | recheck: 20 m, reran mole_far_redo.py: steel riser face -5.6 and -5.4 dB at 2.3 and 2.8 m. The 16 dB corner figure was not re-derived here; marked test

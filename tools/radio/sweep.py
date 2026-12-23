@@ -304,6 +304,7 @@ class Pair:
             self.rx = BladeRadio(rate, args.tx_gain, args.rx_gain, found[b], 0, True, 2048)
             self.tx.set_send(PIECES[0], waves[0])
             self.rx.set_listen(PIECES[0])
+            time.sleep(0.2)                # let the sender's stream start
             self.rx.flush()
             x2 = self.rx.take(LISTEN)[1]
             if clean_tone(x2, MARK[0], rate):
@@ -479,6 +480,8 @@ class PlantedRadios:
             self.rx = BladeRadio(P_RATE, args.tx_gain, args.rx_gain, found[b], 0, True)
             self.buf = buf
             self.tune(P_TONES[0])
+            time.sleep(0.2)
+            self.rx.flush()
             if clean_tone(self.rx.take(LISTEN)[1], BASE, P_RATE):
                 break
             self.close()

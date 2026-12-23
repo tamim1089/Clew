@@ -34,3 +34,24 @@ Kill line: adult under 0.5 at 6 m, or any thing that is not walking over 0.10. T
 Wi-Vi (Adib and Katabi, SIGCOMM 2013, https://www.mit.edu/~fadel/papers/wivi-paper.pdf): cancel what stays still, then read the walker's motion from how the echo changes over time; it assumes walking near 1 m/s. Doppler speed is the standard radar quantity.
 
 Cat added at 2026-12-23 03:42:42, before any cat run (coordinator asked): -19 dB m2, 0.8 m/s, at 0.2 m, 3 m. Predicted pass: 0.00 at 2.8 m, 0.15 at 6 m.
+
+## Result, 04:05: the rule FAILS (a calculation with interpolated loss, old trace, 25 mW)
+| scene (16 runs) | 2.8 m | 6 m | predicted 2.8 / 6 m |
+|---|---|---|---|
+| adult walks 3 m | 0.00 | 0.12 | 0.20 / 0.70 |
+| child of 5 | 0.00 | 0.06 | 0.10 / 0.50 |
+| dog, cat | 0.00 | 0.00 | 0.05, 0.00 / 0.35, 0.15 |
+| curtain and chair (both cases), ceiling fan, door, robot vacuum | 0.00 | 0.00 | 0.00 / 0.05 or less |
+| passer-by in the street | 0.38 | 0.12 | 0.05 / 0.15 |
+| noise only | 0.00 | 0.00 | 0.00 / 0.00 |
+
+- Both kill lines are crossed: an adult passes 0.12 at 6 m (needed 0.5), and the passer-by passes over 0.10.
+- Curtain, fan and chair never make a journey, but the walker nearly never does either, so this separates nothing.
+- Why the walker is missed: in the two spots checked (G501) its strongest echo in a half-second slice is 1 to 3 dB under the alarm limit nearly every time. The slice is too short for so weak an echo. No third rule tonight.
+- Why the passer-by gets through: all its passes come from the side unit, for which the street is off to one side and not nearer in depth. The likely reason is that antennas 20 cm apart (1.6 wavelengths) show copies of a target at other angles; not tested.
+- The answer for people tonight: "something moves", and nothing more.
+
+**On the screen:** "Something moves. We cannot tell if it is a person. Seeing nothing does not mean the house is empty."
+
+Table file: `journey_output.txt`; raw rows: `journey.jsonl`.
+Rerun: `ant_journey.py <traced folder> <new out.jsonl>` through `slot.sh` until DONE (`CLEW_VILLAS=G501` or `G503` runs one villa), then `ant_journey.py table <out.jsonl>`.

@@ -96,7 +96,7 @@ def grid(lo, hi, m=0.2, step=0.04):
 face_P = {p: profile(p, one[members[p]], a) for p in face}
 face_img = picture(face_P, grid(np.array([0.0, 6.3, 2.3]), np.array([0.1, 7.1, 2.8]))).max()
 print(f"\nfocused, this window only; the face's own peak = 0 dB")
-print(f"{'piece':22s} {'dB vs face':>10s} {'over rest':>9s} {'depth':>6s} {'along':>11s}")
+print(f"{'piece':22s} {'dB vs face':>10s} {'over rest':>9s} {'over strongest':>14s} {'tight':>6s} {'depth':>6s} {'along':>11s}")
 foc = []
 for q in [m for m in names if m.startswith("furn_")]:
     hit = ((o == names.index(q)) & ((k == 1) | (k == 8))).any(1)
@@ -105,7 +105,9 @@ for q in [m for m in names if m.startswith("furn_")]:
         continue
     lo, hi = box(q); pix = grid(lo, hi)
     A = picture(mine, pix); n = int(A.argmax())
-    rest = picture({p: total["after"][p] - mine.get(p, 0) for p in face}, pix[n:n + 1])[0]
-    foc.append((20 * np.log10(A[n] / face_img + 1e-12), q[5:], 20 * np.log10(A[n] / (rest + 1e-30) + 1e-12), lo, hi))
-for lev, q, over, lo, hi in sorted(foc, reverse=True):
-    print(f"{q:22s} {lev:10.1f} {over:9.1f} {lo[0]:6.1f} {lo[1]:5.1f}-{hi[1]:4.1f}")
+    R = picture({p: total["after"][p] - mine.get(p, 0) for p in face}, pix)
+    tight = grid(lo, hi, m=0.05)                                                     # the same with 5 cm margin, so a wall just outside the piece does not count
+    At = picture(mine, tight); Rt = picture({p: total["after"][p] - mine.get(p, 0) for p in face}, tight)
+    foc.append((20 * np.log10(A[n] / face_img + 1e-12), q[5:], 20 * np.log10(A[n] / (R[n] + 1e-30) + 1e-12), 20 * np.log10(A[n] / (R.max() + 1e-30) + 1e-12), 20 * np.log10(At.max() / (Rt.max() + 1e-30) + 1e-12), lo, hi))
+for lev, q, over, strict, tighter, lo, hi in sorted(foc, reverse=True):
+    print(f"{q:22s} {lev:10.1f} {over:9.1f} {strict:14.1f} {tighter:6.1f} {lo[0]:6.1f} {lo[1]:5.1f}-{hi[1]:4.1f}")

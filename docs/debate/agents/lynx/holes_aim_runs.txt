@@ -22,3 +22,9 @@ west  | 16 MHz steps | tones 201 | shown 0.21 wrong 0.76 of 57.6 m drawn | walls
 west  | 32 MHz steps | tones 101 | shown 0.28 wrong 0.89 of 120.6 m drawn | walls moved 1 m 0.06 | walls cut 105.7 m
 west  | random third | tones 134 | shown 0.81 wrong 0.82 of 268.4 m drawn | walls moved 1 m 0.67 | walls cut 214.7 m
 front | mobile+aircraft out, filled .003 | tones 142 | shown 0.27 wrong 0.20 of 8.1 m drawn | walls moved 1 m 0.00 | walls cut 0.0 m
+front | 1.6-2.4 + 3.4-4.2, zeros | tones 202 | shown 0.00 wrong 0.96 of 19.1 m drawn | walls moved 1 m 0.00 | walls cut 18.3 m
+front | 1.6-2.4 + 3.4-4.2, filled .003 | tones 202 | shown 0.00 wrong 1.00 of 0.4 m drawn | walls moved 1 m 0.00 | walls cut 0.4 m
+front | 3.8-4.8 | tones 126 | shown 0.10 wrong 0.94 of 64.2 m drawn | walls moved 1 m 0.05 | walls cut 62.6 m
+front | 16 MHz steps | tones 201 | shown 0.66 wrong 0.66 of 45.6 m drawn | walls moved 1 m 0.13 | walls cut 36.9 m
+front | 32 MHz steps | tones 101 | shown 0.79 wrong 0.82 of 101.7 m drawn | walls moved 1 m 0.13 | walls cut 89.3 m
+front | random third | tones 134 | shown 0.54 wrong 0.87 of 197.2 m drawn | walls moved 1 m 0.79 | walls cut 173.8 m

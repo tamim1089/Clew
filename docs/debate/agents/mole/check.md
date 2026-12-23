@@ -83,3 +83,17 @@
 | P1.8.16 | ok | recheck: 20 m, reran the block part of fox_rows_a.py: 12.2 and 19.8 dB, ringing -12/-30/-34/-47 (20 deg figure is between). |
 | P1.8.17 | ok | recheck: 20 m, reran fox_far_rows.py, same numbers. |
 | P1.8.18 | ok | recheck: 20 m, claude_far_card.py removes neighbours and car and stands the radar far, so the 1 m riddle is moot. |
+
+## Fox, redo list 20 m (04:04)
+| P1.4.6 | weaker | recheck: 20 m, reran fox_far_nine.py and fox_far_nine_copy.py on the two aimed pole files: 100 and 88 %, -28.5 and -26.3 dB hold. "No cure is shown" leaves out that rule C drops marks within 0.25 m of that depth; say the strip is then not looked at. |
+| P1.6.17 | weaker | recheck: 20 m, reran fox_far_nine.py and fox_far_nine_copy.py on the two aimed pole files: 88/89 and 35/30 % hold. No moved-walls control on the peak count, and with no limit only 54 and 75 % are shown, so the limit is not the only loss. |
+| P1.6.18 | ok | recheck: 20 m, reran fox_far_nine.py and fox_far_nine_copy.py on the two aimed pole files: 54 and 75 % shown, 75 and 81 % of marks wrong. |
+| P1.6.20 | ok | recheck: 20 m, reran fox_far_nine.py and fox_far_nine_copy.py on the two aimed pole files: the copy is over -32 dB in 100 % of empty lanes on west. Opposite sides not scored, as the row says. |
+| P1.7.3 | weaker | recheck: 20 m, reran fox_far_nine.py and fox_far_nine_copy.py on the two aimed pole files: -50.6 and -28.5 dB hold, but medians 22 dB apart do not show "cannot be told apart". Say: the copy is louder than the walls, so no lower limit keeps the walls and drops the copy (west). |
+| P1.7.8 | ok | recheck: 20 m, reran fox_far_nine.py and fox_far_nine_copy.py on the two aimed pole files: 0.35 shown at 0.21 wrong on west. |
+| P1.7.13 | ok | recheck: 20 m, reran fox_far_nine.py and fox_far_nine_copy.py on the two aimed pole files: 0.34 west at -31 dB, 0.04 front at -25 dB. |
+| P1.7.14 | ok | recheck: 20 m, reran fox_far_nine.py and fox_far_nine_copy.py on the two aimed pole files: 0.06 against 0.35 west, 0.00 against 0.30 front. |
+| P1.8.15 | ok | recheck: 20 m, reran fox_far_nine.py and fox_far_nine_copy.py on the two aimed pole files: 2232 and 2836 pairs, walks -0.5 to 11.9 and 15.1 m, about 180 pairs a metre. |
+| P1.4.6 | ok | recheck: 20 m, reran sim/lab/fox_far_three.py on the aimed pole files: 0 of 369 and 0 of 237 wall places in the dropped strips. |
+| P1.6.17 | ok | recheck: 20 m, reran sim/lab/fox_far_three.py on the aimed pole files: 0.88 against 0.97 and 0.98 moved on west, 0.89 against 0.91 and 0.92 on front. |
+| P1.7.3 | weaker | recheck: 20 m, reran sim/lab/fox_far_three.py on the aimed pole files: 75/86 and 69/70 % hold. Say that the level cut was picked with the true plan. |

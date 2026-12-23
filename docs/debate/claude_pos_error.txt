@@ -1,1 +1,18 @@
-west 0 mm: shown 0.35 | wrong 0.21 | mean 0.350 0.207
+west: no error, shown 0.350 wrong 0.207
+west file x 5 mm: shown 0.35 0.35 0.35 | wrong 0.21 0.21 0.21 | mean 0.350 0.207
+west file y 5 mm: shown 0.35 0.35 0.35 | wrong 0.21 0.21 0.21 | mean 0.350 0.207
+west file z 5 mm: shown 0.31 0.31 0.32 | wrong 0.32 0.32 0.32 | mean 0.313 0.322
+west echo 1 mm: shown 0.36 0.34 0.35 | wrong 0.21 0.19 0.21 | mean 0.348 0.199
+west echo 2 mm: shown 0.36 0.35 0.35 | wrong 0.21 0.21 0.21 | mean 0.350 0.210
+west echo 3 mm: shown 0.36 0.34 0.35 | wrong 0.21 0.22 0.21 | mean 0.350 0.211
+west echo 5 mm: shown 0.36 0.34 0.34 | wrong 0.21 0.23 0.24 | mean 0.345 0.226
+west echo 8 mm: shown 0.35 0.32 0.31 | wrong 0.25 0.33 0.27 | mean 0.326 0.284
+west echo 12 mm: shown 0.33 0.35 0.32 | wrong 0.28 0.31 0.26 | mean 0.332 0.283
+front: no error, shown 0.295 wrong 0.231
+front file x 5 mm: shown 0.30 0.30 0.30 | wrong 0.23 0.23 0.23 | mean 0.295 0.231
+front file y 5 mm: shown 0.30 0.30 0.30 | wrong 0.23 0.23 0.23 | mean 0.295 0.231
+front file z 5 mm: shown 0.39 0.38 0.38 | wrong 0.22 0.22 0.19 | mean 0.381 0.209
+front echo 1 mm: shown 0.30 0.30 0.30 | wrong 0.23 0.23 0.23 | mean 0.297 0.230
+front echo 2 mm: shown 0.30 0.30 0.30 | wrong 0.23 0.23 0.23 | mean 0.300 0.228
+front echo 3 mm: shown 0.30 0.30 0.30 | wrong 0.23 0.23 0.23 | mean 0.300 0.228
+front echo 5 mm: shown 0.30 0.30 0.30 | wrong 0.23 0.23 0.24 | mean 0.300 0.231
