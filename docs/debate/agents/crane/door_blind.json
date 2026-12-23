@@ -1,0 +1,19 @@
+{
+"G503": {
+"men": 1,
+"lines": 1,
+"first": 4,
+"doors": 6,
+"found_first": 2,
+"found": 2,
+"marks": 2,
+"wrong": 0,
+"luck_first": 0.55,
+"luck_wrong": 1.45,
+"wrong_m": 2.5,
+"cut_right": 0.9,
+"cut_all": 0.9,
+"true_lost": 0.0,
+"drawn_m": 9.9
+}
+}

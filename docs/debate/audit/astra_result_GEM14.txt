@@ -1,0 +1,59 @@
+P10.9.11 | RIGHT | RULES.md lines 11–13 explicitly require a new input after failed filters. A written check supplies no automatic guard. | none
+P5.3.16 | CANNOT SAY | layers_out.txt lines 1–8 confirm 2.0 and 0.8 dB calculated round trips and opaque steel. The simulated door comparison is reflection at −9.6 dB, not through-loss. Extra loss unverified. | none
+P9.8.7 | RIGHT | TEAM.md line 43 excludes contact. Wall-mounted pickups require it. | none
+P4.6.15 | RIGHT | hex_sort.txt line 38 sets this as a default. crane/sides.txt line 5 independently counts 2 of 9 simulated upper walls aligned. Alignment does not establish support. | none
+P9.4.16 | CANNOT SAY | Only an external AlphaXiv summary is cited. No local experiment or source tests the optical path. | none
+P7.7.10 | RIGHT | bee_vote20.py lines 34–35 bin weighted votes through 100%. vote20.txt lines 10, 23, 36 show 44%, 0%, 0% correct among 18, 9, 66 simulated pieces. They are poorly calibrated. | none
+P11.10.12 | CANNOT SAY | The Bits&Chips article is external only. Its claims and the absence of performance data could not be checked locally. | none
+P4.2.14 | RIGHT | lynx/rows_runs.txt lines 20 and 42 confirm every simulated count. Calculated pooled shares drop from 42.5% to 37.1% west and 30.6% to 21.7% front, with the ground front reversing. | none
+P8.2.18 | RIGHT | joint_check.py lines 1–8 and fdtd2.c lines 1–7 confirm the two solvers. The same sheet’s simulation_realism_2026-12-22.md lines 102–112 document rectangle and exact half-plane checks. edge_all.py alone tests smoothness. | none
+P2.4.6 | RIGHT | otter_far_rows.py lines 5–6, 23–24 use a fixed 21.8 dB. At 2.5 m the calculated reflected leg crosses at 0.67 m after folding, direct to the 1 m target at 1.14 m. Both cross in this example only. Charge half if only one crosses. | none
+P1.2.10 | WRONG | fox_materials.py lines 3–29 give calculated −3.45 dB reflection and 2.77 dB one-way loss by independent slab sum. This still costs roughly 5.5 dB round trip. There is no person detection test. | Give the glass coefficients only. A marginal echo can be lost through uncoated glass too.
+P11.1.17 | RIGHT | ant_materials.py lines 24–32 and materials_output.txt line 11 give 115.6 to 136.1 dB one-way through a continuous 20 µm sheet in the assumed metal model. Calculated minimum doubled loss about 231 dB, excluding bypass. | none
+P2.3.6 | CANNOT SAY | Neither otter_far_rows.py nor lynx_recheck_otter.py establishes a reveal dimension or the 0.6 m cutoff. crane_far_v4.py line 12 now sets 1.2 m. | none
+P3.9.5 | RIGHT | lynx/results.txt lines 48–53 give 25.1 dB noise figure at 25 dB isolation and a 6 dB floor. Calculated net gain is 44 − (25.1 − 6) = 24.9 dB. | none
+P8.4.3 | WRONG | ant_materials.py line 29 models a plain foam slab only. materials_output.txt line 15 gives 0.2 dB calculated loss. A different core permittivity changes internal reflections even with negligible absorption. | Only the isolated foam loss is established. Compare filled and unfilled blocks with the same shell.
+P2.7.5 | RIGHT | raven/copy_check_aim.txt line 2 gives −28 dB median west at 2.49 m simulated. raven_calc.py line 29 gives 1.33 mm calculated for 15 dB cancellation. A side screen passes the common forward direction. | none
+P5.3.6 | CANNOT SAY | mole_far_rows.py lines 9–41 use imported wall and frequency weights, 27 m and no floor bounce. Neither the reported output nor a second script is provided here. Contrast alone cannot exclude other door clues. | none
+P6.10.15 | RIGHT | hex_sort.txt line 78 explicitly excludes phone height from this radar-only display. prompt-99.md line 4 supports the scope. | none
+P2.8.17 | WRONG | upper_floor_and_false_echoes.md lines 114–118 record about 12 G501 variants and a separate frozen prediction on G504, missing the target there. | G501 is tuning evidence. Some variants had separate scoring on G504. Keep new-house testing.
+P4.10.15 | RIGHT | crane_far_break.py lines 1–6 select aimed G502. far_break.txt lines 11 and 17 give simulated wrong 0.21 to 0.09 west, 0.23 to 0 front, when forgiving doorways. | none
+P1.6.5 | RIGHT | claude_p1_window.py lines 9–15 pair front and back with x-axis walls and east and west with y-axis walls. Two facing directions per rectangular wall are opportunities, not guaranteed detections. | none
+P6.1.12 | CANNOT SAY | Only an external FLIR page is cited. No local evidence on thermal sensing. | none
+P7.10.4 | RIGHT | OPEN.md line 15 excludes drawings. plan_tests_output.txt lines 2, 16, 30, 44, 58 give simulated missing-truth gaps 0.26–1.30 dB and a winning truth margin 0.16. aim_rerun.txt lines 24 and 55 give 0.80 and 2.55 dB. | none
+P2.6.17 | RIGHT | otter_far_rows_out.txt lines 5–6 show a calculated +2.08 m copy. Equal path lengths occupy the same delay gate in the parallel-plane model. | none
+P5.11.15 | RIGHT | signal_doors_log.md lines 59–72 confirm 9 open and 23 shut, both open samples from G503 and G504, and all four simulated pooled bootstrap intervals. No evidence of far performance. | none
+P11.9.16 | RIGHT | hardware.md line 91 records all three simulated G502 errors. H_prior_systems.md line 30 identifies the copper pole. This supports an alignment reference only. | none
+P8.7.4 | RIGHT | seal_sums.py lines 4–8 independently give 0.00570 and 0.01512 dB calculated over 74 m for the two assumed grain types at 10 g/m³. | none
+P2.3.5 | RIGHT | crane_far_v4.py lines 12 and 34 reject direct face returns inside 1.2 m. crane/batch.txt line 1 confirms the simulated front failures. This does not exclude delayed copies. | none
+P7.7.15 | RIGHT | prompt-99.md lines 38 and 66 require distinct guesses. villa.html lines 171 and 205 dash and label them. live.html line 45 assigns dashes to once-seen walls and has no guessed-wall layer. | none
+P6.11.7 | CANNOT SAY | Only an external V4 regulation is cited. V5, equipment approval and current applicability cannot be established locally. | none
+P1.9.11 | WRONG | otter_far_rows.py line 11 gives a calculated first Fresnel diameter, 2.03 and 2.49 m at 3.2 GHz. The field integral does not vanish outside that diameter. | Call these characteristic widths for the dominant return, not strict limits. A second orientation helps with perpendicular walls.
+P10.9.16 | RIGHT | DECISIONS.md lines 42, 58–59 and 71 document the correction to the contact claim and its reference-only status. | none
+P5.5.13 | RIGHT | BRIEF.md excludes drawings. simulator_and_realism.md lines 218 and 343 confirm 13 real plans and do not establish developer repetition. | none
+P10.8.15 | RIGHT | doors_and_furniture.md line 236 explicitly records 11 files, nonexistent plain front, and a silent skip. | none
+P3.1.4 | RIGHT | DECISIONS.md lines 42 and 71 record simulated 0.84 at 20% wrong with 5 cm contact and truth-selected limit. It is reference only. | none
+P7.5.15 | RIGHT | NIGHT.md line 225 excludes drawings. simulator_and_realism.md lines 269–270 state simulated full-field side difference within 2 dB and an omitted open leaf. | none
+P4.10.5 | RIGHT | crane/batch.txt line 22 lists all three simulated plan results and corresponding radar scores. The G505 shown shares match but wrong shares differ by 0.28. | none
+P7.6.15 | RIGHT | NIGHT.md line 225 excludes drawings. aim_rerun.txt lines 24 and 55 show simulated rank 1 to 1 and 2 to 4. Adding rivals with fixed scores cannot improve rank. | none
+P8.2.2 | RIGHT | simulation_realism_2026-12-22.md lines 102–113 give simulated across-edge mean error 0.126 to 0.004 against Macdonald. edge_fix.py lines 1–2 identify the reflection sign. | none
+P8.1.20 | WRONG | ant_far_rows.py lines 9–11 change uniform refractivity only. far_rows_output.txt lines 5–6 match calculated 3.3 and 7.1 mm. No spatial layer or fading is modeled. | Report the uniform-path phase shifts. A single-look visibility guarantee and the effect of temperature layers remain untested.
+P4.1.17 | RIGHT | lynx/results_tests.txt lines 38–40 and lynx_calc.py lines 26–28 give calculated 0.5, 11.7 and 257 dB two-way loss. The shielding claim applies only to direct passage through continuous foil. | none
+P3.2.19 | RIGHT | hex_sort.txt line 11 explicitly sets possible visibility as a team default, without promising concealment. | none
+P2.10.19 | RIGHT | raven_p1.py lines 9 and 34–39 select aimed scans and compare other plans. p1_out.txt lines 3–6 and 22–25 confirm simulated false lengths and the 7.0 m front tie. | none
+P1.5.3 | RIGHT | fox_pile1.py line 13 counts one coordinate per piece. pile1_out.txt line 2 gives simulated counts 6 and 9. Shared coordinates need not be independent. | none
+P6.8.8 | RIGHT | wolf_batch.py lines 6–7 compute twice radial speed divided by wavelength. Calculated 16 and 21.33 Hz exceed 2 Hz. Use strictly above 32 and 42.67 samples/s at 2.4 and 3.2 GHz respectively. | none
+P8.9.4 | RIGHT | walk.py lines 23–25, 281–285, 390 and 446 use a single centre frequency and sum 401 tones. 3.2 GHz is the default, 1 GHz for the low band. Fewer tones only reduce synthesis work. | none
+P11.10.2 | CANNOT SAY | Only an external NIJ report is cited. No local copy named for the rates and price. | none
+P11.10.15 | CANNOT SAY | The external Police Magazine item cannot be checked locally. Neither views nor pricing verified. | none
+P4.8.18 | RIGHT | crane_sides.py lines 19–21 require matching orientation, under 0.15 m separation and over 0.5 m overlap. sides.txt line 5 gives 2 matches among 9 simulated upper walls, hence 7 unmatched. | none
+P11.5.7 | RIGHT | hex_sort.txt line 184 gives the default. reading_sheet.md lines 1–7 describe a planned 30-minute reading test, without a result. | none
+P1.3.7 | RIGHT | fox_materials.py lines 22–23 and 45–46 independently yield 8.91, 2.67 and 0.785 dB calculated mean transmission losses for mesh pitches 12, 25 and 50 mm with the specified wire sizes. These are pitch values, not clear openings. | none
+P11.7.2 | CANNOT SAY | villa.html lines 148–149 create a sky light and one shadow-casting sun. The cited source supplies no screenshot to verify rendered shadows. | none
+P4.3.14 | CANNOT SAY | BRIEF.md supports dropping the 1 m extension as a field design. It contains no P4.3.5 measurement. The remaining 20 m end error is not established by that source. | none
+P8.9.16 | RIGHT | LEVERS.md lines 3 and 10 report the measured combined gain with six processes and restricted positions, preserving the picture. They do not isolate villa-level parallelism. | none
+P5.3.8 | RIGHT | mole_things.txt lines 33 and 35 give calculated band means −13.7 and −6.9 dB. The 6.8 dB gap is a reflection comparison. | none
+P7.7.3 | CANNOT SAY | prompt-99.md lines 38 and 66 allow marked guesses but do not inventory trained models or datasets. simulator_and_realism.md line 343 lists 13 local real plans, with no training suitability test. | none
+P2.5.2 | RIGHT | otter_far_rows.py lines 5 and 16–21 use parallel walls. Calculated extra round trip equals twice the gap because the common approach cancels. Absolute delay still changes. | none
+P6.10.11 | RIGHT | wolf_height.py lines 1–4 and height_out.txt lines 1–4 give calculated 1.41 times range times error divided by baseline, matching both spans and the 4.7 scaling for independent errors. | none
+P9.7.15 | RIGHT | hex_sort.txt line 132 explicitly excludes doorbell imagery. prompt-99.md line 4 supports a radar-only drawing. | none

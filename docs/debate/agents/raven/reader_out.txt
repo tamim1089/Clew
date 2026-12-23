@@ -1,0 +1,5 @@
+G501: shown 0.46 of 41.0 m, wrong 0.08 of 21.9 m, moved 1 m 0.01 | ground 0.47, up 0.46
+G502: shown 0.81 of 23.7 m, wrong 0.17 of 21.2 m, moved 1 m 0.00 | ground 0.96, up 0.53
+G503: shown 0.31 of 34.6 m, wrong 0.52 of 22.3 m, moved 1 m 0.03 | ground 0.59, up 0.12
+G504: shown 0.19 of 37.4 m, wrong 0.44 of 12.4 m, moved 1 m 0.00 | ground 0.29, up 0.00
+all four: shown 0.410, wrong 0.285, moved 0.010; 2 of 4 pass (rule C today: 0.356/0.377/0.027, 1 of 4)

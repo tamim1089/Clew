@@ -1,0 +1,20 @@
+level echo of the outer wall -103 dBm
+far outer wall behind 0 inner walls: 52 dB over noise at 1 uW, 96 at 25 mW; against the near outer wall -31 dB
+far outer wall behind 1 inner walls: 32 dB over noise at 1 uW, 76 at 25 mW; against the near outer wall -51 dB
+far outer wall behind 2 inner walls: 12 dB over noise at 1 uW, 56 at 25 mW; against the near outer wall -71 dB
+far outer wall behind 3 inner walls: -8 dB over noise at 1 uW, 36 at 25 mW; against the near outer wall -91 dB
+person 1.0 m2, behind the outer wall: -160 dBm, -56 dB against the outer wall
+person 0.3 m2, behind the outer wall: -165 dBm, -62 dB against the outer wall
+person 0.1 m2, behind the outer wall: -170 dBm, -66 dB against the outer wall
+breathing person behind 0 inner walls, 120 s: 15 dB over noise at 1 uW, 59 at 25 mW
+breathing person behind 1 inner walls, 120 s: -5 dB over noise at 1 uW, 39 at 25 mW
+breathing person behind 2 inner walls, 120 s: -25 dB over noise at 1 uW, 19 at 25 mW
+walk 20 m, wall 27 m off: tilts up to 20 degrees send the echo back onto the walk
+walk 40 m, wall 27 m off: tilts up to 36 degrees send the echo back onto the walk
+antenna 2.5 m, target 1.5 m high at 27 m: ground bounce arrives 0.28 m later
+  parapet at 7.5 m: 22.7 m slant, inner wall floor corner at 27.2 m
+antenna 10 m, target 1.5 m high at 27 m: ground bounce arrives 1.11 m later
+  parapet at 7.5 m: 22.2 m slant, inner wall floor corner at 28.9 m
+antenna 8 m: a ground-floor point deeper than 17 m inside is reached through the 3.5 m slab
+antenna 10 m: a ground-floor point deeper than 12 m inside is reached through the 3.5 m slab
+phone at 10 m: -30 dBm against a person echo of -165 dBm: 135 dB stronger

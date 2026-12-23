@@ -1,0 +1,14 @@
+14 false holes, 31 good plain pieces. Share with the suspect; chance = its share of all 45 pieces (what 14 picked at random would show).
+front window or door on 30 % of the rays or more holes 11/14 =  79% | good 21/31 =  68% | chance  71% | as many or more by luck 0.36
+concrete column in the front on 10 % or more     holes  4/14 =  29% | good  4/31 =  13% | chance  18% | as many or more by luck 0.20
+furniture on 20 % of the rays or more            holes  0/14 =   0% | good  1/31 =   3% | chance   2% | as many or more by luck 1.00
+a cross wall meets at or beside the piece        holes  9/14 =  64% | good 15/31 =  48% | chance  53% | as many or more by luck 0.26
+wall 3 m or deeper                               holes 14/14 = 100% | good 31/31 = 100% | chance 100% | as many or more by luck 1.00
+wall 5 m or deeper                               holes  8/14 =  57% | good 12/31 =  39% | chance  44% | as many or more by luck 0.20
+median ray share win: holes 48%, good 45%
+median ray share col: holes 0%, good 0%
+median ray share fur: holes 0%, good 0%
+  G501 g_x_hall1    depth 5.0 m: 6 holes of 15
+  G501 g_x_hall2    depth 6.3 m: 2 holes of 5
+  G503 g_x_hall1    depth 5.0 m: 6 holes of 25
+45 plain: drop >= 6: 14 | <= -6: 2 | median 2.2 | rms 6.6 dB

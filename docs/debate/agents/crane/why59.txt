@@ -1,0 +1,19 @@
+G503 front, 4.1 m row: 9.9 m drawn, 2.5 m on no upstairs wall (face -3.4 dB)
+   upstairs doorway (wall above the door)       2.5 m (1.00)   moved 1 m: 0.00
+   ground-floor wall depth                      0.0 m (0.00)   moved 1 m: 0.00
+   twice an upstairs wall's depth               0.0 m (0.00)   moved 1 m: 0.00
+   within 0.6 m of a garden strip               0.0 m (0.00)   moved 1 m: 0.00
+   past the end of an upstairs wall (0.6 m)     0.0 m (0.00)   moved 1 m: 0.00
+   none of these                                0.0 m (0.00)   moved 1 m: 1.00
+   wrong metres by depth behind the face: {6: 2.5}
+   in lanes of an upstairs front window: 0.12 (of all lanes 0.33)
+G503 front, 5.9 m row: 17.5 m drawn, 11.5 m on no upstairs wall (face -2.8 dB)
+   upstairs doorway (wall above the door)       3.8 m (0.33)   moved 1 m: 0.00
+   ground-floor wall depth                      0.0 m (0.00)   moved 1 m: 0.00
+   twice an upstairs wall's depth               0.0 m (0.00)   moved 1 m: 0.00
+   within 0.6 m of a garden strip               0.0 m (0.00)   moved 1 m: 0.67
+   past the end of an upstairs wall (0.6 m)     0.0 m (0.00)   moved 1 m: 0.00
+   none of these                                7.7 m (0.67)   moved 1 m: 0.33
+   wrong metres by depth behind the face: {1: 7.7, 6: 3.8}
+   in lanes of an upstairs front window: 0.13 (of all lanes 0.33)
+   near-face wrong lines: depth 1.38 to 1.41 m (middle 1.38), lanes x [4, 5, 6, 7, 8, 9, 10, 11, 13, 14]; ceilings at heights [2.8, 6.3] m, stairs x (11.008, 12.608)

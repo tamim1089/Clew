@@ -1,0 +1,60 @@
+P5.3.12 | WRONG | mole_stairs_doors.py:74–75 computes only one-way optical depth, not a two-peak test. | Calculated for solid wood, 4 cm times sqrt(2) gives 5.66 cm in range or 11.3 cm round trip. Separation depends on the frequency window and phase.
+P7.9.5 | RIGHT | OPEN.md:15 records the drawing decision. plan_tests_output.txt:84 puts 26% of true walls below the median wrong wall in that simulation. | none
+P11.1.14 | RIGHT | hex_sort.txt:161 matches the proposed disclosure rule. TEAM.md gives no basis for a reliable head count. This is a default only. | none
+P4.2.12 | RIGHT | rows_runs.txt:24–25,92–95 and lynx_far_rows.py:69–73 support the quoted medians, tails and errors for matched pairs on this simulated house only. | none
+P7.1.19 | WRONG | plans_habits.md:13,34 counts ground outside doors including glass garden doors, with no evacuation or fire-exit label. | 5 of 16 plans have 1–3 outside doors by eye. The fire exits remain unknown.
+P8.1.3 | RIGHT | TEAM.md:43 excludes contact, so the stated operating case is outside scope. | none
+P9.5.19 | CANNOT SAY | TEAM.md:43 excludes touching the house but gives no capacitive range, plate geometry or mandatory contact condition. | none
+P4.8.4 | RIGHT | walls.md:40 records 34 generated plans with touching ends and two exceptions with two free ends each, up to 3.2 m. | none
+P3.7.1 | RIGHT | README.md:78–83 describes a separate pole carrying two antennas for each person in this proposed setup. | none
+P11.4.20 | RIGHT | reading_sheet.md:27 explicitly excludes the countdown until a mock-up exists. | none
+P10.8.13 | CANNOT SAY | read-clock-before-logging.md confirms six entries 2–11 minutes ahead and advises date. I found no evidence of the four-hour offset or false running report in the cited inbox. | none
+P3.9.11 | RIGHT | hex_sort.txt:19 sets a proposed two-minute target for two officers with poles, explicitly untested. | none
+P6.8.12 | RIGHT | wolf_batch.py:9 and batch_out.txt:5 give nominal calculated height cell 0.125 times 22 divided by 1 = 2.75 m, over nine times the assumed spacing, for this pole. | none
+P1.6.8 | RIGHT | fox_geometry.py:22–25 and geometry_out.txt:10–11 use four non-overlapping 41-degree sectors against full-circle coverage. Calculated 4 times 465 = 1860 and 164/360 about 0.45. | none
+P8.2.4 | RIGHT | simulation_realism_2026-12-22.md:150–155 records the old million limit, new five-million initial capacity, retry and paths_wanted field. | none
+P3.10.7 | RIGHT | README.md:83 specifies the complete out-and-back path with stops every 10 cm. No adaptive choice in that design. | none
+P1.3.11 | WRONG | A_hardware.md:48 supports 23 and 30 dB. fox_materials.py:39 substitutes brick. fox_far_rows.py:16 assumes 20 dB per inner wall plus 27 dB for the outer one and no garden wall. | Calculated at 27.1 m for 120 seconds, assumed target area 0.3 square metres, two inner walls plus house front yield +18.7 dB at 25 mW or −25.3 at 1 microwatt. These are assumptions, no garden loss included.
+P4.10.20 | RIGHT | far_walls_vs_truth.png shows the unmatched west dots and missing upstairs runs. far_break.txt:5–17 confirms the three zero west rows and front error 0.23 falling to zero when doorways are forgiven. | none
+P2.4.19 | WRONG | otter_batch.py:7–9 tests only separation from the exact face range. No window, finite sidelobe response or fold is calculated. | Calculated nearest range is about 13 cells after the direct face return. This excludes the main peak in the ideal model. Leakage is untested.
+P8.10.20 | RIGHT | hardware.md:131–135 sets stop conditions for future physical tests, including second wall missing and positioning worse than 10 cm. | none
+P10.3.8 | RIGHT | crow_now.py:22–33 and now_out.txt:9–10 show simulated shuffled limits off and on. Both gates reject, otherwise 201.4 and 222.2 m with 0.86 and 0.80 wrong. | none
+P11.5.10 | WRONG | hex_sort.txt:186 supports proposed boxes. reading_sheet.md:18 expects furniture not found and does not test recognition of a bed-sized box. | Plain boxes are a proposed default. The current reader test asks users to say furniture was not found. A box trial still needs a mock-up.
+P10.5.3 | CANNOT SAY | Both cited publications are external and unavailable in the named local evidence. | none
+P1.5.1 | RIGHT | pile1_out.txt:1 gives 15.0 by 11.427 m. Four boundary coordinates specify a rectangle in the assumed aligned axes. | none
+P4.5.2 | RIGHT | over.txt UNION rows support the three simulated shown and wrong shares for walls parallel to the front. The other orientation is outside this score. | none
+P8.10.19 | WRONG | hardware.md:114,123 remove positioning receivers. The summary at line 3 retains the old second-unit cost. | Recorded estimates for walls are USD 1645 initially, USD 176 plus AED 805 for B and USD 446 plus a pole for the second unit. Computer, long cable, Nuand shipping and duties extra.
+P10.5.12 | WRONG | over.txt and NIGHT.md 11:42 support the four scores. Seen houses cannot pass and NIGHT.md 12:13 distinguishes pole height from low scans. | Simulated development houses only. One met the numerical wall limits. G503 was worst by wrong share, G504 by shown share. The original seed test failed for the complex echo.
+P2.5.20 | RIGHT | hex_sort.txt:7 records no neighbouring-villa scan as a team default only. | none
+P1.7.11 | RIGHT | DECISIONS.md:42,59 supports simulated 0.84 and 0.82 with the stated 5 cm and doorway exception. This is a reference configuration. | none
+P11.9.3 | CANNOT SAY | Only an external shop page is cited. No locally named price record. | none
+P7.7.7 | RIGHT | vote20.txt reports best sampled overlaps 7/58.5, 19/43 and 0/66.5 m on these three simulated fronts. bee_vote20.py:38 ranks the sampled fits. | none
+P11.8.20 | RIGHT | hex_sort.txt:224 and TEAM.md:43 support the no-plan scope and no request for municipal drawings. | none
+P9.10.13 | CANNOT SAY | hex_sort.txt:142 supports the default only. bee/check.md P9.10.13 explicitly reports no source opened for the physics. | none
+P4.3.10 | RIGHT | far_bee.txt labels these as raw peaks within 0.3 m of −3.69 m, outside the map. Simulated pole_aim −0.8 dB and pole_fine −104 dB support the first fold example. | none
+P7.5.4 | RIGHT | NIGHT.md and the cited plan_edits files support excluding plans and earlier simulated large wall edits being missed. A doorway-only comparison is explicitly future work. | none
+P9.10.12 | WRONG | crow_senses.py:4–11 gives a calculated 27 dB wall loss, 0.24 micrometre motion, about −96 dB sideband and 109 dB needed against 44 available. | For that assumed 20 Hz speaker and free door, calculated deficit is 65 dB, or 90 through the garden too. No ultrasound elasticity test was run.
+P6.12.11 | RIGHT | wolf_budget.py:38 and budget.out:24–27. Independent calculated lower-tail probabilities cross 0.05 at 299, 473 and 773 cases for zero, one and three failures respectively. | none
+P6.11.20 | RIGHT | hex_sort.txt:83 sets no entry as the version-one default. TEAM.md:43 independently excludes contact. | none
+P1.10.3 | RIGHT | far_aim_rerun_out.txt:14–21 gives 84/84, 63/60, 100/100, 48/48, 97/97 and 0/0 percent above limit and drawn, simulated ground only. | none
+P2.6.10 | WRONG | The direct perpendicular ray misses a finite wall below the antenna, but otter_far_rows.py:23 models a reflected ground path too. The word only excludes other paths without testing them. | Calculated single-bounce mirror point above 3 m misses a wall ending at 3 m. Multiple bounces and diffraction remain possible.
+P5.8.13 | CANNOT SAY | things_physics.py:54–57 defines reflecting slabs and sofa material, without burn labels or a tested mapping to flammability. No material output table was supplied. | none
+P11.9.7 | RIGHT | hardware.md:91–97 limits these simulated values to wall alignment on G502. The 16 mm failure at two seconds was on the west. | none
+P11.3.6 | RIGHT | seedtest.txt for G501 ground simulated complex echoes gives 0.00, 0.00 and 0.06 against 0.90 across seeds. Restrict the warning to that test. | none
+P4.1.18 | RIGHT | redo_runs.txt:1,12,31–32 has the specific no garden drop rows. West 0.35/0.49 and front 0.30/0.67 are distinct from the rule B comparison. | none
+P9.10.6 | WRONG | otter/items.md P1.9.7 gives a calculated range at 1 microwatt but neither an optimizer test nor a proof that existing data cannot be used better. | The methods add no independent observation. Their effect on detection with the same data remains untested.
+P5.2.19 | RIGHT | materials_output.txt:10 gives calculated one-pass loss capped at 300 dB for solid 1 mm steel, effectively opaque in the model. Gaps excluded. | none
+P10.8.6 | WRONG | OPEN.md:8 says 15 idle minutes, 19:33–22:07 lost and charger seen at 22:58. The 20:20 reference concerns another computer. | The recorded loss was about 2.5 hours. Charger last recorded on that row at 22:58 on Dec 22.
+P3.9.8 | RIGHT | wolf_far.py:42–44 and the added garden section of far.out give the quoted rescaled fractions at assumed 25 dB garden loss. Calculated extrapolation only. | none
+P4.1.13 | RIGHT | lynx_calc.py:21–25 and results_tests.txt:35–36 give calculated differences of 1.6 dB loss, 3.9 dB stronger echo and 2.2 cm more path through the added material. | none
+P10.9.8 | RIGHT | doors_furniture.md:199 states the plain front file is absent and the count is eleven. The guard is proposed. | none
+P3.10.1 | WRONG | live.html:155–163,219,292 flags old and unsearched regions but explicitly disclaims proof of emptiness. | The screen marks old, not searched, not looked at and nothing seen. It cannot certify an empty place.
+P10.2.16 | WRONG | crow_stats.py:14–28 defines a spot by villa, floor and position. A set of 32 such keys cannot cover 108 occupied floors. | Report distinct villa-floor-position keys per posture. The assumed rate proxy and bootstrap require their own output to support an effective sample size.
+P11.2.19 | CANNOT SAY | TEAM.md:4 establishes villa scope. The apartment claim depends on an external NIJ document unavailable locally. | none
+P2.5.4 | RIGHT | In the ideal flat-ray model of otter_far_rows.py a planar reflection maps a plane to a plane. The same virtual plane has the same range history as a real one. | none
+P11.7.4 | RIGHT | scan_vs_truth_20m.png records 13.2 of 46 m readable and flags the faulty west gate. live_view_20m_1440.png shows no closed, shaded rooms. Historical simulated display only. | none
+P2.9.5 | RIGHT | raven_far.py:4–10 independently calculated −24.43, +7.29, −5.34, −11.42 and −15.65 dB against face for person, AC, tank, car and tree. Gate +10 is assumed. | none
+P11.10.4 | CANNOT SAY | The cited NIJ report is external and no local copy is named. | none
+P3.6.17 | WRONG | claude_leak.py:12–15 scales leak by the received co-polarized field. The −43 dB range change in sums_out.txt:12 is point-target spreading. A fixed absolute leak does not follow. | Simulated near-wall crossed channel failed with −45 dB coupling. A fixed coupling fraction tracks received power. Separate transmitter leakage at 22 m requires a separate test.
+P5.5.20 | WRONG | OPEN.md:15 and DECISIONS_FOR_HEX.md exclude plans and warn they can be old. They do not guarantee that every present opening is on a drawing. | No plans are used. A drawing may show intended openings and cannot establish their current state.
+P10.2.12 | RIGHT | batch_out.txt:2–5 records simulated wall counts 0/7, 1/5, 0/8, 1/4 and corresponding place shares 0.18, 0.40, 0, 0.24 in file order. | none

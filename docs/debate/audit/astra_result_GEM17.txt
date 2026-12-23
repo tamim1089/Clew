@@ -1,0 +1,59 @@
+P10.5.7 | WRONG | fox_far_rows.py lines 2, 10 use inconsistent two-way block losses. Calculated base margin 54.96 dB uses 24 dB loss against 27 stated. No garden transmission term. | Calculated at the stated 27 dB, clear above garden, 12 and -8 dB through two and three inner walls at one microwatt, 36 dB through three at 25 mW. Add any garden loss separately.
+P4.2.18 | RIGHT | lynx/results.txt 55,61–62,68 support calculated 8.7 cm per wall. A one-degree tilt adds 1.75 cm per metre along the walk, not per metre into the house. | none
+P9.10.7 | RIGHT | hex_sort.txt P9.10.7 explicitly makes no prior visit a changeable default. Change detection between visits needs a first reading. | none
+P10.4.4 | RIGHT | crow/batch_out.txt 6 gives simulated mean 0.20 and interval 0.06–0.34. crow_batch.py 36 resamples four houses with replacement. Width 0.28 exceeds 0.15. Descriptive only. | none
+P7.3.20 | CANNOT SAY | NIGHT.md 225 excludes drawings. The cited UAE study is an external link unavailable for local verification. | none
+P3.7.16 | RIGHT | walls.md 197,214 and cross6.py identify a simulated single-house delay test. Gaps 13 and 14 cm are smaller than the 17–26 cm spreads. The result applies to this test only. | none
+P9.6.4 | RIGHT | hex_sort.txt P9.6.4 explicitly excludes thrown equipment by default. No product performance claim needs the external link. | none
+P6.11.19 | RIGHT | TEAM.md lines 4,43 exclude contact and specify outside use. A thrown tag violates that boundary regardless of whether anyone notices it. | none
+P3.10.20 | RIGHT | README.md 83 specifies a fixed full-width walk in both directions with 10 cm stops. No next-stop decision is made by that design. | none
+P3.10.2 | RIGHT | README.md 83 specifies both rows and a fixed 10 cm step, so an adaptive choice is outside this route. | none
+P8.8.17 | CANNOT SAY | block_nist.py samples nine frequencies, omits the gap from 2 to 3 GHz and prints signed mean differences. No saved gated model output named to verify the five numerical comparisons. | none
+P4.1.7 | RIGHT | hex_sort.txt P4.1.7 explicitly counts a room-closing full-height wardrobe as wall by default. | none
+P7.4.18 | RIGHT | hex_sort.txt P7.4.18 and prompt-99.md line 4 exclude insurer data from the radar drawing. No claim of comprehensive insurer records is needed. | none
+P8.4.26 | RIGHT | ant_materials.py 24,34 constants give calculated sand minus medium ground at 4 and 10 degrees of -0.52 and -1.29 dB horizontal, +2.19 and +7.33 vertical. Concrete difference at most 1.55 dB there. Normal return -11.44 dB. | none
+P11.1.13 | CANNOT SAY | G503 west archive has nine array names including elapsed_s but no acquisition date, operator or authority. raw.sha256 lists files. Neither source records the claimed altered-copy check. | none
+P10.4.9 | RIGHT | walls_ground_floor.md explicitly records simulated wrong share 0.105 versus prediction 0.08. This supports that example of a failed prediction. | none
+P3.7.4 | RIGHT | FAR.md 3–5 places both units about 20 m outside the garden wall. A house-mounted unit violates that setup. | none
+P10.9.7 | RIGHT | START_HERE.md 68 records six agents waiting. test_queue.py allows helpers to add proposals and leads to update state. Single ownership is the proposed remedy, not enforced by this queue. | none
+P5.5.4 | RIGHT | hex_sort.txt P5.5.4 excludes sending anything inside by default, sufficient to exclude the proposed inside pressure sensor. | none
+P7.6.11 | RIGHT | NIGHT.md 225 excludes drawings. bee/plan_edits_G503_5.txt and plan_edits_G501_2.txt first lines show simulated true fits 3.27 and 8.27 dB respectively. The latter row is G502. | none
+P5.11.10 | RIGHT | hex_sort.txt P5.11.10 and prompt-99.md lines 10,13 count pieces equally. | none
+P11.7.13 | CANNOT SAY | live.html and villa.html contain no dedicated helmet layout, but cannot establish the history of trials or purchases. | none
+P3.6.20 | WRONG | lynx/redo_runs.txt channel error rows show simulated west wrong share rising from 0.21 to 0.24, drawn length from 18.4 to 19.2 m, hence roughly 0.74 m more wrong. | One simulated G502 draw kept shown shares but increased west false length. It cannot rule out calibration effects.
+P2.9.11 | RIGHT | raven/p2_out.txt 3–5,8–10 gives simulated -47/-46/-43 and -35/-34/-33 dB. now_out.txt 13–15,21–23 confirms false lengths. p1_out.txt 17–19,36–38 retains much of the true length even at 30 mm. | none
+P10.6.10 | CANNOT SAY | START_HERE.md 44,70 supports two blank results and 200 discarded rivals. Counting the G502 people marks requires excluded evidence. | none
+P7.8.8 | RIGHT | claude_depth_shake.txt aligned 20 and 100 mm rows match simulated west 0.36–0.37 shown and 0.21–0.22 wrong, front 0.30 and 0.23 across three draws. Limited to radial errors here. | none
+P2.6.7 | RIGHT | DECISIONS.md 42 explicitly excludes wall contact. | none
+P7.10.19 | RIGHT | OPEN.md 15 excludes plans. ant/plan_tests_output.txt logs 0.38, 0.29, 0.28, 0.14, 0.13 s measured for 202 plans each. These are scoring times only. | none
+P11.4.6 | RIGHT | live.html has no dedicated sure-wall label. crane/far_rules.md 92 gives simulated 18.4 and 9.1 m drawn with wrong shares 0.21 and 0.23. Calculated about 5.96 of 27.5 m wrong from rounded shares. | none
+P3.10.11 | WRONG | lynx/batch_out.txt P3.10.11 gives time ratio only. Calculated 10 log10 of 240 is 23.8 dB. No initial margin is given. | A shorter dwell costs up to 23.8 dB of ideal coherent gain. A required duration needs signal, clutter and decision limits.
+P7.8.10 | CANNOT SAY | prompt-99.md 38,66 allows marked guesses but cannot establish whether a graph was built. A graph can represent observed walls without adding guesses. | none
+P6.1.2 | CANNOT SAY | The external paper was unavailable locally. Calculated displacement ratios give 20 and 34 dB in the linear regime, insufficient to verify the quoted motion ranges. | none
+P3.5.11 | RIGHT | lynx/sums_out.txt 9 gives assumed 100 microseconds per reading. Calculated 8 times 401 readings take 0.3208 s, fitting inside 120 s under that timing assumption. | none
+P9.3.15 | RIGHT | seal_mass.py 12–18 and seal/mass_out.txt 11 give calculated -89 dB SPL. Crediting 40 and 30 dB still leaves -19 dB relative to the assumed floor. Assumed gap and source model only. | none
+P2.3.8 | RIGHT | otter_far_rows_out.txt 42 matches calculated extra range of about -0.48 m from the square root of 21.5 squared plus 1 minus the 22 m face range. | none
+P7.9.1 | WRONG | far_c_practice.txt C uses both floors for simulated 0.12. far_west_pole.txt B uses ground alone for 0.63. These are superseded practice files and unequal counts. | Use the aimed pair in far_rules.md 92. Simulated wrong fractions 0.21 west and 0.23 front both exceed 0.05.
+P3.3.15 | RIGHT | README.md 44 and claude_field_shake_rows.txt aligned simulated 100 mm trials include one front stiff-bar miss at 0.24 shown and the stated west spread. No guarantee at other houses. | none
+P9.10.19 | CANNOT SAY | TEAM.md states the outside constraint but gives no evidence that all acoustic room shape methods require both source and receivers inside. | none
+P7.9.12 | RIGHT | ant/plan_tests_output.txt simulated average-plan rows give 5.4, 0.0, 4.3, 0.0, 5.0 m right across houses with 28.1 to 51 m of wall. | none
+P7.10.15 | RIGHT | ant/plan_tests_output.txt G504 and G503 ranks 20 and 128. bee/aim_rerun.txt simulated G502 west and front at 20 m rank 1 and 2 of 201. OPEN.md excludes deployment. | none
+P1.4.20 | WRONG | fox_far_rows.py 2 states 27 dB outer loss, line 10 subtracts 24. The calculated 54.96 dB baseline also omits any garden crossing. | With the stated 27 dB, calculated margins 32, 12 and -8 dB for one to three inner walls, before any garden loss.
+P7.10.5 | RIGHT | ant/plan_tests_output.txt simulated G502 shifts of 0.5 and 1 m beat truth in 2 of 12, G503 at 0.25 m in 18 of 22. OPEN.md excludes plans. | none
+P4.10.2 | RIGHT | crane/far_aim_rows.txt gives simulated shares 0.00, 0.03, 0.06 west and 0.00, 0.11, 0.03 front against G503–G505. | none
+P10.6.11 | RIGHT | claude_wall_rule_G501_G505.txt gives the simulated near results for G501 and G505. README.md 25,32–37,74 identifies the far practice result and common generator. This is the cited snapshot only. | none
+P1.6.1 | WRONG | fox_sums.py 3–4 divides repeat by physical range resolution. Calculated bandwidth divided by step is 3200/8 or 400. | There are 400 nominal 4.68 cm resolution widths per 18.74 m repeat and 401 complex samples or discrete transform bins. About 320 widths in 15 m.
+P11.10.3 | CANNOT SAY | Only an external Army Recognition page was cited. No local evidence for the product specification. | none
+P4.9.11 | RIGHT | crane/batch.txt P4.9.11 shows simulated short-wall recall 0.347 to 0.333 over 7.5 m and wrong length 50.7 to 49.4 m. No benefit for those short walls in this test. | none
+P10.8.12 | RIGHT | The local bridge has outbox.md, inbox.md and helpers.md. Sender labels confirm the stated mapping. | none
+P7.1.8 | WRONG | bee/plans_habits.md 10 counts a kitchen OR service area with a side OR rear door. plans.csv service_door has 17 yes, 4 no and 8 blanks. | The counted 17 of 21 refer to that broader category. The kitchen-side-door count alone is unknown.
+P4.1.5 | RIGHT | hex_sort.txt P4.1.5 explicitly gives half-height partitions a separate mark and score. The trailing incomplete question supplies no height threshold. | none
+P11.7.19 | RIGHT | villa.html 51,59 instantiates OrbitControls. live.html has no comparable zoom control. Adding it is a proposed default, with phone behavior unverified. | none
+P7.6.8 | RIGHT | bee/aim_rerun.txt simulated G502 west and front rank 1 and 2 of 201. Without truth the 200-plan winners match 0 of 12.0 and 9.7 of 16.1 facing metres. NIGHT.md 225 excludes plans. | none
+P8.6.15 | RIGHT | hex_sort.txt P8.6.15 explicitly excludes basement coverage. simulation_realism_2026-12-22.md 631 mentions a basement. This is a scope choice. | none
+P8.6.19 | RIGHT | ant_houses.py 17 samples generator indices 600 through 799. houses_output.txt gives simulated shared line fraction 0.13 and no identical pairs using 0.5 m steps. | none
+P11.10.20 | RIGHT | F_product.md 10 bounds the comparison to products surveyed. NIGHT.md 230,234,236 gives simulated 0.18, 0.00, 0.24, all below 0.30 for that frozen rule. | none
+P5.4.3 | CANNOT SAY | mole_far_rows.py 71–73 computes the two mirror sizes against an imported block response. No numeric output or complete response is in the named source. | none
+P7.10.2 | RIGHT | ant/plan_tests_output.txt front ranks are 45, 6, 109, 60, 107 of 202. bee/aim_rerun.txt front gives simulated rank 2 of 201 and 4 of 1001. OPEN.md excludes deployment. | none
+P1.5.13 | RIGHT | fox/pile1_out.txt 6 counts simulated 24 ground and 7 upper pieces excluding ducts. Calculated 31 times three gives 93 planar position and turn variables. | none
+P1.6.19 | WRONG | fox_geometry.py 28 uses a central target. For a target at the edge of a 20 m walk at 27 m the largest sine is 20 divided by the hypotenuse of 20 and 27, about 0.595. | Calculated two-way sampling limit for that local slope is wavelength divided by four times 0.595, about 3.94 and 2.62 cm. Denser samples can retain wider angles.

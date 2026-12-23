@@ -1,0 +1,8 @@
+Ways to know the antenna's place along 8 m of walk, outdoors, no RTK, villa untouched. Lynx 12:50. Need: 10 to 20 mm (calculated, not proven).
+method | error over 8 m | price | what breaks it | source
+tape marks (place along house) | 1.9 mm tape; the pole's lean adds more (0.5 deg = 35 mm at 4 m, calculated) | own | lean, uneven ground; gives no depth check | class II (0.3 + 0.2 L) mm, https://www.legislation.gov.uk/eudr/2014/32/annex/X/chapter/I/data.pdf
+front wall echo as ruler (depth only) | 0.6 mm sweep to sweep, about 2 mm true, 95 of 100 within 10 mm (simulated) | 0, same radio | window or door before the target (doorway 7 to 10 dB), sweep over 0.5 s, nothing along the house | sim/line_up.py, docs/debate/claude_face_ruler.txt
+measuring wheel | 4 mm (5 cm per 100 m, data sheet) along the path | price not on page, 3.3 kg | gravel, pavers, slip; no depth | https://www.bosch-professional.com/ge/en/products/gwm-40-0601074100
+phone camera tracking | about 80 mm (1 percent of distance); local under 10 cm | own phone | fails the need | https://isprs-annals.copernicus.org/articles/V-2-2020/741/2020/isprs-annals-V-2-2020-741-2020.pdf
+Winner: tape marks plus front echo. Cost nothing extra.
+Mast search: Manfrotto 270BSU 4.77 m, 13.5 kg, EUR 349 (https://www.thomann.de/ie/manfrotto_270bsu_steel_stand.htm): too heavy to carry and turn. Spiderbeam, Moonraker, MFJ refused or limited us.

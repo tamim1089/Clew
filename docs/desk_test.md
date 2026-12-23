@@ -29,7 +29,7 @@ Go to the project folder first. Each command asks you to type `cables and attenu
 
 On `FAIL`: check every screw joint and the table, run it once more, then keep the text and buy nothing else. To see what a pass looks like with no radio: add `--fake`.
 
-A pass on test 1 is easier than the one [hardware.md](hardware.md) asks for (the line is marked 7.6 Hz away from the main signal, not 0.3 Hz).
+A pass on test 1 is easier than the one [hardware_details.md](hardware_details.md) asks for (the line is marked 7.6 Hz away from the main signal, not 0.3 Hz).
 
 ## 4. Walls: nothing to do today
 

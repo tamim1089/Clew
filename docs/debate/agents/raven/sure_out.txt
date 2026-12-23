@@ -1,0 +1,7 @@
+29 first walls, 137.7 m, common offset +0.25 m; shown if all drawn 0.71, wrong 0.13
+all:  shown 0.30: wrong 0.10 of 50.2 m drawn (chance 0.77);  shown 0.40: wrong 0.06 of 77.3 m drawn (chance 0.76);  shown 0.50: wrong 0.15 of 110.3 m drawn (chance 0.76);
+G501:  shown 0.30: wrong 0.00 of 12.7 m drawn (chance 0.71);  shown 0.40: wrong 0.00 of 29.0 m drawn (chance 0.76);  shown 0.50: wrong 0.02 of 40.2 m drawn (chance 0.77);
+G502:  shown 0.30: wrong 0.00 of 15.4 m drawn (chance 0.73);  shown 0.40: wrong 0.00 of 15.4 m drawn (chance 0.73);  shown 0.50: wrong 0.00 of 15.4 m drawn (chance 0.73);
+G503:  shown 0.30: wrong 0.46 of 29.9 m drawn (chance 0.83);  shown 0.40: wrong 0.46 of 29.9 m drawn (chance 0.83);  shown 0.50: wrong 0.42 of 32.6 m drawn (chance 0.82);
+G504:  shown 0.30: wrong 0.05 of 18.7 m drawn (chance 0.77);  shown 0.40: wrong 0.09 of 31.9 m drawn (chance 0.75);  shown 0.50: wrong 0.09 of 31.9 m drawn (chance 0.75);
+MARK MET: 3 of 4 houses at 0.30 or less

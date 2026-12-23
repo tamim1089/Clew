@@ -136,7 +136,7 @@ P10.1.16 | solved | 40 of 40 villas passing shows only that at least 92.8 % of s
 P10.1.19 | solved | Antenna position errors of 2 to 20 mm keep walls at 0.64 to 0.77 shown at 20 % wrong (simulated, G502). | sim/lab/proof_poserr.py
 P10.2.6 | solved | At 50 % wrong the same scan shows 0.80, at 20 % wrong 0.76, at 1 % 0.19; print the wrong share beside it (simulated). | sim/lab/proof_poserr.py
 P10.2.10 | solved | Walls moved 2.5 m score 0.00 at Crane's frozen limit, so long lines do not hit by chance there (simulated). | sim/lab/proof_q8_verdict.py
-| P10.2.17 | solved | G501 to G540 have 249 open inner doorways, but 249 with no miss would show only 98.8 % at 95 % confidence; 99 % needs about 298 independent ones, and doors bunch by villa (calculated). The five scanned villas have only 22. | sim/lab/otter_fix.py (docs/debate/agents/otter/fix_out.txt) |
+| P10.2.17 | solved | G501 to G540 have 249 open inner doorways, clustered by villa, and even 249 independent ones with no miss would show only 98.8 % at 95 % confidence; 99 % needs about 298 (calculated). G501 to G505 have only 22, 11 of them on the ground floor. | sim/lab/otter_fix.py (docs/debate/agents/otter/fix_out.txt); docs/debate/audit/repair_B.txt count |
 P10.2.18 | solved | 99 % of people needs 299 independent people with no miss, 473 with one (calculated). | sim/lab/proof_stats.py
 P10.2.20 | solved | One frozen limit spreads 0.64 to 0.98 shown across halves of one house; quote a range with every number (simulated). | sim/lab/proof_controls.py
 P10.3.2 | solved | Walls of G503 and of G501 used as the truth for G502's scan: 0.00 shown (simulated). | sim/lab/proof_controls.py

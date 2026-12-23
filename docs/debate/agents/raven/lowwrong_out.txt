@@ -1,0 +1,19 @@
+g 2.39; drawn 30.5 m, wrong 17.2 m
+  twice a drawn line: 4.2 m, chance 0.7 m
+  twice a drawn line that is stronger: 4.1 m, chance 0.4 m
+  twice a true wall: 0.0 m, chance 0.0 m
+  wall + g or + 2g: 5.7 m, chance 1.9 m
+  wall 0.3 to 0.5 m nearer (line too deep): 0.1 m, chance 0.8 m
+  wall 0.3 to 0.5 m farther (too shallow): 1.8 m, chance 0.8 m
+  beside a wall end (within 0.5 m along): 6.0 m, chance 4.0 m
+  none of these: 2.1 m
+wrong lines by depth (m): depth, metres, from x to x, level dB, walls of the lane set nearest
+    4.4:  1.5 m, x 4.1-12.8, -10 dB, nearest wall 5.0
+    4.6:  0.9 m, x 3.8-11.1, -12 dB, nearest wall 5.0
+    4.8:  2.4 m, x 4.6-14.1, -9 dB, nearest wall 6.5
+    5.0:  1.3 m, x 3.9-9.5, -10 dB, nearest wall 5.8
+    5.6:  3.5 m, x 7.2-14.4, -10 dB, nearest wall 6.5
+    9.6:  7.3 m, x 2.2-13.7, -14 dB, nearest wall 7.2
+wall at 2.5 m: double bounce is 12.0 dB under the single echo; a REAL inner wall behind it at 5.0 m is 8.4 dB under (calculated, tone power means; reflections out -7.1, in -4.1, passage in -3.8 dB)
+wall at 5.0 m: double bounce is 12.6 dB under the single echo; a REAL inner wall behind it at 10.0 m is 9.0 dB under (calculated, tone power means; reflections out -7.1, in -4.1, passage in -3.8 dB)
+wrong lines at twice a stronger line: weaker than it by [1.6, 6.5, 11.1] dB (10th, middle, 90th); weaker by 12 dB or more: 0.1 m of 4.1 m

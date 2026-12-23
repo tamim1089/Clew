@@ -1,0 +1,24 @@
+G501 beside picks open 0 2 4.2 1.3
+G501 beside picks plain 6 20 median 3.0
+G501 beside picks shut 2 3 6.1 3.0 14.0
+G501 fixed depth open 0 2 4.2 -2.1
+G501 fixed depth plain 2 20 median 0.7
+G501 fixed depth shut 1 3 4.1 1.7 8.6
+G501 own peak open 0 2 2.9 -0.3
+G501 own peak plain 0 20 median 0.3
+G501 own peak shut 1 3 3.5 0.9 9.9
+G503 beside picks open 1 2 8.0 -4.3
+G503 beside picks plain 4 25 median 2.0
+G503 beside picks shut 2 4 5.2 7.8 8.7 -2.3
+G503 fixed depth open 1 2 8.7 -3.2
+G503 fixed depth plain 2 25 median 0.9
+G503 fixed depth shut 1 4 5.2 3.3 8.7 3.4
+G503 own peak open 1 2 6.6 -7.7
+G503 own peak plain 4 25 median 1.4
+G503 own peak shut 0 4 0.8 -2.3 1.8 -0.7
+G503 fixed depth open 2 3 6.1 11.4 -7.6
+G503 fixed depth plain 1 23 median -1.0
+G503 fixed depth shut 0 3 3.1 1.0 4.9
+G503 own peak open 1 3 6.1 5.4 -1.7
+G503 own peak plain 0 23 median -0.8
+G503 own peak shut 1 3 7.1 3.1 1.4

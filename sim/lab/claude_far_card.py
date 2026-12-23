@@ -6,7 +6,7 @@ NOINNER=1 builds the same house without its inner walls (both floors; furniture,
 Heights: 2.3,2.8 a man with a pole looking over the 2 m garden wall; 1.2,1.5 through the garden wall; 4.5,6.0 a drone."""
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [os.path.dirname(HERE), HERE]
-villa, side, off, tag = sys.argv[1:5]; rows = tuple(float(z) for z in os.environ.get("ROWS", "2.3,2.8").split(","))
+villa, side, off, tag = sys.argv[1:5]; rows = tuple(sorted({float(z) for z in os.environ.get("ROWS", "2.3,2.8").split(",")}))      # the same height twice (z41_41) is one height, half the work
 os.environ.update(VILLA=villa, HARD="1", SIDE=side); import villa as V
 gap = V.GAPS[side]; dist = round(float(off) + gap, 3); print(f"{villa} {side}: garden {gap} m deep, garden wall {V.BOUNDARY_H} m high, antennas {dist} m from the house at {rows} m", flush=True)
 def change_house(V):

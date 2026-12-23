@@ -36,6 +36,6 @@ Message to send:
 
 ## 3. Also open
 
-- **Radio permit (TDRA):** the question to send is in [hardware.md](hardware.md), under "Asking for the permit".
+- **Radio permit (TDRA):** the question to send is in [hardware_details.md](hardware_details.md), under "Asking for the permit".
 - **Lawyer:** may police scan a home from the street without a warrant, and does a hostage case change that?
 - **Sponsor:** police or civil defence. Ask the officers above who decides this in their department.

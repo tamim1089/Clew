@@ -1,0 +1,13 @@
+G501: ground 19.1 m: first for street or back 0.88 (street alone 0.56), behind for both 0.12 | up 21.9 m: first for street or back 0.97 (street alone 0.62), behind for both 0.03
+G502: ground 14.5 m: first for street or back 1.00 (street alone 0.84), behind for both 0.00 | up 10.1 m: first for street or back 1.00 (street alone 0.91), behind for both 0.00
+G503: ground 14.4 m: first for street or back 1.00 (street alone 0.79), behind for both 0.00 | up 20.3 m: first for street or back 0.94 (street alone 0.57), behind for both 0.06
+G504: ground 24.5 m: first for street or back 0.90 (street alone 0.52), behind for both 0.10 | up 12.9 m: first for street or back 0.98 (street alone 0.90), behind for both 0.02
+G506: ground 15.5 m: first for street or back 0.96 (street alone 0.78), behind for both 0.04 | up 18.2 m: first for street or back 0.95 (street alone 0.65), behind for both 0.05
+G507: ground 9.9 m: first for street or back 1.00 (street alone 1.00), behind for both 0.00 | up 14.7 m: first for street or back 1.00 (street alone 0.78), behind for both 0.00
+G508: ground 25.6 m: first for street or back 0.90 (street alone 0.52), behind for both 0.10 | up 13.0 m: first for street or back 1.00 (street alone 0.95), behind for both 0.00
+all seven: ground first 0.94, upstairs first 0.97, both floors 0.95
+G501 front rooms only: shown 0.27 of 38.1 m (ground 0.33, up 0.23), wrong 0.34 of 14.1 m firm (of the wrong, 0.4 of 4.8 m lie between the two first walls), moved 0.02; 'not sure' 5.7 m
+G502 front rooms only: shown 0.53 of 24.6 m (ground 0.73, up 0.25), wrong 0.15 of 15.5 m firm (of the wrong, 0.2 of 2.4 m lie between the two first walls), moved 0.00; 'not sure' 1.0 m PASS
+G503 front rooms only: shown 0.21 of 33.5 m (ground 0.37, up 0.08), wrong 0.61 of 17.5 m firm (of the wrong, 1.9 of 10.7 m lie between the two first walls), moved 0.04; 'not sure' 21.5 m
+G504 front rooms only: shown 0.23 of 34.7 m (ground 0.17, up 0.33), wrong 0.25 of 10.7 m firm (of the wrong, 0.0 of 2.7 m lie between the two first walls), moved 0.00; 'not sure' 3.7 m
+all four: shown 0.293, wrong 0.356 of 57.8 m; 1 of 4

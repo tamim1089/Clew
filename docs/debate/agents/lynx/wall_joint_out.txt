@@ -1,0 +1,11 @@
+25 walls behind a wall, 110.2 m; the taken-out 'first wall' was this very wall on 15% of their metres
+joint: the wall's own place survives the removal on 67% of metres
+as before (nothing taken out)  all behind within 0.3 m 33% (chance 21%, 95th 36%), best 17%, offset +0.20
+as before (nothing taken out)  ground     within 0.3 m 29% (chance 23%, 95th 44%), best 24%, offset +0.20
+as before (nothing taken out)  upstairs   within 0.3 m 39% (chance 19%, 95th 45%), best 8%, offset +0.20
+joint, nearest first           all behind within 0.3 m 32% (chance 22%, 95th 37%), best 5%, offset -0.05
+joint, nearest first           ground     within 0.3 m 29% (chance 23%, 95th 45%), best 0%, offset -0.05
+joint, nearest first           upstairs   within 0.3 m 38% (chance 22%, 95th 47%), best 12%, offset -0.05
+true first wall taken out      all behind within 0.3 m 30% (chance 21%, 95th 34%), best 5%, offset -0.10
+true first wall taken out      ground     within 0.3 m 29% (chance 21%, 95th 38%), best 5%, offset -0.10
+true first wall taken out      upstairs   within 0.3 m 33% (chance 22%, 95th 47%), best 4%, offset -0.10

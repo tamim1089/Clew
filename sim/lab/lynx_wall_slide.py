@@ -4,7 +4,7 @@ One common offset (depth from the scanned face) for all walls, fitted; chance = 
   python sim/lab/lynx_wall_slide.py score"""
 import sys, os, json, glob, re; sys.path[:0] = ["sim", "sim/lab"]
 import numpy as np
-D = "/tmp/claude-1000/s/314614984985/scratchpad/lynx_slide"; os.makedirs(D, exist_ok=True)
+D = os.environ.get("SLIDE_D", "/tmp/claude-1000/s/314614984985/scratchpad/lynx_slide"); os.makedirs(D, exist_ok=True)
 if sys.argv[1] == "maps":
     f = sys.argv[2]; h, side = re.search(r"raw_hollow_(\w+?)_(front|back)_", f).groups()
     import crane_controls as C; C.plan(h)      # sets the villa before anything reads it

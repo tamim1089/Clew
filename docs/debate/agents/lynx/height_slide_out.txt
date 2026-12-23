@@ -1,0 +1,4 @@
+G503 front: raw_hollow_G503_front_far20_pole_back10_z41_59.npz
+  over 2.8+3.3     offset -0.10 | first 1 walls  9.7 m:   0% (chance 29%, 95th 100%) | behind 4 walls 10.6 m:   0% (chance 26%, 95th 63%)
+  4.1 m alone      offset +0.25 | first 1 walls  9.7 m: 100% (chance 14%, 95th 100%) | behind 4 walls 10.6 m:  17% (chance 20%, 95th 55%)
+  5.9 m alone      offset +0.20 | first 1 walls  9.7 m: 100% (chance 18%, 95th 100%) | behind 4 walls 10.6 m:   0% (chance 18%, 95th 55%)

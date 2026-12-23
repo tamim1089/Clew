@@ -1,0 +1,13 @@
+== G503
+   upper, front: 4.1 m row of _z41_59, limit -32 dB, face -3.4 dB
+   ground, front: _over, type solid, limit -44.6 dB, face -1.8 dB
+   ground, back: _over, type solid, limit -44.6 dB, face -1.8 dB
+   MISSING: back 4.1 m
+   U upper floor, one man, a look, own floor    shown 0.36 of 20.3 m, wrong 0.25 of 9.9 m, moved 0.00  met
+   U upper floor, one man, a look, any floor (same lines) shown 0.36 of 20.3 m, wrong 0.25 of 9.9 m, moved 0.00  met
+   W whole house, one side or more missing, a look, own floor shown 0.49 of 34.7 m, wrong 0.64 of 47.8 m, moved 0.04  not met
+   W whole house, one side or more missing, a look, any floor (same lines) shown 0.49 of 34.7 m, wrong 0.46 of 47.2 m, moved 0.04  not met
+   ground lines alone, own floor                shown 0.67 of 14.4 m, wrong 0.75 of 37.9 m, moved 0.10  not met
+   exam today (_over, both floors, 2 side(s))   shown 0.36 of 34.6 m, wrong 0.52 of 37.3 m, moved 0.04  not met
+MARK U: 0 of 0 houses met, 4 not yet complete -> open
+MARK W: 0 of 0 houses met, 4 not yet complete -> open

@@ -1,0 +1,8 @@
+58 walls, 8 faces, common offset +0.20 m
+all                          275.4 m: best 26% (chance 5%), within 0.3 m 55% (chance 24%, 95th of chance 33%)
+ground                       145.0 m: best 37% (chance 4%), within 0.3 m 52% (chance 23%, 95th of chance 37%)
+upstairs                     130.4 m: best 14% (chance 6%), within 0.3 m 58% (chance 24%, 95th of chance 38%)
+first wall behind the face   165.2 m: best 32% (chance 5%), within 0.3 m 69% (chance 23%, 95th of chance 37%)
+behind another wall          110.2 m: best 17% (chance 5%), within 0.3 m 33% (chance 24%, 95th of chance 39%)
+long, 3 m and more           247.6 m: best 28% (chance 5%), within 0.3 m 57% (chance 24%, 95th of chance 34%)
+short                         27.8 m: best 9% (chance 5%), within 0.3 m 32% (chance 23%, 95th of chance 43%)
